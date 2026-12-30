@@ -1,0 +1,882 @@
+{
+ "s126:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s126:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s126:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s126:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s126:4": {
+  "src": "ea594dc80b",
+  "en": "Common A, Chapter 6"
+ },
+ "s126:5": {
+  "src": "1c2e02cce8",
+  "en": "Common B, Chapter 6"
+ },
+ "s126:6": {
+  "src": "fc745415d2",
+  "en": "Set another one"
+ },
+ "s126:7": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s126:8": {
+  "src": "bb9792ffd4",
+  "en": "(For monitoring) Set the story? (2nd time)"
+ },
+ "s126:9": {
+  "src": "c9a67ebbfe",
+  "en": "Common C, Chapter 6"
+ },
+ "s126:10": {
+  "src": "e7f8c305fc",
+  "en": "Common D, Chapter 6"
+ },
+ "s126:11": {
+  "src": "ebc53bb2dd",
+  "en": "Grand finale, Final Chapter"
+ },
+ "s126:12": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s126:13": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s126:14": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s126:15": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s126:16": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s126:17": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s126:18": {
+  "src": "0081f6c20d",
+  "en": "Let's go. To {w53}, with everyone--"
+ },
+ "s126:19": {
+  "src": "5b7f12323f",
+  "en": "No. For the {w259} to succeed..."
+ },
+ "s126:20": {
+  "src": "d68ba6b3a1",
+  "en": "I can't do something that underhanded!"
+ },
+ "s126:21": {
+  "src": "135cccab19",
+  "en": "Is it really impossible to make peace?"
+ },
+ "s126:22": {
+  "src": "f36eef8b48",
+  "en": "That's too dangerous."
+ },
+ "s126:23": {
+  "src": "70c3fff36c",
+  "en": "I wonder what {c23.k22} would do."
+ },
+ "s126:24": {
+  "src": "44ef5c6568",
+  "en": "{c23.k23}... must be troubled by it."
+ },
+ "s126:25": {
+  "src": "5c5c85ed73",
+  "en": "I have to think about this and decide by myself."
+ },
+ "s126:26": {
+  "src": "71eec7892d",
+  "en": "I wonder what he's doing..."
+ },
+ "s126:27": {
+  "src": "e7221dde4b",
+  "en": "I got {c23.k24} mixed up in something terrible."
+ },
+ "s126:28": {
+  "src": "ca9b118456",
+  "en": "{c23.k25} might give me some advice."
+ },
+ "s126:29": {
+  "src": "9e61e05844",
+  "en": "I wonder where {c23.k26} is."
+ },
+ "s126:30": {
+  "src": "36c7d9fc26",
+  "en": "I want to ask him..."
+ },
+ "s126:31": {
+  "src": "abb3714572",
+  "en": "Will {c23.k27}... follow the order?"
+ },
+ "s126:32": {
+  "src": "d104b40d98",
+  "en": "{c23.k28}... This must be so hard on him."
+ },
+ "s126:33": {
+  "src": "49f80950e8",
+  "en": "Does {c23.k29}... mean to fight?"
+ },
+ "s126:34": {
+  "src": "5fb687f188",
+  "en": "Come to think of it, I haven't seen them..."
+ },
+ "s126:35": {
+  "src": "5e91c9368a",
+  "en": "I wonder what {c23.k30} is doing."
+ },
+ "s126:36": {
+  "src": "93f5e400a4",
+  "en": "{c23.k31} might be feeling uneasy, too."
+ },
+ "s126:37": {
+  "src": "e9c3bf43b6",
+  "en": "Oh, but maybe I'll talk to someone else after all."
+ },
+ "s126:38": {
+  "src": "4d975b0842",
+  "en": "\"In the drifting clouds I hear the voice of the storm--\""
+ },
+ "s126:39": {
+  "src": "b2ce438230",
+  "en": "If I may venture to report, my lord..."
+ },
+ "s126:40": {
+  "src": "08f50a3c9d",
+  "en": "They say there are stirrings in {w47} and in {w53}, as if a storm were near."
+ },
+ "s126:41": {
+  "src": "c1e59999a5",
+  "en": "Is that so? If a storm comes, even a gaudy butterfly will be blown away by a single gust..."
+ },
+ "s126:42": {
+  "src": "8d798a7fbc",
+  "en": "I wonder how far the swallowtail of {w53} will be blown."
+ },
+ "s126:43": {
+  "src": "aac7839b3a",
+  "en": "Depending on the wind, it may be caught in a spider's web-- the poor thing."
+ },
+ "s126:44": {
+  "src": "ca59aa5a5c",
+  "en": "...It would seem that the western sky is starting to look doubtful, would it not?"
+ },
+ "s126:45": {
+  "src": "bf51981131",
+  "en": "Then I shall go and see how things are in the west. ...By your leave, my lord."
+ },
+ "s126:46": {
+  "src": "2d09694761",
+  "en": "\"--do the vines now scatter on Mount Katsuragi?\""
+ },
+ "s126:47": {
+  "src": "9090d23589",
+  "en": "When we came back from {w48}, we heard that peace was going to be made with the {w244}."
+ },
+ "s126:48": {
+  "src": "3d6a0353dc",
+  "en": "The {w259} would be held in {w53}, the {w244}'s stronghold."
+ },
+ "s126:49": {
+  "src": "5b1352fbfc",
+  "en": "We were to go to {w53}, too. But--"
+ },
+ "s126:50": {
+  "src": "bfa8ede30c",
+  "en": "Is it all right for me to go to {w53} like this?"
+ },
+ "s126:51": {
+  "src": "b0eca847a6",
+  "en": "I have to change it-- change fate."
+ },
+ "s126:52": {
+  "src": "cc6d12d043",
+  "en": "What do you mean, {c23.k35}?! We... were told that there would be peace."
+ },
+ "s126:53": {
+  "src": "996070f428",
+  "en": "Are you telling us to trample on {w259} that have all but succeeded, and make a surprise attack?"
+ },
+ "s126:54": {
+  "src": "5d6b00a9f0",
+  "en": "My, my. How innocent you are, {c23.k23}."
+ },
+ "s126:55": {
+  "src": "9f7b2ee189",
+  "en": "Since ancient times, the most dangerous moment is when {w259} are under way."
+ },
+ "s126:56": {
+  "src": "89bbc549f9",
+  "en": "If they can't see through what we have in mind, then the {w244} are to blame."
+ },
+ "s126:57": {
+  "src": "71c394bd34",
+  "en": "{c23.k35}, his {w260}, came all this way as {c23.k34}'s {w266}."
+ },
+ "s126:58": {
+  "src": "e84ba6af9b",
+  "en": "We, too, felt sure that you meant to make peace.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s126:59": {
+  "src": "658f5eb781",
+  "en": "My. Even you thought so, {c23.k25}."
+ },
+ "s126:60": {
+  "src": "dbdfd7216a",
+  "en": "Then the {w244} must think so, too. I'm so glad."
+ },
+ "s126:61": {
+  "src": "44e5be7019",
+  "en": "Do you mean to betray even the {w245}'s own people who have been working on the {w259}?"
+ },
+ "s126:62": {
+  "src": "847bdab866",
+  "en": "Then nobody will believe us when we truly want to make peace...",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s126:63": {
+  "src": "32fb9b50f2",
+  "en": "I don't think it's such a fine plan that it's worth trading away a card as precious as trust."
+ },
+ "s126:64": {
+  "src": "12ef61e358",
+  "en": "My, my. But this is {c23.k34}'s mercy, too, you know."
+ },
+ "s126:65": {
+  "src": "f842751df6",
+  "en": "The truth is that the order to hunt down the {w244} has already been given."
+ },
+ "s126:66": {
+  "src": "ae9dd0e0b5",
+  "en": "But if we attack {w53} as things are, our own side will suffer needless losses, too."
+ },
+ "s126:67": {
+  "src": "6dbba83e5e",
+  "en": "If we offer {w259} and strike while they are off guard, both sides will suffer the least."
+ },
+ "s126:68": {
+  "src": "49076be59c",
+  "en": "These are {c23.k34}'s orders... and {c23.k42} is of the same mind."
+ },
+ "s126:69": {
+  "src": "f7968448c2",
+  "en": "Pretending to make peace, and then taking them by surprise...",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s126:70": {
+  "src": "822d065e30",
+  "en": "It's just as she says. This is nothing but treachery!"
+ },
+ "s126:71": {
+  "src": "47b3362d25",
+  "en": "Hehehe. I like straightforward children. They're so sweet."
+ },
+ "s126:72": {
+  "src": "899fa65dd7",
+  "en": "If you can't do it, then you don't have to."
+ },
+ "s126:73": {
+  "src": "eeef304b3f",
+  "en": "But the soldiers of the {w245} will go. Those are {c23.k34}'s orders, after all."
+ },
+ "s126:74": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s126:75": {
+  "src": "48227e5ed5",
+  "en": "{c23.k21}, perhaps you don't know this."
+ },
+ "s126:76": {
+  "src": "3cc448585b",
+  "en": "The {w245} and the {w244}-- {c23.k34} and {w249} will never live under the same sky."
+ },
+ "s126:77": {
+  "src": "0a1e3bf700",
+  "en": "One of them will win, and one of them will lose."
+ },
+ "s126:78": {
+  "src": "43e802ec6a",
+  "en": "I want {c23.k34} to win. Don't you, {c23.k23}?"
+ },
+ "s126:79": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s126:80": {
+  "src": "9a2f425d8a",
+  "en": "Are the {w244} really off guard?"
+ },
+ "s126:81": {
+  "src": "e7f5457ef4",
+  "en": "Whether the {w244} are off guard or not, we will fight them all the same."
+ },
+ "s126:82": {
+  "src": "ba50cb6bcd",
+  "en": "If it gives us even a little advantage, that is enough."
+ },
+ "s126:83": {
+  "src": "3ecc386b2a",
+  "en": "In any case, the {w244} are guilty of three crimes."
+ },
+ "s126:84": {
+  "src": "d32e41097a",
+  "en": "First, the crime of treating as emperor one who has already met with {w261}."
+ },
+ "s126:85": {
+  "src": "d400875c6a",
+  "en": "Second, the crime of stealing the {w263}."
+ },
+ "s126:86": {
+  "src": "0e6eb77108",
+  "en": "And... third, the crime of using these {w30} to harm people, things and towns."
+ },
+ "s126:87": {
+  "src": "1d44e75d39",
+  "en": "{c23.k21}, will you forgive the {w244} for using {w30} to attack {w46}?"
+ },
+ "s126:88": {
+  "src": "d29352baeb",
+  "en": "{c23.k34}, too, wishes the {w244} to be hunted down without delay. It's for everyone's sake."
+ },
+ "s126:89": {
+  "src": "8fc234f64f",
+  "en": "They say that envoys are coming to {w53} for the {w259}."
+ },
+ "s126:90": {
+  "src": "e8fee9eb94",
+  "en": "It seems that {c23.k35} is to be the envoy of the {w245}."
+ },
+ "s126:91": {
+  "src": "d5adc58723",
+  "en": "{c23.k35} is {c23.k34}'s own {w260}."
+ },
+ "s126:92": {
+  "src": "43f73edc08",
+  "en": "To go to the enemy's land in person is not a thing that just anyone could do."
+ },
+ "s126:93": {
+  "src": "2016ab9a63",
+  "en": "The Houjou are of {w265} blood to begin with. Perhaps the lady wishes to avoid a fight."
+ },
+ "s126:95": {
+  "src": "29c9d9e05a",
+  "en": "But--"
+ },
+ "s126:96": {
+  "src": "c81ee526ed",
+  "en": "--the {w259} are in {w53}... hm?"
+ },
+ "s126:97": {
+  "src": "d3ef0c29db",
+  "en": "They haven't even lost, and his {w260} comes to the enemy's land in person. Heh, how kind."
+ },
+ "s126:98": {
+  "src": "c3520619ef",
+  "en": "That is exactly why we, too, should receive them with every courtesy."
+ },
+ "s126:99": {
+  "src": "b79f45dcf4",
+  "en": "{c23.k35} is not simply {c23.k34}'s {w266}."
+ },
+ "s126:100": {
+  "src": "2625ba721d",
+  "en": "She has received an {w267} from {c23.k42}."
+ },
+ "s126:102": {
+  "src": "798d4d5007",
+  "en": "From that {w268}..."
+ },
+ "s126:104": {
+  "src": "776086de85",
+  "en": "Strengthen the defenses at {w121}."
+ },
+ "s126:105": {
+  "src": "3828b0a735",
+  "en": "But would they not take that to mean that we intend to fight?"
+ },
+ "s126:106": {
+  "src": "8fca3b96ad",
+  "en": "Would the {w259} not fall through?"
+ },
+ "s126:107": {
+  "src": "95823d6799",
+  "en": "Heh, {c23.k22}. We could just cut down the envoy and march straight on {w46}, you know?"
+ },
+ "s126:109": {
+  "src": "dd08138edb",
+  "en": "Have you looked at how many soldiers we've got? Wait until winter, at least."
+ },
+ "s126:110": {
+  "src": "bdcd9ddea0",
+  "en": "But what of the {w259}? What will become of the {w259}?"
+ },
+ "s126:112": {
+  "src": "9b295a7ace",
+  "en": "I want the {w259} to succeed, too. But this has to be {w121}. If it goes the way I know..."
+ },
+ "s126:113": {
+  "src": "05a40f1cdc",
+  "en": "{c36}(The {w244} lose-- They're defeated.)"
+ },
+ "s126:114": {
+  "src": "d2d17e56cf",
+  "en": "{c36}(...I changed the history of {w52}. To change history one more time...)"
+ },
+ "s126:115": {
+  "src": "933156baa2",
+  "en": "Strengthen the defenses around {w121}, especially at the foot of the cliff."
+ },
+ "s126:116": {
+  "src": "50e4068020",
+  "en": "The foot of the cliff? How strange. No mounted warrior could come down that cliff."
+ },
+ "s126:118": {
+  "src": "c6ae8fb311",
+  "en": "It's only to be on the safe side. --There might be peace, after all.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s126:119": {
+  "src": "bceca6ddd5",
+  "en": "The {w244}'s front line is {w269}, in the east. It is {w269} that we ought to strengthen!"
+ },
+ "s126:120": {
+  "src": "e09e285823",
+  "en": "What are you quarreling about? The enemy is the {w245}. Do not fight among kin."
+ },
+ "s126:121": {
+  "src": "9e59f32401",
+  "en": "{c23.k22}, do you believe that {w121} needs defenses?"
+ },
+ "s126:123": {
+  "src": "bee1378b4b",
+  "en": "Yeah."
+ },
+ "s126:124": {
+  "src": "683fa46eed",
+  "en": "Then hear him, all of you. Are you not kin because you support your {w270}?"
+ },
+ "s126:125": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s126:127": {
+  "src": "1d8becf3c2",
+  "en": "I'll go to {w121}. {c23.k38}, I'd like you to take care of {w271}, and {c23.k40} and the others."
+ },
+ "s126:128": {
+  "src": "6fc64e387f",
+  "en": "If the {w245} attack, those two will take refuge in the camp at {w269}."
+ },
+ "s126:129": {
+  "src": "077c218508",
+  "en": "At {w269}--"
+ },
+ "s126:131": {
+  "src": "f3138cea3c",
+  "en": "{c23.k33}!"
+ },
+ "s126:132": {
+  "src": "ae599ac04b",
+  "en": "I know. It's me, isn't it? If the {w245} come, I'll show them a river of red blood..."
+ },
+ "s126:133": {
+  "src": "83abb878e3",
+  "en": "{c23.k35} said, \"Attack the {w244}'s camp in the middle of the {w259},\" and left."
+ },
+ "s126:134": {
+  "src": "098f75eaa3",
+  "en": "Only a few hours until the {w259} begin..."
+ },
+ "s126:135": {
+  "src": "ac238720ad",
+  "en": "What should I do?"
+ },
+ "s126:136": {
+  "src": "2c2564e383",
+  "en": "What... should we do?"
+ },
+ "s126:137": {
+  "src": "ac1148bacc",
+  "en": "The one I want to see now is..."
+ },
+ "s126:138": {
+  "src": "85be9d0cc2",
+  "en": "({c23.k22}...)"
+ },
+ "s126:139": {
+  "src": "8f80133bda",
+  "en": "That doesn't fill me with confidence..."
+ },
+ "s126:140": {
+  "src": "cde943c2a1",
+  "en": "That's where you're supposed to say you'll believe in yourself, not me."
+ },
+ "s126:141": {
+  "src": "39e35e5697",
+  "en": "(Can I... believe in myself...?)"
+ },
+ "s126:142": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s126:143": {
+  "src": "3ba7f5d25a",
+  "en": "I thought you might be... troubled by all this."
+ },
+ "s126:144": {
+  "src": "647d980ea7",
+  "en": "I have no objection to striking down the {w244}."
+ },
+ "s126:145": {
+  "src": "315f2ed936",
+  "en": "But even if it's {c23.k34}'s order, to do it like this..."
+ },
+ "s126:146": {
+  "src": "080b744f48",
+  "en": "Then shall we stop?"
+ },
+ "s126:147": {
+  "src": "0daaef2e4d",
+  "en": "{c18}...No, {c23.k34}'s orders are orders...{c19}"
+ },
+ "s126:148": {
+  "src": "c928285f6a",
+  "en": "What will he say, now that it's come to this?"
+ },
+ "s126:149": {
+  "src": "18283ad76d",
+  "en": "I'm sorry. Things have gotten terrible."
+ },
+ "s126:150": {
+  "src": "02e785e03b",
+  "en": "What are you apologizing for?"
+ },
+ "s126:151": {
+  "src": "0f8bf33b11",
+  "en": "This much is within what I expected."
+ },
+ "s126:152": {
+  "src": "0f3109aaa8",
+  "en": "I think you're underestimating me."
+ },
+ "s126:153": {
+  "src": "9454c19c4d",
+  "en": "I was lying low in {w46} to see with my own eyes which way the war was blowing."
+ },
+ "s126:154": {
+  "src": "02e00ca834",
+  "en": "As one of the {w245}, I could walk in and out of all sorts of places. It was perfect for me."
+ },
+ "s126:155": {
+  "src": "a85428e80d",
+  "en": "--I got to see a lot of interesting things, too."
+ },
+ "s126:156": {
+  "src": "5e3b55db01",
+  "en": "Oh, thank goodness. So this is where you were."
+ },
+ "s126:157": {
+  "src": "1d5697ec6e",
+  "en": "You looked tense, so I was worried."
+ },
+ "s126:158": {
+  "src": "003ef3e9be",
+  "en": "{c23.k25}, is it really right for us to go ahead with the surprise attack?"
+ },
+ "s126:159": {
+  "src": "39589fb564",
+  "en": "{c23.k21}, you have a kind heart."
+ },
+ "s126:160": {
+  "src": "43835a5bf9",
+  "en": "But it's true that winning here may be the shortest road to ending the war."
+ },
+ "s126:161": {
+  "src": "3846e61d24",
+  "en": "What?!"
+ },
+ "s126:162": {
+  "src": "d5f493bad6",
+  "en": "Oh, I'm sorry. I'm thinking too much myself."
+ },
+ "s126:163": {
+  "src": "4d7100bc15",
+  "en": "He's not here... Where could he have gone?"
+ },
+ "s126:164": {
+  "src": "86b361f91f",
+  "en": "Oh... Huh? Where... am I? Did I get lost?"
+ },
+ "s126:165": {
+  "src": "1678c78cf1",
+  "en": "Wh... What do I do?"
+ },
+ "s126:166": {
+  "src": "2faedb1390",
+  "en": "So this is where you were, Senpai."
+ },
+ "s126:167": {
+  "src": "b74309c780",
+  "en": "Oh, {c23.k26}. I was looking for you. But I got lost..."
+ },
+ "s126:168": {
+  "src": "2295ef8238",
+  "en": "I was worried. You didn't look well at {w52}."
+ },
+ "s126:169": {
+  "src": "ecc50f5cbd",
+  "en": "I'm all right today."
+ },
+ "s126:170": {
+  "src": "898f2dcac3",
+  "en": "Anyway, it looks as though a battle in {w53} can't be avoided."
+ },
+ "s126:171": {
+  "src": "09c3a2fffd",
+  "en": "In our world, {w53} would be the city of Kobe..."
+ },
+ "s126:172": {
+  "src": "0afd088fad",
+  "en": "This is the {w244}'s stronghold. Once the fighting starts, it'll be a huge battle."
+ },
+ "s126:173": {
+  "src": "417beba44f",
+  "en": "Please don't do anything reckless, Senpai."
+ },
+ "s126:174": {
+  "src": "7e568d697e",
+  "en": "I wonder what he thinks about it."
+ },
+ "s126:175": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s126:176": {
+  "src": "ab83e5c203",
+  "en": "{c23.k28}, so you were here."
+ },
+ "s126:177": {
+  "src": "d7af48ecfe",
+  "en": "Yes. It is... quiet here."
+ },
+ "s126:178": {
+  "src": "4566f34f01",
+  "en": "And we'd almost managed to avoid a fight..."
+ },
+ "s126:179": {
+  "src": "37cb1ee9ec",
+  "en": "Now it's come to this."
+ },
+ "s126:180": {
+  "src": "e596f7f5cd",
+  "en": "I was already prepared for it, from the time I decided to leave the {w244} at {w52}."
+ },
+ "s126:181": {
+  "src": "2514e470ee",
+  "en": "But you are kind, {c23.k21}. I wish it had been a battle... that could be avoided."
+ },
+ "s126:182": {
+  "src": "04cbfe7358",
+  "en": "{c23.k21}. Your doubt shows on your face. Doubt clouds the sword."
+ },
+ "s126:183": {
+  "src": "e4daa403ca",
+  "en": "Are you strong because you have no doubts, {c23.k29}?"
+ },
+ "s126:184": {
+  "src": "ae614a19e8",
+  "en": "\"Black clouds press down on the walls, and the walls are ready to crumble.\""
+ },
+ "s126:185": {
+  "src": "f58585bad6",
+  "en": "\"Armor gleams toward the moon, and golden scales unfold...\""
+ },
+ "s126:186": {
+  "src": "73cc11e005",
+  "en": "What guides me is the light of the moon. But the one who guides you must be yourself."
+ },
+ "s126:187": {
+  "src": "85bdb23594",
+  "en": "I'm the one who guides me..."
+ },
+ "s126:188": {
+  "src": "f324213f78",
+  "en": "Yes. {c23.k29}, I'll try to think a little more for myself."
+ },
+ "s126:189": {
+  "src": "e9f87d1246",
+  "en": "Where in the world could she have gone?"
+ },
+ "s126:190": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s126:191": {
+  "src": "cdf37252ca",
+  "en": "What's wrong, {c23.k30}?! Did something bad happen?"
+ },
+ "s126:192": {
+  "src": "69790d5d47",
+  "en": "About your becoming a {w272}--"
+ },
+ "s126:193": {
+  "src": "c3cf6b4283",
+  "en": "If you have no regrets left in this world, I won't say anything about it, either."
+ },
+ "s126:194": {
+  "src": "40665bc669",
+  "en": "But have you really put your feelings behind you?"
+ },
+ "s126:195": {
+  "src": "d51040f821",
+  "en": "If you only look like a {w272}, and can't put your feelings behind you, isn't that simply painful?"
+ },
+ "s126:196": {
+  "src": "af1e60fb5e",
+  "en": "No... I'm all right. I'm just a little on edge because a battle's coming."
+ },
+ "s126:197": {
+  "src": "84c3cbd76f",
+  "en": "Thank you... I really am all right, so don't worry about it."
+ },
+ "s126:198": {
+  "src": "57fcaf1e0d",
+  "en": "We'd better be going back soon. Let's go."
+ },
+ "s126:199": {
+  "src": "426b61628b",
+  "en": "{c23.k21}? You look a little pale."
+ },
+ "s126:200": {
+  "src": "4473cb53fc",
+  "en": "No, I'm fine. I thought you might be the one who's uneasy, {c23.k31}."
+ },
+ "s126:201": {
+  "src": "64402648f0",
+  "en": "I am fine. Now that my power has grown, I am not uneasy."
+ },
+ "s126:202": {
+  "src": "ea06603332",
+  "en": "Thank goodness."
+ },
+ "s126:203": {
+  "src": "2627eaf78a",
+  "en": "{c23.k21}."
+ },
+ "s126:204": {
+  "src": "fbfb55d0f1",
+  "en": "It's all right. Whatever happens, I will protect {c23.k21}."
+ },
+ "s126:205": {
+  "src": "04a4d59529",
+  "en": "Whoever tries to hurt {c23.k21}, without fail, I-- will protect {c23.k21}."
+ },
+ "s126:206": {
+  "src": "9b7985ac60",
+  "en": "So don't be afraid. ...Don't cry."
+ },
+ "s126:207": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s126:208": {
+  "src": "a8d982ff42",
+  "en": "...Does {c23.k34} really want me to resort to something like this...?"
+ },
+ "s126:209": {
+  "src": "1cb1162b8d",
+  "en": "Will you stop? Command of the army is in your hands now."
+ },
+ "s126:210": {
+  "src": "74862fee5d",
+  "en": "My, my, are you still here, {c23.k23}?"
+ },
+ "s126:211": {
+  "src": "93b263e746",
+  "en": "I thought that you'd have started long ago. If you don't hurry--"
+ },
+ "s126:212": {
+  "src": "be5a43e2c7",
+  "en": "wouldn't it be a pity to let {c23.k27} fight all alone?"
+ },
+ "s126:213": {
+  "src": "2d838715b2",
+  "en": "{c23.k27}?!"
+ },
+ "s126:214": {
+  "src": "4d2ca4e9d5",
+  "en": "Yes, that's {c23.k34}'s {w273} for you-- {c23.k27} has already left for {w269}."
+ },
+ "s126:215": {
+  "src": "25516df9e1",
+  "en": "Did you order {c23.k27} to go?!"
+ },
+ "s126:216": {
+  "src": "1f1e96b321",
+  "en": "My, how frightening."
+ },
+ "s126:217": {
+  "src": "f6ba05d4e1",
+  "en": "It was {c23.k34} who ordered it. I did tell you, didn't I?"
+ },
+ "s126:218": {
+  "src": "c06eef4227",
+  "en": "{c23.k27} is an excellent {w296}, and always carries out {c23.k34}'s orders."
+ },
+ "s126:219": {
+  "src": "7c38eea591",
+  "en": "Ngh..."
+ },
+ "s126:220": {
+  "src": "cf13d58023",
+  "en": "All troops! We march!"
+ },
+ "s126:221": {
+  "src": "bd09304ce6",
+  "en": "{c23.k23}, it won't help {c23.k27} if we head for the forest of {w269} now."
+ },
+ "s126:222": {
+  "src": "1b8d206386",
+  "en": "Rather, we should attack from another side and split up the enemy's forces."
+ },
+ "s126:223": {
+  "src": "7d2c00eb96",
+  "en": "{w269} is the {w244}'s front. Then let's go around, and strike the enemy from behind."
+ },
+ "s126:224": {
+  "src": "c7f0627cf0",
+  "en": "--{w121}, then."
+ },
+ "s126:225": {
+  "src": "afa1df81ca",
+  "en": "To {w121}... I have to go."
+ }
+}

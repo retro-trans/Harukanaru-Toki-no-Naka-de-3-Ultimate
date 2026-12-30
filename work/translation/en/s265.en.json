@@ -1,0 +1,474 @@
+{
+ "s265:0": {
+  "src": "ea20fde3c3",
+  "en": "You're right. I want to see {c23.k27}, too."
+ },
+ "s265:1": {
+  "src": "6cb0f73341",
+  "en": "If I could see him... I'd want to, too, but..."
+ },
+ "s265:2": {
+  "src": "aa2fdc034b",
+  "en": "You can't go. {c23.k27} is our enemy now."
+ },
+ "s265:3": {
+  "src": "3372d9aa06",
+  "en": "Let's ask {c23.k23} and the others whether we should go and see him."
+ },
+ "s265:4": {
+  "src": "ea20fde3c3",
+  "en": "You're right. I want to see {c23.k27}, too."
+ },
+ "s265:5": {
+  "src": "6cb0f73341",
+  "en": "If I could see him... I'd want to, too, but..."
+ },
+ "s265:6": {
+  "src": "aa2fdc034b",
+  "en": "You can't go. {c23.k27} is our enemy now."
+ },
+ "s265:7": {
+  "src": "896f2b1ffc",
+  "en": "Thank you... Yeah, let's go together."
+ },
+ "s265:8": {
+  "src": "caf755c27d",
+  "en": "But it's all right. I won't regret it, either."
+ },
+ "s265:9": {
+  "src": "9a158ddbeb",
+  "en": "You're right... I guess we have to give up now."
+ },
+ "s265:10": {
+  "src": "cbff00e369",
+  "en": "I think that's all the more reason why we have to go and see him."
+ },
+ "s265:11": {
+  "src": "22176a1a89",
+  "en": "I don't want to think of him as an enemy yet."
+ },
+ "s265:12": {
+  "src": "f6ab36efd3",
+  "en": "War is close... I wonder what's going to happen now."
+ },
+ "s265:13": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s265:14": {
+  "src": "f7f33eca00",
+  "en": "{c23.k27}... wouldn't even look me in the eye."
+ },
+ "s265:15": {
+  "src": "62a7d07819",
+  "en": "Um, {c23.k21}? Do you have a moment?"
+ },
+ "s265:16": {
+  "src": "db02105ede",
+  "en": "What's the matter, {c23.k30}?"
+ },
+ "s265:17": {
+  "src": "de1b55c60d",
+  "en": "You see... I... I'm thinking of going to see {c23.k27}."
+ },
+ "s265:18": {
+  "src": "72d37e4c34",
+  "en": "Going to see {c23.k27}?!"
+ },
+ "s265:19": {
+  "src": "09a5433883",
+  "en": "I don't understand {c23.k27}. I don't know what he's thinking..."
+ },
+ "s265:20": {
+  "src": "e01e86c6e2",
+  "en": "But... that's why I want to see him and talk to him once more. Before it comes to war."
+ },
+ "s265:21": {
+  "src": "66e78cccea",
+  "en": "I see. Once the war starts, we might never have a chance to talk to him again."
+ },
+ "s265:22": {
+  "src": "828011a5f0",
+  "en": "I've been thinking that I want to talk to him once more, if I can."
+ },
+ "s265:23": {
+  "src": "9e2e52cb58",
+  "en": "Will you come with me?"
+ },
+ "s265:24": {
+  "src": "9c5e297a03",
+  "en": "Yeah, let's go. I can't fight him like this, without knowing anything."
+ },
+ "s265:25": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s265:26": {
+  "src": "b5204d2049",
+  "en": "When I think of the war, I know that I shouldn't... But..."
+ },
+ "s265:27": {
+  "src": "61f382cdd7",
+  "en": "{c23.k21}, if... if you love {c23.k27}--"
+ },
+ "s265:28": {
+  "src": "951ccfb53e",
+  "en": "let's go together."
+ },
+ "s265:29": {
+  "src": "2648bb489c",
+  "en": "{c23.k30}?"
+ },
+ "s265:30": {
+  "src": "790b56e109",
+  "en": "I'm sure it's painful, not to see someone while you can, and to regret it once you no longer can."
+ },
+ "s265:31": {
+  "src": "ab170ba636",
+  "en": "It hurts to look back when it's too late, with feelings that will never reach them."
+ },
+ "s265:32": {
+  "src": "38a6c34d90",
+  "en": "I think that you should do everything that you can, and everything that you can think of."
+ },
+ "s265:33": {
+  "src": "1d407f04b1",
+  "en": "So if my brother is on your mind..."
+ },
+ "s265:34": {
+  "src": "b3c60f8b4f",
+  "en": "{c23.k30}, I didn't know you were that worried about me..."
+ },
+ "s265:35": {
+  "src": "fd98527395",
+  "en": "I don't want any regrets, either. Let's go and hear what he has to say."
+ },
+ "s265:36": {
+  "src": "88149875da",
+  "en": "Yes."
+ },
+ "s265:37": {
+  "src": "0ce355cd96",
+  "en": "When I think about it now, I could have chosen not to come to {w528}."
+ },
+ "s265:38": {
+  "src": "b238f2467a",
+  "en": "I think I could have gone to {c23.k27} at {w55}, too."
+ },
+ "s265:39": {
+  "src": "ac5b220512",
+  "en": "I don't know what would have happened, though."
+ },
+ "s265:40": {
+  "src": "75c4725b99",
+  "en": "But I don't regret where I am now. {c23.k27} has {c23.k27}'s own way of thinking."
+ },
+ "s265:41": {
+  "src": "f0a8b2419d",
+  "en": "It's just that it's different from mine now."
+ },
+ "s265:42": {
+  "src": "d7908d21e0",
+  "en": "So it's... no use anymore?"
+ },
+ "s265:43": {
+  "src": "c9f24633e3",
+  "en": "I'm sure it isn't. ...I'm sorry."
+ },
+ "s265:44": {
+  "src": "82791680ee",
+  "en": "We don't know what's there... or what would happen. You absolutely can't."
+ },
+ "s265:45": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s265:46": {
+  "src": "bdcca25f91",
+  "en": "If you go to see him, I don't think {c23.k27} will let you come back, {c23.k30}."
+ },
+ "s265:47": {
+  "src": "79bf655277",
+  "en": "Don't go. I don't want to be apart from you, {c23.k30}."
+ },
+ "s265:48": {
+  "src": "ab17cb0bff",
+  "en": "{c23.k21}... You're right... {c23.k27} and I can't... anymore..."
+ },
+ "s265:49": {
+  "src": "7083782acb",
+  "en": "I'm sorry."
+ },
+ "s265:50": {
+  "src": "bb39cc378c",
+  "en": "Huh? Why are you apologizing to me, {c23.k30}...?"
+ },
+ "s265:51": {
+  "src": "de6cfb9d9d",
+  "en": "I'm sure that it's hardest of all for you, and yet I said something like that..."
+ },
+ "s265:52": {
+  "src": "1a36c3e325",
+  "en": "I was the one who decided."
+ },
+ "s265:53": {
+  "src": "112e4804c7",
+  "en": "At {w55}, I was the one... who decided to go with you."
+ },
+ "s265:54": {
+  "src": "c3a97f3c6b",
+  "en": "I don't regret it. I'm sure that I won't regret it, whatever happens."
+ },
+ "s265:55": {
+  "src": "22dcc2631d",
+  "en": "After all, I'm your counterpart. I decided to be with you."
+ },
+ "s265:56": {
+  "src": "c69efdf572",
+  "en": "{c23.k30}... You're right. Together, to the end. Let's never be apart."
+ },
+ "s265:57": {
+  "src": "88149875da",
+  "en": "Yes."
+ },
+ "s265:58": {
+  "src": "0acd14b93d",
+  "en": "If we went to see him all by ourselves, I'm sure that everyone would worry."
+ },
+ "s265:59": {
+  "src": "56e4b7199a",
+  "en": "...That's right."
+ },
+ "s265:60": {
+  "src": "fda15c8fc9",
+  "en": "I'm sorry. I didn't even think of something so obvious..."
+ },
+ "s265:61": {
+  "src": "efc1767313",
+  "en": "It can't be helped. Now, let's go to everyone."
+ },
+ "s265:62": {
+  "src": "a89e051892",
+  "en": "Are we really going to have to fight {c23.k27} like this...?"
+ },
+ "s265:63": {
+  "src": "4bf73a5f24",
+  "en": "I wonder if everyone's already prepared for it."
+ },
+ "s265:64": {
+  "src": "d9f42b1592",
+  "en": "{c23.k21}... I understand how you feel."
+ },
+ "s265:65": {
+  "src": "cba8818006",
+  "en": "But it can't be helped."
+ },
+ "s265:66": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s265:67": {
+  "src": "ffb33cc96f",
+  "en": "{c23.k27} didn't come to {w528} for fun, either."
+ },
+ "s265:68": {
+  "src": "b333fa0340",
+  "en": "You still haven't learned, after he hurt you that badly? You're kind, princess."
+ },
+ "s265:69": {
+  "src": "95e90d06d2",
+  "en": "It is not wrong to be kind."
+ },
+ "s265:70": {
+  "src": "ff96d638fd",
+  "en": "To cut people off so easily is not always the best way. All the more when {c23.k27} is--"
+ },
+ "s265:71": {
+  "src": "5b08efbb00",
+  "en": "One of the {w480}...? Not anymore, he isn't."
+ },
+ "s265:72": {
+  "src": "e7b9b4daa2",
+  "en": "...Ngh. That's... true, but..."
+ },
+ "s265:73": {
+  "src": "dfcd33f8b3",
+  "en": "Well, whether he's one of the {w480} or not doesn't matter to me."
+ },
+ "s265:74": {
+  "src": "61bdf72790",
+  "en": "Is he a friend, or an enemy? That's all there is to it."
+ },
+ "s265:75": {
+  "src": "7eb5d69e11",
+  "en": "An enemy... huh?"
+ },
+ "s265:76": {
+  "src": "1b73b11a99",
+  "en": "If friend or enemy is all that matters..."
+ },
+ "s265:77": {
+  "src": "ea578c5b44",
+  "en": "{c23.k21}... I see."
+ },
+ "s265:78": {
+  "src": "907bca37bb",
+  "en": "This is our last chance to really talk to him. Even if we're going to be enemies--"
+ },
+ "s265:79": {
+  "src": "4d7cc26032",
+  "en": "it isn't right to fight someone who was our friend without understanding anything."
+ },
+ "s265:80": {
+  "src": "8c205014cc",
+  "en": "It isn't a matter of right or wrong."
+ },
+ "s265:81": {
+  "src": "5d8cd00271",
+  "en": "If something happens when we go to see him, it might come to a fight."
+ },
+ "s265:82": {
+  "src": "2ce2a2c97b",
+  "en": "If it does, there'll be no turning back. Will you still go and see him?"
+ },
+ "s265:83": {
+  "src": "21d363aba4",
+  "en": "...Yeah."
+ },
+ "s265:84": {
+  "src": "057ee908d4",
+  "en": "All right. Then let's go."
+ },
+ "s265:85": {
+  "src": "6a0ab883a9",
+  "en": "...I give up. You're going no matter what, aren't you?"
+ },
+ "s265:86": {
+  "src": "440da19dc8",
+  "en": "If we don't see him... If we don't know what {c23.k27} really means to do, we'll hesitate."
+ },
+ "s265:87": {
+  "src": "6f146b76a2",
+  "en": "I can't fight if this sword grows dull."
+ },
+ "s265:88": {
+  "src": "b1fb617167",
+  "en": "We have to come to a conclusion before the war begins."
+ },
+ "s265:89": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s265:90": {
+  "src": "c25950493a",
+  "en": "{c23.k27} came here as a messenger from {c23.k34}. The war hasn't started yet."
+ },
+ "s265:91": {
+  "src": "393954d587",
+  "en": "Of course, he might already mean to go to war, but..."
+ },
+ "s265:92": {
+  "src": "e90a8ce92b",
+  "en": "{c23.k21}, can you promise me that you'll go back right away if it gets dangerous?"
+ },
+ "s265:93": {
+  "src": "207459d3ef",
+  "en": "{c23.k23}?"
+ },
+ "s265:94": {
+  "src": "dfd132d54c",
+  "en": "I don't know if it's right to go and see him, either."
+ },
+ "s265:95": {
+  "src": "48ee0278d0",
+  "en": "But I can't think that it's good to fight him like this. We were friends."
+ },
+ "s265:96": {
+  "src": "67a34c3a5f",
+  "en": "That doesn't mean that he'll go easy on us, though."
+ },
+ "s265:97": {
+  "src": "eeaf2e1bca",
+  "en": "You think so? I'm all for going to see him."
+ },
+ "s265:98": {
+  "src": "6fedf2aff2",
+  "en": "We're not at war with {w47} yet."
+ },
+ "s265:99": {
+  "src": "7560519d89",
+  "en": "I don't know how big a force they've got beyond the {w538}, but..."
+ },
+ "s265:100": {
+  "src": "f87928512c",
+  "en": "there's no way that they could keep a big army that close to {w528} without being noticed."
+ },
+ "s265:101": {
+  "src": "33c08c753e",
+  "en": "If we're going to make a move, this could be our chance."
+ },
+ "s265:102": {
+  "src": "d7a364dfa1",
+  "en": "{c23.k22}... You don't mean..."
+ },
+ "s265:103": {
+  "src": "9c928c12a1",
+  "en": "Don't get me wrong. I'm just saying, if we were going to fight."
+ },
+ "s265:104": {
+  "src": "c62795b459",
+  "en": "We're going to find out if he's a friend or an enemy. Right?"
+ },
+ "s265:105": {
+  "src": "a238737970",
+  "en": "Yeah. That's right."
+ },
+ "s265:106": {
+  "src": "1baa48e31d",
+  "en": "Mm... I have to get to sleep, but..."
+ },
+ "s265:107": {
+  "src": "7d24d85419",
+  "en": "It's no use, I'm wide awake."
+ },
+ "s265:108": {
+  "src": "668b780232",
+  "en": "Woof! Grrr... Woof! Woof!"
+ },
+ "s265:109": {
+  "src": "a01df3f133",
+  "en": "Mmm... Kugane? Are you in the garden?"
+ },
+ "s265:110": {
+  "src": "06e1011a2a",
+  "en": "Woof! Woof! Woof!!"
+ },
+ "s265:111": {
+  "src": "1422a0bc08",
+  "en": "Oh, I knew it."
+ },
+ "s265:112": {
+  "src": "f5b16da351",
+  "en": "What is it, Kugane? What's wrong, in the middle of the night?"
+ },
+ "s265:113": {
+  "src": "5c9b88fe6f",
+  "en": "Grrrr!"
+ },
+ "s265:114": {
+  "src": "3cb6788b24",
+  "en": "...He's acting strange. Did something happen?"
+ },
+ "s265:115": {
+  "src": "05d87315fa",
+  "en": "Woof! Arwoof!!"
+ },
+ "s265:116": {
+  "src": "5d394b3bea",
+  "en": "I wonder if he's telling us to come. What should we do?"
+ },
+ "s265:117": {
+  "src": "5520b929fd",
+  "en": "Let's go and see. I have... a bad feeling."
+ }
+}

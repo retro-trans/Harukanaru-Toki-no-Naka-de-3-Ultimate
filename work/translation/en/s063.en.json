@@ -1,0 +1,314 @@
+{
+ "s063:0": {
+  "src": "1cc6e57a56",
+  "en": "I'm sorry. Could I ask you to?"
+ },
+ "s063:1": {
+  "src": "cf304b7e3d",
+  "en": "But... um... I shouldn't."
+ },
+ "s063:2": {
+  "src": "ad1fadaefc",
+  "en": "Of course I don't think that."
+ },
+ "s063:3": {
+  "src": "2c88350a00",
+  "en": "I, I don't think that at all..."
+ },
+ "s063:4": {
+  "src": "910dd54e7d",
+  "en": "...To tell the truth... just a little..."
+ },
+ "s063:5": {
+  "src": "775edfcf47",
+  "en": "So he hasn't come to yet."
+ },
+ "s063:6": {
+  "src": "4315fe024f",
+  "en": "If you don't mind, won't you let me help?"
+ },
+ "s063:7": {
+  "src": "38809c9704",
+  "en": "You'll help me, {c23.k25}?"
+ },
+ "s063:8": {
+  "src": "99cefdf7f0",
+  "en": "There's no need to hold back with me."
+ },
+ "s063:9": {
+  "src": "a71dbc201a",
+  "en": "If you think you need help, please call me anytime."
+ },
+ "s063:10": {
+  "src": "4a11bd745e",
+  "en": "I'll be looking after the wounded soldiers of the {w245}."
+ },
+ "s063:11": {
+  "src": "79e1e99d7c",
+  "en": "Yes. I am an apothecary, after all."
+ },
+ "s063:12": {
+  "src": "1697496742",
+  "en": "You can leave the care of the wounded to me."
+ },
+ "s063:13": {
+  "src": "6023c28c99",
+  "en": "The medicine seems to be working better than I expected."
+ },
+ "s063:14": {
+  "src": "a74812205e",
+  "en": "He has a fever now, but at this rate I think he'll recover quickly."
+ },
+ "s063:15": {
+  "src": "7ee472a16d",
+  "en": "I see... Thank goodness."
+ },
+ "s063:16": {
+  "src": "1f5db66969",
+  "en": "Heh. You were so relieved that all the strength went out of you."
+ },
+ "s063:17": {
+  "src": "05a2bf9132",
+  "en": "I'll leave some medicine here. Please have him take it when he wakes up."
+ },
+ "s063:18": {
+  "src": "53f2a13996",
+  "en": "Yes, thank you very much."
+ },
+ "s063:19": {
+  "src": "8ed67244a7",
+  "en": "Heh, your smile is like a flower."
+ },
+ "s063:20": {
+  "src": "7a925d1b0e",
+  "en": "It makes me want to meddle a little more."
+ },
+ "s063:21": {
+  "src": "10f5eb9a80",
+  "en": "{c23.k25}..."
+ },
+ "s063:22": {
+  "src": "1b92ec7783",
+  "en": "You were arguing with {c23.k23} about this {w378}, weren't you?"
+ },
+ "s063:23": {
+  "src": "46fba871e2",
+  "en": "I can't promise anything, but I'll try asking {c23.k23}, too."
+ },
+ "s063:24": {
+  "src": "22566a8506",
+  "en": "I'd rather not have to interrogate a wounded man."
+ },
+ "s063:25": {
+  "src": "e7acde352d",
+  "en": "Thank you very much..."
+ },
+ "s063:26": {
+  "src": "045034b9b0",
+  "en": "Were you surprised, perhaps?"
+ },
+ "s063:27": {
+  "src": "bb0ab4501f",
+  "en": "That I'd say something like this, after I abandoned our own men at {w52}?"
+ },
+ "s063:28": {
+  "src": "50a4d668f5",
+  "en": "I-I'm not surprised..."
+ },
+ "s063:29": {
+  "src": "840b5ca5f6",
+  "en": "You seem to have lost the heart to doubt people."
+ },
+ "s063:30": {
+  "src": "5289554c16",
+  "en": "You are too pure. I don't think I could ever be allowed to touch you."
+ },
+ "s063:31": {
+  "src": "cad1e20a05",
+  "en": "Heh, you're not very good at hiding things, it seems."
+ },
+ "s063:32": {
+  "src": "34e839210a",
+  "en": "Your eyes are wandering. Come, look at me properly."
+ },
+ "s063:33": {
+  "src": "902d22bbf6",
+  "en": "You're honest. I don't dislike people like that."
+ },
+ "s063:34": {
+  "src": "2fbbd47d8a",
+  "en": "If I frighten you, I don't mind. But..."
+ },
+ "s063:35": {
+  "src": "5c76d173c1",
+  "en": "{c23.k21}, I truly do want to be of help to you."
+ },
+ "s063:36": {
+  "src": "ed72320766",
+  "en": "Won't you believe me?"
+ },
+ "s063:37": {
+  "src": "928d88762b",
+  "en": "Um... Okay..."
+ },
+ "s063:38": {
+  "src": "08d800cf9a",
+  "en": "Heh, your cheeks are bright red. You really are adorable."
+ },
+ "s063:39": {
+  "src": "7c972469fb",
+  "en": "Then I'll go and have a talk with {c23.k23}."
+ },
+ "s063:40": {
+  "src": "e16c0363d8",
+  "en": "Disturbing his sleep would be bad for his wounds."
+ },
+ "s063:41": {
+  "src": "c06e6677ec",
+  "en": "Please let him rest as much as possible, and don't let anyone near him..."
+ },
+ "s063:42": {
+  "src": "3acbac8258",
+  "en": "Yes, I understand."
+ },
+ "s063:43": {
+  "src": "f081fa376f",
+  "en": "Look, I'm telling you, we'll deal with that when it happens."
+ },
+ "s063:44": {
+  "src": "e45701f488",
+  "en": "We can't just abandon him now, right?"
+ },
+ "s063:45": {
+  "src": "66c0eca2ea",
+  "en": "It's not {c23.k34}'s anger I'm afraid of! Military law--"
+ },
+ "s063:46": {
+  "src": "435e8acf03",
+  "en": "Oh, you're both still awake. What are you discussing?"
+ },
+ "s063:47": {
+  "src": "58457b4f42",
+  "en": "Nothing worth talking about."
+ },
+ "s063:48": {
+  "src": "2fcee4733f",
+  "en": "{c23.k27}, forget that and hurry with the preparations to withdraw."
+ },
+ "s063:49": {
+  "src": "5fa44a5cd2",
+  "en": "Yes, yes..."
+ },
+ "s063:50": {
+  "src": "75bf8fd0b8",
+  "en": "You're as inflexible as ever."
+ },
+ "s063:51": {
+  "src": "bfadb62001",
+  "en": "What do you want? You left the wounded soldiers to come and look for me."
+ },
+ "s063:52": {
+  "src": "879311a4cc",
+  "en": "You must have a good reason."
+ },
+ "s063:53": {
+  "src": "07c5e73a6a",
+  "en": "It's about that {w378}."
+ },
+ "s063:54": {
+  "src": "9b8ed7fe5b",
+  "en": "Not you, too. It doesn't matter if he's one of the {w480}."
+ },
+ "s063:55": {
+  "src": "e38fe4eae4",
+  "en": "If he's an enemy, we treat him as one. There's no need to nurse him."
+ },
+ "s063:56": {
+  "src": "9dbd0f2175",
+  "en": "It certainly seems that he isn't one of the {w245}, at least."
+ },
+ "s063:57": {
+  "src": "f8dfe48a08",
+  "en": "If he's one of the {w244}, what did you mean to do?"
+ },
+ "s063:58": {
+  "src": "3138d59b02",
+  "en": "It's because he's an enemy-- that there is a point in nursing him."
+ },
+ "s063:59": {
+  "src": "aab3e1457b",
+  "en": "...What do you mean?"
+ },
+ "s063:60": {
+  "src": "41972e0adf",
+  "en": "Judging by his clothes, he must be of considerable rank."
+ },
+ "s063:61": {
+  "src": "f47f526c43",
+  "en": "I think he'd have many uses, whether for getting information or for negotiating."
+ },
+ "s063:62": {
+  "src": "c06d0d79ce",
+  "en": "A hostage, huh...? I don't like it."
+ },
+ "s063:63": {
+  "src": "30a22d0186",
+  "en": "This is no time to speak of what we like or dislike."
+ },
+ "s063:64": {
+  "src": "70da066ec7",
+  "en": "We're at war."
+ },
+ "s063:65": {
+  "src": "df729d4598",
+  "en": "I'm sure you're right. ...But I know how wretched it is to be a hostage."
+ },
+ "s063:66": {
+  "src": "7a7bee3670",
+  "en": "{c18}Shut away in {w61} since before I can remember..."
+ },
+ "s063:67": {
+  "src": "73b6a87512",
+  "en": "To force someone to live only to be used by others..."
+ },
+ "s063:68": {
+  "src": "3b230908aa",
+  "en": "{c23.k23}."
+ },
+ "s063:69": {
+  "src": "d103b7aa32",
+  "en": "I understand what you're saying. This conversation is over. All right?"
+ },
+ "s063:70": {
+  "src": "ab8d005394",
+  "en": "Yes. I suppose so."
+ },
+ "s063:71": {
+  "src": "6a8a9174a4",
+  "en": "We are caught up in far too many obligations."
+ },
+ "s063:72": {
+  "src": "42e7133ed5",
+  "en": "We can't be as pure as she is, then--"
+ },
+ "s063:73": {
+  "src": "29162a7b71",
+  "en": "Thank you very much."
+ },
+ "s063:74": {
+  "src": "b83992439e",
+  "en": "Then please excuse me."
+ },
+ "s063:75": {
+  "src": "e16c0363d8",
+  "en": "Disturbing his sleep would be bad for his wounds."
+ },
+ "s063:76": {
+  "src": "fb41474aef",
+  "en": "Please let him rest as much as possible, and don't let anyone near him."
+ },
+ "s063:77": {
+  "src": "35fc609f3e",
+  "en": "Yes, I understand."
+ }
+}

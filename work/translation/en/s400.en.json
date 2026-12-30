@@ -1,0 +1,406 @@
+{
+ "s400:0": {
+  "src": "9a4cedcbc4",
+  "en": "For how long?"
+ },
+ "s400:1": {
+  "src": "2f5ab41b30",
+  "en": "How many times did you write over fate?"
+ },
+ "s400:2": {
+  "src": "0fff1ca3a3",
+  "en": "So that I wouldn't have to die?"
+ },
+ "s400:3": {
+  "src": "4044f85561",
+  "en": "I won't forget, and I won't go back. That's my wish."
+ },
+ "s400:4": {
+  "src": "d4bf1e3fea",
+  "en": "Listen to my wish, too! I don't want you to die, {c23.k29}!"
+ },
+ "s400:5": {
+  "src": "70e561d0fe",
+  "en": "The fates that you know aren't my only fates, {c23.k29}!"
+ },
+ "s400:6": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s400:7": {
+  "src": "d3d67c7a59",
+  "en": "...Is this... {w130}? {c23.k29}... Am I alive...?"
+ },
+ "s400:8": {
+  "src": "5dcaa8a276",
+  "en": "{c23.k21}... Why...?"
+ },
+ "s400:9": {
+  "src": "5c049d3987",
+  "en": "Never before... have I gone back over so short a time, in such a way..."
+ },
+ "s400:10": {
+  "src": "9210d07ce3",
+  "en": "{c23.k29}, if we go on in this fate... I'll die, won't I?"
+ },
+ "s400:11": {
+  "src": "b9bb303787",
+  "en": "Yes. You must have seen it, too. If things go on like this, you will die."
+ },
+ "s400:12": {
+  "src": "bfd3134704",
+  "en": "I do not mean to repeat it any more."
+ },
+ "s400:13": {
+  "src": "e78fe3d96f",
+  "en": "I do not know why you could come back here."
+ },
+ "s400:14": {
+  "src": "e7cd156412",
+  "en": "But I do not mean to write over this fate with the same one yet again."
+ },
+ "s400:15": {
+  "src": "714fcbc5e0",
+  "en": "Yet again...? Have you come to this fate many times?"
+ },
+ "s400:16": {
+  "src": "bd190ed350",
+  "en": "...Yes."
+ },
+ "s400:17": {
+  "src": "15c2979435",
+  "en": "And every time, you tried to write over my fate for me?"
+ },
+ "s400:18": {
+  "src": "7f365a0e9a",
+  "en": "...Yes."
+ },
+ "s400:19": {
+  "src": "9f6c2d46cb",
+  "en": "You must have gone to different fates, too, right?"
+ },
+ "s400:20": {
+  "src": "9c589c82f4",
+  "en": "Don't tell me-- every time I died, you did it over again for me?"
+ },
+ "s400:21": {
+  "src": "e511fe7659",
+  "en": "{c18}..."
+ },
+ "s400:22": {
+  "src": "38127723fb",
+  "en": "{c18}...Yes."
+ },
+ "s400:23": {
+  "src": "6936965d68",
+  "en": "I have repeated fate countless times until now."
+ },
+ "s400:24": {
+  "src": "2dba394ab7",
+  "en": "Paths that changed when I repeated them, and paths that did not... I have followed many paths."
+ },
+ "s400:25": {
+  "src": "ce1a34148b",
+  "en": "But the end is always the same. Fate cannot be changed... and it comes to the same end."
+ },
+ "s400:26": {
+  "src": "06d9ecf771",
+  "en": "In this fate, you cannot survive. However many times I repeat it..."
+ },
+ "s400:27": {
+  "src": "8779f54adc",
+  "en": "You've repeated it countless times..."
+ },
+ "s400:28": {
+  "src": "e98aab85b8",
+  "en": "--I do not remember. In endless repetition, that has... no meaning."
+ },
+ "s400:29": {
+  "src": "91d26f30d3",
+  "en": "--Yes. So that you would not have to die."
+ },
+ "s400:30": {
+  "src": "c965856848",
+  "en": "Why?! Why do you go so far to save me?"
+ },
+ "s400:31": {
+  "src": "3d86e7f5cf",
+  "en": "You must already know, too."
+ },
+ "s400:32": {
+  "src": "020ff9ef02",
+  "en": "You saved my life. When the village of the {w379} was attacked by {w30}..."
+ },
+ "s400:33": {
+  "src": "83c4383e9c",
+  "en": "(The child from back then... really was--)"
+ },
+ "s400:34": {
+  "src": "24bc3a7536",
+  "en": "I touched {w226}, and just before I flew through time and space-- the last thing that I saw..."
+ },
+ "s400:35": {
+  "src": "d478fc3a19",
+  "en": "was the moment when that kind person was attacked by an {w30}."
+ },
+ "s400:36": {
+  "src": "2694547e41",
+  "en": "{c18}I will never forget that moment, when I froze."
+ },
+ "s400:37": {
+  "src": "ef29824fdc",
+  "en": "If you had not tried to save me, you would never have lost your life."
+ },
+ "s400:38": {
+  "src": "81f0193239",
+  "en": "That is why I swore it."
+ },
+ "s400:39": {
+  "src": "7a0daab659",
+  "en": "That I would save that person... That I would become like that person. Just as they had saved me..."
+ },
+ "s400:40": {
+  "src": "fe20159734",
+  "en": "For the sake... of that one moment..."
+ },
+ "s400:41": {
+  "src": "026271b064",
+  "en": "But... if you've been repeating time, it must be a very long time ago for you, {c23.k29}."
+ },
+ "s400:42": {
+  "src": "48f21357d5",
+  "en": "However distant the past, it is everything to me. I have never forgotten it, even for a moment."
+ },
+ "s400:43": {
+  "src": "801824a726",
+  "en": "I was thrown into the gap between the ages, and I drifted to a time thirty years before."
+ },
+ "s400:44": {
+  "src": "6957579cbe",
+  "en": "I was thankful. Thirty years. I thought that with so much time, it would be enough."
+ },
+ "s400:45": {
+  "src": "8e0f0513e0",
+  "en": "I thought that I could train myself, and hone my skill, and save that person."
+ },
+ "s400:46": {
+  "src": "192c76b573",
+  "en": "I used {w226}, and wandered through time and space to go back to that time."
+ },
+ "s400:47": {
+  "src": "7f382b7217",
+  "en": "And I came to know of you, and to know your fate--"
+ },
+ "s400:48": {
+  "src": "3d43be2148",
+  "en": "I taught {c23.k23} the sword, and waited for my meeting with you, repeated time and again."
+ },
+ "s400:49": {
+  "src": "fdebbbc1f8",
+  "en": "Everything that you've done, {c23.k29}... was only for that--"
+ },
+ "s400:50": {
+  "src": "579f6c8342",
+  "en": "I am here to prevent your death."
+ },
+ "s400:51": {
+  "src": "26b6dce4d6",
+  "en": "But however many times I try... I cannot do it right."
+ },
+ "s400:52": {
+  "src": "22e0c895a4",
+  "en": "However many times I go around the wheel of time, I cannot protect you to the end."
+ },
+ "s400:53": {
+  "src": "eaf47de5af",
+  "en": "I have only watched as many of you died. As hundreds, as thousands of you died."
+ },
+ "s400:54": {
+  "src": "4945f59be4",
+  "en": "(With {c23.k29}, so many of me die, again and again...)"
+ },
+ "s400:55": {
+  "src": "67e703faa7",
+  "en": "(And every time... I leave {c23.k29} behind, all alone. More times than you could count...)"
+ },
+ "s400:56": {
+  "src": "59abcdbaa9",
+  "en": "But this is the end."
+ },
+ "s400:57": {
+  "src": "2a9afe5018",
+  "en": "You said it. That I and {c23.k36} struck each other down."
+ },
+ "s400:58": {
+  "src": "dda9a43358",
+  "en": "If it is that fate, you will survive."
+ },
+ "s400:59": {
+  "src": "33172bd187",
+  "en": "(--Don't say it.)"
+ },
+ "s400:60": {
+  "src": "06cd94305c",
+  "en": "Go back. To the {w245} camp. You must not be here."
+ },
+ "s400:61": {
+  "src": "b9c5141c63",
+  "en": "In the fates until now, when you came here, you always tried to take {w226} in your hand, and died."
+ },
+ "s400:62": {
+  "src": "d82220ed45",
+  "en": "{c18}You were shot by arrows, and you were noticed by {c23.k36}, and struck down."
+ },
+ "s400:63": {
+  "src": "306b743136",
+  "en": "You were surrounded by {w244} soldiers, too..."
+ },
+ "s400:64": {
+  "src": "b909c93afe",
+  "en": "...And whatever happened, you died. The fate ahead will not change."
+ },
+ "s400:65": {
+  "src": "984073e4d3",
+  "en": "(And {c23.k29} was alone. All alone, time and again...)"
+ },
+ "s400:66": {
+  "src": "a7ae65aaa6",
+  "en": "So go back."
+ },
+ "s400:67": {
+  "src": "4a0a26087f",
+  "en": "That you are alive is my only prayer."
+ },
+ "s400:68": {
+  "src": "680917e506",
+  "en": "That prayer alone is what is most precious to me."
+ },
+ "s400:69": {
+  "src": "1dd7625718",
+  "en": "But... I don't want to leave you alone, {c23.k29}. Not anymore..."
+ },
+ "s400:70": {
+  "src": "2554168dfe",
+  "en": "Grant me my wish. You may forget me."
+ },
+ "s400:71": {
+  "src": "d4f17cd53e",
+  "en": "Only live."
+ },
+ "s400:72": {
+  "src": "fc60661c98",
+  "en": "I'd... \"forget\" you, {c23.k29}?"
+ },
+ "s400:73": {
+  "src": "aa790f5b5f",
+  "en": "...Do you say that you want to die? I do not want to let you die."
+ },
+ "s400:74": {
+  "src": "4a765b2ef7",
+  "en": "I won't die. If I died, you'd be alone, {c23.k29}."
+ },
+ "s400:75": {
+  "src": "6b67b56cd7",
+  "en": "You have already saved me once. That alone is enough."
+ },
+ "s400:76": {
+  "src": "11448e7f01",
+  "en": "No! It's not fair if it's only your wish!"
+ },
+ "s400:77": {
+  "src": "4dd4deb634",
+  "en": "I'll prove it to you. Please believe in me!"
+ },
+ "s400:78": {
+  "src": "f99cf2bf0a",
+  "en": "Not every fate obeys the scale."
+ },
+ "s400:79": {
+  "src": "8178a41e07",
+  "en": "There are fates that cannot be written over, just as the village of the {w379} cannot be saved."
+ },
+ "s400:80": {
+  "src": "34cfa9519c",
+  "en": "There are fates that can be written over, too."
+ },
+ "s400:81": {
+  "src": "ff39c02b5e",
+  "en": "Just like you and I are here now, {c23.k29}..."
+ },
+ "s400:82": {
+  "src": "cbd48aca65",
+  "en": "I already know. I've found it out."
+ },
+ "s400:83": {
+  "src": "b08e3a025f",
+  "en": "What you've been doing for me, {c23.k29}. {c23.k29}, how you've suffered, and how lonely you've been..."
+ },
+ "s400:84": {
+  "src": "d7afadb126",
+  "en": "Maybe I can never really know what it was like..."
+ },
+ "s400:85": {
+  "src": "a719798f76",
+  "en": "But that's why... I can't possibly turn back, and pretend that I don't know."
+ },
+ "s400:86": {
+  "src": "32e7cac85f",
+  "en": "I wish for nothing other than a fate where you survive, and yet..."
+ },
+ "s400:87": {
+  "src": "37b8d2d96a",
+  "en": "What I wish for is to write over this fate, and to live together with you, {c23.k29}."
+ },
+ "s400:88": {
+  "src": "cc6949ada0",
+  "en": "Isn't that the best ending? Then let's try."
+ },
+ "s400:89": {
+  "src": "16a8c7a5fc",
+  "en": "If we can't beat fate here... If I'm not with you, Sensei..."
+ },
+ "s400:90": {
+  "src": "e71d8639d9",
+  "en": "--then even if I survive by myself, I can't be happy."
+ },
+ "s400:91": {
+  "src": "c546de5890",
+  "en": "You will stand against this fate to the last. You say that you will not turn back?"
+ },
+ "s400:92": {
+  "src": "6b9ceb4b11",
+  "en": "I definitely won't back down. I won't give up. I won't-- lose to fate."
+ },
+ "s400:93": {
+  "src": "648bc1a81e",
+  "en": "\"Definitely\"... You never change..."
+ },
+ "s400:94": {
+  "src": "1ff5e6673f",
+  "en": "Then-- I will stop you with this sword."
+ },
+ "s400:95": {
+  "src": "c8a8915603",
+  "en": "There are no more words. If you say that you will go on in this fate, then go beyond me."
+ },
+ "s400:96": {
+  "src": "1af642d29d",
+  "en": "Yes, {c23.k29}!"
+ },
+ "s400:97": {
+  "src": "a167095f7b",
+  "en": "By the time I came to... {c23.k29} was gone."
+ },
+ "s400:98": {
+  "src": "82d1d38b2d",
+  "en": "{c23.k30} told me later. That Sensei and {c23.k36} had struck each other down..."
+ },
+ "s400:99": {
+  "src": "83a476eaf4",
+  "en": "Can't this fate be changed?"
+ },
+ "s400:100": {
+  "src": "bb6c61effc",
+  "en": "--Really?"
+ }
+}

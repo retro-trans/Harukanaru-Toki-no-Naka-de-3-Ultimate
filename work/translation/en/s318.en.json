@@ -1,0 +1,70 @@
+{
+ "s318:0": {
+  "src": "8a295bbed5",
+  "en": "Oh, {c23.k26}."
+ },
+ "s318:1": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s318:2": {
+  "src": "5fa6a39004",
+  "en": "{c23.k26}, hey, {c23.k26}!"
+ },
+ "s318:3": {
+  "src": "05299bce07",
+  "en": "Oh, Senpai."
+ },
+ "s318:4": {
+  "src": "6b13f9bdaa",
+  "en": "What's wrong?"
+ },
+ "s318:5": {
+  "src": "064bfb51d6",
+  "en": "I called you over and over. Aren't you feeling well?"
+ },
+ "s318:6": {
+  "src": "22336c40ed",
+  "en": "My dream-- No, it's nothing."
+ },
+ "s318:7": {
+  "src": "57456922cf",
+  "en": "{c23.k26}, don't lie to me."
+ },
+ "s318:8": {
+  "src": "b8c1ea2742",
+  "en": "It's really nothing much."
+ },
+ "s318:9": {
+  "src": "ec869cdefc",
+  "en": "I was only thinking about Kamakura, and got sentimental.",
+  "drop": [
+   "{w47}"
+  ]
+ },
+ "s318:10": {
+  "src": "4ccba689b0",
+  "en": "Do you ever dream about Kamakura, Senpai?",
+  "drop": [
+   "{w47}"
+  ]
+ },
+ "s318:11": {
+  "src": "4ee4a99b5b",
+  "en": "I do, too. After a dream like that, I miss Kamakura like crazy.",
+  "drop": [
+   "{w47}"
+  ]
+ },
+ "s318:12": {
+  "src": "c2f5f8bb29",
+  "en": "I'm surprised at myself. I never knew that I loved Kamakura so much.",
+  "drop": [
+   "{w47}"
+  ]
+ },
+ "s318:13": {
+  "src": "a7315cfcc3",
+  "en": "I guess our hometown really is... special."
+ }
+}

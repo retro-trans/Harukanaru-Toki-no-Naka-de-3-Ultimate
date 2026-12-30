@@ -1,0 +1,266 @@
+{
+ "s525:0": {
+  "src": "1ca7f2c831",
+  "en": "I wonder... what I should do."
+ },
+ "s525:1": {
+  "src": "9053ccc725",
+  "en": "I'm all right. I'll be better by tomorrow."
+ },
+ "s525:2": {
+  "src": "43aede68d5",
+  "en": "I won't be unable to use my power forever, will I?"
+ },
+ "s525:3": {
+  "src": "e5641060be",
+  "en": "{c23.k21}, stand back. Defilement is near. It is coming, after the {w479}."
+ },
+ "s525:4": {
+  "src": "55346eea35",
+  "en": "It's an {w30}, isn't it? Let's fight!"
+ },
+ "s525:5": {
+  "src": "a3d2bea7c2",
+  "en": "No...! Senpai, you only just collapsed, didn't you?"
+ },
+ "s525:6": {
+  "src": "615303fb4e",
+  "en": "I'm all right now. My headache's gone, too."
+ },
+ "s525:7": {
+  "src": "6165817131",
+  "en": "It's coming...! Let's seal it quickly, and go back to the mansion."
+ },
+ "s525:8": {
+  "src": "ee6239617e",
+  "en": "Why can't I take back {w473}'s power? I can't seal it...?"
+ },
+ "s525:9": {
+  "src": "967151aae5",
+  "en": "{c23.k21}...?"
+ },
+ "s525:10": {
+  "src": "5f278940cc",
+  "en": "(Ngh... My head... hurts... Wasn't it only because of the reverse scale?!)"
+ },
+ "s525:11": {
+  "src": "66ffb1e34d",
+  "en": "{c23.k21}...!"
+ },
+ "s525:12": {
+  "src": "d821175a58",
+  "en": "{c23.k21}, what's wrong...?!"
+ },
+ "s525:13": {
+  "src": "5b6ad903f3",
+  "en": "It's dangerous to stand. Please crouch down."
+ },
+ "s525:14": {
+  "src": "5e5aab8543",
+  "en": "S-Sure."
+ },
+ "s525:15": {
+  "src": "01ceecc944",
+  "en": "{c23.k21}, why on earth...?"
+ },
+ "s525:16": {
+  "src": "2e69835a7c",
+  "en": "Ow...!"
+ },
+ "s525:17": {
+  "src": "45cdb68041",
+  "en": "(It's no use... My strength's... slipping away...)"
+ },
+ "s525:18": {
+  "src": "8ba394f7e2",
+  "en": "{c23.k21}!!"
+ },
+ "s525:19": {
+  "src": "44d4d643da",
+  "en": "Huh...?"
+ },
+ "s525:20": {
+  "src": "9d6b7a77be",
+  "en": "Where am I...? Why...?"
+ },
+ "s525:21": {
+  "src": "c60402c82a",
+  "en": "{c23.k21}!! You've finally come to. This is my house."
+ },
+ "s525:22": {
+  "src": "9e233f4e41",
+  "en": "{c23.k30}..."
+ },
+ "s525:23": {
+  "src": "1ff8817f0e",
+  "en": "{c23.k21}, how do you feel? Does it hurt anywhere?"
+ },
+ "s525:24": {
+  "src": "00b3f4416c",
+  "en": "No, I think I'm all right. What... happened to me?"
+ },
+ "s525:25": {
+  "src": "c664c3445c",
+  "en": "Don't you remember? You collapsed right after we fought the {w30}."
+ },
+ "s525:26": {
+  "src": "a9ea756201",
+  "en": "Oh... That's right."
+ },
+ "s525:27": {
+  "src": "1e8c08c380",
+  "en": "I couldn't seal it. I couldn't use my power to seal..."
+ },
+ "s525:28": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s525:29": {
+  "src": "5a81ad90aa",
+  "en": "Don't get so down about it."
+ },
+ "s525:30": {
+  "src": "7f42c06a31",
+  "en": "...But!"
+ },
+ "s525:31": {
+  "src": "a2f4c5a857",
+  "en": "Without this power, I'm the {w479}, and I can't do anything!"
+ },
+ "s525:32": {
+  "src": "23ec327a6f",
+  "en": "...It may only be for a while that you can't use your power."
+ },
+ "s525:33": {
+  "src": "d5ddcf4048",
+  "en": "You may be tired. You don't have to decide anything now."
+ },
+ "s525:34": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s525:35": {
+  "src": "12b6023df8",
+  "en": "...If you rest, will you not get better?"
+ },
+ "s525:36": {
+  "src": "8c7c116076",
+  "en": "You are right. {c23.k21}, rest is necessary, too."
+ },
+ "s525:37": {
+  "src": "88f71ae60e",
+  "en": "Maybe you've been trying too hard? It's a good chance."
+ },
+ "s525:38": {
+  "src": "31bed93fc7",
+  "en": "That's right, you've got to take it easy once in a while, too."
+ },
+ "s525:39": {
+  "src": "b1526e79c1",
+  "en": "Everyone... Thank you."
+ },
+ "s525:40": {
+  "src": "a4e32b3970",
+  "en": "I am... powerless..."
+ },
+ "s525:41": {
+  "src": "6b13f9bdaa",
+  "en": "What's wrong?"
+ },
+ "s525:42": {
+  "src": "0eba7962a6",
+  "en": "Even when {c23.k21} is suffering, I do not know how to help you."
+ },
+ "s525:43": {
+  "src": "0ade3e427e",
+  "en": "It is just as the {w463} said. I have not protected {c23.k21}."
+ },
+ "s525:44": {
+  "src": "7fb7144cfc",
+  "en": "{c23.k31}..."
+ },
+ "s525:45": {
+  "src": "d5ab629e74",
+  "en": "I think that the White Dragon would have known, before he perished."
+ },
+ "s525:46": {
+  "src": "817c746b21",
+  "en": "Why did I lose it?"
+ },
+ "s525:47": {
+  "src": "f279aad950",
+  "en": "When I need that knowledge now..."
+ },
+ "s525:48": {
+  "src": "72f774d7f9",
+  "en": "I see..."
+ },
+ "s525:49": {
+  "src": "42bfbae080",
+  "en": "But I will... look, too. I am sure that there is some way."
+ },
+ "s525:50": {
+  "src": "190bb32b58",
+  "en": "You should rest for now, {c23.k21}."
+ },
+ "s525:51": {
+  "src": "c8089d663f",
+  "en": "...You are right. You should rest well today."
+ },
+ "s525:52": {
+  "src": "a96e1bcf8c",
+  "en": "I will look into the reason, too."
+ },
+ "s525:53": {
+  "src": "3313e0e28d",
+  "en": "You are the {w477}. Sealing is a power that you should have, too."
+ },
+ "s525:54": {
+  "src": "568e6df05d",
+  "en": "{c23.k21} could never lose that power. There must be some cause."
+ },
+ "s525:55": {
+  "src": "627559cac7",
+  "en": "I will search the {w475}, too. When the reason is clear, the power to seal will come back."
+ },
+ "s525:56": {
+  "src": "7fb7144cfc",
+  "en": "{c23.k31}..."
+ },
+ "s525:57": {
+  "src": "436104cc12",
+  "en": "To think that I'd lose in a place like this..."
+ },
+ "s525:58": {
+  "src": "d8d1550086",
+  "en": "{c23.k21}, are you all right? Are you hurt?"
+ },
+ "s525:59": {
+  "src": "0288ec8059",
+  "en": "...I'm all right."
+ },
+ "s525:60": {
+  "src": "245ab1ed48",
+  "en": "That one was more trouble than I thought."
+ },
+ "s525:61": {
+  "src": "825a61a32d",
+  "en": "{c23.k39}, that guy... He's using things like that?"
+ },
+ "s525:62": {
+  "src": "0cfc28f3c3",
+  "en": "Can you stand? Let's go back to the mansion for now."
+ },
+ "s525:63": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ },
+ "s525:64": {
+  "src": "f29c408591",
+  "en": "(Huh... The sound of the reverse scale...? I'm all right this time...)"
+ },
+ "s525:65": {
+  "src": "2f213928da",
+  "en": "(Am I better already?)"
+ }
+}

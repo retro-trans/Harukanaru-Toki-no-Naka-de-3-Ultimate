@@ -1,0 +1,1949 @@
+{
+ "s221:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s221:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s221:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s221:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s221:4": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s221:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s221:6": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s221:7": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s221:8": {
+  "src": "9bdf4460e6",
+  "en": "I can't ever let that happen. I have to stop it!"
+ },
+ "s221:9": {
+  "src": "130ca12767",
+  "en": "I don't want that! What should I do?!"
+ },
+ "s221:10": {
+  "src": "906cc296c4",
+  "en": "You'll all come with me, even so?"
+ },
+ "s221:11": {
+  "src": "a91a102e9b",
+  "en": "If you can't come back, then I can't take you with me."
+ },
+ "s221:12": {
+  "src": "7f8c72468b",
+  "en": "The ones among the {w244}."
+ },
+ "s221:13": {
+  "src": "4486fdf298",
+  "en": "Not just the {w245}... but the ones who fought beside me."
+ },
+ "s221:14": {
+  "src": "9c7e836c9e",
+  "en": "Was there anyone... that I was especially worried about?"
+ },
+ "s221:15": {
+  "src": "81424577ef",
+  "en": "{c23.k33}, who fought me in every fate."
+ },
+ "s221:16": {
+  "src": "f631705372",
+  "en": "{c23.k28}'s brother, {c23.k37}."
+ },
+ "s221:17": {
+  "src": "bf403979ea",
+  "en": "{c23.k39}, who we could never once make peace with..."
+ },
+ "s221:18": {
+  "src": "e30a06c405",
+  "en": "Someone who isn't that young..."
+ },
+ "s221:19": {
+  "src": "ac2017da2c",
+  "en": "{c23.k36}... I wonder if he'll behave himself until the end."
+ },
+ "s221:20": {
+  "src": "8b5e7acbf4",
+  "en": "{w18} and {w311}. They've finally been able to come home to {w46}."
+ },
+ "s221:21": {
+  "src": "7ae1d6dde2",
+  "en": "{c23.k38} must be glad that the war is ending, too."
+ },
+ "s221:22": {
+  "src": "1779a78366",
+  "en": "Huh...? I feel like there's somebody else on my mind..."
+ },
+ "s221:23": {
+  "src": "d773d97ceb",
+  "en": "The {w480}, who've supported me until now."
+ },
+ "s221:24": {
+  "src": "5447017ab5",
+  "en": "{c23.k30} and {c23.k31}, who did their best with me."
+ },
+ "s221:25": {
+  "src": "af7f035234",
+  "en": "I wonder if {c23.k34} and {c23.k35} will make peace.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s221:26": {
+  "src": "1779a78366",
+  "en": "Huh...? I feel like there's somebody else on my mind..."
+ },
+ "s221:27": {
+  "src": "cb4318e186",
+  "en": "With everyone's help, the {w259} between the {w245} and the {w244} had become a reality."
+ },
+ "s221:28": {
+  "src": "b27c46dec1",
+  "en": "Tomorrow, the {w259} will be held here in {w46}, at {w59}."
+ },
+ "s221:29": {
+  "src": "336006b16c",
+  "en": "{c23.k34} had come to {w46} from {w47}, and {c23.k36} and the people of the {w244} from {w53}."
+ },
+ "s221:30": {
+  "src": "3816ca5638",
+  "en": "If they make peace tomorrow as planned, the war will be over.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s221:31": {
+  "src": "0570e2d14b",
+  "en": "I'm sure that there are people who will be saved by this peace.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s221:32": {
+  "src": "e082c550a9",
+  "en": "I wonder who's on my mind the most right now."
+ },
+ "s221:33": {
+  "src": "3864e4fff0",
+  "en": "It's..."
+ },
+ "s221:34": {
+  "src": "6a04dff960",
+  "en": "I think... {c23.k28} said that they were going to meet at {w58}."
+ },
+ "s221:35": {
+  "src": "0d5a4d0735",
+  "en": "Maybe I'll... go and see how they are."
+ },
+ "s221:36": {
+  "src": "0f176194e5",
+  "en": "I am truly glad that I came today."
+ },
+ "s221:37": {
+  "src": "9ef4ad5f9e",
+  "en": "I never thought that I would see such peaceful times again."
+ },
+ "s221:38": {
+  "src": "83352f3d70",
+  "en": "{c23.k37}, you truly do love {w433}."
+ },
+ "s221:39": {
+  "src": "f0697c48cb",
+  "en": "What are you saying?"
+ },
+ "s221:40": {
+  "src": "3d70fd62d6",
+  "en": "It was not a {w434} that I was thinking of. It was you, {c23.k28}."
+ },
+ "s221:41": {
+  "src": "5c64aa7441",
+  "en": "When you went missing at {w52}, I cannot tell you how worried I was..."
+ },
+ "s221:42": {
+  "src": "6145361e0e",
+  "en": "{c23.k37}..."
+ },
+ "s221:43": {
+  "src": "e6155c90ec",
+  "en": "Forgive me. I made you worry, by not returning to {w53}..."
+ },
+ "s221:44": {
+  "src": "2d246bf6cf",
+  "en": "It is all right. So will you not raise your head, {c23.k28}?"
+ },
+ "s221:45": {
+  "src": "d76da812f6",
+  "en": "Meeting you again here, I am certain of it. You were right."
+ },
+ "s221:46": {
+  "src": "217b7f33c6",
+  "en": "I am glad that you did not come back to {w53}... to the {w244}."
+ },
+ "s221:47": {
+  "src": "51debe783e",
+  "en": "You are far more full of life now than you were before."
+ },
+ "s221:48": {
+  "src": "2a3985af42",
+  "en": "If that is how I look to you now, {c23.k37}, then it is thanks to {c23.k21}."
+ },
+ "s221:49": {
+  "src": "018b37780a",
+  "en": "She saved me... and showed me the path that I should follow."
+ },
+ "s221:50": {
+  "src": "58b5ecec73",
+  "en": "It seems that I, too, must thank the {w479}."
+ },
+ "s221:51": {
+  "src": "8e35e3aab7",
+  "en": "Good evening, {c23.k37}, {c23.k28}."
+ },
+ "s221:52": {
+  "src": "b2ce0ff8d5",
+  "en": "Good evening, {c23.k21}."
+ },
+ "s221:53": {
+  "src": "131719a23e",
+  "en": "{c23.k28} and I were speaking of you just now."
+ },
+ "s221:54": {
+  "src": "720733d337",
+  "en": "Of me? That's kind of embarrassing."
+ },
+ "s221:55": {
+  "src": "aaab6e78f7",
+  "en": "My brother Tsunemasa says that he would like to thank {c23.k21}."
+ },
+ "s221:56": {
+  "src": "3dfbdf92bc",
+  "en": "First, for all that you have done for the sake of peace.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s221:57": {
+  "src": "459044c6fa",
+  "en": "As one of the {w244} clan, I thank you."
+ },
+ "s221:58": {
+  "src": "fb78d973e2",
+  "en": "You don't have to thank me. Peace was my wish, too.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s221:59": {
+  "src": "ef48416169",
+  "en": "I cannot leave it at that. But now I must thank you for something else as well."
+ },
+ "s221:60": {
+  "src": "615cfdb085",
+  "en": "By being chosen as one of your {w480}, {c23.k28} was saved."
+ },
+ "s221:61": {
+  "src": "79e7769df2",
+  "en": "Thank you. As his brother, nothing could make me happier."
+ },
+ "s221:62": {
+  "src": "7bf33b4498",
+  "en": "{c23.k21}, let me thank you, too. I am grateful."
+ },
+ "s221:63": {
+  "src": "ac2031595b",
+  "en": "Please go on helping {c23.k28}, as the one he loves."
+ },
+ "s221:64": {
+  "src": "d1d0b1c603",
+  "en": "B-Brother...!"
+ },
+ "s221:65": {
+  "src": "c0b9662eff",
+  "en": "Oh...? Was I wrong? I felt sure that it was so."
+ },
+ "s221:66": {
+  "src": "14be16adeb",
+  "en": "No... I thought that it would... trouble {c23.k21}..."
+ },
+ "s221:67": {
+  "src": "32a03a4b9c",
+  "en": "That is for {c23.k21} to decide, and not you, {c23.k28}."
+ },
+ "s221:68": {
+  "src": "581ede3b53",
+  "en": "{c23.k21}, if it is no trouble to you, please take care of my brother."
+ },
+ "s221:69": {
+  "src": "f1dbf3de9f",
+  "en": "Y-Yes, I will..."
+ },
+ "s221:70": {
+  "src": "503d942b96",
+  "en": "After that, {c23.k37} saw us home to the {w65}."
+ },
+ "s221:71": {
+  "src": "54d086c653",
+  "en": "From what they said along the way, too, I could tell that {c23.k37} and {c23.k28} were very close brothers--"
+ },
+ "s221:72": {
+  "src": "d08967da27",
+  "en": "and how much they were hoping for this peace.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s221:73": {
+  "src": "1452926bb4",
+  "en": "For {c23.k37}'s sake, too, I want tomorrow's {w259} to succeed."
+ },
+ "s221:74": {
+  "src": "4a9b90aa5c",
+  "en": "It'd be nice if they didn't have to fight, at least at the very end."
+ },
+ "s221:75": {
+  "src": "a352ceab86",
+  "en": "What do you want? I do not care to be summoned by the likes of you."
+ },
+ "s221:76": {
+  "src": "d20d919efb",
+  "en": "I don't remember summoning you... Well, all right--"
+ },
+ "s221:77": {
+  "src": "a462397bf6",
+  "en": "What is all right?! Nothing is all right at all."
+ },
+ "s221:78": {
+  "src": "20d2f2e6b6",
+  "en": "You take advantage of {c23.k36}'s mistake, use my father's name, and make peace...",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s221:79": {
+  "src": "7be1bcc77a",
+  "en": "You do not truly believe that you are {w407} {w408}, do you?"
+ },
+ "s221:80": {
+  "src": "538aee99c2",
+  "en": "No way. I'm me. I know that I'm nobody but {w1}."
+ },
+ "s221:81": {
+  "src": "200183b23f",
+  "en": "I wonder about that. How else could you use my father's name?"
+ },
+ "s221:82": {
+  "src": "e2e0f0107a",
+  "en": "My father's name... Everyone uses it for you, as if it were only natural..."
+ },
+ "s221:83": {
+  "src": "b55102d8c3",
+  "en": "Whatever anyone in the {w244} may say, I alone will never accept it!"
+ },
+ "s221:84": {
+  "src": "599238b471",
+  "en": "{c23.k39}..."
+ },
+ "s221:85": {
+  "src": "1094db9831",
+  "en": "You're right. You were always the only one who said that I wasn't {w408}."
+ },
+ "s221:86": {
+  "src": "ded46d23d3",
+  "en": "And I feel like that saved me, a little."
+ },
+ "s221:87": {
+  "src": "5590ff8011",
+  "en": "What?"
+ },
+ "s221:88": {
+  "src": "1dc00e08e1",
+  "en": "My using {w408}'s name--"
+ },
+ "s221:89": {
+  "src": "d16ae16c1b",
+  "en": "I kind of understand why you can't forgive me for it."
+ },
+ "s221:90": {
+  "src": "ff50f005c7",
+  "en": "So there's no helping it if you hate me."
+ },
+ "s221:91": {
+  "src": "501a3644b8",
+  "en": "I figured that, and did nothing about it. Maybe that was my mistake."
+ },
+ "s221:92": {
+  "src": "c365f98334",
+  "en": "Wh-What are you saying, after all this time...?"
+ },
+ "s221:93": {
+  "src": "320f0bdd98",
+  "en": "Every time they called me {w249}, I was hurting your father."
+ },
+ "s221:94": {
+  "src": "6acc63a6dd",
+  "en": "Maybe it was a dirty trick, but I was glad to make use of {w408}'s name."
+ },
+ "s221:95": {
+  "src": "142efc0565",
+  "en": "{c23.k39}... I'm sorry."
+ },
+ "s221:96": {
+  "src": "dd710f822e",
+  "en": "Heh... Hahaha... As long as you understand."
+ },
+ "s221:97": {
+  "src": "b17d7f75f0",
+  "en": "The likes of you should never have been allowed to use my father's name."
+ },
+ "s221:98": {
+  "src": "30a8b3fdfe",
+  "en": "Let me tell you, I'm not asking you to forgive me."
+ },
+ "s221:99": {
+  "src": "f61df2f6a6",
+  "en": "I don't think that what I've done was wrong."
+ },
+ "s221:100": {
+  "src": "bbcc9e511c",
+  "en": "Tomorrow's {w259} will be the last time that I borrow {w408}'s name."
+ },
+ "s221:101": {
+  "src": "4e5d63c145",
+  "en": "So let me be until then. Don't get in the way.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s221:102": {
+  "src": "3902905b19",
+  "en": "You apologize, and then you tell me to let you be. What impudence..."
+ },
+ "s221:103": {
+  "src": "bc61039230",
+  "en": "I'm well aware that it's impudent. Behave yourself tomorrow."
+ },
+ "s221:104": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s221:105": {
+  "src": "5104ac861a",
+  "en": "W-Well, very well."
+ },
+ "s221:106": {
+  "src": "3ce99c1138",
+  "en": "In view of your apology, I suppose that I might grant your wish."
+ },
+ "s221:107": {
+  "src": "07f42e96fc",
+  "en": "I see. It helps me out that you'd say so."
+ },
+ "s221:108": {
+  "src": "a6beea0e05",
+  "en": "Then that's all I wanted. Don't you forget what you just said."
+ },
+ "s221:109": {
+  "src": "19aafcf842",
+  "en": "If I had to cut you down at the very end... it'd leave a bad taste in my mouth, too."
+ },
+ "s221:110": {
+  "src": "3eddf21e2d",
+  "en": "The one on my mind is..."
+ },
+ "s221:111": {
+  "src": "ad5b17678c",
+  "en": "He's the one who made the {w30}, and forced the {w244} to fight, but..."
+ },
+ "s221:112": {
+  "src": "85c632b0ea",
+  "en": "{c23.k36} was doing his best for the {w244}, in {c23.k36}'s own way."
+ },
+ "s221:113": {
+  "src": "67df38795e",
+  "en": "I hope that a peaceful end comes to him, too..."
+ },
+ "s221:114": {
+  "src": "8eee2fd339",
+  "en": "If they can, I hope they'll be able to live quietly in {w46} after this."
+ },
+ "s221:115": {
+  "src": "fc3be78bd0",
+  "en": "The ones who had the hardest time, caught up in the war..."
+ },
+ "s221:116": {
+  "src": "0b716225bd",
+  "en": "must have been people like those two, who don't have the strength to fight."
+ },
+ "s221:117": {
+  "src": "e0537f88de",
+  "en": "Please, don't let the war go on any longer than this."
+ },
+ "s221:118": {
+  "src": "58b243cf0d",
+  "en": "To think that the day would come when I could return to {w46} with {c23.k36}..."
+ },
+ "s221:119": {
+  "src": "69e1239a21",
+  "en": "My dear, thank you for agreeing to the {w259}."
+ },
+ "s221:120": {
+  "src": "893a8b1a12",
+  "en": "{c23.k36}, thank you. I am happy, too."
+ },
+ "s221:121": {
+  "src": "f5d95cb406",
+  "en": "{c23.k40}... {c23.k41}... I have caused you hardship."
+ },
+ "s221:122": {
+  "src": "a689564cd2",
+  "en": "But there is no longer any need to worry. I have settled the matter with {c23.k42}."
+ },
+ "s221:123": {
+  "src": "a07145aa83",
+  "en": "You will be able to live in peace here in {w46}."
+ },
+ "s221:124": {
+  "src": "c107a57bf3",
+  "en": "Do you know {w46} well, {c23.k36}? I do not know much about it, so I want you to teach me."
+ },
+ "s221:125": {
+  "src": "8ed94ff482",
+  "en": "I see. You left the capital when you were still very small."
+ },
+ "s221:126": {
+  "src": "fbefa95369",
+  "en": "Have {c23.k22} or {c23.k33} show you around. Or {w693}."
+ },
+ "s221:127": {
+  "src": "8379fe348c",
+  "en": "Yes, {c23.k36}."
+ },
+ "s221:128": {
+  "src": "ce701cb77b",
+  "en": "You could show him around yourself..."
+ },
+ "s221:129": {
+  "src": "a82d766e5a",
+  "en": "...Can it be that you are still hiding some scheme?"
+ },
+ "s221:130": {
+  "src": "2f79afc594",
+  "en": "{c23.k40}... I can hide nothing from you."
+ },
+ "s221:131": {
+  "src": "dd46a38da6",
+  "en": "But there is no need to worry. So that we {w244} may live on in {w46} forever,"
+ },
+ "s221:132": {
+  "src": "57d18731e3",
+  "en": "I shall only remove one threat that I cannot overlook."
+ },
+ "s221:133": {
+  "src": "11ccc4bb7f",
+  "en": "Even if I should fail, no harm will come to you."
+ },
+ "s221:134": {
+  "src": "1ffcffb2ae",
+  "en": "That has been arranged. So do not worry."
+ },
+ "s221:135": {
+  "src": "49ba73885c",
+  "en": "I have told {c23.k42} as well, but if the worst should happen, {c23.k40} and {c23.k41}..."
+ },
+ "s221:136": {
+  "src": "f6a49c4965",
+  "en": "I know. I'll take them into my care at {w63}, with all due respect."
+ },
+ "s221:137": {
+  "src": "111584930b",
+  "en": "I'm used to sheltering people of the highest rank, so please don't worry."
+ },
+ "s221:138": {
+  "src": "db0fbfaeba",
+  "en": "But are you sure that you want to entrust me with something so important, {c23.k36}?"
+ },
+ "s221:139": {
+  "src": "42cd670935",
+  "en": "You are a traitor, but... you are no fool."
+ },
+ "s221:140": {
+  "src": "9f8b4aeef7",
+  "en": "You act on profit and loss, so you would not treat those two badly."
+ },
+ "s221:141": {
+  "src": "4b864433b9",
+  "en": "Hehe, I'm honored to hear you say so."
+ },
+ "s221:142": {
+  "src": "f44c8d12fb",
+  "en": "My dear..."
+ },
+ "s221:143": {
+  "src": "63f8e5dbb0",
+  "en": "Never mind that. Let us enjoy the banquet now."
+ },
+ "s221:144": {
+  "src": "1433b6fb46",
+  "en": "It is a banquet to celebrate the {w244} clan's return to {w46}, as we have longed for."
+ },
+ "s221:145": {
+  "src": "1ef1c3a2ab",
+  "en": "Is this banquet different from the ones in {w53}, {c23.k36}?"
+ },
+ "s221:146": {
+  "src": "b6095de49f",
+  "en": "Yes, it is. In {w46}, there are fine musicians and dancers to be had."
+ },
+ "s221:147": {
+  "src": "7221120a9a",
+  "en": "Let us sing and dance until the break of dawn."
+ },
+ "s221:148": {
+  "src": "d1a8b16b1a",
+  "en": "\"Only the friends who watched the moon with me, this night last year, will think of me in the capital\"..."
+ },
+ "s221:149": {
+  "src": "d5352c0503",
+  "en": "I never thought that I would return to {w46} alive."
+ },
+ "s221:150": {
+  "src": "22a2408e49",
+  "en": "I'd rather you didn't give up so easily."
+ },
+ "s221:151": {
+  "src": "184d116995",
+  "en": "It's not just your friends in {w46} who'd grieve if you passed away, is it?"
+ },
+ "s221:152": {
+  "src": "81b6e6220b",
+  "en": "You have learned to talk back, too."
+ },
+ "s221:153": {
+  "src": "f67abd5fea",
+  "en": "The last time we met, I still thought of you as a mere child..."
+ },
+ "s221:154": {
+  "src": "5286d91e58",
+  "en": "I don't remember calling you out here just to listen to old stories."
+ },
+ "s221:155": {
+  "src": "3e38dc1774",
+  "en": "Forgive me. When one grows old, one ends up speaking only of the past."
+ },
+ "s221:156": {
+  "src": "c6e4e97bb2",
+  "en": "So-- What is it that you called me out for, so late at night?"
+ },
+ "s221:157": {
+  "src": "5abdcd388c",
+  "en": "There's just something I want to make sure of."
+ },
+ "s221:158": {
+  "src": "865d086875",
+  "en": "If they make peace tomorrow, what are you going to do?",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s221:159": {
+  "src": "fcae8421a7",
+  "en": "Well... I meant to die in this war. I have not thought about it at all."
+ },
+ "s221:160": {
+  "src": "91affa3e1e",
+  "en": "But you're still alive now."
+ },
+ "s221:161": {
+  "src": "ba06ea98ef",
+  "en": "Then there should be somebody you have to go and fetch. Is it all right to leave my aunt alone?"
+ },
+ "s221:162": {
+  "src": "a1bd9d3a02",
+  "en": "...I bade her farewell when we fled the capital. I cannot go and see her now."
+ },
+ "s221:163": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s221:164": {
+  "src": "c0421aef01",
+  "en": "\"The old capital of Shiga lies in ruins, but the mountain cherries bloom as they did long ago.\""
+ },
+ "s221:165": {
+  "src": "ec5413e41f",
+  "en": "...That is a poem of mine."
+ },
+ "s221:166": {
+  "src": "227c74a0f0",
+  "en": "It's autumn now, but I like this one the best of all your poems."
+ },
+ "s221:167": {
+  "src": "82a0ac9c94",
+  "en": "The cherry trees of your hometown haven't changed, either. My aunt... is still waiting."
+ },
+ "s221:168": {
+  "src": "07d79b2230",
+  "en": "If you're a man born in {w48}, too, you'd never make a woman cry, would you?"
+ },
+ "s221:169": {
+  "src": "7523090f64",
+  "en": "Hehe... To think that you would lecture me on what makes a man of {w48}."
+ },
+ "s221:170": {
+  "src": "18d55a347e",
+  "en": "You'll promise me that you'll go and fetch her, won't you?"
+ },
+ "s221:171": {
+  "src": "389af51461",
+  "en": "Yes, I swear it. Tell her so, too."
+ },
+ "s221:172": {
+  "src": "7bf79e3ffb",
+  "en": "The one on my mind is..."
+ },
+ "s221:173": {
+  "src": "137ed431b2",
+  "en": "I want to thank everyone properly for all that they've done."
+ },
+ "s221:174": {
+  "src": "25e18e4705",
+  "en": "Huh...? I wonder if everyone's gone out."
+ },
+ "s221:175": {
+  "src": "78fbd01a71",
+  "en": "Senpai, what's the matter? I've been hearing your footsteps for a while now."
+ },
+ "s221:176": {
+  "src": "9dee3dfc39",
+  "en": "{c23.k26}, {c23.k29}. Perfect timing."
+ },
+ "s221:177": {
+  "src": "169124e1ed",
+  "en": "Do you know where all the {w480} went?"
+ },
+ "s221:178": {
+  "src": "b7fdc254ef",
+  "en": "They seem to be out tonight."
+ },
+ "s221:179": {
+  "src": "eaa5be0f67",
+  "en": "{c23.k22} should be coming to {w46} tonight with the people of the {w244}."
+ },
+ "s221:180": {
+  "src": "3150da24b6",
+  "en": "It seems that {c23.k23} and {c23.k27} were called to see {c23.k34}."
+ },
+ "s221:181": {
+  "src": "a1b31e02d5",
+  "en": "{c23.k28} has gone to {w58} to meet his brother."
+ },
+ "s221:182": {
+  "src": "bacb99e07b",
+  "en": "{c23.k24}, too, went out a while ago, to speak with {c23.k38}, it seems."
+ },
+ "s221:183": {
+  "src": "fe5c329131",
+  "en": "And {c23.k25} doesn't seem to have come back since noon..."
+ },
+ "s221:184": {
+  "src": "ab68038e29",
+  "en": "I wonder if we're not very good at sticking together."
+ },
+ "s221:185": {
+  "src": "6616ca4916",
+  "en": "Senpai, what's brought this on all of a sudden?"
+ },
+ "s221:186": {
+  "src": "8ecbb9fccd",
+  "en": "Well, I was just thinking that I'd like to thank everyone."
+ },
+ "s221:187": {
+  "src": "0a87411ae7",
+  "en": "And of all times, that's when we're not all here... Isn't that a little sad?"
+ },
+ "s221:188": {
+  "src": "dc98136fdf",
+  "en": "{c23.k21}, there is no need to let it trouble you."
+ },
+ "s221:189": {
+  "src": "f6fb300609",
+  "en": "Everyone will be back soon."
+ },
+ "s221:190": {
+  "src": "4e19ec8685",
+  "en": "I'm sure they will. But..."
+ },
+ "s221:191": {
+  "src": "fb601fe83a",
+  "en": "{c23.k21}, your bond with the {w480} is always with you. You must not doubt it."
+ },
+ "s221:192": {
+  "src": "23328d93e0",
+  "en": "Even if we choose different paths at times, they are sure to cross again."
+ },
+ "s221:193": {
+  "src": "9caf15f6f0",
+  "en": "Didn't {c23.k31} say so, too? That the {w479} and the {w480} are drawn to each other."
+ },
+ "s221:194": {
+  "src": "3b315adc7d",
+  "en": "Even if everyone's scattered now, I'm sure that we'll all be together by tomorrow morning."
+ },
+ "s221:195": {
+  "src": "6f5929bbca",
+  "en": "Yeah... You're right. We just happen to be apart now, but we'll be together tomorrow."
+ },
+ "s221:196": {
+  "src": "4d4f579449",
+  "en": "There's no doubt about that."
+ },
+ "s221:197": {
+  "src": "1c464c4291",
+  "en": "So, Senpai, what did you want to gather everyone and thank them for?"
+ },
+ "s221:198": {
+  "src": "8f4f64fc0c",
+  "en": "Well, I could only do my best as the {w479} until now--"
+ },
+ "s221:199": {
+  "src": "567a885bf7",
+  "en": "because everyone supported me, as the {w480}."
+ },
+ "s221:200": {
+  "src": "29e656a9a3",
+  "en": "So I wanted to thank you all properly, at least once."
+ },
+ "s221:201": {
+  "src": "46c8e5e3fc",
+  "en": "It is all right, {c23.k21}. There will be many chances to tell them so."
+ },
+ "s221:202": {
+  "src": "64bc22e752",
+  "en": "Even if you don't put it into words, Senpai, I'm sure that everyone knows how you feel."
+ },
+ "s221:203": {
+  "src": "55d16db169",
+  "en": "Just as you know the help of the {w480}, all of the {w480} know your heart."
+ },
+ "s221:204": {
+  "src": "d447a40ffe",
+  "en": "I see... Yeah, you're right. Thank you, {c23.k29}, {c23.k26}."
+ },
+ "s221:205": {
+  "src": "55bf68fe6b",
+  "en": "No, we only said what's obvious..."
+ },
+ "s221:206": {
+  "src": "0459d1dfad",
+  "en": "...I will take it as words meant for all of the {w480}."
+ },
+ "s221:207": {
+  "src": "594ad8a3a7",
+  "en": "Well then, good night, you two."
+ },
+ "s221:208": {
+  "src": "adfd083f75",
+  "en": "Yes. Good night, Senpai."
+ },
+ "s221:209": {
+  "src": "23bd31c9ea",
+  "en": "Mm. Rest well, {w479}."
+ },
+ "s221:210": {
+  "src": "4d5a9f272a",
+  "en": "Hm...? I thought I heard something from the garden..."
+ },
+ "s221:211": {
+  "src": "26fd0f3f79",
+  "en": "{c23.k30}, {c23.k31}. What are you two doing out in the garden in the middle of the night?"
+ },
+ "s221:212": {
+  "src": "3810eae4fd",
+  "en": "{c23.k21}, I want you to listen calmly. The {w486} of the Journey has appeared."
+ },
+ "s221:213": {
+  "src": "d22c883a49",
+  "en": "Journey...? {w486}...? What are you talking about?"
+ },
+ "s221:214": {
+  "src": "2951fee328",
+  "en": "{c23.k31}, she can't tell what you mean from that alone. You have to start from the beginning."
+ },
+ "s221:215": {
+  "src": "6fc4957d72",
+  "en": "Tomorrow's {w259} is so important that I had {c23.k31} read the {w486}s."
+ },
+ "s221:216": {
+  "src": "414a42fa00",
+  "en": "Is a {w486} something like fortune-telling?"
+ },
+ "s221:217": {
+  "src": "91f41feb51",
+  "en": "It isn't really, but you can think of it that way."
+ },
+ "s221:218": {
+  "src": "2fa88deb8d",
+  "en": "Does the Journey you talked about mean bad luck?"
+ },
+ "s221:219": {
+  "src": "9883c34dfe",
+  "en": "I am looking at the flow of energies. People's fortunes are made by people. They come around, and change."
+ },
+ "s221:220": {
+  "src": "537a862771",
+  "en": "The {w486} that I saw just now is the Journey. {w685}."
+ },
+ "s221:221": {
+  "src": "212abfd69d",
+  "en": "I think the meaning was... to travel, or a traveler."
+ },
+ "s221:222": {
+  "src": "cc33c529c7",
+  "en": "Wasn't it the {w486} of a fire on a mountain, spreading from one place to the next?"
+ },
+ "s221:223": {
+  "src": "9ec8b3a637",
+  "en": "You mean, like a forest fire? ...That doesn't sound good."
+ },
+ "s221:224": {
+  "src": "79f552a861",
+  "en": "So that's why you both looked so serious."
+ },
+ "s221:225": {
+  "src": "5b564d5c29",
+  "en": "But the {w486}s aren't a fate that has been decided."
+ },
+ "s221:226": {
+  "src": "681a347c1f",
+  "en": "That is right. A {w486} is a reading of the flow of energies."
+ },
+ "s221:227": {
+  "src": "d9cf9c6e75",
+  "en": "It is a guide, to call better fortune to you."
+ },
+ "s221:228": {
+  "src": "92ce20a043",
+  "en": "Then there's a way to make our luck better, too."
+ },
+ "s221:229": {
+  "src": "b97e705197",
+  "en": "Yes. On a journey, you're far from home, so there is no one to help you."
+ },
+ "s221:230": {
+  "src": "8fc08202b8",
+  "en": "But it's also a {w486} that leads to a good outcome, if you act with moderation."
+ },
+ "s221:231": {
+  "src": "694df7f7ea",
+  "en": "Moderation... I wonder if that means that I shouldn't get carried away."
+ },
+ "s221:232": {
+  "src": "2c3e0fc6ca",
+  "en": "And when it is time to act, be decisive."
+ },
+ "s221:233": {
+  "src": "0454f0bbe6",
+  "en": "It is all right. I am sure that {c23.k21} can change even fate."
+ },
+ "s221:234": {
+  "src": "2047ebcf5b",
+  "en": "...You're right. After all, you're the one who brought about the {w259}, when everyone thought that it couldn't be done."
+ },
+ "s221:235": {
+  "src": "3868f78174",
+  "en": "Maybe there's nothing that you can't do."
+ },
+ "s221:236": {
+  "src": "b229f3d15c",
+  "en": "Y-You're giving me way too much credit."
+ },
+ "s221:237": {
+  "src": "420dc581be",
+  "en": "We only got this far with the {w259} because everyone helped me."
+ },
+ "s221:238": {
+  "src": "f94ae5ead0",
+  "en": "And you're the one who drew that help out of everyone."
+ },
+ "s221:239": {
+  "src": "91c2e87bc8",
+  "en": "Yes. The one at the center of everyone is you, {c23.k21}."
+ },
+ "s221:240": {
+  "src": "2861ea661f",
+  "en": "It is for the {w479} that everyone does all that they can. I do, and so do the {w480}."
+ },
+ "s221:241": {
+  "src": "6aeb5ed750",
+  "en": "So do I, of course."
+ },
+ "s221:242": {
+  "src": "2462bdbd8e",
+  "en": "I-I wonder if that's true..."
+ },
+ "s221:243": {
+  "src": "29818ab0ea",
+  "en": "{c23.k21}, have confidence. Your wishes have changed the world."
+ },
+ "s221:244": {
+  "src": "d4ec969fc1",
+  "en": "They have until now, and they will from now on. So I am sure that this time, too--"
+ },
+ "s221:245": {
+  "src": "e19cdb758e",
+  "en": "you can change fate. That's what I believe."
+ },
+ "s221:246": {
+  "src": "59a1bf7312",
+  "en": "Change fate..."
+ },
+ "s221:247": {
+  "src": "dac58e58fc",
+  "en": "(That's what I've been doing in this world all this time.)"
+ },
+ "s221:248": {
+  "src": "61e7520a56",
+  "en": "(I don't really know... whether it was right or not.)"
+ },
+ "s221:249": {
+  "src": "c4e2da60fe",
+  "en": "(But even so, there are people who helped me on the path I chose... and who are happy for it.)"
+ },
+ "s221:250": {
+  "src": "6aefc16216",
+  "en": "(That's why I could go forward. That's why I could choose this fate.)"
+ },
+ "s221:251": {
+  "src": "992a9868bc",
+  "en": "Yeah. Let's change fate. I'm sure that it'll be-- for the better."
+ },
+ "s221:252": {
+  "src": "4d00d35f06",
+  "en": "They're the ones who meant to use the {w259} as a trap in the first place..."
+ },
+ "s221:253": {
+  "src": "5e42b8eed6",
+  "en": "No, no. Once I start doubting, there'll be no end to it."
+ },
+ "s221:254": {
+  "src": "b38c19f1d3",
+  "en": "I can't let my guard down, but I'm not going to give up on the {w259}."
+ },
+ "s221:255": {
+  "src": "ef19503181",
+  "en": "I am so sorry that you had to come all the way from {w47}, my dear."
+ },
+ "s221:256": {
+  "src": "fd9a9c2275",
+  "en": "No. {w46} is not so bad, after such a long time."
+ },
+ "s221:257": {
+  "src": "dc1a0cfc38",
+  "en": "My, did you not hate {w46} far more than that, once?"
+ },
+ "s221:258": {
+  "src": "666ad18bd6",
+  "en": "The city of traitors that betrayed your father, and abandoned the {w245}..."
+ },
+ "s221:259": {
+  "src": "465f338a3a",
+  "en": "...There was a time when I did."
+ },
+ "s221:260": {
+  "src": "e23102483f",
+  "en": "But today I came up to {w46}, and to my surprise, I feel nothing at all."
+ },
+ "s221:261": {
+  "src": "32308321ed",
+  "en": "I am sure it is because you are so busy building a new country now."
+ },
+ "s221:262": {
+  "src": "ef0ef32f7a",
+  "en": "You must have forgotten your old grudges. They are not even worth your notice."
+ },
+ "s221:263": {
+  "src": "8ff2aea495",
+  "en": "Perhaps... so."
+ },
+ "s221:264": {
+  "src": "bd81a1466d",
+  "en": "But that is not all. That I was driven from {w46}--"
+ },
+ "s221:265": {
+  "src": "8922fa8f93",
+  "en": "now I even think that it may have been fortunate."
+ },
+ "s221:266": {
+  "src": "456f409179",
+  "en": "My, how surprising. What happened?"
+ },
+ "s221:267": {
+  "src": "e12446f442",
+  "en": "Do you not know...? In Izu, where I was exiled, I met you."
+ },
+ "s221:268": {
+  "src": "09d33fb113",
+  "en": "Oh, my dear... You make me blush."
+ },
+ "s221:269": {
+  "src": "5f23a2575b",
+  "en": "If you say such things to me, I might do anything at all for the sake of the country you rule."
+ },
+ "s221:270": {
+  "src": "40201b9101",
+  "en": "...In moderation."
+ },
+ "s221:271": {
+  "src": "0ac91cb45a",
+  "en": "{w278}. {w370} and the {w296}, {w6}, have come before you."
+ },
+ "s221:272": {
+  "src": "bb2ae67e47",
+  "en": "Enter."
+ },
+ "s221:273": {
+  "src": "d3bc46bb53",
+  "en": "Yes, my lord..."
+ },
+ "s221:274": {
+  "src": "e8d0ce17f3",
+  "en": "{c23.k23}, {c23.k27}, I am glad you came."
+ },
+ "s221:275": {
+  "src": "743bda335b",
+  "en": "Tomorrow's {w259}. What arrangements have been made for the guard?"
+ },
+ "s221:276": {
+  "src": "4decaac23f",
+  "en": "My lord... I'll tell you about that."
+ },
+ "s221:277": {
+  "src": "e1560bb532",
+  "en": "My, my. It seems that a difficult talk has begun. I shall wait outside."
+ },
+ "s221:278": {
+  "src": "e3a71aa673",
+  "en": "He must know that being guarded by people is of no use against {w30}."
+ },
+ "s221:279": {
+  "src": "c7d45bb78b",
+  "en": "--If it comes to it, I shall protect {c23.k34}..."
+ },
+ "s221:280": {
+  "src": "e18bcd0cfd",
+  "en": "Three rice cakes, ma'am. Wrap 'em up quick."
+ },
+ "s221:281": {
+  "src": "e14aabc51e",
+  "en": "Here you go. Are you going to {w59} now, too?"
+ },
+ "s221:282": {
+  "src": "d59cb3d772",
+  "en": "Yep. After all, the {w318}s of the {w245} and the {w244} are going to talk it out face to face."
+ },
+ "s221:283": {
+  "src": "0721e12a38",
+  "en": "It's hard work for the guards, too."
+ },
+ "s221:284": {
+  "src": "ed324b6a90",
+  "en": "But will they really come to terms...? They've been fighting each other for more than thirty years."
+ },
+ "s221:285": {
+  "src": "6b724cab93",
+  "en": "There's {w20}'s {w267}, too. I'd like to think that this time, it might work out..."
+ },
+ "s221:286": {
+  "src": "1bbca90659",
+  "en": "Good morning, Senpai."
+ },
+ "s221:287": {
+  "src": "06a5affff4",
+  "en": "It's a little early, but please get up. Today is an important day."
+ },
+ "s221:288": {
+  "src": "b4fd577d5f",
+  "en": "Mm... Um, an important day?"
+ },
+ "s221:289": {
+  "src": "5930e86f64",
+  "en": "...What was it again?"
+ },
+ "s221:290": {
+  "src": "36036ccbd3",
+  "en": "Today's the day that the {w245} and the {w244} hold their talks at {w59}, remember?"
+ },
+ "s221:291": {
+  "src": "97935b6695",
+  "en": "Oh! That's right!"
+ },
+ "s221:292": {
+  "src": "8ef2252da7",
+  "en": "Honestly, you're hopeless."
+ },
+ "s221:293": {
+  "src": "e4869c362f",
+  "en": "But it's amazing. To end a war by talking."
+ },
+ "s221:294": {
+  "src": "9da9a85c80",
+  "en": "It's thanks to you that we could see a day like this."
+ },
+ "s221:295": {
+  "src": "992507ac48",
+  "en": "No, it's thanks to everyone."
+ },
+ "s221:296": {
+  "src": "928ab21b5e",
+  "en": "Oh, right, where is everyone?"
+ },
+ "s221:297": {
+  "src": "40f256a72c",
+  "en": "Everyone is here. They are waiting for {c23.k21}."
+ },
+ "s221:298": {
+  "src": "caf2b8202c",
+  "en": "You're late, {c23.k21}. Even later than me."
+ },
+ "s221:299": {
+  "src": "1e0462cc2c",
+  "en": "You're one to talk. You were the last of the {w480} to get here yourself."
+ },
+ "s221:300": {
+  "src": "3211cf9aab",
+  "en": "I came all the way from {w53}. It couldn't be helped."
+ },
+ "s221:301": {
+  "src": "90bfe245ff",
+  "en": "Still, I never thought that you were {w249}."
+ },
+ "s221:302": {
+  "src": "d9e49d441e",
+  "en": "I'd heard that {w408} had come back to life, so I never even imagined that it was you."
+ },
+ "s221:303": {
+  "src": "9a323383ab",
+  "en": "That's my line."
+ },
+ "s221:304": {
+  "src": "a49e4cb255",
+  "en": "Who'd think that the young lord of the {w245} would be wandering around like that?"
+ },
+ "s221:305": {
+  "src": "c38b27ff71",
+  "en": "Oh, come on, don't fight."
+ },
+ "s221:306": {
+  "src": "d165503f5d",
+  "en": "We're not fighting."
+ },
+ "s221:307": {
+  "src": "b95aeeb8ea",
+  "en": "It's the day that the {w245} and the {w244} make peace. There's no need to go looking for a quarrel."
+ },
+ "s221:308": {
+  "src": "793afd901f",
+  "en": "{c23.k22}, when the fighting ends, none of the {w30} will need to fight anymore, either."
+ },
+ "s221:309": {
+  "src": "923f5d75b2",
+  "en": "The {w30} will lose their reason to exist, too. Are you content with that?"
+ },
+ "s221:310": {
+  "src": "ef49c3a42a",
+  "en": "...I think that it is for the best. In time, the {w30} will lose their hatred, and vanish."
+ },
+ "s221:311": {
+  "src": "5e01d8ad83",
+  "en": "{w30} are a distorted power. They go on existing even while they know it."
+ },
+ "s221:312": {
+  "src": "ee6e025ad9",
+  "en": "In time they will be purified, and return to the energies of {w46}. I am sure that they all wish for it."
+ },
+ "s221:313": {
+  "src": "1062c50299",
+  "en": "You mean that they'll go back to the {w475}s of {w46}?"
+ },
+ "s221:314": {
+  "src": "31a39ad37e",
+  "en": "{c18}Yes. And I think that the energies come around, and become flowers, and earth, and {c19}people."
+ },
+ "s221:315": {
+  "src": "68c82cdb07",
+  "en": "I see... Today, I, too, will do away with the dragon's reverse scale that I carry."
+ },
+ "s221:316": {
+  "src": "616d74bc83",
+  "en": "So that the power of the reverse scale may return to {w46}."
+ },
+ "s221:317": {
+  "src": "30896c5cb1",
+  "en": "{c18}This was something that bound me to fate, and I was content with it."
+ },
+ "s221:318": {
+  "src": "3b8c8e3741",
+  "en": "But the reverse scale is a power that the world gave me. I will break it, and return it to the world."
+ },
+ "s221:319": {
+  "src": "2100690cf9",
+  "en": "Whoa, I think you'd better wait a bit on that."
+ },
+ "s221:320": {
+  "src": "f46dd2072a",
+  "en": "It isn't all over yet."
+ },
+ "s221:321": {
+  "src": "ba8c0c4e70",
+  "en": "It's true that {c23.k42} has set up a meeting to make peace."
+ },
+ "s221:322": {
+  "src": "e7fdea7900",
+  "en": "But there must be some who aren't satisfied with that."
+ },
+ "s221:323": {
+  "src": "703e30daab",
+  "en": "So it's no use, even if they make peace?"
+ },
+ "s221:324": {
+  "src": "1158eeaafe",
+  "en": "No, there is meaning in the {w267} having been handed down."
+ },
+ "s221:325": {
+  "src": "d36b49cbbb",
+  "en": "From now on, the {w245} will most likely take the lead."
+ },
+ "s221:326": {
+  "src": "ab554d1296",
+  "en": "But on the other hand, they no longer have a just cause to destroy the {w244}."
+ },
+ "s221:327": {
+  "src": "f7bc2f4e9c",
+  "en": "Still, the whole thing reeks of danger."
+ },
+ "s221:328": {
+  "src": "76fb6b10d4",
+  "en": "It's strange that {c23.k34} came out of {w47} so quietly, too, don't you think?"
+ },
+ "s221:329": {
+  "src": "7263b4b030",
+  "en": "And as for {c23.k36}, coming here to admit defeat isn't like him at all."
+ },
+ "s221:330": {
+  "src": "036f93cf2c",
+  "en": "{c23.k24}, please don't make her too uneasy."
+ },
+ "s221:331": {
+  "src": "26bf935ffe",
+  "en": "What are you talking about? She's someone who can make the right decision."
+ },
+ "s221:332": {
+  "src": "c20fbe0186",
+  "en": "That's why I'm telling her what I know, too."
+ },
+ "s221:333": {
+  "src": "e03245dcf2",
+  "en": "My princess is a whole lot sharper than you are."
+ },
+ "s221:334": {
+  "src": "a70583a3e5",
+  "en": "Yes, far more than any of us."
+ },
+ "s221:335": {
+  "src": "116ed23aae",
+  "en": "Aah!! Come on, are you all still hanging around here?"
+ },
+ "s221:336": {
+  "src": "3ec3f3fc5d",
+  "en": "You have to hurry. There are already a lot of people at {w59}."
+ },
+ "s221:337": {
+  "src": "1c30ede2a3",
+  "en": "Huh, is it that time already?"
+ },
+ "s221:338": {
+  "src": "120f177d6d",
+  "en": "No, there's still a little while before it starts. But you sure are taking it easy."
+ },
+ "s221:339": {
+  "src": "81fd8362d0",
+  "en": "The townspeople of {w46}... no, even people from far-off provinces have their eyes on these talks."
+ },
+ "s221:340": {
+  "src": "dc08509f83",
+  "en": "After all, the curtain is finally coming down on the fighting that's gone on ever since the Hougen Rebellion."
+ },
+ "s221:341": {
+  "src": "5640932ec5",
+  "en": "You're right."
+ },
+ "s221:342": {
+  "src": "7b4c276368",
+  "en": "I was surprised when you gathered everyone and asked us to listen, Senpai."
+ },
+ "s221:343": {
+  "src": "9c2e8b7995",
+  "en": "I never thought that we could end the fighting like this."
+ },
+ "s221:344": {
+  "src": "3af6535b3f",
+  "en": "Yeah, I thought that you might not believe me, too."
+ },
+ "s221:345": {
+  "src": "a77fb8f04a",
+  "en": "But I wanted to change fate, no matter what."
+ },
+ "s221:346": {
+  "src": "5be06c05b3",
+  "en": "Yes. You have the power to change fate."
+ },
+ "s221:347": {
+  "src": "cb0da654be",
+  "en": "The power to change it is the power of your will."
+ },
+ "s221:348": {
+  "src": "1203bb6e3d",
+  "en": "{c23.k21}, let us go and see the fate that has changed."
+ },
+ "s221:349": {
+  "src": "85991472b6",
+  "en": "Yeah, you're right. Let's go!"
+ },
+ "s221:350": {
+  "src": "7c8b2d7459",
+  "en": "--Then, as written in the agreement you have both signed, your two clans shall let go of their grudges from now on--"
+ },
+ "s221:351": {
+  "src": "731d45a9f7",
+  "en": "and neither shall use the force of arms of its clan against the other."
+ },
+ "s221:352": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s221:353": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s221:354": {
+  "src": "b57540bda4",
+  "en": "(Whoa... This is tense...)"
+ },
+ "s221:355": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s221:356": {
+  "src": "381786bec8",
+  "en": "Very well."
+ },
+ "s221:357": {
+  "src": "c949552192",
+  "en": "We have no objection, either."
+ },
+ "s221:358": {
+  "src": "5f1f46e21b",
+  "en": "The {w259} is made. {c23.k36}, return the {w263}--"
+ },
+ "s221:359": {
+  "src": "18d4b66790",
+  "en": "...Hm? Are there not only the sword and the mirror? What of the {w284}?"
+ },
+ "s221:360": {
+  "src": "34de42a8e6",
+  "en": "{c23.k42}, the {w437} is already lost, and is no more."
+ },
+ "s221:361": {
+  "src": "57a3771509",
+  "en": "However, I-- have gained a power that is greater than the {w437}."
+ },
+ "s221:362": {
+  "src": "32585ff5e4",
+  "en": "{c23.k21}... That is..."
+ },
+ "s221:363": {
+  "src": "68dd63fba7",
+  "en": "The {w259} is well enough. But..."
+ },
+ "s221:364": {
+  "src": "ef42856a95",
+  "en": "{c23.k34}, you alone, I will strike down!"
+ },
+ "s221:366": {
+  "src": "5090f49755",
+  "en": "I cannot allow that."
+ },
+ "s221:367": {
+  "src": "7329f623eb",
+  "en": "No..."
+ },
+ "s221:368": {
+  "src": "2a8d698957",
+  "en": "It can't be! At this rate, they'll start fighting again!"
+ },
+ "s221:369": {
+  "src": "63546dfa86",
+  "en": "Uooooh!"
+ },
+ "s221:370": {
+  "src": "6f572f1738",
+  "en": "{c23.k36}?!"
+ },
+ "s221:371": {
+  "src": "c7f059feca",
+  "en": "Damn you! You cunning vixen!!"
+ },
+ "s221:373": {
+  "src": "918af76f5a",
+  "en": "Gh... Aaaaaaaaaah!"
+ },
+ "s221:374": {
+  "src": "1e90beedf0",
+  "en": "To think that you, a mere child of man, would wound me so deeply..."
+ },
+ "s221:375": {
+  "src": "67841f064c",
+  "en": "You shall pay for it with your own soul!"
+ },
+ "s221:376": {
+  "src": "5b7dc10b5d",
+  "en": "Gh, uwaaaaaah!"
+ },
+ "s221:377": {
+  "src": "b918ad544b",
+  "en": "Eeek!! Lord Kiyomori has been swallowed up by a monster!!"
+ },
+ "s221:379": {
+  "src": "dda3da1988",
+  "en": "Ngh... This alone... is still... not enough."
+ },
+ "s221:380": {
+  "src": "bd3b550202",
+  "en": "I want more... many more strong souls."
+ },
+ "s221:381": {
+  "src": "fe8474b1c0",
+  "en": "Oh, no..."
+ },
+ "s221:383": {
+  "src": "60a3ce4374",
+  "en": "Hehe. You, too, shall give me your power!"
+ },
+ "s221:384": {
+  "src": "3a25fd3e0b",
+  "en": "Stop!"
+ },
+ "s221:386": {
+  "src": "90e945443c",
+  "en": "Ah... So that is it. {w477}, you came from a different world."
+ },
+ "s221:387": {
+  "src": "58dbb2354f",
+  "en": "What... What are you saying?! How did you... know that...!"
+ },
+ "s221:388": {
+  "src": "97506b5df3",
+  "en": "Ngh... Ugh..."
+ },
+ "s221:390": {
+  "src": "c57c1bff86",
+  "en": "How sweet the soul of the {w479} is. What an unexpected harvest."
+ },
+ "s221:391": {
+  "src": "0ceaa527c9",
+  "en": "{c23.k34}-- my dear. It seems that the time has come for me to set out."
+ },
+ "s221:392": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s221:394": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s221:395": {
+  "src": "743402ac8d",
+  "en": "I knew that this was only a temporary lodging for you, until you found the place where you should go."
+ },
+ "s221:396": {
+  "src": "b13bb587ca",
+  "en": "Go, and fulfill your wish."
+ },
+ "s221:397": {
+  "src": "f0fc777ab3",
+  "en": "To gain still more power, in the world that you have found."
+ },
+ "s221:398": {
+  "src": "66f0a277c8",
+  "en": "I can see our world... Why?"
+ },
+ "s221:399": {
+  "src": "91a6296b74",
+  "en": "You can't. Not our world, too--"
+ },
+ "s221:400": {
+  "src": "1d5cae8c98",
+  "en": "Stop it!"
+ },
+ "s221:402": {
+  "src": "be6944f131",
+  "en": "Ngh... The blessing of {w473}...?"
+ },
+ "s221:403": {
+  "src": "7d9eea7654",
+  "en": "{c23.k21}, are you all right?"
+ },
+ "s221:404": {
+  "src": "d393fa7095",
+  "en": "...Oh, I...?"
+ },
+ "s221:405": {
+  "src": "d91bd3053a",
+  "en": "You were attacked by the thing that came out of that woman."
+ },
+ "s221:406": {
+  "src": "1278fb5ea2",
+  "en": "...That's Dakiniten. I never thought that I'd have to see that thing again."
+ },
+ "s221:407": {
+  "src": "6d8d2724c7",
+  "en": "{c23.k35} fainted, and was carried away."
+ },
+ "s221:408": {
+  "src": "96844185f7",
+  "en": "I think she'll come to before long, though."
+ },
+ "s221:409": {
+  "src": "41c8df9739",
+  "en": "To think that a god had possessed {c23.k35}... I can't believe it."
+ },
+ "s221:410": {
+  "src": "05b247e4c2",
+  "en": "What happened to Dakiniten?"
+ },
+ "s221:411": {
+  "src": "b2b5b5bbf1",
+  "en": "It... vanished."
+ },
+ "s221:412": {
+  "src": "32f4a3a3e1",
+  "en": "What?! Then it really did--"
+ },
+ "s221:413": {
+  "src": "e0b29503b7",
+  "en": "Dakiniten went to our world."
+ },
+ "s221:414": {
+  "src": "f90d759aab",
+  "en": "What did you say?!"
+ },
+ "s221:415": {
+  "src": "30825d33b0",
+  "en": "Is that true, Senpai?! Then we can't just stay here like this!"
+ },
+ "s221:416": {
+  "src": "f6b4a2445d",
+  "en": "{c23.k22}... {c23.k26}... We have to go, don't we?"
+ },
+ "s221:417": {
+  "src": "e57dcb35d5",
+  "en": "Wait. Then I'm going, too."
+ },
+ "s221:418": {
+  "src": "207459d3ef",
+  "en": "{c23.k23}?"
+ },
+ "s221:419": {
+  "src": "e58ec36251",
+  "en": "You mean to fight that thing, don't you?"
+ },
+ "s221:420": {
+  "src": "2a1852162a",
+  "en": "Then you must need our strength."
+ },
+ "s221:421": {
+  "src": "5cb21b8448",
+  "en": "After all, you've done so very much for us until now."
+ },
+ "s221:422": {
+  "src": "71782e4f9e",
+  "en": "You don't often get a chance to fight a god. Sounds fun."
+ },
+ "s221:423": {
+  "src": "8878900929",
+  "en": "Thank you, everyone."
+ },
+ "s221:424": {
+  "src": "cda7f354f6",
+  "en": "But... even if you say that you'll come and fight..."
+ },
+ "s221:425": {
+  "src": "2c785da08b",
+  "en": "The place Dakiniten went to is the world that I came from."
+ },
+ "s221:426": {
+  "src": "b3d287e1d8",
+  "en": "We can't all cross time and space."
+ },
+ "s221:427": {
+  "src": "9d4e2043f0",
+  "en": "You can't... come with me. I'll have to go by myself."
+ },
+ "s221:428": {
+  "src": "40a96036f8",
+  "en": "{c23.k21}, it can be done, if it is only once. If I use the power that {c23.k21} has stored up."
+ },
+ "s221:429": {
+  "src": "1f7e7652d1",
+  "en": "I have a reverse scale, too. I will return it to {c23.k31}'s power."
+ },
+ "s221:430": {
+  "src": "075488a355",
+  "en": "We can cross time and space only once..."
+ },
+ "s221:431": {
+  "src": "773748d84e",
+  "en": "Everyone, you might never be able to come back to this world again."
+ },
+ "s221:432": {
+  "src": "cfba517f7a",
+  "en": "If it weren't for you, we could never have come this far."
+ },
+ "s221:433": {
+  "src": "1503720a54",
+  "en": "Now it's our turn to lend you our strength-- isn't it?"
+ },
+ "s221:434": {
+  "src": "c3e5889da8",
+  "en": "{c23.k30}... Everyone..."
+ },
+ "s221:435": {
+  "src": "317ee98731",
+  "en": "W-Wait a minute. Then are you going to go and fight all by yourself?"
+ },
+ "s221:436": {
+  "src": "3eafc2b3ad",
+  "en": "But you all have things that are dear to you in this world, don't you?"
+ },
+ "s221:437": {
+  "src": "66dbd70260",
+  "en": "I can't take you with me to another world."
+ },
+ "s221:438": {
+  "src": "eaad605e47",
+  "en": "It's not like it's been decided that we can't come back, is it?"
+ },
+ "s221:439": {
+  "src": "9ad00ca52b",
+  "en": "Listen, {c23.k21}. I'm... afraid of leaving this world, too."
+ },
+ "s221:440": {
+  "src": "dbeadf5dc4",
+  "en": "Crossing time and space might not be easy at all."
+ },
+ "s221:441": {
+  "src": "befc8375fd",
+  "en": "But even so, if I'm going together with you..."
+ },
+ "s221:442": {
+  "src": "0d3418a727",
+  "en": "There may be no way to come back."
+ },
+ "s221:443": {
+  "src": "112235e2bf",
+  "en": "We may lose the things that are dear to us."
+ },
+ "s221:444": {
+  "src": "cb214fec46",
+  "en": "But I think that if I don't go, I'll lose you."
+ },
+ "s221:445": {
+  "src": "f92b911028",
+  "en": "If that's so, then I'll go."
+ },
+ "s221:446": {
+  "src": "2a7a25b2a7",
+  "en": "{c23.k21}, don't look so grim."
+ },
+ "s221:447": {
+  "src": "dfab5847df",
+  "en": "As long as we're alive, we'll manage somehow."
+ },
+ "s221:448": {
+  "src": "6a0c4cbd0e",
+  "en": "We'll just have to find a way back, too."
+ },
+ "s221:449": {
+  "src": "a744b4261d",
+  "en": "Everyone..."
+ },
+ "s221:450": {
+  "src": "29733ed208",
+  "en": "Hey, don't cry."
+ },
+ "s221:451": {
+  "src": "a5919ff654",
+  "en": "At times like this, all you need to say is \"thank you.\""
+ },
+ "s221:452": {
+  "src": "e01ec99ead",
+  "en": "It's all right. As long as we're all together, there's nothing to fear."
+ },
+ "s221:453": {
+  "src": "7390f3611f",
+  "en": "Yeah... Thank you."
+ },
+ "s221:454": {
+  "src": "a4c5bc095d",
+  "en": "Let's go, all of us together!"
+ },
+ "s221:455": {
+  "src": "3945e87c59",
+  "en": "(Wow... What a strong current...)"
+ },
+ "s221:456": {
+  "src": "1cb010098d",
+  "en": "(If I let my mind wander for even a moment, there's no telling where we'll be swept away to.)"
+ },
+ "s221:457": {
+  "src": "9cfa58c654",
+  "en": "{c23.k21}...!"
+ },
+ "s221:458": {
+  "src": "8dc1d9a9c9",
+  "en": "{w10}, it's all right. Don't ever let go of my hand."
+ },
+ "s221:459": {
+  "src": "10e66058b6",
+  "en": "I can see it...! My world--"
+ },
+ "s221:460": {
+  "src": "0a34cdb2a1",
+  "en": "We're here..."
+ },
+ "s221:461": {
+  "src": "0b64a471a1",
+  "en": "So this is-- your world."
+ },
+ "s221:462": {
+  "src": "eb2d9dbeef",
+  "en": "Wow, it's even better than I'd heard. Looks like fun."
+ },
+ "s221:463": {
+  "src": "b7a85ce80b",
+  "en": "Hinoe, this is no time for play."
+ },
+ "s221:464": {
+  "src": "6656abedf2",
+  "en": "Dakiniten must have come to this world."
+ },
+ "s221:465": {
+  "src": "f181c81bef",
+  "en": "That's right. Where in the world is Dakiniten?"
+ },
+ "s221:466": {
+  "src": "287bee72b9",
+  "en": "Look, Senpai. Over there--!"
+ },
+ "s221:467": {
+  "src": "de00574f81",
+  "en": "A helicopter...?"
+ },
+ "s221:468": {
+  "src": "b85ed1cfb2",
+  "en": "I see. Maybe it's on the other side of that mountain!"
+ },
+ "s221:469": {
+  "src": "a3f07572fc",
+  "en": "It can't be anywhere else. Let's go!"
+ },
+ "s221:470": {
+  "src": "2ebd8c41eb",
+  "en": "This is-- Wait, is that {w78} up ahead?"
+ },
+ "s221:471": {
+  "src": "1ab4b71774",
+  "en": "Oh...!"
+ },
+ "s221:472": {
+  "src": "300e8541d0",
+  "en": "Bingo."
+ },
+ "s221:474": {
+  "src": "14d4543c60",
+  "en": "Hehehe, how wonderful. This world is overflowing with power."
+ },
+ "s221:475": {
+  "src": "3a1934c41d",
+  "en": "I shall devour this world, and grow mightier still!"
+ },
+ "s221:476": {
+  "src": "1c0a3b9099",
+  "en": "We won't let you do that!"
+ },
+ "s221:477": {
+  "src": "2b6e464337",
+  "en": "Just as we protected that world, we'll protect this one, too!"
+ },
+ "s221:479": {
+  "src": "5b6d042191",
+  "en": "{w476} and {w478}... So you came, too."
+ },
+ "s221:480": {
+  "src": "7f2a84b54c",
+  "en": "You poor child. If you had only behaved yourself, I would have let you live."
+ },
+ "s221:481": {
+  "src": "b7b4a253c6",
+  "en": "What a pity... Die!!"
+ },
+ "s221:483": {
+  "src": "11ea49b6d0",
+  "en": "N-No... You may be the {w476}, but to a mere human..."
+ },
+ "s221:484": {
+  "src": "b6832866e1",
+  "en": "Dakiniten, you're wrong."
+ },
+ "s221:485": {
+  "src": "8e0f0f4050",
+  "en": "I'm not going to beat you because I'm the {w476}."
+ },
+ "s221:486": {
+  "src": "9b82124210",
+  "en": "It isn't just {c23.k30} and me. The bonds that we've all built up will be the strength that defeats you!"
+ },
+ "s221:488": {
+  "src": "46f98c43df",
+  "en": "You say that I, a god, will lose? Ugh... Ah, aaah...!"
+ },
+ "s221:489": {
+  "src": "0a9c797b50",
+  "en": "We won... We won-- We protected the world..."
+ },
+ "s221:490": {
+  "src": "5557a4d0de",
+  "en": "Everyone... Everyone-- Thank you!!"
+ },
+ "s221:491": {
+  "src": "47b15eb496",
+  "en": "I... To think that I would lose here..."
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "s569:0": {
+  "src": "a2dc4086cf",
+  "en": "There's no way that {c23.k27} would betray us."
+ },
+ "s569:1": {
+  "src": "3ab140d9d0",
+  "en": "Don't insult {c23.k27}!"
+ },
+ "s569:2": {
+  "src": "d3e93872ab",
+  "en": "I don't have to. He'll manage it."
+ },
+ "s569:3": {
+  "src": "fc85f11e6c",
+  "en": "Everyone, I have been waiting for you."
+ },
+ "s569:4": {
+  "src": "36fed190c9",
+  "en": "I thought that you would try to run away from here."
+ },
+ "s569:5": {
+  "src": "9fd34b33ba",
+  "en": "{c23.k35}..."
+ },
+ "s569:6": {
+  "src": "f6310fba20",
+  "en": "One, two, three... Eleven of you?"
+ },
+ "s569:7": {
+  "src": "72b5b40398",
+  "en": "One of {c23.k34}'s traitors seems to be missing. Did you abandon him?"
+ },
+ "s569:8": {
+  "src": "359c5f1160",
+  "en": "We didn't abandon him!"
+ },
+ "s569:9": {
+  "src": "e585a3100e",
+  "en": "Hehehe. How cute, that you take it so seriously."
+ },
+ "s569:10": {
+  "src": "ae0a6c9a99",
+  "en": "I'm sure that {c23.k27} will do something about {c23.k34} with his own strength."
+ },
+ "s569:11": {
+  "src": "e600081c09",
+  "en": "Now... I wonder."
+ },
+ "s569:12": {
+  "src": "22c375c09a",
+  "en": "About now, he may be at the {w79}, begging {c23.k34} for his life."
+ },
+ "s569:13": {
+  "src": "846f4440bb",
+  "en": "{c23.k27}'s begging for his life...?"
+ },
+ "s569:14": {
+  "src": "317443fa2e",
+  "en": "{c23.k27} has turned traitor twice."
+ },
+ "s569:15": {
+  "src": "0e41d3eb0d",
+  "en": "First on the {w244}, then on the {w245}... How can you say for sure that there will not be a third time?"
+ },
+ "s569:16": {
+  "src": "5e1d6ad933",
+  "en": "I can. ...Because he promised me to leave it to him."
+ },
+ "s569:17": {
+  "src": "7e3ef315c9",
+  "en": "My, hehehe. A traitor is a traitor because he breaks his promises."
+ },
+ "s569:18": {
+  "src": "788850d078",
+  "en": "{c23.k27} wouldn't do that!"
+ },
+ "s569:19": {
+  "src": "ada96bf00e",
+  "en": "You do not know."
+ },
+ "s569:20": {
+  "src": "4ce4622f08",
+  "en": "How {c23.k27} begged {c23.k34} and me for his life, and came over to the {w245}..."
+ },
+ "s569:21": {
+  "src": "832fefe11d",
+  "en": "He may have been like that long ago."
+ },
+ "s569:22": {
+  "src": "592085cef1",
+  "en": "But {c23.k27}'s different now!"
+ },
+ "s569:23": {
+  "src": "d58fa47f13",
+  "en": "Like at {w55}, when he got around the order to assassinate me."
+ },
+ "s569:24": {
+  "src": "da8716bbc8",
+  "en": "I'm sure that he'll manage it this time, too."
+ },
+ "s569:25": {
+  "src": "4ba3ab54f5",
+  "en": "My... You remind me of something unpleasant."
+ },
+ "s569:26": {
+  "src": "4e7274c046",
+  "en": "But it will not go so well again and again."
+ },
+ "s569:27": {
+  "src": "8de23064e6",
+  "en": "In any case, to betray {c23.k34} is the one thing that cannot be allowed."
+ },
+ "s569:28": {
+  "src": "6930116844",
+  "en": "The path before you is to beg for forgiveness--"
+ },
+ "s569:29": {
+  "src": "8c8b463857",
+  "en": "--or death. One or the other."
+ },
+ "s569:30": {
+  "src": "c3eb3a2cc6",
+  "en": "... Ngh..."
+ },
+ "s569:31": {
+  "src": "13739fa15b",
+  "en": "Your friends seem to have headed for {w81}."
+ },
+ "s569:32": {
+  "src": "f56a8cd79a",
+  "en": "My other half is dealing with them."
+ },
+ "s569:33": {
+  "src": "4569202ebf",
+  "en": "{w81}... my lord?"
+ },
+ "s569:34": {
+  "src": "731ef1e857",
+  "en": "It was a place with no small meaning for you."
+ },
+ "s569:35": {
+  "src": "520b031015",
+  "en": "You carried out my orders, and then in that place, you washed off the blood, and cleansed yourself."
+ },
+ "s569:36": {
+  "src": "4c751db6d0",
+  "en": "There was such a time, too..."
+ },
+ "s569:37": {
+  "src": "e03d361b71",
+  "en": "Whatever you all may do, you can never hide it from me."
+ },
+ "s569:38": {
+  "src": "18da6df339",
+  "en": "You can never defy me."
+ },
+ "s569:39": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s569:40": {
+  "src": "baa8649ad4",
+  "en": "{c23.k34}..."
+ },
+ "s569:41": {
+  "src": "6fe7b29b74",
+  "en": "I have yet to report on the assassination of the {w479}, as ordered in your letter."
+ },
+ "s569:42": {
+  "src": "1a8e790279",
+  "en": "I have here what you wished for."
+ },
+ "s569:43": {
+  "src": "e4412b9433",
+  "en": "{w226}. Have you finally lost the will to defy me?"
+ },
+ "s569:44": {
+  "src": "7a220f3251",
+  "en": "For {c23.k34} to order me to kill, for something like this--"
+ },
+ "s569:45": {
+  "src": "1d6476744e",
+  "en": "this was the first time."
+ },
+ "s569:46": {
+  "src": "f2b0f08c8f",
+  "en": "{c23.k34}... You fear the power of this reverse scale, do you not?"
+ },
+ "s569:47": {
+  "src": "6728391c64",
+  "en": "--{c23.k27}... what do you mean to say?"
+ },
+ "s569:48": {
+  "src": "1c66febec6",
+  "en": "For now, the power of this reverse scale is still in my hands."
+ },
+ "s569:49": {
+  "src": "2140ffe346",
+  "en": "Not only did you go against my orders, you mean to bargain with me...?"
+ },
+ "s569:50": {
+  "src": "b47b934008",
+  "en": "But you do not know the art of using that reverse scale's power."
+ },
+ "s569:51": {
+  "src": "1c59af9ae9",
+  "en": "It is not even a threat."
+ },
+ "s569:52": {
+  "src": "ec11958939",
+  "en": "That is true. But its counterpart, {w241}, is... here, too."
+ },
+ "s569:53": {
+  "src": "2c9be9ad5e",
+  "en": "...{w241}, which {c23.k35} could not find?"
+ },
+ "s569:54": {
+  "src": "9b7025bd94",
+  "en": "So it was in your hands..."
+ },
+ "s569:55": {
+  "src": "e4c0f40ca0",
+  "en": "The powers of two {w473}. If I set them free here... I wonder what would happen?"
+ },
+ "s569:56": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s569:57": {
+  "src": "4a91881729",
+  "en": "Even if I do not know the art of controlling their power, if I set the two reverse scales against each other..."
+ },
+ "s569:58": {
+  "src": "2d5aac2b12",
+  "en": "the power of the true {w473}-- of {w474} should arise."
+ },
+ "s569:59": {
+  "src": "dd6e34411c",
+  "en": "Shall we try it, and see what happens?"
+ },
+ "s569:60": {
+  "src": "e696a8773e",
+  "en": "Shall we try it, and see if there's really no other path?"
+ },
+ "s569:61": {
+  "src": "c581fdd1be",
+  "en": "You have fine resolve. I do not dislike that in you."
+ },
+ "s569:62": {
+  "src": "99e1421ff4",
+  "en": "But I cannot very well let you go."
+ },
+ "s569:63": {
+  "src": "df548f7e58",
+  "en": "I shall finish you with all of the power that I gained by devouring the {w30} of the {w244}."
+ },
+ "s569:64": {
+  "src": "4929bdb319",
+  "en": "Is something coming out of {c23.k35}'s body?"
+ },
+ "s569:65": {
+  "src": "4099512173",
+  "en": "Was the power of Dakiniten... possessing {c23.k35}?"
+ },
+ "s569:66": {
+  "src": "f270ee5b01",
+  "en": "Even if we're up against a god, we can't afford to lose."
+ },
+ "s569:67": {
+  "src": "4cfea2ef14",
+  "en": "Everyone, let's fight!"
+ },
+ "s569:68": {
+  "src": "c108bdf314",
+  "en": "We won..."
+ },
+ "s569:69": {
+  "src": "12c995f25d",
+  "en": "We beat Dakiniten."
+ },
+ "s569:70": {
+  "src": "1100d471db",
+  "en": "Now we can escape from {w47}. Hurry, {c23.k21}."
+ },
+ "s569:71": {
+  "src": "f4c55a22db",
+  "en": "(We beat Dakiniten, and we're free.)"
+ },
+ "s569:72": {
+  "src": "c2fce1589b",
+  "en": "But {c23.k27}'s fight is still going on."
+ },
+ "s569:73": {
+  "src": "eea600443f",
+  "en": "Yeah. Whether I persuade {c23.k34}, or pull the wool over his eyes..."
+ },
+ "s569:74": {
+  "src": "bcc5abb8a8",
+  "en": "Anyway, I'll make sure that everyone can live in peace. Leave it to me."
+ },
+ "s569:75": {
+  "src": "1053133a73",
+  "en": "You know... maybe I should've been the decoy at {w54}, after all."
+ },
+ "s569:76": {
+  "src": "1307a968a3",
+  "en": "Even if you survive, that doesn't mean that something good will come of it, does it?"
+ },
+ "s569:77": {
+  "src": "8f475e9187",
+  "en": "It's okay, I'll do something about things here."
+ },
+ "s569:78": {
+  "src": "bba52fdbb6",
+  "en": "All of you, make sure you get away."
+ },
+ "s569:79": {
+  "src": "e02f7ad68f",
+  "en": "You can't mean... {c23.k27}..."
+ },
+ "s569:80": {
+  "src": "121d706a4e",
+  "en": "You're not going to take it all on yourself again..."
+ },
+ "s569:81": {
+  "src": "5269d183fb",
+  "en": "(Please! Don't give up...)"
+ },
+ "s569:82": {
+  "src": "32446df0ba",
+  "en": "{c23.k27}. Have you run out of plans, and turned to desperation?"
+ },
+ "s569:83": {
+  "src": "8cf48776ab",
+  "en": "You, too, will be caught up in {w474}'s return."
+ },
+ "s569:84": {
+  "src": "239a6d59ec",
+  "en": "My friends are at {w81}, are they not?"
+ },
+ "s569:85": {
+  "src": "3fb277f35d",
+  "en": "Whatever becomes of me, they will be saved."
+ },
+ "s569:86": {
+  "src": "c4be0a7cf3",
+  "en": "...Are you serious...?"
+ },
+ "s569:87": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s569:88": {
+  "src": "b88486844d",
+  "en": "Will you try whether Dakiniten's power surpasses even {w474}'s?"
+ },
+ "s569:89": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s569:90": {
+  "src": "cb88f31fd9",
+  "en": "{c36}({c23.k34}...? Could it be--?)"
+ },
+ "s569:91": {
+  "src": "d0cbb189f5",
+  "en": "...{c23.k34}, it is you who should stop bluffing."
+ },
+ "s569:92": {
+  "src": "fd80397c8d",
+  "en": "Dakiniten was defeated, was it not?"
+ },
+ "s569:93": {
+  "src": "994056754f",
+  "en": "You have no means left to stand against the power of {w473}."
+ },
+ "s569:94": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s569:95": {
+  "src": "2d3ce97ccc",
+  "en": "...{c23.k27}, what is it that you want?"
+ },
+ "s569:96": {
+  "src": "91247de1c0",
+  "en": "That Lord {w370} be found innocent, and that my mother be set free..."
+ },
+ "s569:97": {
+  "src": "dcc1dc7626",
+  "en": "And that all of us may live in peace in {w46}. That is what I ask of you."
+ },
+ "s569:98": {
+  "src": "9946ee46d8",
+  "en": "...You bring out the power of {w473}, and that is all that you ask?"
+ },
+ "s569:99": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s569:100": {
+  "src": "ab30507b95",
+  "en": "If I were you, I would ask for more."
+ },
+ "s569:101": {
+  "src": "81613c6c87",
+  "en": "{c23.k34}..."
+ },
+ "s569:102": {
+  "src": "068862049f",
+  "en": "All of you, listen well."
+ },
+ "s569:103": {
+  "src": "0b22719ddd",
+  "en": "By the words of the {w296}, {w6}, {w370} has been cleared of suspicion."
+ },
+ "s569:105": {
+  "src": "cd95f506cc",
+  "en": "Th-That is not what we were told..."
+ },
+ "s569:106": {
+  "src": "248124bd0e",
+  "en": "Have you something to say?"
+ },
+ "s569:108": {
+  "src": "ad5696a334",
+  "en": "...N-No! Not at all, my lord."
+ },
+ "s569:109": {
+  "src": "c67f1042be",
+  "en": "As a reward for this war, I order {c23.k23} to guard {w46}."
+ },
+ "s569:110": {
+  "src": "a5769f27cf",
+  "en": "And {c23.k27} here will go on assisting {c23.k23} as {w296}."
+ },
+ "s569:111": {
+  "src": "f2fe07b04d",
+  "en": "To guard {w46}...?"
+ },
+ "s569:112": {
+  "src": "948f121b1e",
+  "en": "May I take it that you entrust {w46} to Lord Kurou?"
+ },
+ "s569:113": {
+  "src": "42e52c6500",
+  "en": "... Do as you like."
+ },
+ "s569:115": {
+  "src": "0818b59aad",
+  "en": "... ...!"
+ },
+ "s569:116": {
+  "src": "18088f6691",
+  "en": "...This should satisfy you."
+ },
+ "s569:117": {
+  "src": "ca4680e4b1",
+  "en": "Yes, my lord. I am most grateful."
+ },
+ "s569:118": {
+  "src": "ffa3248c06",
+  "en": "It's no use... Is this... as far as we go...?"
+ },
+ "s569:119": {
+  "src": "b53ea1b9db",
+  "en": "Yes. You shall have your punishment for defying {c23.k34}."
+ }
+}

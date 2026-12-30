@@ -1,0 +1,754 @@
+{
+ "s505:0": {
+  "src": "da0a61648b",
+  "en": "I'm worried... Sorry, {c23.k30}. I'll go back."
+ },
+ "s505:1": {
+  "src": "beef5d82b1",
+  "en": "I wonder how it came to this."
+ },
+ "s505:2": {
+  "src": "a934436cfd",
+  "en": "Don't be stupid! You absolutely can't!"
+ },
+ "s505:3": {
+  "src": "b105cfd6a5",
+  "en": "No... I don't want that."
+ },
+ "s505:4": {
+  "src": "3085572e1f",
+  "en": "Then I'll go with you."
+ },
+ "s505:5": {
+  "src": "2bee934332",
+  "en": "That's not true! There is a future."
+ },
+ "s505:6": {
+  "src": "1c51e1eba8",
+  "en": "I don't think that I was dragged into it."
+ },
+ "s505:7": {
+  "src": "5e0deb834c",
+  "en": "It's no use... I need someone to persuade him."
+ },
+ "s505:8": {
+  "src": "b7b116f489",
+  "en": "Looks like we've managed to shake off the foot soldiers."
+ },
+ "s505:9": {
+  "src": "9842c6d060",
+  "en": "But... {c23.k23}'s and Senpai's names seem to be better known than we expected."
+ },
+ "s505:10": {
+  "src": "22cda875fc",
+  "en": "They won't let us pass easily on the road from here on, either."
+ },
+ "s505:11": {
+  "src": "1f8b6f99c5",
+  "en": "To get to {w528}, we still have to cross any number of checkpoints."
+ },
+ "s505:12": {
+  "src": "dc5f1708ff",
+  "en": "We'd better assume that things like that will happen again and again."
+ },
+ "s505:13": {
+  "src": "7a6182f5d2",
+  "en": "You are right... Their bloodlust was like needles."
+ },
+ "s505:14": {
+  "src": "420cad5379",
+  "en": "Will we truly be able... to set foot in {w528}?"
+ },
+ "s505:15": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s505:16": {
+  "src": "9af305df5e",
+  "en": "...I'll go to {w47}."
+ },
+ "s505:17": {
+  "src": "bdbe01cb31",
+  "en": "What?"
+ },
+ "s505:18": {
+  "src": "69be2fcacd",
+  "en": "I've been thinking about it for a while. I'm going to go to {c23.k34} once more."
+ },
+ "s505:19": {
+  "src": "7c3dc18900",
+  "en": "I want to go once more, and ask him."
+ },
+ "s505:20": {
+  "src": "0df0427c56",
+  "en": "Whether he truly wishes for my death."
+ },
+ "s505:21": {
+  "src": "5cd5111efb",
+  "en": "What are you saying?! If you do that..."
+ },
+ "s505:22": {
+  "src": "20d0bae329",
+  "en": "If {c23.k34} really means to kill you, {c23.k23}..."
+ },
+ "s505:23": {
+  "src": "c183d93d6f",
+  "en": "Whatever {c23.k34} may think, that's my problem."
+ },
+ "s505:24": {
+  "src": "5f9a930848",
+  "en": "It doesn't matter what becomes of me."
+ },
+ "s505:25": {
+  "src": "50be617b38",
+  "en": "It has nothing to do with you. Leave me alone."
+ },
+ "s505:26": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s505:27": {
+  "src": "a290fb40ac",
+  "en": "...Haah..."
+ },
+ "s505:28": {
+  "src": "6391a012a9",
+  "en": "{c23.k21}, {c23.k30}."
+ },
+ "s505:29": {
+  "src": "dbcac7b77b",
+  "en": "I'm sorry, but would you go and fetch us some water?"
+ },
+ "s505:30": {
+  "src": "367f7bbd88",
+  "en": "It seems that we're quite tired."
+ },
+ "s505:31": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s505:32": {
+  "src": "4628bdaa68",
+  "en": "...Yes."
+ },
+ "s505:33": {
+  "src": "f1a2e96eae",
+  "en": "To think that {c23.k23} would push us away like that..."
+ },
+ "s505:34": {
+  "src": "5998f9053c",
+  "en": "Maybe it's because the word \"friends\" rings hollow to him by now..."
+ },
+ "s505:35": {
+  "src": "a152de199d",
+  "en": "He was betrayed by my {c23.k27}, and by {c23.k34}, all at once."
+ },
+ "s505:36": {
+  "src": "61ae3ee886",
+  "en": "Yeah. And I'm sure that {c23.k22} being {w249} didn't help, either..."
+ },
+ "s505:37": {
+  "src": "d6ae53af3f",
+  "en": "And what hurts {c23.k23} the most must be that everyone's being hunted because of his name."
+ },
+ "s505:38": {
+  "src": "f7a1851fea",
+  "en": "...{c17.i5} How did it ever come to this...?"
+ },
+ "s505:39": {
+  "src": "5558e4167e",
+  "en": "I don't know... I don't, either."
+ },
+ "s505:40": {
+  "src": "ed4946d115",
+  "en": "But there's one thing that I do know. What we mustn't do."
+ },
+ "s505:41": {
+  "src": "53eed28ecd",
+  "en": "I think that we mustn't let {c23.k23} go to {w47} alone."
+ },
+ "s505:42": {
+  "src": "2f13466241",
+  "en": "He's a friend who's fought beside us all this way. I want to take care of him..."
+ },
+ "s505:43": {
+  "src": "9e233f4e41",
+  "en": "{c23.k30}..."
+ },
+ "s505:44": {
+  "src": "9e8f72b321",
+  "en": "Yeah, you're right."
+ },
+ "s505:45": {
+  "src": "56858bc8af",
+  "en": "We really can't give up until the very end."
+ },
+ "s505:46": {
+  "src": "b1b15a8af6",
+  "en": "It's not as if it's certain that there's no way to save all of us."
+ },
+ "s505:47": {
+  "src": "aa946d8002",
+  "en": "When we get back, I'll try talking to {c23.k23} once more."
+ },
+ "s505:48": {
+  "src": "e1ead86f68",
+  "en": "{c23.k23}!"
+ },
+ "s505:49": {
+  "src": "74d7bcfcc2",
+  "en": "{c23.k21}? What's wrong?"
+ },
+ "s505:50": {
+  "src": "f1c194b237",
+  "en": "{c23.k23}, come with us."
+ },
+ "s505:51": {
+  "src": "17d54ad5bb",
+  "en": "We're friends, aren't we?"
+ },
+ "s505:52": {
+  "src": "6b20c2f3d9",
+  "en": "{c18}...You, too? It looks like you won't let me die so easily."
+ },
+ "s505:53": {
+  "src": "e68e70c0c8",
+  "en": "{c19}No, sorry. ...Thank you."
+ },
+ "s505:54": {
+  "src": "b6f6a38e8a",
+  "en": "...?"
+ },
+ "s505:55": {
+  "src": "256d12659d",
+  "en": "I'm sorry... for saying something strange before."
+ },
+ "s505:56": {
+  "src": "db7b5ace69",
+  "en": "It was a stupid idea, even for me."
+ },
+ "s505:57": {
+  "src": "66756dbbe7",
+  "en": "{c23.k23}...!"
+ },
+ "s505:58": {
+  "src": "c2687bb6c7",
+  "en": "Come to think of it, it's a little late to talk about dragging you all into it."
+ },
+ "s505:59": {
+  "src": "5b8ec364ac",
+  "en": "I dragged you into it when I first decided to take you to war."
+ },
+ "s505:60": {
+  "src": "53a9af95bd",
+  "en": "I can't just throw it all away now."
+ },
+ "s505:61": {
+  "src": "2363452973",
+  "en": "{c23.k21}, I made you worry. ...Thank you for caring."
+ },
+ "s505:62": {
+  "src": "066325b7ed",
+  "en": "{c23.k25}?"
+ },
+ "s505:63": {
+  "src": "b064ea507d",
+  "en": "Now... The girls have gone, so I think that this will do."
+ },
+ "s505:64": {
+  "src": "ee8d6dcf56",
+  "en": "Please take it back."
+ },
+ "s505:65": {
+  "src": "c7c158696d",
+  "en": "What I said about going to {w47}? Then I don't intend to take it back."
+ },
+ "s505:66": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s505:67": {
+  "src": "0e7006f55f",
+  "en": "You must have known it for a long time, too."
+ },
+ "s505:68": {
+  "src": "bc3d993cb7",
+  "en": "{c23.k34}... had been preparing for this since quite some time ago."
+ },
+ "s505:69": {
+  "src": "8c84f3dea9",
+  "en": "The further we go into the {w276} from here, the harder it will get."
+ },
+ "s505:70": {
+  "src": "e70c27ca19",
+  "en": "It isn't like when we headed for {w528} long ago."
+ },
+ "s505:71": {
+  "src": "73cebc5fac",
+  "en": "The chances are that we'll never even get... to {w528}."
+ },
+ "s505:72": {
+  "src": "2b3ebda379",
+  "en": "And so you'll go to {w47} alone."
+ },
+ "s505:73": {
+  "src": "8eef80f84b",
+  "en": "You'll go, and if {c23.k34} executes you, that's the end of it."
+ },
+ "s505:74": {
+  "src": "bee1378b4b",
+  "en": "Yeah."
+ },
+ "s505:75": {
+  "src": "4adbe72f90",
+  "en": "I did think that you'd been quiet ever since {w48}."
+ },
+ "s505:76": {
+  "src": "81eaeed3f7",
+  "en": "...And that's the answer you came to, after all that thinking?"
+ },
+ "s505:77": {
+  "src": "292ad01650",
+  "en": "...Ngh... {c23.k25}...?"
+ },
+ "s505:78": {
+  "src": "37ef765674",
+  "en": "It's because you're saying something so ridiculous."
+ },
+ "s505:79": {
+  "src": "51cbe066d8",
+  "en": "Did that wake you up a little?"
+ },
+ "s505:80": {
+  "src": "3a19a37238",
+  "en": "{c23.k25}?! What are you...?"
+ },
+ "s505:81": {
+  "src": "2ee80f802d",
+  "en": "Oh... This is awkward. I didn't want you to see this."
+ },
+ "s505:82": {
+  "src": "3099521df9",
+  "en": "You bad girl... You came back, didn't you?"
+ },
+ "s505:83": {
+  "src": "4eed0c5bdf",
+  "en": "Please don't dodge the question. Why?!"
+ },
+ "s505:84": {
+  "src": "07c75c76b9",
+  "en": "Please ask {c23.k23} for the answer to that."
+ },
+ "s505:85": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s505:86": {
+  "src": "adfc746b0c",
+  "en": "{c23.k23}. Let me tell you one thing."
+ },
+ "s505:87": {
+  "src": "6f0176630d",
+  "en": "Even if you die, all alone, that won't be the end of it."
+ },
+ "s505:88": {
+  "src": "13fb2c4a88",
+  "en": "{c23.k34} isn't generous enough to show mercy to your retainers."
+ },
+ "s505:89": {
+  "src": "0c5dfd02a0",
+  "en": "Your brother isn't such a kind man."
+ },
+ "s505:90": {
+  "src": "53b1380ae4",
+  "en": "Mercy...? {c23.k23}, don't tell me that's why..."
+ },
+ "s505:91": {
+  "src": "3929437bb4",
+  "en": "You said that you'd go to {w47} to trade your own life for ours...?"
+ },
+ "s505:92": {
+  "src": "7fe8c5c861",
+  "en": "I'm the one they're after."
+ },
+ "s505:93": {
+  "src": "d5cc07ffcc",
+  "en": "I don't know how much my life is worth, but {c23.k34} is only after me."
+ },
+ "s505:94": {
+  "src": "ee153caad1",
+  "en": "If {c23.k34} needs it to build his new land, I don't mind offering up my life."
+ },
+ "s505:95": {
+  "src": "3b2290351a",
+  "en": "No..."
+ },
+ "s505:96": {
+  "src": "f408fa9a6d",
+  "en": "If it's only me, that's fine. Benkei said that, but..."
+ },
+ "s505:97": {
+  "src": "a37232cac8",
+  "en": "once he has my head, my brother will have no more reason to go after you."
+ },
+ "s505:98": {
+  "src": "23438b179f",
+  "en": "My brother hates waste. When you think of what it takes to move an army like this..."
+ },
+ "s505:99": {
+  "src": "4943dcad31",
+  "en": "I don't think that he'd move an army just to strike down every last one of my retainers."
+ },
+ "s505:100": {
+  "src": "a60fba223f",
+  "en": "So you're saying that you'll go there to be killed?"
+ },
+ "s505:101": {
+  "src": "c730286841",
+  "en": "Then what am I supposed to do?!"
+ },
+ "s505:102": {
+  "src": "57193ff07e",
+  "en": "There's no guarantee that we'll make it to {w528} safely!"
+ },
+ "s505:103": {
+  "src": "31ac6ffba3",
+  "en": "Even if we reach {w528}... there's no guarantee that {c23.k34} will pull back."
+ },
+ "s505:104": {
+  "src": "d5f2b1464e",
+  "en": "Then {w528} will become a new battlefield."
+ },
+ "s505:105": {
+  "src": "8a1af8ed19",
+  "en": "I don't want that to happen to you, {c23.k23}. Never."
+ },
+ "s505:106": {
+  "src": "41c5f5c6a6",
+  "en": "{c23.k21}... I'm sorry for making you suffer."
+ },
+ "s505:107": {
+  "src": "83ec44ce60",
+  "en": "But... I didn't come to this answer because I like it, either."
+ },
+ "s505:108": {
+  "src": "5a5e186681",
+  "en": "Together...? Don't be stupid!"
+ },
+ "s505:109": {
+  "src": "188e086238",
+  "en": "You know what it means to go to {w47}, don't you?"
+ },
+ "s505:110": {
+  "src": "7a0024b124",
+  "en": "Yeah, I know. I know, but..."
+ },
+ "s505:111": {
+  "src": "62ea3b98a9",
+  "en": "then I can't let you go alone all the more, {c23.k23}."
+ },
+ "s505:112": {
+  "src": "635ead618f",
+  "en": "{c23.k21}, if the {w47} side catches you, you won't get off lightly, either."
+ },
+ "s505:113": {
+  "src": "435657b460",
+  "en": "{c18}I was happy that I could fight beside you, and that we could trust each other--"
+ },
+ "s505:114": {
+  "src": "b0d414dc19",
+  "en": "I was careless. I never should have dragged you into the war."
+ },
+ "s505:115": {
+  "src": "ec5b993cc7",
+  "en": "{c18}I don't want to lose you. That's why--"
+ },
+ "s505:116": {
+  "src": "b29313001f",
+  "en": "That's why I think that we should part ways here."
+ },
+ "s505:117": {
+  "src": "66ae11e5dd",
+  "en": "No..."
+ },
+ "s505:118": {
+  "src": "8006462028",
+  "en": "If it were only a war, it would still be better. Wars come to an end."
+ },
+ "s505:119": {
+  "src": "1029070f44",
+  "en": "I can fight because I think that peaceful days will come in time."
+ },
+ "s505:120": {
+  "src": "d962028ca5",
+  "en": "{c18}But I have nothing now. I have no future to show you."
+ },
+ "s505:121": {
+  "src": "21b9e40a54",
+  "en": "I'm only dragging you into meaningless danger."
+ },
+ "s505:122": {
+  "src": "6001ca74d9",
+  "en": "A fight with no future...?"
+ },
+ "s505:123": {
+  "src": "c725325996",
+  "en": "(I never knew that {c23.k23} was hurt this badly...)"
+ },
+ "s505:124": {
+  "src": "ab453dc560",
+  "en": "(I can't persuade him. I have to go and get someone.)"
+ },
+ "s505:125": {
+  "src": "e20763586f",
+  "en": "(Someone... I'm sure that {c23.k29} could...)"
+ },
+ "s505:126": {
+  "src": "532c31c3e3",
+  "en": "{c23.k29}! {c23.k29}!"
+ },
+ "s505:127": {
+  "src": "3d49154fb1",
+  "en": "Thank goodness. {c23.k29}!"
+ },
+ "s505:128": {
+  "src": "ae26ea6ed9",
+  "en": "{c23.k21}, what is it?"
+ },
+ "s505:129": {
+  "src": "e1cc3b0b78",
+  "en": "Um, {c23.k29}, I have a favor to ask."
+ },
+ "s505:130": {
+  "src": "257437fa3a",
+  "en": "{c23.k23} says that he's going to {w47}, whatever happens..."
+ },
+ "s505:131": {
+  "src": "c10f1e58f0",
+  "en": "Um, I tried to persuade him, but it didn't go well..."
+ },
+ "s505:132": {
+  "src": "9972b1db67",
+  "en": "I see..."
+ },
+ "s505:133": {
+  "src": "774632348a",
+  "en": "I shall speak to him, too. Go back to the others."
+ },
+ "s505:134": {
+  "src": "17e2987cd0",
+  "en": "I wonder what happened... It's {c23.k29}, so I think that it'll be all right, but..."
+ },
+ "s505:135": {
+  "src": "86434aa8d5",
+  "en": "(Oh!)"
+ },
+ "s505:136": {
+  "src": "e1ead86f68",
+  "en": "{c23.k23}!"
+ },
+ "s505:137": {
+  "src": "5e308d2a16",
+  "en": "{c23.k21}, I'm sorry for making you worry."
+ },
+ "s505:138": {
+  "src": "27e93c60e5",
+  "en": "Come to think of it, it'd be irresponsible to throw it all away here, too."
+ },
+ "s505:139": {
+  "src": "1108f0de68",
+  "en": "I'm the one who decided to take you onto the battlefield."
+ },
+ "s505:140": {
+  "src": "608eee8fe0",
+  "en": "Then I should take responsibility until the end."
+ },
+ "s505:141": {
+  "src": "ebde43d57c",
+  "en": "Don't be so stiff about it. All we have to do is make it to {w528}."
+ },
+ "s505:142": {
+  "src": "ba043b00cc",
+  "en": "From there on, things will at least be better than they are now. ...Right?"
+ },
+ "s505:143": {
+  "src": "f95a500e27",
+  "en": "...Yeah, you're right. If we make it to {w528}, they will."
+ },
+ "s505:144": {
+  "src": "1de1bf1da7",
+  "en": "Your path and {c23.k34}'s may have parted, {c23.k23}."
+ },
+ "s505:145": {
+  "src": "f82f353366",
+  "en": "But that doesn't mean that the future's gone."
+ },
+ "s505:146": {
+  "src": "571cabec00",
+  "en": "Let's think about it properly. Let's look for a new future."
+ },
+ "s505:147": {
+  "src": "b73510ea57",
+  "en": "Even if that path is a dead end, are you telling me to take you all along?"
+ },
+ "s505:148": {
+  "src": "bfc3de6178",
+  "en": "It isn't a dead end."
+ },
+ "s505:149": {
+  "src": "b3b0fb2eab",
+  "en": "If it's a dead end, we can think about it from there."
+ },
+ "s505:150": {
+  "src": "db170c84e8",
+  "en": "We could even climb over it, right?"
+ },
+ "s505:151": {
+  "src": "f04e66e0a2",
+  "en": "...{c23.k21}..."
+ },
+ "s505:152": {
+  "src": "1821de391a",
+  "en": "When I talk with you, it seems like an idiot's work to have thought about it so hard."
+ },
+ "s505:153": {
+  "src": "5efd6162a8",
+  "en": "A-An idiot's work...? I'm thinking about it properly, too!"
+ },
+ "s505:154": {
+  "src": "ae2b1df26f",
+  "en": "Yeah. You're right. It's not a dead end yet. There are still things that I can do."
+ },
+ "s505:155": {
+  "src": "425f1f7b06",
+  "en": "I gave up too soon. I'm the idiot, aren't I?"
+ },
+ "s505:156": {
+  "src": "6a4b37c4a9",
+  "en": "...But..."
+ },
+ "s505:157": {
+  "src": "2df9312bf9",
+  "en": "I came this far because I chose to."
+ },
+ "s505:158": {
+  "src": "090c57331e",
+  "en": "Coming to the battlefield with you, {c23.k23}, and running away with you like this, too, all of it..."
+ },
+ "s505:159": {
+  "src": "7e65f2caa6",
+  "en": "But that's my fault."
+ },
+ "s505:160": {
+  "src": "82360a266f",
+  "en": "No. It's the path that I chose for myself."
+ },
+ "s505:161": {
+  "src": "392075832e",
+  "en": "I'm sure that I would have, however much you were against it, {c23.k23}."
+ },
+ "s505:162": {
+  "src": "23c86e252b",
+  "en": "So please don't think that it's all your responsibility, {c23.k23}."
+ },
+ "s505:163": {
+  "src": "9972b1db67",
+  "en": "I see..."
+ },
+ "s505:164": {
+  "src": "a7e9e0bb88",
+  "en": "You're strong."
+ },
+ "s505:165": {
+  "src": "99b2cc00fb",
+  "en": "When I talk with you, it's strange, but my heart feels lighter."
+ },
+ "s505:166": {
+  "src": "dedd87e126",
+  "en": "I thought that this was the end, and yet it feels as if a path were opening up."
+ },
+ "s505:167": {
+  "src": "4559b55a2c",
+  "en": "I'm the one who should be supporting you at a time like this, really..."
+ },
+ "s505:168": {
+  "src": "8a04a91ab2",
+  "en": "I'm happy if I can help you, {c23.k23}."
+ },
+ "s505:169": {
+  "src": "3cd1fdd355",
+  "en": "And I'd be happy if you supported me when I'm having a hard time, too."
+ },
+ "s505:170": {
+  "src": "fd46420d88",
+  "en": "I'm sure that it's fine for us to help each other like that."
+ },
+ "s505:171": {
+  "src": "d62ebe5819",
+  "en": "{c23.k21}..."
+ },
+ "s505:172": {
+  "src": "77c410bd8b",
+  "en": "Yeah, maybe you're right."
+ },
+ "s505:173": {
+  "src": "0675e5ae9e",
+  "en": "{c18}...Thank you."
+ },
+ "s505:174": {
+  "src": "64acefd008",
+  "en": "Then you really will head for {w528} with us, won't you?"
+ },
+ "s505:175": {
+  "src": "b3e6869557",
+  "en": "Yeah. I'm sorry for making you all worry."
+ },
+ "s505:176": {
+  "src": "621ed780fe",
+  "en": "It'll go on being a hard journey, but will you come with me?"
+ },
+ "s505:177": {
+  "src": "5872371841",
+  "en": "You don't even have to ask, right?"
+ },
+ "s505:178": {
+  "src": "2af0c98770",
+  "en": "Mm."
+ },
+ "s505:179": {
+  "src": "5271c290f7",
+  "en": "We meant to all along, {c23.k23}."
+ },
+ "s505:180": {
+  "src": "aff64b6f80",
+  "en": "I see. ...Thank you."
+ },
+ "s505:181": {
+  "src": "1f0701571a",
+  "en": "Hehe..."
+ },
+ "s505:182": {
+  "src": "ea3fa067ea",
+  "en": "What is it, {c23.k25}?"
+ },
+ "s505:183": {
+  "src": "8b3fa0671d",
+  "en": "Nothing. I was just thinking that even stubborn Kurou can't stand up to his cute betrothed."
+ },
+ "s505:184": {
+  "src": "fd6a95d134",
+  "en": "Wh-What are you saying?! Don't make fun of me!"
+ },
+ "s505:185": {
+  "src": "4c34ec2b09",
+  "en": "I was thinking about it seriously!!"
+ },
+ "s505:186": {
+  "src": "120c75f645",
+  "en": "Yes, I'm sure you were. That's exactly why..."
+ },
+ "s505:187": {
+  "src": "49758663c1",
+  "en": "{c23.k21}, I'm truly glad that you're here."
+ }
+}

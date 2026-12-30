@@ -1,0 +1,206 @@
+{
+ "s387:0": {
+  "src": "0d7d78c639",
+  "en": "What a coincidence, to meet you in a place like this."
+ },
+ "s387:1": {
+  "src": "4c191786a9",
+  "en": "You beat {w30} all by yourself? That's amazing."
+ },
+ "s387:2": {
+  "src": "64bb529b32",
+  "en": "If we'd come a little earlier, you wouldn't have had to fight alone."
+ },
+ "s387:3": {
+  "src": "b3a8a4f64a",
+  "en": "I hope that we can gather a little more information around here..."
+ },
+ "s387:4": {
+  "src": "b4be59993d",
+  "en": "Never mind {c23.k29}, but it's strange that there's no trace of the {w244} at all."
+ },
+ "s387:5": {
+  "src": "970c98f57b",
+  "en": "You may be right..."
+ },
+ "s387:6": {
+  "src": "112f4f9d1b",
+  "en": "...Hm? Someone's coming."
+ },
+ "s387:7": {
+  "src": "0bd7c8b3f1",
+  "en": "O-Oh, you there, it's dangerous up ahead. You'd better not go."
+ },
+ "s387:8": {
+  "src": "bb4f6314ea",
+  "en": "Did something happen?"
+ },
+ "s387:9": {
+  "src": "df15363269",
+  "en": "There were {w30}. A fine warrior who was passing by saved me, but..."
+ },
+ "s387:10": {
+  "src": "62052db8c5",
+  "en": "it's too dangerous to walk around here anymore."
+ },
+ "s387:11": {
+  "src": "a5a60bbb93",
+  "en": "Well, I'll be off. You take care, too."
+ },
+ "s387:12": {
+  "src": "b4d78ff022",
+  "en": "That old man was lucky, huh? He had someone to save him."
+ },
+ "s387:13": {
+  "src": "725ffd35ab",
+  "en": "I wish that we had someone to save us, too."
+ },
+ "s387:14": {
+  "src": "81cb806608",
+  "en": "All you ever think about is taking it easy, {c23.k27}."
+ },
+ "s387:15": {
+  "src": "e766f82e5a",
+  "en": "Ahh, I keep sinking lower and lower as a big brother..."
+ },
+ "s387:16": {
+  "src": "debf6e0482",
+  "en": "Heh."
+ },
+ "s387:17": {
+  "src": "a086dbfaa2",
+  "en": "I wondered who was making all that noise, and it's some faces that I haven't seen in a while."
+ },
+ "s387:18": {
+  "src": "aaddf8d5b7",
+  "en": "Hey, it's been a while."
+ },
+ "s387:19": {
+  "src": "7a06eb9205",
+  "en": "{c23.k22}!"
+ },
+ "s387:20": {
+  "src": "1a8a6d89e8",
+  "en": "{c23.k22}, are you maybe the one who saved that old man just now?"
+ },
+ "s387:21": {
+  "src": "1c535f3865",
+  "en": "Do you have some business in a place like this, too, {c23.k22}?"
+ },
+ "s387:22": {
+  "src": "0ae52d5048",
+  "en": "Just a bit of a bother."
+ },
+ "s387:23": {
+  "src": "7560324c3d",
+  "en": "Well, I couldn't just leave them alone. I drove them off."
+ },
+ "s387:24": {
+  "src": "a5d8b50ac4",
+  "en": "Couldn't you have left a few for us?"
+ },
+ "s387:25": {
+  "src": "99f3967352",
+  "en": "Haha, sorry. I guess I stole your big scene."
+ },
+ "s387:26": {
+  "src": "e7077a6a2e",
+  "en": "Don't be stupid. I'm plenty for that lot."
+ },
+ "s387:27": {
+  "src": "45599f2bed",
+  "en": "You make it look so easy. That's amazing!"
+ },
+ "s387:28": {
+  "src": "3763c90576",
+  "en": "...Geez, {c23.k27}, you're as smooth as ever."
+ },
+ "s387:29": {
+  "src": "6758b44843",
+  "en": "So, what about you guys? Why did you come this deep into the mountains?"
+ },
+ "s387:30": {
+  "src": "0fe9289940",
+  "en": "...We heard that the {w244} have a plan to make more {w30} here at {w50}."
+ },
+ "s387:31": {
+  "src": "adadfbb2b5",
+  "en": "Don't you know anything about it, {c23.k22}?"
+ },
+ "s387:32": {
+  "src": "788a3f6c47",
+  "en": "Me?"
+ },
+ "s387:33": {
+  "src": "0722e8f29c",
+  "en": "Yeah, if you got here before us, haven't you heard some rumors?"
+ },
+ "s387:34": {
+  "src": "b523983ebb",
+  "en": "...They say that a guy called {w17} is here at {w50}."
+ },
+ "s387:35": {
+  "src": "d41c9f9a76",
+  "en": "It looks like {c23.k39} means to make more {w30} here, and have them attack {w46} and {w47}."
+ },
+ "s387:36": {
+  "src": "a1f1d299b7",
+  "en": "I see... Then we really do have to put stopping the {w244} before Sensei."
+ },
+ "s387:37": {
+  "src": "183bd5bbb4",
+  "en": "Come to think of it, I don't see {c23.k29}. Isn't he back yet?"
+ },
+ "s387:38": {
+  "src": "499543cfce",
+  "en": "We came to {w50} because {c23.k29} might be here."
+ },
+ "s387:39": {
+  "src": "2ef61d8ac3",
+  "en": "We heard that there was someone like {c23.k29} heading north from {w46}."
+ },
+ "s387:40": {
+  "src": "ae0b6860f9",
+  "en": "They say that {c23.k29} has come here, too."
+ },
+ "s387:41": {
+  "src": "dfc645dd6b",
+  "en": "He's probably trying to stop the {w244}'s scheme by himself, just like you."
+ },
+ "s387:42": {
+  "src": "2d99e025de",
+  "en": "Huh... {c23.k29}... I've got one idea."
+ },
+ "s387:43": {
+  "src": "af1d455660",
+  "en": "I heard a rumor that an {w379} appeared at {w106}, in the east."
+ },
+ "s387:44": {
+  "src": "d610411c72",
+  "en": "It could also be an {w30} of the {w244}. I was on my way to make sure, but..."
+ },
+ "s387:45": {
+  "src": "1c941baa95",
+  "en": "It may be {c23.k29}..."
+ },
+ "s387:46": {
+  "src": "2598b1176d",
+  "en": "Isn't there anything else strange, or any talk of someone seeing the {w244}?"
+ },
+ "s387:47": {
+  "src": "2c36e7c976",
+  "en": "Nothing in particular. There wasn't anything at {w104} or {w105}, up ahead."
+ },
+ "s387:48": {
+  "src": "813188c593",
+  "en": "Then shall we go to {w106}? It seems to be our only clue."
+ },
+ "s387:49": {
+  "src": "cacfa9c437",
+  "en": "(If we go to {w106}, maybe we'll find out where {c23.k29} is...)"
+ },
+ "s387:50": {
+  "src": "f4b4cfaf87",
+  "en": "We finally have some news of Sensei. Let's go to {w106}, and make sure."
+ }
+}

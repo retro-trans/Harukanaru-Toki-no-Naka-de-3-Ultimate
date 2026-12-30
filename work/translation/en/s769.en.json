@@ -1,0 +1,46 @@
+{
+ "s769:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s769:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s769:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s769:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s769:4": {
+  "src": "9f2fb404b7",
+  "en": "Kagetoki, Final Chapter"
+ },
+ "s769:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s769:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s769:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s769:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s769:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s769:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ }
+}

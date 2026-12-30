@@ -1,0 +1,542 @@
+{
+ "s085:0": {
+  "src": "65bdff90db",
+  "en": "Don't fight in a place like this, you two!!"
+ },
+ "s085:1": {
+  "src": "0e97773479",
+  "en": "I-I'm going back to the others..."
+ },
+ "s085:2": {
+  "src": "81afdb789b",
+  "en": "Because you were covering for us... right?"
+ },
+ "s085:3": {
+  "src": "51900d7b13",
+  "en": "Because you pushed us in... right?"
+ },
+ "s085:4": {
+  "src": "8b9e8af8eb",
+  "en": "I don't remember..."
+ },
+ "s085:5": {
+  "src": "2dd805f3ee",
+  "en": "{c23.k22}, what should we do?"
+ },
+ "s085:6": {
+  "src": "c9ef57c1ce",
+  "en": "Wait, {c23.k26}! I'm coming, too."
+ },
+ "s085:7": {
+  "src": "73dfebc62a",
+  "en": "Shall we go home soon? We've seen enough of the waterfall."
+ },
+ "s085:8": {
+  "src": "224cd3b2c3",
+  "en": "Thank you. I'm glad you were here with me, {c23.k22}."
+ },
+ "s085:9": {
+  "src": "6d49ca2470",
+  "en": "It's dangerous, so let's hurry back."
+ },
+ "s085:10": {
+  "src": "795c8a9af7",
+  "en": "I'm sorry for causing trouble..."
+ },
+ "s085:11": {
+  "src": "be1f83c633",
+  "en": "This really is a big waterfall."
+ },
+ "s085:12": {
+  "src": "31019ff788",
+  "en": "Yes. You can see why it's the {w380} of {w94}."
+ },
+ "s085:13": {
+  "src": "828ace8df8",
+  "en": "Is it anything to be that thankful for?"
+ },
+ "s085:14": {
+  "src": "5386b2b478",
+  "en": "You're not even interested in waterfalls."
+ },
+ "s085:15": {
+  "src": "49a0e473b5",
+  "en": "Leave me alone."
+ },
+ "s085:16": {
+  "src": "9119d35303",
+  "en": "{c23.k26}, there's something I've wanted to ask you for a while."
+ },
+ "s085:17": {
+  "src": "6fa4fa913f",
+  "en": "You're just going along with everything she says, aren't you? You spoil her."
+ },
+ "s085:18": {
+  "src": "2206942293",
+  "en": "--I told you to leave me alone!"
+ },
+ "s085:19": {
+  "src": "6058c0432d",
+  "en": "It has nothing to do with you, {c23.k22}. It's none of your business, so keep quiet."
+ },
+ "s085:20": {
+  "src": "3cbc770aff",
+  "en": "What's with you? It's nothing to get that angry about."
+ },
+ "s085:21": {
+  "src": "53757169c9",
+  "en": "(Uh-oh...! Th-They're suddenly fighting in a place like this!)"
+ },
+ "s085:22": {
+  "src": "50ac265e03",
+  "en": "Senpai! The ground's wet around here, so if you run--"
+ },
+ "s085:23": {
+  "src": "ca6abd83f1",
+  "en": "O-Ow..."
+ },
+ "s085:24": {
+  "src": "8ebc5c3ce6",
+  "en": "That was some fall. Can you stand up?"
+ },
+ "s085:25": {
+  "src": "d254670da8",
+  "en": "Y-Yeah... It hurt, but I don't think I'm badly injured."
+ },
+ "s085:26": {
+  "src": "402345ba85",
+  "en": "Are you really all right? Let's have {c23.k25} take a look later, just in case."
+ },
+ "s085:27": {
+  "src": "5c262cba65",
+  "en": "Yeah... Let's do that."
+ },
+ "s085:28": {
+  "src": "2cc6a99c4d",
+  "en": "(Somehow, their fight just fizzled out...)"
+ },
+ "s085:29": {
+  "src": "bd64a56c3f",
+  "en": "(Ouch... It cost me a lot of pain, though...)"
+ },
+ "s085:30": {
+  "src": "d6b5c5a950",
+  "en": "--Senpai... I'm... sorry."
+ },
+ "s085:31": {
+  "src": "a2cff0499e",
+  "en": "--{c23.k21}... Y-Yeah... You're right."
+ },
+ "s085:32": {
+  "src": "35cd542aba",
+  "en": "...As long as you understand."
+ },
+ "s085:33": {
+  "src": "21a3472647",
+  "en": "We came all this way to relax, so no fighting. Okay?"
+ },
+ "s085:34": {
+  "src": "aeb810ec43",
+  "en": "I know... Well, um... Sorry, {c23.k26}."
+ },
+ "s085:35": {
+  "src": "e1d049f24b",
+  "en": "No... I think I was short on patience, too."
+ },
+ "s085:36": {
+  "src": "46461a98f9",
+  "en": "Then you've made up."
+ },
+ "s085:37": {
+  "src": "9f6036c170",
+  "en": "(Honestly... They're brothers, but sometimes they suddenly don't get along.)"
+ },
+ "s085:38": {
+  "src": "10d79f64c3",
+  "en": "(Or maybe it's because they're brothers...?)"
+ },
+ "s085:39": {
+  "src": "0a57820444",
+  "en": "But, you know, a waterfall like this reminds me of a trip we took as kids."
+ },
+ "s085:40": {
+  "src": "4d56acdfaa",
+  "en": "Oh, the one where our family went together with Senpai's family?"
+ },
+ "s085:41": {
+  "src": "1eff77274c",
+  "en": "It wasn't as big a waterfall as this, but we did play in the water."
+ },
+ "s085:42": {
+  "src": "f6fd380b72",
+  "en": "We did go on a few trips together, but..."
+ },
+ "s085:43": {
+  "src": "9ac4be9420",
+  "en": "Did we go to a waterfall? I don't really remember."
+ },
+ "s085:44": {
+  "src": "b8bf9bcbab",
+  "en": "When was that? If I remember right..."
+ },
+ "s085:45": {
+  "src": "60a46b3d26",
+  "en": "I'd only just started kindergarten."
+ },
+ "s085:46": {
+  "src": "5c24941cf3",
+  "en": "Right, right, that's it."
+ },
+ "s085:47": {
+  "src": "85fe2643a9",
+  "en": "It was a long time ago. It's no wonder that you don't remember, Senpai."
+ },
+ "s085:48": {
+  "src": "23c0a4d8d8",
+  "en": "All three of us fell in the river that time and got soaking wet."
+ },
+ "s085:49": {
+  "src": "1601887ec9",
+  "en": "And I got a real scolding for it."
+ },
+ "s085:50": {
+  "src": "43627bbe2f",
+  "en": "I think you got scolded, {c23.k22}..."
+ },
+ "s085:51": {
+  "src": "b6ea77d2f1",
+  "en": "Huh. I'm surprised you remember a detail like that."
+ },
+ "s085:52": {
+  "src": "e9ef46173a",
+  "en": "{c23.k22}, you took our snacks afterward and ate them."
+ },
+ "s085:53": {
+  "src": "b9589de0e3",
+  "en": "You said it was the price for getting scolded all by yourself."
+ },
+ "s085:54": {
+  "src": "4e44aeabc5",
+  "en": "Did I?"
+ },
+ "s085:55": {
+  "src": "01688206f2",
+  "en": "I don't remember that part at all."
+ },
+ "s085:56": {
+  "src": "539ed72692",
+  "en": "You're as quick as ever to forget anything inconvenient."
+ },
+ "s085:57": {
+  "src": "e0d6b66815",
+  "en": "Still holding a grudge over food? Scary."
+ },
+ "s085:58": {
+  "src": "76f7b415ac",
+  "en": "(I'm glad... They really do get along.)"
+ },
+ "s085:59": {
+  "src": "f12de6af63",
+  "en": "It's nice to talk about old times. While we're at it, want to fall in the pool again?"
+ },
+ "s085:60": {
+  "src": "47409f14f5",
+  "en": "{c23.k22}! What kind of stupid..."
+ },
+ "s085:61": {
+  "src": "eddbce29eb",
+  "en": "Let's leave {c23.k22} here and go somewhere safe."
+ },
+ "s085:62": {
+  "src": "77e398d415",
+  "en": "Huh...? Aren't you mixing me up with somebody else?"
+ },
+ "s085:63": {
+  "src": "43261db914",
+  "en": "If it was {c23.k22} as a kid, I wouldn't put it past him..."
+ },
+ "s085:64": {
+  "src": "1d86a0108e",
+  "en": "Don't tell me you did it without my knowing..."
+ },
+ "s085:65": {
+  "src": "92e1116f82",
+  "en": "You two... You're set on making me the bad guy no matter what, aren't you?"
+ },
+ "s085:66": {
+  "src": "95777a23e1",
+  "en": "You always behave badly, {c23.k22}. That's why people suspect you."
+ },
+ "s085:67": {
+  "src": "c544b3bd19",
+  "en": "...Man. Am I the boy who cried wolf?"
+ },
+ "s085:68": {
+  "src": "8a85b0fb2c",
+  "en": "You got scolded...? I don't remember that at all."
+ },
+ "s085:69": {
+  "src": "e83676dc7c",
+  "en": "It can't be helped. {c23.k22} was the only one who got scolded."
+ },
+ "s085:70": {
+  "src": "3cf018288d",
+  "en": "...?"
+ },
+ "s085:71": {
+  "src": "05f7b76c26",
+  "en": "You've really forgotten, haven't you?"
+ },
+ "s085:72": {
+  "src": "e113184ffa",
+  "en": "Oh! You think I'm hopeless, don't you?!"
+ },
+ "s085:73": {
+  "src": "de275304c7",
+  "en": "{c23.k22}, stop teasing {c23.k21}."
+ },
+ "s085:74": {
+  "src": "566bd3032e",
+  "en": "Hahaha! That's one thing about you two that's never changed."
+ },
+ "s085:75": {
+  "src": "09e43a3151",
+  "en": "Right, I'm the only one who's gotten older."
+ },
+ "s085:76": {
+  "src": "d41a3908d2",
+  "en": "Of course you haven't changed."
+ },
+ "s085:77": {
+  "src": "348f45a3bf",
+  "en": "Honestly... You're the one who's changed too much, {c23.k22}."
+ },
+ "s085:78": {
+  "src": "43f9a964ef",
+  "en": "(Heh, maybe they really do get along.)"
+ },
+ "s085:79": {
+  "src": "61159b9a72",
+  "en": "{c23.k21}, you've really forgotten, haven't you...?"
+ },
+ "s085:80": {
+  "src": "f30a0ccd8c",
+  "en": "Want to try falling in the pool again? You might get a flashback."
+ },
+ "s085:81": {
+  "src": "1614426d60",
+  "en": "{c23.k22}! What are you saying?"
+ },
+ "s085:82": {
+  "src": "236928e2e7",
+  "en": "{c23.k21}, let's leave him here and go somewhere safe."
+ },
+ "s085:83": {
+  "src": "09fb1cbc49",
+  "en": "Oh, {c23.k26}'s leaving..."
+ },
+ "s085:84": {
+  "src": "7407dc4a47",
+  "en": "Don't worry about it. He'll be back soon enough."
+ },
+ "s085:85": {
+  "src": "c3f8049b5a",
+  "en": "I hope so..."
+ },
+ "s085:86": {
+  "src": "cf3d0c7f3b",
+  "en": "(Huh...? My feet...)"
+ },
+ "s085:87": {
+  "src": "a41229e40a",
+  "en": "Senpai!"
+ },
+ "s085:88": {
+  "src": "222ccf133d",
+  "en": "Waaah!"
+ },
+ "s085:89": {
+  "src": "90e1fec5dc",
+  "en": "You'd better worry about yourself before you worry about other people."
+ },
+ "s085:90": {
+  "src": "6b6ade68cb",
+  "en": "...Man, don't go and make my joke come true."
+ },
+ "s085:91": {
+  "src": "3f760036fd",
+  "en": "Th... Thank you, {c23.k22}."
+ },
+ "s085:92": {
+  "src": "6237f29015",
+  "en": "Or did you really mean to cool off by falling in the pool?"
+ },
+ "s085:93": {
+  "src": "e5cc976fe6",
+  "en": "O-Of course I didn't. My foot just slipped."
+ },
+ "s085:94": {
+  "src": "1712c337a1",
+  "en": "I figured. Okay, can you stand on your own?"
+ },
+ "s085:95": {
+  "src": "5c4c4e6c91",
+  "en": "Um... well... Yeah. I think I'm okay."
+ },
+ "s085:96": {
+  "src": "4aa11b6e7c",
+  "en": "Be careful. The ground's wet, so it's slippery."
+ },
+ "s085:97": {
+  "src": "bf12c6c1ff",
+  "en": "Phew... I didn't know what was going to happen."
+ },
+ "s085:98": {
+  "src": "eda4b4118e",
+  "en": "That's my line. Well, that was bad luck."
+ },
+ "s085:99": {
+  "src": "9b17e6e7e6",
+  "en": "If you hadn't been here, {c23.k22}, I'm sure I'd have fallen in..."
+ },
+ "s085:100": {
+  "src": "16e6bc8dc8",
+  "en": "You were lucky today. If you'd been alone, you'd be soaking wet by now."
+ },
+ "s085:101": {
+  "src": "12997e43c5",
+  "en": "Trouble? What trouble?"
+ },
+ "s085:102": {
+  "src": "a49982a8a7",
+  "en": "Well... you had to hold me up, and I must have startled you..."
+ },
+ "s085:103": {
+  "src": "2242986814",
+  "en": "That's nothing to apologize for. You didn't do it on purpose."
+ },
+ "s085:104": {
+  "src": "886da39eba",
+  "en": "You're right. It'd be dangerous if you slipped again."
+ },
+ "s085:105": {
+  "src": "75e9619c19",
+  "en": "Yeah. I'd rather not get dragged into the pool along with you."
+ },
+ "s085:106": {
+  "src": "95820cec59",
+  "en": "It looks like you're safe, Senpai. Then I'll go on back ahead of you."
+ },
+ "s085:107": {
+  "src": "1b4f06c56a",
+  "en": "Oh... {c23.k26} went home."
+ },
+ "s085:108": {
+  "src": "70d17ab243",
+  "en": "He just wanders off like that sometimes, too, doesn't he?"
+ },
+ "s085:109": {
+  "src": "467b862767",
+  "en": "Maybe so. When the three of us are together like this..."
+ },
+ "s085:110": {
+  "src": "013f90ceb0",
+  "en": "even that hasn't changed from before..."
+ },
+ "s085:111": {
+  "src": "dd9e8ff0f2",
+  "en": "It's not just today. You've been helping me since we were little, {c23.k22}."
+ },
+ "s085:112": {
+  "src": "349590a9b2",
+  "en": "Hm? You mean when we were kids?"
+ },
+ "s085:113": {
+  "src": "ca95d49afd",
+  "en": "Hm? Are you talking about that waterfall when we were kids?"
+ },
+ "s085:114": {
+  "src": "32815e3b23",
+  "en": "I was the one who slipped that time."
+ },
+ "s085:115": {
+  "src": "d7565f08ec",
+  "en": "You and {c23.k26} panicked and fell in the river trying to save me."
+ },
+ "s085:116": {
+  "src": "ffb14d7417",
+  "en": "Then you two started crying that you'd been told not to go in the river..."
+ },
+ "s085:117": {
+  "src": "6421a67924",
+  "en": "So I said I'd pushed you in, and that settled it."
+ },
+ "s085:118": {
+  "src": "bea29c858c",
+  "en": "But then you got scolded for nothing, {c23.k22}."
+ },
+ "s085:119": {
+  "src": "fe48eb316c",
+  "en": "It beats having all three of us scolded, right?"
+ },
+ "s085:120": {
+  "src": "ccebe3e981",
+  "en": "Well, it was still my fault in the end."
+ },
+ "s085:121": {
+  "src": "6b63f98545",
+  "en": "Anyway, it was a long time ago. There's no point in digging it up now."
+ },
+ "s085:122": {
+  "src": "3caf43a588",
+  "en": "But I'm glad we're childhood friends, {c23.k22}."
+ },
+ "s085:123": {
+  "src": "beebc69224",
+  "en": "What's gotten into you? Flattery won't get you anything."
+ },
+ "s085:124": {
+  "src": "0a97b6574f",
+  "en": "I can't even imagine us not being childhood friends."
+ },
+ "s085:125": {
+  "src": "fc5205bcde",
+  "en": "You and me, always together. That was just how things were."
+ },
+ "s085:126": {
+  "src": "7c91d136cf",
+  "en": "If we stay here too long, the spray will get us wet. Let's go home."
+ },
+ "s085:127": {
+  "src": "e5d7482763",
+  "en": "Oh, {c23.k26}, so this is where you were."
+ },
+ "s085:128": {
+  "src": "b6b5bf9347",
+  "en": "Sorry for going back on my own. And I was being childish, too."
+ },
+ "s085:129": {
+  "src": "2c188fb5c9",
+  "en": "Don't apologize for every little thing. It's depressing."
+ },
+ "s085:130": {
+  "src": "701b91c142",
+  "en": "All right... I won't apologize to you anymore, Masaomi."
+ },
+ "s085:131": {
+  "src": "19ab8f561f",
+  "en": "(Well, they say the closer you are, the more you fight...)"
+ },
+ "s085:132": {
+  "src": "8b4d59303a",
+  "en": "(Maybe I shouldn't worry about it.)"
+ },
+ "s085:133": {
+  "src": "f52cdccc28",
+  "en": "You're right. {c23.k26}, we're going home."
+ },
+ "s085:134": {
+  "src": "2ef20faeca",
+  "en": "All right. If you say so, {c23.k21}, let's go back."
+ }
+}

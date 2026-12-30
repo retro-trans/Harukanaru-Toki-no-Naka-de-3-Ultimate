@@ -1,0 +1,474 @@
+{
+ "s604:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s604:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s604:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s604:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s604:4": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s604:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s604:6": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s604:7": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s604:8": {
+  "src": "7c7ac71c44",
+  "en": "All that's left is to go on, so that we'll have no regrets."
+ },
+ "s604:9": {
+  "src": "61b2203112",
+  "en": "Even the air around us feels tense."
+ },
+ "s604:10": {
+  "src": "334cf37deb",
+  "en": "I never thought that we'd end up fighting {c23.k36}."
+ },
+ "s604:11": {
+  "src": "4bae48d6c8",
+  "en": "Let's defeat {c23.k36}, and seal the root of all this evil."
+ },
+ "s604:12": {
+  "src": "d0b0d76f69",
+  "en": "To give peace to all of the {w30}."
+ },
+ "s604:13": {
+  "src": "69b0217015",
+  "en": "So that {c23.k28} can truly be free."
+ },
+ "s604:14": {
+  "src": "7dcbd6052c",
+  "en": "...Please... rest in peace."
+ },
+ "s604:15": {
+  "src": "f538567b3b",
+  "en": "{c23.k28}, so this is where you were."
+ },
+ "s604:16": {
+  "src": "6c10a63041",
+  "en": "...Hm? There are flowers on the water...?"
+ },
+ "s604:17": {
+  "src": "d5d3a6d5ec",
+  "en": "...I thought that they might comfort the people and the {w30} who vanished into the sea in the last battle..."
+ },
+ "s604:18": {
+  "src": "14da8a2f85",
+  "en": "You're right... I'd like to offer them flowers, at least."
+ },
+ "s604:19": {
+  "src": "9852eee388",
+  "en": "{c23.k28}, may I put this flower in the sea with my own hand?"
+ },
+ "s604:20": {
+  "src": "5acb41e9a3",
+  "en": "...Please do. If it is a flower from {c23.k21}, they will all be glad."
+ },
+ "s604:21": {
+  "src": "86dd250d2e",
+  "en": "Thank you..."
+ },
+ "s604:22": {
+  "src": "9535cc0af0",
+  "en": "I think that you know it, but the fight is not over."
+ },
+ "s604:23": {
+  "src": "4e1f7c596c",
+  "en": "{c23.k29}."
+ },
+ "s604:24": {
+  "src": "6f662a1e56",
+  "en": "{c23.k36} is giving birth to {w30} even now."
+ },
+ "s604:25": {
+  "src": "007131fa9c",
+  "en": "Yes... Unless we defeat {c23.k36}, the {w30} will go on increasing..."
+ },
+ "s604:26": {
+  "src": "335ecdce6a",
+  "en": "Unless we stop {c23.k36} at {w56}, true peace will not come."
+ },
+ "s604:27": {
+  "src": "a15230730b",
+  "en": "Who's at {w56}, besides {c23.k36}?"
+ },
+ "s604:28": {
+  "src": "a860e09248",
+  "en": "We don't know. There may be no one there but {c23.k36}."
+ },
+ "s604:29": {
+  "src": "f081c7854b",
+  "en": "No one-- at all?"
+ },
+ "s604:30": {
+  "src": "bfefc6f99b",
+  "en": "Yeah. ...It was while we were fighting {c23.k33}."
+ },
+ "s604:31": {
+  "src": "d193748f7c",
+  "en": "It seems that there was a {w244} fleet that left {w131}."
+ },
+ "s604:32": {
+  "src": "8a642403d0",
+  "en": "The fleet was led by {w249}, and fled to some faraway land, it seems."
+ },
+ "s604:33": {
+  "src": "37f2a26942",
+  "en": "{w311} and the {w263} have vanished without a trace, too, along with the {w244}."
+ },
+ "s604:34": {
+  "src": "bfe5393612",
+  "en": "Then-- there is no one left of my clan anymore..."
+ },
+ "s604:35": {
+  "src": "9671439500",
+  "en": "At the least, we don't know where the living {w244} went."
+ },
+ "s604:36": {
+  "src": "1bb455f2ac",
+  "en": "{c18}I... see. {c19}"
+ },
+ "s604:37": {
+  "src": "a083515135",
+  "en": "{c23.k28}?"
+ },
+ "s604:38": {
+  "src": "617fabe925",
+  "en": "No, forgive me... I--"
+ },
+ "s604:39": {
+  "src": "9de6fb6e85",
+  "en": "I felt glad. I betrayed my clan, and yet I dare to think such a thing..."
+ },
+ "s604:40": {
+  "src": "5389af1d47",
+  "en": "I think that it's a good thing."
+ },
+ "s604:41": {
+  "src": "ba597f8121",
+  "en": "The people who ran away aren't our enemies anymore."
+ },
+ "s604:42": {
+  "src": "1815afbd20",
+  "en": "It is as {c23.k21} says. There is nothing to be ashamed of."
+ },
+ "s604:43": {
+  "src": "99b61870a5",
+  "en": "If they were able to escape, it's only because {c23.k33} stayed behind and fought."
+ },
+ "s604:44": {
+  "src": "1f7d52f00c",
+  "en": "--Then from the start, {c23.k33}... meant to do that?"
+ },
+ "s604:45": {
+  "src": "4fe6e42116",
+  "en": "I wonder... I don't know as much as that."
+ },
+ "s604:46": {
+  "src": "57a3a49cca",
+  "en": "The truth sank to the bottom of this sea, together with {c23.k33}."
+ },
+ "s604:47": {
+  "src": "43d6d33fe3",
+  "en": "Let me see..."
+ },
+ "s604:48": {
+  "src": "aa429146ba",
+  "en": "{c23.k28}, would you give me one of your flowers, too?"
+ },
+ "s604:49": {
+  "src": "b69585f045",
+  "en": "...{c23.k23}?"
+ },
+ "s604:50": {
+  "src": "cec2493e0d",
+  "en": "--I don't want to go on holding grudges and hatred after the war's over."
+ },
+ "s604:51": {
+  "src": "23b6e7be02",
+  "en": "It's just because they're dead that I want to pay my respects to fine warriors..."
+ },
+ "s604:52": {
+  "src": "7e31764830",
+  "en": "If only... all of the dead could be at peace..."
+ },
+ "s604:53": {
+  "src": "20d64f406a",
+  "en": "({c23.k28}...)"
+ },
+ "s604:54": {
+  "src": "1e068bdea9",
+  "en": "Huh. So you picked {w317} as our landing spot on {w56}."
+ },
+ "s604:55": {
+  "src": "d9e71b20e3",
+  "en": "It looks like you've got all sorts of things in mind."
+ },
+ "s604:56": {
+  "src": "9d4f21a53f",
+  "en": "What sort of things...?"
+ },
+ "s604:57": {
+  "src": "73bd95203d",
+  "en": "From what I saw on the map, {w317} can't be seen from {w56} Shrine."
+ },
+ "s604:58": {
+  "src": "a538b913f7",
+  "en": "From here, we climb to the top of {w132}, then go down the mountain path, and make for the {w135}."
+ },
+ "s604:59": {
+  "src": "a7f04fe93e",
+  "en": "Is that it?"
+ },
+ "s604:60": {
+  "src": "051c6db0c4",
+  "en": "Yes, it's just as {c23.k26} points out."
+ },
+ "s604:61": {
+  "src": "5d11a8634c",
+  "en": "That way should be the hardest for {c23.k36} to notice from the {w135}."
+ },
+ "s604:62": {
+  "src": "960b7a4ef4",
+  "en": "...That said, he has the power to create {w30}."
+ },
+ "s604:63": {
+  "src": "0fbd635962",
+  "en": "I don't know how well a plan like this will work on him."
+ },
+ "s604:64": {
+  "src": "02828e0a0c",
+  "en": "While we cross the mountain, {w30} that are bathed in evil energy may attack us."
+ },
+ "s604:65": {
+  "src": "fa0137cb05",
+  "en": "Be on your guard."
+ },
+ "s604:66": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s604:67": {
+  "src": "9e109dd50b",
+  "en": "At last, it's the final battle."
+ },
+ "s604:68": {
+  "src": "2a9cee70de",
+  "en": "We've given it all we've got so far. You haven't got any regrets now, have you?"
+ },
+ "s604:69": {
+  "src": "10c592c2d4",
+  "en": "{c18}You are... right... Regrets..."
+ },
+ "s604:70": {
+  "src": "f413b76987",
+  "en": "It's all right to have regrets, too."
+ },
+ "s604:71": {
+  "src": "36723670bd",
+  "en": "People can't live so cleverly that they never regret anything."
+ },
+ "s604:72": {
+  "src": "47f306f167",
+  "en": "Right, right. It's a finer life than that of a guy who never looks back on what he's done."
+ },
+ "s604:73": {
+  "src": "ca7ea17dc4",
+  "en": "...There's something eerie in the air. It's so quiet... that it's hard to breathe."
+ },
+ "s604:74": {
+  "src": "4f66ab98f6",
+  "en": "At a time like this, I hate that I can halfway sense spirits."
+ },
+ "s604:75": {
+  "src": "9a56d0c505",
+  "en": "I sense things that I don't have to..."
+ },
+ "s604:76": {
+  "src": "53a2ac9baf",
+  "en": "Uwaaaah!"
+ },
+ "s604:77": {
+  "src": "3f6d95dd2b",
+  "en": "{c23.k21}! Something like a tentacle ran past just now."
+ },
+ "s604:78": {
+  "src": "0299e02467",
+  "en": "{c23.k36} is making sure of who has entered this island..."
+ },
+ "s604:79": {
+  "src": "5e619d852e",
+  "en": "We had better be careful."
+ },
+ "s604:80": {
+  "src": "583bd3c24a",
+  "en": "Yes... We're up against someone who should have died long ago..."
+ },
+ "s604:81": {
+  "src": "21136fac5c",
+  "en": "Maybe I'm... lucky to have gotten the chance to fight {c23.k36}."
+ },
+ "s604:82": {
+  "src": "f1dec1e266",
+  "en": "{c23.k36} is the enemy who killed my father, {w369}."
+ },
+ "s604:83": {
+  "src": "72804c5591",
+  "en": "When {c23.k36} fell to a fever, I thought I could never take revenge on a dead man, but..."
+ },
+ "s604:84": {
+  "src": "208fa782e8",
+  "en": "I can avenge my father in this way. I have to... give it all I've got."
+ },
+ "s604:85": {
+  "src": "f3d9924599",
+  "en": "{c23.k23}, just as {c23.k36} is your father's enemy to you..."
+ },
+ "s604:86": {
+  "src": "0e4900cb9a",
+  "en": "to {c23.k36}, too, we are now the enemy who must pay."
+ },
+ "s604:87": {
+  "src": "4cb2113686",
+  "en": "...Ngh..."
+ },
+ "s604:88": {
+  "src": "e426f1ba2f",
+  "en": "Do not let the grudges of the past sweep you away. Look at the present, and go on."
+ },
+ "s604:89": {
+  "src": "4533ad89d9",
+  "en": "...Yes, {c23.k29}. I'll face him with a calm mind."
+ },
+ "s604:90": {
+  "src": "4f8f3fb88d",
+  "en": "Then let us go, {c23.k21}... To the {w135} of {w56}, where {c23.k36} is."
+ },
+ "s604:91": {
+  "src": "18c30afa64",
+  "en": "Yeah. That's where... this fight will really end."
+ },
+ "s604:92": {
+  "src": "8f19d1aa02",
+  "en": "It isn't... just my imagination, after all."
+ },
+ "s604:93": {
+  "src": "f65243523d",
+  "en": "I've had this feeling for a while now that we're being watched."
+ },
+ "s604:94": {
+  "src": "5ffb914e17",
+  "en": "...Is it {c23.k36}?"
+ },
+ "s604:95": {
+  "src": "dde4abc775",
+  "en": "I guess so."
+ },
+ "s604:96": {
+  "src": "1ce7882821",
+  "en": "{c23.k21}... it is coming."
+ },
+ "s604:97": {
+  "src": "f1e5e26bae",
+  "en": "What's coming?"
+ },
+ "s604:98": {
+  "src": "4a070a8e1b",
+  "en": "...Oh!"
+ },
+ "s604:99": {
+  "src": "ede59c91e3",
+  "en": "{c23.k21}, are you all right...?"
+ },
+ "s604:100": {
+  "src": "f83e314d4b",
+  "en": "Yes, it's fine."
+ },
+ "s604:101": {
+  "src": "7092533ef5",
+  "en": "{c23.k36} seems to have let loose a great many {w30} around here..."
+ },
+ "s604:102": {
+  "src": "d9561aafe2",
+  "en": "That is how much he fears {c23.k21}."
+ },
+ "s604:103": {
+  "src": "13eca312fa",
+  "en": "He is on his guard against your power to seal."
+ },
+ "s604:104": {
+  "src": "d5cf4d6f09",
+  "en": "I see. He's that wary of us..."
+ },
+ "s604:105": {
+  "src": "998da87d18",
+  "en": "Then it looks like we can win."
+ },
+ "s604:106": {
+  "src": "df845f141c",
+  "en": "Huh..."
+ },
+ "s604:107": {
+  "src": "ab7eb6fe25",
+  "en": "Huh, is that wrong? Isn't that what it means?"
+ },
+ "s604:108": {
+  "src": "1ce3051aa6",
+  "en": "...No, you are right. One can think of it that way, too. Haha..."
+ },
+ "s604:109": {
+  "src": "7ee29a8f54",
+  "en": "{c23.k28}...!"
+ },
+ "s604:110": {
+  "src": "4f0956be93",
+  "en": "Forgive me... I am grateful that you are not afraid, {c23.k21}."
+ },
+ "s604:111": {
+  "src": "3493e1be1c",
+  "en": "There should be nothing left for me to fear anymore."
+ },
+ "s604:112": {
+  "src": "2a362497f1",
+  "en": "So this is the top of {w132}. --Is that {w56} Shrine that I see down there?"
+ },
+ "s604:113": {
+  "src": "00ebad7ede",
+  "en": "Now, from here, let's go down the mountain in one go."
+ },
+ "s604:114": {
+  "src": "6338c23374",
+  "en": "We're making for the {w135} of {w56} Shrine, where {c23.k36} is creating {w30}."
+ },
+ "s604:115": {
+  "src": "89c6d5de86",
+  "en": "All right. Let's go, everyone."
+ },
+ "s604:116": {
+  "src": "c18676f11e",
+  "en": "Yes. Let us go, {c23.k21}."
+ },
+ "s604:117": {
+  "src": "2ebd05cf5a",
+  "en": "Kiyomori is at the {w135}. Let's head there."
+ }
+}

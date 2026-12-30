@@ -1,0 +1,278 @@
+{
+ "s285:0": {
+  "src": "2d2d7127d6",
+  "en": "All right. I accept your challenge."
+ },
+ "s285:1": {
+  "src": "982f5307e3",
+  "en": "Do we have to fight... no matter what?"
+ },
+ "s285:2": {
+  "src": "414242f3f8",
+  "en": "I won't give up! We can still fight, can't we, {c23.k26}?"
+ },
+ "s285:3": {
+  "src": "87fd7eff80",
+  "en": "It's no use... We can't win the way we are now..."
+ },
+ "s285:4": {
+  "src": "9aa556ad4f",
+  "en": "{c23.k40}... What is that sound? Has the enemy come that close?"
+ },
+ "s285:5": {
+  "src": "8b8d262759",
+  "en": "Yes... But everyone will protect you, {c23.k41}."
+ },
+ "s285:6": {
+  "src": "94d748ae1b",
+  "en": "Where did {c23.k36} go?"
+ },
+ "s285:7": {
+  "src": "e9c02b3e81",
+  "en": "To protect the {w244} ships, he has gone to the {w375}."
+ },
+ "s285:8": {
+  "src": "621e513f32",
+  "en": "--Let us wait quietly, so that we do not disturb those who are fighting."
+ },
+ "s285:9": {
+  "src": "5146c5b2ed",
+  "en": "...The sound is getting louder. Are we losing?"
+ },
+ "s285:10": {
+  "src": "5924a66189",
+  "en": "{c23.k41}-- It is all right. It is all right."
+ },
+ "s285:11": {
+  "src": "63b7ba0683",
+  "en": "The {w244} clan will protect you, {c23.k41}, whatever happens."
+ },
+ "s285:12": {
+  "src": "bc5dd96a75",
+  "en": "Yes, I believe in everyone."
+ },
+ "s285:13": {
+  "src": "06da288e31",
+  "en": "In {c23.k33}, and {c23.k38}, too. And {c23.k22} will come, will he not?"
+ },
+ "s285:14": {
+  "src": "a9c0fe4171",
+  "en": "Yes, he will. It is only that... {w131} is quite far away..."
+ },
+ "s285:15": {
+  "src": "eb1da3c91c",
+  "en": "Oh, {c23.k33}, {c23.k38}."
+ },
+ "s285:16": {
+  "src": "579811025f",
+  "en": "The army of the {w245} is charging in."
+ },
+ "s285:17": {
+  "src": "3f74c456a2",
+  "en": "It is dangerous here. {c23.k40}, please go to the {w375} with {c23.k41}."
+ },
+ "s285:18": {
+  "src": "cd6a5f1c26",
+  "en": "--Very well."
+ },
+ "s285:19": {
+  "src": "43f252d068",
+  "en": "{c23.k33}, I leave the two of them in your care."
+ },
+ "s285:20": {
+  "src": "1cb59e506f",
+  "en": "Understood. Now, let us go, {c23.k40}, {c23.k41}."
+ },
+ "s285:21": {
+  "src": "2568767bbe",
+  "en": "I am fine. Protect {c23.k40} well."
+ },
+ "s285:22": {
+  "src": "70c708c452",
+  "en": "...Yes, without fail."
+ },
+ "s285:23": {
+  "src": "b4a6e989d5",
+  "en": "And you, {c23.k38}?"
+ },
+ "s285:24": {
+  "src": "6ed48e8cec",
+  "en": "I mean to stand my ground here, and meet those wretches of the {w245}."
+ },
+ "s285:25": {
+  "src": "d9abd77f59",
+  "en": "Now, make haste!"
+ },
+ "s285:26": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s285:27": {
+  "src": "98246b8688",
+  "en": "{c23.k21}, there is someone in front of the {w122}."
+ },
+ "s285:28": {
+  "src": "7c810abe3c",
+  "en": "That's a {w244} general. He looks like someone with a name..."
+ },
+ "s285:29": {
+  "src": "4f54a4126c",
+  "en": "Let those who are far hear my voice! Let those who are near see me with their own eyes!"
+ },
+ "s285:30": {
+  "src": "59898c30d9",
+  "en": "I am Tadanori, son of Taira no Tadamori, {w283}!"
+ },
+ "s285:31": {
+  "src": "970008eb46",
+  "en": "The general of the {w244} has come to challenge us himself, to do a warrior's duty to the last."
+ },
+ "s285:32": {
+  "src": "975924afbf",
+  "en": "It's only right that I accept."
+ },
+ "s285:33": {
+  "src": "91dcacacd1",
+  "en": "So it's a warrior's courtesy to accept the challenge..."
+ },
+ "s285:34": {
+  "src": "0cb1c68f18",
+  "en": "You must be the general of the {w244}, Lord Tadanori, {w283}."
+ },
+ "s285:35": {
+  "src": "6eb2a6cb8b",
+  "en": "I am {c21} {c20}, the {w477}. I challenge you to a fight."
+ },
+ "s285:36": {
+  "src": "cfb43141dc",
+  "en": "Oh, how gallant! You are a warrior indeed."
+ },
+ "s285:37": {
+  "src": "f47526b88f",
+  "en": "You are a worthy opponent. Come, let us fight fair and square!"
+ },
+ "s285:38": {
+  "src": "ba1f151553",
+  "en": "What are you saying?! As a warrior, I can't be so discourteous!"
+ },
+ "s285:39": {
+  "src": "23dcc1fc0d",
+  "en": "Unless we drive the {w244} out of the {w122} here, this war won't end."
+ },
+ "s285:40": {
+  "src": "7ed4879585",
+  "en": "What is the matter?! Are the {w396}s all cowards who cannot even give their names?"
+ },
+ "s285:41": {
+  "src": "b48e542066",
+  "en": "Then I shall come to you!"
+ },
+ "s285:42": {
+  "src": "a8b10f89a9",
+  "en": "--Ngh, that's Tadanori, the {w283}, for you. He's a tough opponent."
+ },
+ "s285:43": {
+  "src": "9ef7f4d6a8",
+  "en": "(What should I do...? Can we beat {c23.k38}?)"
+ },
+ "s285:44": {
+  "src": "0770498e86",
+  "en": "Yes, I can still... go on."
+ },
+ "s285:45": {
+  "src": "f12d209a2a",
+  "en": "That's a brave general of the {w244} for you. You fought splendidly."
+ },
+ "s285:46": {
+  "src": "e92d6a4137",
+  "en": "But the defense was thin for a place that protects the {w122}."
+ },
+ "s285:47": {
+  "src": "04b0424ebc",
+  "en": "It is over... Make haste, and take my head."
+ },
+ "s285:48": {
+  "src": "b21a9458d0",
+  "en": "No! The fight's already over. If we did something like that now--"
+ },
+ "s285:49": {
+  "src": "b455dc64bf",
+  "en": "Are you telling me to live on in shame?!"
+ },
+ "s285:50": {
+  "src": "de2c9e3fde",
+  "en": "It is what a warrior knows when he takes the field. I was prepared for death long ago."
+ },
+ "s285:51": {
+  "src": "7b67eb90ed",
+  "en": "...Are you saying that death isn't frightening if you're prepared for it?"
+ },
+ "s285:52": {
+  "src": "0017c1629d",
+  "en": "Whether one fears it or not, in war, life and death cannot be avoided."
+ },
+ "s285:53": {
+  "src": "c92db18596",
+  "en": "I am here for a cause that is worth my life. Is it not so for you, young warrior?"
+ },
+ "s285:54": {
+  "src": "eff60d67ef",
+  "en": "For a cause..."
+ },
+ "s285:55": {
+  "src": "27ba58c991",
+  "en": "My cause has been fulfilled. Make haste, and strike me down."
+ },
+ "s285:56": {
+  "src": "874c95940c",
+  "en": "No, no, we can't do that."
+ },
+ "s285:57": {
+  "src": "bbeb2205e7",
+  "en": "The generals we capture are to be sent to {w47}, and not struck down."
+ },
+ "s285:58": {
+  "src": "6508a7222c",
+  "en": "I see... This body is already yours. Do as you like with it."
+ },
+ "s285:59": {
+  "src": "da0eb3d7f0",
+  "en": "For something that's worth your life... huh?"
+ },
+ "s285:60": {
+  "src": "8bd4ad9fc9",
+  "en": "Is everyone who's on this battlefield... prepared to die?"
+ },
+ "s285:61": {
+  "src": "d1fc2c981e",
+  "en": "I have a report! {w311} and {w18} have already escaped from the {w122}!"
+ },
+ "s285:62": {
+  "src": "4724adfefc",
+  "en": "They seem to have headed for the {w375}, the {w244}'s hidden harbor on the shore across from {w54}!"
+ },
+ "s285:63": {
+  "src": "f148c18e4c",
+  "en": "I see. So that's why {c23.k38} looked so satisfied."
+ },
+ "s285:64": {
+  "src": "967b84f61e",
+  "en": "But if we go after them right now, we should have a chance to drive the {w244} into our ambush."
+ },
+ "s285:65": {
+  "src": "7bca8087fa",
+  "en": "We'll secure {c23.k41}, and win back the {w263}. Hurry."
+ },
+ "s285:66": {
+  "src": "41c09a10dc",
+  "en": "You're right... To end the war, all we can do is go forward."
+ },
+ "s285:67": {
+  "src": "888bff2a24",
+  "en": "--And be prepared for it."
+ },
+ "s285:68": {
+  "src": "f645e43f7f",
+  "en": "This is where the {w244} are running to. Let's hurry after them."
+ }
+}

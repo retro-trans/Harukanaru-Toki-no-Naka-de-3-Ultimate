@@ -1,0 +1,582 @@
+{
+ "s052:0": {
+  "src": "26bdae2fce",
+  "en": "Well... take care."
+ },
+ "s052:1": {
+  "src": "c112b09b9f",
+  "en": "That's so selfish!"
+ },
+ "s052:2": {
+  "src": "e4a596e338",
+  "en": "This isn't goodbye, is it?"
+ },
+ "s052:3": {
+  "src": "c112b09b9f",
+  "en": "That's so selfish!"
+ },
+ "s052:4": {
+  "src": "e4a596e338",
+  "en": "This isn't goodbye, is it?"
+ },
+ "s052:5": {
+  "src": "6f633062ce",
+  "en": "Should we come along and see them home, too?"
+ },
+ "s052:6": {
+  "src": "7f6bcc2683",
+  "en": "(What do I do?! It'll be terrible if they find out who they are!)"
+ },
+ "s052:7": {
+  "src": "aa9c95f982",
+  "en": "Are you suspicious of people {c23.k22} knows?"
+ },
+ "s052:8": {
+  "src": "871fae49db",
+  "en": "Aren't you ashamed, scaring a child like that?!"
+ },
+ "s052:9": {
+  "src": "8823d393c1",
+  "en": "You could just ask them normally."
+ },
+ "s052:10": {
+  "src": "aa9c95f982",
+  "en": "Are you suspicious of people {c23.k22} knows?"
+ },
+ "s052:11": {
+  "src": "9623544d0b",
+  "en": "Aren't you ashamed, scaring a child like that?"
+ },
+ "s052:12": {
+  "src": "ef157710f7",
+  "en": "--!! That can't be..."
+ },
+ "s052:13": {
+  "src": "fc68a62162",
+  "en": "--What?! {c23.k22}, what's the matter? Wait!"
+ },
+ "s052:14": {
+  "src": "ec8b1765c2",
+  "en": "--Stand back."
+ },
+ "s052:16": {
+  "src": "6388a58218",
+  "en": "Heheheh, we told you, we'll stand back once you hand over what you've got."
+ },
+ "s052:17": {
+  "src": "aaa6dd13d6",
+  "en": "{c23.k40}, why not give it to them?"
+ },
+ "s052:18": {
+  "src": "b76620428d",
+  "en": "I do not know what it is they want, though."
+ },
+ "s052:20": {
+  "src": "d5e343cf29",
+  "en": "There, even the young master says so. Hurry it up."
+ },
+ "s052:21": {
+  "src": "ee660045fe",
+  "en": "I carry nothing with me to give to base men such as you."
+ },
+ "s052:23": {
+  "src": "3751e7845d",
+  "en": "What was that, you nun?! We go easy on you, and you get all high and mighty."
+ },
+ "s052:24": {
+  "src": "54c8384194",
+  "en": "We could just as well cut you both down and strip you bare!"
+ },
+ "s052:25": {
+  "src": "9d2c9450d6",
+  "en": "Y-You will not be forgiven if you cut me down."
+ },
+ "s052:27": {
+  "src": "8e8691bb8c",
+  "en": "\"Will not be forgiven\"? Hahahaha! And who's not going to forgive us?"
+ },
+ "s052:28": {
+  "src": "543ad91d14",
+  "en": "For starters, I won't... I guess."
+ },
+ "s052:29": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s052:30": {
+  "src": "939eda30cf",
+  "en": "Whoa... Save the celebrating for later."
+ },
+ "s052:31": {
+  "src": "7503c6b2f3",
+  "en": "I've got to chase these guys off first."
+ },
+ "s052:32": {
+  "src": "124b18b49d",
+  "en": "{c23.k22}, who are they...?"
+ },
+ "s052:33": {
+  "src": "85e30c2e9f",
+  "en": "I don't really understand, but... we just need to protect these people? {c23.k22}?"
+ },
+ "s052:34": {
+  "src": "783a28ea34",
+  "en": "That's right. You catch on quick. It's a big help."
+ },
+ "s052:36": {
+  "src": "b49b161d31",
+  "en": "Tch, now there's a whole pack of you..."
+ },
+ "s052:37": {
+  "src": "9c7c5cd87d",
+  "en": "Fine, then we'll take on the lot of you at once!"
+ },
+ "s052:39": {
+  "src": "99882d1d93",
+  "en": "Eeek! These guys are too strong!"
+ },
+ "s052:40": {
+  "src": "08208b4811",
+  "en": "They ran away..."
+ },
+ "s052:41": {
+  "src": "0fbdbc1840",
+  "en": "Petty crooks are quick to run in any world, huh? Gotta hand it to them."
+ },
+ "s052:42": {
+  "src": "7b8051ed4b",
+  "en": "Thank you very much, Lord Masaomi."
+ },
+ "s052:43": {
+  "src": "ca46ed6984",
+  "en": "...Hm? Lord... Masaomi...? She's calling me by my name..."
+ },
+ "s052:44": {
+  "src": "c3a69caee1",
+  "en": "Oh, sorry to put you to the trouble, {c23.k40}."
+ },
+ "s052:45": {
+  "src": "57edda2c68",
+  "en": "Amazing, amazing! You are as strong as I thought."
+ },
+ "s052:46": {
+  "src": "73f256bcd8",
+  "en": "Yeah. No way I'd lose to guys like that."
+ },
+ "s052:47": {
+  "src": "ccedafd4f0",
+  "en": "Now, thank Lord Masaomi properly."
+ },
+ "s052:48": {
+  "src": "560711de05",
+  "en": "Oh, yes. You have saved us from danger. We are pleased with you."
+ },
+ "s052:49": {
+  "src": "35d1ebcbc1",
+  "en": "\"We are pleased with you\"...?"
+ },
+ "s052:50": {
+  "src": "eec487bc63",
+  "en": "Mm, I thank you as well."
+ },
+ "s052:51": {
+  "src": "510e74d618",
+  "en": "Haha... You're welcome. {c23.k22}, who are they?"
+ },
+ "s052:52": {
+  "src": "79d8723912",
+  "en": "Yeah. They're from the household that's been taking care of me."
+ },
+ "s052:53": {
+  "src": "851860daa6",
+  "en": "(They're from the {w244}, too... The people {c23.k22} has decided to protect.)"
+ },
+ "s052:54": {
+  "src": "673572f630",
+  "en": "But why did you come all the way to {w46}?"
+ },
+ "s052:55": {
+  "src": "e9dfb82e87",
+  "en": "I came to see {c23.k42}. You had a favor to ask of {c23.k42}, did you not?"
+ },
+ "s052:56": {
+  "src": "764f6ef65f",
+  "en": "I will ask {c23.k42}, too."
+ },
+ "s052:57": {
+  "src": "4f09e300fc",
+  "en": "I warned him many times that it was dangerous, but I simply couldn't stop him..."
+ },
+ "s052:58": {
+  "src": "6bbc810dfe",
+  "en": "Yeah... I think I get the picture."
+ },
+ "s052:59": {
+  "src": "4f4050a9b3",
+  "en": "Hey, you... Listen for a minute."
+ },
+ "s052:60": {
+  "src": "ebb9cf9381",
+  "en": "What is it?"
+ },
+ "s052:61": {
+  "src": "313fac78d3",
+  "en": "Before you go around trying to help other people, learn to look after yourself."
+ },
+ "s052:62": {
+  "src": "47ebac981d",
+  "en": "What were you thinking, putting your own grandmother in danger because you wanted your way?"
+ },
+ "s052:63": {
+  "src": "f663a63c46",
+  "en": "Yes... I'm sorry."
+ },
+ "s052:64": {
+  "src": "cf591e3b7c",
+  "en": "As long as you understand. I'm grateful that you wanted to help me, at least."
+ },
+ "s052:65": {
+  "src": "93955a3f24",
+  "en": "Still, it's something that you made it all this way. I'm impressed."
+ },
+ "s052:66": {
+  "src": "f1dcff948e",
+  "en": "Truly? It makes me happy, too, to impress you."
+ },
+ "s052:67": {
+  "src": "cc6aff67a4",
+  "en": "Well, it's just like it looks, guys."
+ },
+ "s052:68": {
+  "src": "3d069eef9b",
+  "en": "Seems this kid ran away from home to come after me."
+ },
+ "s052:69": {
+  "src": "439024ed2a",
+  "en": "I have to take them back. So this is where we part."
+ },
+ "s052:70": {
+  "src": "63903a0830",
+  "en": "Part...? Are you serious?"
+ },
+ "s052:71": {
+  "src": "33ab9699d2",
+  "en": "If we split up here, there's no guarantee we'll ever meet again."
+ },
+ "s052:72": {
+  "src": "68607bcffd",
+  "en": "If you're not together, you may not be able to go back to your own world, you know?"
+ },
+ "s052:73": {
+  "src": "d1735c4ab6",
+  "en": "Sorry. I'm going even so."
+ },
+ "s052:74": {
+  "src": "1f1fd95008",
+  "en": "These people have done a lot for me."
+ },
+ "s052:75": {
+  "src": "3e9d62256b",
+  "en": "I don't plan on going back to our world until I've repaid them."
+ },
+ "s052:76": {
+  "src": "960141aea4",
+  "en": "Oh... I see."
+ },
+ "s052:77": {
+  "src": "bee1378b4b",
+  "en": "Good."
+ },
+ "s052:78": {
+  "src": "9d96981f7a",
+  "en": "{c23.k22}... You're serious."
+ },
+ "s052:79": {
+  "src": "7188657405",
+  "en": "We only just found each other. Do I have to say goodbye to {c23.k22} here...?"
+ },
+ "s052:80": {
+  "src": "647e815cfd",
+  "en": "(I can't stop {c23.k22}...)"
+ },
+ "s052:81": {
+  "src": "1d901cb672",
+  "en": "(But if we part here, {c23.k22} will go back to the {w244}...)"
+ },
+ "s052:82": {
+  "src": "0d926c1d1b",
+  "en": "Man... Do you have to look that gloomy?"
+ },
+ "s052:83": {
+  "src": "4d5bf0191b",
+  "en": "It's not like I'm going off to die. I'll be fine."
+ },
+ "s052:84": {
+  "src": "91c3462302",
+  "en": "Once things settle down, I'll come back. As one of your {w480}."
+ },
+ "s052:85": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s052:86": {
+  "src": "0c1e20b9bd",
+  "en": "Maybe so."
+ },
+ "s052:87": {
+  "src": "d16deb823e",
+  "en": "...So nothing we say will change your mind."
+ },
+ "s052:88": {
+  "src": "6645a1457a",
+  "en": "But..."
+ },
+ "s052:89": {
+  "src": "a786c0e092",
+  "en": "Sorry, {c23.k21}."
+ },
+ "s052:90": {
+  "src": "e0e404a1b0",
+  "en": "{c23.k26}, stay with her for me."
+ },
+ "s052:91": {
+  "src": "c73c33a909",
+  "en": "You don't have to tell me that, {c23.k22}."
+ },
+ "s052:92": {
+  "src": "3614576938",
+  "en": "I figured. I'm counting on you."
+ },
+ "s052:93": {
+  "src": "dba3eddac5",
+  "en": "Probably not. We'll meet again one of these days."
+ },
+ "s052:94": {
+  "src": "ce6ef54f0d",
+  "en": "You too, Senpai...? You're both taking this too lightly."
+ },
+ "s052:95": {
+  "src": "892e7a6356",
+  "en": "There's a war on in this world... and there's no telling what could happen."
+ },
+ "s052:96": {
+  "src": "db8fc2e1ee",
+  "en": "Hmm... Sorry, I'd rather you didn't."
+ },
+ "s052:97": {
+  "src": "141f25c1ee",
+  "en": "I'm a guest there myself, you know."
+ },
+ "s052:98": {
+  "src": "495b69a33a",
+  "en": "I can't bring home a whole bunch of freeloaders who eat like horses."
+ },
+ "s052:99": {
+  "src": "b2985a873a",
+  "en": "I don't eat like a horse!"
+ },
+ "s052:100": {
+  "src": "3a7ed0f541",
+  "en": "You sure?"
+ },
+ "s052:101": {
+  "src": "745eca8101",
+  "en": "Well, {c23.k26}, I'm leaving her to you."
+ },
+ "s052:102": {
+  "src": "248ceb4f9d",
+  "en": "...All right."
+ },
+ "s052:103": {
+  "src": "52781765c1",
+  "en": "Senpai, let's keep working on getting back to our own world."
+ },
+ "s052:104": {
+  "src": "0895808353",
+  "en": "So that when {c23.k22} comes back, we can all go home together."
+ },
+ "s052:105": {
+  "src": "e91f0aa10a",
+  "en": "Yeah. You're right."
+ },
+ "s052:106": {
+  "src": "25aeeb5f9f",
+  "en": "Hey, as long as we're alive, there's no reason we can't meet."
+ },
+ "s052:107": {
+  "src": "44a6d2aafc",
+  "en": "We have not even entered {w46} yet. Must we go home already?"
+ },
+ "s052:108": {
+  "src": "fa085807ad",
+  "en": "Yes. You mustn't trouble Lord Masaomi any further."
+ },
+ "s052:109": {
+  "src": "aace814274",
+  "en": "All right, I understand."
+ },
+ "s052:110": {
+  "src": "471c733416",
+  "en": "I'm sorry for the trouble we have caused you all."
+ },
+ "s052:111": {
+  "src": "78ac7a7880",
+  "en": "See you."
+ },
+ "s052:112": {
+  "src": "10d91863a8",
+  "en": "Wait."
+ },
+ "s052:113": {
+  "src": "71e813e815",
+  "en": "Something doesn't add up. You two said you had family in {w46}."
+ },
+ "s052:114": {
+  "src": "8b477593cd",
+  "en": "I want to confirm who you are. Who is this grandfather, and where is he?"
+ },
+ "s052:115": {
+  "src": "8ba17a4cbd",
+  "en": "D-Do not glare at me with such eyes..."
+ },
+ "s052:116": {
+  "src": "0870693aae",
+  "en": "Please wait, {c23.k23}."
+ },
+ "s052:117": {
+  "src": "7e231a8bb9",
+  "en": "What is it? Is there something you want to say?"
+ },
+ "s052:118": {
+  "src": "db9d5a91ed",
+  "en": "You have a point."
+ },
+ "s052:119": {
+  "src": "f45c3f60f6",
+  "en": "I don't want to doubt a comrade, either. But--"
+ },
+ "s052:120": {
+  "src": "3d865a0b31",
+  "en": "Idiot! It's not as if I'm doing this because I like it!!"
+ },
+ "s052:121": {
+  "src": "ee0ffa483c",
+  "en": "Then don't do it! Who's the idiot here?"
+ },
+ "s052:122": {
+  "src": "d91a5ebd36",
+  "en": "East of {w46}, beyond Shichijou, is a temple where the boy's grandfather has taken his vows and lives."
+ },
+ "s052:123": {
+  "src": "9f5e0e21f3",
+  "en": "We were on our way there."
+ },
+ "s052:124": {
+  "src": "f91dfa3afb",
+  "en": "There is nothing for us to be ashamed of."
+ },
+ "s052:125": {
+  "src": "5071c01303",
+  "en": "Or is there still something suspicious about this old nun?"
+ },
+ "s052:126": {
+  "src": "534ee6fd2f",
+  "en": "...No. That's not it, but--"
+ },
+ "s052:127": {
+  "src": "ff7d74bc04",
+  "en": "Nobles who left {w46} to get away from the war aren't exactly rare, right?"
+ },
+ "s052:128": {
+  "src": "8cb94e21b6",
+  "en": "If you get worked up about it now, you'll only embarrass yourself."
+ },
+ "s052:129": {
+  "src": "3079e61032",
+  "en": "I'm not worked up about anything."
+ },
+ "s052:130": {
+  "src": "5ac321204b",
+  "en": "Glad to hear it. Then it's no problem if we go home."
+ },
+ "s052:131": {
+  "src": "48c3a70e82",
+  "en": "...All right. Do as you like."
+ },
+ "s052:132": {
+  "src": "d0c7e55705",
+  "en": "This child is only seven years old. May I, his grandmother, answer in his place?"
+ },
+ "s052:133": {
+  "src": "f61ba36983",
+  "en": "Yes, that's fine."
+ },
+ "s052:134": {
+  "src": "cf19f20c95",
+  "en": "We were on our way to a temple to the east of {w46}, beyond Shichijou."
+ },
+ "s052:135": {
+  "src": "095539d6ae",
+  "en": "The boy's grandfather has taken his vows and lives there."
+ },
+ "s052:136": {
+  "src": "e22118bd40",
+  "en": "There is nothing for us to be ashamed of."
+ },
+ "s052:137": {
+  "src": "9d4625eafc",
+  "en": "See, there's nothing suspicious about it. That's enough, isn't it?"
+ },
+ "s052:138": {
+  "src": "496f9b5b86",
+  "en": "But..."
+ },
+ "s052:139": {
+  "src": "27375341af",
+  "en": "Is there something else?"
+ },
+ "s052:140": {
+  "src": "01e9798712",
+  "en": "--All right. Do as you like."
+ },
+ "s052:141": {
+  "src": "584bdf1ce2",
+  "en": "I'm glad he doesn't suspect them anymore."
+ },
+ "s052:142": {
+  "src": "77ff41caf7",
+  "en": "Thanks, {c23.k21}. You saved us."
+ },
+ "s052:143": {
+  "src": "baf236b72c",
+  "en": "Well, this time it's goodbye for real."
+ },
+ "s052:144": {
+  "src": "283b0a4956",
+  "en": "{c23.k23}, I think you ought to do something about that suspicious nature of yours."
+ },
+ "s052:145": {
+  "src": "8cde182b25",
+  "en": "What do you mean by that? I'm just careful."
+ },
+ "s052:146": {
+  "src": "2a9ce32910",
+  "en": "Hey! {c23.k21}, are you okay?!"
+ },
+ "s052:147": {
+  "src": "312df2c84a",
+  "en": "Y-Yeah... I just got hurt a little. This is nothing."
+ },
+ "s052:148": {
+  "src": "b79891d652",
+  "en": "Good for you. You can still fight, right?"
+ },
+ "s052:149": {
+  "src": "b7ce671214",
+  "en": "You only just found him again. It will be lonely without him."
+ },
+ "s052:150": {
+  "src": "6772b11e55",
+  "en": "But it can't be helped. He'd really made up his mind."
+ }
+}

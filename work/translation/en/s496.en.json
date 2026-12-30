@@ -1,0 +1,810 @@
+{
+ "s496:0": {
+  "src": "e96ea82513",
+  "en": "Aren't you ashamed of betraying {c23.k23}?!"
+ },
+ "s496:1": {
+  "src": "042f4f5942",
+  "en": "Forgive everyone."
+ },
+ "s496:2": {
+  "src": "947327d706",
+  "en": "If you only want me, the others have nothing to do with it!"
+ },
+ "s496:3": {
+  "src": "354aa21865",
+  "en": "I'll rest, and be ready for my chance."
+ },
+ "s496:4": {
+  "src": "2172080474",
+  "en": "I'll see if I can escape."
+ },
+ "s496:5": {
+  "src": "f9547ab6ed",
+  "en": "Can't I open the door?"
+ },
+ "s496:6": {
+  "src": "db74b93ec2",
+  "en": "Isn't there a secret passage?"
+ },
+ "s496:7": {
+  "src": "e59778ec68",
+  "en": "Can't I trick the guards?"
+ },
+ "s496:8": {
+  "src": "28bd8250d7",
+  "en": "I'll dance. For Kurou's sake..."
+ },
+ "s496:9": {
+  "src": "edbbd78509",
+  "en": "Whatever you say, I won't do as I'm told!"
+ },
+ "s496:10": {
+  "src": "c4b9e5f8c0",
+  "en": "After we were captured at {w55}, we were sent to {w47}."
+ },
+ "s496:11": {
+  "src": "2b6d4fcd0a",
+  "en": "I was separated from my friends, and taken into {w47} ahead of them by {c23.k35}."
+ },
+ "s496:12": {
+  "src": "a0d047e42d",
+  "en": "The {w29}s who guarded me were saying that {c23.k27} would bring everyone else later."
+ },
+ "s496:13": {
+  "src": "fd03b1289b",
+  "en": "When we arrived in {w47}, I was taken straight to the {w79}."
+ },
+ "s496:14": {
+  "src": "fe234f64d0",
+  "en": "(He sent for me ahead of the others... What is Yoritomo after...?)"
+ },
+ "s496:15": {
+  "src": "240cba87a5",
+  "en": "(Is there something that he wants me to do?)"
+ },
+ "s496:16": {
+  "src": "87359a3c57",
+  "en": "(He knew about {w226}, too...)"
+ },
+ "s496:17": {
+  "src": "cb49d3d266",
+  "en": "(But then there'd be no need to capture everyone...)"
+ },
+ "s496:18": {
+  "src": "839318d353",
+  "en": "(Would {c23.k27} know something, I wonder...?)"
+ },
+ "s496:19": {
+  "src": "e9bc834739",
+  "en": "Yeah... But, you know, even so, I think we'd better be careful."
+ },
+ "s496:20": {
+  "src": "b880e98604",
+  "en": "So that he's never suspected."
+ },
+ "s496:21": {
+  "src": "a559cf98a8",
+  "en": "({c23.k27} warned {c23.k23} before the battle.)"
+ },
+ "s496:22": {
+  "src": "26c97c1975",
+  "en": "(Then is it {c23.k23} that Yoritomo's really after?)"
+ },
+ "s496:23": {
+  "src": "c21b38a92f",
+  "en": "It has been a long time, {c23.k21}."
+ },
+ "s496:24": {
+  "src": "8b343f7b58",
+  "en": "(He looks as if nothing had happened at all.)"
+ },
+ "s496:25": {
+  "src": "dea08bcfb7",
+  "en": "...Why are you doing this?"
+ },
+ "s496:26": {
+  "src": "455d89b1b0",
+  "en": "It was {c23.k23} who first betrayed my trust."
+ },
+ "s496:27": {
+  "src": "85dbc74474",
+  "en": "I entrusted {c23.k23} with the army of the {w245}."
+ },
+ "s496:28": {
+  "src": "f657c4947f",
+  "en": "And yet, who was it that let the {w244} slip away?"
+ },
+ "s496:29": {
+  "src": "6c04b1d1d4",
+  "en": "But {c23.k23} has done his best all this time to beat the {w244}."
+ },
+ "s496:30": {
+  "src": "2642f642ee",
+  "en": "So why?!"
+ },
+ "s496:31": {
+  "src": "260d680dc5",
+  "en": "{c23.k23} is an able general."
+ },
+ "s496:32": {
+  "src": "5e972a4e7f",
+  "en": "But I cannot forgive him for betraying the {w245} at the end."
+ },
+ "s496:33": {
+  "src": "16d2d613f8",
+  "en": "{c23.k23} fought so hard for your sake!"
+ },
+ "s496:34": {
+  "src": "a5a1ca0f70",
+  "en": "When he was worried about you, {c23.k23} blamed himself, and suffered for it."
+ },
+ "s496:35": {
+  "src": "873c25e634",
+  "en": "And yet you cast {c23.k23} aside so easily..."
+ },
+ "s496:36": {
+  "src": "d7eb575bca",
+  "en": "Aren't you ashamed of doing a thing like that?"
+ },
+ "s496:37": {
+  "src": "581207315d",
+  "en": "{c18}If ruling the land requires shame, then I will be ashamed."
+ },
+ "s496:38": {
+  "src": "5b64d5a7dd",
+  "en": "{c18}Kurou needs no mercy."
+ },
+ "s496:39": {
+  "src": "4b4c6e99c6",
+  "en": "{c19}But I may show mercy to the others."
+ },
+ "s496:40": {
+  "src": "7c87e3e5ee",
+  "en": "Huh...?"
+ },
+ "s496:41": {
+  "src": "9930302224",
+  "en": "If you obey me meekly, I may consider it."
+ },
+ "s496:42": {
+  "src": "33e8c88a83",
+  "en": "Do not presume, {c23.k21}."
+ },
+ "s496:43": {
+  "src": "06d517edf4",
+  "en": "How much do you think that you are worth?"
+ },
+ "s496:44": {
+  "src": "c1a88eddbf",
+  "en": "Your power is indeed strong, but I have no need to fear it."
+ },
+ "s496:45": {
+  "src": "9a3878541f",
+  "en": "...That's because you took my power-- {w226}."
+ },
+ "s496:46": {
+  "src": "7984006391",
+  "en": "Even with the reverse scale, what could you do alone?"
+ },
+ "s496:47": {
+  "src": "12772392eb",
+  "en": "In the end, you can do nothing by yourself."
+ },
+ "s496:48": {
+  "src": "99a9a3e304",
+  "en": "I shall tell you of something that even you can do."
+ },
+ "s496:49": {
+  "src": "b8e4e45858",
+  "en": "If you obey me, I will forgive those whom you care for."
+ },
+ "s496:50": {
+  "src": "9aedb6f3c6",
+  "en": "Really?"
+ },
+ "s496:51": {
+  "src": "5ccedd5eea",
+  "en": "But not {c23.k23}. He must take responsibility for letting the {w244} escape."
+ },
+ "s496:52": {
+  "src": "5f469d4ac6",
+  "en": "(No... Only {c23.k23} won't be saved...?)"
+ },
+ "s496:53": {
+  "src": "cd83782c86",
+  "en": "As the {w479}, you will petition {w473} for its blessing on {w47}."
+ },
+ "s496:54": {
+  "src": "e455a0d15c",
+  "en": "You will dance, and pray for {w473}'s blessing, that the {w245} age may last for all eternity."
+ },
+ "s496:55": {
+  "src": "c8fcbec852",
+  "en": "What are you saying? I don't have that sort of power."
+ },
+ "s496:56": {
+  "src": "080d09455f",
+  "en": "The {w245} age won't last just because I danced."
+ },
+ "s496:57": {
+  "src": "57da87f120",
+  "en": "Even you must know that much."
+ },
+ "s496:58": {
+  "src": "f00f861ea0",
+  "en": "That may be so. It does not matter."
+ },
+ "s496:59": {
+  "src": "52ef771857",
+  "en": "We are not like the {w244}, who clung to {w473}."
+ },
+ "s496:60": {
+  "src": "9f3d568d1d",
+  "en": "Whether you have power or not is no concern."
+ },
+ "s496:61": {
+  "src": "05e789a74d",
+  "en": "The {w477}, who stood on the battlefield, and slew the {w30}."
+ },
+ "s496:62": {
+  "src": "e5b285275d",
+  "en": "What has value is the fact that this {w479} offered a prayer for {w47}."
+ },
+ "s496:63": {
+  "src": "e0e94fee72",
+  "en": "The people of {w46} will learn that {w46} has lost the blessing of {w473}."
+ },
+ "s496:64": {
+  "src": "322ce96424",
+  "en": "And they will lose the will to oppose {w47}, which {w473} protects."
+ },
+ "s496:65": {
+  "src": "979bd06129",
+  "en": "It is a rite only to make {w47} the capital for a thousand years."
+ },
+ "s496:66": {
+  "src": "8ce88c0c3f",
+  "en": "... No."
+ },
+ "s496:67": {
+  "src": "0978fad988",
+  "en": "Do you think that you are in a position to defy me?"
+ },
+ "s496:68": {
+  "src": "f9ff0d3904",
+  "en": "You have no choice but to obey my orders."
+ },
+ "s496:69": {
+  "src": "5529e8a9c2",
+  "en": "...Everyone else will be forgiven. But what do you mean to do with {c23.k23}?"
+ },
+ "s496:70": {
+  "src": "5e24f41e4e",
+  "en": "After the {w295}, he will die. Forget about that man."
+ },
+ "s496:71": {
+  "src": "9d0355c292",
+  "en": "(He'll never forgive {c23.k23}, whatever happens.)"
+ },
+ "s496:72": {
+  "src": "455c05ffea",
+  "en": "(But why? Why only {c23.k23}...?)"
+ },
+ "s496:73": {
+  "src": "06141a43c8",
+  "en": "What did {c23.k23} ever do to you?"
+ },
+ "s496:74": {
+  "src": "4d0c8f4dd6",
+  "en": "{c23.k23} only fought for the future of this land!"
+ },
+ "s496:75": {
+  "src": "913a85c363",
+  "en": "{c23.k23} has done his best to make a land for you to rule."
+ },
+ "s496:76": {
+  "src": "0889deace7",
+  "en": "{c23.k23} was only fighting for what {c23.k23} believes in."
+ },
+ "s496:77": {
+  "src": "cc3e360b7f",
+  "en": "If what {c23.k23} wishes for is my land, then Kurou must die."
+ },
+ "s496:78": {
+  "src": "81a557f483",
+  "en": "If he lives, it will not be for the good of the {w245}."
+ },
+ "s496:79": {
+  "src": "92fa0e1bf5",
+  "en": "He, too, will gladly become its foundation."
+ },
+ "s496:80": {
+  "src": "725f0dc919",
+  "en": "...Are you afraid of {c23.k23}?"
+ },
+ "s496:81": {
+  "src": "1cd18efd51",
+  "en": "...I, of him?"
+ },
+ "s496:82": {
+  "src": "acc2297572",
+  "en": "I merely know that he will be in my way."
+ },
+ "s496:83": {
+  "src": "bdb19f27c3",
+  "en": "You'd kill your own brother that easily, just because he's in your way?"
+ },
+ "s496:84": {
+  "src": "b06901506b",
+  "en": "That is what it means to lead a clan, and to rule a land."
+ },
+ "s496:85": {
+  "src": "fdba806150",
+  "en": "Hm...?"
+ },
+ "s496:86": {
+  "src": "bd87b9b0c6",
+  "en": "{c18}It seems that Kurou has run away. Kagetoki, too, is of no use when it matters..."
+ },
+ "s496:87": {
+  "src": "6dc3a99ae1",
+  "en": "Huh...?"
+ },
+ "s496:88": {
+  "src": "d4e4cd89fb",
+  "en": "(How can this man know something like that?)"
+ },
+ "s496:89": {
+  "src": "e1ebfa87ba",
+  "en": "What? There's something in the mirror. That's--"
+ },
+ "s496:90": {
+  "src": "2bbb505e80",
+  "en": "They'll send pursuers after us at once."
+ },
+ "s496:91": {
+  "src": "c176452c5c",
+  "en": "We'd stand out if we moved in a group. Let's split up into small numbers."
+ },
+ "s496:92": {
+  "src": "4c9c0d6e9c",
+  "en": "You're right. In that case--"
+ },
+ "s496:93": {
+  "src": "e1ead86f68",
+  "en": "{c23.k23}!"
+ },
+ "s496:94": {
+  "src": "bd8a154c1f",
+  "en": "So he has fled to Mount Katase."
+ },
+ "s496:95": {
+  "src": "2ec49aa813",
+  "en": "He does not know that he cannot escape my eyes. How pitiful."
+ },
+ "s496:96": {
+  "src": "b56ca49a54",
+  "en": "This is..."
+ },
+ "s496:97": {
+  "src": "c265d849fc",
+  "en": "{c19}{w47} is in the palm of my hand. Did you not know?"
+ },
+ "s496:98": {
+  "src": "0b6f14c2dc",
+  "en": "If you say that you will not dance, I do not mind."
+ },
+ "s496:99": {
+  "src": "e09fd21e0c",
+  "en": "I will only catch them, and line up their heads before you, one by one."
+ },
+ "s496:100": {
+  "src": "2cb006be79",
+  "en": "If you do your duty, I may overlook everyone but Kurou."
+ },
+ "s496:101": {
+  "src": "6be5201dfa",
+  "en": "How can you do something so cowardly...?"
+ },
+ "s496:102": {
+  "src": "e4d7be8016",
+  "en": "I'll never let you have your way!"
+ },
+ "s496:103": {
+  "src": "7d59f8b220",
+  "en": "Then you, too, are worthless. It will be one more head in the row."
+ },
+ "s496:104": {
+  "src": "bd65964341",
+  "en": "You will dance here in {w47}."
+ },
+ "s496:105": {
+  "src": "d06388b771",
+  "en": "Until then, offer up your prayers in a cell."
+ },
+ "s496:106": {
+  "src": "dd07c0ff95",
+  "en": "...Ngh..."
+ },
+ "s496:107": {
+  "src": "94de46e62c",
+  "en": "I hear that the rite to petition {w473} for its blessing is to be tomorrow."
+ },
+ "s496:108": {
+  "src": "415156a5b4",
+  "en": "Keep quiet until then."
+ },
+ "s496:109": {
+  "src": "e3a0ce6e4d",
+  "en": "I'll never dance for him. I won't do as Yoritomo says."
+ },
+ "s496:110": {
+  "src": "a33f4ea2a2",
+  "en": "Anyway, right now..."
+ },
+ "s496:111": {
+  "src": "387ac30184",
+  "en": "I'm under heavy guard here. And I don't have a weapon."
+ },
+ "s496:112": {
+  "src": "a9c8c5bd09",
+  "en": "It'd be reckless to try to escape with only my own strength."
+ },
+ "s496:113": {
+  "src": "034f82edcd",
+  "en": "I'd better not waste my energy."
+ },
+ "s496:114": {
+  "src": "fa43a258eb",
+  "en": "I'm sure that I'll get a chance."
+ },
+ "s496:115": {
+  "src": "90700ff4a8",
+  "en": "Oh, my. You are quiet, but... it does not seem that you have given up."
+ },
+ "s496:116": {
+  "src": "61493c9a6e",
+  "en": "Masako... Why are you here?"
+ },
+ "s496:117": {
+  "src": "f353812185",
+  "en": "How can I escape from this cell?"
+ },
+ "s496:118": {
+  "src": "9f16ac4822",
+  "en": "...Um, how do you open a lock, I wonder?"
+ },
+ "s496:119": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s496:120": {
+  "src": "118ac0ff49",
+  "en": "It's no use. I don't know how to pick a lock."
+ },
+ "s496:121": {
+  "src": "f115167424",
+  "en": "If there's a weak spot in the bars..."
+ },
+ "s496:122": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s496:123": {
+  "src": "d4c258ec0c",
+  "en": "...It really is no use. All of the bars are fixed tight."
+ },
+ "s496:124": {
+  "src": "3532da4300",
+  "en": "There's no way that I could break them with my hands..."
+ },
+ "s496:125": {
+  "src": "ef5506fea2",
+  "en": "A secret way out through the floor..."
+ },
+ "s496:126": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s496:127": {
+  "src": "f48c3f8408",
+  "en": "...There doesn't seem to be anything in the floor."
+ },
+ "s496:128": {
+  "src": "daefab0904",
+  "en": "A little hole in the wall that leads outside..."
+ },
+ "s496:129": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s496:130": {
+  "src": "b0b62133ae",
+  "en": "Of course there isn't..."
+ },
+ "s496:131": {
+  "src": "f3deec12f6",
+  "en": "Excuse me! I have a favor to ask!"
+ },
+ "s496:132": {
+  "src": "43b0007d88",
+  "en": "Please, will somebody come here? Anybody!"
+ },
+ "s496:133": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s496:134": {
+  "src": "e524367047",
+  "en": "It's no use. However much I call, nobody comes."
+ },
+ "s496:135": {
+  "src": "2d97a14880",
+  "en": "Hehehe. You really are an amusing child."
+ },
+ "s496:136": {
+  "src": "d8ab877cf4",
+  "en": "I can see why {c23.k23} is fond of you."
+ },
+ "s496:137": {
+  "src": "24a45af5b2",
+  "en": "Hehe, it reminds me of the last time that Kurou came to {w47}."
+ },
+ "s496:138": {
+  "src": "8979d0ec30",
+  "en": "{c23.k23} came to me to discuss something about you, you know."
+ },
+ "s496:139": {
+  "src": "1d57e7e97f",
+  "en": "You two are so alike."
+ },
+ "s496:140": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s496:141": {
+  "src": "a9f2c16e3a",
+  "en": "{c23.k23}, who came to ask me, of all people, to protect you from {c23.k34}--"
+ },
+ "s496:142": {
+  "src": "a8bf5be644",
+  "en": "and you, struggling to escape from your cell... You both miss the mark in just the same way."
+ },
+ "s496:143": {
+  "src": "24f46473a5",
+  "en": "It makes me smile to see it."
+ },
+ "s496:144": {
+  "src": "173c53e626",
+  "en": "Did you come here to laugh at us?"
+ },
+ "s496:145": {
+  "src": "ea4d33bd27",
+  "en": "Oh, dear. I almost forgot why I came."
+ },
+ "s496:146": {
+  "src": "24b7597bb8",
+  "en": "I came to persuade you."
+ },
+ "s496:147": {
+  "src": "27a4b29fda",
+  "en": "Is that {c23.k34}'s order, too?"
+ },
+ "s496:148": {
+  "src": "de694fcd30",
+  "en": "It is for {c23.k34}'s sake, too."
+ },
+ "s496:149": {
+  "src": "19a9e6ae19",
+  "en": "But I wanted to talk with you myself, as well."
+ },
+ "s496:150": {
+  "src": "99ceeece45",
+  "en": "However you try to persuade me, I'm not going to obey that order."
+ },
+ "s496:151": {
+  "src": "a40dc0a19f",
+  "en": "Not if he's going to kill {c23.k23}."
+ },
+ "s496:152": {
+  "src": "cae5377ae1",
+  "en": "Hehehe... You really do love {c23.k23}."
+ },
+ "s496:153": {
+  "src": "2431f75274",
+  "en": "..."
+ },
+ "s496:154": {
+  "src": "27fb16ddc1",
+  "en": "I do. Is there something wrong with that?"
+ },
+ "s496:155": {
+  "src": "3fb40cbe2a",
+  "en": "Oh, how frightening. I never thought that there was anything wrong with it."
+ },
+ "s496:156": {
+  "src": "52addab81d",
+  "en": "It is not as if I cannot understand how you feel."
+ },
+ "s496:157": {
+  "src": "c151306bb5",
+  "en": "The feeling that for the sake of the one you love, there is nothing to fear."
+ },
+ "s496:158": {
+  "src": "1d760170f7",
+  "en": "{c18}I know it well myself. {c19}"
+ },
+ "s496:159": {
+  "src": "6305000f1d",
+  "en": "Then you must see that there's no point in persuading me."
+ },
+ "s496:160": {
+  "src": "cdbfa8f33e",
+  "en": "I wonder. Think about it carefully."
+ },
+ "s496:161": {
+  "src": "612034ef2e",
+  "en": "If you do not dance tomorrow, will anything change?"
+ },
+ "s496:162": {
+  "src": "e060e33f51",
+  "en": "Will there not only be more victims?"
+ },
+ "s496:163": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s496:164": {
+  "src": "c7ab9095f5",
+  "en": "If you stop being stubborn, the friends whom {c23.k23} cares for will be saved."
+ },
+ "s496:165": {
+  "src": "e2ffba52e3",
+  "en": "And depending on how you behave, {c23.k23}, too..."
+ },
+ "s496:166": {
+  "src": "92e8e09cd9",
+  "en": "Shall I ask {c23.k34} not to take his life, at least?"
+ },
+ "s496:167": {
+  "src": "a7bd563d13",
+  "en": "Huh...?"
+ },
+ "s496:168": {
+  "src": "3d64556e2b",
+  "en": "He is a dear brother-in-law to me, too, after all."
+ },
+ "s496:169": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s496:170": {
+  "src": "55867ed24a",
+  "en": "(Is she serious? If I dance... {c23.k23} will be saved...?)"
+ },
+ "s496:171": {
+  "src": "2c5150caef",
+  "en": "Is there any other path that you can choose?"
+ },
+ "s496:172": {
+  "src": "136a3a4cd0",
+  "en": "You can no longer even go back in time."
+ },
+ "s496:173": {
+  "src": "aa1477502a",
+  "en": "\"As the spool of old turns, and turns again\"..."
+ },
+ "s496:174": {
+  "src": "0ea940ce45",
+  "en": "\"would that I could turn the past into now\"..."
+ },
+ "s496:175": {
+  "src": "26bd481926",
+  "en": "If only those happy times could come around again and again."
+ },
+ "s496:176": {
+  "src": "08f6643934",
+  "en": "Just like a spool, with its thread wound round and round... or so they say."
+ },
+ "s496:177": {
+  "src": "881a66a1c8",
+  "en": "It is a fleeting wish, that by all reason can never come true, is it not?"
+ },
+ "s496:178": {
+  "src": "f2e7b64e94",
+  "en": "Do you know what it really is?"
+ },
+ "s496:179": {
+  "src": "c417524f04",
+  "en": "...Just how much do you know?"
+ },
+ "s496:180": {
+  "src": "0f4f6fb243",
+  "en": "Do you think that I would answer? I am the one who wants an answer first."
+ },
+ "s496:181": {
+  "src": "9648465810",
+  "en": "What will you do at tomorrow's rite?"
+ },
+ "s496:182": {
+  "src": "97bb022355",
+  "en": "Will you be stubborn, and go on defying {c23.k34}'s orders? Or--"
+ },
+ "s496:183": {
+  "src": "36aadab6e3",
+  "en": "(I don't think that he'll ever forgive {c23.k23}... But...)"
+ },
+ "s496:184": {
+  "src": "b6b4e34d05",
+  "en": "(if I don't dance, everyone will be caught, and executed.)"
+ },
+ "s496:185": {
+  "src": "d69c0a3f98",
+  "en": "It isn't for {c23.k34}. It isn't to bring a blessing on {w47}."
+ },
+ "s496:186": {
+  "src": "9faac472f9",
+  "en": "It's only for {c23.k23}, and for the friends that {c23.k23} cares about."
+ },
+ "s496:187": {
+  "src": "d4549c889c",
+  "en": "Yes, that is the best thing to do. For everyone's sake."
+ },
+ "s496:188": {
+  "src": "2d4c407e45",
+  "en": "Lady Masako, it is almost time..."
+ },
+ "s496:189": {
+  "src": "052c4c8bbc",
+  "en": "Oh, my. We have talked for quite a while."
+ },
+ "s496:190": {
+  "src": "fe6b9568c8",
+  "en": "I must take my leave now."
+ },
+ "s496:191": {
+  "src": "2442a06d0c",
+  "en": "I look forward to your dance tomorrow."
+ },
+ "s496:192": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s496:193": {
+  "src": "19ec5ba6e6",
+  "en": "\"Would that I could turn the past into now\"... huh?"
+ },
+ "s496:194": {
+  "src": "8cef78b203",
+  "en": "I see... What a pity. I did not dislike you."
+ },
+ "s496:195": {
+  "src": "725a7da039",
+  "en": "If you want to hold to it to the end, and never bend, there is no helping it."
+ },
+ "s496:196": {
+  "src": "5638a77827",
+  "en": "It may be well to be joined together on the {w748}. Do as you like."
+ },
+ "s496:197": {
+  "src": "d2d5b9674d",
+  "en": "At that moment, I was certain that this was someone I must not give in to."
+ },
+ "s496:198": {
+  "src": "b80f8e73a4",
+  "en": "Even if it cost me my life, I couldn't yield."
+ },
+ "s496:199": {
+  "src": "9930853029",
+  "en": "Even if I had to sacrifice everyone..."
+ },
+ "s496:200": {
+  "src": "a4004e244a",
+  "en": "...Was that really the right thing to do?"
+ },
+ "s496:201": {
+  "src": "83994c64d5",
+  "en": "I no longer have the power to go back in time, and so I have no way to know."
+ }
+}

@@ -1,0 +1,498 @@
+{
+ "s189:0": {
+  "src": "26119edba9",
+  "en": "I'm worried... I'll go out and look for him."
+ },
+ "s189:1": {
+  "src": "1eea4a6bc0",
+  "en": "It's a bother to go out, so I'll wait for him to come back."
+ },
+ "s189:2": {
+  "src": "a4f12e4bbc",
+  "en": "I'll follow him."
+ },
+ "s189:3": {
+  "src": "48d78eddaf",
+  "en": "Now I know that he's safe, so I'll be good and wait."
+ },
+ "s189:4": {
+  "src": "e784637a09",
+  "en": "Now I'm not giving up! I'll find him no matter what!"
+ },
+ "s189:5": {
+  "src": "19748d7998",
+  "en": "Maybe I'll give up and go home."
+ },
+ "s189:6": {
+  "src": "83d7aa92c3",
+  "en": "I still want to know. About you, {c23.k25}."
+ },
+ "s189:7": {
+  "src": "57c1b0fa5a",
+  "en": "But... I can't hold back wanting to know."
+ },
+ "s189:8": {
+  "src": "b5e9f4ec05",
+  "en": "I don't think... I'm prepared to go that far."
+ },
+ "s189:9": {
+  "src": "0ffa80b8a1",
+  "en": "...Th-That's kind of scary."
+ },
+ "s189:10": {
+  "src": "b9714665af",
+  "en": "(Even so... my feelings won't change.)"
+ },
+ "s189:11": {
+  "src": "7fa7d6775a",
+  "en": "(Maybe I have no choice but to give up...)"
+ },
+ "s189:12": {
+  "src": "a664461dd3",
+  "en": "(I'll pretend to be surprised for now.)"
+ },
+ "s189:13": {
+  "src": "27ea7bad34",
+  "en": "(So he was... serious...)"
+ },
+ "s189:14": {
+  "src": "d309178358",
+  "en": "(If I tell him now... I have no proof that would make him believe me.)"
+ },
+ "s189:15": {
+  "src": "e0795ab1f9",
+  "en": "It might be no use, but I'll try telling him."
+ },
+ "s189:16": {
+  "src": "ad9944ad6f",
+  "en": "You don't plan to go out again today, do you?"
+ },
+ "s189:17": {
+  "src": "96e77a59d4",
+  "en": "No, the search is over for today."
+ },
+ "s189:18": {
+  "src": "041821d5fe",
+  "en": "Then I'll be going out for a while."
+ },
+ "s189:19": {
+  "src": "613290b995",
+  "en": "I don't mind, but where are you going?"
+ },
+ "s189:20": {
+  "src": "48db2ef18a",
+  "en": "To {w68}... and a few other places, I think."
+ },
+ "s189:21": {
+  "src": "c89060bb62",
+  "en": "I'm going to look into that rumor about me."
+ },
+ "s189:22": {
+  "src": "5f7a59b646",
+  "en": "You're going to see {c23.k42}? Then I'll go, too."
+ },
+ "s189:23": {
+  "src": "98746a0114",
+  "en": "Hmm..."
+ },
+ "s189:24": {
+  "src": "529f00d130",
+  "en": "I'm sorry. {c23.k23}, could you stay here?"
+ },
+ "s189:25": {
+  "src": "36964e2eab",
+  "en": "You can't promise that you won't lose your temper, as you did at {w66}, can you?"
+ },
+ "s189:26": {
+  "src": "b0638ac905",
+  "en": "I'll go by myself."
+ },
+ "s189:27": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s189:28": {
+  "src": "db7a80e3c0",
+  "en": "{c23.k25} is taking so long to come back..."
+ },
+ "s189:29": {
+  "src": "5bfa78473a",
+  "en": "I'm sorry. I'm late."
+ },
+ "s189:30": {
+  "src": "efe983ab59",
+  "en": "It took me some time to clear up {c23.k42}'s misunderstanding."
+ },
+ "s189:31": {
+  "src": "99b1690d0e",
+  "en": "What did he misunderstand?"
+ },
+ "s189:32": {
+  "src": "552756c559",
+  "en": "It's that I used to visit the {w244} mansion as an apothecary, long ago."
+ },
+ "s189:33": {
+  "src": "301f5369c1",
+  "en": "He suspected that I'd plotted with the {w244} to move the capital."
+ },
+ "s189:34": {
+  "src": "b5c634d2fe",
+  "en": "He understood once I explained that I was spying on the {w244}, by {c23.k34}'s order."
+ },
+ "s189:35": {
+  "src": "f83b7be278",
+  "en": "He said that he was going to {w68}..."
+ },
+ "s189:36": {
+  "src": "3af3e53ede",
+  "en": "This is the right way, isn't it?"
+ },
+ "s189:37": {
+  "src": "d99e5a7c00",
+  "en": "Oh, that's... It's {c23.k25}!"
+ },
+ "s189:38": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s189:39": {
+  "src": "91f4660bca",
+  "en": "{c23.k25}... I wonder what's the matter."
+ },
+ "s189:40": {
+  "src": "aa7d84d420",
+  "en": "He went the other way, not toward home..."
+ },
+ "s189:41": {
+  "src": "267f686d7b",
+  "en": "Does he have somewhere else to stop by?"
+ },
+ "s189:42": {
+  "src": "fd5ec21a0b",
+  "en": "Huh...? I thought he went this way..."
+ },
+ "s189:43": {
+  "src": "78b499ef1e",
+  "en": "He might be right around here, so I'll look for him a little..."
+ },
+ "s189:44": {
+  "src": "357d6a0405",
+  "en": "I can't find him... Where did {c23.k25} go?"
+ },
+ "s189:45": {
+  "src": "a3f31d7d8d",
+  "en": "Maybe it's wrong to pry. It's strange for me to worry about {c23.k25}, too..."
+ },
+ "s189:46": {
+  "src": "12237cb93c",
+  "en": "I'm starting to feel silly for getting so worked up about it."
+ },
+ "s189:47": {
+  "src": "b02cdc9b03",
+  "en": "I'll go home."
+ },
+ "s189:48": {
+  "src": "ae6e0e46f2",
+  "en": "I can't find him..."
+ },
+ "s189:49": {
+  "src": "36328ff57d",
+  "en": "If I go straight on from the corner where I saw {c23.k25}, I'll end up outside the city, but..."
+ },
+ "s189:50": {
+  "src": "437961a283",
+  "en": "...I got so worked up that I came all the way out here."
+ },
+ "s189:51": {
+  "src": "e4111211b3",
+  "en": "He couldn't have gone any farther than--"
+ },
+ "s189:52": {
+  "src": "2c31097ae9",
+  "en": "Oh! {c23.k25}!"
+ },
+ "s189:53": {
+  "src": "58272ccb94",
+  "en": "...Then I'll leave it to you."
+ },
+ "s189:54": {
+  "src": "a28a02fcba",
+  "en": "--Yes, sir..."
+ },
+ "s189:55": {
+  "src": "9fe089bc30",
+  "en": "{c23.k25}!"
+ },
+ "s189:56": {
+  "src": "5fc10464a2",
+  "en": "{c23.k21}? What's the matter, coming all the way out here...?"
+ },
+ "s189:57": {
+  "src": "7f2ac57653",
+  "en": "You didn't come back, so I was worried and came to look for you."
+ },
+ "s189:58": {
+  "src": "07802d0ae0",
+  "en": "I happened to see you turn a corner on your way home."
+ },
+ "s189:59": {
+  "src": "acf6496ffd",
+  "en": "And so you came all this way...?"
+ },
+ "s189:60": {
+  "src": "1a4c4e6f37",
+  "en": "I'm sorry to have made you worry."
+ },
+ "s189:61": {
+  "src": "fb8034bae9",
+  "en": "Who was it that you were meeting just now?"
+ },
+ "s189:62": {
+  "src": "bf460991b2",
+  "en": "Oh. He's one of my trusted men."
+ },
+ "s189:63": {
+  "src": "e1c442b47c",
+  "en": "I'd asked him to find out how things are with the {w244}."
+ },
+ "s189:64": {
+  "src": "08773a57fc",
+  "en": "It's important for a {w387} to gather information on the enemy."
+ },
+ "s189:65": {
+  "src": "cfd6037d84",
+  "en": "Oh, I see. It must be hard to gather information on the {w244}."
+ },
+ "s189:66": {
+  "src": "95b24cd4d7",
+  "en": "It's nothing much. Now, shall we go home?"
+ },
+ "s189:67": {
+  "src": "49c531fe2c",
+  "en": "We have to tell Kurou and the others about that man, too."
+ },
+ "s189:68": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s189:69": {
+  "src": "b505af33a3",
+  "en": "Have you known him for a long time?"
+ },
+ "s189:70": {
+  "src": "6f6ae6fc3b",
+  "en": "...You're a naughty girl."
+ },
+ "s189:71": {
+  "src": "c945406472",
+  "en": "Is it a gift from heaven, or is it because you're too honest...?"
+ },
+ "s189:72": {
+  "src": "0079c75745",
+  "en": "You come so very close to the truth."
+ },
+ "s189:73": {
+  "src": "3d61eb7a42",
+  "en": "...?"
+ },
+ "s189:74": {
+  "src": "831bda886e",
+  "en": "It's a good thing to be curious, but..."
+ },
+ "s189:75": {
+  "src": "96c669f41b",
+  "en": "please leave your questions for me at that."
+ },
+ "s189:76": {
+  "src": "66b9052bb2",
+  "en": "If you learn any more than this, you truly won't be able to turn back."
+ },
+ "s189:77": {
+  "src": "1db99a7a2c",
+  "en": "If I learn any more... I won't be able to turn back?"
+ },
+ "s189:78": {
+  "src": "faa216bba3",
+  "en": "This is a problem... You don't seem to have any doubts."
+ },
+ "s189:79": {
+  "src": "215bbacaf1",
+  "en": "You're serious, too, aren't you?"
+ },
+ "s189:80": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s189:81": {
+  "src": "7df0cb3405",
+  "en": "You know far too little about me."
+ },
+ "s189:82": {
+  "src": "da62d098cb",
+  "en": "I'm not the kind of man who can return such pure feelings."
+ },
+ "s189:83": {
+  "src": "a0b7112729",
+  "en": "You can't return my feelings...?"
+ },
+ "s189:84": {
+  "src": "365a7d68c6",
+  "en": "You really are a naughty girl."
+ },
+ "s189:85": {
+  "src": "7c31b6426e",
+  "en": "It's as if you were closing off the way back yourself..."
+ },
+ "s189:86": {
+  "src": "c8192b2caa",
+  "en": "I'm sorry. ...I don't want to drag you into this."
+ },
+ "s189:87": {
+  "src": "80eb9b10ea",
+  "en": "Please forget about today. --All right?"
+ },
+ "s189:88": {
+  "src": "2e8dd23b51",
+  "en": "Then we'll leave it at that. All right?"
+ },
+ "s189:89": {
+  "src": "24f3b65123",
+  "en": "O-Okay..."
+ },
+ "s189:90": {
+  "src": "be3ccdf62f",
+  "en": "(He dodged the question...)"
+ },
+ "s189:91": {
+  "src": "02f0fefb1f",
+  "en": "You may not believe me, but..."
+ },
+ "s189:92": {
+  "src": "4baf881314",
+  "en": "the truth is that I've been planning to go over to the {w244}."
+ },
+ "s189:93": {
+  "src": "bf94abab39",
+  "en": "...Huh? Whaaat?!"
+ },
+ "s189:94": {
+  "src": "bf4fb8c403",
+  "en": "({c23.k25}...)"
+ },
+ "s189:95": {
+  "src": "bf94abab39",
+  "en": "...Huh? Whaaat?!"
+ },
+ "s189:96": {
+  "src": "4ba6f687e2",
+  "en": "That man just now is a {w244} spy, too, in fact."
+ },
+ "s189:97": {
+  "src": "c3d7c2b19b",
+  "en": "I've just had him pass on word to the {w244} that I'll betray the {w245}."
+ },
+ "s189:98": {
+  "src": "31d730725f",
+  "en": "Um... that's..."
+ },
+ "s189:99": {
+  "src": "ead964ab83",
+  "en": "(The plan has already started.)"
+ },
+ "s189:100": {
+  "src": "67480e227d",
+  "en": "(I can't stop it anymore...)"
+ },
+ "s189:101": {
+  "src": "60bafdf431",
+  "en": "So to be honest, it's a problem for me that you've heard this."
+ },
+ "s189:102": {
+  "src": "a396ab671a",
+  "en": "I can't imagine that you'd betray the {w245} with me."
+ },
+ "s189:103": {
+  "src": "e00edb9270",
+  "en": "O... O... Of course not!"
+ },
+ "s189:104": {
+  "src": "5e461bf082",
+  "en": "(...I could never betray everyone...)"
+ },
+ "s189:105": {
+  "src": "0409e2015e",
+  "en": "...So that's how it is. Please don't tell the others."
+ },
+ "s189:106": {
+  "src": "99e21491be",
+  "en": "I'd be in danger if you did."
+ },
+ "s189:107": {
+  "src": "928d88762b",
+  "en": "Um... Okay..."
+ },
+ "s189:108": {
+  "src": "58e3a8ccb0",
+  "en": "I understand..."
+ },
+ "s189:109": {
+  "src": "4eadf81d2b",
+  "en": "I'd be glad if you didn't make trouble for me."
+ },
+ "s189:110": {
+  "src": "9fe607332d",
+  "en": "I don't want to put you in danger, too."
+ },
+ "s189:111": {
+  "src": "b8bb0cb8c2",
+  "en": "You're calmer than I expected. You might have been more surprised."
+ },
+ "s189:112": {
+  "src": "365134794b",
+  "en": "...It's so outrageous that I was at a loss for words."
+ },
+ "s189:113": {
+  "src": "72abf387ba",
+  "en": "(...Wh-What does this mean? Could it be... that he dodged the question?)"
+ },
+ "s189:114": {
+  "src": "5ba63ded5a",
+  "en": "(What {c23.k25} said... is true. Maybe I should talk to the others.)"
+ },
+ "s189:115": {
+  "src": "c7c05181c2",
+  "en": "...What's the matter? It's the middle of the night."
+ },
+ "s189:116": {
+  "src": "e1d936f49c",
+  "en": "Um... If I said that {c23.k25}--"
+ },
+ "s189:117": {
+  "src": "3cbc899ae2",
+  "en": "was planning to betray the {w245}, what would you think?"
+ },
+ "s189:118": {
+  "src": "80c634b0f5",
+  "en": "{c23.k25}?"
+ },
+ "s189:119": {
+  "src": "d95bac4cac",
+  "en": "Hahaha! If you want to fool me, come up with a better lie than that."
+ },
+ "s189:120": {
+  "src": "9a8ce864d4",
+  "en": "That rumor's so absurd that it's more fun than this."
+ },
+ "s189:121": {
+  "src": "50310b3557",
+  "en": "(He doesn't suspect a thing...)"
+ },
+ "s189:122": {
+  "src": "31fdfcf908",
+  "en": "(I knew he wouldn't believe me if I told him that...)"
+ },
+ "s189:123": {
+  "src": "c085bba018",
+  "en": "Ahaha... I guess you're right..."
+ }
+}

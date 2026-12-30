@@ -1,0 +1,898 @@
+{
+ "s678:0": {
+  "src": "f2bfebeead",
+  "en": "I wish that I could help, too, and not just wait."
+ },
+ "s678:1": {
+  "src": "f9921e6897",
+  "en": "It's kind of lonely..."
+ },
+ "s678:2": {
+  "src": "c87c7824d6",
+  "en": "If you can't come home, you should tell me beforehand!"
+ },
+ "s678:3": {
+  "src": "7c83027882",
+  "en": "Can I come along, too?"
+ },
+ "s678:4": {
+  "src": "e68af41234",
+  "en": "Is that all right? To leave Kumano Honguu with no one in charge."
+ },
+ "s678:5": {
+  "src": "d2abee0160",
+  "en": "The fight with {c23.k36} was over, and I came to Kumano..."
+ },
+ "s678:6": {
+  "src": "0ecfe6a56b",
+  "en": "It's already been half a year since my wedding feast with {c23.k24}."
+ },
+ "s678:7": {
+  "src": "73b4b9528d",
+  "en": "Now then, it's morning. Let's do our best today, too!"
+ },
+ "s678:8": {
+  "src": "6ab3b9db0e",
+  "en": "Come on, {c23.k24}, get up, too. It's morning already!"
+ },
+ "s678:9": {
+  "src": "d5a5561bbc",
+  "en": "...Mm... Mm..."
+ },
+ "s678:10": {
+  "src": "d0185f6c4e",
+  "en": "Come on, if you don't get up, I'll take your covers away."
+ },
+ "s678:11": {
+  "src": "2287491e1a",
+  "en": "--Uwah!"
+ },
+ "s678:12": {
+  "src": "0d1d08c228",
+  "en": "Hehe, caught you."
+ },
+ "s678:13": {
+  "src": "511957254d",
+  "en": "You were awake?!"
+ },
+ "s678:14": {
+  "src": "7bb15099ba",
+  "en": "It's mean to pretend to be asleep."
+ },
+ "s678:15": {
+  "src": "e342330749",
+  "en": "I wasn't pretending. I was asleep until just now."
+ },
+ "s678:16": {
+  "src": "1caa88b4c8",
+  "en": "I thought about sleeping a little longer, but..."
+ },
+ "s678:17": {
+  "src": "80ea94cb17",
+  "en": "if my cute wife gave me a kiss, I think that I'd wake up right away."
+ },
+ "s678:18": {
+  "src": "d91ae3719b",
+  "en": "Don't be silly. It's time for breakfast."
+ },
+ "s678:19": {
+  "src": "e0d622c7fc",
+  "en": "Then all the more reason to hurry."
+ },
+ "s678:20": {
+  "src": "8d18617803",
+  "en": "Come on, the cheek will do."
+ },
+ "s678:21": {
+  "src": "91fd0bc2c7",
+  "en": "...Geez, what am I to do with you...?"
+ },
+ "s678:22": {
+  "src": "7a3bb22913",
+  "en": "Keep your eyes shut, okay?"
+ },
+ "s678:23": {
+  "src": "ec0cc2230b",
+  "en": "If that's what the princess wishes. {c18}Now-- go ahead."
+ },
+ "s678:24": {
+  "src": "85efc39d09",
+  "en": "({c23.k24}, don't you open your eyes...)"
+ },
+ "s678:25": {
+  "src": "60afee1ab0",
+  "en": "(...I'm so nervous...)"
+ },
+ "s678:26": {
+  "src": "8022ce553a",
+  "en": "(Oh, come on, a kiss on the cheek is nothing--!)"
+ },
+ "s678:27": {
+  "src": "4b6b003131",
+  "en": "--Chief!"
+ },
+ "s678:28": {
+  "src": "74a30428e3",
+  "en": "Huh?! Wh-Whoa!"
+ },
+ "s678:29": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s678:30": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s678:31": {
+  "src": "9809ae02bf",
+  "en": "Chief, you're awake. That's just perfect."
+ },
+ "s678:32": {
+  "src": "af474ac5ce",
+  "en": "Yeah... You came at a \"just perfect\" moment, as if you'd aimed for it."
+ },
+ "s678:33": {
+  "src": "a87329e1d3",
+  "en": "Huh? Chief? Is something the matter?"
+ },
+ "s678:34": {
+  "src": "485af42a0b",
+  "en": "N-No, it's nothing at all!"
+ },
+ "s678:35": {
+  "src": "c47904fe55",
+  "en": "Never mind that, what did you come for?"
+ },
+ "s678:36": {
+  "src": "beb0218ae7",
+  "en": "Oh, the {w612} guys brought another {w792}."
+ },
+ "s678:37": {
+  "src": "6cc0afb5b9",
+  "en": "They seemed to be in a hurry, too, so I thought I'd bring it to the chief first."
+ },
+ "s678:38": {
+  "src": "3a1f454930",
+  "en": "Geez... Those guys... They can't clean up a single thing, and still they go and stir up trouble."
+ },
+ "s678:39": {
+  "src": "fd8c96e58a",
+  "en": "It can't be helped. It's your job to manage things like this, isn't it, Hinoe?"
+ },
+ "s678:40": {
+  "src": "c7e67083af",
+  "en": "I guess so. It's no use to stand here and complain."
+ },
+ "s678:41": {
+  "src": "485e7b9509",
+  "en": "All right. Shall we save the fun for later?"
+ },
+ "s678:42": {
+  "src": "6ba10cbf15",
+  "en": "I'm off, then. Be a good girl, and wait for me."
+ },
+ "s678:43": {
+  "src": "7d90b98b0b",
+  "en": "Okay, see you later!"
+ },
+ "s678:44": {
+  "src": "0a15cfac6a",
+  "en": "..."
+ },
+ "s678:45": {
+  "src": "e10bf40246",
+  "en": "...He's gone."
+ },
+ "s678:46": {
+  "src": "95623e3442",
+  "en": "{c23.k24} isn't only the chief of the Kumano navy, but also the Bettou of Kumano,"
+ },
+ "s678:47": {
+  "src": "6c0dd68361",
+  "en": "so it's an important job of his to unite the three mountains: {w254}, {w612}, and Nachi."
+ },
+ "s678:48": {
+  "src": "e09b958062",
+  "en": "All sorts of work comes flying in, and we can't always be together."
+ },
+ "s678:49": {
+  "src": "a46e6923c8",
+  "en": "I knew that it'd be like this, and I think that he's amazing, but..."
+ },
+ "s678:50": {
+  "src": "1683edcc25",
+  "en": "Oh, no, no! When I sit still, I think about nothing but things that I shouldn't."
+ },
+ "s678:51": {
+  "src": "b08ea8d38c",
+  "en": "Okay, I'll do some work, too, after I've eaten."
+ },
+ "s678:52": {
+  "src": "b0bc75952a",
+  "en": "The list of what we traded the other day came in, so I guess I'll check it."
+ },
+ "s678:53": {
+  "src": "69ab127102",
+  "en": "{c23.k24} hasn't come back since he went out to {w612}..."
+ },
+ "s678:54": {
+  "src": "0156f69618",
+  "en": "He didn't eat breakfast, either. Is he all right, I wonder?"
+ },
+ "s678:55": {
+  "src": "3b5846d163",
+  "en": "I have time today, so maybe I'll make him dinner."
+ },
+ "s678:56": {
+  "src": "0b30177473",
+  "en": "Yeah, that might be a good idea!"
+ },
+ "s678:57": {
+  "src": "8086bc1b2c",
+  "en": "{c23.k24} hasn't eaten food from my world since {c23.k26} went home, either."
+ },
+ "s678:58": {
+  "src": "6f3423700e",
+  "en": "It must be about time that he starts to miss it a little."
+ },
+ "s678:59": {
+  "src": "db94eddd10",
+  "en": "What should I make? Could I make fried chicken, or shumai, I wonder?"
+ },
+ "s678:60": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s678:61": {
+  "src": "82285c1607",
+  "en": "He isn't back... Did something go wrong, I wonder?"
+ },
+ "s678:62": {
+  "src": "586541503e",
+  "en": "...The food's gone all cold, too."
+ },
+ "s678:63": {
+  "src": "01b007048e",
+  "en": "If it's going to be a midnight snack, maybe something like soup would've been better."
+ },
+ "s678:64": {
+  "src": "dc3ebb852e",
+  "en": "I could've warmed it up right away..."
+ },
+ "s678:65": {
+  "src": "4d177e2787",
+  "en": "(Or maybe... he won't come back today.)"
+ },
+ "s678:66": {
+  "src": "9cd2d1a2cf",
+  "en": "--Oh, {c23.k24}? Are you back?"
+ },
+ "s678:67": {
+  "src": "29f8f93601",
+  "en": "Oh, what's this? That's an amazing amount of food."
+ },
+ "s678:68": {
+  "src": "6e14b4458f",
+  "en": "(Oh, it isn't him...)"
+ },
+ "s678:69": {
+  "src": "e3fa8792ba",
+  "en": "I'm sorry. I made all sorts of things, and ended up making too much."
+ },
+ "s678:70": {
+  "src": "26622f567e",
+  "en": "Aw, there's nothing to apologize for. It looks good."
+ },
+ "s678:71": {
+  "src": "26b28aed0d",
+  "en": "But it seems that Hinoe isn't back yet."
+ },
+ "s678:72": {
+  "src": "e0589adde1",
+  "en": "I hear that he went to {w612} to settle the trouble with {w796}, so..."
+ },
+ "s678:73": {
+  "src": "2b391dec96",
+  "en": "he might not come back today."
+ },
+ "s678:74": {
+  "src": "3c038fa69f",
+  "en": "So I was right..."
+ },
+ "s678:75": {
+  "src": "9f3b4d3bd2",
+  "en": "If he can't come back, he should say so. He's a hopeless guy."
+ },
+ "s678:76": {
+  "src": "bbb0a8957a",
+  "en": "Well, it's late at night. Save what you made for tomorrow's breakfast..."
+ },
+ "s678:77": {
+  "src": "9ce253780d",
+  "en": "and don't push yourself. You'd better go to bed soon."
+ },
+ "s678:78": {
+  "src": "53e3140853",
+  "en": "Okay..."
+ },
+ "s678:79": {
+  "src": "b537b87a15",
+  "en": "(I've carried all the food back to the kitchen, but...)"
+ },
+ "s678:80": {
+  "src": "a35dcd8807",
+  "en": "(it doesn't look like {c23.k24} will be back today.)"
+ },
+ "s678:81": {
+  "src": "a2f8d61ab1",
+  "en": "Just waiting at home feels sort of..."
+ },
+ "s678:82": {
+  "src": "70bede5aa0",
+  "en": "Am I any help to {c23.k24}, I wonder?"
+ },
+ "s678:83": {
+  "src": "76f3dd5011",
+  "en": "The two of us can't even take it easy together..."
+ },
+ "s678:84": {
+  "src": "f6bd27af6c",
+  "en": "It's been like this the whole time lately."
+ },
+ "s678:85": {
+  "src": "c52076e48d",
+  "en": "I thought that he might come back, so I made food and everything, and looked forward to it!"
+ },
+ "s678:86": {
+  "src": "ff307ed624",
+  "en": "...That's right, I was looking forward to it, and yet..."
+ },
+ "s678:87": {
+  "src": "07d0042aba",
+  "en": "...I'm awfully late."
+ },
+ "s678:88": {
+  "src": "34e4fe10e6",
+  "en": "Sorry to keep you guys out with me, too."
+ },
+ "s678:89": {
+  "src": "58ab90706b",
+  "en": "Aw, when the chief goes home, we can't just stay the night in {w612}."
+ },
+ "s678:91": {
+  "src": "4ed792f8f8",
+  "en": "For one thing, when we see the chief hurry home to his wife..."
+ },
+ "s678:92": {
+  "src": "53fe8f72fb",
+  "en": "we start to miss our own wives' faces, too."
+ },
+ "s678:93": {
+  "src": "075cac563d",
+  "en": "I'm glad to hear it. A happy home is the best thing there is."
+ },
+ "s678:94": {
+  "src": "17df8b80db",
+  "en": "It looks like the wives of Kumano will thank me, too."
+ },
+ "s678:95": {
+  "src": "d0ab7c2411",
+  "en": "Good work today, then."
+ },
+ "s678:96": {
+  "src": "15c3eb34e9",
+  "en": "Good night, young master."
+ },
+ "s678:97": {
+  "src": "5957d833d9",
+  "en": "Now, then... The moon's sunk pretty low already-- Hm?"
+ },
+ "s678:98": {
+  "src": "348b83d07c",
+  "en": "Zzz... Zzz..."
+ },
+ "s678:99": {
+  "src": "9bfb8a03b0",
+  "en": "{c23.k21}? Why are you sleeping in a place like this?"
+ },
+ "s678:100": {
+  "src": "f64b699496",
+  "en": "{c23.k24}...?"
+ },
+ "s678:101": {
+  "src": "3b23eaa10e",
+  "en": "...You're... back. I was waiting for you, but... Huh? Was I asleep...?"
+ },
+ "s678:102": {
+  "src": "f469350703",
+  "en": "I'm hopeless... I meant to wait until you came back..."
+ },
+ "s678:103": {
+  "src": "c40c19999a",
+  "en": "and yet..."
+ },
+ "s678:104": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s678:105": {
+  "src": "0ecf8b405e",
+  "en": "She's asleep again."
+ },
+ "s678:106": {
+  "src": "490b053dfb",
+  "en": "Did you wait here all this time for me to come back?"
+ },
+ "s678:107": {
+  "src": "aae7eb603c",
+  "en": "There's that old poem, \"And so I watched the moon, until it sank low\"..."
+ },
+ "s678:108": {
+  "src": "78d1cfe722",
+  "en": "You've got me there. Doing something as cute as this."
+ },
+ "s678:109": {
+  "src": "d2f6f5d47e",
+  "en": "Mmm... Huh? Where am I...?"
+ },
+ "s678:110": {
+  "src": "862c4247fc",
+  "en": "That's strange. When did I get under the covers...?"
+ },
+ "s678:111": {
+  "src": "80638a6b0f",
+  "en": "Are you awake at last?"
+ },
+ "s678:112": {
+  "src": "e41a763e37",
+  "en": "{c23.k24}? You were back?"
+ },
+ "s678:113": {
+  "src": "f0d5c14c76",
+  "en": "Of course. I took my time looking at the princess's sleeping face."
+ },
+ "s678:114": {
+  "src": "25967548cb",
+  "en": "My sleeping face..."
+ },
+ "s678:115": {
+  "src": "6c115f7d9a",
+  "en": "(Was it {c23.k24} who carried me here, by any chance?!)"
+ },
+ "s678:116": {
+  "src": "5430289819",
+  "en": "You're up early today, {c23.k24}. What's the matter?"
+ },
+ "s678:117": {
+  "src": "3d508248fc",
+  "en": "Yeah, I had to get ready to go out."
+ },
+ "s678:118": {
+  "src": "38222d29d9",
+  "en": "Ready to go out?"
+ },
+ "s678:119": {
+  "src": "a605f3f0f5",
+  "en": "The {w793} in Kyou has a new shrine building, so I'm going to take part in the rites."
+ },
+ "s678:120": {
+  "src": "2b94102c25",
+  "en": "I meant to turn them down at first, but I decided to go after all."
+ },
+ "s678:121": {
+  "src": "27bb15ab39",
+  "en": "Yeah. If the shrine has deep ties with Kumano, I'm sure that you'd better go."
+ },
+ "s678:122": {
+  "src": "0f170d34ea",
+  "en": "(I'll be lonely if {c23.k24}'s away again, but...)"
+ },
+ "s678:123": {
+  "src": "e3f2a3f168",
+  "en": "So, come on, you get ready, too."
+ },
+ "s678:124": {
+  "src": "25d169e300",
+  "en": "Huh? I'm getting ready for a trip, too...?"
+ },
+ "s678:125": {
+  "src": "999dbf086c",
+  "en": "Of course. The two of us have to be together."
+ },
+ "s678:126": {
+  "src": "429ac098e2",
+  "en": "It doesn't matter."
+ },
+ "s678:127": {
+  "src": "5e068e297f",
+  "en": "It isn't fair if we don't make my retired old man work now and then, too."
+ },
+ "s678:128": {
+  "src": "8dda0102a5",
+  "en": "And if we go to Kyou, everyone will be talking about how my bride is the Priestess."
+ },
+ "s678:129": {
+  "src": "7633177bb8",
+  "en": "I can't wait to show you off, either."
+ },
+ "s678:130": {
+  "src": "918d515e04",
+  "en": "Geez... What are you saying?"
+ },
+ "s678:131": {
+  "src": "af53cb69f4",
+  "en": "I'll get ready, so wait a little."
+ },
+ "s678:132": {
+  "src": "fec2875042",
+  "en": "(The {w793} in Kyou, huh...? What kind of place is it, I wonder?)"
+ },
+ "s678:133": {
+  "src": "ca5aae1807",
+  "en": "(I know well how {c23.k24} looks when he leads the navy, but...)"
+ },
+ "s678:134": {
+  "src": "9d3be9f6e1",
+  "en": "(this may be the first time that I'll see him work as a priest.)"
+ },
+ "s678:135": {
+  "src": "376bad3c89",
+  "en": "And then I hurried to get ready to go to Kyou..."
+ },
+ "s678:136": {
+  "src": "57626ca57f",
+  "en": "Wow... It's a finer shrine than I thought."
+ },
+ "s678:137": {
+  "src": "03acb83b4b",
+  "en": "({c23.k24} will really do the rites in a place like this?)"
+ },
+ "s678:138": {
+  "src": "687d354b04",
+  "en": "(I'm starting to get more nervous than him, somehow.)"
+ },
+ "s678:139": {
+  "src": "2398931b6a",
+  "en": "Mm. The weather is worthy of the rites of a shrine with such deep ties to His Majesty."
+ },
+ "s678:140": {
+  "src": "6a5a511bb8",
+  "en": "They say that the heir of Honguu is here today."
+ },
+ "s678:141": {
+  "src": "b8592f8466",
+  "en": "I wonder what sort of man he is."
+ },
+ "s678:142": {
+  "src": "fa14902584",
+  "en": "I also hear that he is quite young. Can it be left to him?"
+ },
+ "s678:143": {
+  "src": "af19eedb77",
+  "en": "I-I-I would be in trouble if he were to fail at these rites!"
+ },
+ "s678:144": {
+  "src": "136aae833b",
+  "en": "This {w793} is the shrine of {w68}, right at His Majesty's own seat."
+ },
+ "s678:145": {
+  "src": "aa3ac76912",
+  "en": "Never mind Kumano. If His Majesty's dignity were to be harmed..."
+ },
+ "s678:146": {
+  "src": "46431dd8a0",
+  "en": "(They're really paying a lot of attention to him.)"
+ },
+ "s678:147": {
+  "src": "1b7897e022",
+  "en": "(I don't think that {c23.k24}, of all people, would ever fail, though.)"
+ },
+ "s678:148": {
+  "src": "14586b0da8",
+  "en": "...But come to think of it, I've never seen him practice the rites or anything."
+ },
+ "s678:149": {
+  "src": "8a43cd8ead",
+  "en": "Oh, it is about time."
+ },
+ "s678:150": {
+  "src": "95922b4150",
+  "en": "...! It's starting...!"
+ },
+ "s678:151": {
+  "src": "4c1d88b04b",
+  "en": "Before {w455} of all the gods, whose names are too awesome to speak, humbly, most humbly--"
+ },
+ "s678:152": {
+  "src": "eb16b8f307",
+  "en": "(Wow...)"
+ },
+ "s678:153": {
+  "src": "cae4b8e4f7",
+  "en": "Oh... How brilliantly his hands move."
+ },
+ "s678:154": {
+  "src": "8505095117",
+  "en": "I had heard that he was young, but truly, he is as fresh as the new green leaves."
+ },
+ "s678:155": {
+  "src": "68b37c5e84",
+  "en": "Yes, but how dignified he is."
+ },
+ "s678:156": {
+  "src": "c834453d77",
+  "en": "(It really suits him...)"
+ },
+ "s678:157": {
+  "src": "bee3c92139",
+  "en": "(It's as if he weren't the usual {c23.k24}...)"
+ },
+ "s678:158": {
+  "src": "95d69b56ce",
+  "en": "I would expect no less of you, my lord Bettou. You did it splendidly."
+ },
+ "s678:159": {
+  "src": "8a48aa34dd",
+  "en": "The court nobles who crowded in out of curiosity all seemed to be deeply impressed, too."
+ },
+ "s678:160": {
+  "src": "d4f17f8599",
+  "en": "I, too, am one who has the protection of the same gods of Kumano."
+ },
+ "s678:161": {
+  "src": "8cf6fe8215",
+  "en": "I am only glad if I could be of help."
+ },
+ "s678:162": {
+  "src": "de2d382a17",
+  "en": "Please stop by at Honguu, too."
+ },
+ "s678:163": {
+  "src": "3950ecbe3c",
+  "en": "You will always be welcome."
+ },
+ "s678:164": {
+  "src": "8474109fca",
+  "en": "How kind of you to say so."
+ },
+ "s678:165": {
+  "src": "358b8ad815",
+  "en": "By the way, my lord Bettou, I hear that you had cause to celebrate lately."
+ },
+ "s678:166": {
+  "src": "8acc7f59be",
+  "en": "Is the princess with you the lady {w544}, by any chance?"
+ },
+ "s678:167": {
+  "src": "d1c2a5caf0",
+  "en": "Yes, so you noticed after all."
+ },
+ "s678:168": {
+  "src": "69f043d8f7",
+  "en": "Hello, pleased to meet you. Thank you very much for inviting us today."
+ },
+ "s678:169": {
+  "src": "ac7d6e38c9",
+  "en": "Oh, it is an honor to meet you."
+ },
+ "s678:170": {
+  "src": "7d08a1b160",
+  "en": "To think that I would meet the \"Priestess of the Genji,\" famous under heaven."
+ },
+ "s678:171": {
+  "src": "bc74c880f9",
+  "en": "{c18}No, she is not the \"Priestess of the Genji.\""
+ },
+ "s678:172": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s678:173": {
+  "src": "ce90c1f3a8",
+  "en": "I-I was wrong? Please forgive me--"
+ },
+ "s678:174": {
+  "src": "7d54e8a2da",
+  "en": "{c19}Now she is no longer the Genji's, but Kumano's-- and my princess alone."
+ },
+ "s678:175": {
+  "src": "8b10d23c0f",
+  "en": "Oh, I see... Hahaha, yes, that is quite true."
+ },
+ "s678:176": {
+  "src": "0e4d692e54",
+  "en": "You got the better of me, my lord Bettou."
+ },
+ "s678:177": {
+  "src": "ad0a8698d3",
+  "en": "(Phew, that surprised me. I never thought that {c23.k24} would say that.)"
+ },
+ "s678:178": {
+  "src": "7cfa5c4bf8",
+  "en": "Sorry to keep you waiting."
+ },
+ "s678:179": {
+  "src": "c0470ffa82",
+  "en": "Huh? You've changed already?"
+ },
+ "s678:180": {
+  "src": "5a6c1abb96",
+  "en": "I guess so. It's hard to move when I'm dressed like that."
+ },
+ "s678:181": {
+  "src": "0fe51efe62",
+  "en": "But it suited you."
+ },
+ "s678:182": {
+  "src": "16c04a205b",
+  "en": "I can see why the gods of Kumano are on your side."
+ },
+ "s678:183": {
+  "src": "18f0be4ba2",
+  "en": "Did you fall for me all over again?"
+ },
+ "s678:184": {
+  "src": "9c80cc428b",
+  "en": "You get carried away as soon as I praise you a little..."
+ },
+ "s678:185": {
+  "src": "6aaf4a8467",
+  "en": "But for now, I'll let you have that one."
+ },
+ "s678:186": {
+  "src": "68ecd9c913",
+  "en": "You did your job properly, after all."
+ },
+ "s678:187": {
+  "src": "8fc7f80873",
+  "en": "I do my job properly, too. I can't very well fail with my cute wife watching over me."
+ },
+ "s678:188": {
+  "src": "e509709258",
+  "en": "I was a lot more nervous than usual."
+ },
+ "s678:189": {
+  "src": "52bf05784e",
+  "en": "Liar. You didn't look nervous at all."
+ },
+ "s678:190": {
+  "src": "2f52941432",
+  "en": "Really?"
+ },
+ "s678:191": {
+  "src": "3760f0911e",
+  "en": "Well, never mind that. Now, shall we go?"
+ },
+ "s678:192": {
+  "src": "d8ef203160",
+  "en": "Huh? Where are you going? {c23.k24}, our inn's this way, isn't it?"
+ },
+ "s678:193": {
+  "src": "8aac8d2121",
+  "en": "It'd be a waste to go straight back to the inn."
+ },
+ "s678:194": {
+  "src": "4eba88a8ec",
+  "en": "Come on. I'll take you to an extra special place."
+ },
+ "s678:195": {
+  "src": "cd5077b1d9",
+  "en": "An extra special place?"
+ },
+ "s678:196": {
+  "src": "588a0b1afe",
+  "en": "That's right. Close your eyes, and hold on to my hand."
+ },
+ "s678:197": {
+  "src": "8501e00e9a",
+  "en": "--That's it. Don't open your eyes until I say so."
+ },
+ "s678:198": {
+  "src": "a5f4a4e82e",
+  "en": "Huh... B-But where are we going?"
+ },
+ "s678:199": {
+  "src": "4962f342e4",
+  "en": "Don't worry. We'll be there soon."
+ },
+ "s678:200": {
+  "src": "61e1819983",
+  "en": "Now, there. Open your eyes."
+ },
+ "s678:201": {
+  "src": "0e587cdc4a",
+  "en": "Oh..."
+ },
+ "s678:202": {
+  "src": "b26b17c8b1",
+  "en": "Wow, it's beautiful... The maple leaves are so red--"
+ },
+ "s678:203": {
+  "src": "1f462287d4",
+  "en": "I hate to say it, but when it comes to autumn leaves, I guess Kyou beats Kumano."
+ },
+ "s678:204": {
+  "src": "b293521375",
+  "en": "It can't be helped. I've never seen maple leaves this beautiful anywhere else."
+ },
+ "s678:205": {
+  "src": "a1266a9e2f",
+  "en": "The bright red maple leaves are floating on the river, and spinning as they drift along."
+ },
+ "s678:206": {
+  "src": "bbc229fb72",
+  "en": "Haha, if it makes you that happy, it was worth coming all the way to Kyou."
+ },
+ "s678:207": {
+  "src": "ee29c2260e",
+  "en": "After all, it's as if I only came here to show you these autumn leaves."
+ },
+ "s678:208": {
+  "src": "47005215f1",
+  "en": "To see the autumn leaves? You came for your work, didn't you?"
+ },
+ "s678:209": {
+  "src": "9bd5361456",
+  "en": "Well, I did a little work on the side while I viewed the autumn leaves with my wife... you know?"
+ },
+ "s678:210": {
+  "src": "71b9bad637",
+  "en": "...And here I was, thinking that you had a serious side, just like a priest."
+ },
+ "s678:211": {
+  "src": "3d1f81b744",
+  "en": "I'm dead serious."
+ },
+ "s678:212": {
+  "src": "de8d7538e3",
+  "en": "The time when lovers share their feelings, just the two of them--"
+ },
+ "s678:213": {
+  "src": "24147d6140",
+  "en": "is more sacred, and more important than anything, right?"
+ },
+ "s678:214": {
+  "src": "14af4f271b",
+  "en": "It's a rite as necessary as offering prayers to the gods."
+ },
+ "s678:215": {
+  "src": "7ffc678171",
+  "en": "{c23.k24}, what's this...?"
+ },
+ "s678:216": {
+  "src": "3c551b82c5",
+  "en": "It seems that I made you lonely. It's to make up for that--"
+ },
+ "s678:217": {
+  "src": "e711bb754a",
+  "en": "and it's my own wish, too, to see you wear the red of today's autumn leaves."
+ },
+ "s678:218": {
+  "src": "a7dcd29a21",
+  "en": "Will you grant it for me?"
+ },
+ "s678:219": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s678:220": {
+  "src": "1bd6b9ed38",
+  "en": "Okay, I'll grant it."
+ },
+ "s678:221": {
+  "src": "a2d0cf5329",
+  "en": "Then tomorrow, I'll go all around Kyou with you, and you'll be wearing this robe."
+ },
+ "s678:222": {
+  "src": "490babb43d",
+  "en": "There are still so many places in this world that I want to show you."
+ },
+ "s678:223": {
+  "src": "a1e5785c70",
+  "en": "This is no time to say that I'm \"busy.\""
+ },
+ "s678:224": {
+  "src": "84934e60e0",
+  "en": "I want to give you everything in the world that's beautiful."
+ }
+}

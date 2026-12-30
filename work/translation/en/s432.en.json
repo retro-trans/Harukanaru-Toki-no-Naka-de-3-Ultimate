@@ -1,0 +1,574 @@
+{
+ "s432:0": {
+  "src": "23ca134aa3",
+  "en": "What are you thinking?"
+ },
+ "s432:1": {
+  "src": "630fb67671",
+  "en": "Why did you betray everyone?!"
+ },
+ "s432:2": {
+  "src": "2dc153e0d3",
+  "en": "What's... going to happen to me?"
+ },
+ "s432:3": {
+  "src": "cd18a191a2",
+  "en": "(I can't believe it... He betrayed everyone.)"
+ },
+ "s432:4": {
+  "src": "687548efe2",
+  "en": "How could I believe you?!"
+ },
+ "s432:5": {
+  "src": "a3de374ce3",
+  "en": "If I can... I want to believe you."
+ },
+ "s432:6": {
+  "src": "c46b82f075",
+  "en": "(Huh...? What was I going to do?)"
+ },
+ "s432:7": {
+  "src": "abea334a2d",
+  "en": "You mean to break the {w241} alone, don't you?"
+ },
+ "s432:8": {
+  "src": "6dcfb868e6",
+  "en": "I don't want you to disappear, {c23.k25}..."
+ },
+ "s432:9": {
+  "src": "0d2328b574",
+  "en": "To think of a way that no one has to be sacrificed."
+ },
+ "s432:10": {
+  "src": "e137d24ee8",
+  "en": "To find happiness, together with you."
+ },
+ "s432:11": {
+  "src": "00c1a17acc",
+  "en": "{c23.k25} had caught me, and I was being taken somewhere on a {w244} ship."
+ },
+ "s432:12": {
+  "src": "e964196874",
+  "en": "The fleet left {w54}, and went west through the sea of {w294}."
+ },
+ "s432:13": {
+  "src": "8cdfe2917d",
+  "en": "From what {c23.k25} and the {w244} people said, I knew that we were headed for {c23.k36}, but not where that was."
+ },
+ "s432:14": {
+  "src": "51152b002d",
+  "en": "I had no way to resist. They'd taken my weapon, and I couldn't handle a ship. As long as I was on board, I couldn't escape."
+ },
+ "s432:15": {
+  "src": "27e8a79d7f",
+  "en": "So I spent my days on the deck, watching the scenery."
+ },
+ "s432:16": {
+  "src": "9d2f09438f",
+  "en": "In the cold sea wind, I watch the shores go by on either side."
+ },
+ "s432:17": {
+  "src": "40cd999e60",
+  "en": "Time had passed, and I'd been able to calm down a little."
+ },
+ "s432:18": {
+  "src": "c9156c95ed",
+  "en": "Though I couldn't understand what {c23.k25} was thinking..."
+ },
+ "s432:19": {
+  "src": "6cb6c4111d",
+  "en": "So here you are, {c23.k21}."
+ },
+ "s432:20": {
+  "src": "ee1450d445",
+  "en": "Yes, it's better for you to be outside."
+ },
+ "s432:21": {
+  "src": "377cd43e9c",
+  "en": "It's much better than moping in your room."
+ },
+ "s432:22": {
+  "src": "9898515143",
+  "en": "{c23.k25}, you say that as if you were worried about me, but..."
+ },
+ "s432:23": {
+  "src": "954b6c1aea",
+  "en": "It's just as I told you in {w46}. I've only betrayed the {w245}."
+ },
+ "s432:24": {
+  "src": "a3e4896e85",
+  "en": "As for what comes next, I plan to hand you over to {c23.k36}, and win the favor of the {w244}."
+ },
+ "s432:25": {
+  "src": "b59e0aaff7",
+  "en": "Is that really all?"
+ },
+ "s432:26": {
+  "src": "54076685d8",
+  "en": "What do you mean, why? I did warn you. That I meant to betray the {w245}."
+ },
+ "s432:27": {
+  "src": "e218481a02",
+  "en": "Though it seems that you didn't believe me."
+ },
+ "s432:28": {
+  "src": "e0c8b5ffb1",
+  "en": "If you say something like that--"
+ },
+ "s432:29": {
+  "src": "9da0dd1b8f",
+  "en": "all of a sudden, there's no way I could believe it!"
+ },
+ "s432:30": {
+  "src": "000551d07f",
+  "en": "It's just as I told you at {w54}."
+ },
+ "s432:31": {
+  "src": "668ee9a5a3",
+  "en": "You're going to be an offering for {c23.k36}."
+ },
+ "s432:32": {
+  "src": "0168fe677e",
+  "en": "As for where we're headed, let's save that for when we arrive."
+ },
+ "s432:33": {
+  "src": "26d1eff92e",
+  "en": "...You won't tell me anything, will you?"
+ },
+ "s432:34": {
+  "src": "18cd156fce",
+  "en": "It seems that nothing I say to you now will do any good."
+ },
+ "s432:35": {
+  "src": "5e0afe9dc4",
+  "en": "I am a traitor, after all. You can't believe me."
+ },
+ "s432:36": {
+  "src": "e93dabb29f",
+  "en": "Whatever he says, I can't believe him..."
+ },
+ "s432:37": {
+  "src": "f62c931084",
+  "en": "Can I believe in {c23.k25} as he is now?"
+ },
+ "s432:38": {
+  "src": "f8ed0d36bd",
+  "en": "I take that silence as a yes. Not that I wasn't prepared for it."
+ },
+ "s432:39": {
+  "src": "99a190699e",
+  "en": "It pains me that I've hurt you so much."
+ },
+ "s432:40": {
+  "src": "98dd402a47",
+  "en": "I thought so. You should forget the words of a traitor."
+ },
+ "s432:41": {
+  "src": "182bad9236",
+  "en": "...You've surprised me. It's been a while. You go beyond anything that I imagine."
+ },
+ "s432:42": {
+  "src": "e910781c4d",
+  "en": "To say that you want to believe me, in a situation like this."
+ },
+ "s432:43": {
+  "src": "f2b0d8a057",
+  "en": "Then... just one thing."
+ },
+ "s432:44": {
+  "src": "3e1dcbc901",
+  "en": "What I said in {w46} that time was the truth."
+ },
+ "s432:45": {
+  "src": "5c28cbef48",
+  "en": "If you'll believe me, then please, don't forget that."
+ },
+ "s432:46": {
+  "src": "c88a00bed5",
+  "en": "What he said... in {w46}...?"
+ },
+ "s432:47": {
+  "src": "3c01943b07",
+  "en": "(I wonder what it was...)"
+ },
+ "s432:48": {
+  "src": "89c826eb6f",
+  "en": "Well, I'd better be going now."
+ },
+ "s432:49": {
+  "src": "8b13ea0fe6",
+  "en": "A traitor is a busy man."
+ },
+ "s432:50": {
+  "src": "bd355bed83",
+  "en": "To win their trust, I have to work more than three times as hard."
+ },
+ "s432:51": {
+  "src": "56b92f827f",
+  "en": "That was the only time I spoke with {c23.k25} on the ship."
+ },
+ "s432:52": {
+  "src": "779a43eab0",
+  "en": "He may have moved to another ship, because I didn't see {c23.k25} after that."
+ },
+ "s432:53": {
+  "src": "d75da973e0",
+  "en": "The seasons turned as we sailed, and the wind lost its chill. Winter must have ended, and spring had come."
+ },
+ "s432:54": {
+  "src": "9ee95342a5",
+  "en": "And the {w244} fleet seemed to have arrived, too."
+ },
+ "s432:55": {
+  "src": "4de9aae5c0",
+  "en": "I was waiting in the cold sea wind."
+ },
+ "s432:56": {
+  "src": "7470bfc112",
+  "en": "For the time when I could talk with {c23.k25}."
+ },
+ "s432:57": {
+  "src": "6cb6c4111d",
+  "en": "So here you are, {c23.k21}."
+ },
+ "s432:58": {
+  "src": "76d8d4df92",
+  "en": "I've been waiting... for you, {c23.k25}."
+ },
+ "s432:59": {
+  "src": "3dc70dd677",
+  "en": "I'm sorry to have kept you waiting."
+ },
+ "s432:60": {
+  "src": "d7556e3eee",
+  "en": "I wanted to make time to talk with you soon, too."
+ },
+ "s432:61": {
+  "src": "fd267e6cc3",
+  "en": "I've been busy, you see. A traitor has to--"
+ },
+ "s432:62": {
+  "src": "12b62da6e4",
+  "en": "--To win their trust, you have to work more than three times as hard, right?"
+ },
+ "s432:63": {
+  "src": "259caa722a",
+  "en": "...You've got me."
+ },
+ "s432:64": {
+  "src": "ecd4928ef9",
+  "en": "Can you read everything that's in my heart?"
+ },
+ "s432:65": {
+  "src": "c1c8715e0f",
+  "en": "It was the same at {w54}."
+ },
+ "s432:66": {
+  "src": "4a1bde2b68",
+  "en": "...It's as if you knew that I was going to betray you all."
+ },
+ "s432:67": {
+  "src": "cc44b607a1",
+  "en": "I did know."
+ },
+ "s432:68": {
+  "src": "960f10798c",
+  "en": "It's true... that I told you in {w46}. That I meant to betray the {w245}."
+ },
+ "s432:69": {
+  "src": "b5a8ce665a",
+  "en": "But you couldn't have believed it."
+ },
+ "s432:70": {
+  "src": "2a86cd1c7d",
+  "en": "You had no grounds to."
+ },
+ "s432:71": {
+  "src": "f60916186c",
+  "en": "I don't need any grounds. I knew that you'd betray us, {c23.k25}."
+ },
+ "s432:72": {
+  "src": "0aa96e855d",
+  "en": "...I don't understand."
+ },
+ "s432:73": {
+  "src": "1b163c1c66",
+  "en": "Do you know what I'm about to do, too?"
+ },
+ "s432:74": {
+  "src": "698571ac52",
+  "en": "That... I don't know."
+ },
+ "s432:75": {
+  "src": "4c23e55f1b",
+  "en": "{c23.k25}, what are you going to...?"
+ },
+ "s432:76": {
+  "src": "f9910f6075",
+  "en": "...Thank goodness."
+ },
+ "s432:77": {
+  "src": "45e3a0bdc6",
+  "en": "It'd be terrible if you saw through everything about me."
+ },
+ "s432:78": {
+  "src": "d9b17b543b",
+  "en": "I'd have been so embarrassed that I could never face you again."
+ },
+ "s432:79": {
+  "src": "c55cb3b195",
+  "en": "You believed me when I said that I'd betray you all. Are you that pure, or that suspicious?"
+ },
+ "s432:80": {
+  "src": "b9bd865f0b",
+  "en": "Either way, I'd better not say anything careless to you."
+ },
+ "s432:81": {
+  "src": "fff41f78e2",
+  "en": "I'll be going now."
+ },
+ "s432:82": {
+  "src": "cde80a9fa5",
+  "en": "It would be wrong of me to toy with you any more than this."
+ },
+ "s432:83": {
+  "src": "1a0a589029",
+  "en": "Did I put {c23.k25} on his guard? Maybe it was a mistake..."
+ },
+ "s432:84": {
+  "src": "bfc0e15016",
+  "en": "If you destroy the {w241}, the {w30} that were made with its power can be destroyed, too."
+ },
+ "s432:85": {
+  "src": "e9255fefdb",
+  "en": "And you can keep them from ever making {w30} again."
+ },
+ "s432:86": {
+  "src": "5617239e8a",
+  "en": "That's why you went over to the {w244}."
+ },
+ "s432:87": {
+  "src": "b6893c14c6",
+  "en": "Because unless you win Kiyomori's trust, you can't get to where you can reach the {w241}."
+ },
+ "s432:88": {
+  "src": "90248370c5",
+  "en": "You know not only about the {w241}, but even about {c23.k36}?"
+ },
+ "s432:89": {
+  "src": "760287dfdc",
+  "en": "Is it because you heard what we said at {w94}--?"
+ },
+ "s432:90": {
+  "src": "67363f9217",
+  "en": "No, you didn't seem to know anything then."
+ },
+ "s432:91": {
+  "src": "b291cb33aa",
+  "en": "And I didn't speak of this when I met the spy from the {w244}, either."
+ },
+ "s432:92": {
+  "src": "0ca9045354",
+  "en": "...I give up. Is it your insight, or can you read minds?"
+ },
+ "s432:93": {
+  "src": "ad1cd0f232",
+  "en": "It seems that you've seen through everything in my heart."
+ },
+ "s432:94": {
+  "src": "becb0f73fd",
+  "en": "You could be a far better {w387} than I am."
+ },
+ "s432:95": {
+  "src": "3d6ed33212",
+  "en": "I couldn't be a {w387}."
+ },
+ "s432:96": {
+  "src": "35e0aac0f4",
+  "en": "I didn't read your heart, {c23.k25}. It's because I saw it."
+ },
+ "s432:97": {
+  "src": "53d8e4f351",
+  "en": "I saw how it ends, what you're trying to do, {c23.k25}."
+ },
+ "s432:98": {
+  "src": "cf8ec4ef25",
+  "en": "{c23.k25}, you wiped out all of the {w30} by yourself..."
+ },
+ "s432:99": {
+  "src": "f15f90555a",
+  "en": "and you... disappeared, along with {c23.k36}..."
+ },
+ "s432:100": {
+  "src": "4b44837b51",
+  "en": "...I disappear? {c23.k34} doesn't have me put to death?"
+ },
+ "s432:101": {
+  "src": "d152618348",
+  "en": "No."
+ },
+ "s432:102": {
+  "src": "52a73cfe59",
+  "en": "...It does seem to be true that you aren't reading my heart..."
+ },
+ "s432:103": {
+  "src": "9de6be9e71",
+  "en": "Then what do you mean, you saw it?"
+ },
+ "s432:104": {
+  "src": "f8caab17eb",
+  "en": "Even if I tell you, you may not believe me."
+ },
+ "s432:105": {
+  "src": "01da24dc89",
+  "en": "But I've seen what's going to happen--"
+ },
+ "s432:106": {
+  "src": "88b5e268d3",
+  "en": "I've seen the future ahead."
+ },
+ "s432:107": {
+  "src": "e62d93aef5",
+  "en": "And then... I crossed time and space... to here--"
+ },
+ "s432:108": {
+  "src": "1e002a79d3",
+  "en": "I came back to a time when you're alive, {c23.k25}. With the power of {w226}."
+ },
+ "s432:109": {
+  "src": "77db2097fa",
+  "en": "You crossed time and space...? Is that the power of the {w479}?"
+ },
+ "s432:110": {
+  "src": "e9a5dd75ad",
+  "en": "That is... hard to believe all at once."
+ },
+ "s432:111": {
+  "src": "cbc7479630",
+  "en": "But I did come back."
+ },
+ "s432:112": {
+  "src": "ebc51af7e3",
+  "en": "I put you through... so much pain, didn't I?"
+ },
+ "s432:113": {
+  "src": "b6b054369f",
+  "en": "Then, what I said..."
+ },
+ "s432:114": {
+  "src": "393f07cb11",
+  "en": "Yes... I believe you."
+ },
+ "s432:115": {
+  "src": "4970c4eeb1",
+  "en": "You aren't someone who can lie with a face like that."
+ },
+ "s432:116": {
+  "src": "fa6068ce00",
+  "en": "I don't want to regret how powerless I am again... without being able to do anything."
+ },
+ "s432:117": {
+  "src": "bd097b070d",
+  "en": "No one is sacrificed. It's a wish as fleeting as a little child's."
+ },
+ "s432:118": {
+  "src": "0212842d7d",
+  "en": "But that's exactly why... I want to cherish it, and protect it."
+ },
+ "s432:119": {
+  "src": "ea9bf53e3a",
+  "en": "Even if the war ends, and peace comes... I don't want to accept an ending like that."
+ },
+ "s432:120": {
+  "src": "fe6b62ace1",
+  "en": "You're... a bad girl, aren't you?"
+ },
+ "s432:121": {
+  "src": "4a7a7d789c",
+  "en": "You knew that I'd betray you, and you let yourself be caught again, just for that?"
+ },
+ "s432:122": {
+  "src": "0246db71e9",
+  "en": "You go beyond anything I imagine, as if it were nothing."
+ },
+ "s432:123": {
+  "src": "bd9154f2ba",
+  "en": "I may not find an answer right away."
+ },
+ "s432:124": {
+  "src": "d7c91287ea",
+  "en": "But I'll think of everything that I can do."
+ },
+ "s432:125": {
+  "src": "30a5c31ebf",
+  "en": "That's right. Please look at this... this mirror."
+ },
+ "s432:126": {
+  "src": "7897595475",
+  "en": "A piece of a mirror? This is... It can't be!"
+ },
+ "s432:127": {
+  "src": "d6f0a93eec",
+  "en": "It's a {w229}. It was on {w132} in {w56}."
+ },
+ "s432:128": {
+  "src": "36c1b295c0",
+  "en": "The {w263}, the {w416}--"
+ },
+ "s432:129": {
+  "src": "65a8034800",
+  "en": "Kiyomori! Where the hell are you?!"
+ },
+ "s432:130": {
+  "src": "0fb2679863",
+  "en": "You have come. I grew tired of waiting."
+ },
+ "s432:131": {
+  "src": "fdb84bf20e",
+  "en": "You are..."
+ },
+ "s432:132": {
+  "src": "1f5456dcd1",
+  "en": "Heh... {c23.k25}, what is it? Why do you look so surprised?"
+ },
+ "s432:133": {
+  "src": "3f711bce1a",
+  "en": "You did not know, then, of my youthful form."
+ },
+ "s432:134": {
+  "src": "f5fde7fceb",
+  "en": "Even I was not old and withered from the moment that I was born."
+ },
+ "s432:135": {
+  "src": "46581ec592",
+  "en": "You're... Lord Kiyomori...?"
+ },
+ "s432:136": {
+  "src": "eb782a8cf7",
+  "en": "Yang in the right hand, and yin in the left."
+ },
+ "s432:137": {
+  "src": "d275632f29",
+  "en": "With the mirror of the heavenly grandson, {w320} were brought into harmony, and I was born again."
+ },
+ "s432:138": {
+  "src": "6c94795b99",
+  "en": "I thank you. I am far freer than in that old body."
+ },
+ "s432:139": {
+  "src": "f9a7ac30cb",
+  "en": "{c23.k25}! The art that you used to entrap me has backfired!"
+ },
+ "s432:140": {
+  "src": "5542488b10",
+  "en": "A broken circle is no longer the union of {w320}."
+ },
+ "s432:141": {
+  "src": "b7c18fcfe3",
+  "en": "If we have this, then perhaps--"
+ },
+ "s432:142": {
+  "src": "1fac324e36",
+  "en": "{c23.k21}, I may be able to take a different way from the plan that I'd had in mind."
+ }
+}

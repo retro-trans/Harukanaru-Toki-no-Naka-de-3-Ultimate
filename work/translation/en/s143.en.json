@@ -1,0 +1,406 @@
+{
+ "s143:0": {
+  "src": "801b897e2d",
+  "en": "If you want to fight... I'll take you on."
+ },
+ "s143:1": {
+  "src": "03737841c8",
+  "en": "A-Are you still going to fight?"
+ },
+ "s143:2": {
+  "src": "8f620bc479",
+  "en": "It's clear that the {w245} have the upper hand. Stop fighting."
+ },
+ "s143:3": {
+  "src": "af0aa4e6f5",
+  "en": "So I have to fight you here, too."
+ },
+ "s143:4": {
+  "src": "4bac506369",
+  "en": "Oh, you all came!"
+ },
+ "s143:5": {
+  "src": "9524d030a8",
+  "en": "Phew, man, you saved me."
+ },
+ "s143:6": {
+  "src": "bdd1856f22",
+  "en": "{c23.k27}, I'm so glad you're safe!"
+ },
+ "s143:7": {
+  "src": "944e3b1aaa",
+  "en": "...Wait, you're hurt!"
+ },
+ "s143:8": {
+  "src": "8894ee54dd",
+  "en": "Oh, this? No, no, no, it's nothing much, really."
+ },
+ "s143:9": {
+  "src": "b5fd3d92fe",
+  "en": "Hold still, {c23.k27}. I'll bandage it for now."
+ },
+ "s143:10": {
+  "src": "eafe217317",
+  "en": "Whoa!! Ow! That hurts!"
+ },
+ "s143:11": {
+  "src": "c888a07535",
+  "en": "So it does hurt."
+ },
+ "s143:12": {
+  "src": "cd157eb8b6",
+  "en": "So, where exactly is the {w244}'s main camp?"
+ },
+ "s143:13": {
+  "src": "1ef3408de4",
+  "en": "Their fort is up ahead, around {w119}."
+ },
+ "s143:14": {
+  "src": "936ce1ab3f",
+  "en": "We cleared away the {w298} under a hail of arrows... and we've only just opened up the way."
+ },
+ "s143:15": {
+  "src": "bfb4b011b9",
+  "en": "Good work."
+ },
+ "s143:16": {
+  "src": "5f33f7b979",
+  "en": "Let's go. We'll scatter the {w244} and bring this battle to an end."
+ },
+ "s143:17": {
+  "src": "16afea7340",
+  "en": "Lord Tomomori, it appears that reinforcements for the {w245} have arrived."
+ },
+ "s143:18": {
+  "src": "4143af0895",
+  "en": "Should we not withdraw offshore?"
+ },
+ "s143:19": {
+  "src": "06b721ecdc",
+  "en": "{c23.k22}'s message only said to let {c23.k41} escape..."
+ },
+ "s143:20": {
+  "src": "86da10cdcf",
+  "en": "And we did move him offshore, didn't we...? With {c23.k38} to go with him, even."
+ },
+ "s143:21": {
+  "src": "64b7228467",
+  "en": "Then there is no point in defending this place. Please hurry, my lord, you too..."
+ },
+ "s143:22": {
+  "src": "e98f719e47",
+  "en": "As for me... I'll do as I please."
+ },
+ "s143:23": {
+  "src": "5aa0b80a7c",
+  "en": "Some lively reinforcements have come, haven't they? ...This might be fun."
+ },
+ "s143:24": {
+  "src": "3c3d58aea5",
+  "en": "--Are they here?"
+ },
+ "s143:25": {
+  "src": "eee9d2fc9c",
+  "en": "{c23.k33}..."
+ },
+ "s143:26": {
+  "src": "ad60f29a99",
+  "en": "{c23.k28}...? I heard that you disappeared at {w52}..."
+ },
+ "s143:27": {
+  "src": "a8f93a842d",
+  "en": "I don't suppose... that you've come to help your sinking clan?"
+ },
+ "s143:28": {
+  "src": "b615007432",
+  "en": "I... have forsaken... our clan. {w30} must be purified..."
+ },
+ "s143:29": {
+  "src": "b2d00f1d57",
+  "en": "...You mean to fight me? You?"
+ },
+ "s143:30": {
+  "src": "c63f5aca86",
+  "en": "Are you... {w14}...?"
+ },
+ "s143:31": {
+  "src": "bf0c23bff8",
+  "en": "Oh...? A strong-willed woman. You might even say... beautiful. You-- What's your name?"
+ },
+ "s143:32": {
+  "src": "89011e11f0",
+  "en": "{c21} {c20}. I'm {c21} {c20}, the {w477}."
+ },
+ "s143:33": {
+  "src": "eb1bb61b03",
+  "en": "--Huh, so you're {c23.k21}..."
+ },
+ "s143:34": {
+  "src": "18bdebc085",
+  "en": "I'd been wondering what kind of woman you were... To think that you'd come all this way to me..."
+ },
+ "s143:35": {
+  "src": "2e1c59b25b",
+  "en": "...How interesting. I've been wanting to cross swords with you..."
+ },
+ "s143:36": {
+  "src": "6e57a8c8c4",
+  "en": "That goes without saying... If I weren't going to fight, why would I still be here...?"
+ },
+ "s143:37": {
+  "src": "35680a8d91",
+  "en": "{c23.k21}... {c23.k33} is strong... You need not force yourself to fight..."
+ },
+ "s143:38": {
+  "src": "89c5064c1e",
+  "en": "{w479}...?"
+ },
+ "s143:39": {
+  "src": "c05f7c8b8f",
+  "en": "I see... So you're the {w245}'s {w479}..."
+ },
+ "s143:40": {
+  "src": "0c483a6402",
+  "en": "I've heard the rumors... of how you fought at {w52}..."
+ },
+ "s143:41": {
+  "src": "e1731d182b",
+  "en": "If only you'll withdraw, nobody else has to get hurt..."
+ },
+ "s143:42": {
+  "src": "d9a2861f01",
+  "en": "--Heh, don't be stupid. The only ones here are the ones who came to fight..."
+ },
+ "s143:43": {
+  "src": "7c9f17bd2a",
+  "en": "Aren't they--?"
+ },
+ "s143:44": {
+  "src": "2591238785",
+  "en": "No! We came here to end the fighting."
+ },
+ "s143:45": {
+  "src": "dc5d4ad21f",
+  "en": "A war that ends without fighting...? I've never heard of one..."
+ },
+ "s143:46": {
+  "src": "831187ed93",
+  "en": "Young lady... you've come to the wrong place. --Go home."
+ },
+ "s143:47": {
+  "src": "c02bafd559",
+  "en": "I can't go home!!"
+ },
+ "s143:48": {
+  "src": "3e599ddb70",
+  "en": "Heh... There's a nice look in your eyes now..."
+ },
+ "s143:49": {
+  "src": "ac54a62ec7",
+  "en": "You knew... my name. Who are you, young lady?"
+ },
+ "s143:50": {
+  "src": "f57a029408",
+  "en": "{c21}... I'm {c21} {c20}, the {w477}."
+ },
+ "s143:51": {
+  "src": "158a9cfbc0",
+  "en": "I see... So you're {c23.k21}. How interesting..."
+ },
+ "s143:52": {
+  "src": "4d82b9fb43",
+  "en": "And you are...?"
+ },
+ "s143:53": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s143:54": {
+  "src": "09e4088f78",
+  "en": "(Oh... Of course {c23.k33} doesn't know me.)"
+ },
+ "s143:55": {
+  "src": "8fac436a6e",
+  "en": "({c23.k33}... doesn't remember me.)"
+ },
+ "s143:56": {
+  "src": "ac54a62ec7",
+  "en": "You knew... my name. Who are you, young lady?"
+ },
+ "s143:57": {
+  "src": "f57a029408",
+  "en": "{c21}... I'm {c21} {c20}, the {w477}."
+ },
+ "s143:58": {
+  "src": "158a9cfbc0",
+  "en": "I see... So you're {c23.k21}. How interesting..."
+ },
+ "s143:59": {
+  "src": "ad0690714d",
+  "en": "Heh... I guess this is what you'd call \"lucky\"..."
+ },
+ "s143:60": {
+  "src": "efe8bd1d73",
+  "en": "--Come on... Show me just how keen your sword is..."
+ },
+ "s143:61": {
+  "src": "628b8e3699",
+  "en": "--Heh, you're not bad at all. I enjoyed that..."
+ },
+ "s143:62": {
+  "src": "7bd92f70c8",
+  "en": "We're not fighting this war to enjoy ourselves!"
+ },
+ "s143:63": {
+  "src": "59d08145b1",
+  "en": "There's no use hiding it... You had a truly lovely look on your face when you were fighting..."
+ },
+ "s143:64": {
+  "src": "edb534dbc7",
+  "en": "...You and I are the same kind."
+ },
+ "s143:65": {
+  "src": "bdea94a792",
+  "en": "No, we're not!"
+ },
+ "s143:66": {
+  "src": "5991e7d96b",
+  "en": "Aren't we...? You're the first one who's ever made my blood boil like this..."
+ },
+ "s143:67": {
+  "src": "7ee6ebb79e",
+  "en": "You have crossed swords, and your business is done, isn't it?"
+ },
+ "s143:68": {
+  "src": "0be1bb4ae8",
+  "en": "Do not touch my {c23.k21}."
+ },
+ "s143:69": {
+  "src": "48159f6344",
+  "en": "Now that's quite a bodyguard you've got."
+ },
+ "s143:70": {
+  "src": "55e11f67aa",
+  "en": "So it seems it's true that you're the {w479}."
+ },
+ "s143:71": {
+  "src": "0f0f5896f9",
+  "en": "Heh, that's one more thing to look forward to... Let's meet on the battlefield again, --{c23.k21}."
+ },
+ "s143:72": {
+  "src": "109a30d97a",
+  "en": "Did he really... enjoy the fighting?"
+ },
+ "s143:73": {
+  "src": "ad2eaf7367",
+  "en": "Am I-- the same kind...?"
+ },
+ "s143:74": {
+  "src": "a8abc33b18",
+  "en": "No. {c23.k21} is not like {c23.k33}. You should know that."
+ },
+ "s143:75": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s143:76": {
+  "src": "3dcf531c95",
+  "en": "To think that {c23.k33} would fight with such a thirst for blood..."
+ },
+ "s143:77": {
+  "src": "46c281be71",
+  "en": "It looks like a dangerous person has his eye on you."
+ },
+ "s143:78": {
+  "src": "9b721000be",
+  "en": "More to the point, I want to know what the {w244} are doing now. What's happened?"
+ },
+ "s143:79": {
+  "src": "43790903a6",
+  "en": "It seems that when the general called {c23.k33} withdrew, his men abandoned the fort and began to flee."
+ },
+ "s143:80": {
+  "src": "f0e53a70c9",
+  "en": "They're running west... They must mean to escape offshore by ship from {w120}."
+ },
+ "s143:81": {
+  "src": "46af8c9d11",
+  "en": "--We've got to hurry after them."
+ },
+ "s143:82": {
+  "src": "c2c3977fa4",
+  "en": "Why? We won here, so there's no reason to fight anymore..."
+ },
+ "s143:83": {
+  "src": "00d10bbd4a",
+  "en": "Taking {w53} is {c23.k34}'s order."
+ },
+ "s143:84": {
+  "src": "c16cbbd7cb",
+  "en": "We can't just pull back the troops on our own."
+ },
+ "s143:85": {
+  "src": "c7dbea0894",
+  "en": "If we don't pursue them to {w120} and drive the {w244} out of {w53} completely..."
+ },
+ "s143:86": {
+  "src": "cbb6603fbb",
+  "en": "we'll have no excuse to give {c23.k34}, is that it?"
+ },
+ "s143:87": {
+  "src": "ebd970a957",
+  "en": "We're going to {w120}."
+ },
+ "s143:88": {
+  "src": "e7f167d5f1",
+  "en": "No! You're saying we're going to fight for an excuse?!"
+ },
+ "s143:89": {
+  "src": "913e0784ab",
+  "en": "...We still don't know where {w249} is, either."
+ },
+ "s143:90": {
+  "src": "3f0d8d3ac8",
+  "en": "We cannot be certain that they will not strike back."
+ },
+ "s143:91": {
+  "src": "b47d4affcb",
+  "en": "Well... Maybe that's true, but..."
+ },
+ "s143:92": {
+  "src": "0bc0cfa672",
+  "en": "We can't withdraw the army until we see for certain that the {w244} have abandoned {w53}."
+ },
+ "s143:93": {
+  "src": "17aa9a7fbf",
+  "en": "Well, it's a good thing that {c23.k33} withdrew here."
+ },
+ "s143:94": {
+  "src": "1517e0b64f",
+  "en": "It looks like the {w244} soldiers have started abandoning the fort and running, too."
+ },
+ "s143:95": {
+  "src": "0d3a273278",
+  "en": "I guess they'll run to their ships at {w120}. Are we going after them?"
+ },
+ "s143:96": {
+  "src": "f120dec119",
+  "en": "I guess we can't not go after them."
+ },
+ "s143:97": {
+  "src": "1338bba427",
+  "en": "We have to join up with {c23.k23} and the others, too."
+ },
+ "s143:98": {
+  "src": "bbc3ed44b9",
+  "en": "That's right. So let's go to {w120}."
+ },
+ "s143:99": {
+  "src": "bc98fb58ad",
+  "en": "I have to go to {w120}."
+ },
+ "s143:100": {
+  "src": "0b85b0c6b5",
+  "en": "What, is that all...? Amuse me a little more..."
+ }
+}

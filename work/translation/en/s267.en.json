@@ -1,0 +1,382 @@
+{
+ "s267:0": {
+  "src": "e34af7d596",
+  "en": "Now that it's come to this, we have to fight."
+ },
+ "s267:1": {
+  "src": "ac091ecfce",
+  "en": "Can we really win?"
+ },
+ "s267:2": {
+  "src": "8541b666ad",
+  "en": "Everyone, let's all survive, no matter what."
+ },
+ "s267:3": {
+  "src": "52e6f7b904",
+  "en": "I don't want to fight {c23.k27}, but..."
+ },
+ "s267:4": {
+  "src": "d7a0ae0534",
+  "en": "Because {c23.k44} had fallen, {c23.k43} took command of {w528} in his place."
+ },
+ "s267:5": {
+  "src": "2ab04522c1",
+  "en": "{c23.k43} refused {w47}'s demands, and made it clear that he would fight {w47} to the end."
+ },
+ "s267:6": {
+  "src": "b23483796c",
+  "en": "{c23.k44} had meant to stop them at the border. But {c23.k43} meant to lure them to {w528} for the decisive battle.",
+  "drop": [
+   "{w47}",
+   "{w47}"
+  ]
+ },
+ "s267:7": {
+  "src": "a4a762a8f8",
+  "en": "In the town of {w528}, where winter had come early, preparations for war were picking up, too."
+ },
+ "s267:8": {
+  "src": "b74b1a98ba",
+  "en": "They say that the one leading {w47}'s army toward {w528} is {c23.k27}, whom I haven't seen since that day..."
+ },
+ "s267:9": {
+  "src": "659474a469",
+  "en": "Because {c23.k44} had passed away, {c23.k43} took his place as head of the family, and took command of {w528}."
+ },
+ "s267:10": {
+  "src": "2ab04522c1",
+  "en": "{c23.k43} refused {w47}'s demands, and made it clear that he would fight {w47} to the end."
+ },
+ "s267:11": {
+  "src": "b23483796c",
+  "en": "{c23.k44} had meant to stop them at the border. But {c23.k43} meant to lure them to {w528} for the decisive battle.",
+  "drop": [
+   "{w47}",
+   "{w47}"
+  ]
+ },
+ "s267:12": {
+  "src": "040e5da7df",
+  "en": "{c23.k43} had gathered the warriors of {w395} at the {w539}, to strengthen their resolve for the decisive battle with {w47}."
+ },
+ "s267:13": {
+  "src": "9cb51ac920",
+  "en": "My father loved {w528}."
+ },
+ "s267:14": {
+  "src": "81e21721d9",
+  "en": "Not only I, but everyone who is here must know that well."
+ },
+ "s267:15": {
+  "src": "97953c9922",
+  "en": "But my father is not here now. Why is that?"
+ },
+ "s267:16": {
+  "src": "631699d127",
+  "en": "Yes... As you all know, he fell to a cowardly trick."
+ },
+ "s267:17": {
+  "src": "95cbd8b1b9",
+  "en": "By the blade of an assassin sent by {w47}, my father... {c18}My father..."
+ },
+ "s267:18": {
+  "src": "6b581e2986",
+  "en": "By rights, I ought to be in mourning..."
+ },
+ "s267:19": {
+  "src": "3461f77cd4",
+  "en": "But I must carry on my father's will."
+ },
+ "s267:20": {
+  "src": "623a9d1533",
+  "en": "The will of my father, who loved this great and splendid land of {w395}."
+ },
+ "s267:21": {
+  "src": "2d3719baa9",
+  "en": "I must protect this land from the cowardly hands of {w47}, to the last."
+ },
+ "s267:22": {
+  "src": "45a7ed358a",
+  "en": "And for that, I must ask for your help."
+ },
+ "s267:23": {
+  "src": "93eea9b208",
+  "en": "All of you. Please, lend me your strength in the war against {w47}."
+ },
+ "s267:24": {
+  "src": "6138c19527",
+  "en": "Give me the strength to fight {w47}, who shed my father's noble blood on this land-- to fight Yoritomo."
+ },
+ "s267:25": {
+  "src": "f5ced05db4",
+  "en": "In this war, we will protect our land--"
+ },
+ "s267:26": {
+  "src": "a7696f5155",
+  "en": "and we will punish the cowards of {w47} who harmed my father."
+ },
+ "s267:27": {
+  "src": "6235dc279a",
+  "en": "We must never retreat. We must fight on, until the day of victory."
+ },
+ "s267:28": {
+  "src": "414507a4ad",
+  "en": "That is the only way to repay the debt that we owe my father."
+ },
+ "s267:29": {
+  "src": "b2441b39ba",
+  "en": "All of you, now is the time to join forces, and fight {w47}!"
+ },
+ "s267:30": {
+  "src": "13508adbed",
+  "en": "Lord Yasuhira!!"
+ },
+ "s267:31": {
+  "src": "c62902dd6e",
+  "en": "That's right, we've got to avenge the Mitachi!"
+ },
+ "s267:32": {
+  "src": "5ea24a9c9a",
+  "en": "For my father, and for {w395}... I ask you to entrust your lives to me!"
+ },
+ "s267:33": {
+  "src": "ea853986a2",
+  "en": "{c18}...How easy it is."
+ },
+ "s267:34": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s267:35": {
+  "src": "2a8fe8288f",
+  "en": "Heh... It is a farce indeed. Does it not please you?"
+ },
+ "s267:36": {
+  "src": "424512589f",
+  "en": "{c18}No. For it is necessary."
+ },
+ "s267:37": {
+  "src": "c2273a9f03",
+  "en": "The death of {c23.k44} brought {w528}... and the hearts of the warriors of {w395} together as one."
+ },
+ "s267:38": {
+  "src": "144e66d5f2",
+  "en": "In the town of {w528}, where winter had come early, preparations to meet the army of {w47} are moving steadily ahead."
+ },
+ "s267:39": {
+  "src": "b74b1a98ba",
+  "en": "They say that the one leading {w47}'s army toward {w528} is {c23.k27}, whom I haven't seen since that day..."
+ },
+ "s267:40": {
+  "src": "98ff31c15a",
+  "en": "Soon the battle... is going to start."
+ },
+ "s267:41": {
+  "src": "92eeba22d9",
+  "en": "{w47} is right in front of {w528}. There's no avoiding a battle."
+ },
+ "s267:42": {
+  "src": "bf574d81ea",
+  "en": "I hear that we've lost contact with the villages around us, too."
+ },
+ "s267:43": {
+  "src": "dbfcb505ab",
+  "en": "We'd better assume that we're as good as surrounded."
+ },
+ "s267:44": {
+  "src": "b79a5b4ce6",
+  "en": "That's {c23.k27} for you. He leaves no openings."
+ },
+ "s267:45": {
+  "src": "ffd337248d",
+  "en": "Can we endure a long battle?"
+ },
+ "s267:46": {
+  "src": "4df3af5883",
+  "en": "We're starting to run short of things, but we should be fine for a few months."
+ },
+ "s267:47": {
+  "src": "90dc922a27",
+  "en": "But I don't think {w47} would bring a big army just to wait us out."
+ },
+ "s267:48": {
+  "src": "60fac54c72",
+  "en": "{w528} doesn't have any walls or fences to speak of. They'll attack sooner or later."
+ },
+ "s267:49": {
+  "src": "a66b85f398",
+  "en": "I wonder what {c23.k43} is thinking, too."
+ },
+ "s267:50": {
+  "src": "3a281fdc16",
+  "en": "It looks like he's set up camp around the {w539}, and he's gathering soldiers there."
+ },
+ "s267:51": {
+  "src": "f126e767cc",
+  "en": "{w47}'s main force will probably come from the south, so it's only natural, but..."
+ },
+ "s267:52": {
+  "src": "c3d18809ae",
+  "en": "that won't do any good for protecting the town."
+ },
+ "s267:53": {
+  "src": "da6515203e",
+  "en": "It does not seem that he means to draw the enemy into the town and strike from behind, either..."
+ },
+ "s267:54": {
+  "src": "44fe138c9b",
+  "en": "Even if we don't know what {c23.k43} is planning, the battle is close..."
+ },
+ "s267:55": {
+  "src": "16bd5c851b",
+  "en": "You're right. Even if the enemy is {c23.k27}, this is no time to hesitate anymore."
+ },
+ "s267:56": {
+  "src": "aa11f90767",
+  "en": "What you said made up my mind."
+ },
+ "s267:57": {
+  "src": "b5ddc46492",
+  "en": "Hehe, {c23.k21}. You've taken my job away from me."
+ },
+ "s267:58": {
+  "src": "18cac38d64",
+  "en": "Yes, there's no path left for us now but to fight, and go forward."
+ },
+ "s267:59": {
+  "src": "42a02c4915",
+  "en": "I came from {w48} to make you win. Don't you forget it."
+ },
+ "s267:60": {
+  "src": "63c7b3bf06",
+  "en": "Well, I can't say that we're sure to win, but look at who we've got here."
+ },
+ "s267:61": {
+  "src": "94882c31a0",
+  "en": "There's no way that we'll lose that easily. Believe in us a little."
+ },
+ "s267:62": {
+  "src": "2b1b6ca87b",
+  "en": "{c23.k24}, {c23.k22}..."
+ },
+ "s267:63": {
+  "src": "c985c51d94",
+  "en": "You're right, it's no good to give up before we've even fought."
+ },
+ "s267:64": {
+  "src": "a1d3712f4a",
+  "en": "Yes. In battle, that is the one thing that matters most."
+ },
+ "s267:65": {
+  "src": "f3d9755894",
+  "en": "You have learned to say those words without hesitation."
+ },
+ "s267:66": {
+  "src": "b4650946f4",
+  "en": "Yes. It wouldn't mean anything if we lost anyone."
+ },
+ "s267:67": {
+  "src": "5257f8e37e",
+  "en": "You are right..."
+ },
+ "s267:68": {
+  "src": "0583bda94b",
+  "en": "For your sake, too, {c23.k21}, let us all come through this battle safely."
+ },
+ "s267:69": {
+  "src": "de655663ca",
+  "en": "If it's painful for you, you can stay here."
+ },
+ "s267:70": {
+  "src": "1ac9528303",
+  "en": "Yes. You need not force yourself to go into battle."
+ },
+ "s267:71": {
+  "src": "9ce574f8a4",
+  "en": "{c23.k21}, wait here for the battle to end."
+ },
+ "s267:72": {
+  "src": "9f73849032",
+  "en": "{c23.k30}... {c23.k31}... I'm sorry. I'm happy that you feel that way, but..."
+ },
+ "s267:73": {
+  "src": "57120667f9",
+  "en": "I can't be the only one who stays somewhere safe, after all."
+ },
+ "s267:74": {
+  "src": "466c83efa4",
+  "en": "It's because it's a painful battle that I can't run away from it here... I'm sure that's how it is."
+ },
+ "s267:75": {
+  "src": "792f9c8c88",
+  "en": "(That's right... We can't avoid fighting anymore.)"
+ },
+ "s267:76": {
+  "src": "3bad9d5886",
+  "en": "{w479}, Onzoushi. {w47} has finally made its move."
+ },
+ "s267:77": {
+  "src": "59b26617d8",
+  "en": "I see. Then where is the enemy?"
+ },
+ "s267:78": {
+  "src": "2ee4766ff9",
+  "en": "The army under the {w296} of {w47} himself is closing in from the front, on {w537}."
+ },
+ "s267:79": {
+  "src": "b55e6042af",
+  "en": "Lord Yasuhira says that you should all be ready, in case it comes to a fight."
+ },
+ "s267:80": {
+  "src": "db0918aeaa",
+  "en": "I see. Let's hurry to {w537}, too."
+ },
+ "s267:81": {
+  "src": "750aa508fc",
+  "en": "Please wait. He says that you should all stand ready here at {w530}--"
+ },
+ "s267:82": {
+  "src": "9594566a0d",
+  "en": "That is Lord Yasuhira's order."
+ },
+ "s267:83": {
+  "src": "2d573f3964",
+  "en": "You mean he's telling us to wait? But we can't do that."
+ },
+ "s267:84": {
+  "src": "2a998628b7",
+  "en": "This is our battle, too."
+ },
+ "s267:85": {
+  "src": "57c7c7c413",
+  "en": "--We have to go to {w537}. To fight Kagetoki..."
+ },
+ "s267:86": {
+  "src": "e74368063b",
+  "en": "I see. Let's go to {c23.k43}, too."
+ },
+ "s267:87": {
+  "src": "557c50c990",
+  "en": "Where is {c23.k43}?"
+ },
+ "s267:88": {
+  "src": "9915e0411b",
+  "en": "He is at the {w539}, but..."
+ },
+ "s267:89": {
+  "src": "3d11bf78f1",
+  "en": "I believe that you should all stand ready here at {w530}."
+ },
+ "s267:90": {
+  "src": "2d573f3964",
+  "en": "You mean he's telling us to wait? But we can't do that."
+ },
+ "s267:91": {
+  "src": "2a998628b7",
+  "en": "This is our battle, too."
+ },
+ "s267:92": {
+  "src": "11a8053071",
+  "en": "We have to go to the {w539}. To fight... {w47}."
+ }
+}

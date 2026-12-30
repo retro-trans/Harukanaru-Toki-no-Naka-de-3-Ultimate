@@ -1,0 +1,815 @@
+{
+ "s048:0": {
+  "src": "2add4ebb70",
+  "en": "It sounds like fun. Can we stay and watch?"
+ },
+ "s048:1": {
+  "src": "1a5295def6",
+  "en": "I'm a little curious, I guess."
+ },
+ "s048:2": {
+  "src": "a58c6f7c43",
+  "en": "I'm not interested, so I'll pass."
+ },
+ "s048:3": {
+  "src": "940b7744f3",
+  "en": "No way. It's embarrassing to dance in front of everyone."
+ },
+ "s048:4": {
+  "src": "b5a3b22c6a",
+  "en": "I can't say no when you ask me like that."
+ },
+ "s048:5": {
+  "src": "0f02c6381d",
+  "en": "I'll dance, but you'll owe me one."
+ },
+ "s048:6": {
+  "src": "9c32058429",
+  "en": "It has nothing to do with me. Absolutely not."
+ },
+ "s048:7": {
+  "src": "7eb3dc596a",
+  "en": "And Kurou would be happy if it rained."
+ },
+ "s048:8": {
+  "src": "27570bd492",
+  "en": "I'm not really wishing for that."
+ },
+ "s048:9": {
+  "src": "a882f5cc04",
+  "en": "Never mind that, where are we?!"
+ },
+ "s048:10": {
+  "src": "e31dd9cb1b",
+  "en": "\"No way I'd\"...? Isn't that a little rude?"
+ },
+ "s048:11": {
+  "src": "ce255d5aeb",
+  "en": "I wouldn't have you, either!"
+ },
+ "s048:12": {
+  "src": "ce00794e54",
+  "en": "I don't like how he said it, but he did stand up for me..."
+ },
+ "s048:13": {
+  "src": "2ed41d0381",
+  "en": "They're going to dance for rain here at {w59}, right?"
+ },
+ "s048:14": {
+  "src": "5007b0ef03",
+  "en": "It looks like people are gathering. I guess it'll start soon."
+ },
+ "s048:15": {
+  "src": "d92117a870",
+  "en": "...There sure are a lot of self-important types around."
+ },
+ "s048:16": {
+  "src": "975fa667b8",
+  "en": "This kind of thing... really isn't for me. I'll wait outside."
+ },
+ "s048:17": {
+  "src": "612394c340",
+  "en": "Huh? You're leaving, {c23.k22}?"
+ },
+ "s048:18": {
+  "src": "2f9d4caf7c",
+  "en": "My brother always does as he pleases."
+ },
+ "s048:19": {
+  "src": "7ea7649589",
+  "en": "He said he'd wait outside, so there's no need to worry."
+ },
+ "s048:20": {
+  "src": "4b4533b026",
+  "en": "Honestly... There's no helping it, I guess."
+ },
+ "s048:21": {
+  "src": "b9fcc6fb43",
+  "en": "What are you all doing here? Is it something urgent?"
+ },
+ "s048:22": {
+  "src": "efed9c4a74",
+  "en": "We just came to see how things are going. So, is it starting?"
+ },
+ "s048:23": {
+  "src": "be3d265876",
+  "en": "Yes. You've come all this way. Why not watch the dancing?"
+ },
+ "s048:24": {
+  "src": "6386cac5ac",
+  "en": "Maybe I'll watch the dancing."
+ },
+ "s048:25": {
+  "src": "b50a9d67d4",
+  "en": "It sounds like fun, so let's have a look."
+ },
+ "s048:26": {
+  "src": "3405c05696",
+  "en": "Oh... Wait up, {c23.k24}."
+ },
+ "s048:27": {
+  "src": "6a5eed1381",
+  "en": "We should get a good view of the stage from around here."
+ },
+ "s048:28": {
+  "src": "d565ec43a0",
+  "en": "Oh, {c23.k24}, you just went in without asking..."
+ },
+ "s048:29": {
+  "src": "879d814e16",
+  "en": "Don't worry about it. If they find us, we'll just run."
+ },
+ "s048:30": {
+  "src": "135d1f90fb",
+  "en": "Never mind that, look over there. Those must be today's dancers."
+ },
+ "s048:31": {
+  "src": "08fb72fccd",
+  "en": "Oh my gosh... Did he just look over here?"
+ },
+ "s048:32": {
+  "src": "940345cc6d",
+  "en": "Oh no, what do I do...?"
+ },
+ "s048:33": {
+  "src": "b3876877e5",
+  "en": "I'm happy to have someone so handsome watching me, but now I'm nervous..."
+ },
+ "s048:34": {
+  "src": "c85dde9038",
+  "en": "She looks kind of flustered."
+ },
+ "s048:35": {
+  "src": "7dfb35d866",
+  "en": "Looking like that, will she even be able to dance? Poor thing."
+ },
+ "s048:36": {
+  "src": "2efe400a63",
+  "en": "Is this all right? Coming this far in without permission?"
+ },
+ "s048:37": {
+  "src": "525501700d",
+  "en": "Who cares? It's a grand stage, after all."
+ },
+ "s048:38": {
+  "src": "6f1d427e39",
+  "en": "Only curious? You don't need to watch it, {c23.k21}?"
+ },
+ "s048:39": {
+  "src": "e2aabde734",
+  "en": "You want to watch it, {c23.k31}."
+ },
+ "s048:40": {
+  "src": "9b20da62d2",
+  "en": "Yes!"
+ },
+ "s048:41": {
+  "src": "b55d234503",
+  "en": "So you're going to watch after all."
+ },
+ "s048:42": {
+  "src": "0c1e954ba7",
+  "en": "Wait here a moment. I'll have them prepare seats for you over there."
+ },
+ "s048:43": {
+  "src": "038b357d1e",
+  "en": "I see. Then hurry home, so that you're not in the way."
+ },
+ "s048:44": {
+  "src": "54305e3b9b",
+  "en": "A few more spectators won't be a problem."
+ },
+ "s048:45": {
+  "src": "0c1e954ba7",
+  "en": "Wait here a moment. I'll have them prepare seats for you over there."
+ },
+ "s048:46": {
+  "src": "65b7b6825e",
+  "en": "You should be able to see the dancing well from here."
+ },
+ "s048:47": {
+  "src": "6abd00fdda",
+  "en": "Oh. It looks like it's about to start."
+ },
+ "s048:48": {
+  "src": "b2dc57ef9e",
+  "en": "You may begin."
+ },
+ "s048:49": {
+  "src": "c7a4aacb11",
+  "en": "So commands the {w268}. Quickly, dance, dance."
+ },
+ "s048:50": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s048:51": {
+  "src": "7a62e4ae53",
+  "en": "(Breathe in...! Breathe out...)"
+ },
+ "s048:52": {
+  "src": "df5dff6c20",
+  "en": "(No, no, I mustn't be nervous. I have to dance properly...)"
+ },
+ "s048:53": {
+  "src": "7fa1d1c5c2",
+  "en": "~~"
+ },
+ "s048:54": {
+  "src": "e9343fe44c",
+  "en": "That will do. Who is the next dancer?"
+ },
+ "s048:55": {
+  "src": "aa999750bb",
+  "en": "(I knew it, I'm just no good at all...)"
+ },
+ "s048:56": {
+  "src": "8800224224",
+  "en": "Hmm... A lot of girls have danced already, but..."
+ },
+ "s048:57": {
+  "src": "11a83d5485",
+  "en": "There's not a cloud in the sky. It doesn't look like rain at all."
+ },
+ "s048:58": {
+  "src": "c839f93320",
+  "en": "I don't think dancing could make it rain, either."
+ },
+ "s048:59": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s048:60": {
+  "src": "088029eeb2",
+  "en": "...Bah. Have we none but worthless dancers here?"
+ },
+ "s048:61": {
+  "src": "26e866d25e",
+  "en": "Y-Yes... Is there anyone? Anyone who can dance?"
+ },
+ "s048:62": {
+  "src": "ee65e4d441",
+  "en": "...Hmph. So many {w385}s here, and you cannot provide me with a single dancer?"
+ },
+ "s048:63": {
+  "src": "142f350c7e",
+  "en": "--How very true."
+ },
+ "s048:64": {
+  "src": "aba71a36d9",
+  "en": "You are no better."
+ },
+ "s048:65": {
+  "src": "b366aff8fc",
+  "en": "I-I-I am most terribly sorry...!"
+ },
+ "s048:66": {
+  "src": "e9c35b2fbf",
+  "en": "...Hm, {c23.k23}."
+ },
+ "s048:67": {
+  "src": "3b5d33d261",
+  "en": "Those young ladies over there. Are they not acquaintances of yours?"
+ },
+ "s048:68": {
+  "src": "2042dffc42",
+  "en": "They are, but..."
+ },
+ "s048:69": {
+  "src": "b1a42e46fb",
+  "en": "Bring me those two. If they can dance, I shall have them do so."
+ },
+ "s048:70": {
+  "src": "7eff143f6c",
+  "en": "Those two... my lord?"
+ },
+ "s048:71": {
+  "src": "78841646fc",
+  "en": "Surely you do not mean to refuse?"
+ },
+ "s048:72": {
+  "src": "47f62bb993",
+  "en": "I..."
+ },
+ "s048:73": {
+  "src": "eb21c11ead",
+  "en": "My, my... Seen up close, they are charming girls indeed."
+ },
+ "s048:74": {
+  "src": "bfb106a98e",
+  "en": "Will the two of you not dance for me?"
+ },
+ "s048:75": {
+  "src": "63a03daf0f",
+  "en": "I have entered the religious life, and devote myself to the Buddha's teachings."
+ },
+ "s048:76": {
+  "src": "ba7107b1fe",
+  "en": "I cannot dance before an audience."
+ },
+ "s048:77": {
+  "src": "1fd394bbea",
+  "en": "{c23.k30}, you can't speak to {c23.k42} that way..."
+ },
+ "s048:78": {
+  "src": "9cf3fcbefc",
+  "en": "{c23.k23}, there is no need to be so formal."
+ },
+ "s048:79": {
+  "src": "d579c01a9f",
+  "en": "And what of the other girl? Can you dance?"
+ },
+ "s048:80": {
+  "src": "9fd272150f",
+  "en": "M-Me?!"
+ },
+ "s048:81": {
+  "src": "1f2aa09566",
+  "en": "{c23.k30} taught me a little, but..."
+ },
+ "s048:82": {
+  "src": "f3b7c0f5c7",
+  "en": "My, my... So you can. Then show me."
+ },
+ "s048:83": {
+  "src": "0e96b2bf17",
+  "en": "Wh... Whaaat?! I'm supposed to... dance here?!"
+ },
+ "s048:84": {
+  "src": "4b85871823",
+  "en": "{c23.k42}, please wait--"
+ },
+ "s048:85": {
+  "src": "23b8a7e1da",
+  "en": "What is this...? You would not go against the {w268}'s wishes, would you?"
+ },
+ "s048:86": {
+  "src": "ebf2134037",
+  "en": "It is only by the {w268}'s favor that you {w245} may strike down the {w244} as an {w746}."
+ },
+ "s048:87": {
+  "src": "18c040a64d",
+  "en": "Surely you are not so dense as not to know that."
+ },
+ "s048:88": {
+  "src": "b245387470",
+  "en": "--Ngh!"
+ },
+ "s048:89": {
+  "src": "f54fba51ad",
+  "en": "...As you... wish."
+ },
+ "s048:90": {
+  "src": "81b94e6167",
+  "en": "...{c23.k21}. I'm sorry, but would you dance for us?"
+ },
+ "s048:91": {
+  "src": "0168b327cf",
+  "en": "Um... You want me to dance?"
+ },
+ "s048:92": {
+  "src": "a11e3f73da",
+  "en": "...I'm begging you. I know it may be embarrassing, but please. Dance."
+ },
+ "s048:93": {
+  "src": "8dcf545192",
+  "en": "Wh-What's wrong? You're being so formal..."
+ },
+ "s048:94": {
+  "src": "8b530ba68e",
+  "en": "{c18}The {w245} can't afford to displease {c23.k42} right now."
+ },
+ "s048:95": {
+  "src": "55cdf04ff5",
+  "en": "Please... understand."
+ },
+ "s048:96": {
+  "src": "5e4a7f6826",
+  "en": "...All right. I guess I have no choice."
+ },
+ "s048:97": {
+  "src": "da14d2cc27",
+  "en": "You've saved me. I won't forget this."
+ },
+ "s048:98": {
+  "src": "0a5d7cc0f9",
+  "en": "I'll owe you one, or whatever you like. Please."
+ },
+ "s048:99": {
+  "src": "9e6b035378",
+  "en": "...It seems the girls of the {w276} are strong-willed."
+ },
+ "s048:100": {
+  "src": "da23c4031b",
+  "en": "You have spoiled my mood. I am leaving."
+ },
+ "s048:101": {
+  "src": "ccacf64b2a",
+  "en": "Ah...! The {w268} is angry..."
+ },
+ "s048:102": {
+  "src": "ed147e4c87",
+  "en": "This is all your fault, Lord Kurou."
+ },
+ "s048:103": {
+  "src": "6d7c18d07c",
+  "en": "Please wait, my lord!",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s048:104": {
+  "src": "9dcfcff489",
+  "en": "Oh! My feet...!"
+ },
+ "s048:105": {
+  "src": "3eb3cbfb64",
+  "en": "Ow, ow, ow... Curses...!"
+ },
+ "s048:106": {
+  "src": "5d19cd93c3",
+  "en": "That's what he gets for running in such a panic."
+ },
+ "s048:107": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s048:108": {
+  "src": "e0e0863b88",
+  "en": "(Hmm... I guess that answer really wasn't a good idea.)"
+ },
+ "s048:109": {
+  "src": "d06dac69b4",
+  "en": "How long do you mean to stay here?"
+ },
+ "s048:110": {
+  "src": "85719cd34c",
+  "en": "They may accuse you of being rude or something else later on."
+ },
+ "s048:111": {
+  "src": "04f82d23ca",
+  "en": "You should all leave before this gets any worse."
+ },
+ "s048:112": {
+  "src": "0a759761f4",
+  "en": "I'm sorry... I don't know how to dance."
+ },
+ "s048:113": {
+  "src": "0a463cc872",
+  "en": "You will not do, either?"
+ },
+ "s048:114": {
+  "src": "567db33a4d",
+  "en": "Goodness, it seems there are no girls of refinement in the land of {w351}."
+ },
+ "s048:115": {
+  "src": "91b91afb63",
+  "en": "My lord, it is cruel to ask country warriors for the elegance of the capital.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s048:116": {
+  "src": "013ad16c3a",
+  "en": "--What?!"
+ },
+ "s048:117": {
+  "src": "3d75fb0a3a",
+  "en": "Oh? Is there something you would like to say?"
+ },
+ "s048:118": {
+  "src": "1bcd5306d2",
+  "en": "No... It is just as you say..."
+ },
+ "s048:119": {
+  "src": "da23c4031b",
+  "en": "You have spoiled my mood. I am leaving."
+ },
+ "s048:120": {
+  "src": "a0e7f0d92d",
+  "en": "{c23.k23}, I leave you to deal with the rest."
+ },
+ "s048:121": {
+  "src": "034edbaed7",
+  "en": "I'm sorry for dragging you both into this nonsense."
+ },
+ "s048:122": {
+  "src": "6dfd6b97b2",
+  "en": "I still have things to do. You go on ahead."
+ },
+ "s048:123": {
+  "src": "270ee2f322",
+  "en": "Dance for me, quickly now."
+ },
+ "s048:124": {
+  "src": "42311bb09a",
+  "en": "(Haah... I somehow ended up having to dance, but...)"
+ },
+ "s048:125": {
+  "src": "2abc66a26b",
+  "en": "What is it? Are you too frightened to dance before the {w268}?"
+ },
+ "s048:126": {
+  "src": "0ddf76cb57",
+  "en": "(Fine, I just have to dance, right? Just dance...)"
+ },
+ "s048:127": {
+  "src": "d58f299879",
+  "en": "(It's not like dancing alone could ever make it rain...)"
+ },
+ "s048:128": {
+  "src": "bd56a0cb4f",
+  "en": "(Oh well, but now that I've agreed to it...)"
+ },
+ "s048:129": {
+  "src": "cf9cda509d",
+  "en": "She's beautiful! I had no idea she could dance so well."
+ },
+ "s048:130": {
+  "src": "78af4f07e2",
+  "en": "{c36}(...It's as if she's not the Senpai I know.)"
+ },
+ "s048:131": {
+  "src": "c2a83c55bc",
+  "en": "Oho... This is quite a splendid dance."
+ },
+ "s048:132": {
+  "src": "2b42713947",
+  "en": "{c36}(...{c23.k21}.)"
+ },
+ "s048:133": {
+  "src": "03d852f9a6",
+  "en": "(--Hm? That sound just now...)"
+ },
+ "s048:134": {
+  "src": "28ec04e797",
+  "en": "{c36}({c23.k21}...)"
+ },
+ "s048:135": {
+  "src": "d7143a93bf",
+  "en": "({c23.k31}...?)"
+ },
+ "s048:136": {
+  "src": "9f03d8cbdb",
+  "en": "{c36}(Does {c23.k21} want it to rain?)"
+ },
+ "s048:137": {
+  "src": "6ebef704e7",
+  "en": "{c36}(Is that {c23.k21}'s wish?)"
+ },
+ "s048:138": {
+  "src": "7254e2d0f2",
+  "en": "Huh? Am I wishing for it to rain?"
+ },
+ "s048:139": {
+  "src": "92a9c7c122",
+  "en": "I'm wishing for rain, too."
+ },
+ "s048:140": {
+  "src": "0b64e241f3",
+  "en": "I understand. I will grant the {w479}'s wish."
+ },
+ "s048:141": {
+  "src": "aac2b056a6",
+  "en": "Oh my gosh... It's raining!"
+ },
+ "s048:142": {
+  "src": "598b760885",
+  "en": "--?! It really started raining..."
+ },
+ "s048:143": {
+  "src": "cccfb80bb0",
+  "en": "Oh, has it stopped already?"
+ },
+ "s048:144": {
+  "src": "8e5885eee9",
+  "en": "Amazing! {w473} really did grant our wish."
+ },
+ "s048:145": {
+  "src": "5c95b5c716",
+  "en": "Splendid, splendid. To have your dance accepted by {w473}, what a wonderful dancer you are."
+ },
+ "s048:146": {
+  "src": "d631080016",
+  "en": "To have a dancer such as this, the {w245} are not to be underestimated."
+ },
+ "s048:147": {
+  "src": "2486632dea",
+  "en": "Y-Yes... You are too kind."
+ },
+ "s048:148": {
+  "src": "b26435fdf7",
+  "en": "I have taken a liking to this dancer. {c23.k23}, will you not give her to me?"
+ },
+ "s048:149": {
+  "src": "3ac95d5675",
+  "en": "--Give me to you...? What do you mean?"
+ },
+ "s048:150": {
+  "src": "b1046872c6",
+  "en": "You shall become a {w39} in my service. It is no bad thing for you, either."
+ },
+ "s048:151": {
+  "src": "6d1a2341d2",
+  "en": "Jewels, robes, I shall give you anything. You may live in as much luxury as you like."
+ },
+ "s048:152": {
+  "src": "b786d4f3bc",
+  "en": "(Poor girl...)"
+ },
+ "s048:153": {
+  "src": "4dc7c7b032",
+  "en": "(They say the {w268} always takes any {w39} he likes away with him.)"
+ },
+ "s048:154": {
+  "src": "f0a454e0f4",
+  "en": "{c23.k42}, please wait."
+ },
+ "s048:155": {
+  "src": "dbc4e68af0",
+  "en": "She is my betrothed. We have promised our futures to each other."
+ },
+ "s048:156": {
+  "src": "9e30f8d277",
+  "en": "Even if {c23.k42} asks it of me, I cannot give her up."
+ },
+ "s048:157": {
+  "src": "3b7bf181f5",
+  "en": "(B-B-B... Betrothed?! Promised our futures? Me and... {c23.k23}?!)"
+ },
+ "s048:158": {
+  "src": "c6eb38f110",
+  "en": "Idiot, it's an act. I can't protect you any other way."
+ },
+ "s048:159": {
+  "src": "ee31dbd9d4",
+  "en": "...This girl is {c23.k23}'s betrothed?"
+ },
+ "s048:160": {
+  "src": "7521beb6a8",
+  "en": "...S-So it seems."
+ },
+ "s048:161": {
+  "src": "f88aa2d8e3",
+  "en": "What do you mean, \"seems\"? You idiot!"
+ },
+ "s048:162": {
+  "src": "6674749670",
+  "en": "...? How very strange."
+ },
+ "s048:163": {
+  "src": "ac086feb0c",
+  "en": "I-I-It's not strange at all."
+ },
+ "s048:164": {
+  "src": "d5ab26c31c",
+  "en": "She's just being shy."
+ },
+ "s048:165": {
+  "src": "4d2a6fb2e7",
+  "en": "That's right... I, um..."
+ },
+ "s048:166": {
+  "src": "95c9d34322",
+  "en": "It's the first time {c23.k23} has ever introduced me as his betrothed..."
+ },
+ "s048:167": {
+  "src": "a5871e8900",
+  "en": "Hmm... If she is {c23.k23}'s betrothed, there is nothing for it."
+ },
+ "s048:168": {
+  "src": "c59cfeab5a",
+  "en": "My lord, there must be any number of better dancers than that girl.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s048:169": {
+  "src": "83f46c6a79",
+  "en": "Still, what a pity... I should like to see her dance again on some occasion."
+ },
+ "s048:170": {
+  "src": "9962d03481",
+  "en": "Come, come. Our prayers for rain have been answered, so let us bring this to a close."
+ },
+ "s048:171": {
+  "src": "7db87bcf35",
+  "en": "It looks like we got away with it."
+ },
+ "s048:172": {
+  "src": "2f5e7ce4e1",
+  "en": "What do you mean, \"betrothed\"?!"
+ },
+ "s048:173": {
+  "src": "41aa9cfb9e",
+  "en": "Like I said, that was, um..."
+ },
+ "s048:174": {
+  "src": "4ee9b0f689",
+  "en": "It was only an act, to get us out of it."
+ },
+ "s048:175": {
+  "src": "d79f0c64ed",
+  "en": "If I hadn't said that, the old raccoon dog would have taken her into his service."
+ },
+ "s048:176": {
+  "src": "8d00659a90",
+  "en": "Right, right, it was just an act."
+ },
+ "s048:177": {
+  "src": "45405d11a7",
+  "en": "There's no way I'd call someone like her my betrothed otherwise."
+ },
+ "s048:178": {
+  "src": "497d20d05a",
+  "en": "(Someone like her...? No way he'd...?)"
+ },
+ "s048:179": {
+  "src": "0258082241",
+  "en": "Rude...? What was?"
+ },
+ "s048:180": {
+  "src": "c628d3633f",
+  "en": "What...? Is it really something to shout about?"
+ },
+ "s048:181": {
+  "src": "49d6fb9b01",
+  "en": "I have to thank him. Thank you very much, {c23.k23}."
+ },
+ "s048:182": {
+  "src": "2c3e38f623",
+  "en": "Don't thank me."
+ },
+ "s048:183": {
+  "src": "4e48b2f03b",
+  "en": "...Huh?"
+ },
+ "s048:184": {
+  "src": "b93e6da8c2",
+  "en": "I just didn't want to be saddled with any trouble."
+ },
+ "s048:185": {
+  "src": "1a94aab837",
+  "en": "I'm trying to say thank you! You don't have to put it like that!!"
+ },
+ "s048:186": {
+  "src": "5a20bef38b",
+  "en": "Now, now. It all ended well, so it's fine, isn't it, you two?"
+ },
+ "s048:187": {
+  "src": "a8652cbaef",
+  "en": "Play nice. You were perfectly in sync just now, putting on that act."
+ },
+ "s048:188": {
+  "src": "cb455623c1",
+  "en": "We were not!"
+ },
+ "s048:189": {
+  "src": "cb455623c1",
+  "en": "We were not!"
+ },
+ "s048:190": {
+  "src": "2618ef4595",
+  "en": "See? Perfectly in sync."
+ },
+ "s048:191": {
+  "src": "07bf53135f",
+  "en": "{c23.k27}! If you tease people too much, I'll get angry."
+ },
+ "s048:192": {
+  "src": "ca17071327",
+  "en": "Sorry, sorry."
+ },
+ "s048:193": {
+  "src": "54bfe8efc3",
+  "en": "That commotion left me with more to clean up. You all go home first."
+ },
+ "s048:194": {
+  "src": "3cbee448fd",
+  "en": "I really don't think we're in sync."
+ },
+ "s048:195": {
+  "src": "fc3c882d95",
+  "en": "Perhaps you two are the only ones who think so."
+ },
+ "s048:196": {
+  "src": "b043a0e099",
+  "en": "Huh...? What on earth was I doing?"
+ },
+ "s048:197": {
+  "src": "6ffaa8c6a4",
+  "en": "Bah, that is enough."
+ },
+ "s048:198": {
+  "src": "b4b72e2e66",
+  "en": "I thought {w473} might find the dance of a princess of the {w276} a novelty, but it seems not."
+ },
+ "s048:199": {
+  "src": "10e2ca7b4c",
+  "en": "You are no longer needed. Off with you, off with you."
+ },
+ "s048:200": {
+  "src": "bedc07cc8f",
+  "en": "(That pure white place where {c23.k31} was... What was that?)"
+ }
+}

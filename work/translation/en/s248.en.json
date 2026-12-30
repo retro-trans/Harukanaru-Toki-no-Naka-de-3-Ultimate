@@ -1,0 +1,421 @@
+{
+ "s248:0": {
+  "src": "36cb208a59",
+  "en": "(Wh-What are you going to do, {c23.k25}?!)"
+ },
+ "s248:1": {
+  "src": "9d8c537922",
+  "en": "(I'm sure he must have something in mind...)"
+ },
+ "s248:2": {
+  "src": "c57c48a9e5",
+  "en": "(I really am the {w479}, so of course I look like her.)"
+ },
+ "s248:3": {
+  "src": "15fbe03a49",
+  "en": "(I have to get us through this... I have to bluff.)"
+ },
+ "s248:4": {
+  "src": "9aa83aaeeb",
+  "en": "I'm so happy... To think that I look like the {w479}."
+ },
+ "s248:5": {
+  "src": "cc368b06f4",
+  "en": "{w370} and his party may pass through here. Be on your guard!"
+ },
+ "s248:6": {
+  "src": "8b5a569a89",
+  "en": "Yes, sir!"
+ },
+ "s248:7": {
+  "src": "8f70a66a36",
+  "en": "Here we go already. Well... what do we do?"
+ },
+ "s248:8": {
+  "src": "3938d97624",
+  "en": "It wouldn't be wise to make a scene here."
+ },
+ "s248:9": {
+  "src": "879aa477a5",
+  "en": "But the road is completely blocked. Shall we look for another way?"
+ },
+ "s248:10": {
+  "src": "052c66b631",
+  "en": "Let's do that for now, just to be safe."
+ },
+ "s248:11": {
+  "src": "21d1649034",
+  "en": "Even among the {w29}s of {w47}, there are few who know {c23.k23}'s face, or ours."
+ },
+ "s248:12": {
+  "src": "4ff6cfc38c",
+  "en": "If it comes to it, I think we could get through."
+ },
+ "s248:13": {
+  "src": "9f44b96188",
+  "en": "Then I guess we'll go the long way around."
+ },
+ "s248:14": {
+  "src": "7a15445f38",
+  "en": "There's a checkpoint on this road, too."
+ },
+ "s248:15": {
+  "src": "5c42649783",
+  "en": "They're so strict. To think that every road is being watched..."
+ },
+ "s248:16": {
+  "src": "aa9ddfcf2a",
+  "en": "Should we look for another road again?"
+ },
+ "s248:17": {
+  "src": "55fc6bf71b",
+  "en": "You there, halt."
+ },
+ "s248:18": {
+  "src": "e75056919b",
+  "en": "(Oh, no! They found us...)"
+ },
+ "s248:19": {
+  "src": "91c65088cf",
+  "en": "We are searching for the traitor {w370} and his party, by order of {w278}."
+ },
+ "s248:20": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s248:21": {
+  "src": "97fd58c50e",
+  "en": "You people do not look like locals to me..."
+ },
+ "s248:22": {
+  "src": "c83bb23037",
+  "en": "Where are you headed?"
+ },
+ "s248:23": {
+  "src": "4f04a34516",
+  "en": "We're on our way to {w528}, in {w395}."
+ },
+ "s248:24": {
+  "src": "069e297f06",
+  "en": "Oh...? To {w528}? And where have you been until now?"
+ },
+ "s248:25": {
+  "src": "9115b76416",
+  "en": "We'd been going around the {w312} by ship,"
+ },
+ "s248:26": {
+  "src": "159613a879",
+  "en": "and when we reached the port of {w48}, we stayed there for a while."
+ },
+ "s248:27": {
+  "src": "7d6dfb39d8",
+  "en": "({c23.k25}?! Why are you giving honest answers?)"
+ },
+ "s248:28": {
+  "src": "5cb4d6ac21",
+  "en": "It is all right, {c23.k21}. Believe in {c23.k25}, and watch."
+ },
+ "s248:29": {
+  "src": "81bd0248fa",
+  "en": "Hmm... So you were going around the {w312}."
+ },
+ "s248:30": {
+  "src": "203720c86b",
+  "en": "We're wandering monks who have been traveling to pray for those who fell in the last war."
+ },
+ "s248:31": {
+  "src": "4911654498",
+  "en": "Many temples were burned in the {w312}, and we asked {w48} for donations to repair them, but..."
+ },
+ "s248:32": {
+  "src": "af120565e8",
+  "en": "it still isn't enough. So we're on our way to ask for donations in {w528}, where gold overflows."
+ },
+ "s248:33": {
+  "src": "055791b501",
+  "en": "I see. So you people are wandering monks..."
+ },
+ "s248:34": {
+  "src": "51e688d182",
+  "en": "If you have been around the {w312}, you must have heard the rumors there, too."
+ },
+ "s248:35": {
+  "src": "f26007914f",
+  "en": "There's a rumor that {w370} was struck down, so cowardly that you wouldn't think him a {w245} warrior."
+ },
+ "s248:36": {
+  "src": "f7c6966558",
+  "en": "What do you people think of it?"
+ },
+ "s248:37": {
+  "src": "6e1bfd2646",
+  "en": "Huh... Is there a rumor like that?"
+ },
+ "s248:38": {
+  "src": "b42b2224e9",
+  "en": "You keep quiet. There's no such rumor, but..."
+ },
+ "s248:39": {
+  "src": "5ffcb5be8d",
+  "en": "if {w370} is a proud warrior, he won't be able to keep silent."
+ },
+ "s248:40": {
+  "src": "27278ec9de",
+  "en": "If it's the young lord and his party, they might want us to think he's dead."
+ },
+ "s248:41": {
+  "src": "166bb4c417",
+  "en": "Then they'll say that they saw his body."
+ },
+ "s248:42": {
+  "src": "f3b3f866f1",
+  "en": "Well... We couldn't say whether it's true or not."
+ },
+ "s248:43": {
+  "src": "8b21756f59",
+  "en": "We were only praying for those who died on the battlefield."
+ },
+ "s248:44": {
+  "src": "776634341e",
+  "en": "You can't tell from a body what kind of person it was."
+ },
+ "s248:45": {
+  "src": "8b5ae06f76",
+  "en": "H-Hmm..."
+ },
+ "s248:46": {
+  "src": "438b0cb95b",
+  "en": "(They didn't react at all. I guess they've got nothing to do with it.)"
+ },
+ "s248:47": {
+  "src": "8e55398d85",
+  "en": "Have we cleared up your doubts? Then we're in a hurry, so if you'll excuse us."
+ },
+ "s248:48": {
+  "src": "b98b38d7d8",
+  "en": "(Phew... That's {c23.k25} for you. He bluffed his way through it.)"
+ },
+ "s248:49": {
+  "src": "88d6e51fef",
+  "en": "Huh...? Say, aren't you the {w479}?"
+ },
+ "s248:50": {
+  "src": "31fa398537",
+  "en": "The {w479}? You mean the {w476}, who they say was with {w370}?",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s248:51": {
+  "src": "67046e8272",
+  "en": "(Oh, no! Just when it looked like we could get through...)"
+ },
+ "s248:52": {
+  "src": "dad38d56e7",
+  "en": "This girl is the {w479}...? What kind of person is this {w479}?"
+ },
+ "s248:53": {
+  "src": "cd17becade",
+  "en": "I've only ever seen her from far away, but..."
+ },
+ "s248:54": {
+  "src": "69c2ae54ba",
+  "en": "she's real good with a sword."
+ },
+ "s248:55": {
+  "src": "db5931e3c1",
+  "en": "At {w55}, too, she was at the head of the charge, cutting down the {w244} {w30}."
+ },
+ "s248:56": {
+  "src": "98e17282c9",
+  "en": "Everybody was saying that she was like the {w388}, protecting the {w245}."
+ },
+ "s248:57": {
+  "src": "510f4a6e42",
+  "en": "Hehe, that's quite a rumor."
+ },
+ "s248:58": {
+  "src": "4102c26aca",
+  "en": "No, excuse me."
+ },
+ "s248:59": {
+  "src": "2cc633d908",
+  "en": "It's just so strange to me that you'd look at such a sweet girl, and mistake her for someone like that."
+ },
+ "s248:60": {
+  "src": "5b52020aeb",
+  "en": "This girl is a dancer, as dainty as a little lily."
+ },
+ "s248:61": {
+  "src": "db2f890f1f",
+  "en": "What...?"
+ },
+ "s248:62": {
+  "src": "fe10a02913",
+  "en": "Say, did you hear that, my sweet one?"
+ },
+ "s248:63": {
+  "src": "593c631d1a",
+  "en": "They say that you're just like the {w476}."
+ },
+ "s248:64": {
+  "src": "89135f67a6",
+  "en": "I'm like the {w479}...?"
+ },
+ "s248:65": {
+  "src": "38a266db02",
+  "en": "That's--"
+ },
+ "s248:66": {
+  "src": "7978719079",
+  "en": "Now that's a funny joke. If she's the {w479}, is this one here a bodhisattva?"
+ },
+ "s248:67": {
+  "src": "d03c54fab0",
+  "en": "Huh?! Me...?"
+ },
+ "s248:68": {
+  "src": "127c1d0e4f",
+  "en": "It was worth building up merit."
+ },
+ "s248:69": {
+  "src": "002651c866",
+  "en": "With two {w388} watching over us, it looks as though our journey will go smoothly, too."
+ },
+ "s248:70": {
+  "src": "39376e4b4c",
+  "en": "What are you saying? Please don't take your jokes too far."
+ },
+ "s248:71": {
+  "src": "49edbf8d8d",
+  "en": "Y-Yeah, that's right..."
+ },
+ "s248:72": {
+  "src": "f018f77207",
+  "en": "O-Oh, come on... There's no way that could be true."
+ },
+ "s248:73": {
+  "src": "d8261ead3e",
+  "en": "Anybody can see that there's no way."
+ },
+ "s248:74": {
+  "src": "e0f4dc2c43",
+  "en": "She's scatterbrained, and she's spacey. She's not cut out to be the {w479}."
+ },
+ "s248:75": {
+  "src": "0843c863d2",
+  "en": "Hey! That's not true! You don't have to go that far."
+ },
+ "s248:76": {
+  "src": "42342cacc5",
+  "en": "Well, maybe she does look like her, as long as she keeps her mouth shut."
+ },
+ "s248:77": {
+  "src": "2af66374e9",
+  "en": "For the {w479}, I guess... she ain't got the divine look."
+ },
+ "s248:78": {
+  "src": "bbbd25236c",
+  "en": "({c23.k22}, are you doing that on purpose?)"
+ },
+ "s248:79": {
+  "src": "4b49a9670a",
+  "en": "(Well, I guess this is all right.)"
+ },
+ "s248:80": {
+  "src": "43c0a0748a",
+  "en": "People were talking about the {w479} in {w48}, too."
+ },
+ "s248:81": {
+  "src": "b4f7a59002",
+  "en": "She's not only good with a sword, but she's a really wonderful person, isn't she?"
+ },
+ "s248:82": {
+  "src": "b982bc0d32",
+  "en": "Y-Yeah... So they say."
+ },
+ "s248:83": {
+  "src": "7c9d6b3e6d",
+  "en": "I never thought that anyone would say that I look like someone like her."
+ },
+ "s248:84": {
+  "src": "643de9ecf4",
+  "en": "Huh... You're a better actress than I thought."
+ },
+ "s248:85": {
+  "src": "751600c36c",
+  "en": "Don't say it! I'm embarrassed, too!"
+ },
+ "s248:86": {
+  "src": "4fc8eb49fd",
+  "en": "Hmm... Now that I look at you, I guess you're not like the {w479}."
+ },
+ "s248:87": {
+  "src": "82323642f1",
+  "en": "...What, you got the wrong person? What a troublesome man."
+ },
+ "s248:88": {
+  "src": "86b33bd676",
+  "en": "That's enough. Move along."
+ },
+ "s248:89": {
+  "src": "9c78dd66c7",
+  "en": "Then if you'll excuse us. Thank you for all your hard work."
+ },
+ "s248:90": {
+  "src": "a07988ecbb",
+  "en": "Well... did we manage to fool them?"
+ },
+ "s248:91": {
+  "src": "2a750747a8",
+  "en": "No, I don't think so."
+ },
+ "s248:92": {
+  "src": "65ae674a99",
+  "en": "If it's {c23.k34}'s orders, they'd never let us through this easily."
+ },
+ "s248:93": {
+  "src": "05221cfcf5",
+  "en": "If they let us through this easily, that means--"
+ },
+ "s248:94": {
+  "src": "298b738f4c",
+  "en": "That party of wandering monks just now... Was it all right to let them through?"
+ },
+ "s248:95": {
+  "src": "7db7dc0dd4",
+  "en": "Don't be a fool. Send word to the nearby checkpoints at once."
+ },
+ "s248:96": {
+  "src": "dbef070a19",
+  "en": "Huh?! What do you mean, sir?"
+ },
+ "s248:97": {
+  "src": "b191ed7202",
+  "en": "If they are the real {w370} and his party, we can't strike them down with just any number."
+ },
+ "s248:98": {
+  "src": "bab0857456",
+  "en": "We'll gather men from the checkpoints nearby, and finish it where no one can see."
+ },
+ "s248:99": {
+  "src": "7598e46206",
+  "en": "B-But, sir, if by any chance it isn't {w370} and his party..."
+ },
+ "s248:100": {
+  "src": "7e0063614f",
+  "en": "Who cares? Our orders are to cut down anyone suspicious."
+ },
+ "s248:101": {
+  "src": "29137db836",
+  "en": "Pursuers... will come. {c23.k21}, what will you do?"
+ },
+ "s248:102": {
+  "src": "b586dd71b0",
+  "en": "If we fight here... they'll find out who we are, won't they?"
+ },
+ "s248:103": {
+  "src": "3670dbb357",
+  "en": "We must hurry. If they catch up with us, it will come to a fight."
+ }
+}

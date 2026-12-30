@@ -1,0 +1,638 @@
+{
+ "s361:0": {
+  "src": "df21dc6509",
+  "en": "We're done eating, so shall we clean up and go back to the inn?"
+ },
+ "s361:1": {
+  "src": "64d4f36de7",
+  "en": "Hm? \"Again\"? What was that about?"
+ },
+ "s361:2": {
+  "src": "ddf4996997",
+  "en": "It was terrible on the school trip, too, you know."
+ },
+ "s361:3": {
+  "src": "414c07e206",
+  "en": "It was sata andagi. Because they were delicious."
+ },
+ "s361:4": {
+  "src": "8b495b1927",
+  "en": "It was an aloha shirt. It really feels like the tropics, right?"
+ },
+ "s361:5": {
+  "src": "138f1efecf",
+  "en": "It was a shisa figurine. Because it was cute."
+ },
+ "s361:6": {
+  "src": "5fed3fdf99",
+  "en": "It was a sanshin... but only a miniature one."
+ },
+ "s361:7": {
+  "src": "8cb2aaf5b7",
+  "en": "Hey, what's for lunch today?"
+ },
+ "s361:8": {
+  "src": "ca07935e68",
+  "en": "Huh...? There's nobody here? And it doesn't look like they've made lunch, either..."
+ },
+ "s361:9": {
+  "src": "04c69e6317",
+  "en": "Oh, perfect timing. Everyone's already gone to the beach."
+ },
+ "s361:10": {
+  "src": "42f3a17d8d",
+  "en": "The beach?"
+ },
+ "s361:11": {
+  "src": "55d7530d90",
+  "en": "We're having a barbecue on the beach today. Come on, hurry up."
+ },
+ "s361:12": {
+  "src": "d5316e1521",
+  "en": "Hey, when you say a barbecue, do you mean here?"
+ },
+ "s361:13": {
+  "src": "05d44ad4aa",
+  "en": "And how, anyway? Why a barbecue, all of a sudden?"
+ },
+ "s361:14": {
+  "src": "167727b059",
+  "en": "You ask too much at once."
+ },
+ "s361:15": {
+  "src": "31273f0d75",
+  "en": "I went for a little dive in the sea, and caught all sorts of things."
+ },
+ "s361:16": {
+  "src": "57933573e2",
+  "en": "So we thought that we might as well eat outside."
+ },
+ "s361:17": {
+  "src": "33afb6d495",
+  "en": "You caught all sorts of things? What in the world did you--?"
+ },
+ "s361:18": {
+  "src": "681bae31eb",
+  "en": "Wow, these are... spiny lobsters?!"
+ },
+ "s361:19": {
+  "src": "586d9b3fbc",
+  "en": "I thought that it'd be a waste to eat them by myself."
+ },
+ "s361:20": {
+  "src": "aca68315c0",
+  "en": "So I caught enough for everyone."
+ },
+ "s361:21": {
+  "src": "f4e81a3c43",
+  "en": "You caught this many all by yourself, {c23.k22}?!"
+ },
+ "s361:22": {
+  "src": "9758f23924",
+  "en": "No way. I had {c23.k26} and the others help me, too."
+ },
+ "s361:23": {
+  "src": "15c8addd65",
+  "en": "I wondered what had happened when you suddenly told us to come to the beach."
+ },
+ "s361:24": {
+  "src": "94a65206b6",
+  "en": "It's fine, isn't it? It was good training in diving, too."
+ },
+ "s361:25": {
+  "src": "e6a2ccbac8",
+  "en": "But what about an iron plate, or a grill...? What are you going to do for tools?"
+ },
+ "s361:26": {
+  "src": "6c7e67749b",
+  "en": "I'm well known around here. I can get you almost anything, if you just say so."
+ },
+ "s361:27": {
+  "src": "108b2c7763",
+  "en": "Is this about right for a stove to burn the charcoal in?"
+ },
+ "s361:28": {
+  "src": "d5e01277d5",
+  "en": "Thanks, {c23.k27}. It's just the right size for the plate."
+ },
+ "s361:29": {
+  "src": "1fd2696d8e",
+  "en": "I have brought the charcoal. Will this be enough?"
+ },
+ "s361:30": {
+  "src": "35316d88eb",
+  "en": "I think that's plenty."
+ },
+ "s361:31": {
+  "src": "60d684dee8",
+  "en": "Then I will make the fire. Wait a little."
+ },
+ "s361:32": {
+  "src": "5ba66e24ae",
+  "en": "I-Isn't there anything that I can help with, too?"
+ },
+ "s361:33": {
+  "src": "3747110c7c",
+  "en": "You don't really have to do anything, do you?"
+ },
+ "s361:34": {
+  "src": "79fa4fc9cb",
+  "en": "But I feel bad if I just let everyone do it for me."
+ },
+ "s361:35": {
+  "src": "3cc76449b1",
+  "en": "Then could you help me with the seasoning?"
+ },
+ "s361:36": {
+  "src": "58b444971e",
+  "en": "Okay. Shrimp, abalone, squid, clams, turban shells..."
+ },
+ "s361:37": {
+  "src": "e5def79955",
+  "en": "There's so much of it."
+ },
+ "s361:38": {
+  "src": "da548a5841",
+  "en": "The ingredients are fresh, so I think they'll taste good with just some salt."
+ },
+ "s361:39": {
+  "src": "d0cdbe4d2f",
+  "en": "{c23.k26}, is this much enough?"
+ },
+ "s361:40": {
+  "src": "711a16c335",
+  "en": "{c23.k26}, is this much all right?"
+ },
+ "s361:41": {
+  "src": "13581420b0",
+  "en": "{c23.k31}, is that butter that you've got there?"
+ },
+ "s361:42": {
+  "src": "9edf6ba889",
+  "en": "Yes, you can make it by churning the cream that you separate from milk."
+ },
+ "s361:43": {
+  "src": "38e30ee12b",
+  "en": "There are some herbs, too, so please use them as you like."
+ },
+ "s361:44": {
+  "src": "1f0ad32bb8",
+  "en": "Wow! It's a real barbecue party."
+ },
+ "s361:45": {
+  "src": "674aeffdfa",
+  "en": "Well, let's dig in."
+ },
+ "s361:46": {
+  "src": "f6e4a045bc",
+  "en": "Aah! I had my eye on that lobster!"
+ },
+ "s361:47": {
+  "src": "f7c06efc1d",
+  "en": "Don't worry. There's still more."
+ },
+ "s361:48": {
+  "src": "0d7405f295",
+  "en": "That was so good! I can't eat any more."
+ },
+ "s361:49": {
+  "src": "8712adcb3f",
+  "en": "When I'm this full, I start to get sleepy."
+ },
+ "s361:50": {
+  "src": "cd0d6097f1",
+  "en": "Isn't that all right? The weather's so nice that you won't catch a chill, either."
+ },
+ "s361:51": {
+  "src": "de98aa00a1",
+  "en": "I can't. If I sleep in a place like this, I'll get sunburned!"
+ },
+ "s361:52": {
+  "src": "755adc8a5e",
+  "en": "Hahahaha. You're saying that again?"
+ },
+ "s361:53": {
+  "src": "b6909b3a7c",
+  "en": "It's nothing to laugh about. It's important!"
+ },
+ "s361:54": {
+  "src": "07efc60960",
+  "en": "I think I ate a little too much, too..."
+ },
+ "s361:55": {
+  "src": "0ab6c0fc22",
+  "en": "After a rest, I have to do today's sword practice."
+ },
+ "s361:56": {
+  "src": "8f93407964",
+  "en": "So you haven't been neglecting it. If you play, you have to work that much harder at your practice."
+ },
+ "s361:57": {
+  "src": "7b35bf4410",
+  "en": "That is a good attitude, both of you."
+ },
+ "s361:58": {
+  "src": "86cb6d2777",
+  "en": "Come behind the inn later. I will see what your training has come to."
+ },
+ "s361:59": {
+  "src": "d3bea38357",
+  "en": "Okay. I understand."
+ },
+ "s361:60": {
+  "src": "d3bea38357",
+  "en": "Yes, sir. I understand."
+ },
+ "s361:61": {
+  "src": "fe2e053cdb",
+  "en": "Did I say something like that?"
+ },
+ "s361:62": {
+  "src": "c402f8d986",
+  "en": "Yeah, you said it in Okinawa, too, right? On the school trip."
+ },
+ "s361:63": {
+  "src": "e34ddfdc67",
+  "en": "You went, \"I left my sunscreen on the bus!!\""
+ },
+ "s361:64": {
+  "src": "7668d36417",
+  "en": "Huh? D-Did that happen?"
+ },
+ "s361:65": {
+  "src": "693fee1dd4",
+  "en": "I forgot my sunscreen on the bus, and I almost turned bright red."
+ },
+ "s361:66": {
+  "src": "600cd6ba77",
+  "en": "S-School trip...? What's that?"
+ },
+ "s361:67": {
+  "src": "7df013cb81",
+  "en": "It's a school event."
+ },
+ "s361:68": {
+  "src": "1ba30535b1",
+  "en": "In our own world, we went to a place called a \"school.\""
+ },
+ "s361:69": {
+  "src": "a64f800dc5",
+  "en": "Well, it's a place where you learn all sorts of things..."
+ },
+ "s361:70": {
+  "src": "28a5b5dbe1",
+  "en": "And the event where all the students who go there travel together is a school trip."
+ },
+ "s361:71": {
+  "src": "c9e71a6ae1",
+  "en": "Wow! That sounds fun."
+ },
+ "s361:72": {
+  "src": "e4ac4fb051",
+  "en": "And you two went on it, right? Where did you go?"
+ },
+ "s361:73": {
+  "src": "c5c57e67d1",
+  "en": "I don't know what they call it here, but it was Okinawa. It's an island in the southern sea."
+ },
+ "s361:74": {
+  "src": "179b61a96b",
+  "en": "It's an island even farther southwest than Kyushu."
+ },
+ "s361:75": {
+  "src": "c09f4d7944",
+  "en": "It's subtropical... It's warm all year round, and it's popular with tourists."
+ },
+ "s361:76": {
+  "src": "93ec19ad5e",
+  "en": "Sounds fun. You must've had fun, too, {c23.k26}."
+ },
+ "s361:77": {
+  "src": "369c94c156",
+  "en": "--No, I, um..."
+ },
+ "s361:78": {
+  "src": "8a28afb3ca",
+  "en": "At school, we're divided into years by age, and that decides what we do."
+ },
+ "s361:79": {
+  "src": "9da1cf30d4",
+  "en": "So I haven't been yet."
+ },
+ "s361:80": {
+  "src": "8f98d74ab6",
+  "en": "If we get back to our own world, you're next, {c23.k26}. I'm looking forward to my souvenir."
+ },
+ "s361:81": {
+  "src": "1dfa4d1467",
+  "en": "...You're right. If we can go home."
+ },
+ "s361:82": {
+  "src": "24a6354c60",
+  "en": "What kind of souvenirs did you two bring back?"
+ },
+ "s361:83": {
+  "src": "ccc6590a4c",
+  "en": "I guess it was mostly sweets. Brown sugar, and dried fruit..."
+ },
+ "s361:84": {
+  "src": "1688fc58b6",
+  "en": "They were gone right away, once I'd given them to my friends and neighbors."
+ },
+ "s361:85": {
+  "src": "1d391cd85f",
+  "en": "I think my dad asked me to send some {w663} home."
+ },
+ "s361:86": {
+  "src": "c90f7e320a",
+  "en": "Didn't you buy a souvenir for yourself?"
+ },
+ "s361:87": {
+  "src": "c285a9f620",
+  "en": "My souvenir was..."
+ },
+ "s361:88": {
+  "src": "7ed3dc35e2",
+  "en": "Delicious...? Is it food? S-Sata andagi?"
+ },
+ "s361:89": {
+  "src": "a4fad8328d",
+  "en": "Yeah, it's a sweet like a donut. You knead flour, and fry it in oil."
+ },
+ "s361:90": {
+  "src": "eb61f502a7",
+  "en": "They're so sweet that you can't stop reaching for them."
+ },
+ "s361:91": {
+  "src": "6a9b2e4854",
+  "en": "Yes, that sounds delicious..."
+ },
+ "s361:92": {
+  "src": "23bd82f0b1",
+  "en": "It sounds delicious..."
+ },
+ "s361:93": {
+  "src": "81b2b8f8fd",
+  "en": "I've never heard that name before, but I'd like to try some."
+ },
+ "s361:94": {
+  "src": "4dc620f371",
+  "en": "I wonder if we could make those, {c23.k26}."
+ },
+ "s361:95": {
+  "src": "0f9cde8c7d",
+  "en": "...I don't know the exact amounts, so not exactly the same, but..."
+ },
+ "s361:96": {
+  "src": "9972b1db67",
+  "en": "I see..."
+ },
+ "s361:97": {
+  "src": "2593e4b234",
+  "en": "...But if I think of it as a donut, I can make something like it."
+ },
+ "s361:98": {
+  "src": "37ff2e17e7",
+  "en": "Is that true? {c23.k26} is amazing."
+ },
+ "s361:99": {
+  "src": "2cdf8e519a",
+  "en": "Really? {c23.k26} is amazing."
+ },
+ "s361:100": {
+  "src": "7c1ff224a2",
+  "en": "...Well, it's only \"something like it.\""
+ },
+ "s361:101": {
+  "src": "f2cc1e6e28",
+  "en": "That's the wrong answer."
+ },
+ "s361:102": {
+  "src": "b67daf17d2",
+  "en": "Huh? What is?"
+ },
+ "s361:103": {
+  "src": "1905794e59",
+  "en": "Aloha shirts are from Hawaii."
+ },
+ "s361:104": {
+  "src": "ad89aab163",
+  "en": "What was it called? I think that the one in Okinawa had some local name."
+ },
+ "s361:105": {
+  "src": "b24c1324b2",
+  "en": "It's \"kariyushi.\""
+ },
+ "s361:106": {
+  "src": "de23267202",
+  "en": "I think they keep evil away, too, right?"
+ },
+ "s361:107": {
+  "src": "a8acb3cd5b",
+  "en": "But it was a pain, picking that out."
+ },
+ "s361:108": {
+  "src": "1267cd564b",
+  "en": "You all went around and around in the shop, saying that this one's cute, and that one's nice, too..."
+ },
+ "s361:109": {
+  "src": "11bfc80af2",
+  "en": "Didn't you take about an hour to make up your mind?"
+ },
+ "s361:110": {
+  "src": "174c1288c1",
+  "en": "I mean, they're made by hand, so every one of them has a slightly different face."
+ },
+ "s361:111": {
+  "src": "77f7eeb9ae",
+  "en": "It's a souvenir, so I want to pick the one I like best."
+ },
+ "s361:112": {
+  "src": "a2e04c1db5",
+  "en": "What is that?"
+ },
+ "s361:113": {
+  "src": "10e00a9a78",
+  "en": "{c23.k21}, what is that?"
+ },
+ "s361:114": {
+  "src": "b1dd8e289b",
+  "en": "It's an instrument. It has three strings, so it's called a sanshin."
+ },
+ "s361:115": {
+  "src": "3a89d9b4de",
+  "en": "A stringed instrument... {c23.k21}, can you play such things?"
+ },
+ "s361:116": {
+  "src": "0a62f7b9a5",
+  "en": "It had such a pretty sound... that I bought it on impulse."
+ },
+ "s361:117": {
+  "src": "2651c84b2d",
+  "en": "I can't play it very well, though..."
+ },
+ "s361:118": {
+  "src": "38b980497f",
+  "en": "Oh... But... when it comes to souvenirs, there was also--"
+ },
+ "s361:119": {
+  "src": "754fb75522",
+  "en": "Sorry, sorry. Come on, cheer up."
+ },
+ "s361:120": {
+  "src": "c9c11432ad",
+  "en": "Maybe my best souvenir wasn't something that I bought."
+ },
+ "s361:121": {
+  "src": "b8975c8d8b",
+  "en": "...That sounds meaningful. Did you make a memory that's burned into your heart?"
+ },
+ "s361:122": {
+  "src": "c31bc90e37",
+  "en": "It's not like that."
+ },
+ "s361:123": {
+  "src": "e47da01c9b",
+  "en": "Come on, everyone, it's about time to clean up."
+ },
+ "s361:124": {
+  "src": "84c8cf8477",
+  "en": "I have dug a hole to bury the embers and scraps in."
+ },
+ "s361:125": {
+  "src": "b02d4f1b21",
+  "en": "{c23.k29}, you're so good at this."
+ },
+ "s361:126": {
+  "src": "e6d566cc0e",
+  "en": "Do we only have to take the dishes back to the inn?"
+ },
+ "s361:127": {
+  "src": "082ae1b6a1",
+  "en": "It looks that way. Then let's clean up."
+ },
+ "s361:128": {
+  "src": "9cba3c397e",
+  "en": "Let's see, did we forget anything?"
+ },
+ "s361:129": {
+  "src": "d595c3a8dd",
+  "en": "I'm done filling in the hole, too."
+ },
+ "s361:130": {
+  "src": "fb4f20f926",
+  "en": "Thanks for your hard work."
+ },
+ "s361:131": {
+  "src": "b98fe9be1c",
+  "en": "Hey, what did you mean just now?"
+ },
+ "s361:132": {
+  "src": "7307f44e39",
+  "en": "Oh, about my best souvenir?"
+ },
+ "s361:133": {
+  "src": "be0eb637df",
+  "en": "Don't you remember, {c23.k22}? {c23.k22}, you're the one who gave it to me."
+ },
+ "s361:134": {
+  "src": "5731a478ce",
+  "en": "Is that you, {c23.k22}?"
+ },
+ "s361:135": {
+  "src": "24e1a928d4",
+  "en": "What, you sneaked out, too?"
+ },
+ "s361:136": {
+  "src": "ade5775115",
+  "en": "I woke up a little early,"
+ },
+ "s361:137": {
+  "src": "5e41035d77",
+  "en": "and when I looked outside, I saw you, {c23.k22}."
+ },
+ "s361:138": {
+  "src": "2b001ddc4b",
+  "en": "{c23.k22}, you can't do this. They'll be mad if they find us."
+ },
+ "s361:139": {
+  "src": "634b08d891",
+  "en": "You think so? Even the teachers will let us off the hook."
+ },
+ "s361:140": {
+  "src": "790d2d42f9",
+  "en": "It's a lot better than the guys who make a racket in the hotel in the middle of the night."
+ },
+ "s361:141": {
+  "src": "7a09e5f472",
+  "en": "We're only sneaking out for a bit before dawn."
+ },
+ "s361:142": {
+  "src": "6503c90010",
+  "en": "Oh, come on... You're so easygoing."
+ },
+ "s361:143": {
+  "src": "754fb75522",
+  "en": "Sorry, sorry. Come on, cheer up."
+ },
+ "s361:144": {
+  "src": "874c130c31",
+  "en": "I'll give you what I just found, for getting up early."
+ },
+ "s361:145": {
+  "src": "3cf4a4d20f",
+  "en": "This is..."
+ },
+ "s361:146": {
+  "src": "d6078b0391",
+  "en": "Oh, that shell from back then?"
+ },
+ "s361:147": {
+  "src": "8404c83288",
+  "en": "Yeah, it was such a pretty {w664}."
+ },
+ "s361:148": {
+  "src": "e34e853ee1",
+  "en": "I kept it in a drawer at home, and treasured it."
+ },
+ "s361:149": {
+  "src": "fcb8f6ff5d",
+  "en": "It's at my house... so I don't have it here."
+ },
+ "s361:150": {
+  "src": "54aae57f89",
+  "en": "Well, there's no helping that."
+ },
+ "s361:151": {
+  "src": "07e7fd4fa7",
+  "en": "You'll have to wait until we can go home to our own world."
+ },
+ "s361:152": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s361:153": {
+  "src": "7a6ccfa266",
+  "en": "...Geez... Here."
+ },
+ "s361:154": {
+  "src": "0b60a70945",
+  "en": "...I don't know if this'll make up for it, though."
+ },
+ "s361:155": {
+  "src": "567b8be055",
+  "en": "It doesn't feel as much like the tropics as that {w664} did, but..."
+ },
+ "s361:156": {
+  "src": "c1620c7caa",
+  "en": "it's pretty in its own way, right?"
+ },
+ "s361:157": {
+  "src": "1e8543b9e5",
+  "en": "...No."
+ },
+ "s361:158": {
+  "src": "d678b6dae2",
+  "en": "Thank you."
+ }
+}

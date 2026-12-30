@@ -1,0 +1,674 @@
+{
+ "s445:0": {
+  "src": "68a2f4a015",
+  "en": "They even come to you for advice like that? It's hard on you, too, {c23.k25}."
+ },
+ "s445:1": {
+  "src": "5c7cb77977",
+  "en": "It's important to think about what comes next."
+ },
+ "s445:2": {
+  "src": "9d8184265d",
+  "en": "There are all kinds of warriors in {w47}, aren't there?"
+ },
+ "s445:3": {
+  "src": "b41bf38c15",
+  "en": "--If we can't avoid a battle, then all we can do is fight."
+ },
+ "s445:4": {
+  "src": "641ec5833e",
+  "en": "That's not right."
+ },
+ "s445:5": {
+  "src": "84986fc5be",
+  "en": "I wonder when the war will end..."
+ },
+ "s445:6": {
+  "src": "0c7fff4392",
+  "en": "It's too hard for me. I don't really understand it..."
+ },
+ "s445:7": {
+  "src": "641ec5833e",
+  "en": "That's not right."
+ },
+ "s445:8": {
+  "src": "84986fc5be",
+  "en": "I wonder when the war will end..."
+ },
+ "s445:9": {
+  "src": "96ffc3b874",
+  "en": "Your explanation's too hard. I don't really understand it..."
+ },
+ "s445:10": {
+  "src": "86c80b0860",
+  "en": "I guess the biggest difference is that we have electricity."
+ },
+ "s445:11": {
+  "src": "cc5c051518",
+  "en": "You might be surprised just to see the streets."
+ },
+ "s445:12": {
+  "src": "d0577fa258",
+  "en": "If you ask me all of a sudden, I can't think of anything."
+ },
+ "s445:13": {
+  "src": "5a7bee77c7",
+  "en": "Well, I have heard some truly worthwhile things today."
+ },
+ "s445:14": {
+  "src": "f4cb9e6a53",
+  "en": "I would expect no less of you, Lord Benkei, with your ties not only to {w63}, but to {w48}, too."
+ },
+ "s445:15": {
+  "src": "8b80031f38",
+  "en": "Thanks to you, it seems that I may be granted a fine {w675} in the {w312}."
+ },
+ "s445:16": {
+  "src": "d115f47298",
+  "en": "I only answered your questions."
+ },
+ "s445:17": {
+  "src": "d34bfe864f",
+  "en": "Whether you are granted a {w675} depends on the glory that you win."
+ },
+ "s445:18": {
+  "src": "e52e3e31e3",
+  "en": "That is a harsh thing to say. But never fear, I will win splendid glory for certain."
+ },
+ "s445:19": {
+  "src": "643b49fb89",
+  "en": "Oh, {c23.k25}. Do you have a guest?"
+ },
+ "s445:20": {
+  "src": "212965ca3c",
+  "en": "I'm just about to see him off, so could you wait a moment?"
+ },
+ "s445:21": {
+  "src": "43f52be1e1",
+  "en": "I hadn't seen that guest before."
+ },
+ "s445:22": {
+  "src": "994e669b0a",
+  "en": "{c23.k21}, sorry to keep you waiting."
+ },
+ "s445:23": {
+  "src": "4c6fc9560e",
+  "en": "That guest just now, it's his first time here, isn't it?"
+ },
+ "s445:24": {
+  "src": "3c8f60967b",
+  "en": "Yes, he's a {w29} who'll be joining the war with the {w244}."
+ },
+ "s445:25": {
+  "src": "76cc165428",
+  "en": "He came to ask my advice about the rewards after we beat the {w244}."
+ },
+ "s445:26": {
+  "src": "0f6bb5f085",
+  "en": "He came to talk about when we've won, already? He's in quite a hurry."
+ },
+ "s445:27": {
+  "src": "5bf6bf098a",
+  "en": "Are you appalled?"
+ },
+ "s445:28": {
+  "src": "5011da8e75",
+  "en": "I wouldn't say that I'm appalled, but..."
+ },
+ "s445:29": {
+  "src": "b1921a1d6a",
+  "en": "This is part of my work, too."
+ },
+ "s445:30": {
+  "src": "f525a3acf8",
+  "en": "My work as a {w387} is to read how things stand, and see what lies ahead."
+ },
+ "s445:31": {
+  "src": "6cde7efa03",
+  "en": "Giving him advice just now was one move for the future, too. It pays to have people in your debt."
+ },
+ "s445:32": {
+  "src": "be9e4cbac4",
+  "en": "S-So that's how it was... {c23.k25}, you do everything so smoothly."
+ },
+ "s445:33": {
+  "src": "883e0d2502",
+  "en": "Not really."
+ },
+ "s445:34": {
+  "src": "a6a9461649",
+  "en": "You were worried about me just now, and I went and told you the truth."
+ },
+ "s445:35": {
+  "src": "dc0e6de8d4",
+  "en": "If I hadn't, you might have worried about me a little longer..."
+ },
+ "s445:36": {
+  "src": "ec4cdc74fe",
+  "en": "Oh, geez... {c23.k25}, you're saying that on purpose, too, aren't you?"
+ },
+ "s445:37": {
+  "src": "1140b2b171",
+  "en": "Hehe, if I don't leave it at that, you may come to hate me."
+ },
+ "s445:38": {
+  "src": "622537404f",
+  "en": "I'd expect no less of the {w477}. Is that why, I wonder?"
+ },
+ "s445:39": {
+  "src": "d1d950bf45",
+  "en": "Sometimes it seems to me that you can see very far ahead."
+ },
+ "s445:40": {
+  "src": "ac17a78691",
+  "en": "({c23.k25}, don't tell me that you know I've leaped through time...)"
+ },
+ "s445:41": {
+  "src": "69c1fb63a9",
+  "en": "I wonder how this world looks in your eyes."
+ },
+ "s445:42": {
+  "src": "ca7a124293",
+  "en": "I'd like to see it, just once."
+ },
+ "s445:43": {
+  "src": "d0b6c4d4d8",
+  "en": "Huh...? Whaaat...?"
+ },
+ "s445:44": {
+  "src": "eae29692c1",
+  "en": "But however much I wish for it, that one won't come true."
+ },
+ "s445:45": {
+  "src": "3e499f4567",
+  "en": "Still, I'm happy that you're thinking about what comes next."
+ },
+ "s445:46": {
+  "src": "30e4ace5e9",
+  "en": "Thinking about nothing but rewards, before he's even fought..."
+ },
+ "s445:47": {
+  "src": "6e7c6a2c9f",
+  "en": "That's how an ordinary warrior is."
+ },
+ "s445:48": {
+  "src": "11acead8c6",
+  "en": "Someone like {c23.k23}, who only thinks about beating the {w244}, is much rarer."
+ },
+ "s445:49": {
+  "src": "9934ac598c",
+  "en": "Is that so? How can you fight when it's like that?"
+ },
+ "s445:50": {
+  "src": "185dc63c36",
+  "en": "I'm sure that it's much the same with the {w244}."
+ },
+ "s445:51": {
+  "src": "3908e35c4f",
+  "en": "Whether it's the {w245}, or the {w244}..."
+ },
+ "s445:52": {
+  "src": "c5ee5ff84a",
+  "en": "warriors all fight for the rewards that they'll get after they win."
+ },
+ "s445:53": {
+  "src": "62a3b4e4ee",
+  "en": "When people join a group, or obey someone, it's for their own gain."
+ },
+ "s445:54": {
+  "src": "138c0f5983",
+  "en": "So it's only natural to think about what comes after you win."
+ },
+ "s445:55": {
+  "src": "2e9c6f326e",
+  "en": "So, {c23.k25}, what do you think is going to happen from now on?"
+ },
+ "s445:56": {
+  "src": "45b017258a",
+  "en": "Let me see..."
+ },
+ "s445:57": {
+  "src": "7073945ee0",
+  "en": "I don't mind telling you, but I'm sure that it won't be any fun to hear."
+ },
+ "s445:58": {
+  "src": "e8568929c3",
+  "en": "Oh, no. And I really wanted to hear it."
+ },
+ "s445:59": {
+  "src": "04a1f5192a",
+  "en": "It's a long and boring story."
+ },
+ "s445:60": {
+  "src": "c3dad28458",
+  "en": "In a word, I don't think that we need to worry much about {w47}."
+ },
+ "s445:61": {
+  "src": "a644dd7e54",
+  "en": "{c23.k34} keeps a sharp eye on the Kantou."
+ },
+ "s445:62": {
+  "src": "9fbddf3dfa",
+  "en": "Let me see... The {w245} have the upper hand in the war with the {w244}, but..."
+ },
+ "s445:63": {
+  "src": "064180f156",
+  "en": "there are still parts of it that we can't predict. We can't let our guard down."
+ },
+ "s445:64": {
+  "src": "076f2179f8",
+  "en": "So we really can't be careless until the end."
+ },
+ "s445:65": {
+  "src": "6ea2da4823",
+  "en": "Yes. If the war drags on, the balance of power as it is now may break down."
+ },
+ "s445:66": {
+  "src": "721e7d770d",
+  "en": "The balance... of power?"
+ },
+ "s445:67": {
+  "src": "1dcd521c4a",
+  "en": "The {w245} and the {w244} aren't the only powers in this land."
+ },
+ "s445:68": {
+  "src": "790d1b4543",
+  "en": "You mean that there are neutral powers, like {w48}, too, right?"
+ },
+ "s445:69": {
+  "src": "81d7f097f0",
+  "en": "Yes. The ones with the most influence, that we can't ignore, are the {w654} in {w46}--"
+ },
+ "s445:70": {
+  "src": "5d45fb0ab8",
+  "en": "and the {w645}, who rule all of the northeast."
+ },
+ "s445:71": {
+  "src": "a928d0618d",
+  "en": "The {w245} are fighting the {w244} by getting such powers to stay neutral, or to help."
+ },
+ "s445:72": {
+  "src": "974d6b2d6a",
+  "en": "So that's the balance of power."
+ },
+ "s445:73": {
+  "src": "6a1f64f104",
+  "en": "Yes, and this balance will probably break down when the war ends."
+ },
+ "s445:74": {
+  "src": "ca74cab0d4",
+  "en": "If the {w245} beat the {w244}, and take the {w244}'s forces under them--"
+ },
+ "s445:75": {
+  "src": "cb9d3cab6d",
+  "en": "more than half of this land will be ruled by {c23.k34}."
+ },
+ "s445:76": {
+  "src": "466ce4e8c5",
+  "en": "On top of that, it helps the {w245} that they hold {w46} now."
+ },
+ "s445:77": {
+  "src": "5b1ffc09a3",
+  "en": "Things will probably grow dangerous."
+ },
+ "s445:78": {
+  "src": "237df4ed06",
+  "en": "What's so dangerous about it?"
+ },
+ "s445:79": {
+  "src": "567e7974fd",
+  "en": "Once something has started to move, it keeps moving until it settles."
+ },
+ "s445:80": {
+  "src": "6ab8e52f98",
+  "en": "If things move so that {c23.k34}'s power suddenly grows--"
+ },
+ "s445:81": {
+  "src": "a4dd2e472e",
+  "en": "{c23.k34} may try to grow his power until it covers everything."
+ },
+ "s445:82": {
+  "src": "bb5e56fed5",
+  "en": "Or the powers around him may grow wary of {c23.k34}, and try to hold him down."
+ },
+ "s445:83": {
+  "src": "0bb56d5c1a",
+  "en": "Either way, there's a high chance that the next war will begin."
+ },
+ "s445:84": {
+  "src": "ef21055e7d",
+  "en": "Even if the war with the {w244} ends, there may still be more war."
+ },
+ "s445:85": {
+  "src": "97397e31c7",
+  "en": "Even if the war with the {w244} ends, there may still be more war?!"
+ },
+ "s445:86": {
+  "src": "427b7c869d",
+  "en": "I'd expect no less of the {w477}. You have the air of a fine battle princess."
+ },
+ "s445:87": {
+  "src": "e603286528",
+  "en": "You may have been fighting alongside us all this time, but..."
+ },
+ "s445:88": {
+  "src": "364cc29652",
+  "en": "not many people could be that resolved."
+ },
+ "s445:89": {
+  "src": "afce62f0c0",
+  "en": "Oh, stop it, {c23.k25}. Please don't tease me."
+ },
+ "s445:90": {
+  "src": "3217a50cb5",
+  "en": "Teasing you? That hurts."
+ },
+ "s445:91": {
+  "src": "8e4c25285d",
+  "en": "I was truly impressed with you just now."
+ },
+ "s445:92": {
+  "src": "735abdd76f",
+  "en": "I thought that I might have said something a little too harsh, but..."
+ },
+ "s445:93": {
+  "src": "96d9180b8f",
+  "en": "it seems that I had no need to worry."
+ },
+ "s445:94": {
+  "src": "fb8832c985",
+  "en": "And we're doing our best now so that the war will end soon..."
+ },
+ "s445:95": {
+  "src": "05d65bce3a",
+  "en": "What you've done isn't for nothing."
+ },
+ "s445:96": {
+  "src": "f3af6f1766",
+  "en": "I know that many lives have been saved because you joined the fight."
+ },
+ "s445:97": {
+  "src": "036aad0627",
+  "en": "But--"
+ },
+ "s445:98": {
+  "src": "9c6929d69e",
+  "en": "But? If the war goes on, does it make no difference if those lives aren't saved?"
+ },
+ "s445:99": {
+  "src": "d9065caabe",
+  "en": "No! That's not what I meant..."
+ },
+ "s445:100": {
+  "src": "44bdd61796",
+  "en": "Yes, I know. I can understand your frustration, too."
+ },
+ "s445:101": {
+  "src": "79b4e1cfb1",
+  "en": "And your wish to end this war."
+ },
+ "s445:102": {
+  "src": "83f821fa8a",
+  "en": "So please, calm down. ...All right?"
+ },
+ "s445:103": {
+  "src": "9a9d78d145",
+  "en": "Oh... I'm sorry. I got worked up..."
+ },
+ "s445:104": {
+  "src": "72a6209aed",
+  "en": "But if we end the war with the {w244}, and the next one starts right away..."
+ },
+ "s445:105": {
+  "src": "7f0dc3ae75",
+  "en": "then it'll never end, will it?"
+ },
+ "s445:106": {
+  "src": "5b849909b9",
+  "en": "The war will end someday. It may be far, far in the future, but it will."
+ },
+ "s445:107": {
+  "src": "8862e0f4bf",
+  "en": "We're taking a step forward for that."
+ },
+ "s445:108": {
+  "src": "a2bba32846",
+  "en": "It's never for nothing. So don't cry."
+ },
+ "s445:109": {
+  "src": "07b177778c",
+  "en": "Okay... I'm sorry. I lost control of myself."
+ },
+ "s445:110": {
+  "src": "c8aa0e75d6",
+  "en": "It's only natural that you don't know how things are in this world."
+ },
+ "s445:111": {
+  "src": "2183452212",
+  "en": "I'm sorry. I should have been a little more careful when I told you."
+ },
+ "s445:112": {
+  "src": "cab6bbd41c",
+  "en": "If you like, I'll explain it once more, but..."
+ },
+ "s445:113": {
+  "src": "bde389aed0",
+  "en": "N-No! I don't want to bother you any more than this, {c23.k25}."
+ },
+ "s445:114": {
+  "src": "3b09f1d91d",
+  "en": "I see. Then some other time, when you feel like it."
+ },
+ "s445:115": {
+  "src": "6e9a4fcb46",
+  "en": "It's all right. The way that you feel is very honest... and it's right."
+ },
+ "s445:116": {
+  "src": "8b50dfa9bb",
+  "en": "I'm... right?"
+ },
+ "s445:117": {
+  "src": "ce73286d95",
+  "en": "Yes, very. It's right, and it's a natural way to feel..."
+ },
+ "s445:118": {
+  "src": "0073f8c3d2",
+  "en": "You may be angry with me for saying this, but..."
+ },
+ "s445:119": {
+  "src": "ee31f8f08e",
+  "en": "I was a little... surprised. That you'd grow so emotional."
+ },
+ "s445:120": {
+  "src": "dc4b24db36",
+  "en": "You, the princess general that the {w244} fear as the \"{w479} of the {w245}.\""
+ },
+ "s445:121": {
+  "src": "cdf3f43ea0",
+  "en": "The {w479} of the {w245}..."
+ },
+ "s445:122": {
+  "src": "f74835a8d5",
+  "en": "It seems that they talk about your bravery, and your power to seal, among the {w244}, too."
+ },
+ "s445:123": {
+  "src": "889e43d3f6",
+  "en": "It's true that I can use a sword better than at first, and I can seal, too."
+ },
+ "s445:124": {
+  "src": "cd7aba480b",
+  "en": "But it's an exaggeration to say that they talk about me."
+ },
+ "s445:125": {
+  "src": "632aff4c99",
+  "en": "I'm always tense when I go out on the battlefield..."
+ },
+ "s445:126": {
+  "src": "987d55cf08",
+  "en": "I can't stay calm when I hear that the war will go on."
+ },
+ "s445:127": {
+  "src": "9e9b64c67b",
+  "en": "You're an ordinary..."
+ },
+ "s445:128": {
+  "src": "5a3bf300a1",
+  "en": "--No, you're a lovely girl."
+ },
+ "s445:129": {
+  "src": "17c6b090d3",
+  "en": "(Huh? Th-This is one of his usual jokes, too... right?)"
+ },
+ "s445:130": {
+  "src": "cae9c8562e",
+  "en": "Maybe it's because we've always fought together. I'd misunderstood you."
+ },
+ "s445:131": {
+  "src": "1a81d6506b",
+  "en": "A calm and quiet happiness suits the real you."
+ },
+ "s445:132": {
+  "src": "a040c6b679",
+  "en": "{c36}(A peace that I could never reach...)"
+ },
+ "s445:133": {
+  "src": "f300894c68",
+  "en": "Um... {c23.k25}. I couldn't really hear the last part..."
+ },
+ "s445:134": {
+  "src": "bb1c87b356",
+  "en": "No, it's nothing."
+ },
+ "s445:135": {
+  "src": "f9dd40a38c",
+  "en": "You're too good for someone like me..."
+ },
+ "s445:136": {
+  "src": "76810151ac",
+  "en": "--Yes, I was thinking that you're like a heavenly maiden."
+ },
+ "s445:137": {
+  "src": "9201f5ffa0",
+  "en": "Hehe, I'd have to hide your robe of feathers, so that you won't go back to Heaven."
+ },
+ "s445:138": {
+  "src": "755835e36c",
+  "en": "Geez... You're always saying things like that."
+ },
+ "s445:139": {
+  "src": "a57091c57d",
+  "en": "Don't worry, I won't hide your robe of feathers."
+ },
+ "s445:140": {
+  "src": "4856dadf62",
+  "en": "Oh, yes. I've told you about this world, so..."
+ },
+ "s445:141": {
+  "src": "82cf834302",
+  "en": "won't you tell me about yours this time? About the Heaven that you lived in."
+ },
+ "s445:142": {
+  "src": "9c40656c20",
+  "en": "The world that I lived in isn't Heaven at all."
+ },
+ "s445:143": {
+  "src": "8fe22083ef",
+  "en": "But aren't there many things there that I don't know about?"
+ },
+ "s445:144": {
+  "src": "0aa2a749c1",
+  "en": "Something in my world that you wouldn't know about, {c23.k25}... What could it be?"
+ },
+ "s445:145": {
+  "src": "ee57197939",
+  "en": "Electricity...?"
+ },
+ "s445:146": {
+  "src": "c7f033b071",
+  "en": "You can make all kinds of things move with electricity. For example--"
+ },
+ "s445:147": {
+  "src": "c85cb7bf83",
+  "en": "Just to see them? What sort of things are there?"
+ },
+ "s445:148": {
+  "src": "ab25e3bb0f",
+  "en": "First, the buildings are completely different."
+ },
+ "s445:149": {
+  "src": "f8bb38c483",
+  "en": "And there are cars running on the roads--"
+ },
+ "s445:150": {
+  "src": "5060cb5116",
+  "en": "Maybe you're right."
+ },
+ "s445:151": {
+  "src": "ea5c28c0eb",
+  "en": "Then will you tell me about one of your days in your own world?"
+ },
+ "s445:152": {
+  "src": "edc4ab601f",
+  "en": "I might be able to manage that."
+ },
+ "s445:153": {
+  "src": "30f3803ef2",
+  "en": "First, in the morning, my alarm clock wakes me up--"
+ },
+ "s445:154": {
+  "src": "186ba3b8e9",
+  "en": "Hehe, is there really something like that on {w73}?"
+ },
+ "s445:155": {
+  "src": "010b9a51bf",
+  "en": "You can't believe it, can you? But there really is."
+ },
+ "s445:156": {
+  "src": "f2ea3f2d0f",
+  "en": "I'd like to show it to you someday, too, Benkei..."
+ },
+ "s445:157": {
+  "src": "c06bf51775",
+  "en": "Oh, we've been talking here for quite a while, haven't we?"
+ },
+ "s445:158": {
+  "src": "8cae44935d",
+  "en": "You're right. It's gotten a little dark."
+ },
+ "s445:159": {
+  "src": "a497479c38",
+  "en": "I've kept you for a long time."
+ },
+ "s445:160": {
+  "src": "b4ee7c8112",
+  "en": "It seems that it's about time for dinner."
+ },
+ "s445:161": {
+  "src": "cb563d9679",
+  "en": "Oh, you're right, something smells delicious... Let's go."
+ },
+ "s445:162": {
+  "src": "1ca46066a1",
+  "en": "I... can't go. {c23.k21}."
+ },
+ "s445:163": {
+  "src": "4dbde4af22",
+  "en": "{c18}If only it hadn't been me-- for you, too."
+ },
+ "s445:164": {
+  "src": "4b7b85eddd",
+  "en": "If it weren't me, I'm sure that you could live in peace, just as you wish."
+ },
+ "s445:165": {
+  "src": "c99d382ab6",
+  "en": "But what lies ahead of me must be..."
+ },
+ "s445:166": {
+  "src": "d66c0cce66",
+  "en": "I don't have to be able to go with you."
+ },
+ "s445:167": {
+  "src": "94871c4d30",
+  "en": "If you'll only live, then that's... that alone is enough."
+ }
+}

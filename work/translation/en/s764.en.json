@@ -1,0 +1,46 @@
+{
+ "s764:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s764:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s764:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s764:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s764:4": {
+  "src": "e99afbccd4",
+  "en": "Benkei, Chapter 8"
+ },
+ "s764:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s764:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s764:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s764:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s764:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s764:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "s069:0": {
+  "src": "9f221e1353",
+  "en": "Everyone, calm down!"
+ },
+ "s069:1": {
+  "src": "180e510dbc",
+  "en": "Let's help put out the fire!"
+ },
+ "s069:2": {
+  "src": "77146d913a",
+  "en": "So {w116} is over this mountain? They fooled us nicely."
+ },
+ "s069:3": {
+  "src": "55008190ad",
+  "en": "{c23.k21}, stay close. It is best that we all keep together."
+ },
+ "s069:4": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s069:5": {
+  "src": "e4ea5c3ab1",
+  "en": "Beyond the mountain, something is... there."
+ },
+ "s069:6": {
+  "src": "d338b3f502",
+  "en": "So the {w244}'s main camp is over there."
+ },
+ "s069:7": {
+  "src": "609aadd5e1",
+  "en": "Aaaaah! Th-The mountain's on fire!"
+ },
+ "s069:8": {
+  "src": "d944bfae26",
+  "en": "I knew it...!"
+ },
+ "s069:9": {
+  "src": "bd088e6207",
+  "en": "I-I-I-It's all right! This much is nothing!!"
+ },
+ "s069:10": {
+  "src": "95b887b661",
+  "en": "The fire's still weak. Everyone, let's hold it back!"
+ },
+ "s069:11": {
+  "src": "e116184d31",
+  "en": "Throw dirt on the grass around there!"
+ },
+ "s069:12": {
+  "src": "5971eda3f1",
+  "en": "Cut down any branches that have caught fire."
+ },
+ "s069:14": {
+  "src": "554fe7ad8c",
+  "en": "Aaah, fire! The fire's coming this way!"
+ },
+ "s069:16": {
+  "src": "ee1ac10b10",
+  "en": "L-Let's run, Lord Kajiwara!"
+ },
+ "s069:17": {
+  "src": "db1b3c2b65",
+  "en": "We're done for! Help!"
+ },
+ "s069:18": {
+  "src": "b0b098def6",
+  "en": "It's no good. Everyone's panicking..."
+ },
+ "s069:19": {
+  "src": "d5ac70e9fa",
+  "en": "Yes, she's right. Stay calm, we have to keep the fire from spreading!"
+ },
+ "s069:20": {
+  "src": "0ff5417f37",
+  "en": "I will open a path. I will cut down the burning branches."
+ },
+ "s069:21": {
+  "src": "11e35b8b36",
+  "en": "Okay!"
+ },
+ "s069:22": {
+  "src": "a9434ecefe",
+  "en": "A fire?! Wh-What do we do?!"
+ },
+ "s069:24": {
+  "src": "554fe7ad8c",
+  "en": "Aaah, fire! The fire's coming this way!"
+ },
+ "s069:25": {
+  "src": "ee1ac10b10",
+  "en": "L-Let's run, Lord Kajiwara!"
+ },
+ "s069:27": {
+  "src": "db1b3c2b65",
+  "en": "We're done for! Help!"
+ },
+ "s069:28": {
+  "src": "6c362b50ad",
+  "en": "The mountaintop is on fire!"
+ },
+ "s069:29": {
+  "src": "a560b5275a",
+  "en": "It seems the {w245} unit has been stopped at the summit."
+ },
+ "s069:30": {
+  "src": "c713b463f9",
+  "en": "I never thought that the {w245} would come this far."
+ },
+ "s069:32": {
+  "src": "edce10be89",
+  "en": "I hope they'll give up and go home now."
+ },
+ "s069:33": {
+  "src": "7010b1df9f",
+  "en": "Their chain of command must be in disarray, too. Until morning, at least..."
+ },
+ "s069:35": {
+  "src": "f52c66fa09",
+  "en": "They made it this close to {w53}, right up to our throats."
+ },
+ "s069:36": {
+  "src": "76b1e0e812",
+  "en": "It all depends on how much impact the fire has."
+ },
+ "s069:37": {
+  "src": "dc93e29d9a",
+  "en": "The name of {w249} will be feared all the more."
+ },
+ "s069:39": {
+  "src": "6acf490702",
+  "en": "If the name alone starts sending them home, that's fine by me."
+ },
+ "s069:40": {
+  "src": "31fca8ed44",
+  "en": "But I doubt they'll let us have it that easy."
+ },
+ "s069:41": {
+  "src": "12cb595d42",
+  "en": "The {w245} have someone who can see through the dummy camp at {w114}, too."
+ },
+ "s069:42": {
+  "src": "301bd0c41f",
+  "en": "Phew... I have finally arrived."
+ },
+ "s069:43": {
+  "src": "5716067b6c",
+  "en": "That mountain over there is burning quite nicely."
+ },
+ "s069:45": {
+  "src": "7cf5af1945",
+  "en": "Good work. Though it turned out I had you lie in wait for nothing."
+ },
+ "s069:46": {
+  "src": "7d066d64e4",
+  "en": "...It is only natural that country warriors should see through a plan of yours."
+ },
+ "s069:47": {
+  "src": "39bfbd6eeb",
+  "en": "{c23.k39}!"
+ },
+ "s069:49": {
+  "src": "382059f126",
+  "en": "It's nothing to get angry about. They really did see through it."
+ },
+ "s069:50": {
+  "src": "e4b9d2d265",
+  "en": "You have made me go all this way for nothing, and I am tired."
+ },
+ "s069:51": {
+  "src": "216cd60e01",
+  "en": "I shall be going home to {w53}."
+ },
+ "s069:53": {
+  "src": "cf496247be",
+  "en": "--Wait. Your soldiers aren't back. Where's the unit you took with you?"
+ },
+ "s069:54": {
+  "src": "4d06406de2",
+  "en": "Ah... I imagine they are rampaging around the {w113} by now."
+ },
+ "s069:56": {
+  "src": "2ef2cefd33",
+  "en": "You didn't... Did you leave your soldiers behind?"
+ },
+ "s069:57": {
+  "src": "168fab87c3",
+  "en": "And what of it?"
+ },
+ "s069:58": {
+  "src": "95bea9f284",
+  "en": "You cannot mind how badly the {w30} you so dislike are hurt."
+ },
+ "s069:59": {
+  "src": "e439419823",
+  "en": "Oh, yes... I had {c23.k37}'s younger brother march out as well, but I have lost sight of him."
+ },
+ "s069:60": {
+  "src": "38518f8600",
+  "en": "What do you mean?! You brought {c23.k28} to {w52}?"
+ },
+ "s069:62": {
+  "src": "d0341555d4",
+  "en": "You..."
+ },
+ "s069:63": {
+  "src": "d1a077c6b0",
+  "en": "I thought {c23.k28} was of an age to want his first battle, so I invited him along."
+ },
+ "s069:64": {
+  "src": "f6d9c6d582",
+  "en": "By now he must be fighting hard, with his true nature laid bare."
+ },
+ "s069:65": {
+  "src": "971a8acfd2",
+  "en": "How cruel... {c23.k28} is still only a child."
+ },
+ "s069:66": {
+  "src": "b24d668a8e",
+  "en": "He cannot stay a child forever."
+ },
+ "s069:67": {
+  "src": "f90a8bedee",
+  "en": "He must not only be protected. He must hurry and serve our clan on the battlefield."
+ },
+ "s069:68": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s069:70": {
+  "src": "4a98c99c58",
+  "en": "{c23.k37}. I'm leaving this place to you."
+ },
+ "s069:71": {
+  "src": "641f4cef40",
+  "en": "{c23.k22}...?"
+ },
+ "s069:73": {
+  "src": "a91398b945",
+  "en": "I don't know if I'll make it in time, but I'm going to get our soldiers."
+ },
+ "s069:74": {
+  "src": "4e0ce973e0",
+  "en": "I can't have you doing as you like any more than this. {c23.k39}, go home."
+ },
+ "s069:75": {
+  "src": "05ce10c7e1",
+  "en": "It is unpleasant to be ordered about by you."
+ },
+ "s069:76": {
+  "src": "25f1db2edd",
+  "en": "I shall go home without your telling me to."
+ },
+ "s069:78": {
+  "src": "efc82ea95f",
+  "en": "Then I'm off, too."
+ },
+ "s069:79": {
+  "src": "7dfa59487e",
+  "en": "{c23.k22}. Please do not push yourself too hard."
+ },
+ "s069:80": {
+  "src": "d989fc5936",
+  "en": "It will be difficult to gather the scattered soldiers now..."
+ },
+ "s069:81": {
+  "src": "6cea59ea65",
+  "en": "{c18}As for {c23.k28}, he was born to a warrior house... I am prepared for the worst."
+ },
+ "s069:83": {
+  "src": "7338878b2d",
+  "en": "Save the gloomy talk for after we've done everything we can."
+ },
+ "s069:84": {
+  "src": "8490a7496f",
+  "en": "Look after the soldiers here, {c23.k37}."
+ },
+ "s069:85": {
+  "src": "6897dfc8f7",
+  "en": "{c19}...As you command."
+ }
+}

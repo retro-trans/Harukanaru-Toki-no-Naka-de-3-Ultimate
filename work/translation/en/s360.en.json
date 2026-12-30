@@ -1,0 +1,382 @@
+{
+ "s360:0": {
+  "src": "3f23005bdb",
+  "en": "(But {c23.k31} gave it to me...)"
+ },
+ "s360:1": {
+  "src": "0c5d4c8058",
+  "en": "Well, I guess it'd be easier for me, too, to leave it to you."
+ },
+ "s360:2": {
+  "src": "011442b16c",
+  "en": "Tell me how to do it. I'll try it, too."
+ },
+ "s360:3": {
+  "src": "5710d47603",
+  "en": "That looks interesting. Can I watch?"
+ },
+ "s360:4": {
+  "src": "0103bdacd1",
+  "en": "Did you maybe... look for us?"
+ },
+ "s360:5": {
+  "src": "ca1bf2c8a8",
+  "en": "I wish that I'd been with you, too..."
+ },
+ "s360:6": {
+  "src": "b7ce2e8982",
+  "en": "But you're {c23.k22}. You'd be fine."
+ },
+ "s360:7": {
+  "src": "d365ffcfe8",
+  "en": "There we go... Well, I guess that's about it."
+ },
+ "s360:8": {
+  "src": "5bdc1d783e",
+  "en": "{c23.k22}, what are you doing?"
+ },
+ "s360:9": {
+  "src": "4028b070f0",
+  "en": "Oh, I was taking care of my sword."
+ },
+ "s360:10": {
+  "src": "6dbd020db1",
+  "en": "It's rare for you to do something as diligent as taking care of your things."
+ },
+ "s360:11": {
+  "src": "1bd8e495c2",
+  "en": "I didn't know that you were such a hard worker, {c23.k22}."
+ },
+ "s360:12": {
+  "src": "29bdaf01a9",
+  "en": "Yeah, well. I'd rather not, if I could get by without it, but..."
+ },
+ "s360:13": {
+  "src": "0fe3612c22",
+  "en": "my life depends on it, after all. There's no helping it."
+ },
+ "s360:14": {
+  "src": "b87bf46f4c",
+  "en": "Oh. So you were doing it because you have to."
+ },
+ "s360:15": {
+  "src": "05e868373e",
+  "en": "Never mind other people. How's your sword?"
+ },
+ "s360:16": {
+  "src": "7e3f556598",
+  "en": "It's made a lot more delicately than mine, so it looks like a pain to take care of."
+ },
+ "s360:17": {
+  "src": "23a98f7147",
+  "en": "Do you want me to sharpen it for you while I'm at it?"
+ },
+ "s360:18": {
+  "src": "c76f5194ae",
+  "en": "You'll sharpen my sword for me?"
+ },
+ "s360:19": {
+  "src": "784db911c5",
+  "en": "(I wonder if it's all right to just sharpen it like any other.)"
+ },
+ "s360:20": {
+  "src": "417e64d069",
+  "en": "It's fine, I'll do it myself. It's part of learning, too."
+ },
+ "s360:21": {
+  "src": "8072960e82",
+  "en": "You're the hard worker here. Surprisingly."
+ },
+ "s360:22": {
+  "src": "592179e8c7",
+  "en": "If you're going to learn, I should've left my sword to you, too."
+ },
+ "s360:23": {
+  "src": "b3437d93ab",
+  "en": "Me, take care of your sword, {c23.k22}?"
+ },
+ "s360:24": {
+  "src": "c396342b0e",
+  "en": "It looks so heavy that it'd be hard just to hold it. There's no way that I could take care of it."
+ },
+ "s360:25": {
+  "src": "1836edc7d1",
+  "en": "I know, I know. I was only saying it."
+ },
+ "s360:26": {
+  "src": "9187e48fc8",
+  "en": "I'll come and get it later."
+ },
+ "s360:27": {
+  "src": "8a2170800e",
+  "en": "Sure, leave it around there."
+ },
+ "s360:28": {
+  "src": "8256f5bbdf",
+  "en": "I'll do it when I feel like it."
+ },
+ "s360:29": {
+  "src": "b75ad30711",
+  "en": "What, are you interested?"
+ },
+ "s360:30": {
+  "src": "375cfeb4fd",
+  "en": "Sure, watch carefully, and learn."
+ },
+ "s360:31": {
+  "src": "430ca4ffb4",
+  "en": "I don't mind. But don't complain if it's boring, all right?"
+ },
+ "s360:32": {
+  "src": "531a862cb1",
+  "en": "Of course."
+ },
+ "s360:33": {
+  "src": "6db9117e34",
+  "en": "All right, it's done."
+ },
+ "s360:34": {
+  "src": "40bc16522d",
+  "en": "Wow, you looked used to it."
+ },
+ "s360:35": {
+  "src": "116e65cf1e",
+  "en": "When did you learn that? You couldn't do it before, right?"
+ },
+ "s360:36": {
+  "src": "237606989b",
+  "en": "Of course not. I never had to sharpen a sword."
+ },
+ "s360:37": {
+  "src": "8f0c763236",
+  "en": "You don't normally get a chance to touch a weapon."
+ },
+ "s360:38": {
+  "src": "c51a0c2608",
+  "en": "Only when we looked around the souvenir shop in front of the Great Buddha at {w662}, I guess."
+ },
+ "s360:39": {
+  "src": "15eccc76b3",
+  "en": "Ahaha, there was a shop like that."
+ },
+ "s360:40": {
+  "src": "1c003ae0a7",
+  "en": "Well, I've got no choice but to learn what I need to know."
+ },
+ "s360:41": {
+  "src": "00b750c63c",
+  "en": "When I first came to this world, there were so many things that I couldn't do, either."
+ },
+ "s360:42": {
+  "src": "9774e685d8",
+  "en": "I had a hard time picking up at least a little of it."
+ },
+ "s360:43": {
+  "src": "b0e930ed78",
+  "en": "Did you have to fight, too, {c23.k22}?"
+ },
+ "s360:44": {
+  "src": "cf6497d9be",
+  "en": "Yeah. Well, I guess."
+ },
+ "s360:45": {
+  "src": "0fd143738a",
+  "en": "At first, I didn't understand anything, and I almost panicked."
+ },
+ "s360:46": {
+  "src": "9c209ee6e6",
+  "en": "There was no one I knew, and the town was like a movie set."
+ },
+ "s360:47": {
+  "src": "cbf3bda820",
+  "en": "...And I didn't know what had happened to you guys, either."
+ },
+ "s360:48": {
+  "src": "e4b28d9e15",
+  "en": "There were times when I thought that it might be a dream, too."
+ },
+ "s360:49": {
+  "src": "97d5e065bf",
+  "en": "Yeah, it was like that for me, too."
+ },
+ "s360:50": {
+  "src": "5e18faf231",
+  "en": "I was lying on a riverbank, and right in front of me, {w30} were attacking {c23.k31}..."
+ },
+ "s360:51": {
+  "src": "35d75ca697",
+  "en": "I was just so desperate... Looking back on it now, it really is like a dream."
+ },
+ "s360:52": {
+  "src": "6c1017fd00",
+  "en": "But I got hungry, and it hurt when I was wounded..."
+ },
+ "s360:53": {
+  "src": "2696d4f4b8",
+  "en": "I soon learned that it wasn't anything as romantic as a dream."
+ },
+ "s360:54": {
+  "src": "23a74a1771",
+  "en": "You had it terribly hard, too, {c23.k22}. I'm amazed that you were all right."
+ },
+ "s360:55": {
+  "src": "e593d0f1b5",
+  "en": "Well, even so, I guess I was pretty lucky."
+ },
+ "s360:56": {
+  "src": "f91582b8d5",
+  "en": "At the house where I ended up, they caught me as an intruder, but..."
+ },
+ "s360:57": {
+  "src": "747f6e40a8",
+  "en": "the master of the house took me in."
+ },
+ "s360:58": {
+  "src": "c8d873ce52",
+  "en": "(And that was... Kiyomori of the {w244}...)"
+ },
+ "s360:59": {
+  "src": "4209bb1671",
+  "en": "If I'd ended up at some other house, I probably wouldn't be alive."
+ },
+ "s360:60": {
+  "src": "219373c148",
+  "en": "I'd have dropped dead by the road somewhere in this world, without knowing left from right."
+ },
+ "s360:61": {
+  "src": "dec1a31a6c",
+  "en": "To think that you might've dropped dead by the road, {c23.k22}..."
+ },
+ "s360:62": {
+  "src": "3100578132",
+  "en": "Well... yeah, of course."
+ },
+ "s360:63": {
+  "src": "a151fc7bb1",
+  "en": "There was no way that I'd find you. It was a waste of time."
+ },
+ "s360:64": {
+  "src": "8c67545dfa",
+  "en": "I see... I wasn't there, in the time where you ended up, {c23.k22}."
+ },
+ "s360:65": {
+  "src": "b1bd4c5e95",
+  "en": "But I didn't know that."
+ },
+ "s360:66": {
+  "src": "0f1b5313cf",
+  "en": "I had the people of the house help me, too, and went all over the place looking for you."
+ },
+ "s360:67": {
+  "src": "5991fd81b4",
+  "en": "Some of them told me to prepare for the worst, since it isn't safe here."
+ },
+ "s360:68": {
+  "src": "61cf5599a9",
+  "en": "I made you worry so much, didn't I?"
+ },
+ "s360:69": {
+  "src": "0e9eb69bd7",
+  "en": "Not really. I kind of knew."
+ },
+ "s360:70": {
+  "src": "4981a329a9",
+  "en": "Even while I was looking, I had a feeling that I wouldn't find you guys."
+ },
+ "s360:71": {
+  "src": "62c9b7f650",
+  "en": "That you weren't here..."
+ },
+ "s360:72": {
+  "src": "f68a3b0a6a",
+  "en": "And in a way, I was right."
+ },
+ "s360:73": {
+  "src": "01e3066080",
+  "en": "Yeah, you really were. We weren't in this world yet back then."
+ },
+ "s360:74": {
+  "src": "da60817386",
+  "en": "When I met you in the dream the other day, and we made a promise, I thought so for the first time."
+ },
+ "s360:75": {
+  "src": "59d20efc3c",
+  "en": "That maybe I'd finally get to see you guys..."
+ },
+ "s360:76": {
+  "src": "8076e2a221",
+  "en": "I left it all to luck and my gut, but I did get to see you. I'd say it worked out great."
+ },
+ "s360:77": {
+  "src": "2a3f733f72",
+  "en": "If you're right that often, even your gut feelings are amazing."
+ },
+ "s360:78": {
+  "src": "e10151fc25",
+  "en": "Nah... I wonder. Maybe it was better that you weren't there."
+ },
+ "s360:79": {
+  "src": "0f03fa773d",
+  "en": "Why? I wouldn't slow you down."
+ },
+ "s360:80": {
+  "src": "54f8dc9320",
+  "en": "Sorry. I guess I put it badly..."
+ },
+ "s360:81": {
+  "src": "342e200dd2",
+  "en": "The family who's looking after me has its problems, too."
+ },
+ "s360:82": {
+  "src": "f3fb4fe19b",
+  "en": "Sometimes it's all we can do to find water to drink, and a place to sleep that day."
+ },
+ "s360:83": {
+  "src": "16eae8c635",
+  "en": "Well, thanks to that, I've picked up more skills, like taking care of weapons."
+ },
+ "s360:84": {
+  "src": "54269341d1",
+  "en": "What do you think I am?"
+ },
+ "s360:85": {
+  "src": "71be6846c6",
+  "en": "Well, I don't mean to drop dead that easily. But I'm a delicate guy, too, you know?"
+ },
+ "s360:86": {
+  "src": "7f4c6b412d",
+  "en": "No way, {c23.k22}, you're tough."
+ },
+ "s360:87": {
+  "src": "99a983340c",
+  "en": "I can't imagine you dropping dead by the road at all."
+ },
+ "s360:88": {
+  "src": "130e3b5f9a",
+  "en": "I don't really feel like I'm being praised."
+ },
+ "s360:89": {
+  "src": "07a4fab303",
+  "en": "A lot happened on my side, too."
+ },
+ "s360:90": {
+  "src": "f9d1ab9db5",
+  "en": "I'm glad that you've got a place in this world where you can settle down."
+ },
+ "s360:91": {
+  "src": "c9190b1187",
+  "en": "If you can get by without going through hard times, that's much better."
+ },
+ "s360:92": {
+  "src": "fce022aacc",
+  "en": "It's thanks to {c23.k30} and the others that we can settle down."
+ },
+ "s360:93": {
+  "src": "0d166ed9b4",
+  "en": "I guess we were lucky that {c23.k30} was the first one we met."
+ },
+ "s360:94": {
+  "src": "3945d6c748",
+  "en": "Maybe being made the \"{w476}\" is the price of all that luck."
+ }
+}

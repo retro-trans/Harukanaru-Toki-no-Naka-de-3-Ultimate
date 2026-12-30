@@ -1,0 +1,438 @@
+{
+ "s443:0": {
+  "src": "da4a5fc6fc",
+  "en": "But there are times when you're happier not knowing, right?"
+ },
+ "s443:1": {
+  "src": "a9e185f867",
+  "en": "I think that'd be a good experience in its own way."
+ },
+ "s443:2": {
+  "src": "a83e8b05b8",
+  "en": "I'm interested, but I wouldn't want to be a bother."
+ },
+ "s443:3": {
+  "src": "427655c388",
+  "en": "Please clean up a little! What don't you need?"
+ },
+ "s443:4": {
+  "src": "b74157ad45",
+  "en": "This really is like the house of a bad wizard."
+ },
+ "s443:5": {
+  "src": "bc5319d4e8",
+  "en": "There's nowhere to put my feet in here."
+ },
+ "s443:6": {
+  "src": "1ecf1f1dcf",
+  "en": "If that's how it is, maybe there's no helping it."
+ },
+ "s443:7": {
+  "src": "35fa6e2dda",
+  "en": "If it's a book about {w473}, I'd like to read it, too."
+ },
+ "s443:8": {
+  "src": "fe88306474",
+  "en": "But you really do have to cut down on it a little more."
+ },
+ "s443:9": {
+  "src": "f12a80f947",
+  "en": "Ugh... What is it? That awful smell?"
+ },
+ "s443:10": {
+  "src": "ce63ee7408",
+  "en": "Oh, {c23.k21}. You'd better not come into this room for a while."
+ },
+ "s443:11": {
+  "src": "ad4d2827e9",
+  "en": "The weather's nice today, so I was drying some herbs in the shade."
+ },
+ "s443:12": {
+  "src": "1c9679fb41",
+  "en": "Is that medicine, too, what you've got in your hand?"
+ },
+ "s443:13": {
+  "src": "348ab7f5f1",
+  "en": "Oh, it smells nice. Is this... tea leaves?"
+ },
+ "s443:14": {
+  "src": "0e46ac6f3b",
+  "en": "Yes, as an herb, it's called {w701}, and it's a proper medicine."
+ },
+ "s443:15": {
+  "src": "1ec4c8a707",
+  "en": "Other fragrant herbs include {w702}, too."
+ },
+ "s443:16": {
+  "src": "5017d576ff",
+  "en": "Oh, this is mint."
+ },
+ "s443:17": {
+  "src": "b021be478e",
+  "en": "So that's what it's called in your world."
+ },
+ "s443:18": {
+  "src": "832a3c72e8",
+  "en": "You've got a lot of herbs, don't you?"
+ },
+ "s443:19": {
+  "src": "ba93a8e9bd",
+  "en": "If you cut down on the number of them, I don't think it'd smell this awful."
+ },
+ "s443:20": {
+  "src": "3adb85329c",
+  "en": "I'm afraid that I can't do that."
+ },
+ "s443:21": {
+  "src": "a271c474ce",
+  "en": "Medicines are usually made by mixing several herbs together."
+ },
+ "s443:22": {
+  "src": "cd4803a60f",
+  "en": "Even for just a few kinds of medicine, you need a great many herbs."
+ },
+ "s443:23": {
+  "src": "485b6bfd8e",
+  "en": "Then maybe there's no helping it..."
+ },
+ "s443:24": {
+  "src": "ff8a70dc36",
+  "en": "Well, I've finished cleaning up, so I can finally open up this room again."
+ },
+ "s443:25": {
+  "src": "7f21405bed",
+  "en": "If I kept this room to myself any longer, everyone would hold it against me."
+ },
+ "s443:26": {
+  "src": "2f81a1a4c9",
+  "en": "By the way, where do you usually keep these medicines?"
+ },
+ "s443:27": {
+  "src": "e05db72fee",
+  "en": "I don't think I've ever seen them..."
+ },
+ "s443:28": {
+  "src": "7b6b2772bf",
+  "en": "Hehe, you're a very curious person."
+ },
+ "s443:29": {
+  "src": "3d6c9775e8",
+  "en": "But there may be things that you're better off not knowing."
+ },
+ "s443:30": {
+  "src": "8f9ff2873a",
+  "en": "Better off not knowing...?"
+ },
+ "s443:31": {
+  "src": "d602a052a2",
+  "en": "(When he says it like that, it bothers me even more...)"
+ },
+ "s443:32": {
+  "src": "b000e16137",
+  "en": "I've got a thing or two that I don't want people to know, too."
+ },
+ "s443:33": {
+  "src": "955fdedbfa",
+  "en": "I'm glad that you're so wise. I don't want you to hate me yet."
+ },
+ "s443:34": {
+  "src": "fbfa5ed5cc",
+  "en": "Huh...? Is it something that I really mustn't know about?"
+ },
+ "s443:35": {
+  "src": "7dfbe3ced9",
+  "en": "Hehe, it's a secret."
+ },
+ "s443:36": {
+  "src": "6e5e152af5",
+  "en": "Oh dear. When you say it so sweetly..."
+ },
+ "s443:37": {
+  "src": "f2f6e21104",
+  "en": "I almost feel that I wouldn't mind being found out, if it's by you."
+ },
+ "s443:38": {
+  "src": "9e317bc6f9",
+  "en": "I think you'd be the one who'd be bothered, more than me."
+ },
+ "s443:39": {
+  "src": "c9ada17141",
+  "en": "I would...?"
+ },
+ "s443:40": {
+  "src": "fa1da203e7",
+  "en": "Yes. You may regret being so curious."
+ },
+ "s443:41": {
+  "src": "cac6f0d34e",
+  "en": "When you say something like that, it bothers me more and more."
+ },
+ "s443:42": {
+  "src": "801a66af93",
+  "en": "Then I'll show you around if there's a chance."
+ },
+ "s443:43": {
+  "src": "ba2842963b",
+  "en": "Okay. I'll look forward to it."
+ },
+ "s443:44": {
+  "src": "3b02624db1",
+  "en": "If you'll keep it a secret, maybe I can tell you."
+ },
+ "s443:45": {
+  "src": "ae740859f9",
+  "en": "Where you keep the medicines?"
+ },
+ "s443:46": {
+  "src": "032ebed988",
+  "en": "Yes, it's my own room."
+ },
+ "s443:47": {
+  "src": "cccf197e72",
+  "en": "Huh? But {c23.k25}, you don't live here. You live in the mansion at {w337}, don't you?"
+ },
+ "s443:48": {
+  "src": "83427c9636",
+  "en": "And you've got a room here, too?"
+ },
+ "s443:49": {
+  "src": "8fa70de5fa",
+  "en": "Yes. I have a room over there, too."
+ },
+ "s443:50": {
+  "src": "94b8c2b5f1",
+  "en": "But for various reasons, I had {c23.k27} lend me a room as well."
+ },
+ "s443:51": {
+  "src": "41bd324f3e",
+  "en": "{c23.k23} told me that enough was enough, you see."
+ },
+ "s443:52": {
+  "src": "f976d10208",
+  "en": "(...? {c23.k25}, what did you do?)"
+ },
+ "s443:53": {
+  "src": "9d744aaecb",
+  "en": "Ah, here it is."
+ },
+ "s443:54": {
+  "src": "68a22e9c12",
+  "en": "Whoa... Wh-What is all this?!"
+ },
+ "s443:55": {
+  "src": "1f5f93e616",
+  "en": "So it did surprise you."
+ },
+ "s443:56": {
+  "src": "d3223409a6",
+  "en": "Why are there so many things in here?"
+ },
+ "s443:57": {
+  "src": "63c2ec428d",
+  "en": "It's not only medicines and books. There are some kind of fishy pictures on the wall, too..."
+ },
+ "s443:58": {
+  "src": "96a66cbbc3",
+  "en": "Oh, no. There's nothing indecent about those."
+ },
+ "s443:59": {
+  "src": "f1d99618a1",
+  "en": "They're {w674}s that I collected when I was on {w63}."
+ },
+ "s443:60": {
+  "src": "2f65a3fa49",
+  "en": "What about these scrolls?"
+ },
+ "s443:61": {
+  "src": "8011637ab3",
+  "en": "Those are materials about {w473}, and curses."
+ },
+ "s443:62": {
+  "src": "aec1fdf970",
+  "en": "Curses...?"
+ },
+ "s443:63": {
+  "src": "dace2b94f2",
+  "en": "If you don't know about curses, you won't know how to deal with them, either, will you?"
+ },
+ "s443:64": {
+  "src": "db53f3e27e",
+  "en": "Now that I'm one of the {w480}, I'll often face curses. I need to know about them."
+ },
+ "s443:65": {
+  "src": "22e1f4fa71",
+  "en": "It's reassuring to have someone who knows a lot about such things, but..."
+ },
+ "s443:66": {
+  "src": "657f255d1a",
+  "en": "Oh dear. Now even you've told me so."
+ },
+ "s443:67": {
+  "src": "1f2c797acb",
+  "en": "I did tidy up a little, you know."
+ },
+ "s443:68": {
+  "src": "7fae3074ec",
+  "en": "This is after you've tidied up?"
+ },
+ "s443:69": {
+  "src": "f2420bcdcd",
+  "en": "I'll help you, so let's clean up some more."
+ },
+ "s443:70": {
+  "src": "93ad6222a9",
+  "en": "It's such nice weather, after all."
+ },
+ "s443:71": {
+  "src": "e7d344d7c0",
+  "en": "I can't very well do that."
+ },
+ "s443:72": {
+  "src": "42392efabf",
+  "en": "I need all of it, whatever it looks like."
+ },
+ "s443:73": {
+  "src": "568e64f0b3",
+  "en": "Medicines and books aren't things that you can get so easily."
+ },
+ "s443:74": {
+  "src": "f678883057",
+  "en": "--Did you say \"bad\"?"
+ },
+ "s443:75": {
+  "src": "4f120afa96",
+  "en": "Oh, no, I didn't mean anything by \"bad.\""
+ },
+ "s443:76": {
+  "src": "e2209567e1",
+  "en": "It's just that with bundles of herbs, and a big pot, and scrolls, it has that sort of feel."
+ },
+ "s443:77": {
+  "src": "904b58449f",
+  "en": "Hehe, you really are sweet."
+ },
+ "s443:78": {
+  "src": "9ad31bbb20",
+  "en": "When you try so hard to explain yourself, it only makes me more curious, you know?"
+ },
+ "s443:79": {
+  "src": "2e9fdaf301",
+  "en": "(...! He's teasing me?)"
+ },
+ "s443:80": {
+  "src": "f8a308fdbd",
+  "en": "(I mustn't let {c23.k25} sweep me along at his own pace.)"
+ },
+ "s443:81": {
+  "src": "eaab001c59",
+  "en": "You're right. I do mean to tidy up a little more, but..."
+ },
+ "s443:82": {
+  "src": "394678610c",
+  "en": "People I know keep giving me this and that, and it's grown quite a bit."
+ },
+ "s443:83": {
+  "src": "c2c7335274",
+  "en": "Isn't there somewhere that could keep it for you?"
+ },
+ "s443:84": {
+  "src": "062c6a0415",
+  "en": "Like... a library or something?"
+ },
+ "s443:85": {
+  "src": "076e0db0a0",
+  "en": "A... library? Is that a place where they keep books?"
+ },
+ "s443:86": {
+  "src": "f93ea26d6e",
+  "en": "Yes. They have lots of books there."
+ },
+ "s443:87": {
+  "src": "ade8629a12",
+  "en": "Everyone can borrow them for free."
+ },
+ "s443:88": {
+  "src": "9b217e5858",
+  "en": "It would be nice if there were such a place."
+ },
+ "s443:89": {
+  "src": "252fe658bc",
+  "en": "Materials about {w473} and the {w480} are especially hard to get."
+ },
+ "s443:90": {
+  "src": "9b38e2ebab",
+  "en": "It was different when I was in training, but..."
+ },
+ "s443:91": {
+  "src": "d0322b9e21",
+  "en": "now I can't go to {w63} to read books so often."
+ },
+ "s443:92": {
+  "src": "544b5d2277",
+  "en": "That's why I can't bring myself to get rid of them."
+ },
+ "s443:93": {
+  "src": "2025de2bca",
+  "en": "And in this world, you probably can't just order them at a bookstore."
+ },
+ "s443:94": {
+  "src": "ebfd91a2a6",
+  "en": "It's a great help to hear you say that."
+ },
+ "s443:95": {
+  "src": "a9d4552513",
+  "en": "I was a little worried, too."
+ },
+ "s443:96": {
+  "src": "0c08880812",
+  "en": "I'd be troubled if you saw this room, and came to hate me."
+ },
+ "s443:97": {
+  "src": "1eec2b298d",
+  "en": "Would you like to read it?"
+ },
+ "s443:98": {
+  "src": "f558a98d6c",
+  "en": "For example... Yes, right here in this book."
+ },
+ "s443:99": {
+  "src": "9050019f0a",
+  "en": "It says something interesting about the last {w477}."
+ },
+ "s443:100": {
+  "src": "ff4cb9c2bf",
+  "en": "Oh..."
+ },
+ "s443:101": {
+  "src": "25fd22ddd0",
+  "en": "Hm...? Is something wrong?"
+ },
+ "s443:102": {
+  "src": "c31d15e877",
+  "en": "...It looks like I have to study the letters of this world first."
+ },
+ "s443:103": {
+  "src": "f925403b4a",
+  "en": "Oh, I'm sorry. I'd forgotten."
+ },
+ "s443:104": {
+  "src": "2c75d5c10e",
+  "en": "With someone as eager as you, it must be fun to teach you, too."
+ },
+ "s443:105": {
+  "src": "52a342cd29",
+  "en": "I'd be happy if you gave that privilege to me."
+ },
+ "s443:106": {
+  "src": "29321a1127",
+  "en": "Hehe, that hurts to hear."
+ },
+ "s443:107": {
+  "src": "07364f5b14",
+  "en": "If you put it like that, there's no helping it."
+ },
+ "s443:108": {
+  "src": "44cc0e91d4",
+  "en": "All right. I'll look into it."
+ }
+}

@@ -1,0 +1,773 @@
+{
+ "s165:0": {
+  "src": "2b1aa67382",
+  "en": "Let's stop the war from happening!"
+ },
+ "s165:1": {
+  "src": "2ca2caa496",
+  "en": "We can't leave {w46}."
+ },
+ "s165:2": {
+  "src": "13424b0e81",
+  "en": "(But... how can I explain it?)"
+ },
+ "s165:3": {
+  "src": "efc9cea469",
+  "en": "What do I have to do to change it?"
+ },
+ "s165:4": {
+  "src": "76b99dceab",
+  "en": "Isn't there any way to change it?"
+ },
+ "s165:5": {
+  "src": "723eae31a1",
+  "en": "I thought we could change it if we all tried together."
+ },
+ "s165:6": {
+  "src": "2de73485da",
+  "en": "Mm... Mmm..."
+ },
+ "s165:7": {
+  "src": "f027a21d9f",
+  "en": "Ah..."
+ },
+ "s165:8": {
+  "src": "5b4d74a74a",
+  "en": "...Where am I?"
+ },
+ "s165:9": {
+  "src": "665533d68d",
+  "en": "You up? Even I didn't sleep this late."
+ },
+ "s165:10": {
+  "src": "497db000a0",
+  "en": "{c23.k22}..."
+ },
+ "s165:11": {
+  "src": "29ad6b2fde",
+  "en": "Breakfast's ready, too. {c23.k26} went all out on it, so let's eat before it gets cold."
+ },
+ "s165:12": {
+  "src": "7d714d367c",
+  "en": "Wait, {c23.k22}, where are we?"
+ },
+ "s165:13": {
+  "src": "99e8946fc7",
+  "en": "What's up, did you forget overnight? It's {w48}. We're at the inn in {w95}."
+ },
+ "s165:14": {
+  "src": "bcc1be3242",
+  "en": "We're going to {w254}, remember?"
+ },
+ "s165:15": {
+  "src": "8c908084bd",
+  "en": "So right now... it's summer? That summer in {w48}..."
+ },
+ "s165:16": {
+  "src": "51e1de0db2",
+  "en": "What's wrong?"
+ },
+ "s165:17": {
+  "src": "51b62322b4",
+  "en": "I came back. I came back... to this world...!"
+ },
+ "s165:18": {
+  "src": "461de950ef",
+  "en": "Hey, how long are you going to sleep? It's about time you got up."
+ },
+ "s165:19": {
+  "src": "44f3aaf909",
+  "en": "{c23.k23}..."
+ },
+ "s165:20": {
+  "src": "a3a2122c78",
+  "en": "And here I was going to give you some morning training."
+ },
+ "s165:21": {
+  "src": "24624eabc4",
+  "en": "{c23.k23}, where are we?"
+ },
+ "s165:22": {
+  "src": "bb517a1663",
+  "en": "Huh? Where...? What are you talking about? It's {w95}. {w95}, in {w48}."
+ },
+ "s165:23": {
+  "src": "f2461b311a",
+  "en": "Then right now... it's summer? That summer in {w48}..."
+ },
+ "s165:24": {
+  "src": "08b1c39bd8",
+  "en": "Hey, what's the matter? Are you feeling sick? Did you eat something strange?"
+ },
+ "s165:25": {
+  "src": "e4715d75df",
+  "en": "I came back. I came back... to this world...!"
+ },
+ "s165:26": {
+  "src": "68c12dcfb0",
+  "en": "Morning, princess. Just a little longer and I could've seen your sleeping face. Too bad."
+ },
+ "s165:27": {
+  "src": "dc0cb145b1",
+  "en": "{c23.k24}..."
+ },
+ "s165:28": {
+  "src": "582301fa8e",
+  "en": "Hm? If I'm going to come, you'd rather it was at night? Then next time I'll live up to your hopes..."
+ },
+ "s165:29": {
+  "src": "4a05244beb",
+  "en": "Wait, {c23.k24}! Where are we?"
+ },
+ "s165:30": {
+  "src": "aa9442ce94",
+  "en": "Huh? {w48}, of course."
+ },
+ "s165:31": {
+  "src": "0222093e5b",
+  "en": "The {w88} is flooded, and everyone's stuck because we can't get to {w254}, remember?"
+ },
+ "s165:32": {
+  "src": "78c37140af",
+  "en": "So right now... it's summer? That summer in {w48}..."
+ },
+ "s165:33": {
+  "src": "1dc8b67304",
+  "en": "Yeah. Since we're here, want me to show you the sights nearby?"
+ },
+ "s165:34": {
+  "src": "a9153988ce",
+  "en": "There's plenty to see in {w95}, too."
+ },
+ "s165:35": {
+  "src": "5a7abbb7bb",
+  "en": "Yeah. I came back to this world, didn't I?!"
+ },
+ "s165:36": {
+  "src": "222ba4f778",
+  "en": "Good morning. Did you sleep well last night?"
+ },
+ "s165:37": {
+  "src": "a54ba47641",
+  "en": "{c23.k25}..."
+ },
+ "s165:38": {
+  "src": "866e8027af",
+  "en": "What's the matter? You seem a little dazed. You don't... seem to have a fever."
+ },
+ "s165:39": {
+  "src": "c58679ec97",
+  "en": "Um, {c23.k25}. Where are we?"
+ },
+ "s165:40": {
+  "src": "1603221a73",
+  "en": "In {w48}. At the inn in {w95}, in {w48}."
+ },
+ "s165:41": {
+  "src": "7f0eed31f5",
+  "en": "Then right now... it's summer? That summer in {w48}..."
+ },
+ "s165:42": {
+  "src": "9190557113",
+  "en": "Yes. This summer is especially hot. Even in {w48}..."
+ },
+ "s165:43": {
+  "src": "065abec2b2",
+  "en": "Are you really... all right?"
+ },
+ "s165:44": {
+  "src": "51b62322b4",
+  "en": "I came back. I came back... to this world...!"
+ },
+ "s165:45": {
+  "src": "bc55af348c",
+  "en": "Good morning, Senpai. Are you awake?"
+ },
+ "s165:46": {
+  "src": "3c90967496",
+  "en": "{c23.k26}..."
+ },
+ "s165:47": {
+  "src": "37e8148266",
+  "en": "It seems to have taken you longer than usual to get up today..."
+ },
+ "s165:48": {
+  "src": "98910e269d",
+  "en": "Are you not feeling well, by any chance?"
+ },
+ "s165:49": {
+  "src": "2898a56e5b",
+  "en": "N-No, I'm fine."
+ },
+ "s165:50": {
+  "src": "f9c38206ad",
+  "en": "More importantly, where are we?"
+ },
+ "s165:51": {
+  "src": "0bf8bd6e76",
+  "en": "Come on, Senpai. It's {w95}, in {w48}."
+ },
+ "s165:52": {
+  "src": "e3c73b4608",
+  "en": "We have to go to {w87}, but the {w88} is flooded..."
+ },
+ "s165:53": {
+  "src": "8c908084bd",
+  "en": "So right now... it's summer? That summer in {w48}..."
+ },
+ "s165:54": {
+  "src": "160d59972a",
+  "en": "Senpai?"
+ },
+ "s165:55": {
+  "src": "e4715d75df",
+  "en": "I came back. I came back... to this world...!"
+ },
+ "s165:56": {
+  "src": "9512b9a7f6",
+  "en": "Good morning! Are you up? It's a lovely morning. Not a cloud in the sky again today."
+ },
+ "s165:57": {
+  "src": "10bea3fde0",
+  "en": "{c23.k27}..."
+ },
+ "s165:58": {
+  "src": "e5c8f8bc84",
+  "en": "The {w88}'s flooded, so we can't get to {w254} anyway, right?"
+ },
+ "s165:59": {
+  "src": "3037d6d5cf",
+  "en": "So I thought I might do some laundry. It should be dry by evening, don't you think?"
+ },
+ "s165:60": {
+  "src": "da46354c3b",
+  "en": "The {w88} is flooded? So that means this is... um..."
+ },
+ "s165:61": {
+  "src": "86312ade04",
+  "en": "There you go again. You're teasing me, aren't you?"
+ },
+ "s165:62": {
+  "src": "d4d0cf872d",
+  "en": "Don't tell me you've forgotten. It's {w95}, in {w48}, you know?"
+ },
+ "s165:63": {
+  "src": "43c76aba63",
+  "en": "So right now... it's summer? That summer in {w48}..."
+ },
+ "s165:64": {
+  "src": "de368b39db",
+  "en": "Yep. Anyway, they say breakfast is almost ready. Come on, get up."
+ },
+ "s165:65": {
+  "src": "51b62322b4",
+  "en": "I came back. I came back... to this world...!"
+ },
+ "s165:66": {
+  "src": "7a9e0e77d1",
+  "en": "{c23.k21}, it is morning."
+ },
+ "s165:67": {
+  "src": "7f299d64ea",
+  "en": "{c23.k28}..."
+ },
+ "s165:68": {
+  "src": "1552e2d290",
+  "en": "It seems that I have woken you from your rest... Forgive me."
+ },
+ "s165:69": {
+  "src": "0ac325b8a5",
+  "en": "Oh, no! It's fine. More importantly, where are we?"
+ },
+ "s165:70": {
+  "src": "299791bdfa",
+  "en": "...? In {w95}, in {w48}, but...?"
+ },
+ "s165:71": {
+  "src": "602d5f4195",
+  "en": "So right now... it's summer. That summer in {w48}..."
+ },
+ "s165:72": {
+  "src": "002c2de834",
+  "en": "Yes, it is indeed summer, but... is something the matter?"
+ },
+ "s165:73": {
+  "src": "51b62322b4",
+  "en": "I came back. I came back... to this world...!"
+ },
+ "s165:74": {
+  "src": "ab55b419e3",
+  "en": "You are awake, it seems."
+ },
+ "s165:75": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s165:76": {
+  "src": "4fda603c86",
+  "en": "Are you tired? Even so, you should get up and eat something."
+ },
+ "s165:77": {
+  "src": "984947f174",
+  "en": "{c23.k29}, where are we?"
+ },
+ "s165:78": {
+  "src": "099228cf66",
+  "en": "What?"
+ },
+ "s165:79": {
+  "src": "c09a3ed028",
+  "en": "I see... You have..."
+ },
+ "s165:80": {
+  "src": "67bfbbf575",
+  "en": "This is {w95}, in {w48}. We are on our way to {w254} to meet the {w253}."
+ },
+ "s165:81": {
+  "src": "34aae8c0b1",
+  "en": "So right now... it's summer? That summer in {w48}..."
+ },
+ "s165:82": {
+  "src": "9c13857090",
+  "en": "It is. Is there anything else that you wish to ask?"
+ },
+ "s165:83": {
+  "src": "7b9d097efd",
+  "en": "No... {c23.k29}. I came back to this world, didn't I...?!"
+ },
+ "s165:84": {
+  "src": "1e7be123b3",
+  "en": "Good morning, {c23.k21}. Did I wake you?"
+ },
+ "s165:85": {
+  "src": "9e233f4e41",
+  "en": "{c23.k30}..."
+ },
+ "s165:86": {
+  "src": "dc954c7668",
+  "en": "You can take your time. We're stuck here again today, anyway."
+ },
+ "s165:87": {
+  "src": "928153f6ac",
+  "en": "Where is \"here\"?"
+ },
+ "s165:88": {
+  "src": "621d7476eb",
+  "en": "Where...? It's {w95}. {w95}, in {w48}."
+ },
+ "s165:89": {
+  "src": "90dfa85f09",
+  "en": "The {w88} is flooded, so we'll be stuck for a while."
+ },
+ "s165:90": {
+  "src": "8353112ccb",
+  "en": "So right now... it's summer? That summer in {w48}..."
+ },
+ "s165:91": {
+  "src": "21d65cdcb6",
+  "en": "Yes. But... really, what's the matter?"
+ },
+ "s165:92": {
+  "src": "e4715d75df",
+  "en": "I came back. I came back... to this world...!"
+ },
+ "s165:93": {
+  "src": "43658370f6",
+  "en": "Good morning, {c23.k21}. {c23.k21} did not get up, so I came to get you."
+ },
+ "s165:94": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s165:95": {
+  "src": "289dee4edd",
+  "en": "I felt time and space waver, so I thought something had happened. I am relieved that {c23.k21} is here."
+ },
+ "s165:96": {
+  "src": "db83beed0d",
+  "en": "{c23.k31}... It's you, {c23.k31}. You haven't vanished, have you?"
+ },
+ "s165:97": {
+  "src": "aed28040db",
+  "en": "{c23.k21}? What is wrong?"
+ },
+ "s165:98": {
+  "src": "a540066ce2",
+  "en": "Oh, right. {c23.k31}, where are we?"
+ },
+ "s165:99": {
+  "src": "ad670619f5",
+  "en": "Everyone says that it is {w95}, in {w48}."
+ },
+ "s165:100": {
+  "src": "c9c168d8f3",
+  "en": "The names of places change with time, but that is what it is called now."
+ },
+ "s165:101": {
+  "src": "78c37140af",
+  "en": "So right now... it's summer? That summer in {w48}..."
+ },
+ "s165:102": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s165:103": {
+  "src": "51b62322b4",
+  "en": "I came back. I came back... to this world...!"
+ },
+ "s165:104": {
+  "src": "bb1861d892",
+  "en": "Good morning. Did you sleep well last night?"
+ },
+ "s165:105": {
+  "src": "c621dda0cd",
+  "en": "And here I was going to go and wake the princess myself."
+ },
+ "s165:106": {
+  "src": "07cb81283a",
+  "en": "You seem to have been tired. Forgive me... for not noticing."
+ },
+ "s165:107": {
+  "src": "a04dfe230f",
+  "en": "We were just talking about what to do today."
+ },
+ "s165:108": {
+  "src": "c5f85173d7",
+  "en": "We've got this nice inn, after all. Let's take it easy."
+ },
+ "s165:109": {
+  "src": "6038d8df51",
+  "en": "You're right. The road to {w254} is closed for now, so it's not a bad idea to get some rest."
+ },
+ "s165:110": {
+  "src": "e61a693860",
+  "en": "So first of all, we fill our stomachs."
+ },
+ "s165:111": {
+  "src": "3f7edaf076",
+  "en": "{c23.k26} made breakfast. Things that {c23.k21} likes."
+ },
+ "s165:112": {
+  "src": "981b384620",
+  "en": "You seemed to be tired, Senpai."
+ },
+ "s165:113": {
+  "src": "669f6cbd0b",
+  "en": "So I made something light that's easy to eat."
+ },
+ "s165:114": {
+  "src": "6ce2d7c2cc",
+  "en": "{c23.k21}... What is the matter?"
+ },
+ "s165:115": {
+  "src": "000f2f15a8",
+  "en": "Everyone... Everyone...!"
+ },
+ "s165:116": {
+  "src": "b87318df31",
+  "en": "(I came back... Everyone's here. Everyone's still alive...)"
+ },
+ "s165:117": {
+  "src": "23a42732d7",
+  "en": "{c18}...{c19}"
+ },
+ "s165:118": {
+  "src": "98e4550789",
+  "en": "(It's still summer here, in {w48}.)"
+ },
+ "s165:119": {
+  "src": "faf5c6646e",
+  "en": "(If I start now, I'm sure... I can still change it.)"
+ },
+ "s165:120": {
+  "src": "b948ecaad7",
+  "en": "Everyone, um... there's something that I want you all to hear."
+ },
+ "s165:121": {
+  "src": "ad95f60846",
+  "en": "It's still all right now, but in autumn, a war is going to happen."
+ },
+ "s165:122": {
+  "src": "9340611e59",
+  "en": "We can't ever let that war start. Let's stop it."
+ },
+ "s165:123": {
+  "src": "d9919a15c2",
+  "en": "A war? Hey, is that true?"
+ },
+ "s165:124": {
+  "src": "fec14470bd",
+  "en": "I've... heard nothing of the kind."
+ },
+ "s165:125": {
+  "src": "ee9df2400f",
+  "en": "{c23.k21}, you didn't say anything about it until yesterday either, did you?"
+ },
+ "s165:126": {
+  "src": "8f9215d370",
+  "en": "I've seen it. I crossed time and space, and I saw it."
+ },
+ "s165:127": {
+  "src": "847c38dcaf",
+  "en": "Time and space? But you were with me the whole time since last night, weren't you?"
+ },
+ "s165:128": {
+  "src": "e3608c63a0",
+  "en": "W-Well..."
+ },
+ "s165:129": {
+  "src": "aaee852e1b",
+  "en": "(Um... Was I?)"
+ },
+ "s165:130": {
+  "src": "7bb9b0815f",
+  "en": "Yep, I'm sure you just had a bad dream. You know, you're tired from the journey."
+ },
+ "s165:131": {
+  "src": "6dc3a99ae1",
+  "en": "Huh...?"
+ },
+ "s165:132": {
+  "src": "b22ef52341",
+  "en": "{w46}? --Leave {w46}?",
+  "drop": [
+   "{w48}"
+  ]
+ },
+ "s165:133": {
+  "src": "af73509e2d",
+  "en": "Oh, I don't mean now. We'll leave {w48}, and go back to {w46}."
+ },
+ "s165:134": {
+  "src": "c6fc6358d4",
+  "en": "And after that, there'll come a time when we're about to set out from {w46}..."
+ },
+ "s165:135": {
+  "src": "31982f299b",
+  "en": "{c23.k21}, is something so far ahead decided... before we have even met the {w253}?"
+ },
+ "s165:136": {
+  "src": "6d73dcdf52",
+  "en": "Don't think about something that far off."
+ },
+ "s165:137": {
+  "src": "ab7c31a840",
+  "en": "We've come all this way to {w48}. Let's enjoy it while we can."
+ },
+ "s165:138": {
+  "src": "8762ebd9ab",
+  "en": "But if we get separated then, everyone will...!"
+ },
+ "s165:139": {
+  "src": "feec330adc",
+  "en": "Senpai, I'm sure you were tired, and had a bad dream."
+ },
+ "s165:140": {
+  "src": "b0a8d1ba7d",
+  "en": "That happens to me, too. It's all right."
+ },
+ "s165:141": {
+  "src": "6dc3a99ae1",
+  "en": "Huh...?"
+ },
+ "s165:142": {
+  "src": "e3022104aa",
+  "en": "(\"I know the future because I crossed time and space\"...)"
+ },
+ "s165:143": {
+  "src": "387a35e9b1",
+  "en": "(Even if I tell them that, they won't know what to do about it.)"
+ },
+ "s165:144": {
+  "src": "d94d6894cf",
+  "en": "What's wrong? Is it that serious?"
+ },
+ "s165:145": {
+  "src": "5bc3688c78",
+  "en": "Yeah... It is, but..."
+ },
+ "s165:146": {
+  "src": "8c8b35a562",
+  "en": "(It's no use... There's no way they'd all understand.)"
+ },
+ "s165:147": {
+  "src": "e403d664c9",
+  "en": "(What should I do?)"
+ },
+ "s165:148": {
+  "src": "1adca946aa",
+  "en": "(If nothing changes, it'll be the same as before...)"
+ },
+ "s165:149": {
+  "src": "e928ddb30d",
+  "en": "(Can't I change anything, even though I came back through time and space?)"
+ },
+ "s165:150": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s165:151": {
+  "src": "cf80ea21a0",
+  "en": "...{c23.k21}. Let us talk after the meal. Come to me later."
+ },
+ "s165:152": {
+  "src": "fca5703311",
+  "en": "{c23.k29}...?"
+ },
+ "s165:153": {
+  "src": "c0655f7a7d",
+  "en": "{c23.k29}, what did you want to talk about?"
+ },
+ "s165:154": {
+  "src": "01b143cd54",
+  "en": "Can you stop the flow of this river?"
+ },
+ "s165:155": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s165:156": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s165:157": {
+  "src": "3518e6dfc6",
+  "en": "\"Have you not seen the waters of the Yellow River come down from heaven, rush to the sea, and never return?\""
+ },
+ "s165:158": {
+  "src": "4eb5125524",
+  "en": "Water flows. It runs toward the hollows, and falls ever downward."
+ },
+ "s165:159": {
+  "src": "006e3f9dfa",
+  "en": "It is the nature of water that makes it so. Even if one were to dam it downstream..."
+ },
+ "s165:160": {
+  "src": "9a514d4257",
+  "en": "(Even if I cut through the river with my sword...)"
+ },
+ "s165:161": {
+  "src": "0344e59222",
+  "en": "the water would sweep away the dam, and flow on."
+ },
+ "s165:162": {
+  "src": "3514f1fc81",
+  "en": "A flow that is born of nature cannot be changed."
+ },
+ "s165:163": {
+  "src": "0f3dda03ca",
+  "en": "--Do you understand?"
+ },
+ "s165:164": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s165:165": {
+  "src": "91fd90fea7",
+  "en": "{c23.k29}-- {c23.k29}, what... do you know?"
+ },
+ "s165:166": {
+  "src": "0eb44373fe",
+  "en": "There is little that I know... But I understand what you wish for now."
+ },
+ "s165:167": {
+  "src": "47e1e835c0",
+  "en": "{c18}To change the flow of time and space-- a flow so great that it is called fate."
+ },
+ "s165:168": {
+  "src": "1e2e46827d",
+  "en": "{c19}You have made up your mind. That resolve, too, is a flow that I have no way to stop."
+ },
+ "s165:169": {
+  "src": "8f9ebe5717",
+  "en": "{c23.k29}, if I have to change the flow..."
+ },
+ "s165:170": {
+  "src": "770d11d3bb",
+  "en": "If there is no way to change it, will you give up?"
+ },
+ "s165:171": {
+  "src": "8b4ba34bfc",
+  "en": "No! I can't give up!"
+ },
+ "s165:172": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s165:173": {
+  "src": "758905bb98",
+  "en": "That is so."
+ },
+ "s165:174": {
+  "src": "3c5e1341f8",
+  "en": "If all of you pile up small stones, the day may come when it can be changed."
+ },
+ "s165:175": {
+  "src": "766fe2dea7",
+  "en": "That would call for a strong bond."
+ },
+ "s165:176": {
+  "src": "05092ff2fc",
+  "en": "But if you would change it by your own strength alone, then change the source of the flow."
+ },
+ "s165:177": {
+  "src": "175d221200",
+  "en": "{c18}Every flow has a source."
+ },
+ "s165:178": {
+  "src": "3f09d77350",
+  "en": "{c19}This river is made of tiny streams that run through the mountains of {w48}, and gather here."
+ },
+ "s165:179": {
+  "src": "d7c31a3c23",
+  "en": "If you are prepared to change the flow by your own will, and to give rise to distortions--"
+ },
+ "s165:180": {
+  "src": "f7f790728c",
+  "en": "then change the sources from which it springs, one by one."
+ },
+ "s165:181": {
+  "src": "3cd2c4c2ea",
+  "en": "Change them, one by one..."
+ },
+ "s165:182": {
+  "src": "5470fb2df3",
+  "en": "(If I cross time and space, and change what happened, little by little...)"
+ },
+ "s165:183": {
+  "src": "4f1e49e5e4",
+  "en": "(will even a great flow change someday...?)"
+ },
+ "s165:184": {
+  "src": "d854a54310",
+  "en": "(I can change fate.)"
+ },
+ "s165:185": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s165:186": {
+  "src": "1f2e394d6f",
+  "en": "I still don't understand everything that I have to do, but..."
+ },
+ "s165:187": {
+  "src": "d78b1e7ea4",
+  "en": "I'll change it. I will."
+ },
+ "s165:188": {
+  "src": "971a54ec5d",
+  "en": "Just as you said, {c23.k29}, I'll--"
+ },
+ "s165:189": {
+  "src": "46218b2eb8",
+  "en": "(I'll go back through time and space, to an earlier time.)"
+ },
+ "s165:190": {
+  "src": "7523ada776",
+  "en": "(Farther and farther, to the source... I'll go back to the very first time and space.)"
+ },
+ "s165:191": {
+  "src": "4ef5efa217",
+  "en": "(So that that future... So that fate will change.)"
+ }
+}

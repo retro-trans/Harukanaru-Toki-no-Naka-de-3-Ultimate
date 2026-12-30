@@ -1,0 +1,773 @@
+{
+ "s609:0": {
+  "src": "410350cc60",
+  "en": "If {c23.k28} doesn't want to go, there's no helping it."
+ },
+ "s609:1": {
+  "src": "c1a2c40f2a",
+  "en": "Then I'll show {c23.k28} around."
+ },
+ "s609:2": {
+  "src": "d74219b828",
+  "en": "I want to go out with {c23.k28}."
+ },
+ "s609:3": {
+  "src": "85adf68c0a",
+  "en": "It's a little far, but {w73}, maybe."
+ },
+ "s609:4": {
+  "src": "45ff0b7913",
+  "en": "Let's make it {w78}."
+ },
+ "s609:5": {
+  "src": "cc7f698ed0",
+  "en": "There's a shrine to {w682}."
+ },
+ "s609:6": {
+  "src": "2e3a62d8f5",
+  "en": "There's an observation lighthouse."
+ },
+ "s609:7": {
+  "src": "eb899245fa",
+  "en": "There's the {w683}."
+ },
+ "s609:8": {
+  "src": "bb4f40d944",
+  "en": "There are lots of squirrels in the grounds."
+ },
+ "s609:9": {
+  "src": "f62416e680",
+  "en": "There are two ponds, the {w245} Pond and the {w244} Pond."
+ },
+ "s609:10": {
+  "src": "dcd0db570a",
+  "en": "(He has a firm core to him.)"
+ },
+ "s609:11": {
+  "src": "00cb9b8e4a",
+  "en": "(He takes everything so hard...)"
+ },
+ "s609:12": {
+  "src": "352bd37e76",
+  "en": "(He doesn't seem good at getting along in the world.)"
+ },
+ "s609:13": {
+  "src": "54a32650a4",
+  "en": "(He was cool.)"
+ },
+ "s609:14": {
+  "src": "3a24801411",
+  "en": "(So I have to be by his side.)"
+ },
+ "s609:15": {
+  "src": "e899f385c7",
+  "en": "(I'd have a hard time of it if I were with him.)"
+ },
+ "s609:16": {
+  "src": "fa84fec163",
+  "en": "I wonder if {c23.k28}'s up on the roof again."
+ },
+ "s609:17": {
+  "src": "cb00056a07",
+  "en": "Oh, there he is. It's {c23.k28}."
+ },
+ "s609:18": {
+  "src": "c294876d7b",
+  "en": "--{c23.k21}, is it you? I will come down now."
+ },
+ "s609:19": {
+  "src": "56622cef67",
+  "en": "Are you always on the roof?"
+ },
+ "s609:20": {
+  "src": "65390d4d15",
+  "en": "I would not say \"always,\" but..."
+ },
+ "s609:21": {
+  "src": "cd50e3cb28",
+  "en": "when I have nothing in particular to do, I am often up here."
+ },
+ "s609:22": {
+  "src": "3ad15c3ba7",
+  "en": "(So that means he's always on the roof when he's free...)"
+ },
+ "s609:23": {
+  "src": "2b148ee4e7",
+  "en": "{c23.k28}, won't you go out with me for once? To the town of {w47}, say."
+ },
+ "s609:24": {
+  "src": "689b7ecacd",
+  "en": "No, I do not know my way around {w47}."
+ },
+ "s609:25": {
+  "src": "e3a82b4131",
+  "en": "I think that there is someone better suited to show you around, {c23.k21}."
+ },
+ "s609:26": {
+  "src": "eefa038a47",
+  "en": "Are you saying that I'd better go out with one of the other {w480}, {c23.k28}?"
+ },
+ "s609:27": {
+  "src": "401ca74760",
+  "en": "Oh... No, I did not mean..."
+ },
+ "s609:28": {
+  "src": "249e18afed",
+  "en": "... Forgive me."
+ },
+ "s609:29": {
+  "src": "09d6b1f229",
+  "en": "It's all right. It was just an idea that I had."
+ },
+ "s609:30": {
+  "src": "f7e1d1d8e4",
+  "en": "Oh... I'm sorry that I made you come all the way down."
+ },
+ "s609:31": {
+  "src": "495aaf64ce",
+  "en": "No, there is no need to apologize. I was up there because I wanted to be."
+ },
+ "s609:32": {
+  "src": "308dd74acd",
+  "en": "If anything happens, call me at any time."
+ },
+ "s609:33": {
+  "src": "c73b18e1b0",
+  "en": "(Wow--! He gets up on the roof so lightly...)"
+ },
+ "s609:34": {
+  "src": "bdddef5b3f",
+  "en": "Then it's all right, isn't it?"
+ },
+ "s609:35": {
+  "src": "bebbe4b015",
+  "en": "...Yes."
+ },
+ "s609:36": {
+  "src": "c5c2308236",
+  "en": "The {w479}... with me?"
+ },
+ "s609:37": {
+  "src": "3a27597d0b",
+  "en": "--I am grateful, but... I do not think that I can show you around {w47}..."
+ },
+ "s609:38": {
+  "src": "0051d18d6e",
+  "en": "I don't need to be shown around. We're just going out for a bit."
+ },
+ "s609:39": {
+  "src": "08f9af1e96",
+  "en": "...If you say so, {c23.k21}, I have no objection."
+ },
+ "s609:40": {
+  "src": "fe19b99b79",
+  "en": "I was born and raised in the {w47} of my own world, you know.",
+  "drop": [
+   "{w47}"
+  ]
+ },
+ "s609:41": {
+  "src": "dd6c5b1a85",
+  "en": "Where should we go, I wonder? The famous places that are in my world, too, are..."
+ },
+ "s609:42": {
+  "src": "f28e3a2d94",
+  "en": "{w73} and {w78}, I guess. Which one do you like better, {c23.k28}?"
+ },
+ "s609:43": {
+  "src": "a5ba6c64a4",
+  "en": "Either is fine with me. Let us go where you want to go, {c23.k21}."
+ },
+ "s609:44": {
+  "src": "b2224b3451",
+  "en": "If you say that either's fine, then I want to go to..."
+ },
+ "s609:45": {
+  "src": "ddbba8a063",
+  "en": "I understand. Let us go."
+ },
+ "s609:46": {
+  "src": "fe375beda4",
+  "en": "We have come to {w73}. Do you like this island, {c23.k21}?"
+ },
+ "s609:47": {
+  "src": "00dd5b72ec",
+  "en": "Let me see. It's a place that I know well, after all."
+ },
+ "s609:48": {
+  "src": "8ecfde213c",
+  "en": "On the {w73} in my world..."
+ },
+ "s609:49": {
+  "src": "5de500005f",
+  "en": "{w73} seems to be holy ground in this world, too."
+ },
+ "s609:50": {
+  "src": "3656b4aec5",
+  "en": "Is there something here that makes people think it a holy place, I wonder?"
+ },
+ "s609:51": {
+  "src": "7b76a109ec",
+  "en": "What was there at the shrine on {w73}? There were lots of votive tablets..."
+ },
+ "s609:52": {
+  "src": "250487e2bb",
+  "en": "If many votive tablets have been offered there,"
+ },
+ "s609:53": {
+  "src": "23cef04e38",
+  "en": "then that many people must have made their wishes."
+ },
+ "s609:54": {
+  "src": "42458f184c",
+  "en": "I wish that I could have offered one together with {c23.k21}."
+ },
+ "s609:55": {
+  "src": "ef801ce3b4",
+  "en": "Whaat...? Offer a tablet together with {c23.k28}--"
+ },
+ "s609:56": {
+  "src": "b8c1a4e010",
+  "en": "(The votive tablets at {w73} Shrine are pink, with a heart on them...)"
+ },
+ "s609:57": {
+  "src": "4632cc9b88",
+  "en": "(And it's almost always couples who offer them, so...)"
+ },
+ "s609:58": {
+  "src": "41b209b496",
+  "en": "--{c23.k21}? Did I say something strange?"
+ },
+ "s609:59": {
+  "src": "2534795e24",
+  "en": "N-No! It's nothing."
+ },
+ "s609:60": {
+  "src": "e175da0042",
+  "en": "An observation lighthouse? Is it something like a tower, from which one has a good view?"
+ },
+ "s609:61": {
+  "src": "3fbdeb7e9a",
+  "en": "Yes. It's a lighthouse, but it's a tower for seeing the view, too."
+ },
+ "s609:62": {
+  "src": "6114a75eaf",
+  "en": "They say that it's been on this island for a long time..."
+ },
+ "s609:63": {
+  "src": "32dd2176d0",
+  "en": "I see. If that tower were here, I could have gone up it together with {c23.k21}."
+ },
+ "s609:64": {
+  "src": "3790b45fb4",
+  "en": "That's right! Together with {c23.k28}--"
+ },
+ "s609:65": {
+  "src": "19122481b5",
+  "en": "(Come to think of it, before they rebuilt it, you could see down through the floor, and it was scary...)"
+ },
+ "s609:66": {
+  "src": "38c9f83959",
+  "en": "(so they said it was the perfect place for couples to go...)"
+ },
+ "s609:67": {
+  "src": "6b52d78cb1",
+  "en": "--{c23.k21}?"
+ },
+ "s609:68": {
+  "src": "c3aa7088f5",
+  "en": "Forgive me. You must want to go back to your own world... and I say such a pointless thing."
+ },
+ "s609:69": {
+  "src": "cbbd05d36c",
+  "en": "N-No! It's not that."
+ },
+ "s609:70": {
+  "src": "bee0a54a19",
+  "en": "It's on a hill that faces the sea, and the view's really nice."
+ },
+ "s609:71": {
+  "src": "fb080bbae9",
+  "en": "A bell... What does it sound like, I wonder? {c23.k21}, you must have rung it, too."
+ },
+ "s609:72": {
+  "src": "10b1b8bcd4",
+  "en": "Oh, no... I've never rung it."
+ },
+ "s609:73": {
+  "src": "bacf034e84",
+  "en": "Is that so? Does one need some special right to do it?"
+ },
+ "s609:74": {
+  "src": "a24472aae1",
+  "en": "N-No... It's nothing like that."
+ },
+ "s609:75": {
+  "src": "359bd4f91c",
+  "en": "(It's a bell for couples to vow their love to each other... I can't say that!)"
+ },
+ "s609:76": {
+  "src": "34ffbdd1e3",
+  "en": "...Forgive me. I seem to have asked something that is hard to answer."
+ },
+ "s609:77": {
+  "src": "57f07de767",
+  "en": "That's not true! So please don't worry about it."
+ },
+ "s609:78": {
+  "src": "6d1a9d08eb",
+  "en": "(I have to change the subject to something else--)"
+ },
+ "s609:79": {
+  "src": "ff7f2f53c4",
+  "en": "Th-That's right. There's a story about {w73} in my world."
+ },
+ "s609:80": {
+  "src": "a58b35cd76",
+  "en": "On the shore across from the island lived a bad dragon, with as many as five heads."
+ },
+ "s609:81": {
+  "src": "cee182604e",
+  "en": "It was a terribly, terribly bad dragon that took children as sacrifices."
+ },
+ "s609:82": {
+  "src": "fbc8a9e5b6",
+  "en": "But one day, after a storm, {w73} suddenly appeared on the sea, and a heavenly maiden came down."
+ },
+ "s609:83": {
+  "src": "e1b6d779f9",
+  "en": "The dragon fell in love with the maiden, and asked her to marry him, but she turned him down."
+ },
+ "s609:84": {
+  "src": "daf22fdaf2",
+  "en": "She told him that she couldn't marry him unless he stopped his evil deeds."
+ },
+ "s609:85": {
+  "src": "7d9b33afcd",
+  "en": "So the dragon mended his ways, and at last he was able to marry the maiden, they say."
+ },
+ "s609:86": {
+  "src": "dc489db98f",
+  "en": "And they lived happily ever after."
+ },
+ "s609:87": {
+  "src": "87515f07f5",
+  "en": "The stories of your world are gentle, {c23.k21}."
+ },
+ "s609:88": {
+  "src": "88803d16a4",
+  "en": "That one who does harm to people should mend his ways... and be happy."
+ },
+ "s609:89": {
+  "src": "087cb0a241",
+  "en": "If you like it, {c23.k28}, then I'm glad."
+ },
+ "s609:90": {
+  "src": "4ed8a16f64",
+  "en": "I suppose that such a thing only happens in stories..."
+ },
+ "s609:91": {
+  "src": "ee8206450e",
+  "en": "But even knowing that it is a story, it strangely puts my heart at peace."
+ },
+ "s609:92": {
+  "src": "1b208ce867",
+  "en": "Perhaps it is because your words are filled with your kindness."
+ },
+ "s609:93": {
+  "src": "7f299d64ea",
+  "en": "{c23.k28}..."
+ },
+ "s609:94": {
+  "src": "05e0955c33",
+  "en": "Shall we go back soon? It takes time to get back to the {w80}."
+ },
+ "s609:95": {
+  "src": "5640932ec5",
+  "en": "Yeah, let's."
+ },
+ "s609:96": {
+  "src": "8262b38d58",
+  "en": "({w73} was far, so we couldn't stay very long, but...)"
+ },
+ "s609:97": {
+  "src": "31c3df8564",
+  "en": "(today's date went well.)"
+ },
+ "s609:98": {
+  "src": "587a18b61e",
+  "en": "I understand."
+ },
+ "s609:99": {
+  "src": "c1da86a35b",
+  "en": "So this {w684} is in {c23.k21}'s world, too."
+ },
+ "s609:100": {
+  "src": "1bf797aeaf",
+  "en": "Yes. I've often come here to pray, ever since I was a child."
+ },
+ "s609:101": {
+  "src": "34af807ca7",
+  "en": "So I know a bit about it."
+ },
+ "s609:102": {
+  "src": "53a310cd04",
+  "en": "I see. Then I am lucky to be shown around by {c23.k21}."
+ },
+ "s609:103": {
+  "src": "7686194b1b",
+  "en": "What I know about is the {w78} in my world, though."
+ },
+ "s609:104": {
+  "src": "ef01497cf8",
+  "en": "What's famous is..."
+ },
+ "s609:105": {
+  "src": "bacdb7d964",
+  "en": "They're used to people, and when your eyes meet, they're so cute."
+ },
+ "s609:106": {
+  "src": "d0d677902d",
+  "en": "I wonder if there are squirrels here, too."
+ },
+ "s609:107": {
+  "src": "6298038705",
+  "en": "Since we're here, shall we look for them?"
+ },
+ "s609:108": {
+  "src": "443359c405",
+  "en": "We looked quite a lot, but we can't find any."
+ },
+ "s609:109": {
+  "src": "401613b4ce",
+  "en": "So it really is different from my world..."
+ },
+ "s609:110": {
+  "src": "97d0140700",
+  "en": "Forgive me. Because I said something so foolish,"
+ },
+ "s609:111": {
+  "src": "5f65c0ef85",
+  "en": "I seem to have made you sad, {c23.k21}."
+ },
+ "s609:112": {
+  "src": "575c568571",
+  "en": "N-No... It's nothing that you have to apologize for."
+ },
+ "s609:113": {
+  "src": "9eb7618b4f",
+  "en": "The {w245} Pond and the {w244} Pond...? Is there some story behind them?"
+ },
+ "s609:114": {
+  "src": "bfe485aab0",
+  "en": "White lotuses were planted in the {w245} Pond, and red ones in the {w244} Pond."
+ },
+ "s609:115": {
+  "src": "5ec7075102",
+  "en": "White is the color of the {w245} banners, and red is that of the {w244}."
+ },
+ "s609:116": {
+  "src": "966b2cc928",
+  "en": "Right, right. I feel like I heard something like that."
+ },
+ "s609:117": {
+  "src": "6a5c3e7b1a",
+  "en": "And then, there are islands in the ponds--"
+ },
+ "s609:118": {
+  "src": "513d96b0d6",
+  "en": "(Oh, no! The four islands in the {w244} Pond were...)"
+ },
+ "s609:119": {
+  "src": "cecc957994",
+  "en": "(They were a prayer for the {w244} to die. \"Four\" sounds like \"death.\")"
+ },
+ "s609:120": {
+  "src": "c909e82e13",
+  "en": "(I can't explain a thing like this to {c23.k28}...)"
+ },
+ "s609:121": {
+  "src": "bc18365bb2",
+  "en": "{c23.k21}...? Is the story one that is hard to tell?"
+ },
+ "s609:122": {
+  "src": "6ccf7f3c69",
+  "en": "Um... Well..."
+ },
+ "s609:123": {
+  "src": "6d3fd95f4f",
+  "en": "I do not mind. If {w47} is the town of the {w245} in the {w479}'s world, too,"
+ },
+ "s609:124": {
+  "src": "857a6e129a",
+  "en": "it is only natural for the {w244} to be shunned."
+ },
+ "s609:125": {
+  "src": "d4d2d2f702",
+  "en": "(Hmm... It's not much fun, or rather, the mood's kind of gloomy...)"
+ },
+ "s609:126": {
+  "src": "ad3d2444e2",
+  "en": "(I picked the wrong place to show him.)"
+ },
+ "s609:127": {
+  "src": "791b7972a8",
+  "en": "I am not enough to entertain {c23.k21} after all. Let us go back."
+ },
+ "s609:128": {
+  "src": "4628bdaa68",
+  "en": "...Okay."
+ },
+ "s609:129": {
+  "src": "97cbe5e121",
+  "en": "(Today's date was a failure...)"
+ },
+ "s609:130": {
+  "src": "9047165864",
+  "en": "Halt-- you two there."
+ },
+ "s609:131": {
+  "src": "839ef9bf7a",
+  "en": "Do you mean us?"
+ },
+ "s609:132": {
+  "src": "5ca5e492a2",
+  "en": "I do. You..."
+ },
+ "s609:133": {
+  "src": "b41c65fd27",
+  "en": "Those clothes... Are you not the man of the {w244} whom Lord Kurou is said to have with him?"
+ },
+ "s609:134": {
+  "src": "5df9021f86",
+  "en": "Yes, I am of the {w244}. I am {w7}."
+ },
+ "s609:135": {
+  "src": "ff2b5a6497",
+  "en": "(Huh...? I feel like it got noisy around us all of a sudden...)"
+ },
+ "s609:136": {
+  "src": "6275908985",
+  "en": "What--? {w278} is about to pass along {w76}."
+ },
+ "s609:137": {
+  "src": "5b2296843b",
+  "en": "Go away, anywhere at all, so that there will be no commotion. Quickly!"
+ },
+ "s609:138": {
+  "src": "fdd0dc3f28",
+  "en": "Oh, no! We have to run away, quick--"
+ },
+ "s609:139": {
+  "src": "28b84318ea",
+  "en": "What is the matter?"
+ },
+ "s609:140": {
+  "src": "03bd14f466",
+  "en": "What is this commotion?"
+ },
+ "s609:141": {
+  "src": "efd87d5c3d",
+  "en": "{w278}... Th-This is... that is..."
+ },
+ "s609:142": {
+  "src": "ed9f01941b",
+  "en": "Is that {w378} the cause of the commotion?"
+ },
+ "s609:143": {
+  "src": "d094b0abd2",
+  "en": "Yes. They heard that I am of the {w244}, and it came to this."
+ },
+ "s609:144": {
+  "src": "5cf4c5104c",
+  "en": "(Oh, {c23.k28}... Why would you say so yourself--?)"
+ },
+ "s609:145": {
+  "src": "7e6af34ea6",
+  "en": "The {w244}... How dare you walk about {w47} so calmly."
+ },
+ "s609:146": {
+  "src": "52cece7f98",
+  "en": "The {w244} are an {w746}. You cannot say that you do not know their crime."
+ },
+ "s609:147": {
+  "src": "c687b41064",
+  "en": "It is true that the {w244} have made the {w263} their own, and use the {w30}."
+ },
+ "s609:148": {
+  "src": "49fb43048f",
+  "en": "...That is surely a sin."
+ },
+ "s609:149": {
+  "src": "704e566926",
+  "en": "Were you ashamed of the {w244}, and so cast them aside?"
+ },
+ "s609:150": {
+  "src": "51e2b4764b",
+  "en": "To my clan, I may be a traitor."
+ },
+ "s609:151": {
+  "src": "a90f599eb2",
+  "en": "But I could never be ashamed of my clan-- of the blood of the {w244}."
+ },
+ "s609:152": {
+  "src": "e063486909",
+  "en": "H-How dare you speak so to {w278}--!"
+ },
+ "s609:153": {
+  "src": "f000d717d7",
+  "en": "Silence."
+ },
+ "s609:154": {
+  "src": "59126ccfc8",
+  "en": "Yes... my lord..."
+ },
+ "s609:155": {
+  "src": "d4a2eb4891",
+  "en": "You are one of the {w480}-- the {w506}?"
+ },
+ "s609:156": {
+  "src": "e806cdaea7",
+  "en": "Yes. I am the {w506}, {w7}."
+ },
+ "s609:157": {
+  "src": "c80424a292",
+  "en": "The {w479} belongs to the {w245}."
+ },
+ "s609:158": {
+  "src": "853e4d0ef7",
+  "en": "If you fight for the {w479}... for the {w245}, then so be it."
+ },
+ "s609:159": {
+  "src": "1777bebe81",
+  "en": "(Thank goodness... For a moment, I didn't know what would happen--)"
+ },
+ "s609:160": {
+  "src": "40eaf35ba9",
+  "en": "Wait. It is not for the {w245} that I fight."
+ },
+ "s609:161": {
+  "src": "10fd9fe7f0",
+  "en": "(Whaat?! {c23.k28}, what are you saying?!)"
+ },
+ "s609:162": {
+  "src": "1c1e447e3c",
+  "en": "I fight to bring salvation to the {w30}. It is not for the {w245}."
+ },
+ "s609:163": {
+  "src": "d708e0a6dd",
+  "en": "...You are bold to say it."
+ },
+ "s609:164": {
+  "src": "6003d10312",
+  "en": "It must be your warrior's blood, but you would do well to value your life."
+ },
+ "s609:165": {
+  "src": "158b437eab",
+  "en": "{w278}? A-Are you sure?"
+ },
+ "s609:166": {
+  "src": "4b803b8a31",
+  "en": "I have heard about him from {c23.k23} and {c23.k27}."
+ },
+ "s609:167": {
+  "src": "edfc02af8d",
+  "en": "He is still of use in the war with the {w244}. Leave him be."
+ },
+ "s609:168": {
+  "src": "023b463a6d",
+  "en": "Phew... We seem to have been saved, somehow."
+ },
+ "s609:169": {
+  "src": "548dbae9b4",
+  "en": "Forgive me for making you uneasy."
+ },
+ "s609:170": {
+  "src": "d2343cf60e",
+  "en": "I was worried! What did you mean to do?"
+ },
+ "s609:171": {
+  "src": "fa131dd69b",
+  "en": "You could have just gotten by with a lie..."
+ },
+ "s609:172": {
+  "src": "a4e492a935",
+  "en": "{c23.k21}, forgive me, but... that is something... that I cannot do."
+ },
+ "s609:173": {
+  "src": "1d827cb609",
+  "en": "If I had lied there, it would have meant that I was ashamed of my birth."
+ },
+ "s609:174": {
+  "src": "3a399d4fef",
+  "en": "There is nothing to be ashamed of in the blood of the {w244}."
+ },
+ "s609:175": {
+  "src": "41f194c584",
+  "en": "Nor in being in {w47} as one of {c23.k21}'s {w480}. There is nothing on my conscience."
+ },
+ "s609:176": {
+  "src": "d7f8615041",
+  "en": "(\"Nothing on my conscience\"... {c23.k28} is so...)"
+ },
+ "s609:177": {
+  "src": "c68f36255f",
+  "en": "(He wasn't shaken at all, even in front of {c23.k34}, and...)"
+ },
+ "s609:178": {
+  "src": "51ff4c0535",
+  "en": "(he's too straightforward. Clumsy, I guess you'd call it...)"
+ },
+ "s609:179": {
+  "src": "20d64f406a",
+  "en": "({c23.k28}...)"
+ },
+ "s609:180": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s609:181": {
+  "src": "d5cae9e3d8",
+  "en": "Forgive me. I must not have thought it through."
+ },
+ "s609:182": {
+  "src": "f932b1fb58",
+  "en": "That I should make the {w479} worry so..."
+ },
+ "s609:183": {
+  "src": "b5ed1bd82c",
+  "en": "Let us go back. We had better return to the mansion."
+ },
+ "s609:184": {
+  "src": "fa3e48d8e5",
+  "en": "Is something the matter?"
+ },
+ "s609:185": {
+  "src": "c2d2e70db1",
+  "en": "No, it's nothing."
+ },
+ "s609:186": {
+  "src": "02702952e4",
+  "en": "I just thought that I was glad I went out with you today, {c23.k28}."
+ },
+ "s609:187": {
+  "src": "dcf2710701",
+  "en": "Even though such a thing happened?"
+ },
+ "s609:188": {
+  "src": "bb01b94b84",
+  "en": "Didn't you like it, {c23.k28}? Today, I mean."
+ },
+ "s609:189": {
+  "src": "f5fca75eb3",
+  "en": "N-No, I... did not dislike it, either."
+ },
+ "s609:190": {
+  "src": "27df2880b2",
+  "en": "If {c23.k21} is glad, then I am happy, too."
+ },
+ "s609:191": {
+  "src": "5dca38d49d",
+  "en": "...I enjoyed today. Thank you."
+ }
+}

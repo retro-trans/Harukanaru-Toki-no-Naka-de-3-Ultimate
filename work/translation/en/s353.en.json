@@ -1,0 +1,322 @@
+{
+ "s353:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s353:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s353:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s353:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s353:4": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s353:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s353:6": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s353:7": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s353:8": {
+  "src": "7fc941c5af",
+  "en": "So this is where you were."
+ },
+ "s353:9": {
+  "src": "92fe673a01",
+  "en": "We're going to start landing on {w56}, too."
+ },
+ "s353:10": {
+  "src": "391e721ac6",
+  "en": "We can't fight with swords until we're alongside them. Please stand back, Senpai."
+ },
+ "s353:11": {
+  "src": "661221cd4a",
+  "en": "--Damn it! They keep on coming, one after another. There's no end to them!"
+ },
+ "s353:12": {
+  "src": "2f9822ffbf",
+  "en": "Yep, at this rate, I'm worried that my bullets won't last to the end."
+ },
+ "s353:13": {
+  "src": "cc31f70049",
+  "en": "--Whoa, that ship... Isn't that bad? It's coming right at us."
+ },
+ "s353:14": {
+  "src": "e1f104c986",
+  "en": "It's no use! We can't dodge it!"
+ },
+ "s353:15": {
+  "src": "eb201a174e",
+  "en": "They have come alongside... They do not waver. They will board us."
+ },
+ "s353:16": {
+  "src": "e81378d462",
+  "en": "They do not waver...? It cannot be... Lord {w249}?!"
+ },
+ "s353:17": {
+  "src": "37e1f1beea",
+  "en": "I'm going to meet {c23.k22} again... so soon?!"
+ },
+ "s353:18": {
+  "src": "010e204862",
+  "en": "Heh, so you were longing for Lord {w249}... ...I'm jealous."
+ },
+ "s353:19": {
+  "src": "eee9d2fc9c",
+  "en": "{c23.k33}..."
+ },
+ "s353:20": {
+  "src": "0b0d2aae7b",
+  "en": "It looks like you haven't forgotten me, either... I'm glad... {c23.k21}."
+ },
+ "s353:21": {
+  "src": "1d91937769",
+  "en": "...You're stronger than you were at {w54}, aren't you?"
+ },
+ "s353:22": {
+  "src": "4bcc6c5bd2",
+  "en": "...And today, no worthless little tricks will get in our way."
+ },
+ "s353:23": {
+  "src": "99f2d66cfe",
+  "en": "You'll amuse me... seriously, right to the end. Make me... burn."
+ },
+ "s353:24": {
+  "src": "9808d535fb",
+  "en": "What nonsense are you talking? Draw your sword, too!"
+ },
+ "s353:25": {
+  "src": "40d9a899e2",
+  "en": "Do you want to join the banquet, too...? {c23.k23}."
+ },
+ "s353:26": {
+  "src": "337605d608",
+  "en": "Fine... It's the last banquet. The more there are, the more fun it is..."
+ },
+ "s353:27": {
+  "src": "25830d98ad",
+  "en": "Now, let's begin... While we fight, you'll look only at me... {c23.k21}."
+ },
+ "s353:28": {
+  "src": "fe8f59c2a1",
+  "en": "You... lose."
+ },
+ "s353:29": {
+  "src": "5257f8e37e",
+  "en": "So I do..."
+ },
+ "s353:30": {
+  "src": "cb229e20c5",
+  "en": "Where's {c23.k22}...? Where's {w249}?"
+ },
+ "s353:31": {
+  "src": "6f9ee4e3e7",
+  "en": "How passionate... If you mean {c23.k22}, he must be at the {w135}."
+ },
+ "s353:32": {
+  "src": "6b0559e26b",
+  "en": "About now, he's having a pleasant chat with {c23.k36}..."
+ },
+ "s353:33": {
+  "src": "78bc970dbd",
+  "en": "Your father? You mean {c23.k36}...?"
+ },
+ "s353:34": {
+  "src": "2a33c5587e",
+  "en": "See you, {c23.k21}. You were better than I'd hoped."
+ },
+ "s353:35": {
+  "src": "ab73aa36b6",
+  "en": "It isn't bad that you were the last one I fought..."
+ },
+ "s353:36": {
+  "src": "a7f0dc30cf",
+  "en": "The {w244} will perish in this war. And so the fun banquet... is over, too."
+ },
+ "s353:37": {
+  "src": "7535351e06",
+  "en": "You knew that they'd perish, and you kept fighting?"
+ },
+ "s353:38": {
+  "src": "611a4c1ebe",
+  "en": "What good does it do to worry about whether the {w244} live or die now...?"
+ },
+ "s353:39": {
+  "src": "7ee6b99b2d",
+  "en": "At the very end... I got to enjoy a grand banquet. That's enough for me."
+ },
+ "s353:40": {
+  "src": "96e7ffc072",
+  "en": "There's nothing more to see..."
+ },
+ "s353:41": {
+  "src": "e632351172",
+  "en": "{c23.k33}... You meant to throw yourself into the sea from the start..."
+ },
+ "s353:42": {
+  "src": "0bfa6ae037",
+  "en": "...I don't understand it. But we can't stop here."
+ },
+ "s353:43": {
+  "src": "652bff7dfc",
+  "en": "If {c23.k33} was leading the {w244} fleet, this is our chance, now that he's fallen."
+ },
+ "s353:44": {
+  "src": "d33445d5d1",
+  "en": "Let's land all at once."
+ },
+ "s353:45": {
+  "src": "8fb6a9c21f",
+  "en": "We broke through the fleet that {c23.k33} led, and the {w245} army landed on {w136}, on {w56}."
+ },
+ "s353:46": {
+  "src": "7e363a012a",
+  "en": "So many {w30} that they covered the beach were lying in wait at {w136}, and the {w245} had a hard fight on their hands."
+ },
+ "s353:47": {
+  "src": "0ef1331f37",
+  "en": "Fshuuuuuh!"
+ },
+ "s353:48": {
+  "src": "12f2426eb7",
+  "en": "C-Curse you!!"
+ },
+ "s353:49": {
+  "src": "6fb73fda1e",
+  "en": "Uwaaah! It's no use... It's going to eat me!!"
+ },
+ "s353:50": {
+  "src": "06d896ac7f",
+  "en": "How awful..."
+ },
+ "s353:51": {
+  "src": "948206421b",
+  "en": "It is full of-- yin energy. This... energy is...?"
+ },
+ "s353:52": {
+  "src": "f0a330fa7a",
+  "en": "There are so many {w30}. We can never seal them all..."
+ },
+ "s353:53": {
+  "src": "c0c3543d15",
+  "en": "But we have to seal them!"
+ },
+ "s353:54": {
+  "src": "5afbcd1c0f",
+  "en": "No, {c23.k21}, you cannot. You cannot seal all the {w30} here."
+ },
+ "s353:55": {
+  "src": "e9e79b32fc",
+  "en": "But...!"
+ },
+ "s353:56": {
+  "src": "a25d2d818e",
+  "en": "These {w30} are being made. New ones keep on being born."
+ },
+ "s353:57": {
+  "src": "701c079dc1",
+  "en": "You mustn't try to carry it all by yourself. You have to stay calm now."
+ },
+ "s353:58": {
+  "src": "4413a7b791",
+  "en": "Stay calm..."
+ },
+ "s353:59": {
+  "src": "3b8ea9829a",
+  "en": "{c23.k33} said it, didn't he? That {c23.k36} and {c23.k22} are at the {w135}."
+ },
+ "s353:60": {
+  "src": "13e6c5e173",
+  "en": "If we're not going to bother with the small fry, don't we have to hit the head?"
+ },
+ "s353:61": {
+  "src": "4af826f1de",
+  "en": "The {w135} is not only {c23.k36}'s seat, but a special place."
+ },
+ "s353:62": {
+  "src": "e537839837",
+  "en": "If {c23.k36} has been making {w30} at {w56}, there must be something at the {w135}."
+ },
+ "s353:63": {
+  "src": "eef800ad9c",
+  "en": "Then all we can do is head for the {w135}..."
+ },
+ "s353:64": {
+  "src": "f094605921",
+  "en": "But it's hard enough just to hold off the enemy here."
+ },
+ "s353:65": {
+  "src": "644c957167",
+  "en": "I don't think that we can ever move the whole army to the {w135}."
+ },
+ "s353:66": {
+  "src": "9a39861222",
+  "en": "If anyone can reach the {w135}, it will be only a chosen few."
+ },
+ "s353:67": {
+  "src": "3915e0f7e6",
+  "en": "Then let's take only a few soldiers, and head for the {w135} ourselves."
+ },
+ "s353:68": {
+  "src": "81d4d10e3b",
+  "en": "That decision is in {c23.k21}'s hands."
+ },
+ "s353:69": {
+  "src": "689aecd52f",
+  "en": "{c23.k21}, will you choose the way to the {w135}?"
+ },
+ "s353:70": {
+  "src": "af02eabce3",
+  "en": "(Now... I have to think calmly.)"
+ },
+ "s353:71": {
+  "src": "aa494265fe",
+  "en": "(Even if we fight here, there's a limit to how many {w30} I can seal...)"
+ },
+ "s353:72": {
+  "src": "2b33008cb6",
+  "en": "(To do something about the {w30} here, we have to head for the {w135}.)"
+ },
+ "s353:73": {
+  "src": "76035528f2",
+  "en": "{c23.k29}, let's head for the {w135}!"
+ },
+ "s353:74": {
+  "src": "35871509de",
+  "en": "The {w479} has chosen. The {w480} will only clear the way."
+ },
+ "s353:75": {
+  "src": "c5d42e7e26",
+  "en": "Let's head for the {w135}. To go forward in the fate that I chose."
+ },
+ "s353:76": {
+  "src": "080a8b4da2",
+  "en": "Is that all...?"
+ },
+ "s353:77": {
+  "src": "8c93a9e003",
+  "en": "...To think that this is all you were, {c23.k21}... I was wrong about you..."
+ },
+ "s353:78": {
+  "src": "0b98b23ef0",
+  "en": "Heh, then we can't... let ourselves be destroyed, can we...?"
+ },
+ "s353:79": {
+  "src": "2d427c6d9f",
+  "en": "--See you."
+ }
+}

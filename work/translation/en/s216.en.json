@@ -1,0 +1,586 @@
+{
+ "s216:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s216:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s216:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s216:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s216:4": {
+  "src": "f0838968a6",
+  "en": "See the common ending"
+ },
+ "s216:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s216:6": {
+  "src": "5c5ab6930e",
+  "en": "Do something else"
+ },
+ "s216:7": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s216:8": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s216:9": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s216:10": {
+  "src": "242328f50d",
+  "en": "Go back to the first choice"
+ },
+ "s216:11": {
+  "src": "043992592a",
+  "en": "I'll give it back when the fighting is over."
+ },
+ "s216:12": {
+  "src": "5f8e2b33a9",
+  "en": "Why did you give it to me back then?"
+ },
+ "s216:13": {
+  "src": "40f35f96e3",
+  "en": "It's my treasure."
+ },
+ "s216:14": {
+  "src": "1c968d1a2e",
+  "en": "How the war will turn out. We have to beat the {w244}."
+ },
+ "s216:15": {
+  "src": "7d4c5be0fa",
+  "en": "One of the {w480}... No, someone dear to me."
+ },
+ "s216:16": {
+  "src": "9cb22ee209",
+  "en": "I'm not really sure... I can't choose just one."
+ },
+ "s216:17": {
+  "src": "2746dbf2ac",
+  "en": "{c23.k22}. I wonder where he is now."
+ },
+ "s216:18": {
+  "src": "aab11d19ed",
+  "en": "Could it be {c23.k23}?"
+ },
+ "s216:19": {
+  "src": "d322b27b30",
+  "en": "{c23.k24}. I wonder how long we can stay together."
+ },
+ "s216:20": {
+  "src": "509037c0c6",
+  "en": "I don't think it's any of these."
+ },
+ "s216:21": {
+  "src": "83b3ed8391",
+  "en": "{c23.k25}. I want to know more about him."
+ },
+ "s216:22": {
+  "src": "36306c7ccb",
+  "en": "{c23.k26}. I'm kind of worried about him."
+ },
+ "s216:23": {
+  "src": "578960d7ce",
+  "en": "Maybe it's {c23.k27}?"
+ },
+ "s216:24": {
+  "src": "e040b0e245",
+  "en": "I feel like it's somebody else."
+ },
+ "s216:25": {
+  "src": "bab1a58b91",
+  "en": "I wonder what {c23.k28} means to do after the war."
+ },
+ "s216:26": {
+  "src": "eba661a72b",
+  "en": "I want to spend tonight with {c23.k29}."
+ },
+ "s216:27": {
+  "src": "2997dbba7d",
+  "en": "Maybe it's neither of these two. I'll think it over again."
+ },
+ "s216:28": {
+  "src": "297d7d68c4",
+  "en": "Ah... What a fine moonlit night..."
+ },
+ "s216:29": {
+  "src": "99a56ce40c",
+  "en": "...Will you have a cup, too?"
+ },
+ "s216:31": {
+  "src": "ea19600dbd",
+  "en": "Yeah, don't mind if I do."
+ },
+ "s216:32": {
+  "src": "6efbdb0fde",
+  "en": "{c18}\"I offer you this cup of gold. Do not refuse it, though it be full to the brim.\""
+ },
+ "s216:33": {
+  "src": "729563154c",
+  "en": "{c18}\"When flowers bloom, there is much wind and rain. Life is full of partings\"... huh?{c19}"
+ },
+ "s216:35": {
+  "src": "306525ea13",
+  "en": "What's that, a riddle? Give me a break. You're just being mean."
+ },
+ "s216:36": {
+  "src": "ef4697fc11",
+  "en": "{c23.k22} has no talent whatsoever for poetry."
+ },
+ "s216:37": {
+  "src": "6e1070e60a",
+  "en": "Back when the {w244} were in {w46}, you couldn't have done without it."
+ },
+ "s216:38": {
+  "src": "d13f84b3a3",
+  "en": "...Well, that's fine. The sword and command. Those are enough to survive."
+ },
+ "s216:40": {
+  "src": "13a70df1d5",
+  "en": "Don't you mean to be one of the ones who survive?"
+ },
+ "s216:41": {
+  "src": "eb5d66fe66",
+  "en": "...Me? Heh, you seem to have a talent for jokes."
+ },
+ "s216:43": {
+  "src": "5cc0982c97",
+  "en": "There may be {w28}s who say that they'd rather die with honor, too."
+ },
+ "s216:44": {
+  "src": "3b96e101f1",
+  "en": "At least, {c23.k38} would say that. But--"
+ },
+ "s216:45": {
+  "src": "94cf031497",
+  "en": "You wouldn't understand. You're not really a warrior."
+ },
+ "s216:46": {
+  "src": "d99ac317d1",
+  "en": "Don't ask me if I understand."
+ },
+ "s216:47": {
+  "src": "8232811fd4",
+  "en": "If I said that I did... {c23.k38} wouldn't be happy, either..."
+ },
+ "s216:48": {
+  "src": "7bd92f70c8",
+  "en": "We're not fighting this war to enjoy ourselves!"
+ },
+ "s216:49": {
+  "src": "59d08145b1",
+  "en": "There's no use hiding it... You had a truly lovely look on your face when you were fighting..."
+ },
+ "s216:50": {
+  "src": "edb534dbc7",
+  "en": "...You and I are the same kind."
+ },
+ "s216:51": {
+  "src": "bdea94a792",
+  "en": "No, we're not!"
+ },
+ "s216:52": {
+  "src": "fbc5c00341",
+  "en": "Honor... doesn't make my blood boil..."
+ },
+ "s216:53": {
+  "src": "3287344ca7",
+  "en": "But just to go on running to the west... is dull..."
+ },
+ "s216:54": {
+  "src": "847302672b",
+  "en": "This will make a fine battlefield... {c23.k21}... is sure to amuse me."
+ },
+ "s216:56": {
+  "src": "cf14dd8ceb",
+  "en": "{c23.k33}... What are you thinking?"
+ },
+ "s216:57": {
+  "src": "248225d60d",
+  "en": "...Arikawa, it's a pity that you're on my side."
+ },
+ "s216:58": {
+  "src": "45b622c518",
+  "en": "If I'd had you for an enemy, it would have been quite a fight."
+ },
+ "s216:59": {
+  "src": "e2cf94117b",
+  "en": "{c23.k22}? Is {c23.k33} here, too?"
+ },
+ "s216:61": {
+  "src": "d7a00b186f",
+  "en": "{c23.k40}."
+ },
+ "s216:62": {
+  "src": "cb156a543f",
+  "en": "I heard that you two were on this ship, so I came."
+ },
+ "s216:63": {
+  "src": "0255f81ec4",
+  "en": "To leave the {w285} so late at night, {c23.k41}... You are brave."
+ },
+ "s216:64": {
+  "src": "a2d2d58d68",
+  "en": "Hehe..."
+ },
+ "s216:65": {
+  "src": "fb90c3bcd7",
+  "en": "But I am sorry to say that I have to get ready for tomorrow."
+ },
+ "s216:66": {
+  "src": "786b59a872",
+  "en": "Please excuse me, {c23.k41}."
+ },
+ "s216:68": {
+  "src": "f235d60fc6",
+  "en": "{c23.k33}."
+ },
+ "s216:69": {
+  "src": "cec164a18a",
+  "en": "See you, {c23.k22}."
+ },
+ "s216:70": {
+  "src": "68f561427f",
+  "en": "We followed the {w244} still farther west... and came to {w55}."
+ },
+ "s216:71": {
+  "src": "5e06be6db0",
+  "en": "Because the war couldn't end unless we brought back the {w263}."
+ },
+ "s216:72": {
+  "src": "ed6b69f199",
+  "en": "Once the war is over, no more {w30} will be made."
+ },
+ "s216:73": {
+  "src": "cc27a837a1",
+  "en": "My fight will soon be over, too."
+ },
+ "s216:74": {
+  "src": "b744e46741",
+  "en": "Tomorrow, the last battle will begin. What's on my mind the most right now is..."
+ },
+ "s216:75": {
+  "src": "3b494eb6c4",
+  "en": "I shouldn't be able to think about anything else right now."
+ },
+ "s216:76": {
+  "src": "16f802f657",
+  "en": "I'll go to bed early tonight, to be ready for tomorrow."
+ },
+ "s216:77": {
+  "src": "4e338534f0",
+  "en": "Not just the {w480}, but {c23.k30}, and {c23.k31}, and the people of the {w245}..."
+ },
+ "s216:78": {
+  "src": "6178e8e5a9",
+  "en": "They're all my dear friends who fought beside me. I can't choose just one."
+ },
+ "s216:79": {
+  "src": "84454483a8",
+  "en": "I wonder if that makes me indecisive."
+ },
+ "s216:80": {
+  "src": "61270d91c0",
+  "en": "But I've always concentrated on what I could do right in front of me."
+ },
+ "s216:81": {
+  "src": "9df9d5c928",
+  "en": "I'm sure that it'll work out that way tomorrow, too."
+ },
+ "s216:82": {
+  "src": "c47742abc0",
+  "en": "We have an early start tomorrow. I'd better get some proper sleep while I can."
+ },
+ "s216:83": {
+  "src": "7d91cfeaae",
+  "en": "The one who's on my mind the most is..."
+ },
+ "s216:84": {
+  "src": "3855cd0867",
+  "en": "The one I'm thinking of so strongly right now is..."
+ },
+ "s216:85": {
+  "src": "1c76d098e5",
+  "en": "That's right, the one in my heart is..."
+ },
+ "s216:86": {
+  "src": "9c8569dd91",
+  "en": "Really? I feel like that's not quite it..."
+ },
+ "s216:87": {
+  "src": "a3646088c9",
+  "en": "{c23.k23} and I aren't all that close..."
+ },
+ "s216:88": {
+  "src": "afb160cbaa",
+  "en": "I don't know why, but I don't think that I can be with {c23.k23} in this fate."
+ },
+ "s216:89": {
+  "src": "efb0668faf",
+  "en": "That's how I feel. I don't know why, though."
+ },
+ "s216:90": {
+  "src": "cdd6fb3e08",
+  "en": "What--? Is that how I felt?"
+ },
+ "s216:91": {
+  "src": "5d2b1bd03d",
+  "en": "{c23.k27} is a good person, and I do like him, but..."
+ },
+ "s216:92": {
+  "src": "369faeb086",
+  "en": "...Maybe it's because he's {c23.k30}'s brother."
+ },
+ "s216:93": {
+  "src": "927aa4ccb8",
+  "en": "In this fate, I can't get any closer to {c23.k27}... That's how I feel."
+ },
+ "s216:94": {
+  "src": "17a2983d20",
+  "en": "I don't know why, though."
+ },
+ "s216:95": {
+  "src": "dc3dc306ca",
+  "en": "(We're already... at {w55}.)"
+ },
+ "s216:96": {
+  "src": "1837833d46",
+  "en": "(The battle begins at dawn. If the {w245} win, the war will be over.)"
+ },
+ "s216:97": {
+  "src": "95b6ef29d6",
+  "en": "(I'm sure this will be the last battle.)"
+ },
+ "s216:98": {
+  "src": "cf4d0a0e1e",
+  "en": "(And then... my duty will be over.)"
+ },
+ "s216:99": {
+  "src": "6f34af5ef3",
+  "en": "(When their duty was over, the {w477}s before me--)"
+ },
+ "s216:100": {
+  "src": "8574f2b46e",
+  "en": "(Wasn't it hard for them to go home to their own world?)"
+ },
+ "s216:101": {
+  "src": "fe907198a0",
+  "en": "(Did they never... fall in love with someone who couldn't leave this world...?)"
+ },
+ "s216:102": {
+  "src": "0aaaea724b",
+  "en": "{c23.k21}, can you not sleep?"
+ },
+ "s216:103": {
+  "src": "dbfa7d9dcd",
+  "en": "No, I'm all right. I just wanted to feel the night breeze for a bit..."
+ },
+ "s216:104": {
+  "src": "54efe4fba0",
+  "en": "A-Achoo!"
+ },
+ "s216:105": {
+  "src": "d2f2f9f8c0",
+  "en": "It is cold. We will be warmer close together."
+ },
+ "s216:106": {
+  "src": "34787aefae",
+  "en": "I-I'm sorry."
+ },
+ "s216:107": {
+  "src": "a6617552fd",
+  "en": "No, I am {c23.k21}'s dragon. It is only natural that I protect {c23.k21}."
+ },
+ "s216:108": {
+  "src": "6645a1457a",
+  "en": "But..."
+ },
+ "s216:109": {
+  "src": "b9a87cf982",
+  "en": "({c23.k31} isn't my dragon. He's the dragon who watches over the world.)"
+ },
+ "s216:110": {
+  "src": "0fe1665a2f",
+  "en": "(I can't think only of myself.)"
+ },
+ "s216:111": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s216:112": {
+  "src": "15c18d275a",
+  "en": "Hey, {c23.k31}, about this reverse scale..."
+ },
+ "s216:113": {
+  "src": "005edb699e",
+  "en": "Why?"
+ },
+ "s216:114": {
+  "src": "d2ac52492c",
+  "en": "Because it was yours to begin with, {c23.k31}."
+ },
+ "s216:115": {
+  "src": "008554362d",
+  "en": "I think you should be the one to use it, {c23.k31}, for the sake of this world."
+ },
+ "s216:116": {
+  "src": "7d8cec8594",
+  "en": "{c23.k21}... Why do you try to close your heart?"
+ },
+ "s216:117": {
+  "src": "d6bd639b9e",
+  "en": "The world exists as it is. I do not interfere with it."
+ },
+ "s216:118": {
+  "src": "4a6dd2de1e",
+  "en": "If there is anything that I wish for, it is only {c23.k21}."
+ },
+ "s216:119": {
+  "src": "bed224eba6",
+  "en": "A god who watches over the world shouldn't vanish because of me."
+ },
+ "s216:120": {
+  "src": "21a8d3f8d8",
+  "en": "I... gave it to {c23.k21}?"
+ },
+ "s216:121": {
+  "src": "47e3dfd75e",
+  "en": "Oh, I'm sorry. That's right. You couldn't know about that."
+ },
+ "s216:122": {
+  "src": "93c3667c95",
+  "en": "(It was before I crossed time and space...)"
+ },
+ "s216:123": {
+  "src": "0538647266",
+  "en": "I must have thought that I would not mind vanishing, if it was for you."
+ },
+ "s216:124": {
+  "src": "28ed7a9922",
+  "en": "I feel that I understand it."
+ },
+ "s216:125": {
+  "src": "63eb9e1f96",
+  "en": "I am sure that I would do the same."
+ },
+ "s216:126": {
+  "src": "6076143ad5",
+  "en": "The \"me\" of any time and space is the same."
+ },
+ "s216:127": {
+  "src": "9a0df63383",
+  "en": "I love you, and you are dear to me."
+ },
+ "s216:128": {
+  "src": "2d4bf18745",
+  "en": "Whatever happens from now on... I'll never forget you."
+ },
+ "s216:129": {
+  "src": "e4f6cc75f8",
+  "en": "Yes. I could never forget, either."
+ },
+ "s216:130": {
+  "src": "432351c245",
+  "en": "You light up the night, like the light of the moon."
+ },
+ "s216:131": {
+  "src": "9f22df8f25",
+  "en": "I love you, {c23.k21}."
+ },
+ "s216:132": {
+  "src": "b07295da9c",
+  "en": "I have loved you ever since I was small, and that has not changed."
+ },
+ "s216:133": {
+  "src": "9acb633325",
+  "en": "I have always been in love with you."
+ },
+ "s216:134": {
+  "src": "8852097f5b",
+  "en": "No, you can't!"
+ },
+ "s216:135": {
+  "src": "967151aae5",
+  "en": "{c23.k21}...?"
+ },
+ "s216:136": {
+  "src": "e86e28c436",
+  "en": "You can't... {c23.k31}..."
+ },
+ "s216:137": {
+  "src": "1060f59596",
+  "en": "{c23.k41} seems to be aboard a foreign ship. It is called the {w285}."
+ },
+ "s216:138": {
+  "src": "fa7c58b036",
+  "en": "{c23.k41}... Then the {w263} are there, too."
+ },
+ "s216:139": {
+  "src": "81f1998b78",
+  "en": "Hmm. It looks like the {w244} ships are gathering at {w129}."
+ },
+ "s216:140": {
+  "src": "17156f32dc",
+  "en": "It'll be hard to get as far as the {w285}."
+ },
+ "s216:141": {
+  "src": "835c6b8a86",
+  "en": "They say that the {w244} ships are gathering around {w131}, where their fort is."
+ },
+ "s216:142": {
+  "src": "936ad05557",
+  "en": "It looks like we can't reach the {w285}, where {w311} is, unless we get through the straits of {w55}."
+ },
+ "s216:143": {
+  "src": "16834c4ff9",
+  "en": "But if only the {w263} are in {c23.k42}'s hands, the war will end."
+ },
+ "s216:144": {
+  "src": "f7a5172f3b",
+  "en": "...And no more {w30} will be made."
+ },
+ "s216:145": {
+  "src": "c9b5525a45",
+  "en": "When the power of the {w475} trapped in the {w30} returns, {c23.k31} will regain his power, too."
+ },
+ "s216:146": {
+  "src": "3384a0a712",
+  "en": "We might be able to go home to our own world, too, Senpai."
+ },
+ "s216:147": {
+  "src": "33da085961",
+  "en": "You're... right."
+ },
+ "s216:148": {
+  "src": "81f42ad717",
+  "en": "All right, all troops, make for {w129}!"
+ },
+ "s216:149": {
+  "src": "3c53445067",
+  "en": "This will end the fighting. Let's go, everyone. To {w129}!"
+ },
+ "s216:150": {
+  "src": "3054d22d0d",
+  "en": "Let's go to {w129}. To end the fighting."
+ },
+ "s216:151": {
+  "src": "2518f0fe90",
+  "en": "This will end the fighting. Let's go, everyone. To {w131}!"
+ },
+ "s216:152": {
+  "src": "6176513aed",
+  "en": "Let's go to {w131}. To end this fight."
+ }
+}

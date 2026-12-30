@@ -1,0 +1,1390 @@
+{
+ "s227:0": {
+  "src": "e2efd15f4d",
+  "en": "The sea breeze feels nice in a port town."
+ },
+ "s227:1": {
+  "src": "782f502fd8",
+  "en": "Look, {c23.k31}. You can see the ships well from here."
+ },
+ "s227:2": {
+  "src": "ae941ca79d",
+  "en": "When I'm here, it's like the war isn't real."
+ },
+ "s227:3": {
+  "src": "c18b260925",
+  "en": "What should I do? We have to hurry and find him."
+ },
+ "s227:4": {
+  "src": "a4d22d3702",
+  "en": "Well, it'll be all right. He'll come back before long."
+ },
+ "s227:5": {
+  "src": "754ab17607",
+  "en": "It's because I took my eyes off him... I wonder where he went."
+ },
+ "s227:6": {
+  "src": "d977c0af71",
+  "en": "Hey, {w10}, you explain it to them, too!"
+ },
+ "s227:7": {
+  "src": "66a4602a9c",
+  "en": "Oh, no. How should I explain this?"
+ },
+ "s227:8": {
+  "src": "e0a7d8426a",
+  "en": "{c23.k31}, you got your power back and grew up, didn't you?"
+ },
+ "s227:9": {
+  "src": "cb6adb50ad",
+  "en": "Th... Thank you."
+ },
+ "s227:10": {
+  "src": "879e056623",
+  "en": "Honestly, you can't go off for something like that!"
+ },
+ "s227:11": {
+  "src": "86eab1e5ca",
+  "en": "You went looking for me for something like that?!"
+ },
+ "s227:12": {
+  "src": "01e0a98bbd",
+  "en": "{w95} is as lively as ever."
+ },
+ "s227:13": {
+  "src": "0b2eee4007",
+  "en": "So this is {w95}. It's a very busy town, isn't it?"
+ },
+ "s227:14": {
+  "src": "99129a382d",
+  "en": "It really is. It might be even busier than {w47}."
+ },
+ "s227:15": {
+  "src": "5eefdfe1c7",
+  "en": "The {w352} on pilgrimages to {w48} often stay in {w95}. That must be why it prospers."
+ },
+ "s227:16": {
+  "src": "c7812f9f25",
+  "en": "There's a lot of trade, too. It's a different kind of town from {w47}, where only {w29}s gather."
+ },
+ "s227:17": {
+  "src": "26ad7c638b",
+  "en": "And there hasn't been any fighting since the last {w386} put down the quarrel with {w612}."
+ },
+ "s227:18": {
+  "src": "8f3a35d864",
+  "en": "{c23.k42}'s {w635} to {w48} may have something to do with this liveliness, too."
+ },
+ "s227:19": {
+  "src": "3a58399a15",
+  "en": "Anyway, I'm glad that we found an inn right away."
+ },
+ "s227:20": {
+  "src": "bb5f7a36ed",
+  "en": "It's thanks to {c23.k24}. Thank you!"
+ },
+ "s227:21": {
+  "src": "43b9ae220f",
+  "en": "I'm not too keen on showing a bunch of guys to my usual inn, though..."
+ },
+ "s227:22": {
+  "src": "dbe837d40a",
+  "en": "Well, you can owe me one."
+ },
+ "s227:23": {
+  "src": "22f59fd649",
+  "en": "Look, {c23.k21}. There is something big floating on the sea!"
+ },
+ "s227:24": {
+  "src": "26a4426886",
+  "en": "It floats on the water, but it is much taller than the roof of a house."
+ },
+ "s227:25": {
+  "src": "bb2ffb8b5a",
+  "en": "Yeah. That's a ship for trading with the continent, across the open sea."
+ },
+ "s227:26": {
+  "src": "f795e93ed5",
+  "en": "That is a ship, too?! Let us go and see, {c23.k21}."
+ },
+ "s227:27": {
+  "src": "46e3d65c2e",
+  "en": "Oh... Wait, {c23.k31}. It's dangerous to run."
+ },
+ "s227:28": {
+  "src": "9819e0411c",
+  "en": "Kids sure are lively."
+ },
+ "s227:29": {
+  "src": "437e08d205",
+  "en": "There are many people here, too."
+ },
+ "s227:31": {
+  "src": "3a6b36ca6f",
+  "en": "Hey, kid! Out of the way, out of the way!"
+ },
+ "s227:32": {
+  "src": "593ede34a1",
+  "en": "Fresh fish, just landed! You can't taste this in the capital!"
+ },
+ "s227:33": {
+  "src": "1342d6e835",
+  "en": "This is imported {w700}. It costs a bit, but it's a rare piece that you hardly ever see."
+ },
+ "s227:34": {
+  "src": "50f6954f3f",
+  "en": "This really is a busy town. There are people all the way to the port."
+ },
+ "s227:35": {
+  "src": "9fa7b40479",
+  "en": "Yes! It feels very good."
+ },
+ "s227:36": {
+  "src": "f16788f06c",
+  "en": "In this port, both people and energies are flowing. They are not stagnant."
+ },
+ "s227:37": {
+  "src": "b52fe8e58d",
+  "en": "People... and energies?"
+ },
+ "s227:38": {
+  "src": "1077ff9b99",
+  "en": "Yes. They are going forward."
+ },
+ "s227:39": {
+  "src": "2e703a4698",
+  "en": "The energies affect the {w479}, so you will feel better if you are here."
+ },
+ "s227:40": {
+  "src": "73911427b7",
+  "en": "So it's the first time you've seen a ship like that, {c23.k31}."
+ },
+ "s227:41": {
+  "src": "1770f915d2",
+  "en": "I know of ships. I saw them, when I was the white dragon before."
+ },
+ "s227:42": {
+  "src": "7d4dde2910",
+  "en": "But it is the first time I have seen a big ship since I took human form."
+ },
+ "s227:43": {
+  "src": "b51dca7bd7",
+  "en": "Human eyes are interesting. I can go near, and I can look up."
+ },
+ "s227:44": {
+  "src": "c3ece8ae6b",
+  "en": "Is it that unusual to go near, and look up?"
+ },
+ "s227:45": {
+  "src": "06c621e88a",
+  "en": "Yes. Because this is the same world that {c23.k21} sees."
+ },
+ "s227:46": {
+  "src": "b07dd0db74",
+  "en": "I want to forget about the {w245} and the {w244}, at least for now..."
+ },
+ "s227:47": {
+  "src": "520646bca3",
+  "en": "{c23.k21}... I am sorry."
+ },
+ "s227:48": {
+  "src": "9d4360d0d5",
+  "en": "...Huh? Why are you apologizing, {c23.k31}?"
+ },
+ "s227:49": {
+  "src": "096442e503",
+  "en": "To watch over the human world... is the dragon's duty-- It was a promise."
+ },
+ "s227:50": {
+  "src": "3e28fac4f0",
+  "en": "But the white dragon... lost the power to watch over it."
+ },
+ "s227:51": {
+  "src": "a49d711129",
+  "en": "There's nothing that even you could do about that, {c23.k31}. So don't blame yourself."
+ },
+ "s227:52": {
+  "src": "a8fec971ce",
+  "en": "Yes..."
+ },
+ "s227:53": {
+  "src": "ae6225534d",
+  "en": "Oh, I haven't seen you around, dear. Are you a pilgrim from the capital?"
+ },
+ "s227:54": {
+  "src": "5cf0acd50e",
+  "en": "There are nice things over there for a young lady like you."
+ },
+ "s227:55": {
+  "src": "d1369de202",
+  "en": "Come, this way. I'll show you."
+ },
+ "s227:56": {
+  "src": "db1f5f7a18",
+  "en": "Huh? Um, I..."
+ },
+ "s227:57": {
+  "src": "9d2c16bd78",
+  "en": "What should we do? {c23.k31}, shall we go and see?"
+ },
+ "s227:58": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s227:59": {
+  "src": "ffeeff3e27",
+  "en": "A ship that's loaded with heaps of pearls and {w588} just came back."
+ },
+ "s227:60": {
+  "src": "9a36275592",
+  "en": "I'm sure you'll find something that you like."
+ },
+ "s227:61": {
+  "src": "d8868c52dc",
+  "en": "W-Wow. I wonder how much all of this costs..."
+ },
+ "s227:62": {
+  "src": "cb12dae095",
+  "en": "Oh, this one's pretty. It's {w588} the color of cherry blossoms."
+ },
+ "s227:63": {
+  "src": "b29ce3081e",
+  "en": "That's what they call pink {w588}."
+ },
+ "s227:64": {
+  "src": "16a773903f",
+  "en": "That one has power. It will bring {c23.k21}'s energies into balance, and drive away bad luck."
+ },
+ "s227:65": {
+  "src": "1e16de221a",
+  "en": "Really? I kind of want it, but..."
+ },
+ "s227:66": {
+  "src": "7fa2321af5",
+  "en": "But it looks like it's imported, so it must be expensive."
+ },
+ "s227:67": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s227:68": {
+  "src": "23d0481466",
+  "en": "So this is where you were, Senpai. I was looking for you."
+ },
+ "s227:69": {
+  "src": "756b1d7c54",
+  "en": "Oh, {c23.k26}. This lady called out to me... and I just..."
+ },
+ "s227:70": {
+  "src": "3b2353074c",
+  "en": "There are a lot of people here, after all. It's easy to get separated."
+ },
+ "s227:71": {
+  "src": "7f01c2394a",
+  "en": "Now, now, we've already found an inn."
+ },
+ "s227:72": {
+  "src": "1be6296e9c",
+  "en": "If anything happens, everyone will be able to find their way back. We're not kids."
+ },
+ "s227:73": {
+  "src": "af5ddc2a02",
+  "en": "You're right. I guess {c23.k31}'s the only one we have to worry about."
+ },
+ "s227:74": {
+  "src": "57e8ef9e6f",
+  "en": "Oh? Where is {w10}? Wasn't he with you?"
+ },
+ "s227:75": {
+  "src": "dddb366ed3",
+  "en": "Huh? That's strange. He was with me until just now..."
+ },
+ "s227:76": {
+  "src": "f2dc9a5eb2",
+  "en": "Don't tell me he's gotten lost."
+ },
+ "s227:77": {
+  "src": "e59310b4fb",
+  "en": "Hold on."
+ },
+ "s227:78": {
+  "src": "c9cc5388b9",
+  "en": "It wouldn't do to have a princess go alone, so I'll come with you."
+ },
+ "s227:79": {
+  "src": "8d15ad1c66",
+  "en": "{w95} is like my own backyard, you know."
+ },
+ "s227:80": {
+  "src": "50f1c7baaf",
+  "en": "Maybe so, but... there's always the chance that something will happen."
+ },
+ "s227:81": {
+  "src": "5b7b5bf224",
+  "en": "{c23.k23}, are you worried?"
+ },
+ "s227:82": {
+  "src": "91ab56e56d",
+  "en": "Is that strange? He may really be {w473}, but he's still a child, isn't he?"
+ },
+ "s227:83": {
+  "src": "c7e08356f3",
+  "en": "It must be frightening to be left all alone. I... know it well, too."
+ },
+ "s227:84": {
+  "src": "dd4874ec96",
+  "en": "Mm. Both mountains with no one there and towns with many people are dangerous for a child."
+ },
+ "s227:85": {
+  "src": "f69e76bf35",
+  "en": "Why not go out and look for him?"
+ },
+ "s227:86": {
+  "src": "a879782ef5",
+  "en": "...Yes, Sensei. I can't leave him alone, after all."
+ },
+ "s227:87": {
+  "src": "2c4552245d",
+  "en": "I'll look, too. It's because of me that we lost {c23.k31} in the first place."
+ },
+ "s227:88": {
+  "src": "2ae09c7258",
+  "en": "All right. I'm counting on you."
+ },
+ "s227:89": {
+  "src": "845176d414",
+  "en": "He was with you until just now, wasn't he?"
+ },
+ "s227:90": {
+  "src": "e0e2cd8ecc",
+  "en": "Then it'll be all right. He can't have gone that far."
+ },
+ "s227:91": {
+  "src": "66a3ddecf6",
+  "en": "His clothes stand out, too, so we'll find him right away if we ask around."
+ },
+ "s227:92": {
+  "src": "34bc4b4734",
+  "en": "Yeah... I guess so. {c23.k26}, will you help me look for him?"
+ },
+ "s227:93": {
+  "src": "c1b66efaf0",
+  "en": "Yes, of course."
+ },
+ "s227:94": {
+  "src": "5fe1ffc0ad",
+  "en": "The more people looking, the better. Let's all look for him."
+ },
+ "s227:95": {
+  "src": "cdeb50c364",
+  "en": "It may be better for one of us to wait at the inn."
+ },
+ "s227:96": {
+  "src": "a582f54d22",
+  "en": "{c23.k30}, may I ask you to do that?"
+ },
+ "s227:97": {
+  "src": "b111684fa4",
+  "en": "The rest of us will split up and look... and let's meet here again in an hour."
+ },
+ "s227:98": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s227:99": {
+  "src": "5e0f23e1d6",
+  "en": "I wonder where {c23.k31} went..."
+ },
+ "s227:100": {
+  "src": "a2d8f9cb31",
+  "en": "Well, you can always find someone, as long as you don't mind a little trouble."
+ },
+ "s227:101": {
+  "src": "b3578ab70b",
+  "en": "You mean like calling out in a loud voice?"
+ },
+ "s227:102": {
+  "src": "4b2329bc46",
+  "en": "Hey! {c23.k31}! Answer me if you can hear me!!"
+ },
+ "s227:103": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s227:104": {
+  "src": "0654c93b85",
+  "en": "...What are you doing, miss?"
+ },
+ "s227:105": {
+  "src": "2750c37fa5",
+  "en": "(Ugh... This is a little embarrassing.)"
+ },
+ "s227:106": {
+  "src": "a6f048f6a4",
+  "en": "(No, this is no time to be embarrassed.)"
+ },
+ "s227:107": {
+  "src": "fa04045c74",
+  "en": "{c23.k31}!! Are you there?!"
+ },
+ "s227:108": {
+  "src": "01a7d9a48b",
+  "en": "You're not bad when you're desperate, either, princess. I can't take my eyes off you. In more ways than one."
+ },
+ "s227:109": {
+  "src": "773598a566",
+  "en": "Honestly... Look for him seriously, too, {c23.k24}."
+ },
+ "s227:110": {
+  "src": "204c94d515",
+  "en": "That's what you came for, isn't it?"
+ },
+ "s227:111": {
+  "src": "d404f63ca2",
+  "en": "Hmm, no, it isn't. I didn't come for something like that."
+ },
+ "s227:112": {
+  "src": "c8058068c4",
+  "en": "Then what did you come for?"
+ },
+ "s227:113": {
+  "src": "6d2a83ae2b",
+  "en": "Forget it. I'll look for him by myself."
+ },
+ "s227:114": {
+  "src": "38afef7f90",
+  "en": "Um, excuse me. Have you seen a little boy, about this tall?"
+ },
+ "s227:116": {
+  "src": "eb64b43164",
+  "en": "What? Hey, you're cute. Is it your little brother you're looking for?"
+ },
+ "s227:117": {
+  "src": "d5699a1ecb",
+  "en": "I can help you look for him, if you want."
+ },
+ "s227:119": {
+  "src": "2af2893a7f",
+  "en": "It's a cinch to find one kid like that."
+ },
+ "s227:120": {
+  "src": "7b8ec7daa1",
+  "en": "Why don't we have a little fun first?"
+ },
+ "s227:121": {
+  "src": "338f799ec8",
+  "en": "Wh-What are you talking about?"
+ },
+ "s227:122": {
+  "src": "4e380ebd9b",
+  "en": "I'm in a hurry. I don't have time to have fun with you."
+ },
+ "s227:124": {
+  "src": "f5e4f85b1d",
+  "en": "You've got spirit. I like you, miss."
+ },
+ "s227:125": {
+  "src": "8011f10272",
+  "en": "(What should I do? They won't listen to me at all.)"
+ },
+ "s227:126": {
+  "src": "be10c2f30a",
+  "en": "Man, I'd barely said it, and you've already been caught by some bores."
+ },
+ "s227:128": {
+  "src": "f6cfe581f8",
+  "en": "Hm? Who're you...?"
+ },
+ "s227:130": {
+  "src": "57eb7c1acc",
+  "en": "Y-You idiot!"
+ },
+ "s227:131": {
+  "src": "ee1e6c7f58",
+  "en": "You guys have got a good eye, but..."
+ },
+ "s227:132": {
+  "src": "27fce95788",
+  "en": "this princess's day is already booked by me. Would you go and try somewhere else?"
+ },
+ "s227:134": {
+  "src": "f84e90d822",
+  "en": "Aw, you're mean, boss. If that's how it is, you should've said so from the start."
+ },
+ "s227:136": {
+  "src": "e607c141e6",
+  "en": "I'm jealous, but in that case, we're off."
+ },
+ "s227:137": {
+  "src": "87b081ead1",
+  "en": "They're gone... I wonder what got into them all of a sudden."
+ },
+ "s227:138": {
+  "src": "eeed9e879b",
+  "en": "You asked me a while ago what I came for."
+ },
+ "s227:139": {
+  "src": "07cb326f51",
+  "en": "I guess this is what I came along for."
+ },
+ "s227:140": {
+  "src": "ac09e41c56",
+  "en": "There are a lot of guys who are after a pretty flower. ...Not that I'm not one of them."
+ },
+ "s227:141": {
+  "src": "ab5df4452c",
+  "en": "...How should I put it...? Anyway, thank you."
+ },
+ "s227:142": {
+  "src": "5e0f23e1d6",
+  "en": "I wonder where {c23.k31} went..."
+ },
+ "s227:143": {
+  "src": "7831898475",
+  "en": "Anyway... all we can do is ask around."
+ },
+ "s227:144": {
+  "src": "bbb0699a75",
+  "en": "Excuse me, would you mind listening for a moment?"
+ },
+ "s227:146": {
+  "src": "5e789e6409",
+  "en": "...Hm? What is it?"
+ },
+ "s227:147": {
+  "src": "872055a79a",
+  "en": "...Let me see. I have not seen such a child."
+ },
+ "s227:148": {
+  "src": "3df6d14ec5",
+  "en": "I see... I'm sorry to have troubled you."
+ },
+ "s227:149": {
+  "src": "cbe4b2e499",
+  "en": "No, I am the one who should be sorry that I cannot help."
+ },
+ "s227:150": {
+  "src": "6e12608f7b",
+  "en": "I shall pray to the Buddha that you find the child."
+ },
+ "s227:151": {
+  "src": "756aded571",
+  "en": "Oh..."
+ },
+ "s227:152": {
+  "src": "3e68251bc2",
+  "en": "We've asked around so much, and we still don't have a single clue."
+ },
+ "s227:153": {
+  "src": "dfd7f237a3",
+  "en": "Oh, how about those people?"
+ },
+ "s227:154": {
+  "src": "38afef7f90",
+  "en": "Um, excuse me. Have you seen a little boy, about this tall?"
+ },
+ "s227:156": {
+  "src": "952b2f58dd",
+  "en": "...Hm? Whoa, you're cute."
+ },
+ "s227:158": {
+  "src": "3429d4ed32",
+  "en": "Never mind some little kid. Why don't you have some fun with us?"
+ },
+ "s227:159": {
+  "src": "4be2f7e664",
+  "en": "Wh-What are you talking about?!"
+ },
+ "s227:161": {
+  "src": "3873fff3b4",
+  "en": "Well, if you'll have some fun with us, miss, we don't mind helping you look."
+ },
+ "s227:162": {
+  "src": "f24b55fca2",
+  "en": "Stop it. If you don't know anything about the child, we have no use for you."
+ },
+ "s227:164": {
+  "src": "2521640ce2",
+  "en": "Huh? I don't want you deciding if we're of use or not."
+ },
+ "s227:166": {
+  "src": "08ae228c7b",
+  "en": "What are you to this girl, anyway?"
+ },
+ "s227:167": {
+  "src": "bf77685fac",
+  "en": "{c23.k23}? Um... If you ask me what he is..."
+ },
+ "s227:168": {
+  "src": "cc449777a8",
+  "en": "(To get out of this...)"
+ },
+ "s227:169": {
+  "src": "7ff1775a39",
+  "en": "My fiance, I guess?"
+ },
+ "s227:171": {
+  "src": "416a83049f",
+  "en": "Aw, man... She's got a guy with her."
+ },
+ "s227:172": {
+  "src": "b288631b64",
+  "en": "Wh-Wh-What are you saying?! Since when are you and I...?"
+ },
+ "s227:174": {
+  "src": "2e87c715a7",
+  "en": "You mean he's not? You shouldn't tell lies, miss."
+ },
+ "s227:175": {
+  "src": "027d206d9e",
+  "en": "Honestly, {c23.k23}! Play along with me a little! You've ruined it."
+ },
+ "s227:176": {
+  "src": "6e73005141",
+  "en": "Even if you say that, I can't just play along all of a sudden!"
+ },
+ "s227:177": {
+  "src": "20a39ab3df",
+  "en": "I played along with you properly, didn't I?"
+ },
+ "s227:178": {
+  "src": "f91c6eac7a",
+  "en": "When you suddenly said that I was your fiancee at {w59}, {c23.k23}."
+ },
+ "s227:179": {
+  "src": "59e58edc02",
+  "en": "You really can't think on your feet, {c23.k23}..."
+ },
+ "s227:180": {
+  "src": "318c3dd308",
+  "en": "I covered for you that time by thinking on my feet!"
+ },
+ "s227:181": {
+  "src": "50fe812e52",
+  "en": "And you couldn't play along with the excuse properly, either."
+ },
+ "s227:182": {
+  "src": "f53147875c",
+  "en": "That's not true! We got through it just fine that time."
+ },
+ "s227:183": {
+  "src": "cdc33807cc",
+  "en": "Because I was thinking on my feet."
+ },
+ "s227:185": {
+  "src": "c807916968",
+  "en": "...Geez, go have your lovers' quarrel somewhere else..."
+ },
+ "s227:187": {
+  "src": "64dc06de77",
+  "en": "Man, talk about showing off. Let's go look for someone else."
+ },
+ "s227:188": {
+  "src": "f79bed2df2",
+  "en": "Huh...? I wonder where those people went."
+ },
+ "s227:189": {
+  "src": "8494051ec2",
+  "en": "Come to think of it... I don't see them anywhere."
+ },
+ "s227:190": {
+  "src": "8ec6a3b759",
+  "en": "I don't really get it, but anyway, I guess we're saved."
+ },
+ "s227:191": {
+  "src": "62f7990460",
+  "en": "She and I have the same sword master. I'm her senior."
+ },
+ "s227:193": {
+  "src": "3e8efce552",
+  "en": "Oh, is that all? Then there's no reason to stop us."
+ },
+ "s227:194": {
+  "src": "d567297d42",
+  "en": "Wha...? Why does it come to that?"
+ },
+ "s227:196": {
+  "src": "054719d5e9",
+  "en": "Just because you've got the same master, it's no good butting into her private life, is it?"
+ },
+ "s227:197": {
+  "src": "dd2d7daf85",
+  "en": "I don't mean to butt into her private life..."
+ },
+ "s227:199": {
+  "src": "7e25d962e7",
+  "en": "Then would the nagging senior please step back?"
+ },
+ "s227:200": {
+  "src": "ce4b52bb79",
+  "en": "(Aah... Honestly. Why is he letting them talk him down?)"
+ },
+ "s227:201": {
+  "src": "777edfc680",
+  "en": "I can't do that."
+ },
+ "s227:202": {
+  "src": "59e572c3f7",
+  "en": "{c23.k21}, do you want to leave {c23.k31}, and go off with these men?"
+ },
+ "s227:203": {
+  "src": "7eb2cffeb3",
+  "en": "Of course not."
+ },
+ "s227:204": {
+  "src": "3b70b0da81",
+  "en": "You heard her. She doesn't want to. Go away."
+ },
+ "s227:205": {
+  "src": "6baad717a5",
+  "en": "If you mean to force her, then I'll take you on, as her senior."
+ },
+ "s227:207": {
+  "src": "eae08dacae",
+  "en": "Wh-What did you say?!"
+ },
+ "s227:209": {
+  "src": "ca3239c336",
+  "en": "Leave it. You heard what he said."
+ },
+ "s227:210": {
+  "src": "481b319d7c",
+  "en": "If we don't back off, we'll be the ones who are being boorish. Sorry to bother you."
+ },
+ "s227:211": {
+  "src": "1a2087f814",
+  "en": "Phew... It looks like they went away somehow."
+ },
+ "s227:212": {
+  "src": "cfef9334ee",
+  "en": "They pester you because you don't refuse them flatly."
+ },
+ "s227:213": {
+  "src": "836d953819",
+  "en": "Be careful next time."
+ },
+ "s227:214": {
+  "src": "7e0bf4f4f9",
+  "en": "We've come back to the town, but how should we look for him?"
+ },
+ "s227:215": {
+  "src": "31f65bc525",
+  "en": "Let's see. In this world, we can't have them make an announcement."
+ },
+ "s227:216": {
+  "src": "b1926dc2a6",
+  "en": "Why don't we ask people who stay in one place... the ones who run shops, for example?"
+ },
+ "s227:217": {
+  "src": "3ccb0f3f8d",
+  "en": "But then wouldn't they only know about the area around their shop?"
+ },
+ "s227:218": {
+  "src": "37db10042a",
+  "en": "I think that's fine."
+ },
+ "s227:219": {
+  "src": "d75dbd1ae9",
+  "en": "At least it'll be clear whether {c23.k31} came near that shop."
+ },
+ "s227:220": {
+  "src": "3f7d369188",
+  "en": "And while we're at it, let's ask them to tell {c23.k31} to come to the meeting place, if they see him."
+ },
+ "s227:221": {
+  "src": "41eacf2d18",
+  "en": "I'm impressed that you think of so much, {c23.k26}."
+ },
+ "s227:222": {
+  "src": "3728d2a35d",
+  "en": "I must have gotten used to it. My brother often got lost when we were little."
+ },
+ "s227:223": {
+  "src": "9a353333c9",
+  "en": "And even so, he'd always come back looking as if nothing had happened."
+ },
+ "s227:224": {
+  "src": "ef291a72fb",
+  "en": "--Oh, we have to look for {c23.k31} first. Let's go."
+ },
+ "s227:225": {
+  "src": "17b9a874fb",
+  "en": "It looks like {c23.k31} didn't come near this shop, either."
+ },
+ "s227:226": {
+  "src": "99a8b18e20",
+  "en": "The only shops left are over there. I'll go and ask."
+ },
+ "s227:227": {
+  "src": "0fdcd51ae9",
+  "en": "We've asked at all the shops..."
+ },
+ "s227:228": {
+  "src": "1edeebe30e",
+  "en": "I guess all that's left is to ask everybody we see."
+ },
+ "s227:229": {
+  "src": "6766e7f93d",
+  "en": "Um, excuse me."
+ },
+ "s227:231": {
+  "src": "0b1b8bacf1",
+  "en": "...Hm? What is it, miss?"
+ },
+ "s227:232": {
+  "src": "3330cf9d31",
+  "en": "I'm looking for a lost child. Have you seen a little boy, about this tall?"
+ },
+ "s227:233": {
+  "src": "67027b836f",
+  "en": "He has long silver hair, so I think he'd stand out."
+ },
+ "s227:235": {
+  "src": "9c29b0dd3b",
+  "en": "A boy with silver hair?"
+ },
+ "s227:237": {
+  "src": "e746f1e8aa",
+  "en": "Oh, I might have seen him."
+ },
+ "s227:238": {
+  "src": "041a6fe862",
+  "en": "Oh, good! Could you tell me where you saw him?"
+ },
+ "s227:240": {
+  "src": "9148a0b750",
+  "en": "Where was it...? I feel like it might have been over by the sea..."
+ },
+ "s227:242": {
+  "src": "cd5cae3c50",
+  "en": "Then maybe he'd remember if we went to the beach."
+ },
+ "s227:243": {
+  "src": "50680c2930",
+  "en": "You'll come with us, won't you, miss?"
+ },
+ "s227:245": {
+  "src": "6d14527a83",
+  "en": "Yeah, yeah. Even if I'm wrong, we can have fun looking on the shore."
+ },
+ "s227:246": {
+  "src": "443109bc3a",
+  "en": "I know a great spot on the rocks, you know."
+ },
+ "s227:247": {
+  "src": "80e709058f",
+  "en": "(I wonder if these people really saw {c23.k31}...)"
+ },
+ "s227:248": {
+  "src": "0e5451edbc",
+  "en": "The rocks have nothing to do with it. Did you really see him?"
+ },
+ "s227:250": {
+  "src": "2cd7af4d2b",
+  "en": "Really, really."
+ },
+ "s227:252": {
+  "src": "951206be4b",
+  "en": "That's what we're going to make sure of. Come on."
+ },
+ "s227:253": {
+  "src": "c9a493717f",
+  "en": "Whoa... Don't pull me--"
+ },
+ "s227:254": {
+  "src": "7444228036",
+  "en": "Senpai!!"
+ },
+ "s227:256": {
+  "src": "699f7135d9",
+  "en": "What is it, kid? You trying to get in our way?"
+ },
+ "s227:257": {
+  "src": "2554aa089e",
+  "en": "First, let go of that hand."
+ },
+ "s227:259": {
+  "src": "a2f0ead882",
+  "en": "Wh-What's with you, kid? Don't look so scary."
+ },
+ "s227:260": {
+  "src": "fbc8295c6a",
+  "en": "{c18}...{c19}"
+ },
+ "s227:261": {
+  "src": "2a4fd95b22",
+  "en": "Senpai, who are these people?"
+ },
+ "s227:262": {
+  "src": "e9bf7dce4d",
+  "en": "Um... They seem to have seen {c23.k31}, but they don't remember it very well."
+ },
+ "s227:263": {
+  "src": "a7552f986f",
+  "en": "I see. I'm sorry to have put you to any trouble."
+ },
+ "s227:264": {
+  "src": "5190792681",
+  "en": "Just what you remember is fine, so you'll tell us right here, won't you?"
+ },
+ "s227:266": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s227:268": {
+  "src": "68b69db474",
+  "en": "...Sorry, sorry, it was a lie."
+ },
+ "s227:270": {
+  "src": "71d26c45a7",
+  "en": "Wh-What, it was a lie? You're a bad one, too."
+ },
+ "s227:271": {
+  "src": "786927461b",
+  "en": "Well, if you'll excuse us, we'll be going."
+ },
+ "s227:272": {
+  "src": "ce3c867a7a",
+  "en": "Phew... That surprised me."
+ },
+ "s227:273": {
+  "src": "5b2dcd1be2",
+  "en": "I'm sorry."
+ },
+ "s227:274": {
+  "src": "9a1e6ed3ec",
+  "en": "Why are you apologizing, Yuzuru?"
+ },
+ "s227:275": {
+  "src": "aa92a6dd1c",
+  "en": "I just thought that it was childish of me..."
+ },
+ "s227:276": {
+  "src": "18b02ac6f8",
+  "en": "Was it? You saved me, though."
+ },
+ "s227:277": {
+  "src": "42a6d709e0",
+  "en": "Honestly... It's because you're like that that you get into trouble."
+ },
+ "s227:278": {
+  "src": "620886c064",
+  "en": "I can't take my eyes off you for a second."
+ },
+ "s227:279": {
+  "src": "6b3c641bce",
+  "en": "Hey, that's mean. Are you saying that I'm childish?"
+ },
+ "s227:280": {
+  "src": "d67605d67f",
+  "en": "No. If you really were a little child, you wouldn't make me worry this much."
+ },
+ "s227:281": {
+  "src": "c69c72e841",
+  "en": "Well, never mind that. We have to look for {c23.k31}."
+ },
+ "s227:283": {
+  "src": "450d54ce5a",
+  "en": "Wait!"
+ },
+ "s227:284": {
+  "src": "85efa7ee58",
+  "en": "Huh? Me?"
+ },
+ "s227:285": {
+  "src": "5d91a08fd5",
+  "en": "Thank goodness. I have found you at last."
+ },
+ "s227:286": {
+  "src": "d7c852b960",
+  "en": "But I knew right away. Even in a crowd, you shine."
+ },
+ "s227:287": {
+  "src": "c72983cb31",
+  "en": "({c23.k31}! He's turned into a grown man...)"
+ },
+ "s227:288": {
+  "src": "4bd7b89b1a",
+  "en": "And just as I was saying it. I know you're a lovely flower, but the bugs like you a little too much."
+ },
+ "s227:289": {
+  "src": "05f744050f",
+  "en": "I'm the only one who can take this flower with him. Would you stay out of the way?"
+ },
+ "s227:290": {
+  "src": "4ed09b5c11",
+  "en": "Another strange one's shown up... {c23.k21}, try refusing him yourself this time."
+ },
+ "s227:291": {
+  "src": "8c5df183b4",
+  "en": "Again...?"
+ },
+ "s227:292": {
+  "src": "312dcaa127",
+  "en": "You, don't talk to her as if you knew her. We're in a hurry."
+ },
+ "s227:293": {
+  "src": "2656b23de8",
+  "en": "What is it? Is something wrong, everyone?"
+ },
+ "s227:294": {
+  "src": "994c7e6e6f",
+  "en": "(Oh, right... I'm the only one who knows that {c23.k31} gets big.)"
+ },
+ "s227:295": {
+  "src": "8b0585fe09",
+  "en": "Um, listen... I'm not sure how to put this, but..."
+ },
+ "s227:296": {
+  "src": "6efd9c8522",
+  "en": "This is {c23.k31}."
+ },
+ "s227:297": {
+  "src": "755395b82e",
+  "en": "Weren't we looking for {c23.k31}, who's a kid?"
+ },
+ "s227:298": {
+  "src": "0c321b4a81",
+  "en": "I've never seen a big lug like this one before."
+ },
+ "s227:299": {
+  "src": "c938e7a23d",
+  "en": "Huh...? Don't be ridiculous. {c23.k31}'s a child."
+ },
+ "s227:300": {
+  "src": "9a806e292a",
+  "en": "What part of this man is {c23.k31}?"
+ },
+ "s227:301": {
+  "src": "1e83557f97",
+  "en": "Senpai... Are you serious?"
+ },
+ "s227:302": {
+  "src": "7d7e6753bc",
+  "en": "It's not that I doubt you, but this is a lot different from the {c23.k31} we were looking for..."
+ },
+ "s227:303": {
+  "src": "9648cf82f0",
+  "en": "You might not believe me, but this really is {c23.k31}."
+ },
+ "s227:304": {
+  "src": "18b574526f",
+  "en": "Explain? What should I explain?"
+ },
+ "s227:305": {
+  "src": "26aa8cd80b",
+  "en": "How you suddenly got so big."
+ },
+ "s227:306": {
+  "src": "d0f4a33f33",
+  "en": "Big...? Oh, you mean this form."
+ },
+ "s227:307": {
+  "src": "4f1690bc25",
+  "en": "Yes, the {w471} of the {w475} filled my body, and my shape changed."
+ },
+ "s227:308": {
+  "src": "a263120c07",
+  "en": "(I was surprised at first, too... I guess it's hard to believe.)"
+ },
+ "s227:309": {
+  "src": "c3e6ed8105",
+  "en": "(But if they don't believe me...)"
+ },
+ "s227:310": {
+  "src": "c3bcb7df1e",
+  "en": "(what will happen to {c23.k31}? We couldn't be... separated...)"
+ },
+ "s227:311": {
+  "src": "f75f35cecf",
+  "en": "(No, I don't want that. Anyway, I have to explain it from the beginning...)"
+ },
+ "s227:312": {
+  "src": "a1eb778b4c",
+  "en": "What is the matter? {c23.k21} is lovely with a serious face, too."
+ },
+ "s227:313": {
+  "src": "adde0c0a9b",
+  "en": "Yes. You mean this form. Is {c23.k21} happy, too?"
+ },
+ "s227:314": {
+  "src": "00366a26ea",
+  "en": "My energies have grown, and changed my form."
+ },
+ "s227:315": {
+  "src": "b9363561cd",
+  "en": "It is because {c23.k21} raised the power of the {w471}. Thank you, {c23.k21}."
+ },
+ "s227:316": {
+  "src": "e0ba839780",
+  "en": "Huh... The inside does seem like that {c23.k31}."
+ },
+ "s227:317": {
+  "src": "c1c3f45c4f",
+  "en": "Then let me ask you. What were you doing all by yourself, {c23.k31}?"
+ },
+ "s227:318": {
+  "src": "7b2de190e8",
+  "en": "You're always with the {w479}, and never leave her side."
+ },
+ "s227:319": {
+  "src": "f4914a2944",
+  "en": "Are you really saying... that this is {c23.k31}?"
+ },
+ "s227:320": {
+  "src": "f977017819",
+  "en": "Yeah, that's right."
+ },
+ "s227:321": {
+  "src": "b24da5b49d",
+  "en": "But... if you're {c23.k31}, where were you, and what were you doing?"
+ },
+ "s227:322": {
+  "src": "0bed3b530a",
+  "en": "Is he really {c23.k31}...?"
+ },
+ "s227:323": {
+  "src": "adf05a5043",
+  "en": "But if you're {c23.k31}, why did you suddenly disappear?"
+ },
+ "s227:324": {
+  "src": "bb1cc48bd7",
+  "en": "This is for {c23.k21}."
+ },
+ "s227:325": {
+  "src": "fb09f6139d",
+  "en": "Is this... {w588}?"
+ },
+ "s227:326": {
+  "src": "47b27b2176",
+  "en": "Yes. I picked it up on the beach."
+ },
+ "s227:327": {
+  "src": "7f99a987a8",
+  "en": "I wonder if the {w588} was washed ashore."
+ },
+ "s227:328": {
+  "src": "138b04eaae",
+  "en": "I think so. It has the scent of a faraway sea."
+ },
+ "s227:329": {
+  "src": "b4b3853f9b",
+  "en": "I see. That's rare. But why would you go for {w588}...?"
+ },
+ "s227:330": {
+  "src": "cb12dae095",
+  "en": "Oh, this one's pretty. It's {w588} the color of cherry blossoms."
+ },
+ "s227:331": {
+  "src": "860f1e3bfa",
+  "en": "That's what they call pink coral."
+ },
+ "s227:332": {
+  "src": "16a773903f",
+  "en": "That one has power. It will bring {c23.k21}'s energies into balance, and drive away bad luck."
+ },
+ "s227:333": {
+  "src": "1e16de221a",
+  "en": "Really? I kind of want it, but..."
+ },
+ "s227:334": {
+  "src": "7fa2321af5",
+  "en": "But it looks like it's imported, so it must be expensive."
+ },
+ "s227:335": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s227:336": {
+  "src": "81d90957cf",
+  "en": "Oh! Is it because I said that {w588} was pretty?"
+ },
+ "s227:337": {
+  "src": "12c7e63c32",
+  "en": "You are welcome."
+ },
+ "s227:338": {
+  "src": "3183486964",
+  "en": "I was small until now, and there was nothing that I could do."
+ },
+ "s227:339": {
+  "src": "6d5434456d",
+  "en": "Even so, I wanted to do something."
+ },
+ "s227:340": {
+  "src": "ff67a0fad0",
+  "en": "If only I could grant every one of your wishes."
+ },
+ "s227:341": {
+  "src": "7684239820",
+  "en": "It is smaller than the one they were selling, but please take it."
+ },
+ "s227:342": {
+  "src": "7390f3611f",
+  "en": "Yeah... Thank you."
+ },
+ "s227:343": {
+  "src": "0fceb3bc5a",
+  "en": "Huh...?"
+ },
+ "s227:344": {
+  "src": "25513513bc",
+  "en": "You disappeared, {c23.k31}, so everyone was worried."
+ },
+ "s227:345": {
+  "src": "91b2bb6cab",
+  "en": "Worried? {c23.k21}, too?"
+ },
+ "s227:346": {
+  "src": "3e3df9f25b",
+  "en": "That's right. I didn't know what I'd do if something happened!"
+ },
+ "s227:347": {
+  "src": "45543484fd",
+  "en": "What if... you'd gotten caught up in something awful...?"
+ },
+ "s227:348": {
+  "src": "efc15a605b",
+  "en": "What were you going to do then?"
+ },
+ "s227:349": {
+  "src": "3276206673",
+  "en": "{c23.k21}... You worried about me that much."
+ },
+ "s227:350": {
+  "src": "a72250ab0b",
+  "en": "I am happy."
+ },
+ "s227:351": {
+  "src": "533f16b29d",
+  "en": "Honestly!"
+ },
+ "s227:352": {
+  "src": "6c7da392d7",
+  "en": "I will not disappear. I am at your side."
+ },
+ "s227:353": {
+  "src": "636a7ac6a5",
+  "en": "Yes. I had noticed that it was lying on the beach."
+ },
+ "s227:354": {
+  "src": "72a917ea94",
+  "en": "But if you go off by yourself, we'll be separated, won't we?"
+ },
+ "s227:355": {
+  "src": "e1b902aa30",
+  "en": "Separated?"
+ },
+ "s227:356": {
+  "src": "398fde2a3f",
+  "en": "It means that I won't know where you are."
+ },
+ "s227:357": {
+  "src": "0d8cfad558",
+  "en": "That could never happen."
+ },
+ "s227:358": {
+  "src": "f0be5d47a3",
+  "en": "{c23.k21} is my one and only {w479}."
+ },
+ "s227:359": {
+  "src": "e840a7f920",
+  "en": "I know where {c23.k21} is."
+ },
+ "s227:360": {
+  "src": "1cfb78212c",
+  "en": "{c23.k21} is joined to me, and we will never be parted."
+ },
+ "s227:361": {
+  "src": "62709c54f4",
+  "en": "I can find you wherever you are. In any time and space, however far."
+ },
+ "s227:362": {
+  "src": "a7709084be",
+  "en": "No... What I'm talking about isn't time and space, or anything like that--"
+ },
+ "s227:363": {
+  "src": "a8dedd65a4",
+  "en": "It's {c23.k31}, all right."
+ },
+ "s227:364": {
+  "src": "4c2fa6a92e",
+  "en": "{c23.k24}...? Weren't you doubting {c23.k31}?"
+ },
+ "s227:365": {
+  "src": "3535898e0d",
+  "en": "--No way. Gods and buddhas take all sorts of forms, after all."
+ },
+ "s227:366": {
+  "src": "c6a6565c41",
+  "en": "My eyes aren't so bad that I'd be fooled by a little change in looks."
+ },
+ "s227:367": {
+  "src": "57f15e2695",
+  "en": "...Is this really {w10}?"
+ },
+ "s227:368": {
+  "src": "e9e70ac963",
+  "en": "That's right. He's {c23.k31}, however you look at him, isn't he?"
+ },
+ "s227:369": {
+  "src": "25f6835210",
+  "en": "He doesn't look like {c23.k31}, however I look at him. Nobody could tell!"
+ },
+ "s227:370": {
+  "src": "facbd48357",
+  "en": "But you may well be right."
+ },
+ "s227:371": {
+  "src": "2bd666e293",
+  "en": "There are things about him that are like the {c23.k31} I knew until now."
+ },
+ "s227:372": {
+  "src": "c418252dd9",
+  "en": "I am the same. I am me."
+ },
+ "s227:373": {
+  "src": "da6b6474cf",
+  "en": "All right. You're right, Senpai. He does seem to be that {c23.k31}."
+ },
+ "s227:374": {
+  "src": "5f0d058943",
+  "en": "But..."
+ },
+ "s227:375": {
+  "src": "ca6b1abf61",
+  "en": "But... what?"
+ },
+ "s227:376": {
+  "src": "1c3f3470e3",
+  "en": "No... It's nothing. I just thought that it'd take some time to get used to it."
+ },
+ "s227:377": {
+  "src": "5eec7b065f",
+  "en": "I am me. You will get used to it soon."
+ },
+ "s227:378": {
+  "src": "dcd7c67d29",
+  "en": "Maybe you will, but still..."
+ },
+ "s227:379": {
+  "src": "aa3595c44f",
+  "en": "I did not know. So people cannot sense each other when they are apart."
+ },
+ "s227:380": {
+  "src": "2cb9522d98",
+  "en": "The dragon is joined to the {w479}, so I can sense her, no matter how far away."
+ },
+ "s227:381": {
+  "src": "fd981c30ec",
+  "en": "But people are different. You must not be parted."
+ },
+ "s227:382": {
+  "src": "80d957e3d8",
+  "en": "Yeah. It's fine, as long as you understand."
+ },
+ "s227:383": {
+  "src": "4dbcaae13b",
+  "en": "Come on, everyone's waiting, so let's go back."
+ }
+}

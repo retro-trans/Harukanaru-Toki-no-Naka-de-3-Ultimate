@@ -1,0 +1,650 @@
+{
+ "s508:0": {
+  "src": "ddcd1d2d2f",
+  "en": "{c23.k23} has made up his mind."
+ },
+ "s508:1": {
+  "src": "b0c57cef53",
+  "en": "So everyone's worried after all..."
+ },
+ "s508:2": {
+  "src": "71d68af1dc",
+  "en": "There's no need to worry, right, {c23.k23}?"
+ },
+ "s508:3": {
+  "src": "e5c50e69c4",
+  "en": "You were trying too hard to look cool just now."
+ },
+ "s508:4": {
+  "src": "29f74315ba",
+  "en": "What will you do if nobody comes?"
+ },
+ "s508:5": {
+  "src": "9106cedc89",
+  "en": "They'd all come, even if you didn't say that."
+ },
+ "s508:6": {
+  "src": "14b00ddf00",
+  "en": "{c23.k23}, please hold on to this reverse scale."
+ },
+ "s508:7": {
+  "src": "104497f710",
+  "en": "We'll have to brace ourselves."
+ },
+ "s508:8": {
+  "src": "663ed5891a",
+  "en": "(Was that the reverse scale's power, too?)"
+ },
+ "s508:9": {
+  "src": "104497f710",
+  "en": "We'll have to brace ourselves."
+ },
+ "s508:10": {
+  "src": "14b00ddf00",
+  "en": "{c23.k23}, please hold on to this reverse scale."
+ },
+ "s508:11": {
+  "src": "a5c3e9a650",
+  "en": "But I may be wrong..."
+ },
+ "s508:12": {
+  "src": "4dcbe242dd",
+  "en": "Everyone, thank you for coming."
+ },
+ "s508:13": {
+  "src": "5a59ef38dd",
+  "en": "What's the matter? Calling us together in the middle of the night like this..."
+ },
+ "s508:14": {
+  "src": "5692e59268",
+  "en": "I'm sorry. But there's something that I have to tell you, whatever happens."
+ },
+ "s508:15": {
+  "src": "3636eb0947",
+  "en": "({c23.k23}... He's going to tell everyone that he's going to {w47}.)"
+ },
+ "s508:16": {
+  "src": "68ba9c413f",
+  "en": "The {w47} army is almost upon us."
+ },
+ "s508:17": {
+  "src": "6971b3ff41",
+  "en": "I'm the one who gave them an excuse to attack {w528}."
+ },
+ "s508:18": {
+  "src": "750d04bc92",
+  "en": "I, and no one else, brought the danger of war to {w395}."
+ },
+ "s508:19": {
+  "src": "30e52f78ab",
+  "en": "Even so, blaming yourself won't change a thing."
+ },
+ "s508:20": {
+  "src": "25086b498f",
+  "en": "Yeah, you're right. It isn't enough just to blame myself."
+ },
+ "s508:21": {
+  "src": "12d42cbe32",
+  "en": "So I..."
+ },
+ "s508:22": {
+  "src": "a0281a8018",
+  "en": "I'm going to go to {w47}. To stop {c23.k34}."
+ },
+ "s508:23": {
+  "src": "66ae11e5dd",
+  "en": "No..."
+ },
+ "s508:24": {
+  "src": "fe19e205a7",
+  "en": "After coming all this way..."
+ },
+ "s508:25": {
+  "src": "e2586e7c3b",
+  "en": "don't tell me that you're so soft that you'd cling to brotherly love?"
+ },
+ "s508:26": {
+  "src": "44bc631e94",
+  "en": "You say that, {c23.k24}, but..."
+ },
+ "s508:27": {
+  "src": "47a76545c4",
+  "en": "I see. So you've made up your mind along with him."
+ },
+ "s508:28": {
+  "src": "262e68feaf",
+  "en": "...Are you worried, too?"
+ },
+ "s508:29": {
+  "src": "9d843affd8",
+  "en": "There's no helping it... It must be the result of my own failings until now."
+ },
+ "s508:30": {
+  "src": "cd3be55f8d",
+  "en": "{c23.k21}, {c23.k23}. It is too soon to come to a conclusion."
+ },
+ "s508:31": {
+  "src": "4461d6abf1",
+  "en": "It will not be too late to judge after you have told everyone what you think, to the end."
+ },
+ "s508:32": {
+  "src": "e0aa0a7573",
+  "en": "...Yes. You're right."
+ },
+ "s508:33": {
+  "src": "4a9523b95f",
+  "en": "Yeah. Of course not."
+ },
+ "s508:34": {
+  "src": "4f810d0559",
+  "en": "I don't think that I can make peace with {c23.k34} just like that, either."
+ },
+ "s508:35": {
+  "src": "3665bf8b69",
+  "en": "I'm ready to fight {c23.k34}, too."
+ },
+ "s508:36": {
+  "src": "f586fc82e9",
+  "en": "I'll go to {w47} as if I were going to attack it."
+ },
+ "s508:37": {
+  "src": "a15fa39480",
+  "en": "You've said it outright, haven't you?"
+ },
+ "s508:38": {
+  "src": "d02ad607c2",
+  "en": "If you're that determined, I can't even object to it anymore."
+ },
+ "s508:39": {
+  "src": "9aac90e62a",
+  "en": "Do we have a chance of winning?"
+ },
+ "s508:40": {
+  "src": "6a3f5f9963",
+  "en": "{w47} is the base of the {w245}. I do not think that it can be attacked so easily."
+ },
+ "s508:41": {
+  "src": "b881a9f4c0",
+  "en": "In normal times, it must be impossible to attack {w47}."
+ },
+ "s508:42": {
+  "src": "68251d96b7",
+  "en": "But right now, most of the {w29}s have gone to war here in {w395}."
+ },
+ "s508:43": {
+  "src": "f0cc4ed0ff",
+  "en": "Of course, even so, it can't be taken with any half-hearted force."
+ },
+ "s508:44": {
+  "src": "9ffddadaf4",
+  "en": "That's exactly why--"
+ },
+ "s508:45": {
+  "src": "057c9a83b5",
+  "en": "We'll sneak in with a small number, and go to hit only {c23.k34}, huh?"
+ },
+ "s508:46": {
+  "src": "ba6e549190",
+  "en": "OK. I like that plan."
+ },
+ "s508:47": {
+  "src": "1ccb47dd4b",
+  "en": "It's true that it may be better than facing all of {w47}'s might in {w528}."
+ },
+ "s508:48": {
+  "src": "54fbb59907",
+  "en": "You're right. If that will settle this war... then I'll go, too."
+ },
+ "s508:49": {
+  "src": "e4ea408dba",
+  "en": "Wait. This will be a dangerous battle."
+ },
+ "s508:50": {
+  "src": "87e063855b",
+  "en": "I can't force you to come with me, and it isn't something you can easily decide to join, either."
+ },
+ "s508:51": {
+  "src": "b73c1311b3",
+  "en": "Anyone who thinks that they'd like to come with me..."
+ },
+ "s508:52": {
+  "src": "b200b011c9",
+  "en": "should gather in front of the gate of the {w531} tomorrow morning."
+ },
+ "s508:53": {
+  "src": "19d198357c",
+  "en": "I have to talk to {c23.k43}, too, after all."
+ },
+ "s508:54": {
+  "src": "71f7345e25",
+  "en": "Is there anything you want to ask?"
+ },
+ "s508:55": {
+  "src": "b94ec3a0f3",
+  "en": "It seems not. I'm sorry for taking up your time."
+ },
+ "s508:56": {
+  "src": "989c8c01f2",
+  "en": "I'm sorry that there's so little time, but think about it carefully."
+ },
+ "s508:57": {
+  "src": "5f940cfd09",
+  "en": "--Dismissed."
+ },
+ "s508:58": {
+  "src": "81b49f9bbb",
+  "en": "Wait, {c23.k23}."
+ },
+ "s508:59": {
+  "src": "ad67c4ad54",
+  "en": "What's wrong? You're running after me."
+ },
+ "s508:60": {
+  "src": "44f3aaf909",
+  "en": "{c23.k23}..."
+ },
+ "s508:61": {
+  "src": "a108562f52",
+  "en": "Wh-What are you saying? I wasn't trying to look cool..."
+ },
+ "s508:62": {
+  "src": "5588570167",
+  "en": "I know that. But wasn't it a little theatrical?"
+ },
+ "s508:63": {
+  "src": "dac07a9609",
+  "en": "...Was it?"
+ },
+ "s508:64": {
+  "src": "a803818446",
+  "en": "I just... don't want to drag everyone into what I've decided, whether they like it or not."
+ },
+ "s508:65": {
+  "src": "300fb5613b",
+  "en": "That's all I was thinking."
+ },
+ "s508:66": {
+  "src": "dea7229ad1",
+  "en": "If nobody does, then I don't mind."
+ },
+ "s508:67": {
+  "src": "7d6b733753",
+  "en": "It's a fight between me and {c23.k34}. I can't drag everyone into it by force."
+ },
+ "s508:68": {
+  "src": "2c80db9e4f",
+  "en": "Maybe I'm making you feel uneasy, though..."
+ },
+ "s508:69": {
+  "src": "45592baf9f",
+  "en": "I don't want to repeat what happened when we fled here to {w528}."
+ },
+ "s508:70": {
+  "src": "55b32ea412",
+  "en": "Maybe you're right."
+ },
+ "s508:71": {
+  "src": "7859e98438",
+  "en": "But so that I don't take it for granted, too,"
+ },
+ "s508:72": {
+  "src": "6f7d17df5a",
+  "en": "I wanted them all to have time to think about it calmly."
+ },
+ "s508:73": {
+  "src": "87f5b39b2f",
+  "en": "I worried quite a lot before I made up my mind, too."
+ },
+ "s508:74": {
+  "src": "86a2c90f4a",
+  "en": "Yes... I'm sure that they'll think about it, and still come."
+ },
+ "s508:75": {
+  "src": "5153414ea2",
+  "en": "Yeah. I hope so."
+ },
+ "s508:76": {
+  "src": "e5400698e6",
+  "en": "{c23.k23} had asked everyone to think about joining the attack on {w47}. The night passed, and morning came."
+ },
+ "s508:77": {
+  "src": "4dcb2f759a",
+  "en": "I'd made up my mind to go to {w47}. I headed with {c23.k23} for the promised place-- the gate of the {w531}."
+ },
+ "s508:78": {
+  "src": "4901e975cd",
+  "en": "You're the last to come. Aren't you relaxed?"
+ },
+ "s508:79": {
+  "src": "6420c54017",
+  "en": "Or do the leading actors always make a grand entrance?"
+ },
+ "s508:80": {
+  "src": "80c7c46306",
+  "en": "You're all here already."
+ },
+ "s508:81": {
+  "src": "919bc3ceea",
+  "en": "We didn't even have to think about it."
+ },
+ "s508:82": {
+  "src": "64f05c0676",
+  "en": "From the start, we've all felt the same way."
+ },
+ "s508:83": {
+  "src": "4faecc2766",
+  "en": "... Everyone..."
+ },
+ "s508:84": {
+  "src": "3b3e4b4542",
+  "en": "--Did you all really think about it carefully?"
+ },
+ "s508:85": {
+  "src": "0d0443c555",
+  "en": "It's not that you don't understand how dangerous it is, is it?"
+ },
+ "s508:86": {
+  "src": "1f45025558",
+  "en": "We know very well that it is dangerous."
+ },
+ "s508:87": {
+  "src": "d84273b33b",
+  "en": "Because it is dangerous, we cannot send out only {c23.k21} and {c23.k23}."
+ },
+ "s508:88": {
+  "src": "b0324936d7",
+  "en": "To stand against danger, the {w479} and the {w480} must join their strength together."
+ },
+ "s508:89": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s508:90": {
+  "src": "b1ba357422",
+  "en": "All of them have come here resolved to be your strength."
+ },
+ "s508:91": {
+  "src": "6b3c52ca5f",
+  "en": "A general is one who understands such feelings."
+ },
+ "s508:92": {
+  "src": "0f44fe0ab2",
+  "en": "...You're right, {c23.k29}."
+ },
+ "s508:93": {
+  "src": "8878900929",
+  "en": "Thank you, everyone."
+ },
+ "s508:94": {
+  "src": "4f3b3ca1d1",
+  "en": "I'm glad for you, {c23.k23}."
+ },
+ "s508:95": {
+  "src": "0e0bd5b1f3",
+  "en": "Yeah. Let's go, all of us. To {w47}."
+ },
+ "s508:96": {
+  "src": "d6e7dd12c7",
+  "en": "For that, too, we have to get {c23.k43}'s leave."
+ },
+ "s508:97": {
+  "src": "fa651d9d30",
+  "en": "{c23.k43}, I want you to devote yourself to defending {w528}."
+ },
+ "s508:98": {
+  "src": "123eb0ccd1",
+  "en": "We'll stop {c23.k34}, whatever it takes. Hold out until then."
+ },
+ "s508:99": {
+  "src": "376264639e",
+  "en": "You alone will go to {w47}, without any soldiers? What sort of joke is that?"
+ },
+ "s508:100": {
+  "src": "29592db059",
+  "en": "{c23.k43}."
+ },
+ "s508:101": {
+  "src": "622857ed99",
+  "en": "Do you mean to run from this war with that nonsense?"
+ },
+ "s508:102": {
+  "src": "97ebc70560",
+  "en": "There's no way that we'd think of that!"
+ },
+ "s508:103": {
+  "src": "204213870f",
+  "en": "{c23.k21}, it's fine. As things are, there's no helping it if he suspects us."
+ },
+ "s508:104": {
+  "src": "8d971add97",
+  "en": "Yasuhira, then is it impossible to have your leave for us to set out from {w528}?"
+ },
+ "s508:105": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s508:106": {
+  "src": "097cd675f8",
+  "en": "...Do as you like."
+ },
+ "s508:107": {
+  "src": "cedf1ff5cc",
+  "en": "If you mean to run, you will be of no use in the war even if I keep you here."
+ },
+ "s508:108": {
+  "src": "cbe2a59f3b",
+  "en": "I do not care what those who are not part of our forces do."
+ },
+ "s508:109": {
+  "src": "db4437cd8f",
+  "en": "Can I take that as leave to go from {w528}?"
+ },
+ "s508:110": {
+  "src": "fcb5a2d5b9",
+  "en": "It is no concern of mine. Go and die like dogs, wherever you like."
+ },
+ "s508:111": {
+  "src": "38d61182bc",
+  "en": "All right. I don't intend to die. You, too..."
+ },
+ "s508:112": {
+  "src": "c1a483bbfa",
+  "en": "Until we stop the war, don't lose your life fighting {w47}."
+ },
+ "s508:113": {
+  "src": "3fc3ed5d49",
+  "en": "{c23.k32}."
+ },
+ "s508:114": {
+  "src": "15d1269ff6",
+  "en": "Yes-- I am here, my lord."
+ },
+ "s508:115": {
+  "src": "fec22415f8",
+  "en": "You will go with them."
+ },
+ "s508:116": {
+  "src": "e572adf40c",
+  "en": "If the {w47} side catches them easily, they will not even serve as a diversion."
+ },
+ "s508:117": {
+  "src": "916e88ee9b",
+  "en": "As you command."
+ },
+ "s508:118": {
+  "src": "16c654a47a",
+  "en": "The land routes are held by the {w47} forces."
+ },
+ "s508:119": {
+  "src": "661cb1f440",
+  "en": "To get to {w47}, all we can do is go down the {w620}, and take the sea route to the Kantou."
+ },
+ "s508:120": {
+  "src": "d776f794e2",
+  "en": "Please wait. Everyone, will you not take me with you, too?"
+ },
+ "s508:121": {
+  "src": "35bf0f81b9",
+  "en": "{c23.k32}, don't you have to stay in {w528}?"
+ },
+ "s508:122": {
+  "src": "8b9236cd4b",
+  "en": "No."
+ },
+ "s508:123": {
+  "src": "22ac2e369a",
+  "en": "Did Yasuhira order you to?"
+ },
+ "s508:124": {
+  "src": "fa7e622d12",
+  "en": "Yes. He said that if you were caught easily, you would not even serve as a diversion."
+ },
+ "s508:125": {
+  "src": "4f1297bcf8",
+  "en": "I feel as if he said something really awful about us..."
+ },
+ "s508:126": {
+  "src": "293fb77f3d",
+  "en": "Well, that's the kind of man he is. You won't last if you get annoyed at every little thing."
+ },
+ "s508:127": {
+  "src": "c8f94a028a",
+  "en": "I don't know what he's thinking, but..."
+ },
+ "s508:128": {
+  "src": "86f6e5213a",
+  "en": "it's reassuring to have you come with us, {c23.k32}. We're counting on you."
+ },
+ "s508:129": {
+  "src": "de0b9e5617",
+  "en": "Yes, my lord."
+ },
+ "s508:130": {
+  "src": "61f35b91e7",
+  "en": "I'm glad. Now we can all go to {w47} together."
+ },
+ "s508:131": {
+  "src": "8b73f2c3e7",
+  "en": "If only {c23.k27} were here, it would really be all of us..."
+ },
+ "s508:132": {
+  "src": "21bfa73920",
+  "en": "{c23.k27} is leading the {w47} army."
+ },
+ "s508:133": {
+  "src": "2c6bdfbc0c",
+  "en": "Let's think of it as him taking on the job of drawing the {w29}s away from {w47}."
+ },
+ "s508:134": {
+  "src": "479dce444c",
+  "en": "Y-You're right. I'm sorry for putting a damper on things."
+ },
+ "s508:135": {
+  "src": "49223e64ce",
+  "en": "There's no helping it. So is there nothing left to worry about now?"
+ },
+ "s508:136": {
+  "src": "c714bbfc5d",
+  "en": "Sorry, but I'm going to put a damper on things, too."
+ },
+ "s508:137": {
+  "src": "6621b2354a",
+  "en": "Have you ever heard the name Dakiniten?"
+ },
+ "s508:138": {
+  "src": "88ecaedf8d",
+  "en": "No, I've never heard of it... Is there something about that god?"
+ },
+ "s508:139": {
+  "src": "0424191a32",
+  "en": "They say it's a monster that devoured every one of the {w30} that the {w244} sent to {w47}."
+ },
+ "s508:140": {
+  "src": "e0eaea6bfe",
+  "en": "I hear that some of the {w47} warriors there were eaten, too, before anyone noticed."
+ },
+ "s508:141": {
+  "src": "9ab12e6db8",
+  "en": "Come to think of it, something strange happened when we met {c23.k27}, too..."
+ },
+ "s508:142": {
+  "src": "f1486f3b1e",
+  "en": "In the blink of an eye, everything had changed."
+ },
+ "s508:143": {
+  "src": "e8734c133d",
+  "en": "It was as if time had been cut away."
+ },
+ "s508:144": {
+  "src": "67d2cfc5d1",
+  "en": "{w47} may still have some trump card that we don't know about."
+ },
+ "s508:145": {
+  "src": "9a11ac7b1a",
+  "en": "If we're unlucky, we'll go to {w47}, and come face to face with a monster."
+ },
+ "s508:146": {
+  "src": "c1d49c8845",
+  "en": "...My brother never once told me about something like that. But..."
+ },
+ "s508:147": {
+  "src": "c1993c5af3",
+  "en": "(Dakiniten... {c23.k35}'s here to attack {w528}.)"
+ },
+ "s508:148": {
+  "src": "8a2a6123f5",
+  "en": "(So I think that we'll be all right, but...)"
+ },
+ "s508:149": {
+  "src": "393ea4f4b4",
+  "en": "(Dakiniten... Our enemy may be a god that nobody knows anything about.)"
+ },
+ "s508:150": {
+  "src": "ac5a69c9bc",
+  "en": "(When we met {c23.k27}, {c23.k31} and I were the only ones who were all right, but...)"
+ },
+ "s508:151": {
+  "src": "d67246e262",
+  "en": "This is..."
+ },
+ "s508:152": {
+  "src": "7eafc7de45",
+  "en": "Are you sure? It looks like something precious to you..."
+ },
+ "s508:153": {
+  "src": "295563f9e2",
+  "en": "(Um... How should I explain it?)"
+ },
+ "s508:154": {
+  "src": "3cc90e2559",
+  "en": "It's my charm. So I'd like you to have it for now, {c23.k23}."
+ },
+ "s508:155": {
+  "src": "9972b1db67",
+  "en": "I see..."
+ },
+ "s508:156": {
+  "src": "0b16c6d3a0",
+  "en": "If it's the {w477}'s charm, we may even be able to beat this Dakiniten."
+ },
+ "s508:157": {
+  "src": "e4f1d2a9c0",
+  "en": "I'll take good care of it."
+ },
+ "s508:158": {
+  "src": "1415fcb0bc",
+  "en": "(Because {c23.k23}'s the key to this battle...)"
+ },
+ "s508:159": {
+  "src": "70d0926eaa",
+  "en": "What's wrong, {c23.k21}? Is something bothering you?"
+ },
+ "s508:160": {
+  "src": "501a6ab22c",
+  "en": "No, it's nothing."
+ },
+ "s508:161": {
+  "src": "6f4eb8cfac",
+  "en": "All we can do now is go forward. We're heading for {w47}."
+ }
+}

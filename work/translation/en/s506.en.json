@@ -1,0 +1,662 @@
+{
+ "s506:0": {
+  "src": "fc8643b873",
+  "en": "I came to hear how {c23.k27} really feels."
+ },
+ "s506:1": {
+  "src": "99615d92b9",
+  "en": "I came to see if {c23.k27}'s really our enemy."
+ },
+ "s506:2": {
+  "src": "b3da414e90",
+  "en": "I don't want to fight {c23.k27}. I came to talk."
+ },
+ "s506:3": {
+  "src": "9b874a1eb3",
+  "en": "Wh-What should I do?!"
+ },
+ "s506:4": {
+  "src": "02daa7aa01",
+  "en": "All we can do now is fight, and run."
+ },
+ "s506:5": {
+  "src": "4b11fd4f3a",
+  "en": "You mustn't draw your sword."
+ },
+ "s506:6": {
+  "src": "0214df7d7b",
+  "en": "There's no time to waver! Hurry, your sword!"
+ },
+ "s506:7": {
+  "src": "3188118a74",
+  "en": "I wonder if {c23.k27}'s at the end of this road."
+ },
+ "s506:8": {
+  "src": "84285c2ee9",
+  "en": "But, {c23.k21}... The road..."
+ },
+ "s506:9": {
+  "src": "2c11bbee5a",
+  "en": "What should we do? We can't tell which way he went."
+ },
+ "s506:10": {
+  "src": "b8a923d1fa",
+  "en": "(There are tracks on both of the roads...)"
+ },
+ "s506:11": {
+  "src": "8e4053e4cb",
+  "en": "We have no choice but to split into two groups."
+ },
+ "s506:12": {
+  "src": "289013a4f9",
+  "en": "Then we will take this road."
+ },
+ "s506:13": {
+  "src": "ad9f97aa81",
+  "en": "{c23.k28}, {c23.k29}..."
+ },
+ "s506:14": {
+  "src": "579ffe26f3",
+  "en": "Do not worry. If we find {c23.k27}, we will come and tell you."
+ },
+ "s506:15": {
+  "src": "ed02266277",
+  "en": "Please do."
+ },
+ "s506:16": {
+  "src": "6d07eb09aa",
+  "en": "...{w47}'s camp should be somewhere around here. Be careful."
+ },
+ "s506:17": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s506:18": {
+  "src": "8be3e6bcdb",
+  "en": "...Then let's go, too."
+ },
+ "s506:19": {
+  "src": "3bd1e093df",
+  "en": "It is a quiet night, is it not? There is no sign of anyone."
+ },
+ "s506:20": {
+  "src": "4476ee17c8",
+  "en": "No... I wonder about that."
+ },
+ "s506:21": {
+  "src": "dc132185a7",
+  "en": "{c36}(...We're being followed. So it is {c23.k23}...)"
+ },
+ "s506:22": {
+  "src": "fe3dd36404",
+  "en": "Lord Kajiwara?"
+ },
+ "s506:23": {
+  "src": "dd6c0dcf0b",
+  "en": "Someone's following us from {w528}."
+ },
+ "s506:24": {
+  "src": "dea5d8f683",
+  "en": "Bring some men from the camp."
+ },
+ "s506:25": {
+  "src": "a5a61623d4",
+  "en": "What do you mean to do, Lord Kajiwara?"
+ },
+ "s506:26": {
+  "src": "4891269ccf",
+  "en": "I'll hold them up here. Go on ahead."
+ },
+ "s506:27": {
+  "src": "544fc9c004",
+  "en": "--Yes, my lord!"
+ },
+ "s506:28": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s506:29": {
+  "src": "77be100941",
+  "en": "{c23.k27}!"
+ },
+ "s506:30": {
+  "src": "30d572dbe3",
+  "en": "{c19}{c23.k21}. What did you come here for?"
+ },
+ "s506:31": {
+  "src": "b3ce23694b",
+  "en": "Isn't it obvious? I came to talk with you, {c23.k27}."
+ },
+ "s506:32": {
+  "src": "c034df3cd4",
+  "en": "What about, at this point?"
+ },
+ "s506:33": {
+  "src": "14e80e6fbb",
+  "en": "\"At this point\"...? We--"
+ },
+ "s506:34": {
+  "src": "3f4e07b1b9",
+  "en": "{c23.k27}, you don't really mean... to fight us, do you?"
+ },
+ "s506:35": {
+  "src": "6391a012a9",
+  "en": "{c23.k21}, {c23.k30}."
+ },
+ "s506:36": {
+  "src": "21009fd57c",
+  "en": "I'm sorry, but I'm not as indecisive as you're hoping."
+ },
+ "s506:37": {
+  "src": "3dbd9841b5",
+  "en": "{c23.k27}, isn't there any room to talk?"
+ },
+ "s506:38": {
+  "src": "779880c370",
+  "en": "Do you think there is?"
+ },
+ "s506:39": {
+  "src": "00595dfac2",
+  "en": "I came to {w395} to fight, as the {w296} of the {w245}."
+ },
+ "s506:40": {
+  "src": "cb46595c38",
+  "en": "It looks like you still don't understand."
+ },
+ "s506:41": {
+  "src": "47eeffe43c",
+  "en": "You can't stop a fight just by saying that you don't want to fight."
+ },
+ "s506:42": {
+  "src": "c4c3828b22",
+  "en": "You mean that we are powerless if we only wish for it..."
+ },
+ "s506:43": {
+  "src": "2ea91e1d84",
+  "en": "Yeah, that's right."
+ },
+ "s506:44": {
+  "src": "a107feeadc",
+  "en": "I'm {c23.k34}'s {w29}. In other words, I'm your enemy."
+ },
+ "s506:45": {
+  "src": "45520d689e",
+  "en": "We were your friends... Will you really--"
+ },
+ "s506:46": {
+  "src": "1fd7a7cd77",
+  "en": "You know it, too. I'm not one of the {w480} anymore."
+ },
+ "s506:47": {
+  "src": "fec820b3a8",
+  "en": "If {c23.k34} orders it, I'll fight you. That's all."
+ },
+ "s506:48": {
+  "src": "176e756e74",
+  "en": "{c23.k27}... I never thought that you were such a heartless man, {c23.k27}..."
+ },
+ "s506:49": {
+  "src": "4d5477c3f7",
+  "en": "{c23.k27}, did {c23.k34}... did {w278} order you to attack {w395}?"
+ },
+ "s506:50": {
+  "src": "2d4bdf459a",
+  "en": "Not only to capture me, but to start a war in this land?"
+ },
+ "s506:51": {
+  "src": "938cefe878",
+  "en": "{c23.k34} wants {w395}."
+ },
+ "s506:52": {
+  "src": "60c1cf4c4f",
+  "en": "You must have heard what I told {c23.k44} this afternoon."
+ },
+ "s506:53": {
+  "src": "c88a349b2e",
+  "en": "Is that truly {w278}'s will?"
+ },
+ "s506:54": {
+  "src": "bf4e09a873",
+  "en": "Are you only going to obey it?"
+ },
+ "s506:55": {
+  "src": "1a450038b1",
+  "en": "Yeah. Do you despise me?"
+ },
+ "s506:56": {
+  "src": "8415a77c8e",
+  "en": "...No. You must be a fine {w29}."
+ },
+ "s506:57": {
+  "src": "f20d935f53",
+  "en": "I have no right to blame you. If I'm to blame anyone--"
+ },
+ "s506:58": {
+  "src": "a2240bf1ee",
+  "en": "it's {c23.k34}."
+ },
+ "s506:59": {
+  "src": "4a78b1e5a4",
+  "en": "If you're going to stand against {c23.k34}, I can't let you all go."
+ },
+ "s506:60": {
+  "src": "ce44bead04",
+  "en": "Stop it, {c23.k27}."
+ },
+ "s506:61": {
+  "src": "4420005369",
+  "en": "There's no way that you can take on all of us alone."
+ },
+ "s506:62": {
+  "src": "52fc963757",
+  "en": "Who said that I was alone?"
+ },
+ "s506:63": {
+  "src": "b34c44e904",
+  "en": "Lord Kajiwara! We have come to aid you."
+ },
+ "s506:64": {
+  "src": "2fb15450f3",
+  "en": "Kagetoki...!"
+ },
+ "s506:65": {
+  "src": "ebb943f829",
+  "en": "When it comes to war--"
+ },
+ "s506:66": {
+  "src": "9e0a6362e0",
+  "en": "I'm someone who arranges things so that I can win before the fight starts."
+ },
+ "s506:67": {
+  "src": "62c48f688c",
+  "en": "I don't have a gift for seizing victory in the middle of a fight, like {c23.k23}."
+ },
+ "s506:68": {
+  "src": "fe4c174451",
+  "en": "...I never thought that we'd fight {c23.k27} in a place like this."
+ },
+ "s506:69": {
+  "src": "97dae233c7",
+  "en": "We're surrounded. All we can do is break through."
+ },
+ "s506:70": {
+  "src": "a9febbd592",
+  "en": "{c23.k23}! You, too, please get ready, quickly."
+ },
+ "s506:71": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s506:72": {
+  "src": "56717b1ec4",
+  "en": "{c23.k23}!!"
+ },
+ "s506:73": {
+  "src": "566366bd92",
+  "en": "Don't panic! Calm down."
+ },
+ "s506:74": {
+  "src": "43cfb0ce3a",
+  "en": "{c23.k21}, don't forget. We came here ready for this, didn't we?"
+ },
+ "s506:75": {
+  "src": "abefacf9ef",
+  "en": "He's right. There's no other way."
+ },
+ "s506:76": {
+  "src": "762e7d3384",
+  "en": "All right. We came to see {c23.k27}, ready for this to happen, too."
+ },
+ "s506:77": {
+  "src": "ffeaede970",
+  "en": "If you draw your sword, it'll be a fight. Then there's no turning back anymore."
+ },
+ "s506:78": {
+  "src": "eaee8dd015",
+  "en": "The fight started a long time ago."
+ },
+ "s506:79": {
+  "src": "4ff94a99ef",
+  "en": "How good it would be, if talking could settle it..."
+ },
+ "s506:80": {
+  "src": "910f9247f6",
+  "en": "--But if I don't draw my sword now, I'll put everyone... and you, in danger."
+ },
+ "s506:81": {
+  "src": "bd950ebd0c",
+  "en": "Yeah, that's right. It's like you say. This is no time to waver."
+ },
+ "s506:82": {
+  "src": "ebf77c9129",
+  "en": "--{c23.k27}, if that's what you want, then I'll fight you in earnest, too."
+ },
+ "s506:83": {
+  "src": "0faa911051",
+  "en": "Hmph. Even Lord Kurou is but a few against many. Drop the bluster."
+ },
+ "s506:84": {
+  "src": "62f6cb0138",
+  "en": "Lord Kajiwara. Shall we shoot them where they stand?"
+ },
+ "s506:85": {
+  "src": "53ba1c7a50",
+  "en": "No, I'd like to capture them if I can."
+ },
+ "s506:86": {
+  "src": "02be2d769a",
+  "en": "{c23.k23}, as strong as you all are, you might break through us and get away."
+ },
+ "s506:87": {
+  "src": "b9c51eff08",
+  "en": "But we have the numbers. You won't get through unhurt."
+ },
+ "s506:88": {
+  "src": "24d3bc1d60",
+  "en": "Give up, and surrender. If your friends' lives matter to you."
+ },
+ "s506:89": {
+  "src": "815883cec1",
+  "en": "My friends do matter to me. That's why-- I'll fight."
+ },
+ "s506:90": {
+  "src": "7987e60ecd",
+  "en": "Oh, my. That is {c23.k23} for you. How brave."
+ },
+ "s506:91": {
+  "src": "297dd642a2",
+  "en": "That voice--"
+ },
+ "s506:92": {
+  "src": "c738300351",
+  "en": "So even {c23.k35} came..."
+ },
+ "s506:93": {
+  "src": "664f00dab5",
+  "en": "Good evening. I am taking part in the attack on {w395}, too."
+ },
+ "s506:94": {
+  "src": "9fbb8722b7",
+  "en": "{c23.k34} said that it would be cruel to make {c23.k27} fight all alone."
+ },
+ "s506:95": {
+  "src": "dd7cea3e81",
+  "en": "There is no need to trouble you here, {c23.k35}."
+ },
+ "s506:96": {
+  "src": "c7eefce383",
+  "en": "Please leave it to me."
+ },
+ "s506:97": {
+  "src": "c4a55e7623",
+  "en": "Oh, there is no need to hold back."
+ },
+ "s506:98": {
+  "src": "eec46fed46",
+  "en": "It seems that you want to take them alive, {c23.k27}, so I shall help you."
+ },
+ "s506:99": {
+  "src": "10bec394e6",
+  "en": "This is..."
+ },
+ "s506:100": {
+  "src": "a293edf7c6",
+  "en": "(--! With Dakiniten's power...)"
+ },
+ "s506:101": {
+  "src": "4a04cc2963",
+  "en": "(What?! What on earth is happening?!)"
+ },
+ "s506:102": {
+  "src": "a8cf5ad7b8",
+  "en": "Hehehe. We may be taking them alive, but--"
+ },
+ "s506:103": {
+  "src": "9a981cac36",
+  "en": "only the rebel {c23.k23} cannot be forgiven. He shall die."
+ },
+ "s506:104": {
+  "src": "ce942510f4",
+  "en": "{c23.k23}! Look out!"
+ },
+ "s506:105": {
+  "src": "7063568746",
+  "en": "Ugh...!"
+ },
+ "s506:106": {
+  "src": "f6d78af800",
+  "en": "Oh, my. Do you mean to protect him?"
+ },
+ "s506:107": {
+  "src": "26290b9ef5",
+  "en": "Ngh..."
+ },
+ "s506:108": {
+  "src": "5670845434",
+  "en": "Hehe, how truly fragile you are."
+ },
+ "s506:109": {
+  "src": "aabf6b7e2a",
+  "en": "{w473}, who freely crosses the flow of time and space, is beyond my arts."
+ },
+ "s506:110": {
+  "src": "09a9a17909",
+  "en": "But if I just get rid of you, then I am the one who rules this space."
+ },
+ "s506:111": {
+  "src": "df08115813",
+  "en": "And after that, all will go as I please--"
+ },
+ "s506:112": {
+  "src": "8d8279ce65",
+  "en": "(She hasn't noticed that I can move. Her guard's down.)"
+ },
+ "s506:113": {
+  "src": "ac32e9b87e",
+  "en": "{w473}, if I just silence you, I win."
+ },
+ "s506:114": {
+  "src": "9d7182c02f",
+  "en": "(If I do it now--!!)"
+ },
+ "s506:115": {
+  "src": "424671faec",
+  "en": "{c23.k35}, I won't let you have your way!"
+ },
+ "s506:116": {
+  "src": "7d9b102940",
+  "en": "...! Oh, my. {c23.k21}."
+ },
+ "s506:117": {
+  "src": "28b0ff6f93",
+  "en": "You, too, are beyond the {w246} of the human world. I took you too lightly..."
+ },
+ "s506:118": {
+  "src": "6da9c05bb5",
+  "en": "{c23.k35}?! She disappeared...?"
+ },
+ "s506:119": {
+  "src": "b65ead5ff7",
+  "en": "{c23.k21}... What happened?"
+ },
+ "s506:120": {
+  "src": "db6339bbc6",
+  "en": "{w255}?! Where is {w255}--?!"
+ },
+ "s506:121": {
+  "src": "eb9606769d",
+  "en": "Whatever it was, now's our chance to run. Come on, everyone!"
+ },
+ "s506:122": {
+  "src": "f5cbf36665",
+  "en": "But {c23.k31} is... Are you all right? Can you run?"
+ },
+ "s506:123": {
+  "src": "2a0c14d93e",
+  "en": "I am... all right. Do not worry about me. {c23.k21}, let us flee for now."
+ },
+ "s506:124": {
+  "src": "9b20da62d2",
+  "en": "Okay!"
+ },
+ "s506:125": {
+  "src": "0ea39228b0",
+  "en": "Ngh... Do not let Lord Kurou's party escape!"
+ },
+ "s506:126": {
+  "src": "250ffabd95",
+  "en": "Uwaaah!"
+ },
+ "s506:127": {
+  "src": "127f2f54f3",
+  "en": "{c23.k21}, run, all of you. I will follow soon."
+ },
+ "s506:128": {
+  "src": "1ecb0b7181",
+  "en": "I-It's an {w379}!"
+ },
+ "s506:129": {
+  "src": "6194560f55",
+  "en": "--{c23.k21}!"
+ },
+ "s506:130": {
+  "src": "cad02c90b1",
+  "en": "I'm glad that we all met up. Now, let's get out of here while we can."
+ },
+ "s506:131": {
+  "src": "f42c4adcc3",
+  "en": "Lord Kajiwara, forgive me. Both Lord Kurou and that {w379} have escaped us."
+ },
+ "s506:132": {
+  "src": "99bf71dd85",
+  "en": "...There's no helping it. Too many things happened that we didn't expect."
+ },
+ "s506:133": {
+  "src": "a330e4a384",
+  "en": "Oh, my. Am I one of the \"things that you didn't expect,\" too, I wonder?"
+ },
+ "s506:134": {
+  "src": "53af553966",
+  "en": "{c23.k35}, you are safe."
+ },
+ "s506:135": {
+  "src": "6d29135a84",
+  "en": "Yes. As you can see."
+ },
+ "s506:136": {
+  "src": "7f47592297",
+  "en": "I expected it of {w473}. But I did not think that even the {w477} could move..."
+ },
+ "s506:137": {
+  "src": "fd2bac521a",
+  "en": "{c23.k35}...?"
+ },
+ "s506:138": {
+  "src": "0bfe7e0255",
+  "en": "We've finally made it back to the town of {w528}."
+ },
+ "s506:139": {
+  "src": "8b2022e2ad",
+  "en": "We should be all right now that we've gotten this far, shouldn't we?"
+ },
+ "s506:140": {
+  "src": "efbd35bfc1",
+  "en": "Yes. There is no one after us anymore."
+ },
+ "s506:141": {
+  "src": "e7513f583b",
+  "en": "Thank goodness! {c23.k29}, you're safe!"
+ },
+ "s506:142": {
+  "src": "686b4ef765",
+  "en": "Of course."
+ },
+ "s506:143": {
+  "src": "682caa795d",
+  "en": "At the end of the road that we took, there was a {w47} camp."
+ },
+ "s506:144": {
+  "src": "a2d5eb8351",
+  "en": "I see. How large was it?"
+ },
+ "s506:145": {
+  "src": "1c29078313",
+  "en": "I do not think that it was large."
+ },
+ "s506:146": {
+  "src": "0bcf8c3a57",
+  "en": "The unit that is here now must be to guard {c23.k27}, the messenger, and to scout {w395}."
+ },
+ "s506:147": {
+  "src": "23271bcea3",
+  "en": "Then it doesn't mean that war is about to start just like this, does it?"
+ },
+ "s506:148": {
+  "src": "bee1378b4b",
+  "en": "No."
+ },
+ "s506:149": {
+  "src": "247ce43800",
+  "en": "But it seemed that they were surveying the land, too. I cannot think that there will be no war."
+ },
+ "s506:150": {
+  "src": "50fd2651ab",
+  "en": "They're getting ready to invade {w528}... and even for the time when they'll rule it, I'm sure."
+ },
+ "s506:151": {
+  "src": "d04713353a",
+  "en": "{c23.k27}... no, {c23.k34} is serious."
+ },
+ "s506:152": {
+  "src": "cc83e83a91",
+  "en": "({c23.k35}... We may have to fight Dakiniten, too.)"
+ },
+ "s506:153": {
+  "src": "02e17c54d5",
+  "en": "(I'm sure that it was the power of {w226} that let me move just now.)"
+ },
+ "s506:154": {
+  "src": "30fc9bddc9",
+  "en": "If there's going to be a fight... I'm worried about what happened with {c23.k35}, too."
+ },
+ "s506:155": {
+  "src": "d140d44b6a",
+  "en": "You mean right before we escaped."
+ },
+ "s506:156": {
+  "src": "197a24de97",
+  "en": "To me, it looked as if Senpai and {c23.k31} moved in an instant..."
+ },
+ "s506:157": {
+  "src": "6c5fd7f528",
+  "en": "So that's what it looked like to everyone..."
+ },
+ "s506:158": {
+  "src": "d5a905c4d6",
+  "en": "{c23.k31}, do you know what it was?"
+ },
+ "s506:159": {
+  "src": "d33534b8ba",
+  "en": "Time and space were being twisted. The flow of time and space had left its {w246}."
+ },
+ "s506:160": {
+  "src": "c61c081763",
+  "en": "How can {c23.k35} do a thing like that...?"
+ },
+ "s506:161": {
+  "src": "5f0df1e3cf",
+  "en": "What is this noise...?"
+ },
+ "s506:162": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s506:163": {
+  "src": "423214cdfb",
+  "en": "No... I think that it is too noisy for so late at night."
+ },
+ "s506:164": {
+  "src": "e0b671e5a3",
+  "en": "It sure is strange."
+ }
+}

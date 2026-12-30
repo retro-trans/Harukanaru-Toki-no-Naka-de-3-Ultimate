@@ -1,0 +1,397 @@
+{
+ "s093:0": {
+  "src": "2823079424",
+  "en": "I'll pretend I didn't see it..."
+ },
+ "s093:1": {
+  "src": "8f1fcea708",
+  "en": "Maybe I'll ask him later... in a roundabout way."
+ },
+ "s093:2": {
+  "src": "8c04a47157",
+  "en": "I'm sorry! I just have to know."
+ },
+ "s093:3": {
+  "src": "73b16b34fe",
+  "en": "(They're talking about marriage?!)"
+ },
+ "s093:4": {
+  "src": "9491e159a2",
+  "en": "(They're talking about retiring...)"
+ },
+ "s093:5": {
+  "src": "6a9448a9dd",
+  "en": "(A secret conversation?)"
+ },
+ "s093:6": {
+  "src": "e8f5384ad4",
+  "en": "What lovely weather. How about it? Shall we rest here for a while?"
+ },
+ "s093:7": {
+  "src": "5c440d3646",
+  "en": "There's shade under the trees here, too."
+ },
+ "s093:8": {
+  "src": "af9e6548a0",
+  "en": "This is sacred ground, so I don't think any {w30} will attack us."
+ },
+ "s093:9": {
+  "src": "532dba1632",
+  "en": "Right. We can't let the heat get to us. Let's rest for a couple of hours."
+ },
+ "s093:10": {
+  "src": "44fe3dcb07",
+  "en": "At {c23.k25}'s suggestion, we took a break at {w94}."
+ },
+ "s093:11": {
+  "src": "6101926982",
+  "en": "Praying at the main hall, practicing with the sword in a corner of the grounds..."
+ },
+ "s093:12": {
+  "src": "e382b0e5a2",
+  "en": "Everyone seemed to be spending their free time in their own way."
+ },
+ "s093:13": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s093:14": {
+  "src": "2a8e9866e6",
+  "en": "I think it was only by chance that I saw it."
+ },
+ "s093:15": {
+  "src": "2b48e87e39",
+  "en": "{c23.k25} slipped into the shrine woods as if to avoid being seen, and I was the only one who noticed."
+ },
+ "s093:16": {
+  "src": "69cbdc73ea",
+  "en": "But... it's none of my business."
+ },
+ "s093:17": {
+  "src": "3b4e32bc23",
+  "en": "It's not like we're all that close."
+ },
+ "s093:18": {
+  "src": "b015bfd799",
+  "en": "I'm curious... Why was {c23.k25} avoiding people like that?"
+ },
+ "s093:19": {
+  "src": "c23165bd4e",
+  "en": "But I'd feel guilty if I followed him..."
+ },
+ "s093:20": {
+  "src": "c969a01d56",
+  "en": "First... I'll keep watch until he comes out of the woods."
+ },
+ "s093:21": {
+  "src": "4ae5bf8542",
+  "en": "{c23.k25} is taking a long time... Our break's going to be over."
+ },
+ "s093:22": {
+  "src": "a81c4df7af",
+  "en": "Hmm, what nice weather..."
+ },
+ "s093:23": {
+  "src": "057aa91d62",
+  "en": "I'm getting... sleepy."
+ },
+ "s093:24": {
+  "src": "3508412d2a",
+  "en": "{c23.k21}, please wake up."
+ },
+ "s093:25": {
+  "src": "be7029b19e",
+  "en": "So this is where you were."
+ },
+ "s093:26": {
+  "src": "dcd3b380c8",
+  "en": "Huh...? Oh... Ben... kei?"
+ },
+ "s093:27": {
+  "src": "464c47b0da",
+  "en": "Yes, it's me. Come, everyone is waiting."
+ },
+ "s093:28": {
+  "src": "17bf7e8fa2",
+  "en": "Y-Yes... Um... what were you doing in the woods?"
+ },
+ "s093:29": {
+  "src": "0abdc1e970",
+  "en": "Oh, I heard the song of an unusual bird, so I went to look for it."
+ },
+ "s093:30": {
+  "src": "171b1c1ff3",
+  "en": "What about it?"
+ },
+ "s093:31": {
+  "src": "ef0fe8d4e4",
+  "en": "No... It's nothing."
+ },
+ "s093:32": {
+  "src": "563fbb71d8",
+  "en": "(Hmm... I messed up...)"
+ },
+ "s093:33": {
+  "src": "6a48c9de92",
+  "en": "{c23.k25} must have his own reasons.",
+  "drop": [
+   "{c23.k25}"
+  ]
+ },
+ "s093:34": {
+  "src": "dee5982089",
+  "en": "Don't worry about it, don't worry about it."
+ },
+ "s093:35": {
+  "src": "aa813bd941",
+  "en": "Haah..."
+ },
+ "s093:36": {
+  "src": "01e43f8ae9",
+  "en": "I decided to follow him, but... I lost sight of him right away..."
+ },
+ "s093:37": {
+  "src": "4c86df1d5c",
+  "en": "I guess I can't get away with doing something bad after all."
+ },
+ "s093:38": {
+  "src": "a74a43f74c",
+  "en": "Maybe I should go back to {w94} before I get lost..."
+ },
+ "s093:40": {
+  "src": "2f0760704b",
+  "en": "...Once... to Kiyomori..."
+ },
+ "s093:41": {
+  "src": "661fe68664",
+  "en": "You... haven't you learned your lesson yet?"
+ },
+ "s093:43": {
+  "src": "0aa1491cea",
+  "en": "Believe it or not... I'm bad at... After all..."
+ },
+ "s093:45": {
+  "src": "a84e73ce3f",
+  "en": "Hah... You're the one who... drove me into retirement."
+ },
+ "s093:47": {
+  "src": "dced35976f",
+  "en": "So you're still... about that."
+ },
+ "s093:49": {
+  "src": "64c581501d",
+  "en": "That's why... the protection of... I..."
+ },
+ "s093:51": {
+  "src": "1e8a3168e4",
+  "en": "I don't hold a grudge... but... not even three days..."
+ },
+ "s093:53": {
+  "src": "9109fed63d",
+  "en": "I don't need that long. One day... No, half a day would be..."
+ },
+ "s093:54": {
+  "src": "6a978e37a4",
+  "en": "Is that someone's voice? Could it be...? Okay. I'll try to get a little closer."
+ },
+ "s093:55": {
+  "src": "f96e17e867",
+  "en": "You must have a girl or two who worries about you."
+ },
+ "s093:56": {
+  "src": "7164e3ad0a",
+  "en": "Stop being as reckless as you used to be."
+ },
+ "s093:57": {
+  "src": "51e6ac5ba1",
+  "en": "I think we were both reckless."
+ },
+ "s093:58": {
+  "src": "b04853b4e0",
+  "en": "But I've settled down."
+ },
+ "s093:59": {
+  "src": "f2c4bb8ae5",
+  "en": "Why don't you find yourself a wife and settle down in {w48}, too?"
+ },
+ "s093:60": {
+  "src": "89e9009793",
+  "en": "Quit drifting around forever, siding with the likes of the {w245}."
+ },
+ "s093:61": {
+  "src": "bb5c6ea4ae",
+  "en": "(Could this be about {c23.k25}'s...?)"
+ },
+ "s093:62": {
+  "src": "81bf29b7fa",
+  "en": "You really aren't a nice man..."
+ },
+ "s093:63": {
+  "src": "ac0fad66c4",
+  "en": "You know that she's listening, and you're saying these things for her to hear."
+ },
+ "s093:64": {
+  "src": "99ab4ba2ec",
+  "en": "Look, you've startled her. Heh."
+ },
+ "s093:65": {
+  "src": "81bf29b7fa",
+  "en": "You really aren't a nice man..."
+ },
+ "s093:66": {
+  "src": "ac0fad66c4",
+  "en": "You know that she's listening, and you're saying these things for her to hear."
+ },
+ "s093:67": {
+  "src": "25a98056cd",
+  "en": "Now she's gotten the wrong idea."
+ },
+ "s093:68": {
+  "src": "81bf29b7fa",
+  "en": "You really aren't a nice man..."
+ },
+ "s093:69": {
+  "src": "ac0fad66c4",
+  "en": "You know that she's listening, and you're saying these things for her to hear."
+ },
+ "s093:70": {
+  "src": "fe15e7ea81",
+  "en": "Although... you put it in such a roundabout way that she doesn't seem to have understood."
+ },
+ "s093:71": {
+  "src": "b8552b9991",
+  "en": "Come, please come out, {c23.k21}."
+ },
+ "s093:72": {
+  "src": "df8d7a5437",
+  "en": "(Ugh... Did he know I was here all along?)"
+ },
+ "s093:73": {
+  "src": "6bae3dc743",
+  "en": "Eavesdropping? What a naughty girl you are, {c23.k21}."
+ },
+ "s093:74": {
+  "src": "08ef59e245",
+  "en": "I'm really sorry. I won't do it again..."
+ },
+ "s093:75": {
+  "src": "6393f6c074",
+  "en": "Hmm... When you apologize so honestly, I have no choice but to forgive you."
+ },
+ "s093:76": {
+  "src": "5ce94eaedb",
+  "en": "I don't mean to blame you. Please don't look so guilty."
+ },
+ "s093:77": {
+  "src": "2b77d044f9",
+  "en": "It's just that... let me see..."
+ },
+ "s093:78": {
+  "src": "0add1a6dc7",
+  "en": "If you go around eavesdropping, you may find that you can't turn back."
+ },
+ "s093:79": {
+  "src": "4ebafaecd0",
+  "en": "That is what worries me."
+ },
+ "s093:80": {
+  "src": "fe07f395e7",
+  "en": "You're right..."
+ },
+ "s093:81": {
+  "src": "17aaec7293",
+  "en": "Hey, now. Look who's giving the big lecture."
+ },
+ "s093:82": {
+  "src": "c9e83a0a74",
+  "en": "You're the one who was always eavesdropping in the old days, Benkei. Eh?"
+ },
+ "s093:83": {
+  "src": "1a8eb32fca",
+  "en": "Hahaha, I have no answer to that."
+ },
+ "s093:84": {
+  "src": "59cbc41fd2",
+  "en": "He used to go in and out of the {w244} residence in {w46}."
+ },
+ "s093:85": {
+  "src": "faf636f4be",
+  "en": "Passing himself off as an apothecary."
+ },
+ "s093:86": {
+  "src": "9ff9f43724",
+  "en": "\"Passing myself off\" is a terrible way to put it."
+ },
+ "s093:87": {
+  "src": "f207000cf7",
+  "en": "I did my work as an apothecary properly."
+ },
+ "s093:88": {
+  "src": "67daf0a488",
+  "en": "I merely had them tell me various stories while I was at it."
+ },
+ "s093:89": {
+  "src": "827171b6d8",
+  "en": "What do you mean by various stories...?"
+ },
+ "s093:90": {
+  "src": "64e63c34fb",
+  "en": "Information on the {w244}."
+ },
+ "s093:91": {
+  "src": "8e0c50f772",
+  "en": "By then, he'd already joined the {w245}, following that kid called Kurou."
+ },
+ "s093:92": {
+  "src": "0d3a171871",
+  "en": "On {w278}'s orders, I was looking into what the {w244} were doing in {w46}."
+ },
+ "s093:93": {
+  "src": "16f005d8bb",
+  "en": "Everyone saw me as nothing but an apothecary who'd once been a {w353}."
+ },
+ "s093:94": {
+  "src": "6f97f889d2",
+  "en": "That's exactly why I know that prying into people's secrets is dangerous."
+ },
+ "s093:95": {
+  "src": "639ed4b424",
+  "en": "Please don't make me worry too much."
+ },
+ "s093:96": {
+  "src": "924d2a1abe",
+  "en": "...Okay."
+ },
+ "s093:97": {
+  "src": "96411e3857",
+  "en": "Come. Please stop thinking about it."
+ },
+ "s093:98": {
+  "src": "42da7d5f26",
+  "en": "I'm honestly happy that you wanted to know about me."
+ },
+ "s093:99": {
+  "src": "fc2f327f8f",
+  "en": "Huh...? Oh... Okay."
+ },
+ "s093:100": {
+  "src": "9857c91115",
+  "en": "Don't you two look cozy. Well, I'd better not get in the way."
+ },
+ "s093:101": {
+  "src": "559dc79e9e",
+  "en": "Um... who was that just now?"
+ },
+ "s093:102": {
+  "src": "88230c11f6",
+  "en": "My older brother."
+ },
+ "s093:103": {
+  "src": "e67c9004d1",
+  "en": "He has influence with the {w251}, so I asked for their cooperation and so on, but..."
+ },
+ "s093:104": {
+  "src": "80fa826961",
+  "en": "He insisted that it's up to the {w252}, so it seems he won't be of any help."
+ }
+}

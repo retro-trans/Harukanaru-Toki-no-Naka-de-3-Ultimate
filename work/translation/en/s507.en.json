@@ -1,0 +1,546 @@
+{
+ "s507:0": {
+  "src": "fda7850465",
+  "en": "You can't fight {c23.k27} after all, can you?"
+ },
+ "s507:1": {
+  "src": "8ceb86cee3",
+  "en": "Don't despair because {c23.k44} collapsed."
+ },
+ "s507:2": {
+  "src": "c77c6e4814",
+  "en": "You won't go there to die, right? Tell me it all."
+ },
+ "s507:3": {
+  "src": "d39cf81168",
+  "en": "{c23.k23}, courage and recklessness are different."
+ },
+ "s507:4": {
+  "src": "6a6e40f282",
+  "en": "I think you should ask {c23.k25} about war."
+ },
+ "s507:5": {
+  "src": "610361cdaf",
+  "en": "I'm for going to {w47}. But I'm coming, too."
+ },
+ "s507:6": {
+  "src": "b00a4688c0",
+  "en": "--I really can't let you do something so risky."
+ },
+ "s507:7": {
+  "src": "322f253d54",
+  "en": "If you can't go alone, let's all go together."
+ },
+ "s507:8": {
+  "src": "1ce3edc4c3",
+  "en": "I don't know what I should do, but..."
+ },
+ "s507:9": {
+  "src": "36f6c89c8c",
+  "en": "I wonder if {c23.k23}'s all right..."
+ },
+ "s507:10": {
+  "src": "3173a30258",
+  "en": "Right after it was clear that he'd broken with {c23.k27}--"
+ },
+ "s507:11": {
+  "src": "639f74491d",
+  "en": "that happened to {c23.k44}."
+ },
+ "s507:12": {
+  "src": "aeab94b8df",
+  "en": "{c23.k44} was like a father to {c23.k23} in {w528}, wasn't he...?"
+ },
+ "s507:13": {
+  "src": "502b240c85",
+  "en": "{c23.k23}... Is he angry, I wonder?"
+ },
+ "s507:14": {
+  "src": "08f77d9909",
+  "en": "Or is he feeling down?"
+ },
+ "s507:15": {
+  "src": "4cc9cbd05f",
+  "en": "I don't know... But there's no way that he can be his usual self."
+ },
+ "s507:16": {
+  "src": "7e3315722a",
+  "en": "It's me, Kurou. If you're still up, will you let me in?"
+ },
+ "s507:17": {
+  "src": "ac694d953c",
+  "en": "{c23.k23}... Sure, come in."
+ },
+ "s507:18": {
+  "src": "266995bde7",
+  "en": "I'm sorry to come so late at night."
+ },
+ "s507:19": {
+  "src": "563d3118b3",
+  "en": "It's fine. I wanted to talk with you, too, {c23.k23}."
+ },
+ "s507:20": {
+  "src": "106ca2c648",
+  "en": "We've been back for a while, but you still haven't changed your clothes."
+ },
+ "s507:21": {
+  "src": "4aecbe91d5",
+  "en": "Yeah, one serious thing happened after another today."
+ },
+ "s507:22": {
+  "src": "9afc76315c",
+  "en": "I was thinking about all sorts of things, and it slipped my mind."
+ },
+ "s507:23": {
+  "src": "ea5abb4333",
+  "en": "...Did you come to a decision?"
+ },
+ "s507:24": {
+  "src": "097bbd1282",
+  "en": "More or less... It's only my own way of thinking, though."
+ },
+ "s507:25": {
+  "src": "5001684613",
+  "en": "If {c23.k44} steps down after the assassin's attack... it'll be hard for {w528}."
+ },
+ "s507:26": {
+  "src": "94eeaa60d8",
+  "en": "Now that {c23.k44} has collapsed... it'll get even harder for {w528}."
+ },
+ "s507:27": {
+  "src": "96954818b2",
+  "en": "It'd be difficult to fight a war with the {w47} forces to the end in this land now."
+ },
+ "s507:28": {
+  "src": "58d6fe76f6",
+  "en": "Can't we avoid a war?"
+ },
+ "s507:29": {
+  "src": "330d2f105a",
+  "en": "You saw it, too, when we met {c23.k27}. {c23.k27} had no doubts."
+ },
+ "s507:30": {
+  "src": "0defa406f2",
+  "en": "And {c23.k34}... {w278} is after {w528} in earnest."
+ },
+ "s507:31": {
+  "src": "94043836e9",
+  "en": "{c23.k34} won't miss this chance, when we're in trouble. He will attack."
+ },
+ "s507:32": {
+  "src": "e906712892",
+  "en": "So... we can't avoid a war anymore."
+ },
+ "s507:33": {
+  "src": "c48a063ae9",
+  "en": "No... If things go on like this, I'll have to fight {c23.k27} here."
+ },
+ "s507:34": {
+  "src": "56704f44f0",
+  "en": "So I'm going to go to {w47}, alone."
+ },
+ "s507:35": {
+  "src": "dd6966609e",
+  "en": "{c23.k23}, you're going to go to {w47} alone?"
+ },
+ "s507:36": {
+  "src": "e7e7850309",
+  "en": "No, it's not that I want to avoid fighting {c23.k27}."
+ },
+ "s507:37": {
+  "src": "98a12b3d3c",
+  "en": "Now that he's resolved himself, I have to do it, too. As a warrior."
+ },
+ "s507:38": {
+  "src": "aae36475c4",
+  "en": "Then why...?"
+ },
+ "s507:39": {
+  "src": "209aec9007",
+  "en": "No... I'm not saying it out of despair--"
+ },
+ "s507:40": {
+  "src": "e7108558c2",
+  "en": "When I think of how rash I've been, there's no helping it if you take it that way..."
+ },
+ "s507:41": {
+  "src": "fa91a82214",
+  "en": "Then am I wrong?"
+ },
+ "s507:42": {
+  "src": "75eb936362",
+  "en": "Yeah. I don't intend to go there to die."
+ },
+ "s507:43": {
+  "src": "075e62b5fd",
+  "en": "It's not out of despair, like it was in {w286}."
+ },
+ "s507:44": {
+  "src": "874194f39b",
+  "en": "Please. Will you hear me out to the end now?"
+ },
+ "s507:45": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s507:46": {
+  "src": "20e9c73a10",
+  "en": "I want to go to {w47}, and stop {c23.k34}."
+ },
+ "s507:47": {
+  "src": "46f9f3f12a",
+  "en": "Even if we fight {c23.k27} in {w528}, and win, it won't settle anything."
+ },
+ "s507:48": {
+  "src": "09296fcac6",
+  "en": "If we want peace in this land, {c23.k34}, who's after {w528}, is the one we have to stop."
+ },
+ "s507:49": {
+  "src": "b1aad74c8d",
+  "en": "You say that you'll stop him, but how?"
+ },
+ "s507:50": {
+  "src": "23ad0401b1",
+  "en": "{c23.k23}, {c23.k34} is after you as a rebel, remember?"
+ },
+ "s507:51": {
+  "src": "97dccc151d",
+  "en": "I know. If it comes to it, I'm ready to fight {c23.k34}, too."
+ },
+ "s507:52": {
+  "src": "aa826bd65e",
+  "en": "--Fight him...?"
+ },
+ "s507:53": {
+  "src": "2f3bdb5ed0",
+  "en": "To attack {w528}, the {w29}s and the warriors will be leaving {w47}."
+ },
+ "s507:54": {
+  "src": "3ba21bc676",
+  "en": "If I use that opening, I may be able to meet {c23.k34} face to face."
+ },
+ "s507:55": {
+  "src": "1bc6f01439",
+  "en": "If I can, I'll press him to stop the invasion of {w528}, and to end the war."
+ },
+ "s507:56": {
+  "src": "55dca58a54",
+  "en": "--To give up his ambitions for {w395}."
+ },
+ "s507:57": {
+  "src": "e4e0f444c6",
+  "en": "...Are you serious?"
+ },
+ "s507:58": {
+  "src": "96da6a790a",
+  "en": "Of course, it's very dangerous. There isn't much chance that it'll succeed, either."
+ },
+ "s507:59": {
+  "src": "c16d12e8cc",
+  "en": "I know that it's a plan like something out of a dream."
+ },
+ "s507:60": {
+  "src": "7f87fb7183",
+  "en": "But I think it's the best way, if it can be done."
+ },
+ "s507:61": {
+  "src": "bc680f157b",
+  "en": "Fighting your brother is the best way?"
+ },
+ "s507:62": {
+  "src": "dd92aadb42",
+  "en": "Yes. If it can be settled before the war starts, that would be best."
+ },
+ "s507:63": {
+  "src": "d94e772852",
+  "en": "...What do you think?"
+ },
+ "s507:64": {
+  "src": "17ad208fb0",
+  "en": "If I only think by myself, then like that time in {w286}..."
+ },
+ "s507:65": {
+  "src": "dbd6c30482",
+  "en": "I might come to some worthless answer."
+ },
+ "s507:66": {
+  "src": "c3969dbd2c",
+  "en": "So let me hear what you think, too."
+ },
+ "s507:67": {
+  "src": "331ebb8ef3",
+  "en": "You think that it's best to go to {w47} alone, don't you, {c23.k23}?"
+ },
+ "s507:68": {
+  "src": "40421d5659",
+  "en": "If you ask me whether it's courage or recklessness, it must be closer to recklessness."
+ },
+ "s507:69": {
+  "src": "5f75928af6",
+  "en": "To be honest, I still don't have a good way to get into {w47} alone."
+ },
+ "s507:70": {
+  "src": "becdb09dc2",
+  "en": "Even so, there's a lot to gain if it succeeds."
+ },
+ "s507:71": {
+  "src": "a0dc2e59b1",
+  "en": "Then all the more, let's think about our chances properly."
+ },
+ "s507:72": {
+  "src": "5160a11e81",
+  "en": "... So it's no good..."
+ },
+ "s507:73": {
+  "src": "24ee361818",
+  "en": "You think so, too, {c23.k23}. That you can't take everyone with you."
+ },
+ "s507:74": {
+  "src": "a4a49e19c2",
+  "en": "I can't let you do something so reckless, {c23.k23}."
+ },
+ "s507:75": {
+  "src": "a71fe04064",
+  "en": "Even if you aren't going there to die, it's the same thing if there's no chance of success."
+ },
+ "s507:76": {
+  "src": "21b5f639de",
+  "en": "...I see. Maybe you're right. I must have been wrong."
+ },
+ "s507:77": {
+  "src": "41196b4962",
+  "en": "I'm glad that you stopped me. Thank you."
+ },
+ "s507:78": {
+  "src": "866292f264",
+  "en": "You don't have to thank me."
+ },
+ "s507:79": {
+  "src": "809ae79bdc",
+  "en": "Thank you for talking it over with me properly, {c23.k23}."
+ },
+ "s507:80": {
+  "src": "a30780a649",
+  "en": "I decided by myself before, and made a mistake. Of course I'd be careful."
+ },
+ "s507:81": {
+  "src": "3099143ac4",
+  "en": "Forget the idea that I just had. I'm sorry to have bothered you in the middle of the night."
+ },
+ "s507:82": {
+  "src": "9431269911",
+  "en": "I'm sure that we'll come up with a good plan if it's all of us."
+ },
+ "s507:83": {
+  "src": "a8b6a92730",
+  "en": "At the very least, I'm going with you, whatever happens."
+ },
+ "s507:84": {
+  "src": "68bb69d464",
+  "en": "All of us together, huh...? Maybe that's best of all."
+ },
+ "s507:85": {
+  "src": "920f91c0cc",
+  "en": "That's how we've walked all this way, after all."
+ },
+ "s507:86": {
+  "src": "16467c5483",
+  "en": "Maybe you should talk to {c23.k25} about this sort of thing after all."
+ },
+ "s507:87": {
+  "src": "348c7d5449",
+  "en": "I'm only an amateur..."
+ },
+ "s507:88": {
+  "src": "20e4141b40",
+  "en": "I see... All right."
+ },
+ "s507:89": {
+  "src": "8128f0e935",
+  "en": "I'm sorry for asking you about something like this."
+ },
+ "s507:90": {
+  "src": "a508c7560c",
+  "en": "Sorry to bother you in the middle of the night. Get some good rest."
+ },
+ "s507:91": {
+  "src": "3bb7fbe528",
+  "en": "This was the right thing to do, wasn't it? It isn't something that I can decide..."
+ },
+ "s507:92": {
+  "src": "92554567c9",
+  "en": "{c23.k21}, may I come in?"
+ },
+ "s507:93": {
+  "src": "75083b5c1e",
+  "en": "Oh, {c23.k25}. Good morning."
+ },
+ "s507:94": {
+  "src": "1a99a2065a",
+  "en": "Good morning. --And thank you very much."
+ },
+ "s507:95": {
+  "src": "f651de22e1",
+  "en": "You're the one who told {c23.k23} to think again about his reckless plan last night, aren't you?"
+ },
+ "s507:96": {
+  "src": "78a9f275f5",
+  "en": "Um... So what happened?"
+ },
+ "s507:97": {
+  "src": "a6c85538b9",
+  "en": "It took time to persuade him, but he finally gave up on it."
+ },
+ "s507:98": {
+  "src": "319ba4431d",
+  "en": "So you thought that it was impossible, too, {c23.k25}."
+ },
+ "s507:99": {
+  "src": "65f970c589",
+  "en": "...{c23.k23} might be able to do it. I do have hopes like that, too."
+ },
+ "s507:100": {
+  "src": "f6e544050d",
+  "en": "But as a {w387}, I can't agree to such a gamble."
+ },
+ "s507:101": {
+  "src": "abacf089e2",
+  "en": "Let's take a way that's a little more likely to work."
+ },
+ "s507:102": {
+  "src": "cf9aafe259",
+  "en": "You say that so easily..."
+ },
+ "s507:103": {
+  "src": "75bb9e5791",
+  "en": "Do you know what it means to come with me?"
+ },
+ "s507:104": {
+  "src": "d04accc0cf",
+  "en": "Maybe I don't know about strategy, and difficult things like that."
+ },
+ "s507:105": {
+  "src": "7e1bb4b28f",
+  "en": "But I don't want to let you go alone, {c23.k23}."
+ },
+ "s507:106": {
+  "src": "d3150b948e",
+  "en": "So I'll bet on the way that you think is best, too, {c23.k23}."
+ },
+ "s507:107": {
+  "src": "e9121d2faf",
+  "en": "...I see. You believe in me."
+ },
+ "s507:108": {
+  "src": "4d8677d132",
+  "en": "I've ended up relying on you again."
+ },
+ "s507:109": {
+  "src": "5ae4edcf18",
+  "en": "But I'm glad that I talked to you. Thank you."
+ },
+ "s507:110": {
+  "src": "9638c3775f",
+  "en": "It's fine. We can help each other, right?"
+ },
+ "s507:111": {
+  "src": "a386c5c992",
+  "en": "Besides, I was happy that you talked to me properly, {c23.k23}."
+ },
+ "s507:112": {
+  "src": "8ffbc2f70f",
+  "en": "Otherwise, you'd have gone to {w47} alone, wouldn't you, {c23.k23}?"
+ },
+ "s507:113": {
+  "src": "94a454528e",
+  "en": "Maybe I would have."
+ },
+ "s507:114": {
+  "src": "fe94d02ee7",
+  "en": "If I go forward with you, I'll have chances to support you from now on, too."
+ },
+ "s507:115": {
+  "src": "dd4cb05dc7",
+  "en": "I'm looking forward to it."
+ },
+ "s507:116": {
+  "src": "7455ce6725",
+  "en": "Yeah, I promise."
+ },
+ "s507:117": {
+  "src": "fcf908c3b3",
+  "en": "...But it's a strange thing."
+ },
+ "s507:118": {
+  "src": "9f4941fd4d",
+  "en": "When you're in front of me, I feel like an idiot for worrying all by myself."
+ },
+ "s507:119": {
+  "src": "277a07192c",
+  "en": "I worried over this and that, and it was like walking alone in a deep fog."
+ },
+ "s507:120": {
+  "src": "57a34a5feb",
+  "en": "But it's as if your words have cleared it all away."
+ },
+ "s507:121": {
+  "src": "0173dc9840",
+  "en": "I didn't say anything as great as that."
+ },
+ "s507:122": {
+  "src": "a71a3a3bc0",
+  "en": "And I think it's only natural that you'd waver, {c23.k23}."
+ },
+ "s507:123": {
+  "src": "b04ef4e7f4",
+  "en": "I don't think that I could decide, either, if I were thinking about it alone."
+ },
+ "s507:124": {
+  "src": "213606dd1a",
+  "en": "...Maybe that's the truth of what's so strange about you."
+ },
+ "s507:125": {
+  "src": "0d545582b9",
+  "en": "I can fight without any strain, or shapeless worries, and believe in my friends, and in the future."
+ },
+ "s507:126": {
+  "src": "d67cd0f036",
+  "en": "If I'm with you, I can do anything. I even feel like that."
+ },
+ "s507:127": {
+  "src": "18a8ce44de",
+  "en": "{c18}If I can, from now on, too, I want to be with you always..."
+ },
+ "s507:128": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s507:129": {
+  "src": "b271213ce0",
+  "en": "You want to be with me always... and what?"
+ },
+ "s507:130": {
+  "src": "e3c28cddc2",
+  "en": "Oh, no-- That's..."
+ },
+ "s507:131": {
+  "src": "c045a4e5ec",
+  "en": "Sorry, don't mind it. It isn't something that I should say now."
+ },
+ "s507:132": {
+  "src": "0bcaaab3f6",
+  "en": "Then let's make a time when you can say it, together..."
+ },
+ "s507:133": {
+  "src": "2d5df3f1b4",
+  "en": "Yeah, let's make it together."
+ },
+ "s507:134": {
+  "src": "22ae5d607f",
+  "en": "Will you wait for me until then?"
+ },
+ "s507:135": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ }
+}

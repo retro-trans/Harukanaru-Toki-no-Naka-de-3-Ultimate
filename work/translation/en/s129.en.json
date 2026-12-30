@@ -1,0 +1,550 @@
+{
+ "s129:0": {
+  "src": "91388d1b21",
+  "en": "I can't give up hope. I'm sure I'll meet the others."
+ },
+ "s129:1": {
+  "src": "218613aecf",
+  "en": "I won't give up. I have to get away somehow."
+ },
+ "s129:2": {
+  "src": "ee708a17a0",
+  "en": "I'm done for..."
+ },
+ "s129:3": {
+  "src": "482c6f4e2b",
+  "en": "You're not hopeless."
+ },
+ "s129:4": {
+  "src": "3cb0a3cf15",
+  "en": "I was so happy when you came to save me..."
+ },
+ "s129:5": {
+  "src": "93eebbec97",
+  "en": "You really are amazing."
+ },
+ "s129:6": {
+  "src": "77ef7e34a0",
+  "en": "Lord Tomomori! The {w245}! The main force of the {w245} is attacking!"
+ },
+ "s129:7": {
+  "src": "15dbee5fbd",
+  "en": "You're noisy..."
+ },
+ "s129:8": {
+  "src": "6765ee30c4",
+  "en": "F-Forgive me, my lord. But the enemy is almost--"
+ },
+ "s129:9": {
+  "src": "ff8713df0e",
+  "en": "...I'll fight them."
+ },
+ "s129:10": {
+  "src": "b6a841cbe1",
+  "en": "They're cowards who can't fight without treachery. It's nothing much..."
+ },
+ "s129:11": {
+  "src": "214e948393",
+  "en": "I'll... crush them. --Follow me."
+ },
+ "s129:12": {
+  "src": "d55097423b",
+  "en": "Lord Tomomori. With all due respect, we are not yet ready to attack--"
+ },
+ "s129:13": {
+  "src": "ce01ee8244",
+  "en": "You're tiresome... I'll leave behind any laggard who can't keep up."
+ },
+ "s129:14": {
+  "src": "e62c4d2ca1",
+  "en": "All right! Once we break through the enemy camp up ahead, victory's right in front of us!"
+ },
+ "s129:15": {
+  "src": "03d3e6f277",
+  "en": "...It's gone smoothly this far, but will it be all right from here on?"
+ },
+ "s129:16": {
+  "src": "95ef975b0d",
+  "en": "...I wonder."
+ },
+ "s129:17": {
+  "src": "9f574bb39a",
+  "en": "How long will the effect of the surprise last...?"
+ },
+ "s129:18": {
+  "src": "0b43aaff22",
+  "en": "It would not be strange for them to have regrouped by now."
+ },
+ "s129:19": {
+  "src": "837970c014",
+  "en": "Don't say such gloomy things."
+ },
+ "s129:20": {
+  "src": "c331d241df",
+  "en": "We've got momentum on our side, after all."
+ },
+ "s129:21": {
+  "src": "9f8a08f230",
+  "en": "Let's believe that it'll go like this right to the end..."
+ },
+ "s129:22": {
+  "src": "5ebe0ff3b2",
+  "en": "Whoa! Wh-Why's there a battle cry behind us?"
+ },
+ "s129:23": {
+  "src": "78eb8f9415",
+  "en": "Gaaah!"
+ },
+ "s129:24": {
+  "src": "5dcc8c31d2",
+  "en": "...Weak. Is this all you've got?"
+ },
+ "s129:25": {
+  "src": "885582092c",
+  "en": "Follow Lord Tomomori!!"
+ },
+ "s129:26": {
+  "src": "74b2c616ad",
+  "en": "Isn't there anyone... who can amuse me more...?"
+ },
+ "s129:27": {
+  "src": "f6c1dd76d7",
+  "en": "Aren't we in trouble at the rear?"
+ },
+ "s129:28": {
+  "src": "ce94b8b385",
+  "en": "The troops behind us are getting cut off."
+ },
+ "s129:29": {
+  "src": "570c245289",
+  "en": "R-Really? Whoa! This is not good..."
+ },
+ "s129:30": {
+  "src": "d075b3ae36",
+  "en": "What is \"not good\"?"
+ },
+ "s129:31": {
+  "src": "ec100a6694",
+  "en": "I mean, if the troops behind us get beaten..."
+ },
+ "s129:32": {
+  "src": "e38027e5d6",
+  "en": "then we're up at the front, and we'll be surrounded."
+ },
+ "s129:33": {
+  "src": "291f00db3a",
+  "en": "That's terrible! What do we do?"
+ },
+ "s129:34": {
+  "src": "f346c97a2b",
+  "en": "At a time like this, all we can do is retreat."
+ },
+ "s129:35": {
+  "src": "3c7dea3118",
+  "en": "To hit the force that's harassing our rear, about-face! About-face!"
+ },
+ "s129:36": {
+  "src": "9d4c8e8217",
+  "en": "Lord Kagetoki! Th-That enemy force is charging right at us."
+ },
+ "s129:37": {
+  "src": "6bb6b866c8",
+  "en": "...Huh? Whaaat?!"
+ },
+ "s129:38": {
+  "src": "268f9741e8",
+  "en": "A-Anyway, break through the enemy and fall back to the edge of the forest of {w269}."
+ },
+ "s129:39": {
+  "src": "51b9407f07",
+  "en": "The fighting after that was terrible."
+ },
+ "s129:40": {
+  "src": "b44dc4f028",
+  "en": "The {w245} army lost its momentum in the {w244}'s counterattack, and scattered in all directions."
+ },
+ "s129:41": {
+  "src": "ebfec803eb",
+  "en": "The {w245} and the {w244} fought fiercely in the dark of the forest... and nobody could tell anymore who was winning."
+ },
+ "s129:42": {
+  "src": "49538c4a2c",
+  "en": "In the middle of the fighting, I lost the others, and wandered through the forest."
+ },
+ "s129:43": {
+  "src": "9d599b1afa",
+  "en": "I didn't even know which way to run..."
+ },
+ "s129:44": {
+  "src": "575684e88a",
+  "en": "I just kept on fighting, believing only that I'd find my friends."
+ },
+ "s129:45": {
+  "src": "5b54324608",
+  "en": "Graaaah!"
+ },
+ "s129:46": {
+  "src": "b72471d6c1",
+  "en": "Haah... Haah..."
+ },
+ "s129:47": {
+  "src": "a4557f6eaa",
+  "en": "(Which way do I go to find the others?)"
+ },
+ "s129:48": {
+  "src": "e2ccd9532b",
+  "en": "(All I've seen for a while now is the {w244}'s {w30}...)"
+ },
+ "s129:49": {
+  "src": "f9433d4c2f",
+  "en": "(Have the {w244} already taken this area...?)"
+ },
+ "s129:50": {
+  "src": "9152eef5e0",
+  "en": "--Someone's... coming. The {w245}? Or is it...?"
+ },
+ "s129:52": {
+  "src": "8c0929ea85",
+  "en": "What's this? A woman warrior, in a place like this?!"
+ },
+ "s129:53": {
+  "src": "d382652077",
+  "en": "...It's the {w244}."
+ },
+ "s129:55": {
+  "src": "3c832e27ce",
+  "en": "Hey. The look of her... Isn't that the {w245}'s {w479}, who was sealing {w30} at {w52}?"
+ },
+ "s129:57": {
+  "src": "7be6b85b41",
+  "en": "The {w245}'s {w479}?! If we catch her, we'll be heroes!"
+ },
+ "s129:59": {
+  "src": "6d24cc3c5c",
+  "en": "Don't be hasty."
+ },
+ "s129:60": {
+  "src": "4a663634f7",
+  "en": "They say the {w245}'s {w479} looks like a girl like that, but she's awfully strong."
+ },
+ "s129:61": {
+  "src": "353ebaa199",
+  "en": "Let's set the {w30} on her first and wear her down."
+ },
+ "s129:62": {
+  "src": "913fd26aab",
+  "en": "Grr... Grr..."
+ },
+ "s129:63": {
+  "src": "f782a2577a",
+  "en": "--!!"
+ },
+ "s129:64": {
+  "src": "b071f1d838",
+  "en": "Graah! Graaah!"
+ },
+ "s129:66": {
+  "src": "c0becf779f",
+  "en": "Whoo! You can't take the {w245}'s {w479} lightly."
+ },
+ "s129:67": {
+  "src": "8f4221473f",
+  "en": "...Haah! ...Haah!!"
+ },
+ "s129:68": {
+  "src": "4ef2d6da7d",
+  "en": "(It's no good... After all that fighting... I can't breathe...)"
+ },
+ "s129:70": {
+  "src": "2abd2c177e",
+  "en": "Heheheh. But it looks like you're almost at your limit. Take that!!"
+ },
+ "s129:72": {
+  "src": "c964b88f52",
+  "en": "Well blocked. But your sword and your feet look pretty shaky."
+ },
+ "s129:73": {
+  "src": "78a632dc69",
+  "en": "(Ngh...! My sword's so heavy... I don't know if I can block the next one...)"
+ },
+ "s129:75": {
+  "src": "45bc2ac213",
+  "en": "Here! Now it's my turn!"
+ },
+ "s129:76": {
+  "src": "9dff93eb05",
+  "en": "(No! I can't... dodge the next one--)"
+ },
+ "s129:78": {
+  "src": "74e9da43f9",
+  "en": "Gah!"
+ },
+ "s129:79": {
+  "src": "bdf7441f87",
+  "en": "{c23.k27}!!"
+ },
+ "s129:80": {
+  "src": "a4956fe180",
+  "en": "I believed that you'd come to save me!"
+ },
+ "s129:81": {
+  "src": "f7e97b0947",
+  "en": "What a nice thing to say."
+ },
+ "s129:82": {
+  "src": "7e50f933bd",
+  "en": "When you tell me that, it really fires me up."
+ },
+ "s129:83": {
+  "src": "f92687fc44",
+  "en": "You came for me!"
+ },
+ "s129:84": {
+  "src": "49044e199c",
+  "en": "Did I butt in where I'm not needed, maybe?"
+ },
+ "s129:85": {
+  "src": "46635a8fe4",
+  "en": "Of course you didn't!"
+ },
+ "s129:86": {
+  "src": "8521e53919",
+  "en": "I guess not. Then let's give it one more push!"
+ },
+ "s129:87": {
+  "src": "90d10138ab",
+  "en": "{c23.k27}... Thank you. I thought it was all over..."
+ },
+ "s129:88": {
+  "src": "9777eaa160",
+  "en": "Don't worry. I'm here now, so you'll be all right."
+ },
+ "s129:90": {
+  "src": "38b8b7d188",
+  "en": "D-Damn you. We can't let our prize just slip away..."
+ },
+ "s129:91": {
+  "src": "1940764041",
+  "en": "This girl is dear to me. I can't let you lay a hand on her."
+ },
+ "s129:93": {
+  "src": "00972fa277",
+  "en": "Eek!"
+ },
+ "s129:94": {
+  "src": "fa89a46c9b",
+  "en": "Come on, we're regrouping right now. Let's hurry out of the forest, too."
+ },
+ "s129:95": {
+  "src": "d0fd4c6021",
+  "en": "Yes!"
+ },
+ "s129:96": {
+  "src": "f49936151c",
+  "en": "{c23.k21}!"
+ },
+ "s129:97": {
+  "src": "a048c90995",
+  "en": "{c23.k21}... Thank goodness. You've come back safely..."
+ },
+ "s129:98": {
+  "src": "f9b65e27be",
+  "en": "{c23.k31}! {c23.k30}! I'm sorry I made you all worry."
+ },
+ "s129:99": {
+  "src": "49a3f003ee",
+  "en": "...I'm sorry. To think we left you behind among the enemy, Senpai..."
+ },
+ "s129:100": {
+  "src": "079140b551",
+  "en": "...It is the fault of all of us that {c23.k21} was left alone."
+ },
+ "s129:101": {
+  "src": "559d2ca00e",
+  "en": "No, it's not."
+ },
+ "s129:102": {
+  "src": "9372029a69",
+  "en": "I'm the one to blame for losing you all."
+ },
+ "s129:103": {
+  "src": "87af746d03",
+  "en": "Well, you got back safely, so it's all good, isn't it?"
+ },
+ "s129:104": {
+  "src": "845b9e2d2d",
+  "en": "It'd have been a disaster if the princess had gotten hurt, though."
+ },
+ "s129:105": {
+  "src": "bad4ebda72",
+  "en": "I was fine. {c23.k27} saved me when I was in danger."
+ },
+ "s129:106": {
+  "src": "fe1162253d",
+  "en": "...You're amazing, {c23.k27}. To be honest, I was surprised."
+ },
+ "s129:107": {
+  "src": "59dd78a7e0",
+  "en": "To turn back all alone, into the middle of so many enemies..."
+ },
+ "s129:108": {
+  "src": "81c75d41a5",
+  "en": "D-Do you think so?"
+ },
+ "s129:109": {
+  "src": "9199063025",
+  "en": "It's only natural for a general in charge of an army, I guess..."
+ },
+ "s129:110": {
+  "src": "209d600ffb",
+  "en": "For today, at least, I think better of you, {c23.k27}."
+ },
+ "s129:111": {
+  "src": "b4701c53d5",
+  "en": "You shook off everyone who tried to stop you, and went to save her."
+ },
+ "s129:112": {
+  "src": "045deef81d",
+  "en": "Wh-Why bring that up now?"
+ },
+ "s129:113": {
+  "src": "da22ae77ae",
+  "en": "Now you know the real me, right?"
+ },
+ "s129:114": {
+  "src": "e8db1f6549",
+  "en": "{c23.k27}..."
+ },
+ "s129:115": {
+  "src": "257ff8807e",
+  "en": "...Huh?"
+ },
+ "s129:116": {
+  "src": "f4a8437456",
+  "en": "{c23.k27}, you said that you were hopeless, didn't you?"
+ },
+ "s129:117": {
+  "src": "9299a9ad88",
+  "en": "But now it's clear. You're not hopeless, Kagetoki."
+ },
+ "s129:118": {
+  "src": "f9aebbb3a3",
+  "en": "Oh... Um... S-So maybe I can do it if I try, after all..."
+ },
+ "s129:119": {
+  "src": "546daca845",
+  "en": "Is it all right for me to think that?"
+ },
+ "s129:120": {
+  "src": "3b2ec867d9",
+  "en": "Of course it is."
+ },
+ "s129:121": {
+  "src": "565c4eee1f",
+  "en": "W-Well... you know."
+ },
+ "s129:122": {
+  "src": "89d45cb0ec",
+  "en": "There's no way I could leave you on the battlefield and abandon you."
+ },
+ "s129:123": {
+  "src": "a06195e35c",
+  "en": "...When you said I was \"dear to you,\" I was so happy... and so relieved."
+ },
+ "s129:124": {
+  "src": "d22835e485",
+  "en": "I-Is that so?"
+ },
+ "s129:125": {
+  "src": "fd01f207c8",
+  "en": "Yep. If you're that touched by it, it was worth it."
+ },
+ "s129:126": {
+  "src": "c8ea7be8ab",
+  "en": "If it were spring, I could've tucked a plum branch in my quiver. Maybe I'd have looked cooler."
+ },
+ "s129:127": {
+  "src": "bce9a22c54",
+  "en": "Ahaha. Oh, {c23.k27}..."
+ },
+ "s129:128": {
+  "src": "6cc93f0d33",
+  "en": "Haha, I guess a plum branch would be a little childish."
+ },
+ "s129:129": {
+  "src": "db0c0e7c4a",
+  "en": "Y-You think so...?"
+ },
+ "s129:130": {
+  "src": "2e6fb4bb42",
+  "en": "You said it yourself just now. That this is the real you."
+ },
+ "s129:131": {
+  "src": "1b5de4fd43",
+  "en": "Um... That was just the heat of the moment..."
+ },
+ "s129:132": {
+  "src": "dff5a4789e",
+  "en": "Even so, it's true that you saved me."
+ },
+ "s129:133": {
+  "src": "3d26b52d5e",
+  "en": "R-Right. Yep. I'm pretty amazing, aren't I?"
+ },
+ "s129:134": {
+  "src": "3b2ec867d9",
+  "en": "Of course it is."
+ },
+ "s129:135": {
+  "src": "07317b68ff",
+  "en": "...You finally smiled. You really are at your best when you're smiling."
+ },
+ "s129:136": {
+  "src": "5fdd28a606",
+  "en": "I want you to keep on smiling."
+ },
+ "s129:137": {
+  "src": "1a28ae9bca",
+  "en": "That depends on you, {c23.k27}."
+ },
+ "s129:138": {
+  "src": "8fcb0a4e93",
+  "en": "Lord Kagetoki! We're ready to counterattack."
+ },
+ "s129:139": {
+  "src": "fc2488e190",
+  "en": "Huh...? Oh... Already? That was fast."
+ },
+ "s129:140": {
+  "src": "3b2ec867d9",
+  "en": "Of course, sir."
+ },
+ "s129:141": {
+  "src": "78364b7b64",
+  "en": "That {w14} got the better of us before, but every man is burning to pay him back."
+ },
+ "s129:142": {
+  "src": "1cc8ef2f84",
+  "en": "Whoa. They're really fired up..."
+ },
+ "s129:143": {
+  "src": "24e61fbd78",
+  "en": "It'd be bad to keep them waiting too long... Is everyone here ready?"
+ },
+ "s129:144": {
+  "src": "b51d293a69",
+  "en": "Of course we are. If we're going to strike back, let's get started."
+ },
+ "s129:145": {
+  "src": "2bc71daa52",
+  "en": "We're all waiting for your command, {c23.k27}."
+ },
+ "s129:146": {
+  "src": "f791e4afd6",
+  "en": "Then let's go. The enemy is {w14}, in the forest of {w269}."
+ },
+ "s129:147": {
+  "src": "dc2e6522bf",
+  "en": "This time it's our turn to give the {w244} a scare."
+ }
+}

@@ -1,0 +1,676 @@
+{
+ "s011:0": {
+  "src": "1797039297",
+  "en": "Don't get angry without even hearing her side!"
+ },
+ "s011:1": {
+  "src": "c10413138d",
+  "en": "Then why did you bring {c23.k30} here?"
+ },
+ "s011:2": {
+  "src": "30aad02f95",
+  "en": "I know getting separated was a problem, but..."
+ },
+ "s011:3": {
+  "src": "fd54daf1c9",
+  "en": "(Never mind. This person's kind of scary...)"
+ },
+ "s011:4": {
+  "src": "87d4f5ca7f",
+  "en": "Maybe... I might be."
+ },
+ "s011:5": {
+  "src": "87f5209373",
+  "en": "I don't think I am..."
+ },
+ "s011:6": {
+  "src": "7fc7ad7cdb",
+  "en": "I think I'm the {w477}."
+ },
+ "s011:7": {
+  "src": "b6f25d61b0",
+  "en": "Yes. I'm the {w477}."
+ },
+ "s011:8": {
+  "src": "a001b34619",
+  "en": "Maybe... I might be."
+ },
+ "s011:9": {
+  "src": "87f5209373",
+  "en": "I don't think I am..."
+ },
+ "s011:10": {
+  "src": "7fc7ad7cdb",
+  "en": "I think I'm the {w477}."
+ },
+ "s011:11": {
+  "src": "f73a375a52",
+  "en": "I'm going with you, too, {c23.k23}."
+ },
+ "s011:12": {
+  "src": "b66b3f81cc",
+  "en": "Is it all right if I go with you, too?"
+ },
+ "s011:13": {
+  "src": "22de3da817",
+  "en": "(But {c23.k23} will be fine on his own, I'm sure.)"
+ },
+ "s011:14": {
+  "src": "6ebac33090",
+  "en": "Thank goodness. We made it to {w108} safely."
+ },
+ "s011:15": {
+  "src": "760bf7de01",
+  "en": "You said we'd find someone if we came this far, but who exactly are these people?"
+ },
+ "s011:16": {
+  "src": "875ac786c7",
+  "en": "Oh, they're the {w245}'s--"
+ },
+ "s011:17": {
+  "src": "e0096edf66",
+  "en": "You there! What are you doing?!"
+ },
+ "s011:18": {
+  "src": "f94bb7ed75",
+  "en": "By \"you there,\" does he mean, umm..."
+ },
+ "s011:19": {
+  "src": "253f5a8e99",
+  "en": "Where are you looking? I obviously mean all of you."
+ },
+ "s011:20": {
+  "src": "d49699568c",
+  "en": "That light, could it be--"
+ },
+ "s011:21": {
+  "src": "50917b3a93",
+  "en": "(...This isn't the kind of mood where I can ask if he's one of the {w480}...)"
+ },
+ "s011:22": {
+  "src": "863544a858",
+  "en": "{c23.k23}..."
+ },
+ "s011:23": {
+  "src": "4b107ddfbd",
+  "en": "{c23.k27}'s sister, is it? Did you lose your way in the fog? ...And these people are?"
+ },
+ "s011:24": {
+  "src": "2e6e11263b",
+  "en": "I'm {c21} {c20}."
+ },
+ "s011:25": {
+  "src": "75ee6ef780",
+  "en": "You've been wandering around a battlefield like this?"
+ },
+ "s011:26": {
+  "src": "0101639872",
+  "en": "You don't seem to be... one of Kiso's women warriors. Well, no matter."
+ },
+ "s011:27": {
+  "src": "7d6a6cabf9",
+  "en": "{c23.k30}, there is fog about, and a forced march may be hard on a woman's legs."
+ },
+ "s011:28": {
+  "src": "563f2d8064",
+  "en": "But it causes trouble when you stray from the unit."
+ },
+ "s011:29": {
+  "src": "e45a09f885",
+  "en": "You could easily have lost your life. This is no child's game."
+ },
+ "s011:30": {
+  "src": "3752ab131c",
+  "en": "I would ask you to refrain from acting rashly."
+ },
+ "s011:31": {
+  "src": "8d23e0a841",
+  "en": "...My deepest apologies."
+ },
+ "s011:32": {
+  "src": "2fdab96fb0",
+  "en": "Um, wait just a minute, please!"
+ },
+ "s011:33": {
+  "src": "2c6c94271c",
+  "en": "{c23.k30} wasn't feeling well, and she couldn't move!"
+ },
+ "s011:34": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s011:35": {
+  "src": "bab29372fa",
+  "en": "Thank you..."
+ },
+ "s011:36": {
+  "src": "c83ef0a0e7",
+  "en": "Even so, if she was unwell, she should have said so before she became unable to move."
+ },
+ "s011:37": {
+  "src": "5fdef06170",
+  "en": "What did you plan to do if you couldn't rejoin us?"
+ },
+ "s011:38": {
+  "src": "703701a464",
+  "en": "What did you say?"
+ },
+ "s011:39": {
+  "src": "56b5f28252",
+  "en": "It sounds like {c23.k30} was forced to come here by someone called {w278}."
+ },
+ "s011:40": {
+  "src": "ecf4fe17d7",
+  "en": "If you know how dangerous this place is, you could've just let her go home."
+ },
+ "s011:41": {
+  "src": "3228fc11e5",
+  "en": "...{w278}'s-- {c23.k34}'s orders are absolute."
+ },
+ "s011:42": {
+  "src": "99b6fcbed7",
+  "en": "But it's true. I knew this was a harsh place for a woman."
+ },
+ "s011:43": {
+  "src": "435efc84b9",
+  "en": "It was my own oversight that she was left behind."
+ },
+ "s011:44": {
+  "src": "3a58c76ed6",
+  "en": "We were surrounded by {w30} and couldn't move."
+ },
+ "s011:45": {
+  "src": "d3eb520882",
+  "en": "{w30} loosed by the {w244}, then."
+ },
+ "s011:46": {
+  "src": "179ed25cef",
+  "en": "But what became of those {w30}?"
+ },
+ "s011:47": {
+  "src": "d0e8dc6dc4",
+  "en": "{c23.k30}, are you saying you banished them with your power as a {w479}?"
+ },
+ "s011:48": {
+  "src": "19c2a09328",
+  "en": "No, it wasn't me. It was this girl's power."
+ },
+ "s011:49": {
+  "src": "0f58d8ce2d",
+  "en": "...This one... did it?"
+ },
+ "s011:50": {
+  "src": "b8d3afe4dc",
+  "en": "(That face... He doesn't believe it at all.)"
+ },
+ "s011:51": {
+  "src": "f1428c87e7",
+  "en": "(And who's he calling \"this one,\" anyway...?)"
+ },
+ "s011:52": {
+  "src": "bcb54415a2",
+  "en": "What is it? If you've something to say, then finish saying it."
+ },
+ "s011:53": {
+  "src": "d35b1c285a",
+  "en": "No, um... It's really nothing important."
+ },
+ "s011:54": {
+  "src": "47e2b0ac22",
+  "en": "If it's nothing important, don't interrupt."
+ },
+ "s011:55": {
+  "src": "5f702beeee",
+  "en": "{c23.k23}, why not leave it at that?"
+ },
+ "s011:56": {
+  "src": "bcea4ca374",
+  "en": "We found them safe and sound, so surely that's enough."
+ },
+ "s011:57": {
+  "src": "d142813b57",
+  "en": "I'm sorry, {c23.k30}."
+ },
+ "s011:58": {
+  "src": "277d647d88",
+  "en": "The truth is, he was only worried about you. I'm glad you're safe."
+ },
+ "s011:59": {
+  "src": "7310039e93",
+  "en": "If anything had happened to you, we could never have faced {c23.k27}."
+ },
+ "s011:60": {
+  "src": "999b1bbb0c",
+  "en": "Now then, and this lovely young lady would be--"
+ },
+ "s011:61": {
+  "src": "2672fc2924",
+  "en": "{c21} {c20}... was it not?"
+ },
+ "s011:62": {
+  "src": "7002f4a97c",
+  "en": "Huh? Y-Yes."
+ },
+ "s011:63": {
+  "src": "fab2d6d190",
+  "en": "Forgive me for not introducing myself sooner. I am {w4}."
+ },
+ "s011:64": {
+  "src": "18d95881cd",
+  "en": "I'm sure it was some twist of fate that brought us together here."
+ },
+ "s011:65": {
+  "src": "04f02cbce4",
+  "en": "{c18}Hm...? The back of my hand is burning...?"
+ },
+ "s011:66": {
+  "src": "fdd91e9e93",
+  "en": "That light again. Is he one, too...?"
+ },
+ "s011:67": {
+  "src": "02ee7a0c4e",
+  "en": "...This stone... It couldn't be..."
+ },
+ "s011:68": {
+  "src": "299ac00034",
+  "en": "Lord Benkei?"
+ },
+ "s011:69": {
+  "src": "d89648d5c1",
+  "en": "Oh, forgive me. We were in the middle of a conversation."
+ },
+ "s011:70": {
+  "src": "115d55c378",
+  "en": "We can discuss this stone later. Let's begin with introductions, shall we?"
+ },
+ "s011:71": {
+  "src": "169ba77a0f",
+  "en": "This sullen fellow over here is--"
+ },
+ "s011:72": {
+  "src": "6eb5840e74",
+  "en": "I'll give my own name. I'm Kurou. {w2}."
+ },
+ "s011:73": {
+  "src": "f5614b7e2c",
+  "en": "What... did you say? Minamoto no Yoshitsune?!"
+ },
+ "s011:74": {
+  "src": "1a2cd65833",
+  "en": "I feel like I might have heard that name before."
+ },
+ "s011:75": {
+  "src": "a632cb02d9",
+  "en": "Of course you have."
+ },
+ "s011:76": {
+  "src": "926f9324e5",
+  "en": "{w4} and Minamoto no Yoshitsune? This has to be a joke."
+ },
+ "s011:77": {
+  "src": "acefeb347c",
+  "en": "Minamoto no Yoshitsune is the brother of {w11}, of the {w376}."
+ },
+ "s011:78": {
+  "src": "c6bd962278",
+  "en": "Do not speak of {c23.k34}... of {w278} with such disrespect. Who are you people?"
+ },
+ "s011:79": {
+  "src": "f3cde296bf",
+  "en": "Oh, um, we're not suspicious or anything."
+ },
+ "s011:80": {
+  "src": "279739a7ae",
+  "en": "We only just got here from a different world, so we're a little shaken up."
+ },
+ "s011:81": {
+  "src": "b826e80640",
+  "en": "A different... what? What in the world are you talking about?"
+ },
+ "s011:82": {
+  "src": "636a4a9934",
+  "en": "I see. So that's how it is. Then this is indeed a dragon's {w472}."
+ },
+ "s011:83": {
+  "src": "7cb485d417",
+  "en": "{c23.k21}, you are a {w476}, aren't you?"
+ },
+ "s011:84": {
+  "src": "420058249d",
+  "en": "{c23.k30} is the {w478}. Then would that not make you the {w477}?"
+ },
+ "s011:85": {
+  "src": "efc4247afb",
+  "en": "({c23.k30} is the {w478}, and I'm... the {w477}...)"
+ },
+ "s011:86": {
+  "src": "d563637b92",
+  "en": "You aren't certain?"
+ },
+ "s011:87": {
+  "src": "7c82f54a6f",
+  "en": "I don't really know. I can't say for sure that I'm a {w479}."
+ },
+ "s011:88": {
+  "src": "39ecc47345",
+  "en": "It's not like I have a {w472} in me like the {w480} do."
+ },
+ "s011:89": {
+  "src": "e455d20f63",
+  "en": "But I can do this sealing thing, apparently, so I can't say I'm not, either..."
+ },
+ "s011:90": {
+  "src": "e421ccf8da",
+  "en": "I see. You're quite careful."
+ },
+ "s011:91": {
+  "src": "53dbaf9a55",
+  "en": "In the world I came from, there was no such person as a {w477}."
+ },
+ "s011:92": {
+  "src": "4c5c0158d1",
+  "en": "What kind of person... is a {w479}?"
+ },
+ "s011:93": {
+  "src": "53c0a4cf5e",
+  "en": "The {w477} of a hundred years ago is said to have been like a heavenly maiden, come from a different world."
+ },
+ "s011:94": {
+  "src": "652a12d2f2",
+  "en": "She set right the balance of energies, summoned {w474}, and saved {w46}, or so the story goes."
+ },
+ "s011:95": {
+  "src": "aad6b1be7b",
+  "en": "That's amazing. I really don't think I could be a {w479}, then."
+ },
+ "s011:96": {
+  "src": "c5cf15be39",
+  "en": "I was able to do the sealing, and I don't think {c23.k30} is lying to me."
+ },
+ "s011:97": {
+  "src": "88149875da",
+  "en": "That's right."
+ },
+ "s011:98": {
+  "src": "bd0222e5d9",
+  "en": "Did you really seal the {w30}?"
+ },
+ "s011:99": {
+  "src": "86e08df695",
+  "en": "{c23.k21}!"
+ },
+ "s011:100": {
+  "src": "5cf1255eeb",
+  "en": "Yes. You are my {w479}."
+ },
+ "s011:101": {
+  "src": "b3a5c6cf3e",
+  "en": "{c36}(I wonder why. Senpai only just came to this world, the same as me, and yet...)"
+ },
+ "s011:102": {
+  "src": "d1aaa13346",
+  "en": "{c36}(Those eyes are full of certainty that she's a {w479}... It's as if she's someone I don't know.)"
+ },
+ "s011:103": {
+  "src": "42e8799022",
+  "en": "{c23.k23}, {c23.k25}, this girl is the {w477}."
+ },
+ "s011:104": {
+  "src": "3543f45d12",
+  "en": "On our way here, she even manifested the power to seal {w30}."
+ },
+ "s011:105": {
+  "src": "17bcf6d975",
+  "en": "Who but the {w477} could ever perform a sealing?"
+ },
+ "s011:106": {
+  "src": "ff6755cd87",
+  "en": "I've heard the tale of {w473} and the {w479} who protect {w46}, but..."
+ },
+ "s011:107": {
+  "src": "d95dbdbdd7",
+  "en": "Isn't that just some old fairy tale?"
+ },
+ "s011:108": {
+  "src": "b23ea93f5a",
+  "en": "...In any case, now is not the time. I'm sorry, but this will have to wait."
+ },
+ "s011:109": {
+  "src": "3d57a9d382",
+  "en": "Whether we take {w46} or not will be decided by whether we can seize the {w51}."
+ },
+ "s011:110": {
+  "src": "cf4258397c",
+  "en": "The {w51}, and {w370}. So this is the battle against {w281}?"
+ },
+ "s011:111": {
+  "src": "0b0c7e0e6a",
+  "en": "You sure know a lot, {c23.k26}."
+ },
+ "s011:112": {
+  "src": "8b601b6b0d",
+  "en": "Not really... It's nothing special."
+ },
+ "s011:113": {
+  "src": "e20203ddc0",
+  "en": "Our fight with Kiso is all but settled."
+ },
+ "s011:114": {
+  "src": "54ff296d89",
+  "en": "But now the {w244} are using {w30} to meddle with us."
+ },
+ "s011:115": {
+  "src": "cdc96aea00",
+  "en": "They must be plotting to take back {w46} the moment Kiso withdraws."
+ },
+ "s011:116": {
+  "src": "d7c6606cbe",
+  "en": "Either way, it isn't safe here."
+ },
+ "s011:117": {
+  "src": "2ef0a92827",
+  "en": "You people fall back further to the rear."
+ },
+ "s011:118": {
+  "src": "248fae37af",
+  "en": "What are you going to do, {c23.k23}?"
+ },
+ "s011:119": {
+  "src": "f82fb7c4aa",
+  "en": "I'm attacking the {w244} camp."
+ },
+ "s011:120": {
+  "src": "1366c0bbfb",
+  "en": "(If he's attacking the {w244} camp, maybe I should go, too.)"
+ },
+ "s011:121": {
+  "src": "b7a709d635",
+  "en": "What are you saying? You can't possibly be serious."
+ },
+ "s011:122": {
+  "src": "7f57cc50b3",
+  "en": "Are you a fool? I told you, this isn't a game."
+ },
+ "s011:123": {
+  "src": "b63e1d82a3",
+  "en": "Ah... But sending you back on your own would be dangerous, too."
+ },
+ "s011:124": {
+  "src": "285f3c537b",
+  "en": "I will accompany the {w479}es."
+ },
+ "s011:125": {
+  "src": "ef60d70bba",
+  "en": "They should be all right once we get back to {w109}."
+ },
+ "s011:126": {
+  "src": "4e7b4a2427",
+  "en": "I see. Sorry to ask it of you, but please do."
+ },
+ "s011:127": {
+  "src": "aca419725d",
+  "en": "Not at all. Two charming {w479}es for company? I'd call that a perk of the job."
+ },
+ "s011:128": {
+  "src": "0c7c2abe3e",
+  "en": "{c23.k27} will have your head, you know."
+ },
+ "s011:129": {
+  "src": "d51ddf7bd2",
+  "en": "Hehe. He does dote on his sister, too... I'll bear that in mind."
+ },
+ "s011:130": {
+  "src": "6f5f4fcdfd",
+  "en": "Well then, {c23.k21}. I'll hear the rest of your story later."
+ },
+ "s011:131": {
+  "src": "d94a221640",
+  "en": "Now then, {c23.k21}..."
+ },
+ "s011:132": {
+  "src": "54471cad24",
+  "en": "Or perhaps I ought to address you as Lady Priestess?",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s011:133": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s011:134": {
+  "src": "2991fb6c6c",
+  "en": "I'm one of the {w480}, aren't I? If the {w472} that has lodged in me is no false one."
+ },
+ "s011:135": {
+  "src": "711f2f2aad",
+  "en": "I certainly never imagined that I would be chosen, but..."
+ },
+ "s011:136": {
+  "src": "9f7b6b9c62",
+  "en": "I've heard that the {w480} serve the {w479}."
+ },
+ "s011:137": {
+  "src": "49184101a2",
+  "en": "So I thought it might be better to call you Lady Priestess as well.",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s011:138": {
+  "src": "a551cee404",
+  "en": "Oh, no, please don't worry about it. Just talk to me normally."
+ },
+ "s011:139": {
+  "src": "bf0aebdb08",
+  "en": "I'm glad. Thank you, {c23.k21}."
+ },
+ "s011:140": {
+  "src": "553b72b3e6",
+  "en": "Shall we be going, then? The {w245} camp is at {w109}."
+ },
+ "s011:141": {
+  "src": "87446ff37e",
+  "en": "Once we get that far, you'll be safe."
+ },
+ "s011:142": {
+  "src": "2a3417fd80",
+  "en": "Let's head for the {w245} camp at {w109}."
+ },
+ "s011:143": {
+  "src": "26f369ff74",
+  "en": "Senpai, this is a war."
+ },
+ "s011:144": {
+  "src": "538e4a6b26",
+  "en": "Yeah, I know that."
+ },
+ "s011:145": {
+  "src": "29b4e5d118",
+  "en": "No, you don't! Do you think an amateur's swordsmanship will be any use here?"
+ },
+ "s011:146": {
+  "src": "598ab1dfac",
+  "en": "I was taught how to use a sword. I can fight now."
+ },
+ "s011:147": {
+  "src": "fd8d582799",
+  "en": "...Senpai?"
+ },
+ "s011:148": {
+  "src": "369a1da398",
+  "en": "{c23.k26}, thank you for worrying about me. But I'll be fine."
+ },
+ "s011:149": {
+  "src": "640e36fe3d",
+  "en": "..."
+ },
+ "s011:150": {
+  "src": "0f57a8c9cf",
+  "en": "...All right. In that case, I'm going, too. You don't mind, do you?"
+ },
+ "s011:151": {
+  "src": "2b4c6cfe85",
+  "en": "Of course not. Let's go together."
+ },
+ "s011:152": {
+  "src": "3495eb5f9f",
+  "en": "Don't talk nonsense. Forget it. Not all of our enemies are small fry."
+ },
+ "s011:153": {
+  "src": "1290c0e32e",
+  "en": "I don't know if I'll be able to protect you."
+ },
+ "s011:154": {
+  "src": "6169198188",
+  "en": "Even if you were this so-called {w477}..."
+ },
+ "s011:155": {
+  "src": "3846c88f9a",
+  "en": "But, {c23.k23}, the {w244} have {w30} with them."
+ },
+ "s011:156": {
+  "src": "2c79a0f9c2",
+  "en": "Wouldn't we be grateful for these ladies' help?"
+ },
+ "s011:157": {
+  "src": "c05ac4b30d",
+  "en": "The {w478} quiets {w30}, and the {w477} seals them. We'd have both powers."
+ },
+ "s011:158": {
+  "src": "56b0d581ff",
+  "en": "...But..."
+ },
+ "s011:159": {
+  "src": "5d4c58b011",
+  "en": "{c23.k23}, I'll do my best."
+ },
+ "s011:160": {
+  "src": "049a2fd660",
+  "en": "I won't hold you back."
+ },
+ "s011:161": {
+  "src": "47b9645884",
+  "en": "...I suppose I have no choice."
+ },
+ "s011:162": {
+  "src": "0a13adaaa1",
+  "en": "It would be dangerous to send you back to camp by yourselves, too."
+ },
+ "s011:163": {
+  "src": "c0f99aad66",
+  "en": "Very well. You may come along."
+ },
+ "s011:164": {
+  "src": "f05382257a",
+  "en": "But don't leave my side."
+ },
+ "s011:165": {
+  "src": "8c643e1e3b",
+  "en": "The {w244} camp is at {w110}. Let's go."
+ },
+ "s011:166": {
+  "src": "c2cb24765c",
+  "en": "We have to get to the {w244} camp at {w110}."
+ }
+}

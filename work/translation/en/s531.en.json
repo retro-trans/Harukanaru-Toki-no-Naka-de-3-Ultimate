@@ -1,0 +1,338 @@
+{
+ "s531:0": {
+  "src": "09ffd8b213",
+  "en": "Please, make the {w30} disappear!!"
+ },
+ "s531:1": {
+  "src": "a6bee6ea84",
+  "en": "Please, let me fight the {w30}!!"
+ },
+ "s531:2": {
+  "src": "d09dd923c2",
+  "en": "No, there's no time. I'll force my way to it!!"
+ },
+ "s531:3": {
+  "src": "67ccf1b32b",
+  "en": "There's no helping it. Let's give up, and run."
+ },
+ "s531:4": {
+  "src": "05297bfd8e",
+  "en": "I won't give up!! Let's fight once more."
+ },
+ "s531:5": {
+  "src": "2c8f207004",
+  "en": "I can't believe you can do this...!"
+ },
+ "s531:6": {
+  "src": "a391647ea7",
+  "en": "{c23.k31}, that's amazing!"
+ },
+ "s531:7": {
+  "src": "0f73470dcd",
+  "en": "You could've helped us sooner, then."
+ },
+ "s531:9": {
+  "src": "5914990df7",
+  "en": "It is terrible! {w30}!!"
+ },
+ "s531:10": {
+  "src": "28daef4dd1",
+  "en": "Kukuku... You {w245} scum! Run about in panic!"
+ },
+ "s531:11": {
+  "src": "1667bb1cab",
+  "en": "Begone from this land of {w54}!"
+ },
+ "s531:12": {
+  "src": "7333614c7e",
+  "en": "Uwaaah, it's coming this way!!"
+ },
+ "s531:14": {
+  "src": "7d079c19c0",
+  "en": "H-Help me!!"
+ },
+ "s531:15": {
+  "src": "4131743314",
+  "en": "Everyone, are you all right?!"
+ },
+ "s531:16": {
+  "src": "6e0a7ead8f",
+  "en": "Are you having a hard time? Get back into formation!"
+ },
+ "s531:18": {
+  "src": "18eed7fefd",
+  "en": "Oh, Lady {w479}!! Lady {w479} is here!"
+ },
+ "s531:19": {
+  "src": "2c983b92be",
+  "en": "What's the matter? W-Wait a minute!"
+ },
+ "s531:20": {
+  "src": "0d4636517a",
+  "en": "Th-The {w30}...!! It'll kill me! Please, Lady {w479}!"
+ },
+ "s531:22": {
+  "src": "c4e57682bf",
+  "en": "Lady {w479}!! Please save us!"
+ },
+ "s531:23": {
+  "src": "50e632f63a",
+  "en": "Wait! I can't move if you all crowd around me like this."
+ },
+ "s531:24": {
+  "src": "7290f4db03",
+  "en": "Uwaaah! Lady {w479}! H... Help me!! Please!"
+ },
+ "s531:25": {
+  "src": "d14e47f68c",
+  "en": "What should I do? They won't let go of me. I can't fight like this!!"
+ },
+ "s531:26": {
+  "src": "d25ec80e33",
+  "en": "{c23.k21}, ask for my power. Wish for what you desire."
+ },
+ "s531:27": {
+  "src": "094c342949",
+  "en": "You tell me to wish, but at a time like this?!"
+ },
+ "s531:28": {
+  "src": "820a17267a",
+  "en": "I've got no idea at all what I'm supposed to do!"
+ },
+ "s531:29": {
+  "src": "b3957915ba",
+  "en": "I will grant your wish."
+ },
+ "s531:30": {
+  "src": "caad32702b",
+  "en": "Only what has become words is a vow."
+ },
+ "s531:31": {
+  "src": "7f35c45cba",
+  "en": "{c23.k21}, make your wish certain, and say it aloud!"
+ },
+ "s531:32": {
+  "src": "4274e439f1",
+  "en": "There's only one thing that I could wish for now!"
+ },
+ "s531:33": {
+  "src": "cc53efec76",
+  "en": "I will grant it. The wish of the {w479}--"
+ },
+ "s531:34": {
+  "src": "0b996f0111",
+  "en": "(...The {w30} are...)"
+ },
+ "s531:36": {
+  "src": "3528e895f6",
+  "en": "We did it! The {w30} disappeared!"
+ },
+ "s531:37": {
+  "src": "3055dbb76b",
+  "en": "Lady {w479}... Oh...! Thank you very much."
+ },
+ "s531:38": {
+  "src": "41f1dfd80f",
+  "en": "Tch!!"
+ },
+ "s531:39": {
+  "src": "cc53efec76",
+  "en": "I will grant it. The wish of the {w479}--"
+ },
+ "s531:40": {
+  "src": "2213e0fa88",
+  "en": "Everyone! Move!!"
+ },
+ "s531:41": {
+  "src": "dafb7d190b",
+  "en": "{c23.k21}, come here."
+ },
+ "s531:42": {
+  "src": "11e35b8b36",
+  "en": "Okay!"
+ },
+ "s531:43": {
+  "src": "608c42200f",
+  "en": "--We are going to leap."
+ },
+ "s531:44": {
+  "src": "d0fd4c6021",
+  "en": "Yes!"
+ },
+ "s531:45": {
+  "src": "de1936471c",
+  "en": "We did it! We beat it!"
+ },
+ "s531:46": {
+  "src": "6a9694d6e1",
+  "en": "Thank you very much, {c23.k29}."
+ },
+ "s531:47": {
+  "src": "386166238a",
+  "en": "Mm. Well done, {c23.k21}."
+ },
+ "s531:48": {
+  "src": "9772a527ed",
+  "en": "I can't believe we lost in a place like this..."
+ },
+ "s531:49": {
+  "src": "04c72d05c1",
+  "en": "I'll come back again, I promise. And when I do, I'll seal it."
+ },
+ "s531:50": {
+  "src": "56328499a8",
+  "en": "Was that your power just now, {c23.k31}?!"
+ },
+ "s531:51": {
+  "src": "1e59084fa3",
+  "en": "Did {c23.k21}'s wish come true?"
+ },
+ "s531:52": {
+  "src": "1b47ac88f5",
+  "en": "Yeah. But I was surprised. How did you do it?"
+ },
+ "s531:53": {
+  "src": "2747b32936",
+  "en": "How should I explain it? I heard {c23.k21}'s wish, and thought, \"I will grant it.\""
+ },
+ "s531:54": {
+  "src": "87e11abcb5",
+  "en": "When I do not have enough power, there are many wishes that I cannot grant, but..."
+ },
+ "s531:55": {
+  "src": "ff47d6718d",
+  "en": "the power of {c23.k21}'s wish was just equal to my power."
+ },
+ "s531:56": {
+  "src": "b48698f3a1",
+  "en": "...I am glad that I could help {c23.k21}."
+ },
+ "s531:57": {
+  "src": "43085c42c1",
+  "en": "This is the power of {c23.k21}'s wish."
+ },
+ "s531:58": {
+  "src": "527a35a1f4",
+  "en": "If {c23.k21} did not wish for it with all your heart,"
+ },
+ "s531:59": {
+  "src": "365466fee6",
+  "en": "I could not have used my power."
+ },
+ "s531:60": {
+  "src": "d73deabf1e",
+  "en": "I am sorry. I still cannot use my power well..."
+ },
+ "s531:61": {
+  "src": "2dd7f4cf82",
+  "en": "That'd make it easy for us. But isn't that too much for {c23.k31} to carry alone?"
+ },
+ "s531:62": {
+  "src": "040b1b9369",
+  "en": "...Never mind that. {c23.k21}, the {w244} camp..."
+ },
+ "s531:63": {
+  "src": "e692803732",
+  "en": "What does it mean?"
+ },
+ "s531:64": {
+  "src": "6b62e819a1",
+  "en": "What draws out my power is a person's wish."
+ },
+ "s531:65": {
+  "src": "57104fac0a",
+  "en": "A person's... wish...?"
+ },
+ "s531:66": {
+  "src": "514b25073f",
+  "en": "Then just now, it was because I said \"please\"?"
+ },
+ "s531:67": {
+  "src": "7151979bce",
+  "en": "By rights, I am not allowed to interfere with the human world."
+ },
+ "s531:68": {
+  "src": "e4bdfe9fcc",
+  "en": "Though I may watch over the world, and use my power so that it does not lose its balance."
+ },
+ "s531:69": {
+  "src": "df158b374f",
+  "en": "People make the human world. Now that I have regained my power, I must not interfere deeply."
+ },
+ "s531:70": {
+  "src": "a2467a6084",
+  "en": "I can take part in the human world only when a person's wish reaches me."
+ },
+ "s531:71": {
+  "src": "263b246a74",
+  "en": "...{c23.k31}, you're a god, after all..."
+ },
+ "s531:72": {
+  "src": "74bad352dc",
+  "en": "Yes. Only when people wish, and hope, and do all that they can--"
+ },
+ "s531:73": {
+  "src": "9bf66f4a36",
+  "en": "can I help them, just a little."
+ },
+ "s531:74": {
+  "src": "a6b48d109b",
+  "en": "You really are... a god, {c23.k31}..."
+ },
+ "s531:75": {
+  "src": "b0275463c1",
+  "en": "{c23.k31}, don't you have any wish of your own?"
+ },
+ "s531:76": {
+  "src": "5153de83d0",
+  "en": "I have no wishes. I am now the one who grants them. I am not one who wishes."
+ },
+ "s531:77": {
+  "src": "376bcb71c8",
+  "en": "Nothing at all? Like something that you'd be happy about if it happened?"
+ },
+ "s531:78": {
+  "src": "c49ed60d7e",
+  "en": "I...?"
+ },
+ "s531:79": {
+  "src": "906291c907",
+  "en": "Something you want, or want to do. Even something small is fine."
+ },
+ "s531:80": {
+  "src": "69aad31260",
+  "en": "{c23.k21}...? Why would you ask that?"
+ },
+ "s531:81": {
+  "src": "32f2140e7b",
+  "en": "I..."
+ },
+ "s531:82": {
+  "src": "b4b9a3c317",
+  "en": "(Maybe I don't want {c23.k31} to become a \"god\"...)"
+ },
+ "s531:83": {
+  "src": "153ad223b0",
+  "en": "...I found one. I do have a wish, too."
+ },
+ "s531:84": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s531:85": {
+  "src": "569fe04339",
+  "en": "I want to see your smile."
+ },
+ "s531:86": {
+  "src": "4da4e350a1",
+  "en": "I want to grant what you hope for."
+ },
+ "s531:87": {
+  "src": "9d6bbbce20",
+  "en": "I want to wipe away your sorrow."
+ },
+ "s531:88": {
+  "src": "018ad7a4d4",
+  "en": "I do have wishes. I may be even greedier than people are."
+ }
+}

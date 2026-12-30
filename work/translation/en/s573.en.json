@@ -1,0 +1,538 @@
+{
+ "s573:0": {
+  "src": "eef7597a63",
+  "en": "I wonder if he'd be happy with this incense."
+ },
+ "s573:1": {
+  "src": "0d10f09f6f",
+  "en": "All we can do is look forward to them blooming again next year."
+ },
+ "s573:2": {
+  "src": "e34065a249",
+  "en": "You can do things like this, too, {c23.k27}?"
+ },
+ "s573:3": {
+  "src": "e6a2f93f94",
+  "en": "Yeah, it smells nice."
+ },
+ "s573:4": {
+  "src": "46e1552be9",
+  "en": "I'm glad that we asked {c23.k27}."
+ },
+ "s573:5": {
+  "src": "d100138d25",
+  "en": "You're always looking after me, so it's to say thank you."
+ },
+ "s573:6": {
+  "src": "4f564d8d7b",
+  "en": "I thought that I'd be happy if you liked it."
+ },
+ "s573:7": {
+  "src": "04cd2404a0",
+  "en": "It may be a bother, but... I want you to have it."
+ },
+ "s573:8": {
+  "src": "d4bb752e50",
+  "en": "{c23.k21}, I've finished washing your haori."
+ },
+ "s573:9": {
+  "src": "6c6b897216",
+  "en": "Do you want to put it on right away?"
+ },
+ "s573:10": {
+  "src": "67fd5b5f5b",
+  "en": "Thank you, {c23.k30}. It's nice and crisp. It feels good."
+ },
+ "s573:11": {
+  "src": "6a680bec07",
+  "en": "And it smells kind of nice, too. Is it a bit different from usual?"
+ },
+ "s573:12": {
+  "src": "26664ec24e",
+  "en": "Yes, I tried scenting it with {w696} incense."
+ },
+ "s573:13": {
+  "src": "c96c7a7b34",
+  "en": "It's a bright scent, like spring, so I thought that it would surely suit you."
+ },
+ "s573:14": {
+  "src": "bf49880cea",
+  "en": "Yeah, it's a really nice scent."
+ },
+ "s573:15": {
+  "src": "13602afcd3",
+  "en": "Come to think of it, {c23.k27} was saying that he likes the scent of plum blossoms, too."
+ },
+ "s573:16": {
+  "src": "0367f11ce7",
+  "en": "That's right. {c23.k27} seems to like flowers with a nice scent."
+ },
+ "s573:17": {
+  "src": "35866ad32d",
+  "en": "He seemed sorry that the plum season was over, and the blossoms had fallen."
+ },
+ "s573:18": {
+  "src": "7aaac5c0bd",
+  "en": "I see, it's a pity that the plum blossoms have fallen."
+ },
+ "s573:19": {
+  "src": "95a6881f3c",
+  "en": "The plums are over, so knowing {c23.k27}, he may be waiting for the mountain lilies now."
+ },
+ "s573:20": {
+  "src": "41cf4263ee",
+  "en": "Hehe, you're right. I see, plums aren't the only flowers with a nice scent."
+ },
+ "s573:21": {
+  "src": "168c176a07",
+  "en": "I'm looking forward to the mountain lilies, too."
+ },
+ "s573:22": {
+  "src": "caef945d02",
+  "en": "Will you scent {c23.k27}'s jacket with the {w696} incense?"
+ },
+ "s573:23": {
+  "src": "ac76e3cbd4",
+  "en": "That'd be nice, too, but... he may be doing that himself already."
+ },
+ "s573:24": {
+  "src": "e52cc92d69",
+  "en": "{c23.k27} seems to care about how he looks."
+ },
+ "s573:25": {
+  "src": "4f8e764b09",
+  "en": "Isn't there some kind of incense that you can enjoy more easily, without scenting clothes with smoke?"
+ },
+ "s573:26": {
+  "src": "b9e17910c4",
+  "en": "I see..."
+ },
+ "s573:27": {
+  "src": "1db8a3428b",
+  "en": "How about making it into a sachet?"
+ },
+ "s573:28": {
+  "src": "e8462201f2",
+  "en": "A sachet? What's that?"
+ },
+ "s573:29": {
+  "src": "2db7584c43",
+  "en": "You fill a small bag with powdered incense, and put it in the chest with your clothes to scent them."
+ },
+ "s573:30": {
+  "src": "f1bb6aa1fe",
+  "en": "Oh, I get it. It's like a scent bag."
+ },
+ "s573:31": {
+  "src": "8c9598600f",
+  "en": "That sounds easy to carry around, too."
+ },
+ "s573:32": {
+  "src": "2d1544663a",
+  "en": "{w696} is an {w697}, but with the same ingredients, I think that you can make a sachet with a similar scent."
+ },
+ "s573:33": {
+  "src": "7a471da8e4",
+  "en": "Really? Then I want to try making one."
+ },
+ "s573:34": {
+  "src": "ecd457bba4",
+  "en": "Wait just a moment. I'll bring the ingredients."
+ },
+ "s573:35": {
+  "src": "007026dcf8",
+  "en": "...We have the ingredients, but what do we do with them?"
+ },
+ "s573:36": {
+  "src": "f4806a9c25",
+  "en": "I've never blended incense before..."
+ },
+ "s573:37": {
+  "src": "28db899e79",
+  "en": "I'm sorry. I don't know much about blending, either."
+ },
+ "s573:38": {
+  "src": "991dbd4508",
+  "en": "Something smells nice. Are you matching incense?"
+ },
+ "s573:39": {
+  "src": "7e99e71ec7",
+  "en": "Yep, yep. You're here in {w46}, after all. You have to play at things like that, too."
+ },
+ "s573:40": {
+  "src": "d1aa1206b2",
+  "en": "Um, we wanted to make a sachet with the scent of {w696}, but..."
+ },
+ "s573:41": {
+  "src": "99ad55b626",
+  "en": "we don't really know how to blend it, and we're stuck."
+ },
+ "s573:42": {
+  "src": "87e093fe2e",
+  "en": "Oh, so it's your first time. Then I'll teach you. I do it all the time."
+ },
+ "s573:43": {
+  "src": "535aefc31d",
+  "en": "You can blend incense, too, {c23.k27}?"
+ },
+ "s573:44": {
+  "src": "26dbeb8000",
+  "en": "I'm good at this sort of fiddly work."
+ },
+ "s573:45": {
+  "src": "d6b1fdd9dc",
+  "en": "Well, I'll show you how, so do as I do, okay?"
+ },
+ "s573:46": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s573:47": {
+  "src": "3ab4d1713f",
+  "en": "(Oh, so you sit down to blend it...)"
+ },
+ "s573:48": {
+  "src": "65865757d8",
+  "en": "(That makes sense. You couldn't keep your hands steady standing up.)"
+ },
+ "s573:49": {
+  "src": "fccb62627d",
+  "en": "If you want it like {w696}, first you shave the {w677} down to a handy size, and..."
+ },
+ "s573:50": {
+  "src": "47655c0471",
+  "en": "(...He shaves it as if he's used to it.)"
+ },
+ "s573:51": {
+  "src": "c20d0f7833",
+  "en": "Then you grind it up fine in an {w678}, and make it into powder."
+ },
+ "s573:52": {
+  "src": "fba49b96f9",
+  "en": "Okay. Um, I grind it with the pestle, right?"
+ },
+ "s573:53": {
+  "src": "ac0104770e",
+  "en": "(It takes a lot of strength to grind it up...)"
+ },
+ "s573:54": {
+  "src": "9a24eee889",
+  "en": "You mustn't rush it. If it gets hot, the scent will fly away."
+ },
+ "s573:55": {
+  "src": "2184993ae4",
+  "en": "Y-Yes!"
+ },
+ "s573:56": {
+  "src": "e1a989ed1a",
+  "en": "We've finally ground all of the ingredients to powder."
+ },
+ "s573:57": {
+  "src": "bb2346b13a",
+  "en": "(I had {c23.k27} do almost all of it...)"
+ },
+ "s573:58": {
+  "src": "120c1f2ffd",
+  "en": "Well then, it's time to blend the scents."
+ },
+ "s573:59": {
+  "src": "ceb5191d2f",
+  "en": "The trick here is not to rush, and put in lots of ingredients at once."
+ },
+ "s573:60": {
+  "src": "f39942946d",
+  "en": "You start with {w679}, the base of the scent, and add the other ingredients to it bit by bit."
+ },
+ "s573:61": {
+  "src": "c50d7a7a29",
+  "en": "Can't you measure them out, and mix them all at once?"
+ },
+ "s573:62": {
+  "src": "0075f3d63f",
+  "en": "Even if you measure them, there'll always be a little error."
+ },
+ "s573:63": {
+  "src": "80f91e7b62",
+  "en": "And once you've added a scent, you can't take it away."
+ },
+ "s573:64": {
+  "src": "632637930d",
+  "en": "\"Don't put in too much.\" That's the secret of blending incense."
+ },
+ "s573:65": {
+  "src": "989fd072dc",
+  "en": "...Hmm. I think that this is good, but what do you think?"
+ },
+ "s573:66": {
+  "src": "1bc8f68c71",
+  "en": "Let's see... Yep. I think that it came out pretty well."
+ },
+ "s573:67": {
+  "src": "e793bfbf3b",
+  "en": "Then to finish, you wrap it in paper... There. Here you are, one sachet."
+ },
+ "s573:68": {
+  "src": "7b2a641296",
+  "en": "After that, you can put it in a bag that you like, and carry it around."
+ },
+ "s573:69": {
+  "src": "29162a7b71",
+  "en": "Thank you very much."
+ },
+ "s573:70": {
+  "src": "5c0ee4da97",
+  "en": "I ended up having you do more than half of it, {c23.k27}."
+ },
+ "s573:71": {
+  "src": "e69edb2498",
+  "en": "I was in {w46} for a long time, training in the onmyou arts."
+ },
+ "s573:72": {
+  "src": "7d1d5259bb",
+  "en": "It was a little pleasure of mine, but..."
+ },
+ "s573:73": {
+  "src": "13d399addf",
+  "en": "if it makes you happy like this, I'm really glad that I learned it."
+ },
+ "s573:74": {
+  "src": "c42a8d028b",
+  "en": "Yep, I'm glad if you like it."
+ },
+ "s573:75": {
+  "src": "9a6338b1fb",
+  "en": "You made that. It's a scent of your very own."
+ },
+ "s573:76": {
+  "src": "f62a1db71a",
+  "en": "If you just change the blend, it'll have a different sort of scent again."
+ },
+ "s573:77": {
+  "src": "f3fa8b508d",
+  "en": "You could try out all sorts of things, to match your taste."
+ },
+ "s573:78": {
+  "src": "a1ddd35af9",
+  "en": "You were really good at teaching us, too."
+ },
+ "s573:79": {
+  "src": "fa38b96254",
+  "en": "Really, I saw you in a new light today, {c23.k27}."
+ },
+ "s573:80": {
+  "src": "2af406a13c",
+  "en": "Ahaha, to have both of you praise me... I'm a little embarrassed."
+ },
+ "s573:81": {
+  "src": "866a494c47",
+  "en": "Come to think of it, you were only watching, {c23.k30}."
+ },
+ "s573:82": {
+  "src": "cb18ee86ed",
+  "en": "You could've blended one, too."
+ },
+ "s573:83": {
+  "src": "e1ecc09e08",
+  "en": "But you were blending {w696} incense today."
+ },
+ "s573:84": {
+  "src": "0c86c811fb",
+  "en": "The scent of {w696} is too bright. It doesn't suit a {w272} like me."
+ },
+ "s573:85": {
+  "src": "61aae71617",
+  "en": "...You think so? I thought that it wouldn't be bad on you, {c23.k30}."
+ },
+ "s573:86": {
+  "src": "2e836d2648",
+  "en": "{c23.k30} is {c23.k30}, and has her own taste, but..."
+ },
+ "s573:87": {
+  "src": "4026f84bfc",
+  "en": "I'm sure that there's a scent that would suit {c23.k30}, too."
+ },
+ "s573:88": {
+  "src": "52202ff9a1",
+  "en": "You're right. If you leave the {w681} out of this one, it won't be as spring-like..."
+ },
+ "s573:89": {
+  "src": "0fc85a0469",
+  "en": "So that the scent doesn't get dull, you could add a little more {w680}."
+ },
+ "s573:90": {
+  "src": "6aa35b101d",
+  "en": "Let me see... That might be nice."
+ },
+ "s573:91": {
+  "src": "ca9349e7b9",
+  "en": "I'll try it later."
+ },
+ "s573:92": {
+  "src": "f75ba24d3f",
+  "en": "Let's have {c23.k27} help us again."
+ },
+ "s573:93": {
+  "src": "826c9107c1",
+  "en": "Haha, call me anytime when you feel like it."
+ },
+ "s573:94": {
+  "src": "e5811968f5",
+  "en": "But I never thought that the two of you would take to incense."
+ },
+ "s573:95": {
+  "src": "bd2a699179",
+  "en": "If there's anything you don't know, feel free to ask me again."
+ },
+ "s573:96": {
+  "src": "ba79063a10",
+  "en": "{c23.k27} came in so suddenly. He gave me a start."
+ },
+ "s573:97": {
+  "src": "74f6bd8ec7",
+  "en": "I'm glad that {c23.k27} didn't notice that it's a present for him."
+ },
+ "s573:98": {
+  "src": "d5b081e042",
+  "en": "Then next, I have to make the bag."
+ },
+ "s573:99": {
+  "src": "cf15c0bdbe",
+  "en": "...Now I just cut off the leftover thread, and--"
+ },
+ "s573:100": {
+  "src": "938ab19924",
+  "en": "All right, it's done!"
+ },
+ "s573:101": {
+  "src": "2862a3a2b1",
+  "en": "Or so I thought... Maybe it's a bit clumsy?"
+ },
+ "s573:102": {
+  "src": "1f4ed528ac",
+  "en": "It looks too homemade, or something..."
+ },
+ "s573:103": {
+  "src": "1bf054cf29",
+  "en": "Not at all."
+ },
+ "s573:104": {
+  "src": "bd8044301a",
+  "en": "I like things like this better than showy ones."
+ },
+ "s573:105": {
+  "src": "71e9c71a34",
+  "en": "I see... If you say so, {c23.k30}, maybe it's all right."
+ },
+ "s573:106": {
+  "src": "8638a42495",
+  "en": "Then I'll go and give it to {c23.k27}."
+ },
+ "s573:107": {
+  "src": "592b710359",
+  "en": "Kagetoki!"
+ },
+ "s573:108": {
+  "src": "f511194d44",
+  "en": "Huh, what's up? You look kind of happy."
+ },
+ "s573:109": {
+  "src": "9540491885",
+  "en": "The scent bag that you helped me with before is finished, {c23.k27}."
+ },
+ "s573:110": {
+  "src": "dae2350183",
+  "en": "Look--"
+ },
+ "s573:111": {
+  "src": "7331523373",
+  "en": "Yep, it's a cute scent bag. It'll be handy to carry around, too."
+ },
+ "s573:112": {
+  "src": "fd4ee0f7e3",
+  "en": "Making it into a sachet was a really good idea, I think."
+ },
+ "s573:113": {
+  "src": "0f59ce3728",
+  "en": "Now you'll always have the scent of plums with you. I'm jealous."
+ },
+ "s573:114": {
+  "src": "ba040b6fa6",
+  "en": "I brought it to give it to you, {c23.k27}."
+ },
+ "s573:115": {
+  "src": "6cb82074d0",
+  "en": "Huh? ...To me?"
+ },
+ "s573:116": {
+  "src": "7e0f8aaf2f",
+  "en": "Yes. You said before that you like the scent of plums, {c23.k27}."
+ },
+ "s573:117": {
+  "src": "2e317449ec",
+  "en": "So I thought that you might like {w696} incense, too."
+ },
+ "s573:118": {
+  "src": "e7386343d0",
+  "en": "Wow, are you really sure? I'm so touched!"
+ },
+ "s573:119": {
+  "src": "d89d0203d6",
+  "en": "I never even thought that it was for me."
+ },
+ "s573:120": {
+  "src": "48bb4e827a",
+  "en": "Ahaha, you're exaggerating, {c23.k27}."
+ },
+ "s573:121": {
+  "src": "138ef6e571",
+  "en": "It's a present from you, after all. I'll take good care of it."
+ },
+ "s573:122": {
+  "src": "de459d802f",
+  "en": "Um... are you really sure that I can have it?"
+ },
+ "s573:123": {
+  "src": "4aecafaa14",
+  "en": "When it's so well made."
+ },
+ "s573:124": {
+  "src": "c7846ee009",
+  "en": "I want you to have it, {c23.k27}."
+ },
+ "s573:125": {
+  "src": "dd776ecc46",
+  "en": "...Thank you."
+ },
+ "s573:126": {
+  "src": "2e07373dbe",
+  "en": "There's no way that it could be a bother!"
+ },
+ "s573:127": {
+  "src": "dce4089218",
+  "en": "I'm really happy. Thank you."
+ },
+ "s573:128": {
+  "src": "72ae0ff30b",
+  "en": "Oh, but I'm so happy."
+ },
+ "s573:129": {
+  "src": "022f48a1f2",
+  "en": "To get a present from you..."
+ },
+ "s573:130": {
+  "src": "2646995272",
+  "en": "If you go that far, I almost feel bad about it."
+ },
+ "s573:131": {
+  "src": "d71e266f76",
+  "en": "I didn't make it all that well..."
+ },
+ "s573:132": {
+  "src": "0737330ad2",
+  "en": "That's not true. I can tell from the scent and from this bag how much care you put into it."
+ },
+ "s573:133": {
+  "src": "654fc907b1",
+  "en": "...I'll treasure it."
+ }
+}

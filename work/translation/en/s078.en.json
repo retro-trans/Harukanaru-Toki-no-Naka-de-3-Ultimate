@@ -1,0 +1,734 @@
+{
+ "s078:0": {
+  "src": "98f2494271",
+  "en": "I wanted to see {c23.k22}..."
+ },
+ "s078:1": {
+  "src": "a02a1def36",
+  "en": "Did I do something mean to him?"
+ },
+ "s078:2": {
+  "src": "26384a7fb6",
+  "en": "It was just a dream. There's no use moping about it."
+ },
+ "s078:3": {
+  "src": "6affe79d59",
+  "en": "I was worried about you. Don't just go off on your own."
+ },
+ "s078:4": {
+  "src": "05928413cd",
+  "en": "There's no use blaming {c23.k22}, I guess."
+ },
+ "s078:5": {
+  "src": "7e09ad2342",
+  "en": "What about repaying those people? Are you done?"
+ },
+ "s078:6": {
+  "src": "99a8991dba",
+  "en": "Does something good happen when they're all here?"
+ },
+ "s078:7": {
+  "src": "67d7c9bfa0",
+  "en": "Let's keep on doing our best!"
+ },
+ "s078:8": {
+  "src": "99a8991dba",
+  "en": "Does something good happen when they're all here?"
+ },
+ "s078:9": {
+  "src": "67d7c9bfa0",
+  "en": "Let's keep on doing our best!"
+ },
+ "s078:10": {
+  "src": "46e9ff1d4b",
+  "en": "I wonder what the last one is like."
+ },
+ "s078:12": {
+  "src": "80825da845",
+  "en": "--{c23.k21}..."
+ },
+ "s078:13": {
+  "src": "b791e782b3",
+  "en": "(...Who is it? Is someone... calling me?)"
+ },
+ "s078:15": {
+  "src": "640e36fe3d",
+  "en": "..."
+ },
+ "s078:16": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s078:17": {
+  "src": "0626efa4dd",
+  "en": "...Was that a dream? It felt like someone was calling me..."
+ },
+ "s078:18": {
+  "src": "0137d2df19",
+  "en": "Or maybe I dreamed it because I wanted to see him."
+ },
+ "s078:19": {
+  "src": "d12e4f6eb9",
+  "en": "Even in a dream, it must be sad to be ignored."
+ },
+ "s078:20": {
+  "src": "011ad0b71b",
+  "en": "I wonder why I couldn't answer."
+ },
+ "s078:21": {
+  "src": "05306a0d96",
+  "en": "I'd better just forget about it. Yeah."
+ },
+ "s078:22": {
+  "src": "8a70c36ba7",
+  "en": "Good morning, Senpai."
+ },
+ "s078:23": {
+  "src": "7885e999a2",
+  "en": "Huh? There's nobody here. Weren't you talking to someone?"
+ },
+ "s078:24": {
+  "src": "c4e61e5b52",
+  "en": "...What? Don't tell me I was talking to myself..."
+ },
+ "s078:25": {
+  "src": "28407b9f3f",
+  "en": "Ah... I see. So that's what it was."
+ },
+ "s078:26": {
+  "src": "54e57c8325",
+  "en": "(Oh no... It's so embarrassing that he heard me...)"
+ },
+ "s078:27": {
+  "src": "65e59642e4",
+  "en": "I-I'm just going out for a little walk. I'll be right back!"
+ },
+ "s078:28": {
+  "src": "f6315be417",
+  "en": "Oh... {c23.k21}!"
+ },
+ "s078:29": {
+  "src": "729d485f22",
+  "en": "Haah... I can't seem to settle down."
+ },
+ "s078:30": {
+  "src": "afb64a84fe",
+  "en": "Is it because I had that strange dream?"
+ },
+ "s078:31": {
+  "src": "022c286fbb",
+  "en": "{c23.k26} must think I'm weird..."
+ },
+ "s078:33": {
+  "src": "45dc88dd4e",
+  "en": "What about {c23.k26}, {c23.k21}?"
+ },
+ "s078:34": {
+  "src": "8a453fc8bc",
+  "en": "...Well, he heard me talking to myself because of a dream..."
+ },
+ "s078:35": {
+  "src": "c40fafebac",
+  "en": "It's so uncool. What do you think, {c23.k22}?"
+ },
+ "s078:36": {
+  "src": "f3b2e6c207",
+  "en": "--Wait, what?!"
+ },
+ "s078:37": {
+  "src": "521471556b",
+  "en": "Hey."
+ },
+ "s078:38": {
+  "src": "92c88073bf",
+  "en": "(I've never seen him before. But he's just like {c23.k22}...)"
+ },
+ "s078:39": {
+  "src": "29d610721d",
+  "en": "(No, it is {c23.k22}.)"
+ },
+ "s078:40": {
+  "src": "674a8541f0",
+  "en": "Oh..."
+ },
+ "s078:41": {
+  "src": "ac0c31e801",
+  "en": "Don't you recognize me? It's me, {w1}. Did you forget me?"
+ },
+ "s078:42": {
+  "src": "0909d0c165",
+  "en": "But... You're so different..."
+ },
+ "s078:43": {
+  "src": "f315f84638",
+  "en": "You haven't changed, have you? Could it be...?"
+ },
+ "s078:44": {
+  "src": "23ecdc0e81",
+  "en": "How long has it been since you came to this world?"
+ },
+ "s078:45": {
+  "src": "923e43fd8a",
+  "en": "How long...? About half a year, I guess."
+ },
+ "s078:46": {
+  "src": "a5bf1a29f3",
+  "en": "I see. So that's why."
+ },
+ "s078:47": {
+  "src": "ef7bdd2923",
+  "en": "For me, it's been three and a half years since I came here."
+ },
+ "s078:48": {
+  "src": "2490f30fe1",
+  "en": "Th-Three and a half years?!"
+ },
+ "s078:49": {
+  "src": "3f4e9050b5",
+  "en": "I guess it was bad that we got separated when we first came to this world."
+ },
+ "s078:50": {
+  "src": "f646e9df9a",
+  "en": "I bet I look different, too."
+ },
+ "s078:51": {
+  "src": "a5f51fdb8a",
+  "en": "Yeah... You've really changed."
+ },
+ "s078:52": {
+  "src": "8643bdc9f8",
+  "en": "But I knew right away. I knew it was you, {c23.k22}."
+ },
+ "s078:53": {
+  "src": "fb4c987683",
+  "en": "I see. Thanks."
+ },
+ "s078:54": {
+  "src": "9542850e4f",
+  "en": "I'm so glad you're safe..."
+ },
+ "s078:55": {
+  "src": "4f3068c662",
+  "en": "When we came to this world, you were the only one missing, {c23.k22}. I was worried."
+ },
+ "s078:56": {
+  "src": "637172996f",
+  "en": "Sorry."
+ },
+ "s078:57": {
+  "src": "3d2fc6eb04",
+  "en": "As you can see, I'm alive and kicking. Don't worry."
+ },
+ "s078:58": {
+  "src": "c8bfece51e",
+  "en": "Oh...! There's a {w472} on your ear, too, {c23.k22}...?!"
+ },
+ "s078:59": {
+  "src": "488a8d3e50",
+  "en": "A {w472}? You know what this thing on my ear is?"
+ },
+ "s078:60": {
+  "src": "2cc4f73ab8",
+  "en": "Yeah. Do you have a minute?"
+ },
+ "s078:61": {
+  "src": "05daf9a02c",
+  "en": "There's that {w472}, too, so I want you to meet my friends."
+ },
+ "s078:62": {
+  "src": "e0c86e4522",
+  "en": "Sure. I'm not in any hurry."
+ },
+ "s078:63": {
+  "src": "e10835395f",
+  "en": "{c23.k22}!"
+ },
+ "s078:64": {
+  "src": "823bbe7622",
+  "en": "Running into you in a place like this. What a coincidence."
+ },
+ "s078:65": {
+  "src": "96d47a718d",
+  "en": "How many years has it been since we met like this?"
+ },
+ "s078:66": {
+  "src": "d9ff749210",
+  "en": "Um... For me, it's been about half a year."
+ },
+ "s078:67": {
+  "src": "ecb90323f5",
+  "en": "I see. So that's why you haven't changed."
+ },
+ "s078:68": {
+  "src": "1b44b6a3cc",
+  "en": "I've been here for three and a half years."
+ },
+ "s078:69": {
+  "src": "0b2385500a",
+  "en": "We must've been thrown into this world at different times."
+ },
+ "s078:70": {
+  "src": "4f8cbfcad0",
+  "en": "Three and a half years... That long ago..."
+ },
+ "s078:71": {
+  "src": "bb824fe694",
+  "en": "Silly. Don't look so down."
+ },
+ "s078:72": {
+  "src": "2feb559b4b",
+  "en": "It's fine. I'm more handsome than ever, aren't I?"
+ },
+ "s078:73": {
+  "src": "1667b942d0",
+  "en": "Come to think of it, is {c23.k26} around here?"
+ },
+ "s078:74": {
+  "src": "cc2c3cf3f9",
+  "en": "{c23.k26} is with me. We're all staying at that house right now."
+ },
+ "s078:75": {
+  "src": "829a8f6bd0",
+  "en": "Will you meet everyone, too?"
+ },
+ "s078:76": {
+  "src": "0dd27cee5b",
+  "en": "Sure. I've got nothing better to do."
+ },
+ "s078:77": {
+  "src": "183df80175",
+  "en": "I introduced {c23.k22} to everyone."
+ },
+ "s078:78": {
+  "src": "28d5ae1c36",
+  "en": "I told them he was {c23.k26}'s brother, my childhood friend, and it seemed, one of the {w480}, chosen by a {w472}."
+ },
+ "s078:79": {
+  "src": "424134e10d",
+  "en": "I can't believe {c23.k22} was chosen as one of the {w480}, too..."
+ },
+ "s078:80": {
+  "src": "4d7362f271",
+  "en": "He has a {w472}. It is the mark of the {w480}. {c23.k22} is the {w500}."
+ },
+ "s078:81": {
+  "src": "76a68f43d6",
+  "en": "{w480}? What's that?"
+ },
+ "s078:82": {
+  "src": "a9abeb7e9a",
+  "en": "They are the ones who protect {c23.k21}... who protect the person chosen as the {w476}."
+ },
+ "s078:83": {
+  "src": "044a88c8b9",
+  "en": "To begin with, the {w476} is--"
+ },
+ "s078:84": {
+  "src": "16aa8c8e19",
+  "en": "This sounds like it's going to be a long story..."
+ },
+ "s078:85": {
+  "src": "66225e2a8f",
+  "en": "Got it. Basically, I just have to protect her, right?"
+ },
+ "s078:86": {
+  "src": "65785b23fb",
+  "en": "Exactly. You're quick to understand, {c23.k22}. That's a great help."
+ },
+ "s078:87": {
+  "src": "efe455ffc8",
+  "en": "We fight {w30} together with her, among other things."
+ },
+ "s078:88": {
+  "src": "ac8d1f8346",
+  "en": "Won't you help us, too, {c23.k22}, as one of the {w480}?"
+ },
+ "s078:89": {
+  "src": "7f324dfc44",
+  "en": "...Right now? That's kind of a problem."
+ },
+ "s078:90": {
+  "src": "b885209771",
+  "en": "I'm just on my way to {w324}."
+ },
+ "s078:91": {
+  "src": "baa19162f9",
+  "en": "We're on our way to {w254}, too. Let's go together."
+ },
+ "s078:92": {
+  "src": "f345787cdc",
+  "en": "Huh, one coincidence after another."
+ },
+ "s078:93": {
+  "src": "57ef4f5660",
+  "en": "In that case, sure. I'll be your {w480} until we get to {w254}."
+ },
+ "s078:94": {
+  "src": "6e1281762d",
+  "en": "\"Until we get to {w254}\"...? What are you going to do after that?"
+ },
+ "s078:95": {
+  "src": "f8f3889839",
+  "en": "After that, I can't."
+ },
+ "s078:96": {
+  "src": "a3164e35e3",
+  "en": "I've got my own plans. Sorry, but I can only go with you as far as {w254}."
+ },
+ "s078:97": {
+  "src": "4fda59199e",
+  "en": "No..."
+ },
+ "s078:98": {
+  "src": "a2398fa08b",
+  "en": "We only just found each other. Do you really have to leave?"
+ },
+ "s078:99": {
+  "src": "db0d9d7cda",
+  "en": "I guess. I've got some trouble I need to sort out."
+ },
+ "s078:100": {
+  "src": "63c7f2ab3a",
+  "en": "{c23.k22} has always done as he pleases. It's nothing new."
+ },
+ "s078:101": {
+  "src": "e0bd4c34ad",
+  "en": "We'll just have to give in. {c23.k21}."
+ },
+ "s078:102": {
+  "src": "012e070888",
+  "en": "That's {c23.k26} for you. You know me well."
+ },
+ "s078:103": {
+  "src": "863521a9fc",
+  "en": "And introduce me to everyone here while you're at it. Keep it short."
+ },
+ "s078:104": {
+  "src": "1c6832b617",
+  "en": "All right. I am--"
+ },
+ "s078:105": {
+  "src": "65d028f539",
+  "en": "Oh, {c23.k23}. He asked us to keep it short."
+ },
+ "s078:106": {
+  "src": "06b40fb903",
+  "en": "I'll introduce everyone together."
+ },
+ "s078:107": {
+  "src": "fe5680021f",
+  "en": "And so {c23.k25} took charge and introduced everyone all by himself."
+ },
+ "s078:108": {
+  "src": "f95930edae",
+  "en": "{c23.k25}'s introductions were short but to the point, and even {c23.k22}, who only cared about names, listened to the end."
+ },
+ "s078:109": {
+  "src": "0e8766875b",
+  "en": "So I run into you even here. Coincidences are scary."
+ },
+ "s078:110": {
+  "src": "401a38c5b2",
+  "en": "{c23.k22}!!"
+ },
+ "s078:111": {
+  "src": "aaa04d372c",
+  "en": "It's been a while. Are the others with you?"
+ },
+ "s078:112": {
+  "src": "ba4af00fdc",
+  "en": "Yeah, they are. Come on! We're all staying at that house over there."
+ },
+ "s078:113": {
+  "src": "a8a83aac11",
+  "en": "Hey, everyone. You look well."
+ },
+ "s078:114": {
+  "src": "c621d1f48b",
+  "en": "{c23.k22}?! Why are you here...?"
+ },
+ "s078:115": {
+  "src": "e75c3b296c",
+  "en": "Hahaha, don't worry about the little things. I'm glad we could meet again."
+ },
+ "s078:116": {
+  "src": "51699175f9",
+  "en": "You don't worry enough about the little things, {c23.k27}."
+ },
+ "s078:117": {
+  "src": "96127717ce",
+  "en": "Huh? Oh, you think so? Maybe you're right... Ahaha."
+ },
+ "s078:118": {
+  "src": "67798d7279",
+  "en": "{c36}(And I don't want him asking about us, either... right?)"
+ },
+ "s078:119": {
+  "src": "e5b607b923",
+  "en": "{c23.k22}! I'm so glad!"
+ },
+ "s078:120": {
+  "src": "4c2cd5400d",
+  "en": "It is the {w246} that the {w480} are with the {w479}, so you were drawn together."
+ },
+ "s078:121": {
+  "src": "42df4ab4c0",
+  "en": "Sorry. I guess I did leave a bit suddenly that time."
+ },
+ "s078:122": {
+  "src": "858ed9cd27",
+  "en": "But it was like I said, wasn't it?"
+ },
+ "s078:123": {
+  "src": "709bbf7239",
+  "en": "\"As long as we're alive, there's no reason we can't meet.\""
+ },
+ "s078:124": {
+  "src": "9904e4f034",
+  "en": "It's true we could meet again, just like you said, {c23.k22}, but..."
+ },
+ "s078:125": {
+  "src": "cd89357966",
+  "en": "Senpai's right. You should think a little more about the people around you, {c23.k22}."
+ },
+ "s078:126": {
+  "src": "49b1e06148",
+  "en": "Good grief..."
+ },
+ "s078:127": {
+  "src": "ef3e0317fb",
+  "en": "I'm not a kid. You don't have to worry about every little thing."
+ },
+ "s078:128": {
+  "src": "70f558de71",
+  "en": "...You're right. There's no point in saying anything."
+ },
+ "s078:129": {
+  "src": "2ef3f2d53c",
+  "en": "What, that's cold."
+ },
+ "s078:130": {
+  "src": "fe5bafc3d5",
+  "en": "Sorry, I haven't sorted it out yet. It looks like it'll take a bit longer."
+ },
+ "s078:131": {
+  "src": "4c6bccbcf6",
+  "en": "But I'm surprised you remembered that."
+ },
+ "s078:132": {
+  "src": "399c6dd80f",
+  "en": "Of course I did. You said it was something important."
+ },
+ "s078:133": {
+  "src": "554e4cd10c",
+  "en": "Well, I'll sort it out as soon as I can."
+ },
+ "s078:134": {
+  "src": "9a668559f1",
+  "en": "I don't feel good about making you worry too much, either."
+ },
+ "s078:135": {
+  "src": "4b64afa55a",
+  "en": "I doubt that you came to see {c23.k21}. Why are you in {w48}?"
+ },
+ "s078:136": {
+  "src": "b6009d7d07",
+  "en": "Yeah, I've got some business in {w324}."
+ },
+ "s078:137": {
+  "src": "71d0499018",
+  "en": "What a coincidence. We're heading for {w254}, too."
+ },
+ "s078:138": {
+  "src": "fb1e0f0370",
+  "en": "Since we've met, why don't we go together? We're all {w480}, after all."
+ },
+ "s078:139": {
+  "src": "5f4ea83428",
+  "en": "As far as {w254}, sure. But I see some faces I don't know."
+ },
+ "s078:140": {
+  "src": "f5fd5590b6",
+  "en": "I've heard about you, but this is the first time we've met."
+ },
+ "s078:141": {
+  "src": "939cccff07",
+  "en": "I am..."
+ },
+ "s078:142": {
+  "src": "9ba3c5043e",
+  "en": "Uh, keep that part short, please."
+ },
+ "s078:143": {
+  "src": "870418d734",
+  "en": "I'm the type who always slept through introductions at the start of a new term."
+ },
+ "s078:144": {
+  "src": "21f1cfa04f",
+  "en": "(So that's why it always took him so long to learn our classmates' names...)"
+ },
+ "s078:145": {
+  "src": "fff1c56c2e",
+  "en": "Short, you say? Very well. I'll introduce everyone briefly."
+ },
+ "s078:146": {
+  "src": "06b7938744",
+  "en": "And so {c23.k25} took charge and introduced the friends {c23.k22} hadn't met yet, all by himself."
+ },
+ "s078:147": {
+  "src": "f95930edae",
+  "en": "{c23.k25}'s introductions were short but to the point, and even {c23.k22}, who only cared about names, listened to the end."
+ },
+ "s078:148": {
+  "src": "57e2b06f13",
+  "en": "...And lastly, this is {c23.k28}."
+ },
+ "s078:149": {
+  "src": "80da1cd0ec",
+  "en": "...I am {w7}."
+ },
+ "s078:150": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s078:151": {
+  "src": "a11ad1d5b3",
+  "en": "It is... a pleasure... to meet you..."
+ },
+ "s078:152": {
+  "src": "76378b8eca",
+  "en": "..."
+ },
+ "s078:153": {
+  "src": "d833913504",
+  "en": "Yeah. Nice to meet you, {c23.k28}."
+ },
+ "s078:154": {
+  "src": "ea00edf718",
+  "en": "... Well, that brings our long introductions to an end."
+ },
+ "s078:155": {
+  "src": "2503f1d7d2",
+  "en": "So now there are finally eight of these {w480}."
+ },
+ "s078:156": {
+  "src": "def8de7da6",
+  "en": "Seven {w480} just didn't look right."
+ },
+ "s078:157": {
+  "src": "238293412a",
+  "en": "Right... All of the {w480} are together now."
+ },
+ "s078:158": {
+  "src": "8bd10dea94",
+  "en": "There are seven {w480}. One more, {c23.k21}, and all of the {w480} will be here."
+ },
+ "s078:159": {
+  "src": "f9320ea958",
+  "en": "Just one more, and all of the {w480} will be together."
+ },
+ "s078:160": {
+  "src": "578d0c8003",
+  "en": "? Is that a good thing?"
+ },
+ "s078:161": {
+  "src": "8d9be61661",
+  "en": "Yeah, maybe something amazing will happen."
+ },
+ "s078:162": {
+  "src": "f87010cc81",
+  "en": "I do not think so."
+ },
+ "s078:163": {
+  "src": "577e754b45",
+  "en": "It won't?"
+ },
+ "s078:164": {
+  "src": "5c251707a1",
+  "en": "But the {w480} are the sword of the Priestess. If any are missing, {c23.k21}'s power is lessened, too."
+ },
+ "s078:165": {
+  "src": "9f303a8094",
+  "en": "That's right. It's reassuring to have more friends."
+ },
+ "s078:166": {
+  "src": "c9bdd0bd76",
+  "en": "Yep, yep. The more the merrier, after all."
+ },
+ "s078:167": {
+  "src": "381477bcac",
+  "en": "I'm curious, too. We've gotten along well with all seven so far."
+ },
+ "s078:168": {
+  "src": "decdcba5c5",
+  "en": "I hope the last one is a good person, too."
+ },
+ "s078:169": {
+  "src": "3c1eeedc17",
+  "en": "...I wish to ask one thing."
+ },
+ "s078:170": {
+  "src": "fb59bea8d9",
+  "en": "Is it truly necessary that all of the {w480} be together?"
+ },
+ "s078:171": {
+  "src": "f27d313c10",
+  "en": "Truly necessary...? I don't think so."
+ },
+ "s078:172": {
+  "src": "63ce9d372d",
+  "en": "But the more people there are to protect the {w479}, the better. You understand that, don't you?"
+ },
+ "s078:173": {
+  "src": "0aa2857670",
+  "en": "...Why are you asking something like that now?"
+ },
+ "s078:174": {
+  "src": "b9420ad08a",
+  "en": "...No..."
+ },
+ "s078:175": {
+  "src": "446804aa38",
+  "en": "It's fine. It's just a little question."
+ },
+ "s078:176": {
+  "src": "a4a94fc47e",
+  "en": "It's easier to think things will mostly work out even if we're not all here."
+ },
+ "s078:177": {
+  "src": "437e984ab0",
+  "en": "You didn't have any trouble without me until now, did you?"
+ },
+ "s078:178": {
+  "src": "d8998524cf",
+  "en": "...No... I..."
+ },
+ "s078:179": {
+  "src": "46eefc7ca5",
+  "en": "Well... it's the same for us. There's no guarantee we can always go along, either."
+ },
+ "s078:180": {
+  "src": "89e8e1f54a",
+  "en": "Right? Come on, let's go. {w48}'s still a long way off."
+ },
+ "s078:181": {
+  "src": "857fab5599",
+  "en": "Why is {c23.k22} the one giving orders...?"
+ },
+ "s078:182": {
+  "src": "6acddfd636",
+  "en": "--{c23.k22}. ...I am sorry."
+ },
+ "s078:183": {
+  "src": "244edce088",
+  "en": "For what? You helped me out. Thanks, Atsumori."
+ },
+ "s078:184": {
+  "src": "1e5eb4d0ec",
+  "en": "({c23.k28}... It's because he knows who {c23.k22} really is--)"
+ },
+ "s078:185": {
+  "src": "8b347c79b4",
+  "en": "This is where we're headed. {w87}."
+ }
+}

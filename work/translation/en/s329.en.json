@@ -1,0 +1,242 @@
+{
+ "s329:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s329:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s329:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s329:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s329:4": {
+  "src": "70fff6bfdf",
+  "en": "Masaomi B, Chapter 5"
+ },
+ "s329:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s329:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s329:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s329:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s329:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s329:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s329:11": {
+  "src": "62519ccc9e",
+  "en": "Senpai, please think again!"
+ },
+ "s329:12": {
+  "src": "e68abfc02a",
+  "en": "We don't even know where {c23.k22} is now."
+ },
+ "s329:13": {
+  "src": "605b621588",
+  "en": "You don't have anywhere to go, do you?"
+ },
+ "s329:14": {
+  "src": "b0e65a9c09",
+  "en": "...Even if you could see {c23.k22}, have you decided what you'll do?"
+ },
+ "s329:15": {
+  "src": "232c9c7d20",
+  "en": "I don't know... But... I have to see {c23.k22}, and talk to him--"
+ },
+ "s329:16": {
+  "src": "b5796b3c8a",
+  "en": "Stop it. {c23.k22} was-- {w249}!"
+ },
+ "s329:17": {
+  "src": "a7d06a244b",
+  "en": "He was deceiving us. He's our enemy."
+ },
+ "s329:18": {
+  "src": "9e0dfe5f43",
+  "en": "He's not our enemy!"
+ },
+ "s329:19": {
+  "src": "eabbf56f93",
+  "en": "He is."
+ },
+ "s329:20": {
+  "src": "f75b7309fd",
+  "en": "Are you going to go and call on the {w244} main camp? I'd like to see how that turns out."
+ },
+ "s329:21": {
+  "src": "adb29f07d8",
+  "en": "Calm down, everyone. {c23.k21}, I know how you feel. It's just..."
+ },
+ "s329:22": {
+  "src": "e892585908",
+  "en": "I don't! {w249} is our enemy. ...He's nothing but our enemy!"
+ },
+ "s329:23": {
+  "src": "a9bbf9d859",
+  "en": "Now, now, {c23.k23}."
+ },
+ "s329:24": {
+  "src": "71f17e340b",
+  "en": "{c23.k23} and {c23.k27} have both fought as {w245}, and {w249} has made them suffer."
+ },
+ "s329:25": {
+  "src": "dc128111af",
+  "en": "It's the same for me. I can't be calm about it, either."
+ },
+ "s329:26": {
+  "src": "243a137d13",
+  "en": "{c23.k21} is not of the {w245}."
+ },
+ "s329:27": {
+  "src": "cd8ec31855",
+  "en": "But the {w244} know her as the {w479} of the {w245}..."
+ },
+ "s329:28": {
+  "src": "2d463c2fa1",
+  "en": "It's too dangerous to leave the {w245} now."
+ },
+ "s329:29": {
+  "src": "41d211bd23",
+  "en": "To the {w244}, who use {w30}, {c23.k21} is a threat, because she can seal them."
+ },
+ "s329:30": {
+  "src": "fde85b3cd8",
+  "en": "In the last battle at {w53}, too, the {w244} seemed wary of the {w479} of the {w245}."
+ },
+ "s329:31": {
+  "src": "b01189ebe1",
+  "en": "But {c23.k22} is one of the {w480}."
+ },
+ "s329:32": {
+  "src": "306472577b",
+  "en": "The {w480} are the ones who protect {c23.k21}."
+ },
+ "s329:33": {
+  "src": "880bc08c7d",
+  "en": "It's not that simple...!"
+ },
+ "s329:34": {
+  "src": "250d903c42",
+  "en": "You don't know where he is, either, do you, {c23.k31}?!"
+ },
+ "s329:35": {
+  "src": "0f0ce3b7b8",
+  "en": "{c23.k26}..."
+ },
+ "s329:36": {
+  "src": "ff7b75d290",
+  "en": "(I don't even... know... where he is...)"
+ },
+ "s329:37": {
+  "src": "26cc6780f4",
+  "en": "{c18}If you don't know where he is, there's no way to see him. We're done talking about this. {c19}"
+ },
+ "s329:38": {
+  "src": "9ee40ebdbf",
+  "en": "..."
+ },
+ "s329:39": {
+  "src": "e18fbb1761",
+  "en": "(I don't know where he is... Even so...)"
+ },
+ "s329:40": {
+  "src": "0e9d28e0ba",
+  "en": "{c23.k21}... Are you going?"
+ },
+ "s329:41": {
+  "src": "c714a619ab",
+  "en": "Yeah. I just can't give up."
+ },
+ "s329:42": {
+  "src": "2413d466d7",
+  "en": "All right. Leave the rest to me. Take care."
+ },
+ "s329:43": {
+  "src": "c3544f9d0f",
+  "en": "...You aren't going to stop me, {c23.k30}?"
+ },
+ "s329:44": {
+  "src": "d6f50c6d6b",
+  "en": "...You'd go even if I stopped you, wouldn't you?"
+ },
+ "s329:45": {
+  "src": "cafbbb0e6d",
+  "en": "I feel as if I understand it, too. That feeling."
+ },
+ "s329:46": {
+  "src": "9e233f4e41",
+  "en": "{c23.k30}..."
+ },
+ "s329:47": {
+  "src": "f1e778cae9",
+  "en": "I'll come back. I'm sure that I'll come back... For now... I'm sorry."
+ },
+ "s329:48": {
+  "src": "edc13beb52",
+  "en": "It's all right. It isn't your fault."
+ },
+ "s329:49": {
+  "src": "c3535cf658",
+  "en": "It isn't... anyone's fault..."
+ },
+ "s329:50": {
+  "src": "10b36c9e14",
+  "en": "{c23.k30}, I'm going..."
+ },
+ "s329:51": {
+  "src": "3ac55e9d60",
+  "en": "Take care."
+ },
+ "s329:52": {
+  "src": "7ea92c8040",
+  "en": "I left {w46} by myself, and headed south."
+ },
+ "s329:53": {
+  "src": "247972af48",
+  "en": "At first, I didn't know why, either."
+ },
+ "s329:54": {
+  "src": "86e49704b6",
+  "en": "But before long, I realized that I was headed for {w101}."
+ },
+ "s329:55": {
+  "src": "948b6c8f59",
+  "en": "It wasn't a feeling that I had... and it wasn't something that I'd seen in a dream."
+ },
+ "s329:56": {
+  "src": "36979fd9c8",
+  "en": "The village that the runaway warriors attacked, where {c23.k22} and I swore to end the war... I just had to know what had become of it."
+ },
+ "s329:57": {
+  "src": "310836ca4f",
+  "en": "Maybe there'd be some clue about {c23.k22} there--"
+ },
+ "s329:58": {
+  "src": "e236cec690",
+  "en": "With those vague hopes and fears, I was headed for {w101}."
+ },
+ "s329:59": {
+  "src": "bec5deace7",
+  "en": "I want to go to {w101}. ...I don't know what's there, but..."
+ }
+}

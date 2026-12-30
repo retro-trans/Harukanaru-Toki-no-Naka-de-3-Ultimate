@@ -1,0 +1,85 @@
+{
+ "s257:0": {
+  "src": "2784916764",
+  "en": "{c18}..."
+ },
+ "s257:1": {
+  "src": "4d904f26bc",
+  "en": "Huh, {c23.k22}. Is that a letter?"
+ },
+ "s257:2": {
+  "src": "457311f065",
+  "en": "{c19}--Yeah. It's from someone who took care of me."
+ },
+ "s257:3": {
+  "src": "db890aa22d",
+  "en": "Sorry, {c23.k21}, but do you know where {c23.k28} is?"
+ },
+ "s257:4": {
+  "src": "3fe6c1b7d8",
+  "en": "I am so glad... {c23.k37}... and everyone are living in safety."
+ },
+ "s257:5": {
+  "src": "b339fafb63",
+  "en": "Yeah. When we got to {w48}, I did get a letter saying that they'd escaped, but..."
+ },
+ "s257:6": {
+  "src": "afad2eb132",
+  "en": "now they've found a place where they can live properly."
+ },
+ "s257:7": {
+  "src": "8e2ea4045c",
+  "en": "Yeah, I'm really glad for them."
+ },
+ "s257:8": {
+  "src": "1fc117b0c3",
+  "en": "I guess it was lucky for them, too,",
+  "drop": [
+   "{w47}"
+  ]
+ },
+ "s257:9": {
+  "src": "6b01a7dd1a",
+  "en": "that {w47} had its hands full with us."
+ },
+ "s257:10": {
+  "src": "4da5ba6b8d",
+  "en": "I see... The {w244} are--"
+ },
+ "s257:11": {
+  "src": "863544a858",
+  "en": "{c23.k23}..."
+ },
+ "s257:12": {
+  "src": "d0ce99e3ac",
+  "en": "Don't get me wrong. I have no grudge against the {w244} anymore."
+ },
+ "s257:13": {
+  "src": "bb862471f2",
+  "en": "When I learned that {c23.k22} was {w249}, I thought that the day would never come when I'd forgive him, but..."
+ },
+ "s257:14": {
+  "src": "74763b231f",
+  "en": "{c18}They were my sworn enemies. I wonder why..."
+ },
+ "s257:15": {
+  "src": "3fca8e11f6",
+  "en": "I'm happy. That they survived, and that they can live in peace."
+ },
+ "s257:16": {
+  "src": "5ed7d651c8",
+  "en": "I'm glad for you, {c23.k22}, {c23.k28}."
+ },
+ "s257:17": {
+  "src": "44f3aaf909",
+  "en": "{c23.k23}..."
+ },
+ "s257:18": {
+  "src": "9c64e45105",
+  "en": "...Yeah. Thanks."
+ },
+ "s257:19": {
+  "src": "9265bd8b84",
+  "en": "(Yeah, I'm really glad...)"
+ }
+}

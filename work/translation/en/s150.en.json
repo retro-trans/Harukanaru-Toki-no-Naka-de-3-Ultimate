@@ -1,0 +1,506 @@
+{
+ "s150:0": {
+  "src": "7bb3564f3d",
+  "en": "{w48}'s network really is amazing."
+ },
+ "s150:1": {
+  "src": "9fa701690e",
+  "en": "Where's {w50}?"
+ },
+ "s150:2": {
+  "src": "3e6edc6e4c",
+  "en": "What should we do to stop that plan?"
+ },
+ "s150:3": {
+  "src": "2cc7fda646",
+  "en": "I wonder what the {w480} in the {w245} army think."
+ },
+ "s150:4": {
+  "src": "f23379ceba",
+  "en": "I wonder what the {w480} outside the {w245} think."
+ },
+ "s150:5": {
+  "src": "14d509d931",
+  "en": "I wonder what {c23.k30} and {c23.k31} think."
+ },
+ "s150:6": {
+  "src": "c5a5db996a",
+  "en": "I guess I have enough to think about now."
+ },
+ "s150:7": {
+  "src": "d92fe68e6d",
+  "en": "What do you think, {c23.k23}?"
+ },
+ "s150:8": {
+  "src": "e52b43ea9f",
+  "en": "What do you think, {c23.k25}?"
+ },
+ "s150:9": {
+  "src": "08b4b14095",
+  "en": "What do you think, {c23.k27}?"
+ },
+ "s150:10": {
+  "src": "177766a020",
+  "en": "What do you think, {c23.k24}?"
+ },
+ "s150:11": {
+  "src": "3b3baa346d",
+  "en": "What do you think, {c23.k26}?"
+ },
+ "s150:12": {
+  "src": "ce41e43733",
+  "en": "What do you think, {c23.k28}?"
+ },
+ "s150:13": {
+  "src": "09e90750af",
+  "en": "What do you think, {c23.k29}?"
+ },
+ "s150:14": {
+  "src": "c3537370f7",
+  "en": "What do you think, {c23.k30}?"
+ },
+ "s150:15": {
+  "src": "ef1450d853",
+  "en": "What do you think, {c23.k31}?"
+ },
+ "s150:16": {
+  "src": "a69debc886",
+  "en": "I want a little more to go on."
+ },
+ "s150:17": {
+  "src": "728f85adde",
+  "en": "If we go, I guess it has to be there."
+ },
+ "s150:18": {
+  "src": "799d3034e8",
+  "en": "Let's make it {w47}. We have to protect the {w245}'s home base."
+ },
+ "s150:19": {
+  "src": "38e0037f3d",
+  "en": "Let's make it {w46}. The {w244} must be trying to take {w46} back."
+ },
+ "s150:20": {
+  "src": "b454d2be43",
+  "en": "Let's make it {w50}. It'd be terrible if there were any more {w30}."
+ },
+ "s150:21": {
+  "src": "b79b403ff2",
+  "en": "Hehe. Welcome back, {c23.k23}. You did splendidly."
+ },
+ "s150:22": {
+  "src": "54a4d9f14a",
+  "en": "{c23.k34}, too, will be so pleased."
+ },
+ "s150:23": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s150:24": {
+  "src": "587dc51c14",
+  "en": "Hehehe. Is there something that you'd like to say to {c23.k34}?"
+ },
+ "s150:25": {
+  "src": "f4cadd78e7",
+  "en": "No... There's nothing... I have to say to {c23.k34}."
+ },
+ "s150:26": {
+  "src": "fd3d8aa339",
+  "en": "Um... {c23.k35}. We've only just come back from battle, and everyone is tired."
+ },
+ "s150:27": {
+  "src": "8f0f86217d",
+  "en": "We're glad that we can bring {c23.k34} good news."
+ },
+ "s150:28": {
+  "src": "f820743777",
+  "en": "Yes, all of you really did fight so well for us."
+ },
+ "s150:29": {
+  "src": "90cfaaa851",
+  "en": "I have to report how this battle went, so I'll be going back to {w47}."
+ },
+ "s150:30": {
+  "src": "79de5388f3",
+  "en": "Farewell. Please rest well until the next battle."
+ },
+ "s150:31": {
+  "src": "b47d80154c",
+  "en": "--{c23.k23}?"
+ },
+ "s150:32": {
+  "src": "75d8f2af1f",
+  "en": "I..."
+ },
+ "s150:33": {
+  "src": "fd465250e6",
+  "en": "I wanted to fight fair and square!"
+ },
+ "s150:34": {
+  "src": "1c262842a9",
+  "en": "I never wanted a victory that leaves such a bad taste!"
+ },
+ "s150:35": {
+  "src": "50676746e0",
+  "en": "{c23.k23}... You're being too loud."
+ },
+ "s150:36": {
+  "src": "0080b46107",
+  "en": "I know how you feel, but please keep your voice down a little."
+ },
+ "s150:37": {
+  "src": "9c6ea38dd2",
+  "en": "{c23.k23}, whatever form it takes, a victory is a victory."
+ },
+ "s150:38": {
+  "src": "cd4661d3da",
+  "en": "Without {w53}, the {w244} have lost their foothold for reaching the capital, {w46}."
+ },
+ "s150:39": {
+  "src": "2b108362a2",
+  "en": "That alone is something to be glad about."
+ },
+ "s150:40": {
+  "src": "9c2ff960f8",
+  "en": "Yep, yep, and everyone's safe. Let's call it good."
+ },
+ "s150:41": {
+  "src": "f7f8695b86",
+  "en": "...You're all good at finding the bright side."
+ },
+ "s150:42": {
+  "src": "c88242c257",
+  "en": "I want to cool my head a little. Let's go outside."
+ },
+ "s150:43": {
+  "src": "4adaa7e29b",
+  "en": "I was listening from outside the tent. Are you all in the mood to celebrate?"
+ },
+ "s150:44": {
+  "src": "648acdec91",
+  "en": "You're awfully relaxed, aren't you?"
+ },
+ "s150:45": {
+  "src": "4344950dc8",
+  "en": "What do you mean, {c23.k24}? --Did something happen?"
+ },
+ "s150:46": {
+  "src": "f7307f02a0",
+  "en": "You could say that. A crow from {w48} got hold of a story that stinks."
+ },
+ "s150:47": {
+  "src": "ebe537318a",
+  "en": "Has something happened within the {w244}?"
+ },
+ "s150:48": {
+  "src": "6f710ac9af",
+  "en": "You got it. There's somebody in the {w244} who's started saying extreme things."
+ },
+ "s150:49": {
+  "src": "0aa6819847",
+  "en": "It seems he's saying that they have no chance of winning if they fight head-on."
+ },
+ "s150:50": {
+  "src": "59a0c7dc6d",
+  "en": "...Does he mean to take the {w30} beyond the battlefield, and use them there?"
+ },
+ "s150:51": {
+  "src": "46933fbfc4",
+  "en": "You catch on quick. It seems he wants to attack the towns that support the {w245} army, one and all."
+ },
+ "s150:52": {
+  "src": "632b413876",
+  "en": "One and all...?"
+ },
+ "s150:53": {
+  "src": "879288ffcc",
+  "en": "He'll have {w30} attack people in the middle of town. Anybody they can find."
+ },
+ "s150:54": {
+  "src": "2a9f976149",
+  "en": "--We have to stop them from doing something so terrible, no matter what."
+ },
+ "s150:55": {
+  "src": "1ec82e1081",
+  "en": "If they strike, it will be at {w46} or {w47}."
+ },
+ "s150:56": {
+  "src": "887ac97a8a",
+  "en": "That's right. That's {c23.k29} for you."
+ },
+ "s150:57": {
+  "src": "d34187b4dd",
+  "en": "While they're at it, they're also planning to make more {w30} to attack the towns with."
+ },
+ "s150:58": {
+  "src": "bea357fff3",
+  "en": "...At {w50}?"
+ },
+ "s150:59": {
+  "src": "6ecaea7473",
+  "en": "--You got it. Does an {w379} of legend have second sight, too?"
+ },
+ "s150:60": {
+  "src": "1259673b58",
+  "en": "Well, it doesn't look like the {w244} will behave just because they lost this battle."
+ },
+ "s150:61": {
+  "src": "740871aa4d",
+  "en": "I can't believe that the {w244} were planning something like that..."
+ },
+ "s150:62": {
+  "src": "585917562e",
+  "en": "Well, yeah. After all, I'm amazing."
+ },
+ "s150:63": {
+  "src": "b410069ca5",
+  "en": "It is the battlefield where the {w244} once fought {w281}. A great many people died there."
+ },
+ "s150:64": {
+  "src": "7341d82bb9",
+  "en": "You hold the power to prevent it... the power to change fate."
+ },
+ "s150:65": {
+  "src": "c3067d7648",
+  "en": "I do...? You're right. I have the power to seal {w30}, after all."
+ },
+ "s150:66": {
+  "src": "fa087aa71c",
+  "en": "But... is that story true?"
+ },
+ "s150:67": {
+  "src": "192b674c14",
+  "en": "Attacking towns won't win them the war."
+ },
+ "s150:68": {
+  "src": "97a06f7864",
+  "en": "I think we can trust {w48}'s information."
+ },
+ "s150:69": {
+  "src": "69f13cb0bb",
+  "en": "The {w244} must be cornered, for someone to turn to such a reckless plan."
+ },
+ "s150:70": {
+  "src": "654f2aa881",
+  "en": "For now, let's all talk over what to do next."
+ },
+ "s150:71": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s150:72": {
+  "src": "a3caa12802",
+  "en": "What's wrong, {c23.k26}? Do you feel sick?"
+ },
+ "s150:73": {
+  "src": "7cd4dd1472",
+  "en": "...Oh, I'm sorry. I'm coming."
+ },
+ "s150:74": {
+  "src": "0ae4a4e199",
+  "en": "{c23.k21}, hurry. Everyone is waiting for {c23.k21} to decide."
+ },
+ "s150:75": {
+  "src": "0fa9ff693d",
+  "en": "Huh? {c23.k31}... What am I going to decide?"
+ },
+ "s150:76": {
+  "src": "4ee648d284",
+  "en": "In a fight with {w30}, it's your power to seal them that we rely on..."
+ },
+ "s150:77": {
+  "src": "58b01f7f32",
+  "en": "What we do next. Everyone thinks that {c23.k21} should be the one to decide."
+ },
+ "s150:78": {
+  "src": "9c301009d6",
+  "en": "What we do next...? Um, let me see, our choices are..."
+ },
+ "s150:79": {
+  "src": "186891bf8b",
+  "en": "Whether to protect {w46}, or {w47}, or go to {w50} and stop their plot to make more {w30}."
+ },
+ "s150:80": {
+  "src": "6662bd461e",
+  "en": "We can't do everything at once, so... it's {w46}, {w47} or {w50}."
+ },
+ "s150:81": {
+  "src": "23005d0a2d",
+  "en": "Maybe I'll ask what everyone thinks."
+ },
+ "s150:82": {
+  "src": "4faa07d7db",
+  "en": "The one whose opinion I want is..."
+ },
+ "s150:83": {
+  "src": "597752b271",
+  "en": "I go wherever my princess's heart goes--"
+ },
+ "s150:84": {
+  "src": "bb711bac78",
+  "en": "I'll take you anywhere you want to go."
+ },
+ "s150:85": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s150:86": {
+  "src": "f6898f53d7",
+  "en": "--{c23.k26}?"
+ },
+ "s150:87": {
+  "src": "0bee2b9f03",
+  "en": "--Oh. Yes, I'm sorry."
+ },
+ "s150:88": {
+  "src": "afd85f00e2",
+  "en": "Personally, I'm worried about {w47}, after all."
+ },
+ "s150:89": {
+  "src": "0e1851525f",
+  "en": "It may be a different world, but {w47} is our hometown."
+ },
+ "s150:90": {
+  "src": "cd4d7b5e31",
+  "en": "If we leave {w50} alone, there will be still more {w30}."
+ },
+ "s150:91": {
+  "src": "9ade419a05",
+  "en": "{c23.k21}, if you can, I would like you to lay the souls of {w50}'s dead to rest."
+ },
+ "s150:92": {
+  "src": "4faa07d7db",
+  "en": "The one whose opinion I want is..."
+ },
+ "s150:93": {
+  "src": "82a4ffa606",
+  "en": "{w47} is the capital of the warriors of the {w276}-- and of {c23.k34}."
+ },
+ "s150:94": {
+  "src": "d18c2f8589",
+  "en": "It'd mean a great deal to the {w244} to strike it. I want to protect {w47}."
+ },
+ "s150:95": {
+  "src": "7fb7f0c29c",
+  "en": "What threatens the {w244} must be the {w245} army that is still in {w46}."
+ },
+ "s150:96": {
+  "src": "67d60a0a85",
+  "en": "If I were them, I'd attack {w46} first."
+ },
+ "s150:97": {
+  "src": "259bf4f1c4",
+  "en": "If they seize {w46} and take it back, it will add to the {w244}'s strength, too."
+ },
+ "s150:98": {
+  "src": "d83785ad41",
+  "en": "Hmm, to be honest, I guess I'm worried about {w47}."
+ },
+ "s150:99": {
+  "src": "80474c4df1",
+  "en": "I have family in {w47}, too..."
+ },
+ "s150:100": {
+  "src": "0c3b878ab2",
+  "en": "Oh, no... That's just my own personal reason."
+ },
+ "s150:101": {
+  "src": "98eea67bb8",
+  "en": "You don't have to worry about what I want. Go ahead and decide."
+ },
+ "s150:102": {
+  "src": "07c60af192",
+  "en": "It is not for me to choose."
+ },
+ "s150:103": {
+  "src": "3ba514c443",
+  "en": "You must be the one to choose. Your choice is always fate."
+ },
+ "s150:104": {
+  "src": "412a4ebffa",
+  "en": "What comes of your choice is the path that I, too, must follow."
+ },
+ "s150:105": {
+  "src": "4faa07d7db",
+  "en": "The one whose opinion I want is..."
+ },
+ "s150:106": {
+  "src": "334d78e721",
+  "en": "Of the three, {w46} is the nearest from here."
+ },
+ "s150:107": {
+  "src": "94717b5777",
+  "en": "Then wouldn't {w46} be the first place they'd strike?"
+ },
+ "s150:108": {
+  "src": "1e6929cf0d",
+  "en": "I think we should head for {w46} first..."
+ },
+ "s150:109": {
+  "src": "9015d21feb",
+  "en": "{w47} is good."
+ },
+ "s150:110": {
+  "src": "005edb699e",
+  "en": "Why?"
+ },
+ "s150:111": {
+  "src": "71f0dbee4d",
+  "en": "I am sure that it is like {c23.k21}'s hometown."
+ },
+ "s150:112": {
+  "src": "c7b0e1f732",
+  "en": "Hmm, where should we go...?"
+ },
+ "s150:113": {
+  "src": "89f03df97f",
+  "en": "{c23.k21}, did you decide?"
+ },
+ "s150:114": {
+  "src": "8b00a9175c",
+  "en": "We're going to..."
+ },
+ "s150:115": {
+  "src": "bda40b1e24",
+  "en": "So you think so, too."
+ },
+ "s150:116": {
+  "src": "2521146997",
+  "en": "Thank you, {c23.k21}."
+ },
+ "s150:117": {
+  "src": "cae280525b",
+  "en": "...You're... right. I think it's important to protect this world's {w47}, too."
+ },
+ "s150:118": {
+  "src": "d7fa8deb93",
+  "en": "Yes, let's all go to {w47}."
+ },
+ "s150:119": {
+  "src": "35594ba38b",
+  "en": "We know our way around {w46}, and it's easy to move about there."
+ },
+ "s150:120": {
+  "src": "5711df353f",
+  "en": "Yes, and {w46} is the capital that {w473} protects."
+ },
+ "s150:121": {
+  "src": "4b5fe640b2",
+  "en": "I think it's right that we protect it."
+ },
+ "s150:122": {
+  "src": "a4d68b340c",
+  "en": "You are thinking of the {w30}...? I am grateful."
+ },
+ "s150:123": {
+  "src": "e78eccbbd0",
+  "en": "We might still be able to enjoy the autumn leaves at this time of year."
+ },
+ "s150:124": {
+  "src": "a212832c2a",
+  "en": "{w50} grows very cold at night. We must make preparations."
+ },
+ "s150:125": {
+  "src": "4f126c1b68",
+  "en": "Then that settles it."
+ }
+}

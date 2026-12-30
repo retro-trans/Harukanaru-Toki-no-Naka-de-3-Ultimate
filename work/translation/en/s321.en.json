@@ -1,0 +1,137 @@
+{
+ "s321:0": {
+  "src": "2c23442797",
+  "en": "The day of the {w259} has come at last."
+ },
+ "s321:1": {
+  "src": "28d009478d",
+  "en": "It is thanks to you, {c23.k22}, that we have come to this day."
+ },
+ "s321:3": {
+  "src": "5dd0a067e7",
+  "en": "You're getting ahead of yourself. Save that for when the {w259} have really worked out."
+ },
+ "s321:4": {
+  "src": "14332e5fad",
+  "en": "...Heh, the condition for peace is that we give back the {w263}.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s321:5": {
+  "src": "958ef9b665",
+  "en": "And the treasures we'd give back are already gone. ...It's madness to think that we'll make peace."
+ },
+ "s321:7": {
+  "src": "50039823ab",
+  "en": "We'll make it. Whatever it takes."
+ },
+ "s321:8": {
+  "src": "0a7067d9fd",
+  "en": "Are you serious...? I thought that you were a little smarter than that..."
+ },
+ "s321:9": {
+  "src": "9617413f61",
+  "en": "We have no choice but to fight the {w245} to the end... do we?"
+ },
+ "s321:10": {
+  "src": "f2e77d2a19",
+  "en": "Now that {w46} has been taken from us, the {w647}s of the provinces are bowing to the {w245}, too."
+ },
+ "s321:11": {
+  "src": "1025b707d4",
+  "en": "We do not have the soldiers to fight. I am sure that you know it, {c23.k33}."
+ },
+ "s321:12": {
+  "src": "8339527184",
+  "en": "Heh, we should have something to use in their place, no? {w30}..."
+ },
+ "s321:13": {
+  "src": "4e4d7a511e",
+  "en": "You do not know the battle of {w52}."
+ },
+ "s321:14": {
+  "src": "0a1ff9cd23",
+  "en": "The {w30} are not invincible, either."
+ },
+ "s321:15": {
+  "src": "b7c5d95841",
+  "en": "If the one called the {w479} of the {w245} seals them, the {w30} are of no use, either."
+ },
+ "s321:17": {
+  "src": "d790ebf4c0",
+  "en": "{c36}(The {w479} of the {w245}... She's with the {w245}, and she's fighting.)"
+ },
+ "s321:18": {
+  "src": "e50604d055",
+  "en": "The {w479} of the {w245}... Is she likely to amuse me?"
+ },
+ "s321:19": {
+  "src": "1a5282c00a",
+  "en": "The soldiers who came back from {w52} say that she is skilled with a sword, too."
+ },
+ "s321:20": {
+  "src": "07741eb90f",
+  "en": "...But whatever her skill, we shall only strike her down."
+ },
+ "s321:22": {
+  "src": "95a61f2776",
+  "en": "{c18}{c36}({c23.k21}... Don't come... --Please, don't come.)"
+ },
+ "s321:24": {
+  "src": "8943dbc294",
+  "en": "The {w479}? Of the {w245}--?"
+ },
+ "s321:25": {
+  "src": "2b82cc24f4",
+  "en": "...It couldn't be."
+ },
+ "s321:26": {
+  "src": "e50604d055",
+  "en": "The {w479} of the {w245}... Is she likely to amuse me?"
+ },
+ "s321:27": {
+  "src": "1a5282c00a",
+  "en": "The soldiers who came back from {w52} say that she is skilled with a sword, too."
+ },
+ "s321:28": {
+  "src": "07741eb90f",
+  "en": "...But whatever her skill, we shall only strike her down."
+ },
+ "s321:30": {
+  "src": "6305a3ccde",
+  "en": "{c36}(There's no way that it's her. The {w479} thing's just a coincidence, too... I'm sure it is.)"
+ },
+ "s321:31": {
+  "src": "47a1b09281",
+  "en": "It has not been decided that there will be a battle."
+ },
+ "s321:32": {
+  "src": "94938c48e6",
+  "en": "For now, we should give our all to making the {w259} succeed."
+ },
+ "s321:34": {
+  "src": "ae6705572f",
+  "en": "{c19}Yeah. We can't neglect our defenses, but..."
+ },
+ "s321:35": {
+  "src": "be0c70002a",
+  "en": "don't give up on the {w259} now. We've brought them this far. How can we throw them away?"
+ },
+ "s321:36": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s321:37": {
+  "src": "964c879c76",
+  "en": "Heh... {c23.k22}, you can do as you like..."
+ },
+ "s321:38": {
+  "src": "4bdb7d71fb",
+  "en": "I'm only interested in the \"defenses.\""
+ },
+ "s321:40": {
+  "src": "1f4d71cddb",
+  "en": "{c36}(I'll make the {w259} work, no matter what. That's-- what I promised her.)"
+ }
+}

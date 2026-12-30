@@ -1,0 +1,338 @@
+{
+ "s080:0": {
+  "src": "e4b1068b34",
+  "en": "But we have to go through here, too."
+ },
+ "s080:1": {
+  "src": "9fd01f44a1",
+  "en": "When will we be able to go through?"
+ },
+ "s080:2": {
+  "src": "a747b22ae4",
+  "en": "I guess there's no helping it, then."
+ },
+ "s080:3": {
+  "src": "4862ac1848",
+  "en": "Or maybe you can't go through?"
+ },
+ "s080:4": {
+  "src": "d5a575107f",
+  "en": "There's one to the south, too, isn't there?"
+ },
+ "s080:5": {
+  "src": "a747b22ae4",
+  "en": "I guess there's no helping it, then."
+ },
+ "s080:6": {
+  "src": "9fd01f44a1",
+  "en": "When will we be able to go through?"
+ },
+ "s080:7": {
+  "src": "d039a0bd55",
+  "en": "It's mountain paths as far as you can see."
+ },
+ "s080:8": {
+  "src": "2ca6892d6e",
+  "en": "{c23.k21}, give it to me. I will carry your bags."
+ },
+ "s080:9": {
+  "src": "d6d12fd437",
+  "en": "It's all right. They're not that heavy."
+ },
+ "s080:10": {
+  "src": "5148605999",
+  "en": "Heh, why not? Let them carry it for you."
+ },
+ "s080:11": {
+  "src": "3e44a050d5",
+  "en": "The mountain path still goes on for a long way, doesn't it?"
+ },
+ "s080:12": {
+  "src": "b4e7cbc062",
+  "en": "{c23.k21}, are you all right? Aren't you tired?"
+ },
+ "s080:13": {
+  "src": "3185b25650",
+  "en": "Yeah, I'm fine."
+ },
+ "s080:14": {
+  "src": "14d5a2bfa8",
+  "en": "You're the one who's working hard, {c23.k31}."
+ },
+ "s080:15": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s080:16": {
+  "src": "f2dab7959c",
+  "en": "But it really is a steep path."
+ },
+ "s080:17": {
+  "src": "2409743d14",
+  "en": "And the sun's so strong... How about we take a break?"
+ },
+ "s080:18": {
+  "src": "e9a98eea3d",
+  "en": "Here now! You people there! Will you not stop?!"
+ },
+ "s080:19": {
+  "src": "c4cb61422b",
+  "en": "Huh, so other people come to places like this, too."
+ },
+ "s080:20": {
+  "src": "7d12520023",
+  "en": "The {w86} is often used to get to {w254}, after all."
+ },
+ "s080:21": {
+  "src": "e5503873f0",
+  "en": "Here now! This is no time for idle chatter!"
+ },
+ "s080:22": {
+  "src": "41d020d4bc",
+  "en": "By the will of a most noble person, this road is now closed."
+ },
+ "s080:23": {
+  "src": "fd051116a2",
+  "en": "Huh? Closed?"
+ },
+ "s080:24": {
+  "src": "9ec55c39db",
+  "en": "I'm sorry, but we have important business, too. Won't you let us through?"
+ },
+ "s080:25": {
+  "src": "7269be9cf1",
+  "en": "Your business cannot be anything of consequence."
+ },
+ "s080:26": {
+  "src": "eca6a86bf0",
+  "en": "Ngh..."
+ },
+ "s080:27": {
+  "src": "2ace29e39b",
+  "en": "{c36}(I can't bring up {c23.k34}'s name carelessly...)"
+ },
+ "s080:28": {
+  "src": "59cf912c15",
+  "en": "Even if you are on a pilgrimage to {w48} at someone's command..."
+ },
+ "s080:29": {
+  "src": "ab84876e54",
+  "en": "you cannot defy the {w268}, who gave me my orders."
+ },
+ "s080:30": {
+  "src": "4c5db46685",
+  "en": "If you understand, then be gone, quickly. The likes of you would be in the {w268}'s way."
+ },
+ "s080:31": {
+  "src": "6952ad68cc",
+  "en": "So we're going through here again. ...I bet that guy's going to show up."
+ },
+ "s080:32": {
+  "src": "220c54ea16",
+  "en": "You have come again! How many times must I tell you?!"
+ },
+ "s080:33": {
+  "src": "82c38b8364",
+  "en": "Do you mean to defy the orders of the {w268}?!"
+ },
+ "s080:34": {
+  "src": "6ccc6982e3",
+  "en": "So {c23.k42} is here."
+ },
+ "s080:35": {
+  "src": "ba2135a645",
+  "en": "What are you saying? I cannot let a lowborn girl pass."
+ },
+ "s080:36": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s080:37": {
+  "src": "b634b369d1",
+  "en": "Wh-What are you...?"
+ },
+ "s080:38": {
+  "src": "fc260da68a",
+  "en": "It cannot be... Aaaaah! An {w379}!!"
+ },
+ "s080:39": {
+  "src": "8da88dbca0",
+  "en": "...! How rude can he be?!"
+ },
+ "s080:40": {
+  "src": "5eedd21670",
+  "en": "But now we can pass. Let us go, {c23.k21}."
+ },
+ "s080:41": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s080:42": {
+  "src": "5042090dfe",
+  "en": "(I think the {w30} that's flooding the {w88} was somewhere up ahead.)"
+ },
+ "s080:43": {
+  "src": "f0ce69ba1e",
+  "en": "Hohoho. I have no obligation to answer the likes of you."
+ },
+ "s080:44": {
+  "src": "793f0e3dc8",
+  "en": "But the way to {w254} is..."
+ },
+ "s080:45": {
+  "src": "7f1d6e55cc",
+  "en": "Wh-Wh-Why do you know about that?"
+ },
+ "s080:46": {
+  "src": "c19ff0439f",
+  "en": "I knew it."
+ },
+ "s080:47": {
+  "src": "9820963858",
+  "en": "You can't cross the {w88} because of an {w30}, right?"
+ },
+ "s080:48": {
+  "src": "f6c31844c0",
+  "en": "What, you even know of the apparition?!"
+ },
+ "s080:49": {
+  "src": "a1ead03d3f",
+  "en": "Then give up. No one can pass until the apparition of the {w88} is dispelled."
+ },
+ "s080:50": {
+  "src": "becc9dc7dd",
+  "en": "We are now sending to {w46} for an {w247}. Wait for that."
+ },
+ "s080:51": {
+  "src": "63ddc78926",
+  "en": "An {w247}? {c23.k27}, can't you do something?"
+ },
+ "s080:52": {
+  "src": "d0485404d8",
+  "en": "Hmm... You say it's an apparition, but I can't tell without actually seeing it."
+ },
+ "s080:53": {
+  "src": "88a9a1cfde",
+  "en": "Are you an {w247}? Then will you not perform an {w274} on the source of the {w88}'s apparition?"
+ },
+ "s080:54": {
+  "src": "b811a21751",
+  "en": "{c23.k27} is a very good {w247}, so I'm sure it'll be all right."
+ },
+ "s080:55": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s080:56": {
+  "src": "d93b3918b6",
+  "en": "So the {w268} is here."
+ },
+ "s080:57": {
+  "src": "d23079b86f",
+  "en": "I have no obligation to answer a little girl."
+ },
+ "s080:58": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s080:59": {
+  "src": "7df7199b2d",
+  "en": "Wh-What, who are you? You can make that face all you like, but I w-will not let you through."
+ },
+ "s080:60": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s080:61": {
+  "src": "b48274a2d4",
+  "en": "We can't go through?"
+ },
+ "s080:62": {
+  "src": "e21c9008a4",
+  "en": "What is this? Tears will not work on me."
+ },
+ "s080:63": {
+  "src": "1227b7b4c3",
+  "en": "Oh well. There's no helping it."
+ },
+ "s080:64": {
+  "src": "a8e0cd1a5e",
+  "en": "There is a road along the sea that runs south from {w83}."
+ },
+ "s080:65": {
+  "src": "b1b843ab63",
+  "en": "If we go around by that road, we should be able to reach {w254} from {w95}."
+ },
+ "s080:66": {
+  "src": "e52094af95",
+  "en": "The sea, huh...? That sounds fine to me. Let's take the southern road."
+ },
+ "s080:67": {
+  "src": "ec07b28d5d",
+  "en": "Why do we not go to {w254} from {w95}, by way of the {w88}?"
+ },
+ "s080:68": {
+  "src": "798237ebd2",
+  "en": "You're right. It sounds better than waiting here."
+ },
+ "s080:69": {
+  "src": "734ea6024f",
+  "en": "Then let's go to {w95}."
+ },
+ "s080:70": {
+  "src": "630db4603a",
+  "en": "Hey, the {w268} is trying to get to {w254}, too, right?"
+ },
+ "s080:71": {
+  "src": "befaa8e2b1",
+  "en": "When will he be able to go through?"
+ },
+ "s080:72": {
+  "src": "ec101d97c5",
+  "en": "Isn't he stuck here because the river's flooded?"
+ },
+ "s080:73": {
+  "src": "a819ab42da",
+  "en": "H-How do you know that?"
+ },
+ "s080:74": {
+  "src": "7a7a51dd1f",
+  "en": "We came to find out what's causing it."
+ },
+ "s080:75": {
+  "src": "637b5fc728",
+  "en": "Ooh, then you must be {w247}."
+ },
+ "s080:76": {
+  "src": "8af78e83d8",
+  "en": "I only just sent a letter to {w46}, and you are here already?"
+ },
+ "s080:77": {
+  "src": "21f5cdc8ff",
+  "en": "--Yes, that's right."
+ },
+ "s080:78": {
+  "src": "8dfe37494e",
+  "en": "This is an excellent {w247}, who has mastered the secret arts of the {w339} family-- isn't that so?"
+ },
+ "s080:79": {
+  "src": "49d74f8610",
+  "en": "R-Right, right."
+ },
+ "s080:80": {
+  "src": "0d5301ddc7",
+  "en": "Leave it to me, and I'll quiet that apparition in no time."
+ },
+ "s080:81": {
+  "src": "0701c360b0",
+  "en": "Oh, that is most reassuring."
+ },
+ "s080:82": {
+  "src": "425395d461",
+  "en": "Come, come, the river is this way. Will you not hurry there?"
+ },
+ "s080:83": {
+  "src": "669c608976",
+  "en": "All right, let's go there and stop the flooding of the {w88}!"
+ }
+}

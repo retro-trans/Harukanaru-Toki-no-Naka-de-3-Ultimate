@@ -1,0 +1,334 @@
+{
+ "s288:0": {
+  "src": "3888287979",
+  "en": "Please hand over the {w263}."
+ },
+ "s288:1": {
+  "src": "af6ce19e34",
+  "en": "If we talk it over, I'm sure that we'll find a way."
+ },
+ "s288:2": {
+  "src": "c6851e52d1",
+  "en": "Please stop using {w30}."
+ },
+ "s288:4": {
+  "src": "f0478ec9d5",
+  "en": "I have a report for the general! You must not go any farther!"
+ },
+ "s288:5": {
+  "src": "7ddd2d40d8",
+  "en": "The army of the {w245} is lying in wait up ahead!"
+ },
+ "s288:6": {
+  "src": "be6b85800c",
+  "en": "...What?"
+ },
+ "s288:8": {
+  "src": "d2367bad77",
+  "en": "Don't be absurd! The enemy's coming from behind, too!"
+ },
+ "s288:10": {
+  "src": "f13a138aa9",
+  "en": "Eeeek! Th-They've got us from both sides!"
+ },
+ "s288:12": {
+  "src": "e74126a4cf",
+  "en": "W-We're cornered!"
+ },
+ "s288:13": {
+  "src": "586718ee7a",
+  "en": "What do we do? I can't swim!"
+ },
+ "s288:14": {
+  "src": "1c7e1696ac",
+  "en": "{c23.k33}, please take {c23.k41} on your back, and escape from here."
+ },
+ "s288:15": {
+  "src": "64254670a1",
+  "en": "I don't mind, but... what do you mean to do, {c23.k40}?"
+ },
+ "s288:16": {
+  "src": "bd6c02ee4c",
+  "en": "So that I do not slow you down, I shall stay here, and..."
+ },
+ "s288:17": {
+  "src": "77f4c19a0d",
+  "en": "...Don't be foolish."
+ },
+ "s288:18": {
+  "src": "05c9cc37aa",
+  "en": "It's a fine resolve, but the battle... has only just begun..."
+ },
+ "s288:19": {
+  "src": "09e8021587",
+  "en": "--I see them, over there. {c23.k21}, we have caught up with the {w244} army."
+ },
+ "s288:20": {
+  "src": "7b201dd434",
+  "en": "Okay. Let's go, everyone."
+ },
+ "s288:21": {
+  "src": "47a125f7de",
+  "en": "So you've come, {c23.k21}... Draw your sword..."
+ },
+ "s288:22": {
+  "src": "5f6ced5efe",
+  "en": "If you mean to stop the {w244}, you'll have to go over my dead body."
+ },
+ "s288:23": {
+  "src": "92394a41bf",
+  "en": "{c23.k33}... There's still a way that we don't have to fight. Listen to me."
+ },
+ "s288:24": {
+  "src": "e0aa72dc34",
+  "en": "A way that we don't have to fight...? Don't line up your worthless excuses."
+ },
+ "s288:25": {
+  "src": "df95652667",
+  "en": "--You really want to fight, too, don't you?"
+ },
+ "s288:26": {
+  "src": "c9623dcf71",
+  "en": "Let us listen to her. I, too, do not want to fight."
+ },
+ "s288:27": {
+  "src": "578a11c2fc",
+  "en": "Would you tell this nun what that way is?"
+ },
+ "s288:28": {
+  "src": "548fb48af3",
+  "en": "To stop the fighting--"
+ },
+ "s288:29": {
+  "src": "67719e1757",
+  "en": "Heh... I wondered what you'd say. How worthless..."
+ },
+ "s288:30": {
+  "src": "a935f7fc14",
+  "en": "Even if you destroy the {w244}, the jewel is already gone."
+ },
+ "s288:31": {
+  "src": "e2492110ed",
+  "en": "You can't win back the {w263}, whatever you do."
+ },
+ "s288:32": {
+  "src": "1393aa9c32",
+  "en": "I am sure that you say so out of good will."
+ },
+ "s288:33": {
+  "src": "3536e868c6",
+  "en": "If only talking could put an end to the fighting-- But it is too late..."
+ },
+ "s288:34": {
+  "src": "00a888aac9",
+  "en": "I cannot help but think... that it is no help merely to believe in good will."
+ },
+ "s288:35": {
+  "src": "9010351b92",
+  "en": "{c23.k40}, are you done talking...?"
+ },
+ "s288:36": {
+  "src": "ae111c1dc7",
+  "en": "{c23.k21}, if you truly believe that talking will end the war..."
+ },
+ "s288:37": {
+  "src": "9a516f5e64",
+  "en": "then why do you... have a sword in your hand?"
+ },
+ "s288:38": {
+  "src": "d67246e262",
+  "en": "This is..."
+ },
+ "s288:39": {
+  "src": "1667e31bcb",
+  "en": "Heh-- If that's a joke, it isn't funny..."
+ },
+ "s288:40": {
+  "src": "aec63ae128",
+  "en": "If we don't use {w30}, the {w245} will stop hunting the {w244}... Is that it?"
+ },
+ "s288:41": {
+  "src": "e45eddfc43",
+  "en": "As long as the {w244} have the emperor and the {w263}... As long as there is {c23.k42}'s {w267}..."
+ },
+ "s288:42": {
+  "src": "ff4f5f4efa",
+  "en": "the {w245} will never stop... striking at the {w244}."
+ },
+ "s288:43": {
+  "src": "f563146728",
+  "en": "And I... don't mean to step down from this battle, either."
+ },
+ "s288:44": {
+  "src": "b766f88017",
+  "en": "--It was a waste of time to listen."
+ },
+ "s288:45": {
+  "src": "6bb6b8a3b1",
+  "en": "--Never mind that, just fight me. Now, draw your sword..."
+ },
+ "s288:46": {
+  "src": "ac64333edc",
+  "en": "It's no use, he's too strong..."
+ },
+ "s288:47": {
+  "src": "b254616a6c",
+  "en": "...If it were only me... I'd gladly... fall for you here... {c18}"
+ },
+ "s288:48": {
+  "src": "87085f9619",
+  "en": "Tomomori!!"
+ },
+ "s288:49": {
+  "src": "5855e641cd",
+  "en": "You must not come here!"
+ },
+ "s288:51": {
+  "src": "de06ad1535",
+  "en": "There they are! It's the {w244} clan!"
+ },
+ "s288:53": {
+  "src": "ccb49209bf",
+  "en": "Just what we wanted! We'll strike them down here!"
+ },
+ "s288:54": {
+  "src": "aa3d6271fe",
+  "en": "No!! Wait!"
+ },
+ "s288:56": {
+  "src": "df2ab85551",
+  "en": "Heheh... These worms are getting carried away with themselves..."
+ },
+ "s288:57": {
+  "src": "0e00932147",
+  "en": "Wh-What the...?! This storm...!"
+ },
+ "s288:59": {
+  "src": "fe6719898a",
+  "en": "I-I can't move!"
+ },
+ "s288:60": {
+  "src": "79a098ccd5",
+  "en": "This wind is...!"
+ },
+ "s288:61": {
+  "src": "48a6df8f6c",
+  "en": "{c23.k41}, {c23.k40}, you have done well. I have come for you."
+ },
+ "s288:62": {
+  "src": "d8cce4cb96",
+  "en": "{c23.k33}, were you a general who would fall at a place like this?"
+ },
+ "s288:63": {
+  "src": "34cd56d260",
+  "en": "I shall keep those worms of the {w245} company for a while."
+ },
+ "s288:64": {
+  "src": "5699ca62ba",
+  "en": "If you do not want to disappoint me, make your way to this ship."
+ },
+ "s288:65": {
+  "src": "9ddd471498",
+  "en": "...{c23.k36}?"
+ },
+ "s288:66": {
+  "src": "915b562ca7",
+  "en": "{c23.k33}, what is wrong with a general such as you?"
+ },
+ "s288:67": {
+  "src": "6d9d7e5784",
+  "en": "...I've let you see me in a disgraceful state, {c23.k36}..."
+ },
+ "s288:68": {
+  "src": "2600d306df",
+  "en": "It is fine. Both {c23.k41} and {c23.k40} are safe."
+ },
+ "s288:69": {
+  "src": "beb7759edd",
+  "en": "But it galls me to let the {w245} win a battle in front of me..."
+ },
+ "s288:70": {
+  "src": "48c7699600",
+  "en": "I know... I have thought of something amusing. Prepare a fan and a small boat."
+ },
+ "s288:71": {
+  "src": "3ba80d2d13",
+  "en": "That was some storm... It looks like the {w244} all got away onto the sea."
+ },
+ "s288:72": {
+  "src": "e38456e1ee",
+  "en": "Huh? Is somebody dancing on that {w244} ship?"
+ },
+ "s288:73": {
+  "src": "3618f19221",
+  "en": "Did the {w244} have a child like that?"
+ },
+ "s288:74": {
+  "src": "0ae44c0b6c",
+  "en": "You wretches of the {w245}, I have watched well how you fight."
+ },
+ "s288:75": {
+  "src": "172a881d16",
+  "en": "I shall have you amuse me a while longer."
+ },
+ "s288:76": {
+  "src": "2f11b5d224",
+  "en": "Lord {w13}... So you've come yourself..."
+ },
+ "s288:77": {
+  "src": "9d4570cb5f",
+  "en": "That's {w13}?! Didn't he die of an illness?"
+ },
+ "s288:78": {
+  "src": "7dd8a1bd8a",
+  "en": "No... My uncle Kiyomori did, of a fever..."
+ },
+ "s288:79": {
+  "src": "ca33438eb0",
+  "en": "--It cannot be... Has {c23.k36} become an {w30}, too...?!"
+ },
+ "s288:80": {
+  "src": "795f622a98",
+  "en": "Is the boat ready? --Good, send it out."
+ },
+ "s288:81": {
+  "src": "63f5adfe83",
+  "en": "{c23.k36}, you send out a small boat with a fan held up on it... What do you have in mind?"
+ },
+ "s288:82": {
+  "src": "fdd8cff3aa",
+  "en": "Why, I mean to put those fellows of the {w245} to the test."
+ },
+ "s288:83": {
+  "src": "2f5cb8c6ba",
+  "en": "I wonder whether they have an archer who can shoot down that fan."
+ },
+ "s288:84": {
+  "src": "f43aeb8554",
+  "en": "If they do not, it is a disgrace to a house of warriors."
+ },
+ "s288:85": {
+  "src": "da413abc7e",
+  "en": "--The {w245} are sure to accept the challenge."
+ },
+ "s288:86": {
+  "src": "32985560f2",
+  "en": "Such a diversion... What good will it do after this battle?"
+ },
+ "s288:87": {
+  "src": "9cd01e78a4",
+  "en": "Isn't it fine if it does no good, {c23.k40}? {c23.k36} is enjoying himself."
+ },
+ "s288:88": {
+  "src": "547fc7c205",
+  "en": "Does it not please you, {c23.k40}? There is no helping you."
+ },
+ "s288:89": {
+  "src": "98b80f891d",
+  "en": "{c23.k41}, come closer. I shall show you something interesting."
+ },
+ "s288:90": {
+  "src": "8379fe348c",
+  "en": "Yes, {c23.k36}."
+ }
+}

@@ -1,0 +1,850 @@
+{
+ "s524:0": {
+  "src": "a19f1a9c5b",
+  "en": "I can't leave you. I'm staying here, too!"
+ },
+ "s524:1": {
+  "src": "db6d7ffe77",
+  "en": "If it's better to run, I will, but..."
+ },
+ "s524:2": {
+  "src": "d564599a0a",
+  "en": "This is bad... We've got to run, quickly!"
+ },
+ "s524:3": {
+  "src": "ca504deab5",
+  "en": "I won't leave you alone, {c23.k31}. I'll fight, too."
+ },
+ "s524:4": {
+  "src": "e6fb35de95",
+  "en": "{c23.k31} gave me the courage to go forward."
+ },
+ "s524:5": {
+  "src": "21c25abe53",
+  "en": "{c23.k31} is always at my side, and kindly cheers me on."
+ },
+ "s524:6": {
+  "src": "bfacc3c348",
+  "en": "I can be strong because {c23.k31} is here."
+ },
+ "s524:7": {
+  "src": "704f97cc41",
+  "en": "Meeting {c23.k31} made me wiser than I was before."
+ },
+ "s524:8": {
+  "src": "c0b83da5b3",
+  "en": "Mmm, it's nice weather again today."
+ },
+ "s524:9": {
+  "src": "a8fec971ce",
+  "en": "Yes..."
+ },
+ "s524:10": {
+  "src": "da6f52de9b",
+  "en": "The smell of the sea feels good, doesn't it?"
+ },
+ "s524:11": {
+  "src": "2296437b05",
+  "en": "Huh...? I just heard something..."
+ },
+ "s524:12": {
+  "src": "7419970190",
+  "en": "There was... some kind of sound, wasn't there, {c23.k31}?"
+ },
+ "s524:13": {
+  "src": "5dc4da1024",
+  "en": "Ngh... Ugh..."
+ },
+ "s524:14": {
+  "src": "5c6e7f8038",
+  "en": "What's the matter, {c23.k31}? Are you all right?!"
+ },
+ "s524:15": {
+  "src": "ce28ae5160",
+  "en": "I may not... be."
+ },
+ "s524:16": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s524:17": {
+  "src": "859ce98d36",
+  "en": "{c18}{w463}... Why--?"
+ },
+ "s524:18": {
+  "src": "5865d28369",
+  "en": "{c19}Why are you... leaving me?"
+ },
+ "s524:19": {
+  "src": "51dafdab05",
+  "en": "{c23.k31}! The {w463}...?"
+ },
+ "s524:20": {
+  "src": "c7d4b9e7b0",
+  "en": "{c23.k21}... Please run."
+ },
+ "s524:21": {
+  "src": "632b76b998",
+  "en": "{c18}At this rate... I cannot hold them."
+ },
+ "s524:22": {
+  "src": "122b4d28b2",
+  "en": "N-No... Are you telling me to leave you here, {c23.k31}?!"
+ },
+ "s524:23": {
+  "src": "01321a0005",
+  "en": "The {w463} are trying... to leave {c23.k31}."
+ },
+ "s524:24": {
+  "src": "122b4d28b2",
+  "en": "N-No... Are you telling me to leave you here, {c23.k31}?!"
+ },
+ "s524:25": {
+  "src": "814854d57e",
+  "en": "You can't do that. Let's run together."
+ },
+ "s524:26": {
+  "src": "6fba8b4289",
+  "en": "{c23.k31}, let's get away from here for now!"
+ },
+ "s524:27": {
+  "src": "95dd0b4630",
+  "en": "Y-Yes... I understand, {c23.k21}."
+ },
+ "s524:28": {
+  "src": "1df054ec3c",
+  "en": "...Are you all right? Have you calmed down?"
+ },
+ "s524:29": {
+  "src": "5b3f2ef3d0",
+  "en": "Yes... It seems that the {w463} have calmed down. But--"
+ },
+ "s524:30": {
+  "src": "273a02eef7",
+  "en": "I feel as if I have done something that I must not do..."
+ },
+ "s524:31": {
+  "src": "3d1fd51545",
+  "en": "(Maybe... we shouldn't have run after all?)"
+ },
+ "s524:32": {
+  "src": "83abcadd89",
+  "en": "It is no use... {c23.k21}..."
+ },
+ "s524:33": {
+  "src": "c24952ee30",
+  "en": "At this rate, the {w463} will...-- Aah!"
+ },
+ "s524:34": {
+  "src": "0b50a49661",
+  "en": "Is my power not enough...? {w463}...?!"
+ },
+ "s524:35": {
+  "src": "7b7fe047f0",
+  "en": "Whoa--"
+ },
+ "s524:36": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s524:37": {
+  "src": "090c0ecb35",
+  "en": "What was that light just now...?"
+ },
+ "s524:38": {
+  "src": "d9fd2f9f19",
+  "en": "...! Senpai and... {c23.k31} are gone?!"
+ },
+ "s524:39": {
+  "src": "450b12c516",
+  "en": "Damn it! I don't know what happened, but we're going to look for them."
+ },
+ "s524:40": {
+  "src": "5f65b3162e",
+  "en": "--Wait. I don't think that we can find them if we search blindly."
+ },
+ "s524:41": {
+  "src": "8f1329f356",
+  "en": "Even so, we can't not look for them."
+ },
+ "s524:42": {
+  "src": "c493873ee6",
+  "en": "They've both disappeared."
+ },
+ "s524:43": {
+  "src": "922eb94154",
+  "en": "That's exactly why we have to calm down."
+ },
+ "s524:44": {
+  "src": "f15c4637ea",
+  "en": "{c23.k31} said that the {w463} were defying him... Maybe they're being tested again..."
+ },
+ "s524:45": {
+  "src": "977aa8bc17",
+  "en": "--{c23.k21}."
+ },
+ "s524:46": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s524:47": {
+  "src": "0b59d06ff6",
+  "en": "Mm..."
+ },
+ "s524:48": {
+  "src": "7c2c87a7a0",
+  "en": "Are you all right, {c23.k21}?"
+ },
+ "s524:49": {
+  "src": "ee7c39b697",
+  "en": "Yeah... Huh...? Where are we? ...Where's everyone?"
+ },
+ "s524:50": {
+  "src": "eb75fd01a4",
+  "en": "I do not know. There are only {c23.k21} and I."
+ },
+ "s524:51": {
+  "src": "f3e1b899f7",
+  "en": "No-- This is terrible!! We've got to get back to everyone, quickly!"
+ },
+ "s524:52": {
+  "src": "5f44cbe74d",
+  "en": "Hey, what should we do? Which way do we go to get back?"
+ },
+ "s524:53": {
+  "src": "8b2dd97dfd",
+  "en": "{c23.k21}... Calm down."
+ },
+ "s524:54": {
+  "src": "361d3cda44",
+  "en": "I will protect you, {c23.k21}. So--"
+ },
+ "s524:56": {
+  "src": "041df22770",
+  "en": "To make the {w479} uneasy... How spineless of you."
+ },
+ "s524:57": {
+  "src": "8340c889cb",
+  "en": "Wh-Who's there?!"
+ },
+ "s524:58": {
+  "src": "d9809a0ebb",
+  "en": "It is {w496}. I am glad. Please tell us. Where is this?"
+ },
+ "s524:60": {
+  "src": "eb7a01d0ac",
+  "en": "You do not even know what this space is, do you?"
+ },
+ "s524:61": {
+  "src": "f0c3a61c92",
+  "en": "To think that this is the {w473} who rules over us... How pathetic."
+ },
+ "s524:62": {
+  "src": "d1ec178fdd",
+  "en": "{w497}...?"
+ },
+ "s524:63": {
+  "src": "9ab7acf8f6",
+  "en": "Why would you say something like that?!"
+ },
+ "s524:65": {
+  "src": "15178b3036",
+  "en": "The {w479} whom a powerless god chose is pitiful, too."
+ },
+ "s524:66": {
+  "src": "f6cc09106e",
+  "en": "{c23.k21} is... pitiful...?"
+ },
+ "s524:67": {
+  "src": "41cda588bc",
+  "en": "That's not true!!"
+ },
+ "s524:68": {
+  "src": "c020f1a8c2",
+  "en": "{c23.k31} isn't powerless at all."
+ },
+ "s524:69": {
+  "src": "e4c7da9be2",
+  "en": "{c23.k31} has given me so many things."
+ },
+ "s524:71": {
+  "src": "45abe39f05",
+  "en": "Given you? What? There can be nothing to gain from him."
+ },
+ "s524:72": {
+  "src": "9d00c715bc",
+  "en": "What {c23.k31} gave me was..."
+ },
+ "s524:73": {
+  "src": "587a8fd205",
+  "en": "There are no clues, nothing at all... {c23.k21}..."
+ },
+ "s524:74": {
+  "src": "2ad391a747",
+  "en": "This is bad... I've got no idea at all where they were taken..."
+ },
+ "s524:75": {
+  "src": "f19dafbc3a",
+  "en": "I want to believe... that at least she's with {c23.k31}."
+ },
+ "s524:76": {
+  "src": "48b32e0bba",
+  "en": "{c23.k21}... Please... Come back..."
+ },
+ "s524:77": {
+  "src": "1e3b27ac1f",
+  "en": "--Was that... {w25}'s...? Are you guiding us...?"
+ },
+ "s524:78": {
+  "src": "1dd09a1d6d",
+  "en": "Because I met {c23.k31}, I can go on along my fate, without fearing the future."
+ },
+ "s524:79": {
+  "src": "c0ae2b0597",
+  "en": "Something precious-- {c23.k31} gave it to me."
+ },
+ "s524:80": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s524:82": {
+  "src": "81be43e7ae",
+  "en": "If the {w479} must gather her own courage, or she cannot even survive--"
+ },
+ "s524:83": {
+  "src": "529693b66d",
+  "en": "that is the very proof that her god is powerless."
+ },
+ "s524:84": {
+  "src": "fdfe5bb4d0",
+  "en": "Because of our bond with the {w480}, we watched for a while... But this dragon is not worth following."
+ },
+ "s524:85": {
+  "src": "58f655f071",
+  "en": "...Ngh!"
+ },
+ "s524:86": {
+  "src": "2006966b85",
+  "en": "Good grief. How about you quit twisting her words?"
+ },
+ "s524:87": {
+  "src": "0a9f66b606",
+  "en": "Maybe the affairs of the gods are nothing for us to speak of."
+ },
+ "s524:88": {
+  "src": "671e8e3702",
+  "en": "But I can't overlook it when you torment my friends."
+ },
+ "s524:89": {
+  "src": "85e56f6dbf",
+  "en": "{c23.k22}! {c23.k23}!"
+ },
+ "s524:90": {
+  "src": "42fd2bf356",
+  "en": "Are you all right? Weren't you afraid, you two?"
+ },
+ "s524:91": {
+  "src": "2a30dea285",
+  "en": "Yeah, we were all right. Because {c23.k31} was with me."
+ },
+ "s524:92": {
+  "src": "444f1ec0bc",
+  "en": "You decided to lend him a hand, and now you betray him? That's shameful, {w496}."
+ },
+ "s524:94": {
+  "src": "5d01e39735",
+  "en": "Do you think that this dragon is worth our going on helping him?"
+ },
+ "s524:95": {
+  "src": "73e2212f6a",
+  "en": "If it's strength that decides whether he's worth it-- then we'll take you on."
+ },
+ "s524:97": {
+  "src": "f88a41d205",
+  "en": "Very well. Learn my power for yourselves."
+ },
+ "s524:98": {
+  "src": "587a8fd205",
+  "en": "There are no clues, nothing at all... {c23.k21}..."
+ },
+ "s524:99": {
+  "src": "2ad391a747",
+  "en": "This is bad... I've got no idea at all where they were taken..."
+ },
+ "s524:100": {
+  "src": "f19dafbc3a",
+  "en": "I want to believe... that at least she's with {c23.k31}."
+ },
+ "s524:101": {
+  "src": "48b32e0bba",
+  "en": "{c23.k21}... Please... Come back..."
+ },
+ "s524:102": {
+  "src": "1e3b27ac1f",
+  "en": "--Was that... {w25}'s...? Are you guiding us...?"
+ },
+ "s524:103": {
+  "src": "9528183923",
+  "en": "That kindness has supported me. All this time..."
+ },
+ "s524:104": {
+  "src": "c0ae2b0597",
+  "en": "Something precious-- {c23.k31} gave it to me."
+ },
+ "s524:105": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s524:107": {
+  "src": "d5886e4601",
+  "en": "Is it real, that kindness that does no more than stay by your side?"
+ },
+ "s524:108": {
+  "src": "541df98bd4",
+  "en": "Did he not merely use you, because he has no power to fight himself?"
+ },
+ "s524:109": {
+  "src": "e86df8fa9d",
+  "en": "Because of our bond with the {w480}, we watched for a while, but we cannot see that he is worth following."
+ },
+ "s524:110": {
+  "src": "58f655f071",
+  "en": "...Ngh!"
+ },
+ "s524:111": {
+  "src": "42335897bb",
+  "en": "Does {c23.k31} look to you like someone who'd act out of calculation?"
+ },
+ "s524:112": {
+  "src": "42a0cdc6c8",
+  "en": "For someone who's been a god for so long, you're a pretty bad judge of character."
+ },
+ "s524:113": {
+  "src": "f2a4dffc3d",
+  "en": "I agree. I'm surprised that you watched him, and still don't understand."
+ },
+ "s524:114": {
+  "src": "b695a41dd5",
+  "en": "{c23.k24}! {c23.k25}!"
+ },
+ "s524:115": {
+  "src": "42fd2bf356",
+  "en": "Are you all right? Weren't you afraid, you two?"
+ },
+ "s524:116": {
+  "src": "2a30dea285",
+  "en": "Yeah, we were all right. Because {c23.k31} was with me."
+ },
+ "s524:117": {
+  "src": "8b0eea0743",
+  "en": "Now, shall we have our friends back?"
+ },
+ "s524:119": {
+  "src": "596043b91c",
+  "en": "Do you mean to defy the {w463}, who give their blessing to you {w480}?"
+ },
+ "s524:120": {
+  "src": "28d2e61d41",
+  "en": "Of course. There's no way that we'd come this far, and not do it, right?"
+ },
+ "s524:122": {
+  "src": "fb0cf61b93",
+  "en": "So you are ready to show your strength once more. Very well."
+ },
+ "s524:123": {
+  "src": "587a8fd205",
+  "en": "There are no clues, nothing at all... {c23.k21}..."
+ },
+ "s524:124": {
+  "src": "2ad391a747",
+  "en": "This is bad... I've got no idea at all where they were taken..."
+ },
+ "s524:125": {
+  "src": "f19dafbc3a",
+  "en": "I want to believe... that at least she's with {c23.k31}."
+ },
+ "s524:126": {
+  "src": "48b32e0bba",
+  "en": "{c23.k21}... Please... Come back..."
+ },
+ "s524:127": {
+  "src": "1e3b27ac1f",
+  "en": "--Was that... {w25}'s...? Are you guiding us...?"
+ },
+ "s524:128": {
+  "src": "f6245ba47a",
+  "en": "I learned it when I was with {c23.k31}."
+ },
+ "s524:129": {
+  "src": "a14d122ecb",
+  "en": "You can only become truly strong... when you wish to protect someone."
+ },
+ "s524:130": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s524:132": {
+  "src": "24a7e01faa",
+  "en": "{w479}, who was it that you thought to protect like that?"
+ },
+ "s524:133": {
+  "src": "2f4cd3cb0b",
+  "en": "A {w473} who is protected by his {w479} is not even worthy to exist. You have given yourself away."
+ },
+ "s524:134": {
+  "src": "58f655f071",
+  "en": "...Ngh!"
+ },
+ "s524:135": {
+  "src": "8689f59cb7",
+  "en": "We don't support and help each other because we're weak."
+ },
+ "s524:136": {
+  "src": "407be9cd47",
+  "en": "To make you understand that, we may have no choice but to show you our strength, though."
+ },
+ "s524:138": {
+  "src": "7173bb7772",
+  "en": "What...?"
+ },
+ "s524:139": {
+  "src": "a578bfba3a",
+  "en": "{c23.k31}'s doing his best, too, so I'd like you to be patient, and watch over him."
+ },
+ "s524:140": {
+  "src": "028b0880f1",
+  "en": "{c23.k26}! {c23.k27}!"
+ },
+ "s524:141": {
+  "src": "42fd2bf356",
+  "en": "Are you all right? Weren't you afraid, you two?"
+ },
+ "s524:142": {
+  "src": "2a30dea285",
+  "en": "Yeah, we were all right. Because {c23.k31} was with me."
+ },
+ "s524:144": {
+  "src": "1ada1c3a9d",
+  "en": "{w479}, and {w480}... Can you show strength enough to make us follow you?"
+ },
+ "s524:145": {
+  "src": "11ee8db033",
+  "en": "Yes. That's just what we want."
+ },
+ "s524:146": {
+  "src": "a8a1db63b6",
+  "en": "Let's get this settled real quick."
+ },
+ "s524:148": {
+  "src": "2f8df173bd",
+  "en": "Very well... Learn how foolish it is to challenge a god who has true power."
+ },
+ "s524:149": {
+  "src": "587a8fd205",
+  "en": "There are no clues, nothing at all... {c23.k21}..."
+ },
+ "s524:150": {
+  "src": "2ad391a747",
+  "en": "This is bad... I've got no idea at all where they were taken..."
+ },
+ "s524:151": {
+  "src": "f19dafbc3a",
+  "en": "I want to believe... that at least she's with {c23.k31}."
+ },
+ "s524:152": {
+  "src": "48b32e0bba",
+  "en": "{c23.k21}... Please... Come back..."
+ },
+ "s524:153": {
+  "src": "1e3b27ac1f",
+  "en": "--Was that... {w25}'s...? Are you guiding us...?"
+ },
+ "s524:154": {
+  "src": "4f03a131fa",
+  "en": "When I came to this world... I learned so many things for the first time."
+ },
+ "s524:155": {
+  "src": "34dd8daaed",
+  "en": "There are things that I know now that I never would have learned as I used to be."
+ },
+ "s524:156": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s524:158": {
+  "src": "c8475e158a",
+  "en": "Then you must understand it. How powerless the god who chose you is."
+ },
+ "s524:159": {
+  "src": "9699178ee9",
+  "en": "He does not even have the power to protect his {w479}."
+ },
+ "s524:160": {
+  "src": "58f655f071",
+  "en": "...Ngh!"
+ },
+ "s524:161": {
+  "src": "c9c62cb864",
+  "en": "That is no problem. To protect the {w479} is the duty of the {w480}."
+ },
+ "s524:162": {
+  "src": "80b7e028e9",
+  "en": "...We are here to protect the {w479} to the end, whoever the opponent may be."
+ },
+ "s524:163": {
+  "src": "34e028d7cb",
+  "en": "{w499}. Even if that opponent should be you."
+ },
+ "s524:164": {
+  "src": "3a7abfceb6",
+  "en": "{c23.k29}! {c23.k28}!"
+ },
+ "s524:165": {
+  "src": "42fd2bf356",
+  "en": "Are you all right? Weren't you afraid, you two?"
+ },
+ "s524:166": {
+  "src": "f7f8e6fa1a",
+  "en": "{c23.k30}-- Yeah, we were all right. Because {c23.k31} was with me."
+ },
+ "s524:167": {
+  "src": "f9c6807dde",
+  "en": "I would have you give {c23.k21} and {c23.k31} back to us at once."
+ },
+ "s524:169": {
+  "src": "0310f0046d",
+  "en": "I will not. Not unless this dragon shows us fitting strength."
+ },
+ "s524:170": {
+  "src": "e0882ba2a7",
+  "en": "Very well. If it is strength that you seek, we shall only answer with strength."
+ },
+ "s524:172": {
+  "src": "a2e7909abe",
+  "en": "Ignorance is a fearful thing. Then learn it with your own bodies! The might of a god who has true power."
+ },
+ "s524:173": {
+  "src": "78456454ce",
+  "en": "We showed you-- our strength. This is... the strength of our bond."
+ },
+ "s524:175": {
+  "src": "aa81db417d",
+  "en": "...How can this be--?"
+ },
+ "s524:177": {
+  "src": "507095d51f",
+  "en": "To think that {w10}, as he is now, could show us strength such as this..."
+ },
+ "s524:179": {
+  "src": "d0a6ac660e",
+  "en": "...Was there something that even our eyes could not see?"
+ },
+ "s524:181": {
+  "src": "6594b55973",
+  "en": "--No! It cannot be."
+ },
+ "s524:182": {
+  "src": "5bf0daf9b0",
+  "en": "Return to me, {w463}."
+ },
+ "s524:184": {
+  "src": "9cf2350684",
+  "en": "I do not understand. Why... when you have such power, are you still in human form--?"
+ },
+ "s524:185": {
+  "src": "954f666224",
+  "en": "{c18}All things return to the form that they should have."
+ },
+ "s524:186": {
+  "src": "b4f890dce4",
+  "en": "{w463}, follow me."
+ },
+ "s524:187": {
+  "src": "3f039d4ac1",
+  "en": "Gr... Graaaaah!"
+ },
+ "s524:188": {
+  "src": "976a5a9224",
+  "en": "--{c23.k31}...?!"
+ },
+ "s524:189": {
+  "src": "37e262a12d",
+  "en": "Haah... {c23.k21}, the {w463} have come back."
+ },
+ "s524:190": {
+  "src": "3c5951c415",
+  "en": "This time, I was able to make them follow me completely."
+ },
+ "s524:191": {
+  "src": "e9890937db",
+  "en": "It is thanks to {c23.k21}. Because {c23.k21} raised my power."
+ },
+ "s524:192": {
+  "src": "e80fea3116",
+  "en": "Really? I'm so glad--"
+ },
+ "s524:193": {
+  "src": "44b5c4a5cd",
+  "en": "Whoa...! ..."
+ },
+ "s524:194": {
+  "src": "967151aae5",
+  "en": "{c23.k21}...?"
+ },
+ "s524:195": {
+  "src": "4f7a9689c0",
+  "en": "(My head... hurts...)"
+ },
+ "s524:196": {
+  "src": "b245387470",
+  "en": "--Ngh!"
+ },
+ "s524:197": {
+  "src": "86e08df695",
+  "en": "{c23.k21}!"
+ },
+ "s524:198": {
+  "src": "dd7ef94091",
+  "en": "Mm...?"
+ },
+ "s524:199": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s524:200": {
+  "src": "b408144081",
+  "en": "{c23.k21}!!"
+ },
+ "s524:201": {
+  "src": "bc1de59d31",
+  "en": "Huh...?"
+ },
+ "s524:202": {
+  "src": "84b9cb2b7d",
+  "en": "Looks like you've come to."
+ },
+ "s524:203": {
+  "src": "1a1906d898",
+  "en": "Huh, was I asleep?"
+ },
+ "s524:204": {
+  "src": "541165a240",
+  "en": "You suddenly collapsed after we fought the {w463}. Don't you remember?"
+ },
+ "s524:205": {
+  "src": "55885bf918",
+  "en": "Now that you mention it, my head suddenly started to hurt just now..."
+ },
+ "s524:206": {
+  "src": "44077b3733",
+  "en": "You still don't look well."
+ },
+ "s524:207": {
+  "src": "7a5bdd9c8b",
+  "en": "We'd better go home for today."
+ },
+ "s524:208": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s524:209": {
+  "src": "0ed302ea27",
+  "en": "Hm? Is this... the sound of my reverse scale?"
+ },
+ "s524:210": {
+  "src": "e5afc38bf2",
+  "en": "Ow! M-My head... It's... splitting..."
+ },
+ "s524:211": {
+  "src": "161cad990c",
+  "en": "{c23.k21}!"
+ },
+ "s524:212": {
+  "src": "1890a7e652",
+  "en": "Y-Yeah. I'm all right."
+ },
+ "s524:213": {
+  "src": "a2713764f5",
+  "en": "(It stopped... Did my head hurt just now because I touched {w226}...?)"
+ },
+ "s524:214": {
+  "src": "ca307ce262",
+  "en": "(Maybe I can't use {w226}... for a while...)"
+ },
+ "s524:215": {
+  "src": "f782a2577a",
+  "en": "--!!"
+ },
+ "s524:216": {
+  "src": "ac7203bac5",
+  "en": "Because of me, {c23.k21} is..."
+ },
+ "s524:218": {
+  "src": "ce4164ab45",
+  "en": "So he could not even protect the {w479} whom he chose himself."
+ },
+ "s524:220": {
+  "src": "8af0cf0ef3",
+  "en": "... It seems that this dragon does not yet have enough power after all."
+ },
+ "s524:222": {
+  "src": "43f874ac1d",
+  "en": "He is still not worthy of our service."
+ },
+ "s524:224": {
+  "src": "31bce5ac5d",
+  "en": "Then-- we shall only leave."
+ },
+ "s524:225": {
+  "src": "5d8c7160f5",
+  "en": "--! {w496}... {w497}, {w498}, {w499}..."
+ },
+ "s524:226": {
+  "src": "1a5aa4bb4e",
+  "en": "You are all leaving...? You are leaving me... again...?"
+ },
+ "s524:227": {
+  "src": "0785c28d31",
+  "en": "{c23.k31}? Where are you? Where did you go?"
+ },
+ "s524:228": {
+  "src": "5569f07db0",
+  "en": "--{c23.k31}!!"
+ },
+ "s524:229": {
+  "src": "3e01a43021",
+  "en": "...{w73}? Was I... able to come back...?"
+ },
+ "s524:230": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s524:231": {
+  "src": "4fa451c65f",
+  "en": "({c23.k31}...)"
+ },
+ "s524:232": {
+  "src": "7aa7c68542",
+  "en": "It looks like the {w463}... have all gone..."
+ },
+ "s524:233": {
+  "src": "b3a1d6727b",
+  "en": "...We can no longer summon the {w463}. None of the {w480} can."
+ },
+ "s524:234": {
+  "src": "6c997e34d5",
+  "en": "And I thought that we'd finally gathered all of the {w463}..."
+ },
+ "s524:235": {
+  "src": "7ad2a5cfd0",
+  "en": "You must not give up. If it is a road that you have walked once, you can also follow it again."
+ },
+ "s524:236": {
+  "src": "43d6d33fe3",
+  "en": "Let me see..."
+ },
+ "s524:237": {
+  "src": "9c08066a93",
+  "en": "(...That's right, let's gather the {w463} once more. For {c23.k31}'s sake, too--)"
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "s502:0": {
+  "src": "feb80ed346",
+  "en": "Did you know from the start that it'd come to this?"
+ },
+ "s502:1": {
+  "src": "999d626190",
+  "en": "Even so... you're going to stop us, aren't you?"
+ },
+ "s502:2": {
+  "src": "bb4274d648",
+  "en": "Then please let us go."
+ },
+ "s502:3": {
+  "src": "eb573a4224",
+  "en": "We've finally made it to {w81}. What do we do from here?"
+ },
+ "s502:4": {
+  "src": "0250112a0e",
+  "en": "Once we get past {w81}, we should be able to escape to the north."
+ },
+ "s502:5": {
+  "src": "0036810fc0",
+  "en": "But this is a key point for going in and out of {w47}."
+ },
+ "s502:6": {
+  "src": "92ce06a93e",
+  "en": "There's no way that {c23.k34} hasn't put guards here."
+ },
+ "s502:7": {
+  "src": "65d2a1edf7",
+  "en": "Thanks to everyone, there hasn't been a big fight until now."
+ },
+ "s502:8": {
+  "src": "0c820da554",
+  "en": "But I doubt that we can avoid one at {w81}."
+ },
+ "s502:9": {
+  "src": "c58ba93955",
+  "en": "They're here. --We'll meet them."
+ },
+ "s502:10": {
+  "src": "4acc287e5f",
+  "en": "Hey, it's me. Don't be so bloodthirsty."
+ },
+ "s502:11": {
+  "src": "8058a04bb7",
+  "en": "{c23.k22}?!"
+ },
+ "s502:12": {
+  "src": "033dcddb7a",
+  "en": "What are you doing in a place like this?"
+ },
+ "s502:13": {
+  "src": "b568877326",
+  "en": "I was waiting for you. I heard that you'd been caught by {c23.k34}."
+ },
+ "s502:14": {
+  "src": "2bf5ee9542",
+  "en": "I figured that you'd come through here if you were getting out of {w47}."
+ },
+ "s502:15": {
+  "src": "4ccb606c3b",
+  "en": "I've cleared out the guards at the checkpoint up ahead. You can get through now."
+ },
+ "s502:16": {
+  "src": "0e9ea48daf",
+  "en": "...{c23.k22}."
+ },
+ "s502:17": {
+  "src": "91b70ffdf0",
+  "en": "I'm obliged."
+ },
+ "s502:18": {
+  "src": "4ab4bb065b",
+  "en": "You don't owe me anything. I came to pay back what I owed you, from {w55}."
+ },
+ "s502:19": {
+  "src": "d55b5d7992",
+  "en": "{c23.k22}, then did everyone of the {w244} escape?"
+ },
+ "s502:20": {
+  "src": "e18658bb97",
+  "en": "They got away safely. They'll be starting a new life, on an island in the south."
+ },
+ "s502:21": {
+  "src": "29162a7b71",
+  "en": "Thank you very much."
+ },
+ "s502:22": {
+  "src": "c70bd0dd8d",
+  "en": "I don't need any thanks. It's something that I decided to do myself."
+ },
+ "s502:23": {
+  "src": "9ec480b164",
+  "en": "Besides, it's thanks to you guys that we got away."
+ },
+ "s502:24": {
+  "src": "d1c4faed6e",
+  "en": "{c23.k22}, you have paid your debt, and still you waited for us. There must be something more."
+ },
+ "s502:25": {
+  "src": "8c34c5db78",
+  "en": "That's {c23.k29} for you. You're right."
+ },
+ "s502:26": {
+  "src": "95e9ad0c7c",
+  "en": "{c23.k34}'s real power isn't his {w29}s."
+ },
+ "s502:27": {
+  "src": "1ab4788c9a",
+  "en": "Do you know the name \"Dakiniten\"?"
+ },
+ "s502:28": {
+  "src": "ae2f43decf",
+  "en": "Dakiniten...? No, I've never heard of it."
+ },
+ "s502:29": {
+  "src": "77e2c09e90",
+  "en": "...That's the god of the {w77}, who lends its power to {c23.k34}."
+ },
+ "s502:30": {
+  "src": "f4bd845fd9",
+  "en": "{c23.k27}... You knew?"
+ },
+ "s502:31": {
+  "src": "cc02b40df5",
+  "en": "It's a foreign god that devours {w30}, and makes their power its own."
+ },
+ "s502:32": {
+  "src": "b2c12187b0",
+  "en": "I hear that it ate up the {w244} {w30} that we sent to {w47}, and gained tremendous power."
+ },
+ "s502:33": {
+  "src": "90b0191649",
+  "en": "There was a god like that in {w47}?"
+ },
+ "s502:34": {
+  "src": "72ba0b1111",
+  "en": "It's a hard story to believe all of a sudden..."
+ },
+ "s502:35": {
+  "src": "04235cb048",
+  "en": "...It's true."
+ },
+ "s502:36": {
+  "src": "d1e11310bc",
+  "en": "In the battle of {w398}, too... they used the power of Dakiniten."
+ },
+ "s502:37": {
+  "src": "318b53c01b",
+  "en": "You mean the battle where you saved {c23.k34} from a desperate situation?"
+ },
+ "s502:38": {
+  "src": "27f3d7ea14",
+  "en": "I did?"
+ },
+ "s502:39": {
+  "src": "22f48e8992",
+  "en": "No. I... was only cowering."
+ },
+ "s502:40": {
+  "src": "2653e34e28",
+  "en": "I was afraid of Dakiniten... and of {c23.k34}, and I went over to the {w245}."
+ },
+ "s502:41": {
+  "src": "4e8fa60631",
+  "en": "Oh, my. Are you all standing around gossiping in a place like this?"
+ },
+ "s502:42": {
+  "src": "550edfb624",
+  "en": "It is good to have time to spare. But I had grown bored of waiting, too."
+ },
+ "s502:43": {
+  "src": "90a94bd8d1",
+  "en": "Won't you let me join you?"
+ },
+ "s502:44": {
+  "src": "626657f41a",
+  "en": "{c23.k35}..."
+ },
+ "s502:45": {
+  "src": "25a36d2020",
+  "en": "(Wasn't she in {w47}?)"
+ },
+ "s502:46": {
+  "src": "ef8dd39bce",
+  "en": "(Why is she coming from beyond {w81}... from ahead of us?)"
+ },
+ "s502:47": {
+  "src": "da15184158",
+  "en": "Were you waiting for us, the same as {c23.k22}?"
+ },
+ "s502:48": {
+  "src": "40ee7a6cac",
+  "en": "{c23.k34} had already guessed that we'd come through {w81}?"
+ },
+ "s502:49": {
+  "src": "49cb0fc5d8",
+  "en": "Now, I wonder. Hehehe."
+ },
+ "s502:50": {
+  "src": "f81f8ee4ae",
+  "en": "Either way, if she gets in our way, we'll just have to beat her."
+ },
+ "s502:51": {
+  "src": "f3e4f19dd7",
+  "en": "Oh, how frightening. That is the dignity of the {w244}'s {w249} for you."
+ },
+ "s502:52": {
+  "src": "99a94507c7",
+  "en": "It is not as if I would be glad to fight you all."
+ },
+ "s502:53": {
+  "src": "511af21d61",
+  "en": "If I could, I would even like to cheer the two of you on."
+ },
+ "s502:54": {
+  "src": "83a6949638",
+  "en": "{c23.k21}, who sang and danced a song of love so bravely, with enemies all around her..."
+ },
+ "s502:55": {
+  "src": "c920f09ee6",
+  "en": "{c23.k23}, who came for her alone... You are both so pure, and so lovely."
+ },
+ "s502:56": {
+  "src": "069343e1f9",
+  "en": "{c23.k35}, you're..."
+ },
+ "s502:57": {
+  "src": "e96951fe1e",
+  "en": "I did have hopes for you. But you were better than I had hoped."
+ },
+ "s502:58": {
+  "src": "ca2f195373",
+  "en": "{c23.k21}, your feelings are true."
+ },
+ "s502:59": {
+  "src": "13118a4d58",
+  "en": "And yet you're going to stop us."
+ },
+ "s502:60": {
+  "src": "e13a8cbe01",
+  "en": "Yes. If you defy {c23.k34}, there is no helping it."
+ },
+ "s502:61": {
+  "src": "c4b79f55db",
+  "en": "Yes. Just as you gave no thought to your own safety for {c23.k23}'s sake--"
+ },
+ "s502:62": {
+  "src": "4055296d75",
+  "en": "I love {c23.k34}, too."
+ },
+ "s502:63": {
+  "src": "5dca5e0cc7",
+  "en": "I am afraid that I cannot do that."
+ },
+ "s502:64": {
+  "src": "cfd66a8a5d",
+  "en": "You have gone against {c23.k34}, after all."
+ },
+ "s502:65": {
+  "src": "c3a53a398a",
+  "en": "{c23.k35}... Even so, what do you mean to do, all alone?"
+ },
+ "s502:66": {
+  "src": "78301e61de",
+  "en": "There's no way that you can stop us."
+ },
+ "s502:67": {
+  "src": "465698f9a7",
+  "en": "Oh, my. I have been taken lightly. I shall stop you with my own hands."
+ },
+ "s502:68": {
+  "src": "ea6bd57998",
+  "en": "I am the only one on his side, after all."
+ },
+ "s502:69": {
+  "src": "663502fd5d",
+  "en": "Unlike you, he has no one to stand beside him when he is in danger."
+ },
+ "s502:70": {
+  "src": "6925979212",
+  "en": "He has no friends who come running to him from afar."
+ },
+ "s502:71": {
+  "src": "0ccc39a37b",
+  "en": "Long ago... since the days when he was exiled to Izu, there have been only enemies around him."
+ },
+ "s502:72": {
+  "src": "739dcb0bf7",
+  "en": "In an unknown land, far away from the capital, he was always being watched."
+ },
+ "s502:73": {
+  "src": "f76cb50f62",
+  "en": "{c18}Even his father, who had fought beside him, abandoned him,"
+ },
+ "s502:74": {
+  "src": "240bdae3b8",
+  "en": "{c18}and because he had {w245} blood, he was held captive, and oppressed as a traitor."
+ },
+ "s502:75": {
+  "src": "ff6a60fbb1",
+  "en": "{c19}To him, the {w244} and the {w245} are both hateful things that bind him."
+ },
+ "s502:76": {
+  "src": "df49a0e4e1",
+  "en": "He did not have a single thing to rely on."
+ },
+ "s502:77": {
+  "src": "66e6cffbe1",
+  "en": "How alone he must have felt... I, who was swept away to a distant foreign land, can understand it."
+ },
+ "s502:78": {
+  "src": "85ddf00c45",
+  "en": "(Swept away to a distant foreign land...?)"
+ },
+ "s502:79": {
+  "src": "5a61078353",
+  "en": "But he found something to support him. The strong desire of ambition."
+ },
+ "s502:80": {
+  "src": "7b73c7f8da",
+  "en": "To bring down the {w244}, and to rule this land as the {w318} of the {w245}."
+ },
+ "s502:81": {
+  "src": "3e9deeeb2f",
+  "en": "To overcome the {w245} blood, which cast him away, and yet still binds him--"
+ },
+ "s502:82": {
+  "src": "49927b4d81",
+  "en": "all he can do is fulfill an ambition that neither his father, nor Lord Kiyomori, nor anyone has yet achieved."
+ },
+ "s502:83": {
+  "src": "d50d896479",
+  "en": "{c23.k34} hated our father... and the {w245} blood?"
+ },
+ "s502:84": {
+  "src": "7dc6a18901",
+  "en": "It was not only the {w245} blood that he resented."
+ },
+ "s502:85": {
+  "src": "d998708683",
+  "en": "It is just that he cannot live without making even that into food for his hatred."
+ },
+ "s502:86": {
+  "src": "0bd722241e",
+  "en": "{c18}And now, he lives for his ambition alone."
+ },
+ "s502:87": {
+  "src": "990089d6f9",
+  "en": "{c19}The ones who threaten that ambition are you."
+ },
+ "s502:88": {
+  "src": "e1f54a4724",
+  "en": "We won't get in {c23.k34}'s way."
+ },
+ "s502:89": {
+  "src": "a316bfc7a5",
+  "en": "{c23.k21}. How you feel has nothing to do with it."
+ },
+ "s502:90": {
+  "src": "ac53ce5d74",
+  "en": "{c23.k23}, who defied {c23.k34}'s orders, got away from {w47}."
+ },
+ "s502:91": {
+  "src": "bffeb63622",
+  "en": "That fact alone will threaten his new land."
+ },
+ "s502:92": {
+  "src": "3b2290351a",
+  "en": "No..."
+ },
+ "s502:93": {
+  "src": "9522d7f606",
+  "en": "But-- we aren't going to be sacrificed for that."
+ },
+ "s502:94": {
+  "src": "4edf79c8e8",
+  "en": "Nor can I overlook those who stand in {c23.k34}'s way."
+ },
+ "s502:95": {
+  "src": "d06c7e70fb",
+  "en": "I shall stop you with all of the power that I gained by devouring the {w30} of this land."
+ },
+ "s502:96": {
+  "src": "46d7d83af7",
+  "en": "Come at me with all of your strength, too."
+ },
+ "s502:97": {
+  "src": "33eede081e",
+  "en": "Wh-What? Something's coming out of {c23.k35}'s body..."
+ },
+ "s502:98": {
+  "src": "e935e57589",
+  "en": "So she had become one with Dakiniten."
+ },
+ "s502:99": {
+  "src": "e876e2f8fa",
+  "en": "Is this the god that protects {c23.k34}...?"
+ },
+ "s502:100": {
+  "src": "bf6d8ff86e",
+  "en": "We'll have to fight. Prepare yourself!"
+ },
+ "s502:101": {
+  "src": "3e1347747f",
+  "en": "I... have lost..."
+ },
+ "s502:102": {
+  "src": "db29399899",
+  "en": "{c23.k21}, I must give this back to you."
+ },
+ "s502:103": {
+  "src": "5f7ae4300c",
+  "en": "{w226}..."
+ },
+ "s502:104": {
+  "src": "a1f33f7234",
+  "en": "{c23.k35}!!"
+ },
+ "s502:105": {
+  "src": "6b6b89ab08",
+  "en": "...It looks like she's only lost consciousness."
+ },
+ "s502:106": {
+  "src": "381b96ee1c",
+  "en": "Maybe it's because Dakiniten vanished."
+ },
+ "s502:107": {
+  "src": "8fd8c36e30",
+  "en": "...Is it all over now?"
+ },
+ "s502:108": {
+  "src": "c4bec135d0",
+  "en": "No... It's not the end. This is the beginning."
+ },
+ "s502:109": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s502:110": {
+  "src": "092f97223a",
+  "en": "Isn't it? I'm no longer Kurou Yoshitsune of the {w245}."
+ },
+ "s502:111": {
+  "src": "66ac538156",
+  "en": "I'll live as a new me. Together with you."
+ },
+ "s502:112": {
+  "src": "fcbbae219b",
+  "en": "Our future opens up from here."
+ },
+ "s502:113": {
+  "src": "44f3aaf909",
+  "en": "{c23.k23}..."
+ },
+ "s502:114": {
+  "src": "e3d2e672ef",
+  "en": "First, we have to look for a way back to your world. I promised, didn't I?"
+ },
+ "s502:115": {
+  "src": "1d0d66853d",
+  "en": "Damn it! Is this the end...?"
+ },
+ "s502:116": {
+  "src": "0ae40ad5a3",
+  "en": "What a pity. You shall die, for the sake of {c23.k34}'s ambition."
+ }
+}

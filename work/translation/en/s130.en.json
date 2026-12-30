@@ -1,0 +1,853 @@
+{
+ "s130:0": {
+  "src": "53d2222a9d",
+  "en": "They're enemies we have to defeat."
+ },
+ "s130:1": {
+  "src": "99a4b912b7",
+  "en": "They're frightening beings."
+ },
+ "s130:2": {
+  "src": "dc48703aea",
+  "en": "They're beings that mustn't exist in this world."
+ },
+ "s130:3": {
+  "src": "0b620f4242",
+  "en": "I think they're sad beings..."
+ },
+ "s130:4": {
+  "src": "391b152f44",
+  "en": "I'd fight it and wipe it out."
+ },
+ "s130:5": {
+  "src": "5da5d120a1",
+  "en": "I don't know. I wonder... what I would do..."
+ },
+ "s130:6": {
+  "src": "206e3ffe41",
+  "en": "I'd want to know that {w30}'s sorrow."
+ },
+ "s130:7": {
+  "src": "f36851aeb7",
+  "en": "I can't do something like that."
+ },
+ "s130:8": {
+  "src": "c838f9abfa",
+  "en": "Let's look for a way that you won't have to."
+ },
+ "s130:9": {
+  "src": "9d5f4cb28e",
+  "en": "If there's really no other way..."
+ },
+ "s130:10": {
+  "src": "b264284fc7",
+  "en": "What are you saying?!"
+ },
+ "s130:11": {
+  "src": "873a19172e",
+  "en": "Please don't talk like that..."
+ },
+ "s130:12": {
+  "src": "4a32791e5c",
+  "en": "(Well, maybe a little...)"
+ },
+ "s130:13": {
+  "src": "dfe981a8f1",
+  "en": "Thank you for telling me, {c23.k28}."
+ },
+ "s130:14": {
+  "src": "9febcb718c",
+  "en": "Can I ask you more about the {w437}?"
+ },
+ "s130:15": {
+  "src": "33c58fe370",
+  "en": "What exactly is a {w437}?"
+ },
+ "s130:16": {
+  "src": "b20fd48480",
+  "en": "How did it get lost?"
+ },
+ "s130:17": {
+  "src": "33c58fe370",
+  "en": "What exactly is a {w437}?"
+ },
+ "s130:18": {
+  "src": "b20fd48480",
+  "en": "How did it get lost?"
+ },
+ "s130:19": {
+  "src": "279c24d42c",
+  "en": "Huh? There's something on top of my things..."
+ },
+ "s130:20": {
+  "src": "a1be1320d6",
+  "en": "There's a flower with it. Is it a letter?"
+ },
+ "s130:21": {
+  "src": "ea4991954e",
+  "en": "...Hmm, I wonder what it says."
+ },
+ "s130:22": {
+  "src": "5eafb75378",
+  "en": "I'm sure this is... an \"i,\" maybe."
+ },
+ "s130:23": {
+  "src": "93961afe0f",
+  "en": "--And is this... a kanji?"
+ },
+ "s130:24": {
+  "src": "9cc4d0a9ed",
+  "en": "Oh, but maybe it's katakana..."
+ },
+ "s130:25": {
+  "src": "bd162d85c5",
+  "en": "...It's no use! I can't read it at all."
+ },
+ "s130:26": {
+  "src": "8dafd9e610",
+  "en": "What is it, {c23.k21}?"
+ },
+ "s130:27": {
+  "src": "7ceb370539",
+  "en": "{c23.k29}, there was something like a letter here. But I can't read it at all."
+ },
+ "s130:28": {
+  "src": "452fa30a76",
+  "en": "What does it say?"
+ },
+ "s130:29": {
+  "src": "9c7c902381",
+  "en": "It is a poem."
+ },
+ "s130:30": {
+  "src": "50a0c30700",
+  "en": "\"The paulownia leaves lie too deep now to tread a path, though it is not as if I were waiting for someone\"... hm."
+ },
+ "s130:31": {
+  "src": "6b5b8a6e6e",
+  "en": "What does it mean?"
+ },
+ "s130:32": {
+  "src": "a8ed523141",
+  "en": "Someone watches the fallen leaves pile up, with a faint hope that somebody may come to visit--"
+ },
+ "s130:33": {
+  "src": "878d4caefd",
+  "en": "It seems to be a roundabout way of saying that they are waiting for you to come, {c23.k21}."
+ },
+ "s130:34": {
+  "src": "0badcafaad",
+  "en": "Ugh, now I understand it even less. Who on earth sent it?"
+ },
+ "s130:35": {
+  "src": "e6a3c7f45d",
+  "en": "Did you wish to know who sent it? It appears to be from {c23.k28}."
+ },
+ "s130:36": {
+  "src": "d0d092d6ea",
+  "en": "What?! Please tell me that first!"
+ },
+ "s130:37": {
+  "src": "03feb2a689",
+  "en": "I wonder where {c23.k28} is."
+ },
+ "s130:38": {
+  "src": "d85f6543be",
+  "en": "I saw {c23.k28} a short while ago. Outside the camp."
+ },
+ "s130:39": {
+  "src": "a8ec77f2c8",
+  "en": "Thank you very much!"
+ },
+ "s130:40": {
+  "src": "54de772220",
+  "en": "{c23.k28}!"
+ },
+ "s130:41": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s130:42": {
+  "src": "4fb778fee1",
+  "en": "Were you waiting? I'm sorry."
+ },
+ "s130:43": {
+  "src": "2e98027769",
+  "en": "It took me a while to find out what it said."
+ },
+ "s130:44": {
+  "src": "2e65b910b4",
+  "en": "No... It is enough that you came."
+ },
+ "s130:45": {
+  "src": "8b28b689cf",
+  "en": "Ah... the battle is about to begin... We must go."
+ },
+ "s130:46": {
+  "src": "3544ab7293",
+  "en": "Yes, you're right. Let's go."
+ },
+ "s130:47": {
+  "src": "0f05fcad1b",
+  "en": "(I wonder if {c23.k28} really wanted to talk to me more.)"
+ },
+ "s130:48": {
+  "src": "1fdc8916d9",
+  "en": "(What was it that {c23.k28} wanted to talk about?)"
+ },
+ "s130:49": {
+  "src": "b435e267a6",
+  "en": "Oh, this is {c23.k28}'s letter from that time!"
+ },
+ "s130:50": {
+  "src": "c3e2c1c9fc",
+  "en": "{c23.k28} must be waiting for me outside the camp. I have to hurry."
+ },
+ "s130:51": {
+  "src": "54de772220",
+  "en": "{c23.k28}!"
+ },
+ "s130:52": {
+  "src": "fe199286e7",
+  "en": "{c23.k21}... You came."
+ },
+ "s130:53": {
+  "src": "be5f4a60ea",
+  "en": "What's the matter? You went out of your way to call me here."
+ },
+ "s130:54": {
+  "src": "26e3a15859",
+  "en": "There is something... I wish to ask you before the battle."
+ },
+ "s130:55": {
+  "src": "8c8ef34df2",
+  "en": "Yes. What is it?"
+ },
+ "s130:56": {
+  "src": "57d3b8a37f",
+  "en": "...What do you think of {w30}?"
+ },
+ "s130:57": {
+  "src": "e1f672ac6a",
+  "en": "The {w30} are what I fight and seal..."
+ },
+ "s130:58": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s130:59": {
+  "src": "d853a37e56",
+  "en": "If you do not mind, I would like you to tell me why you think of {w30} as enemies."
+ },
+ "s130:60": {
+  "src": "196e873ff9",
+  "en": "...{w30} are beings that hold sorrow, aren't they?"
+ },
+ "s130:61": {
+  "src": "048400f9bc",
+  "en": "But I can't hesitate to seal them."
+ },
+ "s130:62": {
+  "src": "bc846abb55",
+  "en": "If I do, they'll strike in that instant, and we'll be the ones to fall."
+ },
+ "s130:63": {
+  "src": "fdde289dfe",
+  "en": "So when I fight, I try to think of the {w30} as enemies."
+ },
+ "s130:64": {
+  "src": "79ca7435a6",
+  "en": "It is as you say, {c23.k21}... {w30} are beings to be shunned. They are stagnant energy, which disturbs the law of {w320}."
+ },
+ "s130:65": {
+  "src": "944768420d",
+  "en": "{w30} are... sad...?"
+ },
+ "s130:66": {
+  "src": "77f3e0d921",
+  "en": "{w30} are defilement. The {w30} themselves know it, too."
+ },
+ "s130:67": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s130:68": {
+  "src": "34652aa45e",
+  "en": "{c23.k21}, if you learned that there was an {w30} right before your eyes, what would you do...?"
+ },
+ "s130:69": {
+  "src": "2eeb80f0e0",
+  "en": "If there were an {w30} right in front of me..."
+ },
+ "s130:70": {
+  "src": "5a357dc5c8",
+  "en": "Why?"
+ },
+ "s130:71": {
+  "src": "43d6d33fe3",
+  "en": "Let me see..."
+ },
+ "s130:72": {
+  "src": "eb989d844c",
+  "en": "When I try to seal them, most {w30} resist."
+ },
+ "s130:73": {
+  "src": "eb855002e1",
+  "en": "So it always comes to a fight."
+ },
+ "s130:74": {
+  "src": "8b8004b41a",
+  "en": "I see... --I am sure that you would not hesitate."
+ },
+ "s130:75": {
+  "src": "491a7fe172",
+  "en": "{c18}I am relieved. Thank you. Forgive me for taking up your time.{c19}"
+ },
+ "s130:76": {
+  "src": "f8df582c01",
+  "en": "Would you not seal it?",
+  "drop": [
+   "{w30}"
+  ]
+ },
+ "s130:77": {
+  "src": "a725e19b23",
+  "en": "If I really had to..."
+ },
+ "s130:78": {
+  "src": "0ebbb6ed0f",
+  "en": "I wonder if I'd have to be the one to do it."
+ },
+ "s130:79": {
+  "src": "484770499e",
+  "en": "The sorrow of an {w30}...?"
+ },
+ "s130:80": {
+  "src": "605c3a1fbb",
+  "en": "Do you not think that what is not human has no sorrow...?"
+ },
+ "s130:81": {
+  "src": "fe29b3838d",
+  "en": "It's true that {w30} may not be living people."
+ },
+ "s130:82": {
+  "src": "6994bf4b5c",
+  "en": "But if they were once human, they must have hearts that can feel sad."
+ },
+ "s130:83": {
+  "src": "53daf70934",
+  "en": "{c23.k21}... you are... too kind."
+ },
+ "s130:84": {
+  "src": "ab88649443",
+  "en": "That is why I... am afraid."
+ },
+ "s130:85": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s130:86": {
+  "src": "c605263de2",
+  "en": "You had already noticed, had you not, {c23.k21}? ...I am not human... I am an {w30}."
+ },
+ "s130:87": {
+  "src": "ed8ebc6cd4",
+  "en": "I am... not human."
+ },
+ "s130:88": {
+  "src": "c9423157d0",
+  "en": "What?! --{c23.k28}, what did you just say?"
+ },
+ "s130:89": {
+  "src": "5fd5efaffc",
+  "en": "I am an {w30}."
+ },
+ "s130:90": {
+  "src": "ae5f9949da",
+  "en": "An {w30}? But... whichever way I look at you, {c23.k28}, you're human."
+ },
+ "s130:91": {
+  "src": "b30c395653",
+  "en": "I, too, was once human. I lived as a child of the {w244}."
+ },
+ "s130:92": {
+  "src": "786a555dc7",
+  "en": "...But I, as I am now, am already dead."
+ },
+ "s130:93": {
+  "src": "b416b8a519",
+  "en": "This form is a lie... It may look human, but it is no different from a cold corpse."
+ },
+ "s130:94": {
+  "src": "b3477160fe",
+  "en": "You know what {w30} truly are, {c23.k21}. They thirst for blood, and attack people."
+ },
+ "s130:95": {
+  "src": "9b88034279",
+  "en": "I am the same. --I am defiled."
+ },
+ "s130:96": {
+  "src": "abc976b4f1",
+  "en": "Why do you say things like that?"
+ },
+ "s130:97": {
+  "src": "8d6550b892",
+  "en": "You're no different from any of us, {c23.k28}!"
+ },
+ "s130:98": {
+  "src": "13c116f67e",
+  "en": "You do not know me, {c23.k21}-- You do not know my true form."
+ },
+ "s130:99": {
+  "src": "c923602e67",
+  "en": "If you knew how many people I slaughtered as a beast... could you bear it?"
+ },
+ "s130:100": {
+  "src": "49f040d09f",
+  "en": "Before I met you at {w52}, in the dark of night, I... killed..."
+ },
+ "s130:101": {
+  "src": "190fe7a1f4",
+  "en": "...!"
+ },
+ "s130:102": {
+  "src": "b4d69e2bc4",
+  "en": "That... feeling-- the feeling of being myself, and yet not myself... No, that is what I am."
+ },
+ "s130:103": {
+  "src": "def8de14bd",
+  "en": "My true self is a wretched, loathsome thing."
+ },
+ "s130:104": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s130:105": {
+  "src": "5a6fd19de0",
+  "en": "I am one of your {w480}... Until I have carried out my duty, I cannot vanish."
+ },
+ "s130:106": {
+  "src": "b6ba2397c0",
+  "en": "Until my clan... until the {w244} stop making {w30}, I shall go on existing."
+ },
+ "s130:107": {
+  "src": "11e651ec2c",
+  "en": "But if, by any chance, I should ever lose my mind--"
+ },
+ "s130:108": {
+  "src": "83332e6f3e",
+  "en": "please, purify me without hesitation."
+ },
+ "s130:109": {
+  "src": "cede81ae97",
+  "en": "Purify you, {c23.k28}?"
+ },
+ "s130:110": {
+  "src": "75ac37c4e3",
+  "en": "{c23.k21}, I beg you. You are the only one I can ask..."
+ },
+ "s130:111": {
+  "src": "279361737e",
+  "en": "...{c23.k21}..."
+ },
+ "s130:112": {
+  "src": "0ebb705750",
+  "en": "I am causing you trouble, {c23.k21}... Forgive me. It is all because I am an {w30}."
+ },
+ "s130:113": {
+  "src": "645d967709",
+  "en": "{c23.k28}, do you think that you're causing me trouble?"
+ },
+ "s130:114": {
+  "src": "cd3a4c6e4a",
+  "en": "You're one of us, aren't you, {c23.k28}?"
+ },
+ "s130:115": {
+  "src": "6045cf8479",
+  "en": "Don't say that you're trouble."
+ },
+ "s130:116": {
+  "src": "7bb46a77ec",
+  "en": "{c23.k28}... is a kind person... He's no trouble at all."
+ },
+ "s130:117": {
+  "src": "bb433420ca",
+  "en": "{c23.k21}...?"
+ },
+ "s130:118": {
+  "src": "32eec5a48c",
+  "en": "Oh, no, it's nothing."
+ },
+ "s130:119": {
+  "src": "3c3804aaf8",
+  "en": "Shall we go back soon?"
+ },
+ "s130:120": {
+  "src": "758905bb98",
+  "en": "Yes, let us."
+ },
+ "s130:121": {
+  "src": "c7334fc634",
+  "en": "I told you what I have done as an {w30}. I..."
+ },
+ "s130:122": {
+  "src": "0e0d10be40",
+  "en": "I like the sound of your flute, {c23.k28}. It's such a beautiful sound..."
+ },
+ "s130:123": {
+  "src": "cc76e31cf3",
+  "en": "I can't believe that you're defiled."
+ },
+ "s130:124": {
+  "src": "594e20c58f",
+  "en": "{c23.k21}... You think that of my flute...?"
+ },
+ "s130:125": {
+  "src": "ef83762f12",
+  "en": "{c23.k28}, if you don't mind, won't you play your flute for me?"
+ },
+ "s130:126": {
+  "src": "7769356126",
+  "en": "...My flute?"
+ },
+ "s130:127": {
+  "src": "f9344bca81",
+  "en": "Yes. I can't settle down when I think about this battle."
+ },
+ "s130:128": {
+  "src": "6c11a47283",
+  "en": "I want to calm my heart by listening to your flute, {c23.k28}."
+ },
+ "s130:129": {
+  "src": "95d20129b8",
+  "en": "...I see... Very well."
+ },
+ "s130:130": {
+  "src": "d624f7c9f7",
+  "en": "(What a beautiful sound...)"
+ },
+ "s130:131": {
+  "src": "57053f3734",
+  "en": "(But it's sad, somehow...)"
+ },
+ "s130:132": {
+  "src": "371e300451",
+  "en": "(...)"
+ },
+ "s130:133": {
+  "src": "ff4cb9c2bf",
+  "en": "Oh..."
+ },
+ "s130:134": {
+  "src": "8e17626a57",
+  "en": "I first learned to play the flute when I was still human..."
+ },
+ "s130:135": {
+  "src": "3369a2ff80",
+  "en": "When I play the flute, I sometimes forget for a moment that I am an {w30}..."
+ },
+ "s130:136": {
+  "src": "6642889c01",
+  "en": "...!"
+ },
+ "s130:137": {
+  "src": "5c570ec0a8",
+  "en": "{c23.k28}? What's wrong?"
+ },
+ "s130:138": {
+  "src": "ae81c950e9",
+  "en": "...That... sound."
+ },
+ "s130:139": {
+  "src": "5013946fc6",
+  "en": "(This tune... Is it coming from the {w244}'s camp?)"
+ },
+ "s130:140": {
+  "src": "a8a7f671b4",
+  "en": "That {w434}..."
+ },
+ "s130:141": {
+  "src": "30d6787a6a",
+  "en": "...!"
+ },
+ "s130:142": {
+  "src": "cb233182ec",
+  "en": "{c23.k28}, what's wrong? Are you all right?"
+ },
+ "s130:143": {
+  "src": "dcfed446fd",
+  "en": "...I am all right."
+ },
+ "s130:144": {
+  "src": "d07bfcb898",
+  "en": "I knew it, {c23.k21}. I knew it, and still I was shaken..."
+ },
+ "s130:145": {
+  "src": "d2b8f97005",
+  "en": "I was... not yet ready for this..."
+ },
+ "s130:146": {
+  "src": "4d3a073c95",
+  "en": "No... You look like you're in so much pain! There's a reason, isn't there?"
+ },
+ "s130:147": {
+  "src": "4cd2f60d27",
+  "en": "...That is {c23.k37}'s {w434}. My brother Tsunemasa's..."
+ },
+ "s130:148": {
+  "src": "6e1778bfa0",
+  "en": "{c18}That was a tune {c23.k37} loved to play... There is no mistake..."
+ },
+ "s130:149": {
+  "src": "ef5f40314e",
+  "en": "Even in battle, I am sure that {c23.k37} would never part with his {w434}..."
+ },
+ "s130:150": {
+  "src": "c9c68d7f67",
+  "en": "He loves the {w434} so..."
+ },
+ "s130:151": {
+  "src": "d61cc36916",
+  "en": "...Ah..."
+ },
+ "s130:152": {
+  "src": "4ae28ad954",
+  "en": "Before the war began... I often played my flute to {c23.k37}'s {w434}..."
+ },
+ "s130:153": {
+  "src": "bd6354aa42",
+  "en": "{c18}Once more... Just this once..."
+ },
+ "s130:154": {
+  "src": "7f299d64ea",
+  "en": "{c23.k28}..."
+ },
+ "s130:155": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s130:156": {
+  "src": "726f8f78d9",
+  "en": "--I knew that this day would come..."
+ },
+ "s130:157": {
+  "src": "22ddb1e8f7",
+  "en": "It was already settled when I decided to leave the {w244} at {w52}..."
+ },
+ "s130:158": {
+  "src": "e93138fb2c",
+  "en": "Even if... I must fight {c23.k37}, it is what I decided."
+ },
+ "s130:159": {
+  "src": "7f299d64ea",
+  "en": "{c23.k28}..."
+ },
+ "s130:160": {
+  "src": "97983dd160",
+  "en": "Let us go back, {c23.k21}. To our camp."
+ },
+ "s130:161": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s130:162": {
+  "src": "68d8f94249",
+  "en": "Why are you apologizing? It isn't your fault, {c23.k28}."
+ },
+ "s130:163": {
+  "src": "1b82b36015",
+  "en": "Even so, I am what I am. That loathsome form, too, is my own self."
+ },
+ "s130:164": {
+  "src": "122a8be0cc",
+  "en": "What I did as a beast out of its mind is still what I myself did..."
+ },
+ "s130:165": {
+  "src": "10dbe1b03c",
+  "en": "--To be out of one's mind does not mean that everything one does is forgiven."
+ },
+ "s130:166": {
+  "src": "d3d37ab535",
+  "en": "But at least you're in your right mind now, aren't you?"
+ },
+ "s130:167": {
+  "src": "b64289ae0f",
+  "en": "I have already lost the {w437} that keeps me in human form..."
+ },
+ "s130:168": {
+  "src": "240faa6226",
+  "en": "I do not know when I may lose my own will..."
+ },
+ "s130:169": {
+  "src": "a34c10a1bb",
+  "en": "The {w437}... So it's that precious to you..."
+ },
+ "s130:170": {
+  "src": "ffefb2703e",
+  "en": "It is nothing that you should thank me for."
+ },
+ "s130:171": {
+  "src": "f474074b7c",
+  "en": "I have only laid a burden on you..."
+ },
+ "s130:172": {
+  "src": "dd51763781",
+  "en": "You trusted me enough to tell me, didn't you, {c23.k28}?"
+ },
+ "s130:173": {
+  "src": "98b44e5439",
+  "en": "I want to live up to that trust."
+ },
+ "s130:174": {
+  "src": "9559123259",
+  "en": "I want to do whatever I can. So--"
+ },
+ "s130:175": {
+  "src": "c87640ae8c",
+  "en": "don't suffer so much. Please don't carry everything alone."
+ },
+ "s130:176": {
+  "src": "a2aa9fea20",
+  "en": "That {w437}..."
+ },
+ "s130:177": {
+  "src": "18d755b0b0",
+  "en": "Is it a {w437}... with the power to let you keep your form?"
+ },
+ "s130:178": {
+  "src": "8dd360a5cc",
+  "en": "It is the {w284}, one of the {w263} that the {w244} carried off from the capital."
+ },
+ "s130:179": {
+  "src": "d7584941ea",
+  "en": "The {w284} held the power of yin. I do not know the details, either, but--"
+ },
+ "s130:180": {
+  "src": "a80dffbe8d",
+  "en": "I have heard that some great wavering of power broke it into shards."
+ },
+ "s130:181": {
+  "src": "125447c846",
+  "en": "I do not know if what I once had was truly part of that {w437}."
+ },
+ "s130:182": {
+  "src": "f65b8cb082",
+  "en": "Only-- it was a shard of a beautiful red jewel."
+ },
+ "s130:183": {
+  "src": "5b9af79b09",
+  "en": "The {w263} are what {c23.k35} was talking about, aren't they?"
+ },
+ "s130:184": {
+  "src": "b439bb5053",
+  "en": "So it's true... that the {w244} took them away."
+ },
+ "s130:185": {
+  "src": "7ce179151a",
+  "en": "The \"power to hold\" that yin energy has remains even in the shards of the {w437}."
+ },
+ "s130:186": {
+  "src": "1b09f86c75",
+  "en": "With that power, I kept myself from becoming an ugly beast, and held on to human form."
+ },
+ "s130:187": {
+  "src": "becdeb0129",
+  "en": "All of the chief {w30} of the {w244} are the same."
+ },
+ "s130:188": {
+  "src": "cd0da278f2",
+  "en": "No... It is not only our form..."
+ },
+ "s130:189": {
+  "src": "bf13bf2402",
+  "en": "Without the {w437}, we cannot even hold on to our human minds..."
+ },
+ "s130:190": {
+  "src": "41ba0b0e1f",
+  "en": "And... even with a shard, we cannot keep our human minds completely..."
+ },
+ "s130:191": {
+  "src": "cd59e0a574",
+  "en": "There are times when we suffer from a rising urge to destroy, like a beast..."
+ },
+ "s130:192": {
+  "src": "f7d9541b59",
+  "en": "So that's why you, too, {c23.k28}..."
+ },
+ "s130:193": {
+  "src": "3a2b215f00",
+  "en": "Can't we look for it?"
+ },
+ "s130:194": {
+  "src": "30051c882b",
+  "en": "No... {c23.k39} took my shard of the {w437} away."
+ },
+ "s130:195": {
+  "src": "1359a05e45",
+  "en": "He said that he would keep it, at the battle of {w52}..."
+ },
+ "s130:196": {
+  "src": "5b0a99d5be",
+  "en": "My power... as an {w30} was needed for that battle. It could not be helped."
+ },
+ "s130:197": {
+  "src": "a0afb0d8fd",
+  "en": "No, please don't just accept something like that!"
+ },
+ "s130:198": {
+  "src": "e4ef189ec8",
+  "en": "I... I see... Forgive me."
+ },
+ "s130:199": {
+  "src": "78be27113f",
+  "en": "For now, I hold it back like this each time the urge comes--"
+ },
+ "s130:200": {
+  "src": "d2aaa7db0e",
+  "en": "but without that {w437}... how long can I go on being like a human...?"
+ },
+ "s130:201": {
+  "src": "a8c4f0955a",
+  "en": "I'll be by your side the whole time. Like I was at {w87}."
+ },
+ "s130:202": {
+  "src": "99536da2d6",
+  "en": "So it'll be all right, {c23.k28}."
+ },
+ "s130:203": {
+  "src": "c7003feb83",
+  "en": "...Never mind about me. It is only that one of the {w480} is an {w30}."
+ },
+ "s130:204": {
+  "src": "2a50b129b3",
+  "en": "I worry that it may bring harm to you, {c23.k21}..."
+ },
+ "s130:205": {
+  "src": "80efa5a277",
+  "en": "No. I'm glad that you're one of the {w480}, {c23.k28}."
+ },
+ "s130:206": {
+  "src": "20ac592fb4",
+  "en": "Let's think of a way to keep any harm from coming of it."
+ },
+ "s130:207": {
+  "src": "5f6329b13b",
+  "en": "It's all right. I'm sure it'll work out somehow."
+ },
+ "s130:208": {
+  "src": "5be0f878f1",
+  "en": "Yes... If you say so, {c23.k21}--"
+ },
+ "s130:209": {
+  "src": "e9e7dcc932",
+  "en": "{c18}...I feel as if I could believe it..."
+ },
+ "s130:210": {
+  "src": "3c3804aaf8",
+  "en": "Shall we go back soon?"
+ },
+ "s130:211": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ }
+}

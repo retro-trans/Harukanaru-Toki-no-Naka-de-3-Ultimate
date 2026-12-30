@@ -1,0 +1,398 @@
+{
+ "s086:0": {
+  "src": "426abe1a0b",
+  "en": "Hey, why did you go off by yourself?!"
+ },
+ "s086:1": {
+  "src": "206367e83d",
+  "en": "Would it have been better... if I hadn't come?"
+ },
+ "s086:2": {
+  "src": "d207ba7e18",
+  "en": "I think Masaomi will be here soon, too."
+ },
+ "s086:3": {
+  "src": "8ceb5276a1",
+  "en": "But I've hardly ever seen you with your glasses off."
+ },
+ "s086:4": {
+  "src": "37c4af4518",
+  "en": "Sorry, did I overdo it a little?"
+ },
+ "s086:5": {
+  "src": "c123f10b69",
+  "en": "You've gotten better at cooking too, {c23.k26}."
+ },
+ "s086:6": {
+  "src": "9186fcc2ae",
+  "en": "I became the {w479}, and now I seal {w30}."
+ },
+ "s086:7": {
+  "src": "4051a9d605",
+  "en": "I've really gotten used to this world, too."
+ },
+ "s086:8": {
+  "src": "dfced7c41f",
+  "en": "(Does he mean the dreams where we meet in the classroom?)"
+ },
+ "s086:9": {
+  "src": "d57616ee6f",
+  "en": "Is something bothering you?"
+ },
+ "s086:10": {
+  "src": "f61dcc74b6",
+  "en": "I don't think it matters if you don't have any power."
+ },
+ "s086:11": {
+  "src": "2963fd16da",
+  "en": "I said wait!"
+ },
+ "s086:12": {
+  "src": "68e2228b67",
+  "en": "Senpai? Huh...? Wh-What are you doing here? What about {c23.k22}?"
+ },
+ "s086:13": {
+  "src": "bb88115cbb",
+  "en": "{c23.k22} is still up by the falls."
+ },
+ "s086:14": {
+  "src": "1abce967d8",
+  "en": "You walk so fast, {c23.k26}."
+ },
+ "s086:15": {
+  "src": "14c29511bd",
+  "en": "I... see..."
+ },
+ "s086:16": {
+  "src": "961c9665b3",
+  "en": "Why are you surprised? You're the one who said we should go, {c23.k26}."
+ },
+ "s086:17": {
+  "src": "eafb424a51",
+  "en": "Well... I was sure that you wouldn't come, Senpai..."
+ },
+ "s086:18": {
+  "src": "af5355e57a",
+  "en": "? Why?"
+ },
+ "s086:19": {
+  "src": "335e7cd9b2",
+  "en": "No, it's nothing."
+ },
+ "s086:20": {
+  "src": "72bcf890c2",
+  "en": "I'm sorry that I left you behind."
+ },
+ "s086:21": {
+  "src": "9b3ee20ea3",
+  "en": "No! That's not what I mean."
+ },
+ "s086:22": {
+  "src": "7cd73735f5",
+  "en": "It's just... I didn't expect you to come this way, Senpai..."
+ },
+ "s086:23": {
+  "src": "3f86f18a43",
+  "en": "? Then it's not that you wanted to be alone?"
+ },
+ "s086:24": {
+  "src": "8fd96e994a",
+  "en": "No. I'm sorry for making you worry."
+ },
+ "s086:25": {
+  "src": "4d19f381ad",
+  "en": "But... I really was... a little surprised."
+ },
+ "s086:26": {
+  "src": "6cc89ed1b6",
+  "en": "Then shall we wait here for a while?"
+ },
+ "s086:27": {
+  "src": "8a2727c4ae",
+  "en": "Oh, so this is what it's like downstream from the falls."
+ },
+ "s086:28": {
+  "src": "2beed858dc",
+  "en": "Yeah, the water's so clear. Maybe I'll go in for a bit."
+ },
+ "s086:29": {
+  "src": "773cc35906",
+  "en": "Into the river?"
+ },
+ "s086:30": {
+  "src": "541a60d5f7",
+  "en": "Yeah. If we take off our shoes, we can go in up to our knees, right?"
+ },
+ "s086:31": {
+  "src": "6deb8f5b02",
+  "en": "Wow, it's cold!"
+ },
+ "s086:32": {
+  "src": "68945c9d8e",
+  "en": "Senpai, it's dangerous if you slip."
+ },
+ "s086:33": {
+  "src": "5c29e22606",
+  "en": "I'm fine, I'm fine! Come on in, {c23.k26}, both of you. It's nice and cool."
+ },
+ "s086:34": {
+  "src": "e72549af6c",
+  "en": "Playing in the water? What a kid. How old are you, anyway?"
+ },
+ "s086:35": {
+  "src": "62d5d92af2",
+  "en": "But it's really cool. Here!"
+ },
+ "s086:36": {
+  "src": "cd6b7bfe94",
+  "en": "Wah!"
+ },
+ "s086:37": {
+  "src": "255d32c532",
+  "en": "See, it's cold and it feels good, right?"
+ },
+ "s086:38": {
+  "src": "e0134c6bfa",
+  "en": "You're right. It's hot again today, so it's nice to cool off."
+ },
+ "s086:39": {
+  "src": "9409ad8b0d",
+  "en": "Whoa, w... wait a minute, please, Senpai!"
+ },
+ "s086:40": {
+  "src": "17c98ecfac",
+  "en": "Wah...!"
+ },
+ "s086:41": {
+  "src": "87e452b68f",
+  "en": "Heh, it's better to be cool, right?"
+ },
+ "s086:42": {
+  "src": "79565d8889",
+  "en": "Well, that's true, but..."
+ },
+ "s086:43": {
+  "src": "7590f16285",
+  "en": "Please wait a moment. I've got drops of water on my glasses..."
+ },
+ "s086:44": {
+  "src": "88d556991c",
+  "en": "Oh, sorry."
+ },
+ "s086:45": {
+  "src": "4595c1cb81",
+  "en": "I suppose not. I only take them off to sleep or have a bath."
+ },
+ "s086:46": {
+  "src": "9b85bf3143",
+  "en": "My eyesight isn't all that bad."
+ },
+ "s086:47": {
+  "src": "637024f2a2",
+  "en": "I just can't relax when I can't see clearly."
+ },
+ "s086:48": {
+  "src": "4723687ede",
+  "en": "Yes, a little."
+ },
+ "s086:49": {
+  "src": "9e89dac6d7",
+  "en": "Well, it's all right. I can just wipe off the water."
+ },
+ "s086:50": {
+  "src": "20f88fcbe2",
+  "en": "It's cold, and it feels good. Maybe I'll go in for a bit, too."
+ },
+ "s086:51": {
+  "src": "7ea4932ac6",
+  "en": "You two haven't changed at all. You're just like when we were kids."
+ },
+ "s086:52": {
+  "src": "eddf43a9f9",
+  "en": "Well, I'm the only one who's gotten older, so I guess that's how it is."
+ },
+ "s086:53": {
+  "src": "9e7bc72419",
+  "en": "That's not true."
+ },
+ "s086:54": {
+  "src": "932c244b17",
+  "en": "A lot has happened to us since we came to this world, even if it's only been half a year."
+ },
+ "s086:55": {
+  "src": "1e36a50b9e",
+  "en": "You're right. I think we've changed in some ways, too."
+ },
+ "s086:56": {
+  "src": "355bb01d8f",
+  "en": "He makes food for all of us every day."
+ },
+ "s086:57": {
+  "src": "9068122cec",
+  "en": "Oh, I can believe that."
+ },
+ "s086:58": {
+  "src": "bbf650aca3",
+  "en": "There are bigger changes than that, aren't there?"
+ },
+ "s086:59": {
+  "src": "1f122a8c33",
+  "en": "I could never have imagined it back in our own world."
+ },
+ "s086:60": {
+  "src": "5640932ec5",
+  "en": "You're right."
+ },
+ "s086:61": {
+  "src": "a9a78068cc",
+  "en": "I never thought I'd put my archery to actual use, either."
+ },
+ "s086:62": {
+  "src": "6967667477",
+  "en": "Yeah. Well, after half a year you start to know your way around."
+ },
+ "s086:63": {
+  "src": "d667a57754",
+  "en": "Really? I'm... still confused at times."
+ },
+ "s086:64": {
+  "src": "49ef637bbf",
+  "en": "It's a hard world to live in, with {w30} and everything."
+ },
+ "s086:65": {
+  "src": "157a4d221b",
+  "en": "I wish we'd landed somewhere easier."
+ },
+ "s086:66": {
+  "src": "6a2f39ea1a",
+  "en": "It might have been a little easier, if things had gone as they should."
+ },
+ "s086:67": {
+  "src": "51c22e79d9",
+  "en": "There are people called the {w464} who are supposed to serve and help us."
+ },
+ "s086:68": {
+  "src": "4f37fbdd90",
+  "en": "The {w464}... huh?"
+ },
+ "s086:69": {
+  "src": "5b4c3113a9",
+  "en": "We might be descended from the {w464}."
+ },
+ "s086:70": {
+  "src": "5ffe871a95",
+  "en": "{c23.k22}, can't you... see the flow of energies, or something like that?"
+ },
+ "s086:71": {
+  "src": "7b670b4a1b",
+  "en": "The {w464} have the power to see energies, and to see the future--"
+ },
+ "s086:72": {
+  "src": "96c85a458c",
+  "en": "They tell fortunes and do {w420} for the {w479}, it seems."
+ },
+ "s086:73": {
+  "src": "5b4c3113a9",
+  "en": "We might be descended from the {w464}."
+ },
+ "s086:74": {
+  "src": "775738c063",
+  "en": "What's that? Is it true?"
+ },
+ "s086:75": {
+  "src": "598771bde2",
+  "en": "I don't know, but... Grandmother left us a white stone, remember?"
+ },
+ "s086:76": {
+  "src": "df215bc041",
+  "en": "It seems that stone originally belonged to the {w464}."
+ },
+ "s086:77": {
+  "src": "a66c54f544",
+  "en": "So I thought that maybe..."
+ },
+ "s086:78": {
+  "src": "5ffe871a95",
+  "en": "{c23.k22}, can't you... see the flow of energies, or something like that?"
+ },
+ "s086:79": {
+  "src": "841dfe1311",
+  "en": "Energies? Of course I can't see something like that."
+ },
+ "s086:80": {
+  "src": "29bf863813",
+  "en": "Can you?"
+ },
+ "s086:81": {
+  "src": "17a6876e11",
+  "en": "If I could, I wouldn't bother asking you, {c23.k22}."
+ },
+ "s086:82": {
+  "src": "06d44fb98a",
+  "en": "I can't see a thing."
+ },
+ "s086:83": {
+  "src": "ee028f62d6",
+  "en": "I see..."
+ },
+ "s086:84": {
+  "src": "b51caf227c",
+  "en": "{c18}Come to think of it... do you ever have dreams, {c23.k22}? Bad dreams...?{c19}"
+ },
+ "s086:85": {
+  "src": "0a260c0c57",
+  "en": "My dreams are usually good ones."
+ },
+ "s086:86": {
+  "src": "533021b775",
+  "en": "Maybe I just forget all the bad ones, though."
+ },
+ "s086:87": {
+  "src": "62fe285f35",
+  "en": "That's..."
+ },
+ "s086:88": {
+  "src": "21ef62614d",
+  "en": "(Those were strange dreams, too...)"
+ },
+ "s086:89": {
+  "src": "b3ea6b280c",
+  "en": "Come to think of it, the other day I had this dream about a super huge hamburger--"
+ },
+ "s086:90": {
+  "src": "e6366d2548",
+  "en": "No, I just thought that if one of us had the power of the {w464}..."
+ },
+ "s086:91": {
+  "src": "443718157e",
+  "en": "maybe we could make use of it..."
+ },
+ "s086:92": {
+  "src": "7f7e4c01a8",
+  "en": "We have all of the {w480}, too, so I'm okay."
+ },
+ "s086:93": {
+  "src": "247beab794",
+  "en": "You're right. That's more constructive than relying on a power we know little about."
+ },
+ "s086:94": {
+  "src": "ebd2725187",
+  "en": "Maybe it's all right as it is."
+ },
+ "s086:95": {
+  "src": "91b42d2e44",
+  "en": "{c18}{c36}(...So I'm the only one who has those strange nightmares...)"
+ },
+ "s086:96": {
+  "src": "6904d8e51b",
+  "en": "{c23.k26}?"
+ },
+ "s086:97": {
+  "src": "34efedd8ed",
+  "en": "Oh, no, I'm sorry. I was lost in thought."
+ },
+ "s086:98": {
+  "src": "6c61a730d4",
+  "en": "Let's go back soon. Our break is almost over, too."
+ }
+}

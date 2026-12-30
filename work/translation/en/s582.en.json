@@ -1,0 +1,722 @@
+{
+ "s582:0": {
+  "src": "c2ead01479",
+  "en": "We have finally come back as far as Kamakura."
+ },
+ "s582:1": {
+  "src": "9e5ec73bbc",
+  "en": "Yes, once we are through this {w779}, the town of Kamakura is right before us."
+ },
+ "s582:2": {
+  "src": "fe48a02e04",
+  "en": "..."
+ },
+ "s582:3": {
+  "src": "ad719df00a",
+  "en": "Lord Kajiwara cannot be as glad as the soldiers, I suppose."
+ },
+ "s582:4": {
+  "src": "e971095f2b",
+  "en": "The attack on Hiraizumi failed. I wonder what {w278} will think of it."
+ },
+ "s582:5": {
+  "src": "e712aeecdd",
+  "en": "{c18}You're right."
+ },
+ "s582:6": {
+  "src": "985bd6124b",
+  "en": "Kamakura used a great army, and yet we couldn't take Hiraizumi."
+ },
+ "s582:7": {
+  "src": "6000b8cd60",
+  "en": "With a great power left in the east, Kamakura can't have absolute superiority over Kyou, either."
+ },
+ "s582:8": {
+  "src": "f36797776e",
+  "en": "If there's a power that the court can turn to in order to stand against Kamakura..."
+ },
+ "s582:9": {
+  "src": "c9f5449193",
+  "en": "we may become the second Heike, or the third-- and be stripped of our ranks, and driven out. That's the danger."
+ },
+ "s582:10": {
+  "src": "5bdb86e01e",
+  "en": "What will Lord Yoritomo think of that...?"
+ },
+ "s582:11": {
+  "src": "935141a884",
+  "en": "There are not enough stables. Go and make sure!"
+ },
+ "s582:12": {
+  "src": "11ea2f4f57",
+  "en": "Excuse me. Lord {w768} is here to see you."
+ },
+ "s582:13": {
+  "src": "3f75043b7f",
+  "en": "What? In that case--"
+ },
+ "s582:14": {
+  "src": "8e7642bea0",
+  "en": "...It's strangely noisy."
+ },
+ "s582:15": {
+  "src": "1a52320804",
+  "en": "A great army has come home, so everyone must be restless."
+ },
+ "s582:16": {
+  "src": "190af1e077",
+  "en": "I wonder..."
+ },
+ "s582:17": {
+  "src": "7e10ca3172",
+  "en": "{c36}(...With this many men coming back to Kamakura, that would make sense, but...)"
+ },
+ "s582:18": {
+  "src": "4273aaa66d",
+  "en": "{c36}(What is it? It feels strange.)"
+ },
+ "s582:19": {
+  "src": "02198de864",
+  "en": "{c36}(Dakiniten's gone, and yet...)"
+ },
+ "s582:20": {
+  "src": "4bd37fe974",
+  "en": "{c36}(Haha, how pathetic. My hands are shaking.)"
+ },
+ "s582:21": {
+  "src": "3547f94a61",
+  "en": "{c36}(Am I afraid? To go on from here-- and face {c23.k34}?)"
+ },
+ "s582:22": {
+  "src": "68ba0fdeb9",
+  "en": "...{c23.k27}, are you really... going to Kamakura?"
+ },
+ "s582:23": {
+  "src": "363c8f01a5",
+  "en": "Yeah. They all followed me here to Hiraizumi."
+ },
+ "s582:24": {
+  "src": "252e74d60b",
+  "en": "I can't very well not do my duty as {w296}."
+ },
+ "s582:25": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s582:26": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s582:27": {
+  "src": "09e77ccef2",
+  "en": "...All right. I'll stop fussing about it."
+ },
+ "s582:28": {
+  "src": "f5b9f53910",
+  "en": "You promised me that you'd come back, {c23.k27}."
+ },
+ "s582:29": {
+  "src": "cdc73fc134",
+  "en": "I believe you. I'll believe in you, and wait for you--"
+ },
+ "s582:30": {
+  "src": "6636b06619",
+  "en": "Never forget that I believe in you, {c23.k27}."
+ },
+ "s582:31": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s582:32": {
+  "src": "d678b6dae2",
+  "en": "Thank you."
+ },
+ "s582:33": {
+  "src": "05040b64f6",
+  "en": "{c36}(It's as if you were right here beside me.)"
+ },
+ "s582:34": {
+  "src": "6c4c908a80",
+  "en": "{c36}(You still believe in me, and you're waiting for me.)"
+ },
+ "s582:35": {
+  "src": "a0b0a3fe45",
+  "en": "{c18}{c36}(I won't run away. So that I can go back to you with a smile.)"
+ },
+ "s582:36": {
+  "src": "d7a9b91726",
+  "en": "{c19}{c36}(I can't run away now.)"
+ },
+ "s582:37": {
+  "src": "b0487a7ffa",
+  "en": "{w377} has come before you."
+ },
+ "s582:39": {
+  "src": "b69f28b788",
+  "en": "...How dare he show his face here?"
+ },
+ "s582:41": {
+  "src": "4b9ff50e8f",
+  "en": "This wipes out his great deeds at {w398}, too."
+ },
+ "s582:42": {
+  "src": "69cfe303d4",
+  "en": "He will surely be driven from the seat of {w296}, too. What does he mean to do with himself?"
+ },
+ "s582:43": {
+  "src": "0554eec0e1",
+  "en": "{c23.k27}, you have returned."
+ },
+ "s582:44": {
+  "src": "de0b9e5617",
+  "en": "Yes, my lord."
+ },
+ "s582:45": {
+  "src": "15f317d2e1",
+  "en": "I have heard the reports on the war at Hiraizumi."
+ },
+ "s582:46": {
+  "src": "f538957b6a",
+  "en": "Is there anything that you should add?"
+ },
+ "s582:47": {
+  "src": "a5f295a2b1",
+  "en": "...No, it is all just as I wrote."
+ },
+ "s582:49": {
+  "src": "debb7d273a",
+  "en": "Then, sir, though you were truly leading so great an army..."
+ },
+ "s582:50": {
+  "src": "018016edd2",
+  "en": "you could not take Hiraizumi, nor take the {w541} of the rebel Kurou Yoshitsune."
+ },
+ "s582:51": {
+  "src": "bb927c33e7",
+  "en": "Is that what you are saying?"
+ },
+ "s582:52": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s582:53": {
+  "src": "47b75c3b07",
+  "en": "When I heard that the {w542} had fallen, and that you had made the great families of {w395} submit--"
+ },
+ "s582:54": {
+  "src": "950c75b5a0",
+  "en": "I marveled that I would expect no less of Lord Kajiwara, {w278}'s {w273}, and yet..."
+ },
+ "s582:56": {
+  "src": "db34c2434b",
+  "en": "I hear, too, that the ruffians of Hiraizumi took the {w544} from you."
+ },
+ "s582:57": {
+  "src": "d378723902",
+  "en": "To put the {w544} in danger..."
+ },
+ "s582:58": {
+  "src": "1a3e31af00",
+  "en": "Does that not show us just how careless he was?"
+ },
+ "s582:59": {
+  "src": "ea3f7a9fab",
+  "en": "...I have no words to answer you."
+ },
+ "s582:60": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s582:61": {
+  "src": "c8069166c9",
+  "en": "{c23.k27}, write up the lay of the land and the defenses of Hiraizumi in detail, and report to me."
+ },
+ "s582:62": {
+  "src": "2aa8e0d6a7",
+  "en": "I leave the report on everyone's deeds to you, too."
+ },
+ "s582:63": {
+  "src": "da6eee3b06",
+  "en": "...{c23.k34}?"
+ },
+ "s582:64": {
+  "src": "f97df4be8a",
+  "en": "I expect work from you that will make up for your blunder."
+ },
+ "s582:65": {
+  "src": "4ee0bc7a7e",
+  "en": "Then Lord Kajiwara will stay on as {w296}...?"
+ },
+ "s582:66": {
+  "src": "81506a772d",
+  "en": "That is all."
+ },
+ "s582:67": {
+  "src": "c00e098dbc",
+  "en": "P-Please wait, {c23.k34}!"
+ },
+ "s582:68": {
+  "src": "f928545864",
+  "en": "{c23.k27}. There will be no next time."
+ },
+ "s582:69": {
+  "src": "baa8649ad4",
+  "en": "{c23.k34}..."
+ },
+ "s582:70": {
+  "src": "6f0f21148f",
+  "en": "It cannot be... that there is no punishment..."
+ },
+ "s582:72": {
+  "src": "68b4605cae",
+  "en": "No, no, it is the skill with which he surrounded Hiraizumi, and cornered it so far."
+ },
+ "s582:73": {
+  "src": "6154c4d1ae",
+  "en": "He must value that as something that others do not have."
+ },
+ "s582:74": {
+  "src": "d17f729dbe",
+  "en": "{c36}(It's no good... Like this, I'll still be {c23.k34}'s dog.)"
+ },
+ "s582:75": {
+  "src": "754b63f99c",
+  "en": "{c36}(I have to tell him... that I'm leaving {c23.k34}.)"
+ },
+ "s582:76": {
+  "src": "edb262a160",
+  "en": "{c36}(For the future that I promised her.)"
+ },
+ "s582:77": {
+  "src": "62e8ff4f98",
+  "en": "{c23.k34}! Please wait."
+ },
+ "s582:79": {
+  "src": "3a5a774f03",
+  "en": "L-Lord Kajiwara, where are you--?"
+ },
+ "s582:80": {
+  "src": "cd5da65909",
+  "en": "{c23.k34}...!"
+ },
+ "s582:81": {
+  "src": "708022b088",
+  "en": "{c36}(Ngh... Where did he go?)"
+ },
+ "s582:82": {
+  "src": "28c1a60a8c",
+  "en": "{c36}(He isn't in the back of Ookura Palace, either...)"
+ },
+ "s582:83": {
+  "src": "5163e02939",
+  "en": "Who is it? In a place like this--"
+ },
+ "s582:84": {
+  "src": "e7b73503ac",
+  "en": "Oh, th-this is... Lord Kajiwara! Excuse me."
+ },
+ "s582:85": {
+  "src": "c1276491ec",
+  "en": "I never thought that you would be here, in the inner rooms..."
+ },
+ "s582:86": {
+  "src": "a5182ad734",
+  "en": "No, I'm sorry that I surprised you."
+ },
+ "s582:87": {
+  "src": "898975aeef",
+  "en": "Could it be that you are looking for the great lord-- for {w278}?"
+ },
+ "s582:88": {
+  "src": "2199d0af0e",
+  "en": "He went outside on his horse just now, but..."
+ },
+ "s582:89": {
+  "src": "216d4ce477",
+  "en": "Outside?"
+ },
+ "s582:90": {
+  "src": "88838abb86",
+  "en": "Yes. It is dangerous, so I wanted to stop him, but he said that there was no problem."
+ },
+ "s582:91": {
+  "src": "78f37c54c9",
+  "en": "I see..."
+ },
+ "s582:92": {
+  "src": "0b1b9bf26f",
+  "en": "But I don't think that it's dangerous. The moon's bright, too."
+ },
+ "s582:93": {
+  "src": "82123d55ef",
+  "en": "My, Lord Kajiwara, you say so because you do not know anything."
+ },
+ "s582:94": {
+  "src": "2cea8a5849",
+  "en": "Lately, there are many outsiders in Kamakura, too, and it is not safe."
+ },
+ "s582:95": {
+  "src": "805307794c",
+  "en": "A fire broke out on {w545}, and it very nearly reached the palace, too..."
+ },
+ "s582:96": {
+  "src": "940baa682e",
+  "en": "So that's why..."
+ },
+ "s582:97": {
+  "src": "102dbfa33e",
+  "en": "The town of Kamakura looked somehow different."
+ },
+ "s582:98": {
+  "src": "f8117f1725",
+  "en": "{c36}(The soldiers are back from Hiraizumi, too, and in this confusion, it's easy to slip into Kamakura.)"
+ },
+ "s582:99": {
+  "src": "d0a717ccc7",
+  "en": "{c36}(Why would he leave the palace on a night like this--?)"
+ },
+ "s582:100": {
+  "src": "77d81b2183",
+  "en": "{c36}({c23.k34}...)"
+ },
+ "s582:101": {
+  "src": "21599335d2",
+  "en": "\"The moon's light grows full, following the tide.\""
+ },
+ "s582:102": {
+  "src": "0c88c20710",
+  "en": "It is a bright night. There is no sense in hiding yourselves."
+ },
+ "s582:104": {
+  "src": "fe48a02e04",
+  "en": "..."
+ },
+ "s582:106": {
+  "src": "68bf08a955",
+  "en": "...Kukuku... Minamoto no Yoritomo. So you had noticed us?"
+ },
+ "s582:108": {
+  "src": "2d768a7928",
+  "en": "And yet you don't run away. I'll give you that."
+ },
+ "s582:109": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s582:110": {
+  "src": "0d8c4059cf",
+  "en": "Who is it that sent you?"
+ },
+ "s582:112": {
+  "src": "547cd54e04",
+  "en": "We slipped into Kamakura, and were waiting for our chance, but this is a better one than we had hoped for."
+ },
+ "s582:113": {
+  "src": "46fcb56829",
+  "en": "To walk about so late at night, without even one retainer."
+ },
+ "s582:114": {
+  "src": "e53cc075fd",
+  "en": "You let your guard down because it is your own doorstep!"
+ },
+ "s582:115": {
+  "src": "002d4bed34",
+  "en": "There is no need for talk. Answer. Who is your master?"
+ },
+ "s582:117": {
+  "src": "4c79bf6a2a",
+  "en": "Y-You! Do you not know the situation that you are in?"
+ },
+ "s582:118": {
+  "src": "f2282239e5",
+  "en": "Even the head of the Kamakura Genji can never win against this many men."
+ },
+ "s582:119": {
+  "src": "69435b7d3b",
+  "en": "Your life is in the palm of our hands."
+ },
+ "s582:121": {
+  "src": "6de2fab405",
+  "en": "Who cares? Let's hurry up and kill him."
+ },
+ "s582:122": {
+  "src": "cc1826f4cb",
+  "en": "You do not intend to answer--?"
+ },
+ "s582:123": {
+  "src": "11218b169f",
+  "en": "Did you never wonder why I came out alone to this beach?"
+ },
+ "s582:125": {
+  "src": "a7bdfb5876",
+  "en": "Shut up! You can regret it all you like in the next world!"
+ },
+ "s582:127": {
+  "src": "75f5422b0f",
+  "en": "Hyaaah!"
+ },
+ "s582:129": {
+  "src": "478827c6bc",
+  "en": "Gh... Aaaaaah!"
+ },
+ "s582:131": {
+  "src": "d4c4f7d7de",
+  "en": "Uwaaaah..."
+ },
+ "s582:132": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s582:134": {
+  "src": "a23d2c42ac",
+  "en": "Eek! Kajiwara... Kagetoki!"
+ },
+ "s582:135": {
+  "src": "5365e63452",
+  "en": "I ask you once more. Your master is {w546}-- my uncle. Is it not?"
+ },
+ "s582:137": {
+  "src": "6564c8f2e1",
+  "en": "Y-Yes! It is just as you say!"
+ },
+ "s582:138": {
+  "src": "13335d75d9",
+  "en": "He hired us with money, and said that he would give us land, too, if we took your head--"
+ },
+ "s582:139": {
+  "src": "19becd9790",
+  "en": "A poor plan. It is not even worth hearing."
+ },
+ "s582:140": {
+  "src": "ca0c435ce6",
+  "en": "Tell {w547}: he may think as he likes that Kurou's being in Hiraizumi is a good chance for him."
+ },
+ "s582:141": {
+  "src": "7db1f9d64d",
+  "en": "But to shake Kamakura is far more than my uncle can ever do."
+ },
+ "s582:143": {
+  "src": "7d60dd76c0",
+  "en": "Eeeeeek!"
+ },
+ "s582:144": {
+  "src": "81613c6c87",
+  "en": "{c23.k34}..."
+ },
+ "s582:145": {
+  "src": "17c0bae14b",
+  "en": "With {c23.k35}'s power damaged, things have become inconvenient."
+ },
+ "s582:146": {
+  "src": "f89590aced",
+  "en": "I cannot see all of this land."
+ },
+ "s582:147": {
+  "src": "42e312f82f",
+  "en": "But, even so--"
+ },
+ "s582:148": {
+  "src": "3db741e462",
+  "en": "you knew that I would come here."
+ },
+ "s582:149": {
+  "src": "387b894f15",
+  "en": "And that I would shoot the ones who are after you, {c23.k34}."
+ },
+ "s582:150": {
+  "src": "da2c1627e0",
+  "en": "Of course. Because that is what you wish for."
+ },
+ "s582:151": {
+  "src": "f39476f2e0",
+  "en": "What I... wish for...?"
+ },
+ "s582:152": {
+  "src": "8ab2de9381",
+  "en": "Ten years ago, this Kamakura was only a fishing village."
+ },
+ "s582:153": {
+  "src": "0c69fa004a",
+  "en": "However one may rule over the {w276}..."
+ },
+ "s582:154": {
+  "src": "d8298ffaec",
+  "en": "seen from the capital, the {w276} might as well be the ends of the earth."
+ },
+ "s582:155": {
+  "src": "fa05bafe02",
+  "en": "But before long, this land will become the center of the country."
+ },
+ "s582:156": {
+  "src": "d233168e73",
+  "en": "Not even {w540} could achieve that. It is the beginning of a new age."
+ },
+ "s582:157": {
+  "src": "d7bff31888",
+  "en": "{c23.k34}..."
+ },
+ "s582:158": {
+  "src": "0542c67b64",
+  "en": "I will move this country."
+ },
+ "s582:159": {
+  "src": "5c4d98d331",
+  "en": "{c36}(Oh... I see...)"
+ },
+ "s582:160": {
+  "src": "74d1dfb1e2",
+  "en": "{c36}(It always hurt, it was always painful, and even so...)"
+ },
+ "s582:161": {
+  "src": "1ee4ab19b8",
+  "en": "{c36}(This is why I couldn't run away.)"
+ },
+ "s582:162": {
+  "src": "564573917a",
+  "en": "I will change this country."
+ },
+ "s582:163": {
+  "src": "36a36e986d",
+  "en": "I have only taken the first step toward it."
+ },
+ "s582:164": {
+  "src": "893f45efd4",
+  "en": "{c18}{c36}(I feared {c23.k34}'s power, but that strength...)"
+ },
+ "s582:165": {
+  "src": "615b715136",
+  "en": "{c36}(I longed for it, too.)"
+ },
+ "s582:166": {
+  "src": "1a0703a2bc",
+  "en": "{c36}(And even to build a new country together with {c23.k34}--)"
+ },
+ "s582:167": {
+  "src": "8dd0e62500",
+  "en": "{c19}{c36}(But now I've come to know a different way to live.)"
+ },
+ "s582:168": {
+  "src": "b4459f1836",
+  "en": "{c18}{c23.k34}--"
+ },
+ "s582:169": {
+  "src": "236f65dfef",
+  "en": "{c19}I cannot go with you any further than this."
+ },
+ "s582:170": {
+  "src": "a3cbc24594",
+  "en": "...What?"
+ },
+ "s582:171": {
+  "src": "7716b2d823",
+  "en": "I came to Kamakura to take my leave."
+ },
+ "s582:172": {
+  "src": "5d3f1714c5",
+  "en": "Until now-- ever since we met at {w398}..."
+ },
+ "s582:173": {
+  "src": "d3e83179f6",
+  "en": "I have served Lord Yoritomo, and never even thought of any other path."
+ },
+ "s582:174": {
+  "src": "9a1a59d373",
+  "en": "But I-- have come to have a place where I want to go."
+ },
+ "s582:175": {
+  "src": "e263482cdb",
+  "en": "A place different from the future that {c23.k34} aims for."
+ },
+ "s582:176": {
+  "src": "9c14052c13",
+  "en": "Do you betray me, {c23.k27}?"
+ },
+ "s582:177": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s582:178": {
+  "src": "b8f2be0e66",
+  "en": "If you call it betrayal... perhaps it is."
+ },
+ "s582:179": {
+  "src": "413238b243",
+  "en": "Do you think that I will allow it?"
+ },
+ "s582:180": {
+  "src": "b0e472dc06",
+  "en": "I do not know."
+ },
+ "s582:181": {
+  "src": "0d438df9ab",
+  "en": "But even if you do not allow it, I-- will go."
+ },
+ "s582:182": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s582:183": {
+  "src": "925280b0b7",
+  "en": "There is no fear in your eyes. Did the Ryuujin's Priestess and the others influence you?"
+ },
+ "s582:184": {
+  "src": "771b22e97d",
+  "en": "...How absurd."
+ },
+ "s582:185": {
+  "src": "baa8649ad4",
+  "en": "{c23.k34}..."
+ },
+ "s582:186": {
+  "src": "80da0fd894",
+  "en": "I misjudged you."
+ },
+ "s582:187": {
+  "src": "2adaa14221",
+  "en": "You are..."
+ },
+ "s582:188": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s582:189": {
+  "src": "b59eb90c7f",
+  "en": "Go wherever you like. Never show yourself to me again."
+ },
+ "s582:190": {
+  "src": "0110fe95a2",
+  "en": "{c23.k34}?"
+ },
+ "s582:191": {
+  "src": "26c55b9399",
+  "en": "My country no longer needs you."
+ },
+ "s582:192": {
+  "src": "81613c6c87",
+  "en": "{c23.k34}..."
+ },
+ "s582:193": {
+  "src": "cea126dfba",
+  "en": "Thank you... very much."
+ },
+ "s582:194": {
+  "src": "988dfc9e53",
+  "en": "It was seven years later that {w11} gained the rank of {w548}."
+ },
+ "s582:195": {
+  "src": "019d8b2b6f",
+  "en": "Kamakura would flourish greatly, as the center of the warrior government."
+ },
+ "s582:196": {
+  "src": "e74f0fbe8d",
+  "en": "Kagetoki was not to be seen there."
+ },
+ "s582:197": {
+  "src": "8e834d5e4f",
+  "en": "Kagetoki's future is in a world different from this one, in a world far, far away..."
+ },
+ "s582:198": {
+  "src": "d40ebfbeb4",
+  "en": "where it is being spun, gently and quietly."
+ }
+}

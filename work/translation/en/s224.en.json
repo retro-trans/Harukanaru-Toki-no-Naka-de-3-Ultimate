@@ -1,0 +1,614 @@
+{
+ "s224:0": {
+  "src": "51ae802438",
+  "en": "It has to be the sea. When you think of summer, you think of the blue sea!"
+ },
+ "s224:1": {
+  "src": "f3b7cee91d",
+  "en": "I'd like the highlands. Somewhere with a cool breeze."
+ },
+ "s224:2": {
+  "src": "bd4d888c27",
+  "en": "Isn't there anywhere cool in {w46}?"
+ },
+ "s224:3": {
+  "src": "b47a2b5354",
+  "en": "Welcome back!"
+ },
+ "s224:4": {
+  "src": "f84f8e800d",
+  "en": "{c23.k30} was worried about you."
+ },
+ "s224:5": {
+  "src": "f276a23e29",
+  "en": "How was work? Wasn't it hard?"
+ },
+ "s224:6": {
+  "src": "45e482b80b",
+  "en": "Where would you like to go to escape the heat, {c23.k27}?"
+ },
+ "s224:7": {
+  "src": "74df7e9a95",
+  "en": "Is something on his mind? I'm kind of worried..."
+ },
+ "s224:8": {
+  "src": "415605a82d",
+  "en": "I have to cheer him up."
+ },
+ "s224:9": {
+  "src": "bd0132b6b8",
+  "en": "I'm sure it's just my imagination."
+ },
+ "s224:10": {
+  "src": "8977f0ffde",
+  "en": "So this is where you were, {c23.k22}."
+ },
+ "s224:12": {
+  "src": "d14c1f63f2",
+  "en": "Oh, {c23.k37}. Were you looking for me?"
+ },
+ "s224:13": {
+  "src": "211f1891fe",
+  "en": "{w54} is a small town. I know where you will be without looking."
+ },
+ "s224:14": {
+  "src": "0fdf6c84c9",
+  "en": "If you are not in the {w122}, it is either the fort at {w124} or this hidden harbor."
+ },
+ "s224:16": {
+  "src": "9196ffe0c9",
+  "en": "I guess so."
+ },
+ "s224:17": {
+  "src": "1ebd9474c1",
+  "en": "Say, {c23.k37}. Suppose the whole {w244} clan flees to the south."
+ },
+ "s224:18": {
+  "src": "6c5d5bc338",
+  "en": "Do you think the ships here are enough?"
+ },
+ "s224:19": {
+  "src": "74acfb6260",
+  "en": "No..."
+ },
+ "s224:20": {
+  "src": "364878a623",
+  "en": "Even with the ships brought back from {w53}, and those borrowed from the {w251} of Shikoku..."
+ },
+ "s224:21": {
+  "src": "c0413e6202",
+  "en": "there would still not be enough for us to escape safely."
+ },
+ "s224:23": {
+  "src": "397f55d65c",
+  "en": "So that's how you see it, too."
+ },
+ "s224:24": {
+  "src": "056e935c7c",
+  "en": "{c18}...{c19}If we brought the ships from {w97}, would that do it?"
+ },
+ "s224:25": {
+  "src": "8763b1fb55",
+  "en": "There would be enough ships. But--"
+ },
+ "s224:27": {
+  "src": "9ef2f0c29d",
+  "en": "I know. If we empty {w97}, it's as good as opening the entrance to the {w721}."
+ },
+ "s224:28": {
+  "src": "d5467d7e06",
+  "en": "The {w245} {w251} would come pouring in."
+ },
+ "s224:29": {
+  "src": "5c018aefd2",
+  "en": "...If we lose control of {w294}, some of the {w251} of Shikoku may turn against us as well."
+ },
+ "s224:31": {
+  "src": "3699425281",
+  "en": "If we could be sure that {w48} would stay neutral, there'd be no worry about the {w721} falling to the {w245}, but..."
+ },
+ "s224:32": {
+  "src": "37c033d9fd",
+  "en": "--I guess I'll have to go to {w48} and talk it over."
+ },
+ "s224:33": {
+  "src": "8ff3d622e9",
+  "en": "It is dangerous."
+ },
+ "s224:34": {
+  "src": "36f761453d",
+  "en": "{w48} may have already given up on the {w244}, now that we have lost {w53}."
+ },
+ "s224:35": {
+  "src": "d278a7f9e0",
+  "en": "At least send {c23.k38}, who has ties to {w48}, as our envoy."
+ },
+ "s224:37": {
+  "src": "709d748d76",
+  "en": "And when's {c23.k38} coming back?"
+ },
+ "s224:38": {
+  "src": "3ae2c390ea",
+  "en": "He's still going around talking the {w647}s of Shikoku over to our side."
+ },
+ "s224:39": {
+  "src": "bd943d9e60",
+  "en": "We're in no position to wait until {c23.k38} gets back."
+ },
+ "s224:40": {
+  "src": "6fc4a0462b",
+  "en": "But if anything should happen to you, {c23.k22}, the {w244} would..."
+ },
+ "s224:41": {
+  "src": "a220b37db1",
+  "en": "At least allow me to go with you."
+ },
+ "s224:43": {
+  "src": "0b42fa1687",
+  "en": "You stay in {w54}. I need you to gather the rowers and food for the voyage."
+ },
+ "s224:44": {
+  "src": "09a1489644",
+  "en": "But I cannot let you go alone, knowing that it is dangerous."
+ },
+ "s224:46": {
+  "src": "970c98f57b",
+  "en": "Let's see..."
+ },
+ "s224:47": {
+  "src": "aaf8dbb845",
+  "en": "Then how about I take him along?"
+ },
+ "s224:48": {
+  "src": "7b926b7995",
+  "en": "He's just bored here in {w54} anyway."
+ },
+ "s224:49": {
+  "src": "212114068f",
+  "en": "After beating the {w244} at {w53}, we came back to {w46}."
+ },
+ "s224:50": {
+  "src": "46a1bee7ac",
+  "en": "The townspeople of {w46} were happy about the {w245} victory, too, and called it a splendid battle."
+ },
+ "s224:51": {
+  "src": "157c5133c8",
+  "en": "{c23.k25} told me that they were happy because there was less fear of {w46} being caught up in the war."
+ },
+ "s224:52": {
+  "src": "e0d001424f",
+  "en": "{c23.k23} was even busier after coming back to {w46}, and seemed to be meeting important people almost every day."
+ },
+ "s224:53": {
+  "src": "fc82069765",
+  "en": "{c23.k27} had been called to {w47}, and was also escorting the prisoners taken at {w53}."
+ },
+ "s224:54": {
+  "src": "67f65963db",
+  "en": "While we stayed in {w46}, the season was about to turn to summer."
+ },
+ "s224:55": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s224:56": {
+  "src": "0a1362979a",
+  "en": "Huh, {c23.k28}? What are you doing out here?"
+ },
+ "s224:57": {
+  "src": "b2e081a75d",
+  "en": "...Nothing at all. It is only that it feels stifling indoors."
+ },
+ "s224:58": {
+  "src": "2e6d11963e",
+  "en": "You're right... It's been getting hotter and hotter lately."
+ },
+ "s224:59": {
+  "src": "74845a96b9",
+  "en": "Yes. But it is cool here. The path where a good wind blows."
+ },
+ "s224:60": {
+  "src": "40da8accd3",
+  "en": "Hehe, it's the perfect place to enjoy the cool of the evening."
+ },
+ "s224:61": {
+  "src": "7c85902a20",
+  "en": "You did well to find it, {c23.k28}. Thank you."
+ },
+ "s224:62": {
+  "src": "0759a70c9e",
+  "en": "No... I do not think that it is anything to be thanked for."
+ },
+ "s224:63": {
+  "src": "091d95d6b8",
+  "en": "The heat of {w46} will grow stronger still from now on."
+ },
+ "s224:64": {
+  "src": "405344ad2e",
+  "en": "A place where one can enjoy a cool breeze is precious."
+ },
+ "s224:65": {
+  "src": "5cb39e7f32",
+  "en": "It'll get even hotter...? I hope that no one falls ill."
+ },
+ "s224:66": {
+  "src": "f89813c6d3",
+  "en": "I'm worried about the summer heat wearing us down. We're not used to this place, either."
+ },
+ "s224:67": {
+  "src": "b32339ab32",
+  "en": "We'd better build up our strength while we can."
+ },
+ "s224:68": {
+  "src": "b4cf8e484e",
+  "en": "Never mind that. How about getting out of stuffy old {w46}?"
+ },
+ "s224:69": {
+  "src": "a120a49b5a",
+  "en": "So that's what you were talking about..."
+ },
+ "s224:70": {
+  "src": "800dfd21b4",
+  "en": "We have an important duty, to protect {w46}. We can't just leave it."
+ },
+ "s224:71": {
+  "src": "698ea6f053",
+  "en": "That's your business, {c23.k23}, as the general of the {w245}. It's got nothing to do with us."
+ },
+ "s224:72": {
+  "src": "92d2a49d94",
+  "en": "If my princess wishes, I'll take you somewhere to escape the heat."
+ },
+ "s224:73": {
+  "src": "239fddcfb2",
+  "en": "Somewhere to escape the heat... That sounds nice. If we go, then..."
+ },
+ "s224:74": {
+  "src": "1a8d99be36",
+  "en": "Yes! I want what {c23.k21} wants. I want to see the sea with human eyes."
+ },
+ "s224:75": {
+  "src": "fbc5f3d6bd",
+  "en": "You'll leave it to me to show you around the sea, of course, won't you?"
+ },
+ "s224:76": {
+  "src": "806850e6d6",
+  "en": "That sounds nice. I'd be happy with a place out of the strong sun."
+ },
+ "s224:77": {
+  "src": "fca095755a",
+  "en": "Yes. A quiet place would feel all the cooler."
+ },
+ "s224:78": {
+  "src": "340fcb3f3f",
+  "en": "You're right. If only there were a place like that."
+ },
+ "s224:79": {
+  "src": "a9bb5abf53",
+  "en": "What about {w61}? Or {w63}?"
+ },
+ "s224:80": {
+  "src": "53eaa1846d",
+  "en": "The mountains of {w629} are a different world from {w630}. They would be cool enough."
+ },
+ "s224:81": {
+  "src": "fe26a1b81b",
+  "en": "You're right, {c23.k29}. And we wouldn't have to go far from {w46}."
+ },
+ "s224:82": {
+  "src": "97e63c477a",
+  "en": "Isn't that a little too close? And it'd be hot all the way to the mountains, too."
+ },
+ "s224:83": {
+  "src": "60f9420437",
+  "en": "Hmm... I might be covered in sweat before we get to the mountains."
+ },
+ "s224:84": {
+  "src": "b877b9d571",
+  "en": "It'd still be cool if we left early in the morning."
+ },
+ "s224:85": {
+  "src": "e41df4f3fe",
+  "en": "Someone is coming. The insects have gone quiet."
+ },
+ "s224:86": {
+  "src": "3e84520dd7",
+  "en": "Oh, so this is where you all were."
+ },
+ "s224:87": {
+  "src": "f1ecba2dad",
+  "en": "{c23.k27}, you're back from {w47}."
+ },
+ "s224:88": {
+  "src": "1b9b3db3a3",
+  "en": "Huh...? Oh, y-yep... I'm back."
+ },
+ "s224:89": {
+  "src": "b334b5dbe9",
+  "en": "(Ugh... This is kind of embarrassing, somehow.)"
+ },
+ "s224:90": {
+  "src": "96bedd9f8f",
+  "en": "It's nice to have somebody say \"Welcome back\" to you with a smile."
+ },
+ "s224:91": {
+  "src": "f0a94f8340",
+  "en": "It blows all the weariness of the long journey away."
+ },
+ "s224:92": {
+  "src": "c4bbcb520c",
+  "en": "Hard? Haha, so you were worried about me?"
+ },
+ "s224:93": {
+  "src": "4e79cde9dc",
+  "en": "It was a long journey, but {w47} is my hometown, you know."
+ },
+ "s224:94": {
+  "src": "385f7b3469",
+  "en": "It was more like I was going home for a visit."
+ },
+ "s224:95": {
+  "src": "251d4d8ff7",
+  "en": "Oh, I see. I guess I didn't have to worry..."
+ },
+ "s224:96": {
+  "src": "cca5aecbfd",
+  "en": "No, no, I'm touched that you'd be so thoughtful."
+ },
+ "s224:97": {
+  "src": "314ebc9c0e",
+  "en": "Yep... It's nice to come home to a house where somebody's waiting for you."
+ },
+ "s224:98": {
+  "src": "30a6c1e7ef",
+  "en": "It's a relief..."
+ },
+ "s224:99": {
+  "src": "7c11c75004",
+  "en": "Oh...? {c23.k30} was, huh? She never says anything like that to me."
+ },
+ "s224:100": {
+  "src": "2c2879b968",
+  "en": "Of course I'm worried. That you might have made some blunder again, {c23.k27}."
+ },
+ "s224:101": {
+  "src": "663b6b7cbc",
+  "en": "Oh, so it's that kind of worry, after all."
+ },
+ "s224:102": {
+  "src": "d0102cddf9",
+  "en": "Huh? Escape the heat? What's this all of a sudden?"
+ },
+ "s224:103": {
+  "src": "e094286c3c",
+  "en": "We were just saying how nice it would be if we could all go somewhere to escape the heat."
+ },
+ "s224:104": {
+  "src": "327548f41f",
+  "en": "So I wanted to ask you what you'd like, too, {c23.k27}."
+ },
+ "s224:105": {
+  "src": "8e20849f70",
+  "en": "Oh, so that's it. Let's see..."
+ },
+ "s224:106": {
+  "src": "203bf91545",
+  "en": "I just got back from {w47}, you know."
+ },
+ "s224:107": {
+  "src": "b6f1073f0e",
+  "en": "{c23.k27}, can you not think of anywhere you want to go?"
+ },
+ "s224:108": {
+  "src": "f078d707c9",
+  "en": "Yep, I guess so. To be honest, I just want to take it easy here at the {w65}."
+ },
+ "s224:109": {
+  "src": "f56af1232e",
+  "en": "So, {c23.k27}. Did {c23.k34} say anything?"
+ },
+ "s224:110": {
+  "src": "7f3a9e7e6a",
+  "en": "Oh, uh... I wasn't given any message for you in particular, {c23.k23}."
+ },
+ "s224:111": {
+  "src": "9972b1db67",
+  "en": "I see..."
+ },
+ "s224:112": {
+  "src": "47d336c134",
+  "en": "B-But you know, everybody was talking about it in the town of {w47}, too."
+ },
+ "s224:113": {
+  "src": "b74dea1ba4",
+  "en": "About how amazing it was, the way you took {w53}, {c23.k23}."
+ },
+ "s224:114": {
+  "src": "233964eebf",
+  "en": "Everyone I met asked me about the battle. It was a lot of trouble, you know."
+ },
+ "s224:115": {
+  "src": "7a3e383669",
+  "en": "So {c23.k23}'s fame resounds even in the town of {w47}. At {c23.k34}'s very feet..."
+ },
+ "s224:116": {
+  "src": "e9de043247",
+  "en": "{c23.k34} must be very proud, deep down."
+ },
+ "s224:117": {
+  "src": "e67132ebd4",
+  "en": "I-I guess so. {c23.k34} doesn't really show that sort of thing, but..."
+ },
+ "s224:118": {
+  "src": "41cb3c8d7c",
+  "en": "So, about {w53}, which we won..."
+ },
+ "s224:119": {
+  "src": "26d289bdd9",
+  "en": "The {w245} hold the land, but I guess the {w244} still have the upper hand at sea."
+ },
+ "s224:120": {
+  "src": "d9213518b7",
+  "en": "Because the {w245} {w251} can't get into {w294}."
+ },
+ "s224:121": {
+  "src": "7d3d72d1ca",
+  "en": "It wouldn't be strange if the {w244} came from the sea to take {w53} back at any time."
+ },
+ "s224:122": {
+  "src": "b1bedfed19",
+  "en": "Yep. Even if we wanted to bring the {w245} {w251}, we couldn't get through the {w631}."
+ },
+ "s224:123": {
+  "src": "c5072b00aa",
+  "en": "Because the {w244} {w251} at {w97} holds the {w631}."
+ },
+ "s224:124": {
+  "src": "639e27b2d3",
+  "en": "I know that without you telling me."
+ },
+ "s224:125": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s224:126": {
+  "src": "e402c5ef07",
+  "en": "But by ourselves, we can't attack a {w251}."
+ },
+ "s224:127": {
+  "src": "a366595eaf",
+  "en": "If they flee offshore, we can't even chase them."
+ },
+ "s224:128": {
+  "src": "7fed1a9a5d",
+  "en": "And even if we attack {w97}, we'd be in trouble if {w48} made a move... I suppose."
+ },
+ "s224:129": {
+  "src": "3d13fb2d75",
+  "en": "If by any chance {w48} joined hands with the {w244}, the {w245} {w251} could be wiped out."
+ },
+ "s224:130": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s224:131": {
+  "src": "d69eed89f2",
+  "en": "I know what you're trying to say. {w254} in {w48} has sided with the {w244} before."
+ },
+ "s224:132": {
+  "src": "6df3dd805a",
+  "en": "I guess it's only natural that {w47} would be wary of {w48}, but still."
+ },
+ "s224:133": {
+  "src": "457a5e557f",
+  "en": "To hold {w53}, and to push west after the {w244} from now on..."
+ },
+ "s224:134": {
+  "src": "3e27c63af0",
+  "en": "we need to find out what {w48} means to do. Is that it?"
+ },
+ "s224:135": {
+  "src": "6b73a5cbe8",
+  "en": "{c23.k27}, didn't {c23.k34} say anything about negotiating with {w48}?"
+ },
+ "s224:136": {
+  "src": "b56f02747c",
+  "en": "Yep, he said to go and win the support of the {w382}."
+ },
+ "s224:137": {
+  "src": "da3cd38191",
+  "en": "I see. So {c23.k34} thinks the same."
+ },
+ "s224:138": {
+  "src": "006a88d8c9",
+  "en": "Then we have to go. To {w48}."
+ },
+ "s224:139": {
+  "src": "634077c25e",
+  "en": "But... will they really help us that easily?"
+ },
+ "s224:140": {
+  "src": "9c1020bf61",
+  "en": "Even if {c23.k23} goes there, it doesn't mean that they'll side with us."
+ },
+ "s224:141": {
+  "src": "d039966c97",
+  "en": "But why not? It's better than doing nothing."
+ },
+ "s224:142": {
+  "src": "022c55ed70",
+  "en": "Besides, everyone wanted to go somewhere, didn't they?"
+ },
+ "s224:143": {
+  "src": "8e1d8dfa09",
+  "en": "If only {c23.k22} were here, we could have gone together."
+ },
+ "s224:144": {
+  "src": "2f63da075e",
+  "en": "He's never there when it counts."
+ },
+ "s224:145": {
+  "src": "00bc4c7fa2",
+  "en": "(Really... I wonder where he is now.)"
+ },
+ "s224:146": {
+  "src": "ee533d8308",
+  "en": "So {w48} is where we go to escape the heat."
+ },
+ "s224:147": {
+  "src": "31835f9e72",
+  "en": "Going to {w48} will be a little hard. It's a land of deep mountains."
+ },
+ "s224:148": {
+  "src": "770668a0ca",
+  "en": "There was even a pilgrim who said, \"It is so hard to go on foot. If only I had wings.\""
+ },
+ "s224:149": {
+  "src": "a220587d5e",
+  "en": "We must keep our baggage small."
+ },
+ "s224:150": {
+  "src": "79c230abe7",
+  "en": "But even in summer, none of you must forget clothing to keep off the rain and the wind."
+ },
+ "s224:151": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s224:152": {
+  "src": "0476d1e8f7",
+  "en": "It looks as though we'll be busy tomorrow, getting ready to leave {w46}. Shall we get some rest?"
+ },
+ "s224:153": {
+  "src": "fc76b203f6",
+  "en": "You're right... Well then, good night."
+ },
+ "s224:154": {
+  "src": "6bfc196284",
+  "en": "(Huh? {c23.k27}... didn't look very cheerful.)"
+ },
+ "s224:155": {
+  "src": "49a9800b68",
+  "en": "It's no good just worrying about it... I'll ask him directly."
+ },
+ "s224:156": {
+  "src": "cb89c89c35",
+  "en": "It looks like tomorrow will be busy. I have to get some proper sleep."
+ },
+ "s224:157": {
+  "src": "48169ea075",
+  "en": "The next day, we got ready to leave {w46}, and set out for {w48}."
+ },
+ "s224:158": {
+  "src": "19db559336",
+  "en": "We were headed for {w324}."
+ },
+ "s224:159": {
+  "src": "f87528da51",
+  "en": "There, we had to meet the {w386}, who ruled the {w382}, and win his support for the {w245}."
+ },
+ "s224:160": {
+  "src": "8b347c79b4",
+  "en": "This is where we're headed. {w87}."
+ }
+}

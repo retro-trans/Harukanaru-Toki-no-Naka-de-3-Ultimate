@@ -1,0 +1,522 @@
+{
+ "s599:0": {
+  "src": "227cfdd3c8",
+  "en": "I'll watch over him. I believe in {c23.k28}."
+ },
+ "s599:1": {
+  "src": "c6609be517",
+  "en": "{c23.k28} only did his duty as one of the {w480}."
+ },
+ "s599:2": {
+  "src": "22e2f8945e",
+  "en": "Won't you please run away?"
+ },
+ "s599:3": {
+  "src": "753960af79",
+  "en": "I can't bear to watch... What should I do?"
+ },
+ "s599:4": {
+  "src": "8e7476880d",
+  "en": "Was this really for the best...?"
+ },
+ "s599:5": {
+  "src": "435af665c2",
+  "en": "I'm sorry... I... Your brother..."
+ },
+ "s599:6": {
+  "src": "0ede07768d",
+  "en": "That's exactly why we have to stop {c23.k36}."
+ },
+ "s599:7": {
+  "src": "9cb92435cf",
+  "en": "I have a report! The {w122} has fallen! Victory is ours!"
+ },
+ "s599:8": {
+  "src": "ec096c3570",
+  "en": "I see. Good work."
+ },
+ "s599:9": {
+  "src": "c24ec1a8be",
+  "en": "What about {w249}? Did you strike him down?"
+ },
+ "s599:10": {
+  "src": "0d7e529cf3",
+  "en": "No, my lord. It seems that he escaped out to sea with his clan."
+ },
+ "s599:11": {
+  "src": "bcc3365821",
+  "en": "So we couldn't finish him off. Well, there's no helping it."
+ },
+ "s599:12": {
+  "src": "9bf60c3f95",
+  "en": "The fighting seemed fierce over at the {w122}, but it's finally settled."
+ },
+ "s599:13": {
+  "src": "a02ea51dd0",
+  "en": "Huh, so it's flowing our way now."
+ },
+ "s599:14": {
+  "src": "50c3141ff2",
+  "en": "But the war is not over."
+ },
+ "s599:15": {
+  "src": "8e5ebde6fa",
+  "en": "Some of the {w244} must still be left in this land."
+ },
+ "s599:16": {
+  "src": "b6fbb5c081",
+  "en": "We must not let our guard down."
+ },
+ "s599:17": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s599:18": {
+  "src": "0f6b9da2e9",
+  "en": "The sun's going down. Let's pull back for now."
+ },
+ "s599:19": {
+  "src": "4630dfbc17",
+  "en": "(In the end, the battle of {w54} was over without us going to the {w122}...)"
+ },
+ "s599:20": {
+  "src": "1bbcf90af6",
+  "en": "(Was this for the best? {c23.k28} wasn't acting like himself, either...)"
+ },
+ "s599:21": {
+  "src": "c5bfb2bb49",
+  "en": "(I hope Atsumori won't have to fight his family...)"
+ },
+ "s599:22": {
+  "src": "1cf3d8e4db",
+  "en": "(I want to get back to the {w245} camp soon... Then I can feel safe.)"
+ },
+ "s599:23": {
+  "src": "1179c54e51",
+  "en": "{c23.k28}, so you were with the {w245} after all."
+ },
+ "s599:24": {
+  "src": "9265cd4ebd",
+  "en": "{c23.k37}..."
+ },
+ "s599:25": {
+  "src": "84acf03f26",
+  "en": "It has been a long time, {c23.k21}."
+ },
+ "s599:26": {
+  "src": "8279977173",
+  "en": "It seems that we were destined to face each other on the battlefield after all."
+ },
+ "s599:27": {
+  "src": "960310627d",
+  "en": "{c23.k37}..."
+ },
+ "s599:28": {
+  "src": "a189b2bbec",
+  "en": "An enemy whom one can trust, and an ally whom one cannot."
+ },
+ "s599:29": {
+  "src": "28ce7f7126",
+  "en": "If I were told to choose one or the other, I would want to choose the enemy."
+ },
+ "s599:30": {
+  "src": "8d7d48ab51",
+  "en": "Why don't you just stop thinking of people as enemies and allies?"
+ },
+ "s599:31": {
+  "src": "bc4ce6db15",
+  "en": "No. I am resolved to share the fate of my clan."
+ },
+ "s599:32": {
+  "src": "83b1e1afe5",
+  "en": "{c23.k28}. It seems that you are sealing the {w30} of the {w244}, together with {c23.k21}."
+ },
+ "s599:33": {
+  "src": "23f3e71b2e",
+  "en": "I have not seen you since {w52}, {c23.k21}."
+ },
+ "s599:34": {
+  "src": "7b1d6dfcbe",
+  "en": "Your power seems to have grown even stronger than it was then."
+ },
+ "s599:35": {
+  "src": "960310627d",
+  "en": "{c23.k37}..."
+ },
+ "s599:36": {
+  "src": "f92a6e52aa",
+  "en": "How many {w30} have you purified, together with {c23.k28}?"
+ },
+ "s599:37": {
+  "src": "b79d9afe2f",
+  "en": "{c23.k28}. You know that you can no longer come back to the {w244} either, do you not?"
+ },
+ "s599:38": {
+  "src": "19f428dc0c",
+  "en": "I hear that you have thrown in your lot with the {w245}, and go about sealing the {w30}."
+ },
+ "s599:39": {
+  "src": "96731e868f",
+  "en": "As you know, I am an {w30}, too. Will you fight your own brother, too?"
+ },
+ "s599:40": {
+  "src": "4cba166058",
+  "en": "{c23.k37}, I... I... You..."
+ },
+ "s599:41": {
+  "src": "b9c5657575",
+  "en": "If it is me, will you not fight?"
+ },
+ "s599:42": {
+  "src": "7e1d29d805",
+  "en": "{c18}I...!"
+ },
+ "s599:43": {
+  "src": "7f4a4ea1bf",
+  "en": "({c23.k28}'s trembling... What should I do?)"
+ },
+ "s599:44": {
+  "src": "096c934f70",
+  "en": "It seems that {c23.k21} trusts you."
+ },
+ "s599:45": {
+  "src": "56a179a210",
+  "en": "You mean that it is {c23.k28}'s own will?"
+ },
+ "s599:46": {
+  "src": "98ef9df935",
+  "en": "You would have me become a coward? I cannot do such a thing."
+ },
+ "s599:47": {
+  "src": "4c99c379e6",
+  "en": "Are you grieving for {c23.k28}'s sake?"
+ },
+ "s599:48": {
+  "src": "9f2a29c71c",
+  "en": "What is it, {c23.k28}? You betrayed the {w244}, and now you lose your nerve?"
+ },
+ "s599:49": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s599:50": {
+  "src": "d623a36373",
+  "en": "I heard... the sound of a {w434}."
+ },
+ "s599:51": {
+  "src": "f92d78f7e4",
+  "en": "A {w434}...?"
+ },
+ "s599:52": {
+  "src": "00b66c6ecb",
+  "en": "{c23.k37}'s {w434}, on the battlefield of {w53}. It was a sound that I had missed."
+ },
+ "s599:53": {
+  "src": "d987097e9e",
+  "en": "It was just as it used to be. As if we both still had our true lives."
+ },
+ "s599:54": {
+  "src": "4aa801aa68",
+  "en": "But {c23.k37} was in the camp of the {w244}, and I played my flute from the camp of the {w245}."
+ },
+ "s599:55": {
+  "src": "7643665486",
+  "en": "Ever since that day, I... have been prepared. For the day when I would fight you, {c23.k37}."
+ },
+ "s599:56": {
+  "src": "675de75ce7",
+  "en": "{c23.k37}, I will-- fight you."
+ },
+ "s599:57": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s599:58": {
+  "src": "432c2e11d2",
+  "en": "{c23.k28}..."
+ },
+ "s599:59": {
+  "src": "2369c63f03",
+  "en": "{c23.k37}, prepare yourself."
+ },
+ "s599:60": {
+  "src": "c03a873163",
+  "en": "{c23.k28}, you fool! Why did you hold back?"
+ },
+ "s599:61": {
+  "src": "60c83ac09f",
+  "en": "To let yourself be struck down so easily..."
+ },
+ "s599:62": {
+  "src": "587b67cd86",
+  "en": "Then for what did I show myself before you...?"
+ },
+ "s599:63": {
+  "src": "625fe26880",
+  "en": "Well done, {c23.k28}."
+ },
+ "s599:64": {
+  "src": "478eb39ab1",
+  "en": "With that resolve, you can surely purify all of the {w30}."
+ },
+ "s599:65": {
+  "src": "e0a2896b73",
+  "en": "{c23.k37}? Did you mean to be struck down by me from the start?!"
+ },
+ "s599:66": {
+  "src": "1378126a97",
+  "en": "No, {c23.k37}, that is too...!"
+ },
+ "s599:67": {
+  "src": "d5b696a150",
+  "en": "You must not cry, {c23.k28}. You did what is right."
+ },
+ "s599:68": {
+  "src": "83871f60d0",
+  "en": "You had the courage to take a step that no one else in our clan could take."
+ },
+ "s599:69": {
+  "src": "b9b39bcc06",
+  "en": "I am proud of you, as your brother."
+ },
+ "s599:70": {
+  "src": "ac6c53bad9",
+  "en": "... Bro...ther..."
+ },
+ "s599:71": {
+  "src": "9013233d74",
+  "en": "{c18}Gh... Ugh... Ah..."
+ },
+ "s599:72": {
+  "src": "ccee95f8c7",
+  "en": "{c18}I... am almost... at my limit... too..."
+ },
+ "s599:73": {
+  "src": "0264015194",
+  "en": "{c19}...{c23.k28}, there is something that I must tell you."
+ },
+ "s599:74": {
+  "src": "2fa5486b34",
+  "en": "The one who brings {w30} into service, and has warped the {w244}, is our uncle, Kiyomori."
+ },
+ "s599:75": {
+  "src": "930f10db90",
+  "en": "I know... that in his lifetime, {c23.k36} used curses to make the {w244} prosper..."
+ },
+ "s599:76": {
+  "src": "989663c5e3",
+  "en": "But I do not think you knew that {c23.k36} had come back to life as an {w30}."
+ },
+ "s599:77": {
+  "src": "0cadc67a98",
+  "en": "The one who leads the {w244} now is {c23.k36}, who has become an {w30}."
+ },
+ "s599:78": {
+  "src": "0c67278fb9",
+  "en": "...! {c23.k36} is... Even that {c23.k36} is... an {w30}..."
+ },
+ "s599:79": {
+  "src": "ba6ac871eb",
+  "en": "I tried to stop {c23.k36} from running wild, but I did not have the power."
+ },
+ "s599:80": {
+  "src": "54095c086f",
+  "en": "We of the {w244} learned to use the {w30}, and it has warped us completely."
+ },
+ "s599:81": {
+  "src": "b0f8f50a8f",
+  "en": "The sins that our clan committed must be atoned for by someone of the clan."
+ },
+ "s599:82": {
+  "src": "bcbc949fe2",
+  "en": "You are the only one who can do it."
+ },
+ "s599:83": {
+  "src": "e58f470a06",
+  "en": "Even if they call you a traitor, you are the one who will save the honor of the {w244}."
+ },
+ "s599:84": {
+  "src": "b927733b1b",
+  "en": "I will save the honor of the {w244}...?"
+ },
+ "s599:85": {
+  "src": "3830086e2e",
+  "en": "I... {c23.k37}, I cannot do such a thing."
+ },
+ "s599:86": {
+  "src": "92b4ccc271",
+  "en": "I only... yearn to purify the {w30}..."
+ },
+ "s599:87": {
+  "src": "dd56ed404a",
+  "en": "It will be all right, {c23.k28}. You can do it. You are not alone."
+ },
+ "s599:88": {
+  "src": "58b5888ebf",
+  "en": "...Is that not so, Lady {w479}?"
+ },
+ "s599:89": {
+  "src": "8131d4bb01",
+  "en": "But... {c23.k37}..."
+ },
+ "s599:90": {
+  "src": "94b8145130",
+  "en": "...{c23.k28}. Once, when I was near death, I could not bear to leave you behind."
+ },
+ "s599:91": {
+  "src": "03cf1d61eb",
+  "en": "That lingering regret was used against me, and I became an {w30}."
+ },
+ "s599:92": {
+  "src": "25ed47af28",
+  "en": "But you are strong enough. I have nothing to worry about now."
+ },
+ "s599:93": {
+  "src": "b0d78f1fdb",
+  "en": "Now... purify me quickly, while I can still keep my sanity."
+ },
+ "s599:94": {
+  "src": "4dd44d9e50",
+  "en": "{c23.k37}!"
+ },
+ "s599:95": {
+  "src": "7f22cd001c",
+  "en": "I cannot be saved in any case."
+ },
+ "s599:96": {
+  "src": "5fd4b992f1",
+  "en": "Ever since I became an {w30}, day by day, I have felt myself being lost."
+ },
+ "s599:97": {
+  "src": "52df70d388",
+  "en": "Until I would crave blood, and wish for suffering... just as {c23.k39} did."
+ },
+ "s599:98": {
+  "src": "2a6ea3e51a",
+  "en": "I have barely kept myself by the strength of my will, but I am almost at my limit."
+ },
+ "s599:99": {
+  "src": "8b03529102",
+  "en": "You yourself know well how hard it is to be an {w30}, do you not?"
+ },
+ "s599:100": {
+  "src": "19cdeeebfb",
+  "en": "I beg you. I want you to save me."
+ },
+ "s599:101": {
+  "src": "7b0669c91f",
+  "en": "No... I can't seal your brother..."
+ },
+ "s599:102": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s599:103": {
+  "src": "6c5b4bfd81",
+  "en": "...{c23.k21}. Lend me your power. I will purify {c23.k37}."
+ },
+ "s599:104": {
+  "src": "420c962198",
+  "en": "--...{c23.k28}. But..."
+ },
+ "s599:105": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s599:106": {
+  "src": "3d2a831c05",
+  "en": "{c23.k28}... You're taking... my hand?"
+ },
+ "s599:107": {
+  "src": "c157760ba6",
+  "en": "I... I'm... {c17.i5}..."
+ },
+ "s599:108": {
+  "src": "cd93c06bad",
+  "en": "Come around, voice of Heaven..."
+ },
+ "s599:109": {
+  "src": "cf7ab8ad73",
+  "en": "Resound, voice of Earth..."
+ },
+ "s599:110": {
+  "src": "b0c8060372",
+  "en": "--Seal..."
+ },
+ "s599:111": {
+  "src": "04c4198499",
+  "en": "...this being...!"
+ },
+ "s599:112": {
+  "src": "71ba388064",
+  "en": "{c36}({c18}{c23.k37}...){c19}"
+ },
+ "s599:113": {
+  "src": "960e7f62d8",
+  "en": "{c18}\"The mighty gods must have heard my prayer, for how clearly its color has shown itself\"..."
+ },
+ "s599:114": {
+  "src": "37eebd0cdb",
+  "en": "{c23.k28}, please be happy..."
+ },
+ "s599:115": {
+  "src": "2fcbb6bb2e",
+  "en": "Bro...ther..."
+ },
+ "s599:116": {
+  "src": "ddd7236c20",
+  "en": "{c23.k37}! {c23.k37}!"
+ },
+ "s599:117": {
+  "src": "432c2e11d2",
+  "en": "{c23.k28}..."
+ },
+ "s599:118": {
+  "src": "cfb4114dd3",
+  "en": "{c18}... Ngh..."
+ },
+ "s599:119": {
+  "src": "2fe7c001e3",
+  "en": "...{c23.k37} is gone. He is nowhere in the world, not anymore..."
+ },
+ "s599:120": {
+  "src": "27a889ab9b",
+  "en": "...I... erased him... from this world."
+ },
+ "s599:121": {
+  "src": "303f0bfc64",
+  "en": "{c23.k37} is... gone..."
+ },
+ "s599:122": {
+  "src": "f55d8a9494",
+  "en": "I... did something terrible to {c23.k28}..."
+ },
+ "s599:123": {
+  "src": "76a5c30620",
+  "en": "I knew that he was {c23.k28}'s precious brother, and yet..."
+ },
+ "s599:124": {
+  "src": "6d9e197c39",
+  "en": "I'm sorry..."
+ },
+ "s599:125": {
+  "src": "55a0d46d54",
+  "en": "There's something that we have to do, isn't there?"
+ },
+ "s599:126": {
+  "src": "eb91ab3a08",
+  "en": "{c23.k28}, so--"
+ },
+ "s599:127": {
+  "src": "5a41a9ce17",
+  "en": "{c23.k21}... I am all right. I was prepared. ...Yes, I knew it."
+ },
+ "s599:128": {
+  "src": "a526881ad2",
+  "en": "{c18}...Only... forgive me. I need some time... just a little..."
+ },
+ "s599:129": {
+  "src": "d88e940863",
+  "en": "..."
+ }
+}

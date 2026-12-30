@@ -1,0 +1,470 @@
+{
+ "s530:0": {
+  "src": "2e8c4e9e87",
+  "en": "I don't want to hear it! Not that!!"
+ },
+ "s530:1": {
+  "src": "dc13f5dbf9",
+  "en": "I don't know what to do if you tell me that..."
+ },
+ "s530:2": {
+  "src": "7d923df55b",
+  "en": "Is it wrong for me to love {c23.k31}?"
+ },
+ "s530:3": {
+  "src": "931eae96e1",
+  "en": "Where was it blooming?"
+ },
+ "s530:4": {
+  "src": "240014ebcf",
+  "en": "I don't know what to do with a flower..."
+ },
+ "s530:5": {
+  "src": "ea0f78139f",
+  "en": "It's... a pretty flower."
+ },
+ "s530:6": {
+  "src": "086f57d79a",
+  "en": "{c23.k21}, I need to talk to you for a bit. Is now a good time?"
+ },
+ "s530:7": {
+  "src": "f83e314d4b",
+  "en": "Yes, it's fine."
+ },
+ "s530:8": {
+  "src": "7b0efd74bf",
+  "en": "Huh, where's {c23.k30}...?"
+ },
+ "s530:9": {
+  "src": "372e577ebd",
+  "en": "I think she's gone out."
+ },
+ "s530:10": {
+  "src": "1794e6bafd",
+  "en": "I see... Good."
+ },
+ "s530:11": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s530:12": {
+  "src": "2aec63a4c0",
+  "en": "Oh, no... Yeah, it's nothing."
+ },
+ "s530:13": {
+  "src": "d65e367af5",
+  "en": "You know, she'd get angry with me, for coming to a girl's room in the middle of the night."
+ },
+ "s530:14": {
+  "src": "4bd8404d7e",
+  "en": "I mean... {c18}The truth is, it's about {c23.k31}, but..."
+ },
+ "s530:15": {
+  "src": "fb34caf195",
+  "en": "What about {c23.k31}?"
+ },
+ "s530:16": {
+  "src": "eb8cdcedfc",
+  "en": "... How should I put it...? It's hard to ask, but..."
+ },
+ "s530:17": {
+  "src": "0f7c21d03e",
+  "en": "do you... by any chance, love {c23.k31}?"
+ },
+ "s530:18": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s530:19": {
+  "src": "5422ff383a",
+  "en": "No, no, no, sorry! That's hard to answer, isn't it?"
+ },
+ "s530:20": {
+  "src": "7bfc89f5f1",
+  "en": "I know that it's none of my business, but I couldn't leave it alone..."
+ },
+ "s530:21": {
+  "src": "4570de94eb",
+  "en": "{w473} is... a god, after all, you know?"
+ },
+ "s530:22": {
+  "src": "e02fe8b6e5",
+  "en": "They say that it's been hundreds of years since {w46} was built."
+ },
+ "s530:23": {
+  "src": "11fdc927ab",
+  "en": "Before that, no capital had ever lasted this long."
+ },
+ "s530:24": {
+  "src": "1de00ae36b",
+  "en": "Of course, {w46} has been in danger a few times, too."
+ },
+ "s530:25": {
+  "src": "69197cf84b",
+  "en": "Even so, it's always been the capital."
+ },
+ "s530:26": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s530:27": {
+  "src": "12b96fcabe",
+  "en": "They say that {w473} was called when {w46} was built."
+ },
+ "s530:28": {
+  "src": "e5d5ebb6e1",
+  "en": "And ever since then, {w473}'s watched over {w46}."
+ },
+ "s530:29": {
+  "src": "0daf30804f",
+  "en": "--For hundreds of years, all that time."
+ },
+ "s530:30": {
+  "src": "a3d64249dc",
+  "en": "(...What is he talking about?)"
+ },
+ "s530:31": {
+  "src": "51065d661c",
+  "en": "{c23.k31} isn't human. He isn't living in the same time as people."
+ },
+ "s530:32": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s530:33": {
+  "src": "b8c94fcd7e",
+  "en": "When you're with {c23.k31}, it's easy to forget it, but..."
+ },
+ "s530:34": {
+  "src": "6f35cf246e",
+  "en": "{c23.k31} isn't the same sort of being as us."
+ },
+ "s530:35": {
+  "src": "272a248ea5",
+  "en": "...That's true, but..."
+ },
+ "s530:36": {
+  "src": "b891f4baab",
+  "en": "If he were only a human man, maybe he could live for someone precious to him."
+ },
+ "s530:37": {
+  "src": "a0f94f409e",
+  "en": "But {w473} is a god. This world needs him, and he can't belong to any one person."
+ },
+ "s530:38": {
+  "src": "789b0382aa",
+  "en": "{c18}He doesn't live by the same {w246} as people. {c19}"
+ },
+ "s530:39": {
+  "src": "85178ff39a",
+  "en": "Do you mean... {c23.k30} and {w25}, by any chance?"
+ },
+ "s530:40": {
+  "src": "46a4e39b5b",
+  "en": "I should have stopped her. Before {c23.k30} got hurt."
+ },
+ "s530:41": {
+  "src": "ffc24a4542",
+  "en": "If {c23.k30} hadn't been drawn to {w473}, maybe she wouldn't have become a {w272}, either."
+ },
+ "s530:42": {
+  "src": "e241fdced3",
+  "en": "I... should have been able to stop {c23.k30}."
+ },
+ "s530:43": {
+  "src": "81a9a7ea8c",
+  "en": "I don't want anyone to feel like that ever again."
+ },
+ "s530:44": {
+  "src": "c8e3182c1c",
+  "en": "Because he's a god, because {c23.k31} isn't human..."
+ },
+ "s530:45": {
+  "src": "ea0f9fd90f",
+  "en": "{c18}S-Sorry, {c23.k21}!!"
+ },
+ "s530:46": {
+  "src": "6ffd20cbab",
+  "en": "You're right, I guess it's not my place to interfere."
+ },
+ "s530:47": {
+  "src": "0d40c3adf2",
+  "en": "{c18}S... Sorry. You're right."
+ },
+ "s530:48": {
+  "src": "1eb6b27c80",
+  "en": "...You're right. {c23.k31}'s an important friend to me, too."
+ },
+ "s530:49": {
+  "src": "dda8c11822",
+  "en": "You wouldn't know what to do if I suddenly told you that he's a god..."
+ },
+ "s530:50": {
+  "src": "9ccd10aead",
+  "en": "{c18}Sorry, {c23.k21}. That's not what I meant."
+ },
+ "s530:51": {
+  "src": "8f24b02728",
+  "en": "I really don't mean to say that your feelings are wrong, not at all."
+ },
+ "s530:52": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s530:53": {
+  "src": "02fb568410",
+  "en": "A-Ahahaha, don't let it bother you so much, {c23.k21}."
+ },
+ "s530:54": {
+  "src": "0ccaae66b1",
+  "en": "I say things like that, but maybe I'm really only jealous, you know?"
+ },
+ "s530:55": {
+  "src": "bf73eed406",
+  "en": "...I've put you on the spot. I'm really sorry."
+ },
+ "s530:56": {
+  "src": "237c5e8f3f",
+  "en": "I did think that I might be meddling, though."
+ },
+ "s530:57": {
+  "src": "786eccf157",
+  "en": "It's just that, after what happened with {c23.k30}..."
+ },
+ "s530:58": {
+  "src": "0aa1e69177",
+  "en": "I'm really sorry, {c23.k21}."
+ },
+ "s530:59": {
+  "src": "53e3140853",
+  "en": "Okay..."
+ },
+ "s530:60": {
+  "src": "f57197323a",
+  "en": "(That's right... {c23.k31}'s a god...)"
+ },
+ "s530:61": {
+  "src": "6b26792cb1",
+  "en": "(At first, at least... I was fighting to raise {w10}'s power.)"
+ },
+ "s530:62": {
+  "src": "5c8989daee",
+  "en": "(They said that if I sealed the {w30}, {w10} would regain his power, and I could go home.)"
+ },
+ "s530:63": {
+  "src": "3761008eef",
+  "en": "(When his power comes back... what'll happen, I wonder?)"
+ },
+ "s530:64": {
+  "src": "7c529f9357",
+  "en": "(Will I go back to my own world...?)"
+ },
+ "s530:65": {
+  "src": "7f0c25c1fd",
+  "en": "(What about {c23.k31}...?)"
+ },
+ "s530:66": {
+  "src": "a6fe6526df",
+  "en": "Huh? What was... that just now?"
+ },
+ "s530:67": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s530:68": {
+  "src": "5fc75de7d5",
+  "en": "That light just now... Was that you doing something, {c23.k31}?"
+ },
+ "s530:69": {
+  "src": "9bbe07aa44",
+  "en": "Yes. {c23.k21}... Here, look."
+ },
+ "s530:70": {
+  "src": "8a90939dc9",
+  "en": "This is for {c23.k21}."
+ },
+ "s530:71": {
+  "src": "7cf5245007",
+  "en": "Huh? Is it all right for me to have this flower?"
+ },
+ "s530:72": {
+  "src": "a40c7e0a04",
+  "en": "I made it. It is a flower where {w481}, {w483}, and {w485} are joined."
+ },
+ "s530:73": {
+  "src": "751b37336b",
+  "en": "That's amazing! You made this, {c23.k31}?"
+ },
+ "s530:74": {
+  "src": "14ec8ba9e8",
+  "en": "Yes. I am finally able to freely control the {w471} that flow through the {w475}."
+ },
+ "s530:75": {
+  "src": "ec56e85e7f",
+  "en": "It is all right now."
+ },
+ "s530:76": {
+  "src": "94c46104c8",
+  "en": "I will no longer make {c23.k21} suffer."
+ },
+ "s530:77": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s530:78": {
+  "src": "37eb15075d",
+  "en": "Did {c23.k21} dislike flowers?"
+ },
+ "s530:79": {
+  "src": "7eca17019a",
+  "en": "No, it's not that, but..."
+ },
+ "s530:80": {
+  "src": "d5cbe4beec",
+  "en": "I wanted to freely control the {w471} that flow through the {w475}."
+ },
+ "s530:81": {
+  "src": "235f8e6bae",
+  "en": "This is a flower where {w481}, {w483}, and {w485} are joined."
+ },
+ "s530:82": {
+  "src": "2a631ced4c",
+  "en": "The {w475} is within me now."
+ },
+ "s530:83": {
+  "src": "720881c969",
+  "en": "U-Um... The {w475} is what?"
+ },
+ "s530:84": {
+  "src": "34598bc70e",
+  "en": "I will no longer be a burden on {c23.k21}."
+ },
+ "s530:85": {
+  "src": "7400bf269e",
+  "en": "Because I can control my power."
+ },
+ "s530:86": {
+  "src": "7f89b796a5",
+  "en": "{c23.k21} can use your power again now."
+ },
+ "s530:87": {
+  "src": "fce71091c6",
+  "en": "That is what I wanted to say. Good night, {c23.k21}."
+ },
+ "s530:88": {
+  "src": "dab9f35fbd",
+  "en": "Flowers suit {c23.k21}. So I made it in the shape of a flower."
+ },
+ "s530:89": {
+  "src": "2a2812857f",
+  "en": "Huh?! You made it?"
+ },
+ "s530:90": {
+  "src": "71eabc019b",
+  "en": "Yes. This is a flower where {w481}, {w483}, and {w485} are joined."
+ },
+ "s530:91": {
+  "src": "4a16cbbc0a",
+  "en": "I have become able to freely control the {w471} that flow through the {w475}, so..."
+ },
+ "s530:92": {
+  "src": "f3f219b020",
+  "en": "Have you been practicing that all this time?"
+ },
+ "s530:93": {
+  "src": "fb34757df4",
+  "en": "You know everything, do you not?"
+ },
+ "s530:94": {
+  "src": "0533b5c57e",
+  "en": "I did not want to be apart from {c23.k21}."
+ },
+ "s530:95": {
+  "src": "9413f19f1a",
+  "en": "{c23.k21}, I have made you suffer so much until now, but it is all right now."
+ },
+ "s530:96": {
+  "src": "b44d221b3a",
+  "en": "You will not suffer from my power anymore."
+ },
+ "s530:97": {
+  "src": "e70b4732d0",
+  "en": "It is because {c23.k21} is pure that the power of the {w471} influenced you so strongly."
+ },
+ "s530:98": {
+  "src": "8041a791ab",
+  "en": "You seemed about to break. I seemed about to break you."
+ },
+ "s530:99": {
+  "src": "ddf479d589",
+  "en": "But now I have learned the art of holding my power back."
+ },
+ "s530:100": {
+  "src": "b32f9dde6d",
+  "en": "{c23.k21} can use my power. You can seal the {w30}, too."
+ },
+ "s530:101": {
+  "src": "785720f925",
+  "en": "Huh, so... you mean that it's all right for me to come near you, {c23.k31}?"
+ },
+ "s530:102": {
+  "src": "274486e5f4",
+  "en": "Hehe, now you ask? When you are already this near."
+ },
+ "s530:103": {
+  "src": "d7fbac73a6",
+  "en": "See, I can hold you in my arms again, too."
+ },
+ "s530:104": {
+  "src": "3be14ecb78",
+  "en": "H-{c23.k31}... I can't breathe if you hold me that tight."
+ },
+ "s530:105": {
+  "src": "ff749d5076",
+  "en": "I am sorry. I am just so happy."
+ },
+ "s530:106": {
+  "src": "897cb1f8fc",
+  "en": "Then shall we leave it at this for today?"
+ },
+ "s530:107": {
+  "src": "0c01a48d90",
+  "en": "We can do it any time from now on, after all."
+ },
+ "s530:108": {
+  "src": "37bbbfd435",
+  "en": "Any time...?"
+ },
+ "s530:109": {
+  "src": "5755605b9d",
+  "en": "(My heart's still pounding...)"
+ },
+ "s530:110": {
+  "src": "7dc50faab7",
+  "en": "(And {c23.k27} only just warned me...)"
+ },
+ "s530:111": {
+  "src": "37d8704a6c",
+  "en": "(What am I going to do...?)"
+ },
+ "s530:112": {
+  "src": "a338eaf440",
+  "en": "(Hm? The reverse scale's started to shine... and I'm all right.)"
+ },
+ "s530:113": {
+  "src": "33949accee",
+  "en": "I really can use my power again..."
+ },
+ "s530:114": {
+  "src": "4343e13750",
+  "en": "{c23.k21}, let us go back to your room for today."
+ },
+ "s530:115": {
+  "src": "352ee91fff",
+  "en": "From tomorrow, we can go to all sorts of places again. Let us go together."
+ },
+ "s530:116": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ }
+}

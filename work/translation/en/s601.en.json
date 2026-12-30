@@ -1,0 +1,361 @@
+{
+ "s601:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s601:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s601:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s601:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s601:4": {
+  "src": "3ac8f29518",
+  "en": "Atsumori, Final Chapter"
+ },
+ "s601:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s601:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s601:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s601:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s601:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s601:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s601:11": {
+  "src": "d8c7a8d29f",
+  "en": "You don't look well. Are you all right?"
+ },
+ "s601:12": {
+  "src": "91b73a4027",
+  "en": "Is something on your mind?"
+ },
+ "s601:13": {
+  "src": "6ca0498c5d",
+  "en": "They say that the currents are fast around here."
+ },
+ "s601:14": {
+  "src": "1d04194804",
+  "en": "If we're together, I'm sure we can win. It'll be all right."
+ },
+ "s601:15": {
+  "src": "9e947ab856",
+  "en": "I believe that we can win if you're there, too, {c23.k28}."
+ },
+ "s601:16": {
+  "src": "ca970cca63",
+  "en": "Because we can't afford to lose here."
+ },
+ "s601:17": {
+  "src": "9a40731f94",
+  "en": "You're right. Let's go to the war council."
+ },
+ "s601:18": {
+  "src": "d0633597a3",
+  "en": "This time, I'll just have them tell me the result."
+ },
+ "s601:19": {
+  "src": "3ac395e10c",
+  "en": "Good morning, {c23.k21}. It's good to be out on the sea. It really clears your head."
+ },
+ "s601:20": {
+  "src": "318efe3507",
+  "en": "Good morning, {c23.k24}. Have you seen {c23.k28}?"
+ },
+ "s601:21": {
+  "src": "4ffce2b93f",
+  "en": "If you mean {c23.k28}, I saw him near the stern just now."
+ },
+ "s601:22": {
+  "src": "4d24184c27",
+  "en": "We'll be at {w127} soon. If you're going, you'd better go now."
+ },
+ "s601:23": {
+  "src": "32f6e1d54d",
+  "en": "Okay, I will. Thank you."
+ },
+ "s601:24": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s601:25": {
+  "src": "732fc98acb",
+  "en": "{c23.k28}, so this is where you were."
+ },
+ "s601:26": {
+  "src": "904c244bff",
+  "en": "No, I was only thinking that the morning glow is red, as if blood had been shed..."
+ },
+ "s601:27": {
+  "src": "d7e25b255d",
+  "en": "I can tell that the {w30} are stirring. I can feel them wailing."
+ },
+ "s601:28": {
+  "src": "6e156650b8",
+  "en": "They must all sense that a battle is near."
+ },
+ "s601:29": {
+  "src": "f7b16cec77",
+  "en": "Yes, once the battle begins, we must read the tides well."
+ },
+ "s601:30": {
+  "src": "9afb443830",
+  "en": "...I think that the one who leads the {w244} clan in this battle will probably be {c23.k33}."
+ },
+ "s601:31": {
+  "src": "1783590a81",
+  "en": "{c23.k33} is strong. In fame for valor, he is not second even to Lord {w249}..."
+ },
+ "s601:32": {
+  "src": "62e6c9b270",
+  "en": "You're right. Everyone's only afraid of the {w30}, but--"
+ },
+ "s601:33": {
+  "src": "1abe4812e3",
+  "en": "come to think of it, living people are scary enough, too, aren't they?"
+ },
+ "s601:34": {
+  "src": "ae5985585d",
+  "en": "I am sure that this battle will be a fierce one."
+ },
+ "s601:35": {
+  "src": "3376e53cb5",
+  "en": "But... {c23.k21}, you can win."
+ },
+ "s601:36": {
+  "src": "4db6ce8851",
+  "en": "Yes, no matter what. However hard the battle is..."
+ },
+ "s601:37": {
+  "src": "b4064b064f",
+  "en": "By the two of us... do you mean you... and me?"
+ },
+ "s601:38": {
+  "src": "c9117e068a",
+  "en": "...The one who brings victory is you, the {w479}. I am only one of the {w480}."
+ },
+ "s601:39": {
+  "src": "27fc12ef07",
+  "en": "If I win, it's because {c23.k28} is by my side."
+ },
+ "s601:40": {
+  "src": "92c6cf9e17",
+  "en": "If we're together, I'm sure that we can win."
+ },
+ "s601:41": {
+  "src": "5ee0319bbd",
+  "en": "Perhaps... you are right."
+ },
+ "s601:42": {
+  "src": "b2d33dc493",
+  "en": "No... You are the one who leads us to victory. I am only one of the {w480}."
+ },
+ "s601:43": {
+  "src": "14b8aecc39",
+  "en": "If the {w477} can lead us to victory..."
+ },
+ "s601:44": {
+  "src": "8a576d4d2e",
+  "en": "it's because the {w480}... because {c23.k28} is by her side."
+ },
+ "s601:45": {
+  "src": "748b1aba3f",
+  "en": "...I see."
+ },
+ "s601:46": {
+  "src": "9f6b0a0217",
+  "en": "Yes. There is something that I must do."
+ },
+ "s601:47": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s601:48": {
+  "src": "4320f4f6b8",
+  "en": "The war council will begin soon."
+ },
+ "s601:49": {
+  "src": "af801b0c9c",
+  "en": "The war council..."
+ },
+ "s601:50": {
+  "src": "58819e0fda",
+  "en": "Oh, {c23.k29}. Could you tell me what was decided at the war council?"
+ },
+ "s601:51": {
+  "src": "c43f90f076",
+  "en": "The ships of the {w244} are gathered at a place called {w129}, in {w55}."
+ },
+ "s601:52": {
+  "src": "169e82e3ed",
+  "en": "That will be the stage for the decisive battle. Are you prepared?"
+ },
+ "s601:53": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s601:54": {
+  "src": "066dbe65af",
+  "en": "A good answer. You have no doubts."
+ },
+ "s601:55": {
+  "src": "012b5e5bc0",
+  "en": "So the {w244} are at {w55}."
+ },
+ "s601:56": {
+  "src": "da9486488c",
+  "en": "{w307}, where {w55} is, was {c23.k33}'s {w314}, after all."
+ },
+ "s601:57": {
+  "src": "7f85295890",
+  "en": "They've built a fort on {w131}, too, and the {w647}s nearby have close ties to the {w244}."
+ },
+ "s601:58": {
+  "src": "67e84e344f",
+  "en": "You could call it the last stronghold of the {w244}."
+ },
+ "s601:59": {
+  "src": "0c2cfa577c",
+  "en": "So this battle will be one at sea."
+ },
+ "s601:60": {
+  "src": "25a88c95a2",
+  "en": "It'll be very different from what we're used to..."
+ },
+ "s601:61": {
+  "src": "8b8a7d58b9",
+  "en": "{c23.k26} is right to be worried, but I think we'll be all right."
+ },
+ "s601:62": {
+  "src": "708653da1f",
+  "en": "The {w251} of every region has joined the {w245} now."
+ },
+ "s601:63": {
+  "src": "3c4ffb4815",
+  "en": "The {w244} {w251} is strong, too, but now the {w245} have one that won't lose in numbers or in quality.",
+  "drop": [
+   "{w251}"
+  ]
+ },
+ "s601:64": {
+  "src": "ea88576825",
+  "en": "Maybe that's also because we won at {w54}, and showed that the {w245} have the upper hand."
+ },
+ "s601:65": {
+  "src": "a25a87e35a",
+  "en": "That isn't your doing, is it, {c23.k27}?"
+ },
+ "s601:66": {
+  "src": "0cd7ace56a",
+  "en": "I know, I know."
+ },
+ "s601:67": {
+  "src": "84c531ac8f",
+  "en": "If you compare our forces, it's true that the {w245} have the advantage."
+ },
+ "s601:68": {
+  "src": "6979c84ba5",
+  "en": "But the {w244} will surely throw every ship that they have into this battle."
+ },
+ "s601:69": {
+  "src": "cf8b232979",
+  "en": "We mustn't let our guard down."
+ },
+ "s601:70": {
+  "src": "8f6bab7610",
+  "en": "You mean the {w315}s?"
+ },
+ "s601:71": {
+  "src": "334fc08f9e",
+  "en": "What's a {w315}?"
+ },
+ "s601:72": {
+  "src": "5011ba6a32",
+  "en": "They're oceangoing ships that the {w244} use for their trade with {w316}."
+ },
+ "s601:73": {
+  "src": "ffc7cc39df",
+  "en": "They're a bit of trouble to attack-- but, well, big ships can't turn easily."
+ },
+ "s601:74": {
+  "src": "6a627804ba",
+  "en": "Once we've boarded their ships, they're as good as ours."
+ },
+ "s601:75": {
+  "src": "865e979797",
+  "en": "But it's not a good plan to fight any number of big {w315}s at once."
+ },
+ "s601:76": {
+  "src": "8b9e724881",
+  "en": "Let's leave the small fry alone, and aim only for the {w285}, with {c23.k41} on board."
+ },
+ "s601:77": {
+  "src": "1b4970e191",
+  "en": "Where's the {w244} fleet now?"
+ },
+ "s601:78": {
+  "src": "7c9eec703b",
+  "en": "For now, most of the {w244} warships seem to be gathered at {w129}."
+ },
+ "s601:79": {
+  "src": "4124d156c4",
+  "en": "It looks like there are a few left around {w131}, too."
+ },
+ "s601:80": {
+  "src": "c426d3195d",
+  "en": "I'm worried about the ships left at {w131}, but..."
+ },
+ "s601:81": {
+  "src": "a0a316a6d4",
+  "en": "we can't get there anyway unless we break the fleet at {w129}."
+ },
+ "s601:82": {
+  "src": "8f6d1e2bbb",
+  "en": "The stage that decides this war will probably be {w129}."
+ },
+ "s601:83": {
+  "src": "53d63060c4",
+  "en": "Then-- tell the whole army: we are heading for {w129}!"
+ },
+ "s601:84": {
+  "src": "b65193b0ed",
+  "en": "Beyond {w55}, there is nowhere for the {w244} to flee to."
+ },
+ "s601:85": {
+  "src": "e5092ed0e5",
+  "en": "I hope that this will be the last battle, but..."
+ },
+ "s601:86": {
+  "src": "31be72bb32",
+  "en": "You're right. The war, and a world where the {w30} go on suffering-- we'll end them."
+ },
+ "s601:87": {
+  "src": "168756c825",
+  "en": "Let's go, {c23.k28}."
+ },
+ "s601:88": {
+  "src": "e9a4c08739",
+  "en": "We're heading for {w129}."
+ }
+}

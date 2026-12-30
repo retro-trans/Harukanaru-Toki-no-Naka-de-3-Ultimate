@@ -1,0 +1,929 @@
+{
+ "s225:0": {
+  "src": "a68e9c13f4",
+  "en": "By the way... what's an \"{w635}\"?"
+ },
+ "s225:1": {
+  "src": "a8128ebd66",
+  "en": "I wonder what {c23.k42} is coming all this way for."
+ },
+ "s225:2": {
+  "src": "33cec6c128",
+  "en": "I wonder if {c23.k42} is going to {w254}, too."
+ },
+ "s225:3": {
+  "src": "1d7dc69432",
+  "en": "It's all right. We'll solve it, I'm sure."
+ },
+ "s225:4": {
+  "src": "696ee92be8",
+  "en": "(I see, so it's there in this fate, too...)"
+ },
+ "s225:5": {
+  "src": "38f276bc9a",
+  "en": "Let's solve this for the sake of the people of {w48}, too."
+ },
+ "s225:6": {
+  "src": "06f2caa8d6",
+  "en": "And just when we'd finally met..."
+ },
+ "s225:7": {
+  "src": "da26ce51eb",
+  "en": "Honestly, {c23.k22}, you go off on your own way too much."
+ },
+ "s225:8": {
+  "src": "8d25468285",
+  "en": "Will you be all right by yourself?"
+ },
+ "s225:9": {
+  "src": "b8dbd64a0f",
+  "en": "There are so many people here. I wonder if something happened."
+ },
+ "s225:10": {
+  "src": "34377d4a25",
+  "en": "Yeah, they say that {c23.k42} is making an {w635}..."
+ },
+ "s225:11": {
+  "src": "0de5da13b6",
+  "en": "So the peddlers and gawkers have gathered for that."
+ },
+ "s225:12": {
+  "src": "511beb1ca3",
+  "en": "Huh... So that's why there are so many people."
+ },
+ "s225:13": {
+  "src": "421d05dc09",
+  "en": "What is it...? What, don't you know?"
+ },
+ "s225:14": {
+  "src": "e45d8b5b0f",
+  "en": "You said \"Huh,\" so I thought you knew what I was talking about."
+ },
+ "s225:15": {
+  "src": "3b978985dc",
+  "en": "{c23.k24}, it's only been half a year since she came to this world."
+ },
+ "s225:16": {
+  "src": "f17a74f67a",
+  "en": "It's only natural that there are words she doesn't know. It's rude to laugh."
+ },
+ "s225:17": {
+  "src": "f6eaa17480",
+  "en": "{c23.k21}, an {w635} is when someone of high rank, like a {w268}, goes out on a journey."
+ },
+ "s225:18": {
+  "src": "8db8cc1de6",
+  "en": "Retired emperors and {w268}s often make many pilgrimages to {w48}."
+ },
+ "s225:19": {
+  "src": "336827f009",
+  "en": "So their pilgrimages to {w48} are also called \"{w48} {w635}s\"."
+ },
+ "s225:20": {
+  "src": "3279e2df5f",
+  "en": "{c23.k42}'s especially fond of pilgrimages to {w48}. I wonder how many dozens this makes.",
+  "drop": [
+   "{w635}"
+  ]
+ },
+ "s225:21": {
+  "src": "98b6abc438",
+  "en": "{c23.k42} lives in {w46}, right? Why come all the way to {w48}...?"
+ },
+ "s225:22": {
+  "src": "436c399bc8",
+  "en": "Hmm... It's hard to say why, if you ask me."
+ },
+ "s225:23": {
+  "src": "2bc6cd51ee",
+  "en": "It's since the {w268}s started to rule... about a hundred years ago, I guess?"
+ },
+ "s225:24": {
+  "src": "745af8ae11",
+  "en": "That's when the {w268}s and retired emperors began to visit {w48} in great processions."
+ },
+ "s225:25": {
+  "src": "2798529ea0",
+  "en": "{w48} is a hidden land. It's a place that's joined to the {w410}, you see."
+ },
+ "s225:26": {
+  "src": "afafc1d6a3",
+  "en": "It's in a different class from your ordinary holy places."
+ },
+ "s225:27": {
+  "src": "bb8c215bae",
+  "en": "So {w48} is a special place, different from other temples and shrines."
+ },
+ "s225:28": {
+  "src": "1e7967c7f7",
+  "en": "That's right."
+ },
+ "s225:29": {
+  "src": "f7ba2a6902",
+  "en": "The present {w268} seems to be especially fond of pilgrimages to {w48}, too."
+ },
+ "s225:30": {
+  "src": "cf512fe1ec",
+  "en": "And {c23.k42}'s favorites have come to {w48} many times as companions."
+ },
+ "s225:31": {
+  "src": "d419f4a1e8",
+  "en": "...? {c23.k42}'s favorites?"
+ },
+ "s225:32": {
+  "src": "0d0331fbd4",
+  "en": "The {w244} clan. {c23.k36} made the pilgrimage to {w48} a number of times, too."
+ },
+ "s225:33": {
+  "src": "11c23b5b5e",
+  "en": "It was even rumored that the {w244} clan prospered because of the blessing of {w691}."
+ },
+ "s225:34": {
+  "src": "6df1d37b86",
+  "en": "I don't really understand, but... does that mean that {w48} is on the {w244}'s side?"
+ },
+ "s225:35": {
+  "src": "510c10b9b2",
+  "en": "Close, but... it isn't that simple."
+ },
+ "s225:36": {
+  "src": "9f624ddb5b",
+  "en": "There are some in {w48} who oppose the {w244}, too."
+ },
+ "s225:37": {
+  "src": "a4bbe1acab",
+  "en": "I'm glad that you're interested, but please leave the details for another time."
+ },
+ "s225:38": {
+  "src": "3079634135",
+  "en": "It's too delicate a matter to talk about here."
+ },
+ "s225:39": {
+  "src": "38dedcd038",
+  "en": "So that you won't get caught up in anything... All right?"
+ },
+ "s225:40": {
+  "src": "aba9006d34",
+  "en": "O-Okay..."
+ },
+ "s225:41": {
+  "src": "2ad310e0e1",
+  "en": "I suppose so."
+ },
+ "s225:42": {
+  "src": "1bd539cfb6",
+  "en": "On {c23.k42}'s {w635}s, they visit the {w690}, with {w254} at the center, and go on to {w632}..."
+ },
+ "s225:43": {
+  "src": "b9c03adf0b",
+  "en": "I hear that they often take that route."
+ },
+ "s225:44": {
+  "src": "79469e3ad3",
+  "en": "That's a {w378} of the {w244} for you, who used to go along on the {w48} {w635}s."
+ },
+ "s225:45": {
+  "src": "ea0c44c5b2",
+  "en": "You sure know a lot about what people of the highest rank do."
+ },
+ "s225:46": {
+  "src": "79b6f62dbc",
+  "en": "It's a pilgrimage to {w48}, so why do they go all the way to {w632}?"
+ },
+ "s225:47": {
+  "src": "3490aa3e52",
+  "en": "{w48} is a land where the legend remains that {w610} went down to the land of the dead."
+ },
+ "s225:48": {
+  "src": "53c7b3d27a",
+  "en": "It has deep ties with {w632}, where {w611}, the child of {w610}, is enshrined."
+ },
+ "s225:49": {
+  "src": "1dabede858",
+  "en": "So it is customary to go around by way of Ise on a pilgrimage to Kumano, but..."
+ },
+ "s225:50": {
+  "src": "ca491815b3",
+  "en": "why would one make a pilgrimage to {w48} in the middle of a war like this?"
+ },
+ "s225:51": {
+  "src": "f7ebffe7a0",
+  "en": "Isn't it to pray for peace to come soon?"
+ },
+ "s225:52": {
+  "src": "4e1154d4a7",
+  "en": "...Honestly, every single thing you say is so cute that I don't know what to do, princess."
+ },
+ "s225:53": {
+  "src": "c93e8f9aad",
+  "en": "To leave {w46} and come all the way to {w48}... It can't just be to pray."
+ },
+ "s225:54": {
+  "src": "bfa1237141",
+  "en": "Perhaps he feels cramped in {w46}, with the {w245} keeping a sharp eye on things."
+ },
+ "s225:55": {
+  "src": "3a23d7cc0b",
+  "en": "Huh... What?! {c23.k42} means to do that...?"
+ },
+ "s225:56": {
+  "src": "52a5205d18",
+  "en": "N-No, come on... I don't want to think about anything like that."
+ },
+ "s225:57": {
+  "src": "f7d58d35e9",
+  "en": "Well, I mean that it's one of the possibilities, judging from the situation."
+ },
+ "s225:58": {
+  "src": "e1abd14a75",
+  "en": "Let's leave this matter at that."
+ },
+ "s225:59": {
+  "src": "277f9f6494",
+  "en": "(Hmm... I don't really understand what they're talking about.)"
+ },
+ "s225:60": {
+  "src": "de52a47872",
+  "en": "Oh... Is this...?"
+ },
+ "s225:61": {
+  "src": "de52a47872",
+  "en": "Oh... Is this...?"
+ },
+ "s225:62": {
+  "src": "eae423d254",
+  "en": "Hm? {c23.k31}, what's the matter?"
+ },
+ "s225:63": {
+  "src": "3cd383f07d",
+  "en": "Let us go, {c23.k21}! Over there..."
+ },
+ "s225:64": {
+  "src": "3cd383f07d",
+  "en": "Let us go, {c23.k21}! It is over there..."
+ },
+ "s225:65": {
+  "src": "17e0bac05b",
+  "en": "What? You can't. If we get separated here, you'll get lost."
+ },
+ "s225:66": {
+  "src": "7476b574ca",
+  "en": "Um... Is this the way that {c23.k31} ran--?"
+ },
+ "s225:67": {
+  "src": "09e6700314",
+  "en": "Ow, ow, ow... I-I'm sorry, I was in a hurry--"
+ },
+ "s225:69": {
+  "src": "cc8c9d930c",
+  "en": "It's fine. That was some fall. Are you all right--"
+ },
+ "s225:70": {
+  "src": "6fa5326b5b",
+  "en": "Hm? Hey, it's {c23.k21}. Long time no see."
+ },
+ "s225:71": {
+  "src": "8d625faa9b",
+  "en": "Ma... {c23.k22}!!"
+ },
+ "s225:72": {
+  "src": "1086f01307",
+  "en": "{c23.k21}. I found {w500}, {c23.k22}."
+ },
+ "s225:73": {
+  "src": "1086f01307",
+  "en": "{c23.k21}. I found {w500}, {c23.k22}."
+ },
+ "s225:74": {
+  "src": "b30cf61e7a",
+  "en": "I never thought we'd meet again in a place like this."
+ },
+ "s225:75": {
+  "src": "5400579f13",
+  "en": "Hey, {c23.k31}, {c23.k21}. Don't just run off. What if we get sepa..."
+ },
+ "s225:76": {
+  "src": "f53b4600c3",
+  "en": "--{c23.k22}! What are you doing here...?"
+ },
+ "s225:77": {
+  "src": "2ec2198a26",
+  "en": "That's my line. If you're here, {c23.k23}, does that mean the other {w480} are, too?"
+ },
+ "s225:78": {
+  "src": "64bc901634",
+  "en": "Of course. Now all of the {w480} are here."
+ },
+ "s225:79": {
+  "src": "cde059f0a1",
+  "en": "Huh. All of them, eh?"
+ },
+ "s225:80": {
+  "src": "47660ae68b",
+  "en": "So there are more of you, the ones that I don't know."
+ },
+ "s225:81": {
+  "src": "42d13014fd",
+  "en": "Hey! You warriors over there. Cease this racket."
+ },
+ "s225:82": {
+  "src": "d37e29c2ff",
+  "en": "His Majesty's procession is passing. Be silent."
+ },
+ "s225:83": {
+  "src": "856c9a77b0",
+  "en": "...I guess this isn't the place for a touching reunion."
+ },
+ "s225:84": {
+  "src": "c6af229697",
+  "en": "Let's go over there and talk."
+ },
+ "s225:85": {
+  "src": "184fb019e3",
+  "en": "This should be far enough."
+ },
+ "s225:86": {
+  "src": "8058a04bb7",
+  "en": "{c23.k22}?!"
+ },
+ "s225:87": {
+  "src": "35d82ad4f9",
+  "en": "I never thought we'd meet in a place like this."
+ },
+ "s225:88": {
+  "src": "5989d89b3b",
+  "en": "You guys keep saying the same thing. Try being surprised in some other way."
+ },
+ "s225:89": {
+  "src": "726f2d769c",
+  "en": "Well, I never thought we'd meet, either."
+ },
+ "s225:90": {
+  "src": "8791f8ae2a",
+  "en": "...When was the last time we met, again?"
+ },
+ "s225:91": {
+  "src": "8942d19d10",
+  "en": "The last time I saw you was in a dream, so I never thought we'd really meet."
+ },
+ "s225:92": {
+  "src": "73bee6108e",
+  "en": "Me, neither."
+ },
+ "s225:93": {
+  "src": "f853eec832",
+  "en": "But man-- so you came to this world, too."
+ },
+ "s225:94": {
+  "src": "8184b62dde",
+  "en": "Don't tell me that this is a dream, too."
+ },
+ "s225:95": {
+  "src": "4000aa57ec",
+  "en": "It isn't a dream. --Look."
+ },
+ "s225:96": {
+  "src": "c10a521e42",
+  "en": "You're right. ...You're real."
+ },
+ "s225:97": {
+  "src": "ff4767ad17",
+  "en": "So? Yeah, I get that you know that little one..."
+ },
+ "s225:98": {
+  "src": "d180741ddf",
+  "en": "What about {c23.k26}? Isn't he with you?"
+ },
+ "s225:99": {
+  "src": "3aee355646",
+  "en": "Yeah, {c23.k26} is with me, too."
+ },
+ "s225:100": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s225:101": {
+  "src": "9a36288245",
+  "en": "...{c23.k28}. So you were being one of the {w480} in a place like this."
+ },
+ "s225:102": {
+  "src": "5ba7ce8407",
+  "en": "I'm your senior as one of the {w480}. Good to have you."
+ },
+ "s225:103": {
+  "src": "5a5b520177",
+  "en": "Um... {c23.k22}--"
+ },
+ "s225:104": {
+  "src": "b3fd80b034",
+  "en": "No... I-It is nothing. I am in... your care."
+ },
+ "s225:105": {
+  "src": "0405461206",
+  "en": "What, so you two know each other, too?"
+ },
+ "s225:106": {
+  "src": "08eba0d6af",
+  "en": "--Ngh!"
+ },
+ "s225:107": {
+  "src": "84da849edf",
+  "en": "U-Um..."
+ },
+ "s225:108": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s225:109": {
+  "src": "7f7ac489c9",
+  "en": "I wouldn't say that we know each other."
+ },
+ "s225:110": {
+  "src": "58d731f76d",
+  "en": "Back when I was a peddler in {w46}, this young master used to buy all sorts of things from me."
+ },
+ "s225:111": {
+  "src": "d0e5811e28",
+  "en": "Man, it's been a while."
+ },
+ "s225:112": {
+  "src": "987a2cd195",
+  "en": "Masaomi... You must have been a bother to them. Honestly..."
+ },
+ "s225:113": {
+  "src": "4727d1dd76",
+  "en": "N-No... That is not so..."
+ },
+ "s225:114": {
+  "src": "1a1c127da6",
+  "en": "Isn't it nice that all of the {w480} are here, {c23.k21}?"
+ },
+ "s225:115": {
+  "src": "25625f536f",
+  "en": "Yeah, you're right. It's reassuring to have a lot of friends."
+ },
+ "s225:116": {
+  "src": "28ec8e9503",
+  "en": "The {w480} are the {w479}'s power."
+ },
+ "s225:117": {
+  "src": "496fcc4493",
+  "en": "{c23.k21} needs it, too, for all of the {w463} of Heaven and Earth to be here."
+ },
+ "s225:118": {
+  "src": "28ec8e9503",
+  "en": "The {w480} are the {w479}'s power."
+ },
+ "s225:119": {
+  "src": "496fcc4493",
+  "en": "{c23.k21} needs it, too, for all of the {w463} of Heaven and Earth to be here."
+ },
+ "s225:120": {
+  "src": "4a6ff1fae7",
+  "en": "So L-Lord... Masaomi, too... is needed, as one of the {w480}..."
+ },
+ "s225:121": {
+  "src": "616b27156d",
+  "en": "--I suppose so."
+ },
+ "s225:122": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s225:123": {
+  "src": "cbcb9dbec3",
+  "en": "By the way, {c23.k22}. Why are you in {w48}?"
+ },
+ "s225:124": {
+  "src": "97901238a4",
+  "en": "Did you come on a pilgrimage to {w48}?"
+ },
+ "s225:125": {
+  "src": "408510d165",
+  "en": "Yeah, well, something like that."
+ },
+ "s225:126": {
+  "src": "2812f4ee72",
+  "en": "But I can't get into {w254}, so I'm just hanging around to kill time."
+ },
+ "s225:127": {
+  "src": "72ec1b08b8",
+  "en": "You can't get into {w254}? What do you mean?"
+ },
+ "s225:128": {
+  "src": "35697e3fc5",
+  "en": "Is that true? That's a problem. {c23.k34}'s orders--"
+ },
+ "s225:129": {
+  "src": "3b230908aa",
+  "en": "{c23.k23}."
+ },
+ "s225:130": {
+  "src": "dbd0e27ecf",
+  "en": "Leave that for later. Why don't we ask {c23.k22} for the details?"
+ },
+ "s225:131": {
+  "src": "ef850c3eff",
+  "en": "What, are you guys on a pilgrimage to {w48}, too? Tough luck."
+ },
+ "s225:132": {
+  "src": "c677d4bd18",
+  "en": "All the roads to {w324} are cut off, because the river's flooded."
+ },
+ "s225:133": {
+  "src": "5fb531ac7b",
+  "en": "I just went down to the end of the {w86} and back, too."
+ },
+ "s225:134": {
+  "src": "b78a0ef0c0",
+  "en": "I came this far because I thought that I could get across upstream."
+ },
+ "s225:135": {
+  "src": "cc6859f7e0",
+  "en": "But the water rises all of a sudden when somebody gets near. There was no way to get across."
+ },
+ "s225:136": {
+  "src": "5b70635803",
+  "en": "The water rises all of a sudden when somebody gets near...? That doesn't sound normal."
+ },
+ "s225:137": {
+  "src": "8cf02eb70a",
+  "en": "I wonder if some apparition really is at work..."
+ },
+ "s225:138": {
+  "src": "db02a2d203",
+  "en": "(Maybe... it really is that {w30} that's behind it...)"
+ },
+ "s225:139": {
+  "src": "70b474be61",
+  "en": "What's this? You're really fired up."
+ },
+ "s225:140": {
+  "src": "30b4e9b829",
+  "en": "You're so cool, {c23.k21}. We've got to do our best, too."
+ },
+ "s225:141": {
+  "src": "cad944ee64",
+  "en": "{c23.k21}... are you uneasy? Can I do something?"
+ },
+ "s225:142": {
+  "src": "a176be788b",
+  "en": "{c23.k21}... are you uneasy about something? Can I not help you?"
+ },
+ "s225:143": {
+  "src": "66d75a2119",
+  "en": "Oh... No. I'm not uneasy, I was just thinking."
+ },
+ "s225:144": {
+  "src": "6b53227eaa",
+  "en": "I find it hard to believe it's an apparition, but it's strange for the water to rise in this weather."
+ },
+ "s225:145": {
+  "src": "29320afb99",
+  "en": "First, we'll have to gather a little more information."
+ },
+ "s225:146": {
+  "src": "bb28579f44",
+  "en": "Yeah. It looks like we'll have to solve this if we want to go on."
+ },
+ "s225:147": {
+  "src": "a1a15a4c8b",
+  "en": "I'm glad that you care about {w48} so much."
+ },
+ "s225:148": {
+  "src": "678f4f6e47",
+  "en": "How about I thank you by looking after you in {w48} for the rest of your life?"
+ },
+ "s225:149": {
+  "src": "a576730135",
+  "en": "H-{c23.k24}... You say the most outrageous things all of a sudden."
+ },
+ "s225:150": {
+  "src": "13bf6627df",
+  "en": "{c23.k24}, you should not say things that trouble {c23.k21}."
+ },
+ "s225:151": {
+  "src": "254e0afef0",
+  "en": "You're happy too, {c23.k28}, aren't you? That the {w479} cares about good old {w48}."
+ },
+ "s225:152": {
+  "src": "e533d20019",
+  "en": "That is so, but..."
+ },
+ "s225:153": {
+  "src": "1d455b3f76",
+  "en": "I only... mean to be the {w479}'s strength, as one of the {w480}."
+ },
+ "s225:154": {
+  "src": "2e3fc7f68a",
+  "en": "To go and look into the apparition ahead. So that is {c23.k21}'s decision."
+ },
+ "s225:155": {
+  "src": "82124d462b",
+  "en": "Then, as one of the {w480}, I will follow that decision."
+ },
+ "s225:156": {
+  "src": "50145df8a9",
+  "en": "{c23.k21}, the {w480} are complete. The apparition can be undone, too."
+ },
+ "s225:157": {
+  "src": "50145df8a9",
+  "en": "{c23.k21}, the {w480} are complete. The apparition can be undone, too."
+ },
+ "s225:158": {
+  "src": "b7a3906952",
+  "en": "But don't let your guard down. We don't know what we're dealing with."
+ },
+ "s225:159": {
+  "src": "9ee2178a05",
+  "en": "You're right. Even if we solve this, the best thing is for everyone to be safe."
+ },
+ "s225:160": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s225:161": {
+  "src": "16be42bd2b",
+  "en": "Then I'll be looking forward to it."
+ },
+ "s225:162": {
+  "src": "ca13f92d6f",
+  "en": "If you guys do something about this apparition or whatever, it'll help me out, too."
+ },
+ "s225:163": {
+  "src": "1c1cdb3c66",
+  "en": "\"You guys\"...? Don't talk as if it had nothing to do with you, {c23.k22}."
+ },
+ "s225:164": {
+  "src": "9cde2cb62a",
+  "en": "{c23.k22}? {c23.k22} will not come with {c23.k21}?"
+ },
+ "s225:165": {
+  "src": "6b4c5c0e82",
+  "en": "{c23.k22} is {w500}, one who must protect the {w479}."
+ },
+ "s225:166": {
+  "src": "87209a9584",
+  "en": "{c23.k22}... Will {c23.k22} not come with {c23.k21}?"
+ },
+ "s225:167": {
+  "src": "6b4c5c0e82",
+  "en": "{c23.k22} is {w500}, one who must protect the {w479}."
+ },
+ "s225:168": {
+  "src": "fea5f1d200",
+  "en": "I'd like to, if I could, but..."
+ },
+ "s225:169": {
+  "src": "e67a03c5d7",
+  "en": "I've got my reasons why I can't."
+ },
+ "s225:170": {
+  "src": "11216c75e8",
+  "en": "...I... see."
+ },
+ "s225:171": {
+  "src": "870f3cfa22",
+  "en": "Yeah, sorry."
+ },
+ "s225:172": {
+  "src": "e375c2f062",
+  "en": "What?! {c23.k22}, you really can't come with us?"
+ },
+ "s225:173": {
+  "src": "a276b8c644",
+  "en": "Sorry... Don't look like that."
+ },
+ "s225:174": {
+  "src": "06aaeeb95b",
+  "en": "That's why they wrote \"Should be more considerate in group activities\" on your report card."
+ },
+ "s225:175": {
+  "src": "5910be65dd",
+  "en": "How old was I then?! That was back in elementary school."
+ },
+ "s225:176": {
+  "src": "38e619c2f6",
+  "en": "You haven't grown up since then, {c23.k22}."
+ },
+ "s225:177": {
+  "src": "cf923950e7",
+  "en": "...Hm. Are you worried about me? I'll be fine."
+ },
+ "s225:178": {
+  "src": "c3f40ab898",
+  "en": "But... well, it's not so bad to have you worry about me."
+ },
+ "s225:179": {
+  "src": "6093a4f32c",
+  "en": "I didn't come to {w48} by myself, you know."
+ },
+ "s225:180": {
+  "src": "a9b84eaef9",
+  "en": "It wouldn't be right to go with you guys without even asking."
+ },
+ "s225:181": {
+  "src": "c6e2e293ae",
+  "en": "I see... You're right, it might be a bother to them."
+ },
+ "s225:182": {
+  "src": "39f2169c0f",
+  "en": "So that's why you can't come with us."
+ },
+ "s225:183": {
+  "src": "637172996f",
+  "en": "Sorry."
+ },
+ "s225:184": {
+  "src": "ac35e9da6d",
+  "en": "I've taken a room around {w95}. Come by if anything happens."
+ },
+ "s225:185": {
+  "src": "d357e9e0ee",
+  "en": "Okay."
+ },
+ "s225:186": {
+  "src": "7356d4f208",
+  "en": "Shouldn't we really go and greet that person properly, too?"
+ },
+ "s225:187": {
+  "src": "25f9fe1423",
+  "en": "It's fine, it's fine. Oh, yeah... by the way..."
+ },
+ "s225:188": {
+  "src": "6d8b21d8c9",
+  "en": "So he can't come with us... It's a shame, when we'd finally met."
+ },
+ "s225:189": {
+  "src": "aa607855db",
+  "en": "Is it? I think that it's for the best, though."
+ },
+ "s225:190": {
+  "src": "3f7bae9928",
+  "en": "Why? He's Yuzuru's brother, and one of the {w480}."
+ },
+ "s225:191": {
+  "src": "fe7aff46da",
+  "en": "Even so."
+ },
+ "s225:192": {
+  "src": "b32596d652",
+  "en": "I'd like to avoid having more rivals in love along on the journey."
+ },
+ "s225:193": {
+  "src": "1c78c03d74",
+  "en": "Wha...? That's in bad taste, even for a joke."
+ },
+ "s225:194": {
+  "src": "677b8d798e",
+  "en": "Think of how those two must feel, parting from a brother and a childhood friend."
+ },
+ "s225:195": {
+  "src": "e1ba9275eb",
+  "en": "I believe that I do, you know. In many ways..."
+ },
+ "s225:196": {
+  "src": "ab7d712e06",
+  "en": "If only you were a little more suspicious. But I suppose that's too much to hope for."
+ },
+ "s225:197": {
+  "src": "8bdda82faa",
+  "en": "What do you mean by that?"
+ },
+ "s225:198": {
+  "src": "16c30c6173",
+  "en": "I mean that being with you has made my own character a good deal worse."
+ },
+ "s225:199": {
+  "src": "754f9eb697",
+  "en": "Well, see you."
+ },
+ "s225:200": {
+  "src": "587105daa6",
+  "en": "Yeah. See you."
+ },
+ "s225:201": {
+  "src": "d404b8bd75",
+  "en": "Well then, take care on your way, too, {c23.k22}."
+ },
+ "s225:202": {
+  "src": "d4aec2fb99",
+  "en": "For now, let's go to the upper reaches of the {w88}, and solve this."
+ },
+ "s225:203": {
+  "src": "e7a5091a89",
+  "en": "M-Masa... {c23.k22}...?!"
+ },
+ "s225:204": {
+  "src": "4f684efd16",
+  "en": "Hey, {c23.k26}. It's been a while."
+ },
+ "s225:205": {
+  "src": "55410ba1d7",
+  "en": "So you came to this world, too, {c23.k22}. But those clothes..."
+ },
+ "s225:206": {
+  "src": "f79a320914",
+  "en": "Yeah, it's already been over three years since I came here."
+ },
+ "s225:207": {
+  "src": "e5b30e80e9",
+  "en": "You guys don't seem to have changed much."
+ },
+ "s225:208": {
+  "src": "271817ac43",
+  "en": "Hey! You people over there. Cease this racket."
+ },
+ "s225:209": {
+  "src": "d37e29c2ff",
+  "en": "His Majesty's procession is passing. Be silent."
+ },
+ "s225:210": {
+  "src": "a31d53113b",
+  "en": "Man, it's way too noisy here. Shall we get away from this for a bit?"
+ },
+ "s225:211": {
+  "src": "68ee6243af",
+  "en": "I guess we can settle down a little, now that we've come this far."
+ },
+ "s225:212": {
+  "src": "83e04686be",
+  "en": "It looks like you've got a whole crowd with you. Who are they?"
+ },
+ "s225:213": {
+  "src": "77a2397f96",
+  "en": "We got away from the crowd, and I introduced {c23.k22} to everyone."
+ },
+ "s225:214": {
+  "src": "009f23aab1",
+  "en": "That he was {c23.k26}'s brother, and my childhood friend, and that we'd been separated when we came to this world."
+ },
+ "s225:215": {
+  "src": "bdff1ff952",
+  "en": "I explained to {c23.k22} about the {w476} and the {w480}."
+ },
+ "s225:216": {
+  "src": "f571adeaa2",
+  "en": "Fighting {w30} and sealing them would be unthinkable in our own world, but {c23.k22} accepted it readily."
+ },
+ "s225:217": {
+  "src": "9ac568b692",
+  "en": "Maybe he'd gotten used to strange things, after being in this world for so long."
+ },
+ "s225:218": {
+  "src": "d08ceb62b8",
+  "en": "And you're one of the {w480}, too, {c23.k22}."
+ },
+ "s225:219": {
+  "src": "8b7f9546e6",
+  "en": "Huh, is that so?"
+ },
+ "s225:220": {
+  "src": "e4954aa3a8",
+  "en": "I can't believe that the {w480} would come together in a place like this..."
+ },
+ "s225:221": {
+  "src": "a6e9936ce2",
+  "en": "{c23.k22} is {w500}, who has the {w486} of the {w492}."
+ },
+ "s225:222": {
+  "src": "40ef562900",
+  "en": "One of the {w480} who receives the blessing of {w496}, as {c23.k23} does."
+ },
+ "s225:223": {
+  "src": "a6e9936ce2",
+  "en": "{c23.k22} is {w500}, who has the {w486} of the {w492}."
+ },
+ "s225:224": {
+  "src": "40ef562900",
+  "en": "One of the {w480} who receives the blessing of {w496}, as {c23.k23} does."
+ },
+ "s225:225": {
+  "src": "41d0ca3c5e",
+  "en": "I see. There's no way that I'd be the only one of {w496}."
+ },
+ "s225:226": {
+  "src": "35b29ad343",
+  "en": "Heaven... and Earth? What's that?"
+ },
+ "s225:227": {
+  "src": "aa58300ebc",
+  "en": "The other {w480} are divided into Heaven and Earth, too, and receive the blessings of the {w463}."
+ },
+ "s225:228": {
+  "src": "82a39fa67a",
+  "en": "You're the same as me-- one of the {w480} who receive the blessing of {w496}."
+ },
+ "s225:229": {
+  "src": "f13be9254d",
+  "en": "I don't get the complicated stuff, but you're the one I'm paired up with, right?"
+ },
+ "s225:230": {
+  "src": "b3d266b081",
+  "en": "Then let's get along, as fellow {w496}. Good to meet you, {c23.k23}."
+ },
+ "s225:231": {
+  "src": "985ff5b967",
+  "en": "Yeah. Heaven and {w501}, huh...? I'm still not used to it."
+ }
+}

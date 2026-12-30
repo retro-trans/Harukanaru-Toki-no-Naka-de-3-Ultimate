@@ -1,0 +1,730 @@
+{
+ "s228:0": {
+  "src": "242593194f",
+  "en": "{c23.k42}! This is the {w30} we just told you about!"
+ },
+ "s228:1": {
+  "src": "70a4c14497",
+  "en": "Wh-What are you doing here?!"
+ },
+ "s228:2": {
+  "src": "13394ad67e",
+  "en": "(...What should I do? ...I have to do something.)"
+ },
+ "s228:3": {
+  "src": "8bfdd02325",
+  "en": "By the time we got back to the inn, the sun had almost set."
+ },
+ "s228:4": {
+  "src": "d05856fd50",
+  "en": "I'd had to explain from the start how {c23.k31} had grown each time we met up with someone, so it took longer than I'd expected."
+ },
+ "s228:5": {
+  "src": "050dd45f36",
+  "en": "We decided to look for word of the {w30} that had escaped us on the {w88} the next day, and to rest for now."
+ },
+ "s228:6": {
+  "src": "3c7fe51b3c",
+  "en": "M... Mmm..."
+ },
+ "s228:7": {
+  "src": "6fe32d039a",
+  "en": "Good morning. It looks like you slept well."
+ },
+ "s228:8": {
+  "src": "dd52ecb6fd",
+  "en": "Oh, good morning, {c23.k30}. Did I oversleep?"
+ },
+ "s228:9": {
+  "src": "8c87b91d3f",
+  "en": "It's all right. It's been a while since we stayed at an inn, so everyone's taking it easy."
+ },
+ "s228:10": {
+  "src": "2fd864d55a",
+  "en": "They say we'll talk about what to do next after breakfast."
+ },
+ "s228:11": {
+  "src": "84edab046b",
+  "en": "How should we look for the {w30} that's flooding the {w88}?"
+ },
+ "s228:12": {
+  "src": "10e48191d4",
+  "en": "We haven't had a single clue since it escaped downstream, after all."
+ },
+ "s228:13": {
+  "src": "404537658e",
+  "en": "I happened to overhear this in the town of {w95} yesterday."
+ },
+ "s228:14": {
+  "src": "0ef324503e",
+  "en": "It sounds like the {w88} is still flooding."
+ },
+ "s228:15": {
+  "src": "1584b6707d",
+  "en": "So it will not subside unless we seal that {w30}, after all."
+ },
+ "s228:16": {
+  "src": "eb9f8e1226",
+  "en": "But going around the town of {w95} asking people isn't very efficient."
+ },
+ "s228:17": {
+  "src": "a113aa6822",
+  "en": "I found that out when we looked for {c23.k31} yesterday."
+ },
+ "s228:18": {
+  "src": "0928d4dd43",
+  "en": "It'll be hard to gather information in this town."
+ },
+ "s228:19": {
+  "src": "9c7b83422e",
+  "en": "Hey, you're all up early. Have you decided what to do today?"
+ },
+ "s228:20": {
+  "src": "0acf5f762f",
+  "en": "Good morning, {c23.k24}. Is your morning walk over?"
+ },
+ "s228:21": {
+  "src": "1e9eded5cf",
+  "en": "If you heard anything good, would you tell us?"
+ },
+ "s228:22": {
+  "src": "5bc6dcf7db",
+  "en": "Nope. Nothing that I need to tell you, anyway."
+ },
+ "s228:23": {
+  "src": "02122e929a",
+  "en": "It sounds livelier than usual outside, so I thought that something was going on. Was I mistaken?"
+ },
+ "s228:24": {
+  "src": "871044a99c",
+  "en": "I was sure that {c23.k42} had arrived."
+ },
+ "s228:25": {
+  "src": "ca29620516",
+  "en": "See? You know already, so don't bother asking..."
+ },
+ "s228:26": {
+  "src": "289b3f84fb",
+  "en": "It's important to make sure."
+ },
+ "s228:27": {
+  "src": "c41c919c84",
+  "en": "{c23.k42} is headed for {w324}, too, isn't he?"
+ },
+ "s228:28": {
+  "src": "e536ab4c35",
+  "en": "Maybe we'd better tell him about the {w30}, and warn him."
+ },
+ "s228:29": {
+  "src": "92e10d6852",
+  "en": "It would be bad if anything happened to His Majesty on his pilgrimage to {w48}."
+ },
+ "s228:30": {
+  "src": "2db1bad27e",
+  "en": "It'd cause trouble for the people of {w48}, too."
+ },
+ "s228:31": {
+  "src": "eec026b111",
+  "en": "You just don't want to upset things between the {w245} and the {w654}, do you?"
+ },
+ "s228:32": {
+  "src": "6e86479897",
+  "en": "It does no harm to anyone. Shall we go, then?"
+ },
+ "s228:33": {
+  "src": "07e532ba2c",
+  "en": "Phew... {w95} at last."
+ },
+ "s228:34": {
+  "src": "950307b457",
+  "en": "You there, commoner. Tell us of a place that is fit for His Majesty to rest in."
+ },
+ "s228:35": {
+  "src": "51a49c032b",
+  "en": "I'm only a fisherman. I don't know about anything so grand."
+ },
+ "s228:36": {
+  "src": "70d5e2d7dd",
+  "en": "What?! You are in the presence of His Majesty. Show some respect!"
+ },
+ "s228:37": {
+  "src": "3dabe2cfa1",
+  "en": "It matters not. I shall amuse myself in {w95} later. For now, I wish to press on."
+ },
+ "s228:38": {
+  "src": "4f5202c013",
+  "en": "But they say that the {w88} is still in flood."
+ },
+ "s228:39": {
+  "src": "ea70e7c958",
+  "en": "That is so, Your Majesty. Even if we press on, we cannot cross to {w254}."
+ },
+ "s228:40": {
+  "src": "60c9c2b6e4",
+  "en": "...Hm? Well, well. Here comes someone amusing."
+ },
+ "s228:41": {
+  "src": "8661ae669e",
+  "en": "I may be able to kill the time until we cross to {w254}."
+ },
+ "s228:42": {
+  "src": "38583c5814",
+  "en": "{c23.k42}, we heard that you had come to {w95}, and came to pay our respects."
+ },
+ "s228:43": {
+  "src": "3d300610fa",
+  "en": "What a coincidence, {c23.k23}. To think that I would meet you in the wide land of {w48}."
+ },
+ "s228:44": {
+  "src": "6b469c4997",
+  "en": "It is my greatest honor to stand in Your Majesty's presence here in {w95}."
+ },
+ "s228:45": {
+  "src": "8b883a7e3d",
+  "en": "I need no stiff greetings."
+ },
+ "s228:46": {
+  "src": "8332355646",
+  "en": "This is not the {w258} in {w46}. There is no one here to nag."
+ },
+ "s228:47": {
+  "src": "05535e0c8f",
+  "en": "Besides... You, too, seem to be taking a rest from being general of the {w245}."
+ },
+ "s228:48": {
+  "src": "46b8d3e95f",
+  "en": "Pardon...? Even now, I am under orders from {w278}--"
+ },
+ "s228:49": {
+  "src": "694664c3d0",
+  "en": "Then what of the girl behind you?"
+ },
+ "s228:50": {
+  "src": "ad32bd936e",
+  "en": "Is it not a pleasure trip to {w48} with your betrothed?"
+ },
+ "s228:51": {
+  "src": "27e83b0628",
+  "en": "{c18}W-Well... That is...{c19}"
+ },
+ "s228:52": {
+  "src": "9f4cd60fc5",
+  "en": "Lady {c21}-- was it not? I am glad to see you in good health."
+ },
+ "s228:53": {
+  "src": "c67b0eb8db",
+  "en": "To go to {w48} together... What a loving couple you are."
+ },
+ "s228:54": {
+  "src": "d4e6fd18f1",
+  "en": "--Ngh!! No, that's not..."
+ },
+ "s228:55": {
+  "src": "d4e6fd18f1",
+  "en": "--Ngh!! No, that's not..."
+ },
+ "s228:56": {
+  "src": "305420ea20",
+  "en": "What is it? The two of you, with such faces."
+ },
+ "s228:57": {
+  "src": "94972bb23f",
+  "en": "N-No... It is embarrassing to be praised by Your Majesty."
+ },
+ "s228:58": {
+  "src": "593bf302f1",
+  "en": "Play along, will you?!"
+ },
+ "s228:59": {
+  "src": "bd9730884d",
+  "en": "I know, you don't have to tell me!!"
+ },
+ "s228:60": {
+  "src": "680d03fb90",
+  "en": "Y-You're embarrassing me, so please don't tease me too much."
+ },
+ "s228:61": {
+  "src": "1d112ac424",
+  "en": "My, my. Young love is a fine thing, so fresh and innocent."
+ },
+ "s228:62": {
+  "src": "d80886c9f3",
+  "en": "Even the {w477}, who is rumored to cut down {w30}, is blushing."
+ },
+ "s228:63": {
+  "src": "c122f21edf",
+  "en": "Then who are the two girls behind you?"
+ },
+ "s228:64": {
+  "src": "3b0700380b",
+  "en": "To go to {w48} with two such lovely girls... I am most envious."
+ },
+ "s228:65": {
+  "src": "04b4811df3",
+  "en": "With all due respect, I am not what Your Majesty takes me for."
+ },
+ "s228:66": {
+  "src": "5302a0f7cd",
+  "en": "Please do not jest with me."
+ },
+ "s228:67": {
+  "src": "c57c210bf4",
+  "en": "I see... Hehe, a strong will is charming, too."
+ },
+ "s228:68": {
+  "src": "2e15bdd071",
+  "en": "I beg your pardon for my sister's rudeness. She has taken her vows, and is a {w272} now."
+ },
+ "s228:69": {
+  "src": "7c437152c2",
+  "en": "I am {w377}, {w296} of the {w245}."
+ },
+ "s228:70": {
+  "src": "805bf17e5c",
+  "en": "And this is the {w477}, who is with the {w245}."
+ },
+ "s228:71": {
+  "src": "bad747dc8a",
+  "en": "I'm {c20} {c21}."
+ },
+ "s228:72": {
+  "src": "2e3515b9b5",
+  "en": "So you are the {w477} who was with {c23.k23} when he took {w53}."
+ },
+ "s228:73": {
+  "src": "70492a5322",
+  "en": "I have heard the rumors of you."
+ },
+ "s228:74": {
+  "src": "cdece746cf",
+  "en": "They say that you did great deeds in the last battle, and sealed many of the {w244} {w30}."
+ },
+ "s228:75": {
+  "src": "19f6e84cd2",
+  "en": "A maiden like this, cutting down {w30}... It must be a beautiful, divine sight indeed."
+ },
+ "s228:76": {
+  "src": "c984d27e82",
+  "en": "I would dearly like to see it, if I have the chance."
+ },
+ "s228:77": {
+  "src": "aba9006d34",
+  "en": "O-Okay..."
+ },
+ "s228:78": {
+  "src": "7c4606e662",
+  "en": "But to go to {w48} with not only {c23.k23}, but the {w479} and the {w296}, too..."
+ },
+ "s228:79": {
+  "src": "b269a09773",
+  "en": "{w47} seems to be counting on the blessings of {w48} as well."
+ },
+ "s228:80": {
+  "src": "a8efd2ece6",
+  "en": "Is all well with the {w698} in {w47}?"
+ },
+ "s228:81": {
+  "src": "c23c396338",
+  "en": "{c18}--Yes, Your Majesty.{c19}"
+ },
+ "s228:82": {
+  "src": "42fa181038",
+  "en": "But you must be having a hard time of it, too."
+ },
+ "s228:83": {
+  "src": "9cd65570b6",
+  "en": "To be kept from your pilgrimage to {w48} by a river..."
+ },
+ "s228:84": {
+  "src": "fdf033fe75",
+  "en": "There is something that I wish to tell Your Majesty about that."
+ },
+ "s228:85": {
+  "src": "f1bd06067a",
+  "en": "This flooding of the {w88} is no ordinary flood. It is the work of an {w30}."
+ },
+ "s228:86": {
+  "src": "95ac4995e9",
+  "en": "The work of an {w30}-- you say?"
+ },
+ "s228:87": {
+  "src": "2d67e49d61",
+  "en": "It is true that the waters rise strangely, but I wonder about blaming everything on {w30}."
+ },
+ "s228:88": {
+  "src": "aa1298cdea",
+  "en": "No, it really is the work of an {w30}."
+ },
+ "s228:89": {
+  "src": "447d977b72",
+  "en": "You're going to {w324} too, aren't you, {c23.k42}?"
+ },
+ "s228:90": {
+  "src": "cf6c995e16",
+  "en": "If you try to force your way across, you might be attacked by the {w30}."
+ },
+ "s228:91": {
+  "src": "dca3eb6efb",
+  "en": "Oh? Even {c23.k21} says that it is the work of an {w30}."
+ },
+ "s228:92": {
+  "src": "3032c565b0",
+  "en": "Then perhaps I had better take some care."
+ },
+ "s228:93": {
+  "src": "7c07c8b9a2",
+  "en": "Your Majesty, never mind such frightful talk...",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s228:94": {
+  "src": "1989e3fe22",
+  "en": "Do tell me something more amusing."
+ },
+ "s228:95": {
+  "src": "629290e064",
+  "en": "I know. Even while we are held up here, it would be a waste not to enjoy ourselves."
+ },
+ "s228:96": {
+  "src": "7d3fe8fcce",
+  "en": "That {w41}... It can't be--"
+ },
+ "s228:97": {
+  "src": "f3e695695d",
+  "en": "You people are..."
+ },
+ "s228:98": {
+  "src": "e233b1abc8",
+  "en": "What, do you know each other?"
+ },
+ "s228:99": {
+  "src": "17903ed603",
+  "en": "With so many coincidences, {w48} seems to be a smaller land than one would think."
+ },
+ "s228:100": {
+  "src": "80eb99fd1f",
+  "en": "This woman was wounded and suffering when I happened to pass by."
+ },
+ "s228:101": {
+  "src": "2dadb9c034",
+  "en": "I took pity on her, and brought her along."
+ },
+ "s228:102": {
+  "src": "f102a88fd9",
+  "en": "She has such a fine voice when she sings... It was a good find."
+ },
+ "s228:103": {
+  "src": "0b7179b0ca",
+  "en": "I shall have her sing for you, too, if there is a chance."
+ },
+ "s228:104": {
+  "src": "977b6be2e2",
+  "en": "Oh... Please stop. You embarrass me..."
+ },
+ "s228:105": {
+  "src": "95132140fc",
+  "en": "Besides, I am afraid of warriors, and people who carry weapons."
+ },
+ "s228:106": {
+  "src": "a92c749de7",
+  "en": "(She's acting like an ordinary person, but...)"
+ },
+ "s228:107": {
+  "src": "c5c56ce9d9",
+  "en": "(I knew it. She's that {w30} we met at the {w88}!)"
+ },
+ "s228:108": {
+  "src": "e55e9aa382",
+  "en": "--You say that this woman is an {w30}?"
+ },
+ "s228:109": {
+  "src": "3dc041a869",
+  "en": "Hey! How dare you be so rude to His Majesty's favorite?!"
+ },
+ "s228:110": {
+  "src": "43cdaab07e",
+  "en": "(Whoa... Did I say something I shouldn't have?)"
+ },
+ "s228:111": {
+  "src": "f8f933c0bf",
+  "en": "(But... I can't let an {w30} go, here and now--)"
+ },
+ "s228:112": {
+  "src": "0035c7f8d3",
+  "en": "You. Show your true form!"
+ },
+ "s228:113": {
+  "src": "35156cb171",
+  "en": "Aah... To wear a sword and threaten me so, though you are a woman..."
+ },
+ "s228:114": {
+  "src": "4d03807199",
+  "en": "How frightening. Please protect me, Your Majesty.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s228:115": {
+  "src": "60812dd213",
+  "en": "I know. Leave it to me, and there is no need to be so afraid."
+ },
+ "s228:116": {
+  "src": "5faed8aee2",
+  "en": "You are in my presence. {c23.k21}, put away that dangerous thing."
+ },
+ "s228:117": {
+  "src": "7965795339",
+  "en": "...{c23.k42}, that woman is--"
+ },
+ "s228:118": {
+  "src": "5b611a40ff",
+  "en": "Come... I know that you are worried that I amuse myself too much."
+ },
+ "s228:119": {
+  "src": "539a4fb7c3",
+  "en": "But to call a woman with no family an {w30} is too heartless."
+ },
+ "s228:120": {
+  "src": "46c31a712e",
+  "en": "...Yes. Though it was for Your Majesty's sake, we went a little too far."
+ },
+ "s228:121": {
+  "src": "78ba78f738",
+  "en": "{c23.k23}!"
+ },
+ "s228:122": {
+  "src": "db9abdcba5",
+  "en": "I know. But wait, for now."
+ },
+ "s228:123": {
+  "src": "cf4a87f254",
+  "en": "She's really playing the graceful princess..."
+ },
+ "s228:124": {
+  "src": "2a13b49349",
+  "en": "Any ordinary guy would be taken in just like that, I guess."
+ },
+ "s228:125": {
+  "src": "15eab8d11c",
+  "en": "She, too, was thinking of Your Majesty. I beg you to forgive her rudeness."
+ },
+ "s228:126": {
+  "src": "e7852cccfa",
+  "en": "It is all right. I am used to hearing complaints."
+ },
+ "s228:127": {
+  "src": "f5f5a26bdf",
+  "en": "I have been told a great deal about my amusements, ever since I was young."
+ },
+ "s228:128": {
+  "src": "731422127e",
+  "en": "Though I never mended my ways in the least, whatever they said."
+ },
+ "s228:129": {
+  "src": "b929748451",
+  "en": "Oh, so you have always been mischievous."
+ },
+ "s228:130": {
+  "src": "84b6cd6fa8",
+  "en": "I would have liked to meet the Majesty of those days, too.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s228:131": {
+  "src": "2e40c5f974",
+  "en": "...You can only wear that disguise for so long."
+ },
+ "s228:132": {
+  "src": "746e4e4d9f",
+  "en": "Come to think of it, I do not like {w272}s, either. They are so gloomy."
+ },
+ "s228:133": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s228:134": {
+  "src": "61ca82a595",
+  "en": "Oh... Is it wrong of me to be here?"
+ },
+ "s228:135": {
+  "src": "059e4247a5",
+  "en": "(To think that an {w30} has won over {c23.k42}... We can't touch her.)"
+ },
+ "s228:136": {
+  "src": "1a448199e5",
+  "en": "{c23.k21}, shall we settle this here and now?"
+ },
+ "s228:137": {
+  "src": "3a21bfe9bf",
+  "en": "But, {c23.k29}, is it all right to seal her all of a sudden?"
+ },
+ "s228:138": {
+  "src": "13984d49bb",
+  "en": "No, that would be..."
+ },
+ "s228:139": {
+  "src": "0d0d30a60d",
+  "en": "If we hurt His Majesty's favorite without leave, it would put {c23.k21} in a bad position."
+ },
+ "s228:140": {
+  "src": "9c45ca9224",
+  "en": "{c23.k29}, could you put away your sword for now?"
+ },
+ "s228:141": {
+  "src": "14ab1e65bf",
+  "en": "{c23.k29}, let's wait for the next chance."
+ },
+ "s228:142": {
+  "src": "e602bca4ce",
+  "en": "Very well. If that is your choice."
+ },
+ "s228:143": {
+  "src": "3305e46f54",
+  "en": "I wondered what you were whispering about... You even have one of the {w379} of legend with you."
+ },
+ "s228:144": {
+  "src": "b20cee1dfd",
+  "en": "What an amusing company. Is this, too, the doing of {c23.k21}?"
+ },
+ "s228:145": {
+  "src": "1721f2c8b4",
+  "en": "(But I can't rush this. I have to stay calm now.)"
+ },
+ "s228:146": {
+  "src": "f8d0d62cad",
+  "en": "It's frustrating. ...We can't touch that {w30} until it shows its true nature."
+ },
+ "s228:147": {
+  "src": "ebb5a05719",
+  "en": "If we don't hurry, {c23.k42} and the others might be attacked, too..."
+ },
+ "s228:148": {
+  "src": "aeb54b0476",
+  "en": "That {w30} has not tried to attack {c23.k42} until now."
+ },
+ "s228:149": {
+  "src": "fa4ff017fb",
+  "en": "There is time. You need not hurry. {c23.k21} can catch the good turn of the stars."
+ },
+ "s228:150": {
+  "src": "bc8e490636",
+  "en": "The good turn of the stars... Yeah, you're right. Let's believe in that, and wait for now."
+ },
+ "s228:151": {
+  "src": "fefe47f63b",
+  "en": "I'm sorry. We frightened a lady by carrying our weapons."
+ },
+ "s228:152": {
+  "src": "c75a5dd2c8",
+  "en": "You must have been through something terrible."
+ },
+ "s228:153": {
+  "src": "831a1b9edc",
+  "en": "If your wound still hurts, shall I bring you some medicine?"
+ },
+ "s228:154": {
+  "src": "82d21d7196",
+  "en": "N-No. It no longer hurts. Thank you for your concern."
+ },
+ "s228:155": {
+  "src": "c2c517fb47",
+  "en": "Your Majesty, I do not much like the smell of the sea.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s228:156": {
+  "src": "78ed162e92",
+  "en": "Let us go on soon."
+ },
+ "s228:157": {
+  "src": "229317f424",
+  "en": "Oh, is that so?"
+ },
+ "s228:158": {
+  "src": "60be08af31",
+  "en": "Then I shall press on."
+ },
+ "s228:159": {
+  "src": "6ff8d6123d",
+  "en": "I mean to take lodgings at {w94}, until the {w88} can be crossed."
+ },
+ "s228:160": {
+  "src": "9c0703b3ec",
+  "en": "It was most amusing to meet you. You may come and visit me at any time."
+ },
+ "s228:161": {
+  "src": "cbd18d2fd8",
+  "en": "They're gone."
+ },
+ "s228:162": {
+  "src": "989b5fa151",
+  "en": "Well, what shall we do...?"
+ },
+ "s228:163": {
+  "src": "47473765b7",
+  "en": "If she's won {c23.k42}'s trust to that extent, it's dangerous to touch her."
+ },
+ "s228:164": {
+  "src": "c60e35cc98",
+  "en": "But she's an {w30}. I can't just leave a thing that defiles {w48} alone."
+ },
+ "s228:165": {
+  "src": "61cc7a6c38",
+  "en": "Yeah. There's no telling when she'll attack people again."
+ },
+ "s228:166": {
+  "src": "1715444df6",
+  "en": "First, we must show that she is an {w30}."
+ },
+ "s228:167": {
+  "src": "0408c33eb8",
+  "en": "Unless they see a sign with their own eyes, they will not believe that one in human form is an {w30}."
+ },
+ "s228:168": {
+  "src": "08b4645865",
+  "en": "Yes... That is so."
+ },
+ "s228:169": {
+  "src": "ffea4aeda6",
+  "en": "Then we have to reveal that woman's true nature before {c23.k42}'s eyes, {c23.k29}."
+ },
+ "s228:170": {
+  "src": "1eaddbf339",
+  "en": "Yes."
+ },
+ "s228:171": {
+  "src": "e220a41b3d",
+  "en": "But... how can we reveal her true nature?"
+ },
+ "s228:172": {
+  "src": "4e59dea366",
+  "en": "We know almost nothing about that {w30}, except that it defiles the river..."
+ },
+ "s228:173": {
+  "src": "46108d93db",
+  "en": "We have to find out more... like a weakness or something."
+ },
+ "s228:174": {
+  "src": "af05f8c04c",
+  "en": "He said that he'd be staying at {w94} for a while."
+ },
+ "s228:175": {
+  "src": "b1b7c40b1a",
+  "en": "We've been invited, too, so why don't we go and see him?"
+ },
+ "s228:176": {
+  "src": "6efa2644af",
+  "en": "We might be able to find out something like a weakness."
+ },
+ "s228:177": {
+  "src": "bf2615c460",
+  "en": "You're right. Let's go and see {c23.k42} and that {w41} once more."
+ },
+ "s228:178": {
+  "src": "91b768fee2",
+  "en": "Let's go to {w94}, and see the {w268} once more."
+ }
+}

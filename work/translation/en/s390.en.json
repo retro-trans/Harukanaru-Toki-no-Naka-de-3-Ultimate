@@ -1,0 +1,526 @@
+{
+ "s390:0": {
+  "src": "c75c7b6a8a",
+  "en": "That's a lie. I don't believe it. ...I don't want to."
+ },
+ "s390:1": {
+  "src": "930dd700ff",
+  "en": "If he fell into the sea... I'm sure he's fine."
+ },
+ "s390:2": {
+  "src": "63cc09cddc",
+  "en": "...I'll go and look. I have to find {c23.k29}."
+ },
+ "s390:3": {
+  "src": "d2f8b7395e",
+  "en": "I'll save {c23.k29}. I definitely can't go home."
+ },
+ "s390:4": {
+  "src": "5ff01c5bf0",
+  "en": "I won't accept a fate like this. ...I'll write over it."
+ },
+ "s390:5": {
+  "src": "edb85c7f51",
+  "en": "...I'm sure that I should go home to my own world."
+ },
+ "s390:6": {
+  "src": "9f8ac5474b",
+  "en": "We went home from {w50} to {w46}, and what awaited us was war with the {w244}."
+ },
+ "s390:7": {
+  "src": "308baed3f6",
+  "en": "The {w245} army led by {c23.k23} beat the {w244} at {w54} and {w55}... and ended the war in no time at all."
+ },
+ "s390:8": {
+  "src": "1b610cfd03",
+  "en": "All through that war, I couldn't do anything. ...They wouldn't let me."
+ },
+ "s390:9": {
+  "src": "7b47dcd4e0",
+  "en": "I want to split the army in two for the attack on {w54}."
+ },
+ "s390:10": {
+  "src": "1a0cd3114f",
+  "en": "First, the cavalry will head for the {w122}, with me in command."
+ },
+ "s390:11": {
+  "src": "d7620d96e3",
+  "en": "And I'll lead the other unit, and be the decoy, right?"
+ },
+ "s390:12": {
+  "src": "6b4a0af33e",
+  "en": "Everyone but {c23.k23} and {c23.k25} will stay behind with me, and guard the camp."
+ },
+ "s390:13": {
+  "src": "2ac5089737",
+  "en": "Is it all right if we don't fight the {w30}?"
+ },
+ "s390:14": {
+  "src": "76378b8eca",
+  "en": "..."
+ },
+ "s390:15": {
+  "src": "5dce6f4915",
+  "en": "It looks like the {w244} mean to use {w30} to throw our rear into chaos."
+ },
+ "s390:16": {
+  "src": "de3e15fc7e",
+  "en": "It's the same plan as in the battle at {w52}."
+ },
+ "s390:17": {
+  "src": "17104aa0a4",
+  "en": "That's right. That's exactly why I want everyone to stay at this camp..."
+ },
+ "s390:18": {
+  "src": "3c209c2908",
+  "en": "and lie in wait for the {w30}, right?"
+ },
+ "s390:19": {
+  "src": "32f560b75c",
+  "en": "Leave this camp to us, {c23.k23}, and attack as hard as you can."
+ },
+ "s390:20": {
+  "src": "a0092d8718",
+  "en": "Yeah. {c23.k27}, {c23.k21}, I'm leaving this place to you."
+ },
+ "s390:21": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s390:22": {
+  "src": "3b78252064",
+  "en": "... In the end, the {w244}'s {w30} never attacked, did they?"
+ },
+ "s390:23": {
+  "src": "f7c2625fe0",
+  "en": "Oh, uh, yeah... You're right. Maybe it was false information."
+ },
+ "s390:24": {
+  "src": "dd8820edaa",
+  "en": "But isn't it for the best? We won without having to fight."
+ },
+ "s390:25": {
+  "src": "47bab780bf",
+  "en": "Maybe so, but... somehow..."
+ },
+ "s390:26": {
+  "src": "5a48c60d14",
+  "en": "(What is this? Something feels wrong...)"
+ },
+ "s390:27": {
+  "src": "facf209fdb",
+  "en": "About the decisive battle at {w55}."
+ },
+ "s390:28": {
+  "src": "9fdae46d80",
+  "en": "It seems that the {w244} have a plan to let {c23.k41} escape by land from the fort on {w131}."
+ },
+ "s390:29": {
+  "src": "d6cc8cd049",
+  "en": "...I can't spare that many soldiers, but I want all of you to head for {w131} by land."
+ },
+ "s390:30": {
+  "src": "41550e3a4f",
+  "en": "Senpai, we'll reach {w130} soon."
+ },
+ "s390:31": {
+  "src": "38c63f8a41",
+  "en": "{w131} is just ahead. Please be careful."
+ },
+ "s390:32": {
+  "src": "78e4f1b179",
+  "en": "...Something's strange. There were hardly any enemies on the way here..."
+ },
+ "s390:33": {
+  "src": "7604f9a9fe",
+  "en": "What? That war cry just now..."
+ },
+ "s390:34": {
+  "src": "f8125e03d6",
+  "en": "All the warships out at sea are flying white flags. They look like {w245} ships..."
+ },
+ "s390:35": {
+  "src": "046b21e4b4",
+  "en": "...What does it mean?"
+ },
+ "s390:36": {
+  "src": "6e58190587",
+  "en": "Was the battle at {w55} settled before we got here...?"
+ },
+ "s390:37": {
+  "src": "6e7dffde56",
+  "en": "At {w54}, and at {w55}, too... I was somewhere far from the battlefield."
+ },
+ "s390:38": {
+  "src": "83c99bd4a2",
+  "en": "Even without me... without the {w477}, the {w245} beat the {w244} with ease."
+ },
+ "s390:39": {
+  "src": "efc2f34bdf",
+  "en": "Just as at {w53}... they say that a phantom {w379}-- an assassin who wasn't human-- threw the {w244} camps into chaos."
+ },
+ "s390:40": {
+  "src": "fe12e9ba8b",
+  "en": "{c23.k29} ended this war all by himself."
+ },
+ "s390:41": {
+  "src": "b9e9d89fb1",
+  "en": "I haven't seen {c23.k29} since that time."
+ },
+ "s390:42": {
+  "src": "23aabbfcea",
+  "en": "...I don't understand. Is this the fate that {c23.k29} said he'd see through?"
+ },
+ "s390:43": {
+  "src": "46cbe57327",
+  "en": "{c23.k21}. Go home to the place where you belong."
+ },
+ "s390:44": {
+  "src": "a8497eabc1",
+  "en": "The place where I belong... Maybe it's time to go home."
+ },
+ "s390:45": {
+  "src": "c685964a5f",
+  "en": "There's nothing left in this world that I should do... or that I can do."
+ },
+ "s390:46": {
+  "src": "12f1ebc79c",
+  "en": "The {w244} have perished, and the {w30} are gone, too."
+ },
+ "s390:47": {
+  "src": "b4dcb3a8e0",
+  "en": "I'm sure that {w10} will get his power back, too."
+ },
+ "s390:48": {
+  "src": "b25b33acac",
+  "en": "It's over now. The role of {c20} {c21}... as the {w477}."
+ },
+ "s390:49": {
+  "src": "4a1497bbe5",
+  "en": "It's kind of strange... I didn't do anything..."
+ },
+ "s390:50": {
+  "src": "2adef842b3",
+  "en": "...{c23.k21}."
+ },
+ "s390:51": {
+  "src": "039bd4f40d",
+  "en": "Oh, sorry. My mind was wandering. What is it?"
+ },
+ "s390:52": {
+  "src": "ccca1cca42",
+  "en": "{c23.k40} says that she has something to talk to you about."
+ },
+ "s390:53": {
+  "src": "43adf03c42",
+  "en": "{c23.k40} does? ...Why in the world?"
+ },
+ "s390:54": {
+  "src": "cbada00a4c",
+  "en": "It seems that there's something she wants to give you."
+ },
+ "s390:55": {
+  "src": "4e41c146a4",
+  "en": "I wonder what it is..."
+ },
+ "s390:56": {
+  "src": "ab069badb7",
+  "en": "Anyway, I'll meet her. Can you show me the way?"
+ },
+ "s390:57": {
+  "src": "e552a6bce4",
+  "en": "Of course. She's still on the {w285}. Let's go."
+ },
+ "s390:58": {
+  "src": "c97d701fc8",
+  "en": "Are you {c23.k40}...?"
+ },
+ "s390:59": {
+  "src": "6a74a1d888",
+  "en": "... You are the {w479} of the {w245}... the {w477}, are you not?"
+ },
+ "s390:60": {
+  "src": "47ebd96c0b",
+  "en": "Th-Thank you..."
+ },
+ "s390:61": {
+  "src": "b7df735b1f",
+  "en": "Thank you for coming. I thought that I must tell you."
+ },
+ "s390:62": {
+  "src": "d655da7664",
+  "en": "How the {w244} came to their end-- you, whom that {c23.k29} thought of to the very last..."
+ },
+ "s390:63": {
+  "src": "081d81cc15",
+  "en": "When you say an {w379}... do you mean {c23.k29}? What do you mean?"
+ },
+ "s390:64": {
+  "src": "e080226f11",
+  "en": "...I, too, still feel as if I were dreaming."
+ },
+ "s390:65": {
+  "src": "ca285f095e",
+  "en": "In the middle of the battle, {c23.k29} appeared on this {w285}... before {c23.k36}."
+ },
+ "s390:66": {
+  "src": "1e23f00680",
+  "en": "It was a strange sight, and yet, since the one who appeared was not human, it seemed fitting somehow..."
+ },
+ "s390:67": {
+  "src": "169a5b2c66",
+  "en": "{c23.k29} challenged {c23.k36} to single combat, and {c23.k36} accepted."
+ },
+ "s390:68": {
+  "src": "74e2f34cff",
+  "en": "{c23.k36}, too... must never have thought that it would end like that..."
+ },
+ "s390:69": {
+  "src": "9154c62e69",
+  "en": "End like that...? Which one of them won?"
+ },
+ "s390:70": {
+  "src": "2e7ead76fb",
+  "en": "No one won. The two of them... struck each other down, ...and into the sea--"
+ },
+ "s390:71": {
+  "src": "16c4bbf110",
+  "en": "--{c23.k29}... in single combat... into the sea?"
+ },
+ "s390:72": {
+  "src": "6b3e85ff61",
+  "en": "He was dear to you, was he not? How I wish that I could tell you it was a lie..."
+ },
+ "s390:73": {
+  "src": "2c898f20a6",
+  "en": "But... it is the truth."
+ },
+ "s390:74": {
+  "src": "1574ca7511",
+  "en": "No, I don't want to believe it. I don't want to hear it!"
+ },
+ "s390:75": {
+  "src": "442ec69e5d",
+  "en": "I don't want to believe it, {c23.k30}, I don't want to..."
+ },
+ "s390:76": {
+  "src": "a2f57f7d15",
+  "en": "...With wounds like those, I cannot think that he was saved..."
+ },
+ "s390:77": {
+  "src": "3ef08bd5bd",
+  "en": "No... That can't be true."
+ },
+ "s390:78": {
+  "src": "50b71ab271",
+  "en": "{c23.k29} wouldn't disappear like that!"
+ },
+ "s390:79": {
+  "src": "f8db74fc57",
+  "en": "No, {c23.k21}, where are you going?"
+ },
+ "s390:80": {
+  "src": "830dacd52c",
+  "en": "I'm going to look for {c23.k29}, of course."
+ },
+ "s390:81": {
+  "src": "8732d3bf66",
+  "en": "{c23.k30}, could you tell {c23.k23} that for me? That I'll find {c23.k29}, and come home."
+ },
+ "s390:82": {
+  "src": "0a1fb8ca9e",
+  "en": "{c23.k21}, you can't. What {c23.k40} said is true..."
+ },
+ "s390:83": {
+  "src": "57a8f5c06c",
+  "en": "We've been looking for him ever since the battle ended, but..."
+ },
+ "s390:84": {
+  "src": "329aabe893",
+  "en": "the sea was in the middle of that battle... We haven't found anyone who looks like him."
+ },
+ "s390:85": {
+  "src": "3b2290351a",
+  "en": "No..."
+ },
+ "s390:86": {
+  "src": "45388a5c84",
+  "en": "--Take this."
+ },
+ "s390:87": {
+  "src": "3b005c97f7",
+  "en": "Is this {c23.k29}'s bracelet...?"
+ },
+ "s390:88": {
+  "src": "2eac609839",
+  "en": "It must have broken in the fight, and fallen off. It was left on the ship."
+ },
+ "s390:89": {
+  "src": "b2e0350e17",
+  "en": "{c23.k29}..."
+ },
+ "s390:90": {
+  "src": "d33afb9df8",
+  "en": "Just before he fell into the sea, {c23.k29} said only one word... \"{w479}.\""
+ },
+ "s390:91": {
+  "src": "a1a32b76b6",
+  "en": "His voice was soft, and full of happiness... There was no bitterness in it at all."
+ },
+ "s390:92": {
+  "src": "2c687bee48",
+  "en": "Lady {w479}. Keep this, to remember him by."
+ },
+ "s390:93": {
+  "src": "452a865a8b",
+  "en": "{c23.k29}!"
+ },
+ "s390:94": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s390:95": {
+  "src": "3e9a811c46",
+  "en": "Leave her alone for now."
+ },
+ "s390:96": {
+  "src": "b2e0350e17",
+  "en": "{c23.k29}..."
+ },
+ "s390:97": {
+  "src": "33c6f0fe67",
+  "en": "I am going now. This time, I will see fate through."
+ },
+ "s390:98": {
+  "src": "954d1f0690",
+  "en": "(A fate like this... I didn't want to see it through...)"
+ },
+ "s390:99": {
+  "src": "e8526f8d75",
+  "en": "I am one of the {w480}. I exist to protect you."
+ },
+ "s390:100": {
+  "src": "20a85a31a7",
+  "en": "(Is this... what you meant by \"protect,\" {c23.k29}...? I don't... want this.)"
+ },
+ "s390:101": {
+  "src": "3fb6b4cc70",
+  "en": "It is dangerous for me to be by your side."
+ },
+ "s390:102": {
+  "src": "548b30019c",
+  "en": "(Did you know, {c23.k29}? That it'd turn out like this--)"
+ },
+ "s390:103": {
+  "src": "d10b2714ca",
+  "en": "(...He knew, and that's why he went alone...)"
+ },
+ "s390:104": {
+  "src": "aa1efbeae9",
+  "en": "({c23.k29} wanted me to go home to my own world... Then I...)"
+ },
+ "s390:105": {
+  "src": "2d4b12d379",
+  "en": "({c23.k29} said it. \"Go home to the place where you belong.\")"
+ },
+ "s390:106": {
+  "src": "d62111e8b0",
+  "en": "(If that's what {c23.k29} wants... it'd make {c23.k29} sad if I didn't obey...)"
+ },
+ "s390:107": {
+  "src": "8320e867b4",
+  "en": "Goodbye. Goodbye, {c23.k29}--"
+ },
+ "s390:108": {
+  "src": "d37e0e5813",
+  "en": "I'll go home to my own world. If that's what you want, {c23.k29}..."
+ },
+ "s390:109": {
+  "src": "a81a89301c",
+  "en": "I went home to my own world."
+ },
+ "s390:110": {
+  "src": "c0bbe585f4",
+  "en": "This is a dear place. A place where I'm safe. But--"
+ },
+ "s390:111": {
+  "src": "73b9c90b50",
+  "en": "I don't know if this is \"the place where I belong.\" I've lost the heart to feel it."
+ },
+ "s390:112": {
+  "src": "b31b366e37",
+  "en": "I left what was precious to me-- my feelings, in that faraway world."
+ },
+ "s390:113": {
+  "src": "abb4f3a7bd",
+  "en": "The me who lives in this world is an empty shell. The days go by without my feeling anything."
+ },
+ "s390:114": {
+  "src": "08dda1a2b3",
+  "en": "But this... was the fate that {c23.k29} wanted."
+ },
+ "s390:115": {
+  "src": "9a6361f2c1",
+  "en": "(Maybe it goes against what {c23.k29} wants.)"
+ },
+ "s390:116": {
+  "src": "9b496ca802",
+  "en": "(But I can't go home. I don't want to sacrifice {c23.k29}.)"
+ },
+ "s390:117": {
+  "src": "17110d71ce",
+  "en": "(There may not be that many things... that I can do.)"
+ },
+ "s390:118": {
+  "src": "8d88830589",
+  "en": "(But...)"
+ },
+ "s390:119": {
+  "src": "01c7ea4d56",
+  "en": "(I have {w226}--)"
+ },
+ "s390:120": {
+  "src": "0497465216",
+  "en": "(As long as I have this, I should be able to find a fate where {c23.k29} is saved...)"
+ },
+ "s390:121": {
+  "src": "af52f808aa",
+  "en": "({c23.k29}, I'm a bad student for disobeying you, aren't I?)"
+ },
+ "s390:122": {
+  "src": "94d090bb42",
+  "en": "...{c23.k29}, I'll do as you ask. Now, if you'll excuse me."
+ },
+ "s390:123": {
+  "src": "bb53f791f1",
+  "en": "(Did {c23.k23} keep me away from the battlefield because {c23.k29} asked him to...?)"
+ },
+ "s390:124": {
+  "src": "192ad17fa0",
+  "en": "(So that I wouldn't die-- so that I wouldn't follow {c23.k29}.)"
+ },
+ "s390:125": {
+  "src": "9389c394bf",
+  "en": "Whatever happens from here on, everyone who is there has chosen it for themselves."
+ },
+ "s390:126": {
+  "src": "1cbab9cce9",
+  "en": "({c23.k29} chose this fate for himself...)"
+ },
+ "s390:127": {
+  "src": "b2280c1331",
+  "en": "You, too, need only make your own choice."
+ },
+ "s390:128": {
+  "src": "f2a882ff89",
+  "en": "I'll make... my own choice, too. I won't let {c23.k29} die alone."
+ },
+ "s390:129": {
+  "src": "adcbb33844",
+  "en": "I'll change it, I know I will. I'll cross time and space--"
+ },
+ "s390:130": {
+  "src": "4b9ae3b1ba",
+  "en": "I'll change this fate, no matter what...!"
+ }
+}

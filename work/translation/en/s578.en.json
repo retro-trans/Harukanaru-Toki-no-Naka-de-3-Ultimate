@@ -1,0 +1,217 @@
+{
+ "s578:0": {
+  "src": "b4853a2d7b",
+  "en": "My lord {w296}. Compared to the war with the {w244}, when the {w30} gave us such trouble..."
+ },
+ "s578:1": {
+  "src": "4ab7b92427",
+  "en": "this war with {w528} is far easier, is it not?"
+ },
+ "s578:2": {
+  "src": "82157dd39f",
+  "en": "It's only a matter of time before we break through {w537}, huh?"
+ },
+ "s578:3": {
+  "src": "a3345f8563",
+  "en": "--When will they come...?"
+ },
+ "s578:4": {
+  "src": "b73638a593",
+  "en": "...My lord? What are you waiting for, my lord {w296}?"
+ },
+ "s578:5": {
+  "src": "c0bfb3fe59",
+  "en": "It has nothing to do with you."
+ },
+ "s578:6": {
+  "src": "1cab7d49ea",
+  "en": "It's no use! Like this, we cannot hold off the wild warriors of the {w245}..."
+ },
+ "s578:7": {
+  "src": "808d86d2fa",
+  "en": "The battle doesn't seem to be going well."
+ },
+ "s578:8": {
+  "src": "d9e973494b",
+  "en": "They're being pushed back..."
+ },
+ "s578:9": {
+  "src": "6faa523752",
+  "en": "Reinforcements? We are grateful to you. But..."
+ },
+ "s578:10": {
+  "src": "53e02eb8d7",
+  "en": "The troops defending {w537} haven't been wiped out. We can still push them back now."
+ },
+ "s578:11": {
+  "src": "d9403fd2d9",
+  "en": "Lord Kurou..."
+ },
+ "s578:12": {
+  "src": "f82bdac7af",
+  "en": "Don't give up! We're going to save our allies."
+ },
+ "s578:13": {
+  "src": "d70327fced",
+  "en": "({c23.k27}'s fighting up ahead...)"
+ },
+ "s578:14": {
+  "src": "bbcefbd4ec",
+  "en": "Senpai... You don't have to fight him yourself."
+ },
+ "s578:15": {
+  "src": "4fef9ca306",
+  "en": "Why don't you stay here?"
+ },
+ "s578:16": {
+  "src": "71ef045fc4",
+  "en": "I'll be all right... I know that it can't be avoided anymore."
+ },
+ "s578:17": {
+  "src": "3f648f6fd2",
+  "en": "...I see."
+ },
+ "s578:18": {
+  "src": "2d099e2f07",
+  "en": "It's a bit far, but... he's over there. {c23.k27}."
+ },
+ "s578:19": {
+  "src": "674a8541f0",
+  "en": "Oh..."
+ },
+ "s578:20": {
+  "src": "b930504ed9",
+  "en": "I can't see him anymore..."
+ },
+ "s578:21": {
+  "src": "1549ea6a09",
+  "en": "I really do have to go and meet him once more. Even if it means that we have to fight--"
+ },
+ "s578:22": {
+  "src": "7920a0a1b0",
+  "en": "The enemy's pushing back? Could it be--?"
+ },
+ "s578:23": {
+  "src": "a951732a95",
+  "en": "I knew they'd come. {c23.k23}... {c23.k21}..."
+ },
+ "s578:24": {
+  "src": "3ea06eaf0a",
+  "en": "My lord {w296}! It seems that {w370} has arrived with reinforcements."
+ },
+ "s578:25": {
+  "src": "a12003b913",
+  "en": "If we fight them head-on, we'll only lose more men."
+ },
+ "s578:26": {
+  "src": "d07ce032a3",
+  "en": "We have the greater numbers. Draw them in as far as you can, then surround them."
+ },
+ "s578:27": {
+  "src": "29de0c602e",
+  "en": "I leave this place to you."
+ },
+ "s578:28": {
+  "src": "3541f874f3",
+  "en": "--My lord {w296}?! Where do you mean to go?"
+ },
+ "s578:29": {
+  "src": "620e895f7c",
+  "en": "I have secret orders from {w255}. I'm going to join her. She's attacking {c23.k43}'s troops.",
+  "drop": [
+   "{w255}"
+  ]
+ },
+ "s578:30": {
+  "src": "4001864adc",
+  "en": "Uwaaah! There is no stopping the enemy."
+ },
+ "s578:31": {
+  "src": "72f304a7a6",
+  "en": "...To call for the {w296} at a time like this... Is it truly {w255}'s order?"
+ },
+ "s578:32": {
+  "src": "0ad60e0b9b",
+  "en": "Don't falter! One more push, and the battle will turn completely our way."
+ },
+ "s578:33": {
+  "src": "b2d8da9cd0",
+  "en": "You did well to recover this far. I would expect no less of {c23.k23}."
+ },
+ "s578:34": {
+  "src": "0fb609a004",
+  "en": "But where's {c23.k27}? I can't see him..."
+ },
+ "s578:35": {
+  "src": "dd71fba1db",
+  "en": "When we attacked at {w537}, I saw a rider leave the front, as if to circle around behind us."
+ },
+ "s578:36": {
+  "src": "3bb26f0839",
+  "en": "Was that {c23.k27}, I wonder?"
+ },
+ "s578:37": {
+  "src": "3f7ef9c661",
+  "en": "It could well be. He's avoiding fighting us."
+ },
+ "s578:38": {
+  "src": "90bf8da29a",
+  "en": "But..."
+ },
+ "s578:39": {
+  "src": "426c9fffb2",
+  "en": "It'd be strange for him to throw away his main force just to avoid a fight."
+ },
+ "s578:40": {
+  "src": "593be4f529",
+  "en": "Yeah. To leave at this critical time, as if he were running away, isn't like {c23.k27}..."
+ },
+ "s578:41": {
+  "src": "c1a4628a51",
+  "en": "Whether it's like him or not... we heard a strange story from a {w29} that we caught."
+ },
+ "s578:42": {
+  "src": "b370e18368",
+  "en": "A strange story...?"
+ },
+ "s578:43": {
+  "src": "4a18221dd1",
+  "en": "He says that {c23.k27} went to a separate force, which is attacking the {w539}, where {c23.k43} is."
+ },
+ "s578:44": {
+  "src": "a723b9f93f",
+  "en": "If that's true, it means that he used the whole of this main force as a decoy."
+ },
+ "s578:45": {
+  "src": "4e0f4a5fde",
+  "en": "The whole {w245} main force as a decoy...?! {c23.k27} would never--"
+ },
+ "s578:46": {
+  "src": "a78e72b2ac",
+  "en": "It's a terrible plan, all right, but there's no reason not to do it, is there?"
+ },
+ "s578:47": {
+  "src": "a6fa7b614a",
+  "en": "If {c23.k43}, at the {w539}, is worth that much... that is."
+ },
+ "s578:48": {
+  "src": "1214f97259",
+  "en": "If {c23.k43} is defeated, {w528} loses, right...?"
+ },
+ "s578:49": {
+  "src": "81fbb2859b",
+  "en": "The battle here looks like it'll take a while, but it's flowing our way."
+ },
+ "s578:50": {
+  "src": "db86160357",
+  "en": "There should be no danger in leaving it to the warriors of {w528}."
+ },
+ "s578:51": {
+  "src": "3d8ba48d12",
+  "en": "For now, I'm worried about where {c23.k27} went. Let's head for the {w539}."
+ },
+ "s578:52": {
+  "src": "094c07e4d8",
+  "en": "Where did Kagetoki go, I wonder? Let's go back to the {w539}."
+ }
+}

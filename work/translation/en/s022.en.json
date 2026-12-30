@@ -1,0 +1,418 @@
+{
+ "s022:0": {
+  "src": "077375a7b1",
+  "en": "Thank you for helping me."
+ },
+ "s022:1": {
+  "src": "93751e0782",
+  "en": "Do you know who I am?"
+ },
+ "s022:2": {
+  "src": "7eb54c2dcb",
+  "en": "I came here to see you."
+ },
+ "s022:3": {
+  "src": "30d59f5675",
+  "en": "Maybe it's because you've been watching me all this time?"
+ },
+ "s022:4": {
+  "src": "ea4195b430",
+  "en": "Maybe we did meet somewhere."
+ },
+ "s022:5": {
+  "src": "359c81080b",
+  "en": "Could it be... that you remember me?"
+ },
+ "s022:6": {
+  "src": "add92bedef",
+  "en": "(Come to think of it, {c23.k24}'s hideout was in {w66}, wasn't it?)"
+ },
+ "s022:7": {
+  "src": "e53c587881",
+  "en": "...then. See you..."
+ },
+ "s022:8": {
+  "src": "75a22b7c32",
+  "en": "That was... {c23.k24}!"
+ },
+ "s022:9": {
+  "src": "00b38b01c6",
+  "en": "Oh, Senpai! Where are you going?!"
+ },
+ "s022:10": {
+  "src": "d10769f944",
+  "en": "I'm sure I heard his voice around here..."
+ },
+ "s022:12": {
+  "src": "1db93d630a",
+  "en": "Hey there, girlie. Lookin' for somebody?"
+ },
+ "s022:13": {
+  "src": "e689c44fe1",
+  "en": "...!"
+ },
+ "s022:15": {
+  "src": "9e69f721db",
+  "en": "We'll help you look, so come on over here. Don't be shy, come on, come on."
+ },
+ "s022:16": {
+  "src": "9b08cee827",
+  "en": "N-No, thank you! Stop it!!"
+ },
+ "s022:17": {
+  "src": "980756f8f3",
+  "en": "--Hey, you. Don't even think about it."
+ },
+ "s022:19": {
+  "src": "6f803a5dbd",
+  "en": "Ugh, it's you?!"
+ },
+ "s022:20": {
+  "src": "788df41152",
+  "en": "That sort of thing is an eyesore, you know. It fouls the air around town."
+ },
+ "s022:21": {
+  "src": "51007b1804",
+  "en": "I could roll you up in a mat, tie on some stones and toss you in the {w412}, but--"
+ },
+ "s022:22": {
+  "src": "536cdb5837",
+  "en": "Too much bother. Just get lost."
+ },
+ "s022:24": {
+  "src": "7b91201a55",
+  "en": "Tch. What rotten timing."
+ },
+ "s022:25": {
+  "src": "6468003a3b",
+  "en": "Are you all right? You shouldn't be strolling around a place like this."
+ },
+ "s022:26": {
+  "src": "79e11aa068",
+  "en": "You ought to be more careful, my princess {w479}."
+ },
+ "s022:27": {
+  "src": "6e344db719",
+  "en": "(Oh... It's {c23.k24}.)"
+ },
+ "s022:28": {
+  "src": "c85ddc7333",
+  "en": "No need to thank me."
+ },
+ "s022:29": {
+  "src": "d13ea2d228",
+  "en": "I just taught that lout his place."
+ },
+ "s022:30": {
+  "src": "d728b27b54",
+  "en": "Heh. The crows of {w48} see everything."
+ },
+ "s022:31": {
+  "src": "e41f64e26d",
+  "en": "Oh? Then I guess our hearts are in tune."
+ },
+ "s022:32": {
+  "src": "0502108436",
+  "en": "The truth is, I wanted to meet you, too."
+ },
+ "s022:33": {
+  "src": "2ec5653cdc",
+  "en": "It's an honor to make your acquaintance."
+ },
+ "s022:34": {
+  "src": "106e473535",
+  "en": "I've been watching you ever since you showed up in {w46}."
+ },
+ "s022:35": {
+  "src": "f01bede1f9",
+  "en": "Lying low in {w66} and keeping out of sight, so that nobody would get in my way."
+ },
+ "s022:36": {
+  "src": "fe5a8c2492",
+  "en": "You were watching me?"
+ },
+ "s022:37": {
+  "src": "fef68c6bbc",
+  "en": "To find out what effect I'd have on the war between the Genji and the Heike?"
+ },
+ "s022:38": {
+  "src": "f9f76384b3",
+  "en": "That was part of it, of course, but--"
+ },
+ "s022:39": {
+  "src": "9541ba344d",
+  "en": "It's also true that I just couldn't get you off my mind, princess."
+ },
+ "s022:40": {
+  "src": "2105f45bf0",
+  "en": "Ah-- That's {c23.k24}, all right. Nobody else talks like that."
+ },
+ "s022:41": {
+  "src": "7c303298f5",
+  "en": "Oh? So you've guessed my name."
+ },
+ "s022:42": {
+  "src": "ab0e75c5e2",
+  "en": "I didn't expect that, my princess {w479}."
+ },
+ "s022:43": {
+  "src": "bf1b67bb6d",
+  "en": "Hmm. It wasn't so much a guess. It's more like I knew from the start..."
+ },
+ "s022:44": {
+  "src": "ab4d594186",
+  "en": "(He'd never believe me if I told him I went back in time...)"
+ },
+ "s022:45": {
+  "src": "3f36685645",
+  "en": "Anyway, since we've met, would you call me by my name, too?"
+ },
+ "s022:46": {
+  "src": "6ca39a7c09",
+  "en": "\"Princess {w479}\" is kind of embarrassing. Just {c21} is fine."
+ },
+ "s022:47": {
+  "src": "415a29763d",
+  "en": "Then from now on I'll call you by name."
+ },
+ "s022:48": {
+  "src": "56988a278c",
+  "en": "...Say, are you sure we haven't met somewhere before?"
+ },
+ "s022:49": {
+  "src": "829d5adf8a",
+  "en": "Somehow it doesn't feel like the first time."
+ },
+ "s022:50": {
+  "src": "01545674c0",
+  "en": "(It isn't the first time for me...)"
+ },
+ "s022:51": {
+  "src": "e9eb0adf2f",
+  "en": "Heh. That's a harsh way to put it."
+ },
+ "s022:52": {
+  "src": "6b5c75121c",
+  "en": "I'd rather you said I'd been gazing at you."
+ },
+ "s022:53": {
+  "src": "8bb6a7241f",
+  "en": "But running into you here was a coincidence."
+ },
+ "s022:54": {
+  "src": "f7fa3af56a",
+  "en": "See? Just as I thought."
+ },
+ "s022:55": {
+  "src": "5ae3abf2e1",
+  "en": "What, did we really meet somewhere?"
+ },
+ "s022:56": {
+  "src": "b2773b6265",
+  "en": "That's odd... I can't believe I'd ever forget you."
+ },
+ "s022:57": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s022:58": {
+  "src": "2377cf6d6f",
+  "en": "Oh! Sorry, I must've been mistaken!"
+ },
+ "s022:59": {
+  "src": "50c89b8250",
+  "en": "(That was close. Of course he doesn't remember.)"
+ },
+ "s022:60": {
+  "src": "a98ee6d87e",
+  "en": "Right. This is the first time we've met, {c23.k24}."
+ },
+ "s022:61": {
+  "src": "1991e65f11",
+  "en": "Hmm. That sounds like there's more to it. How interesting."
+ },
+ "s022:62": {
+  "src": "bfa7288b12",
+  "en": "Maybe the red thread of fate ties the two of us together."
+ },
+ "s022:63": {
+  "src": "ace39393ce",
+  "en": "The red... thread... of fate?"
+ },
+ "s022:64": {
+  "src": "419777c9fa",
+  "en": "Yeah. It means we were destined to meet."
+ },
+ "s022:65": {
+  "src": "e7a0a9c276",
+  "en": "Now that we've met, why don't we go and see the blossoms somewhere, to mark the occasion..."
+ },
+ "s022:66": {
+  "src": "bc4411b83f",
+  "en": "--Ah, too bad. Looks like our time's up. Here come your guardians."
+ },
+ "s022:67": {
+  "src": "63d74733cf",
+  "en": "{c23.k21}! So this is where you were."
+ },
+ "s022:68": {
+  "src": "c5907d50f3",
+  "en": "We were worried. You disappeared all of a sudden."
+ },
+ "s022:69": {
+  "src": "0c288240ff",
+  "en": "Oh, sorry, everyone."
+ },
+ "s022:70": {
+  "src": "40b2ffb452",
+  "en": "I'm just... really glad you're safe. I've heard this area is dangerous, too."
+ },
+ "s022:71": {
+  "src": "6e9d54e8ad",
+  "en": "Yeah. It was a little scary."
+ },
+ "s022:72": {
+  "src": "1dc2abd875",
+  "en": "Some stranger tried to take me off somewhere."
+ },
+ "s022:73": {
+  "src": "ecdc5f8f9b",
+  "en": "What?!"
+ },
+ "s022:74": {
+  "src": "bc8a60f18c",
+  "en": "Oh, I'm fine, I'm fine! {c23.k24} saved me."
+ },
+ "s022:75": {
+  "src": "bc5b50891c",
+  "en": "{c23.k24}...?"
+ },
+ "s022:76": {
+  "src": "79c41e3a10",
+  "en": "I wouldn't go so far as to say I saved her."
+ },
+ "s022:77": {
+  "src": "9d8d05313a",
+  "en": "No, thank you. I don't know what would've happened if you hadn't been there."
+ },
+ "s022:78": {
+  "src": "8ee7d932bd",
+  "en": "Please let me thank you."
+ },
+ "s022:79": {
+  "src": "4eea8ee8bd",
+  "en": "Helping a girl is a man's duty, isn't it?"
+ },
+ "s022:80": {
+  "src": "5afdb2cc22",
+  "en": "Yes, and {c23.k24} is {w502}."
+ },
+ "s022:81": {
+  "src": "57b232e260",
+  "en": "That is why he protected {c23.k21}."
+ },
+ "s022:82": {
+  "src": "50ae9992ba",
+  "en": "{w497} of Heaven? You don't mean..."
+ },
+ "s022:83": {
+  "src": "8cf320110a",
+  "en": "He is one of the {w480}. {w502}, who bears the {w490} of the {w487}."
+ },
+ "s022:84": {
+  "src": "601f29ba50",
+  "en": "So that's what this is... I have heard the legends, but..."
+ },
+ "s022:85": {
+  "src": "a5ce9608a6",
+  "en": "You're telling me I'm one of the {w480}?"
+ },
+ "s022:86": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s022:87": {
+  "src": "8f60abc7ea",
+  "en": "So that was it."
+ },
+ "s022:88": {
+  "src": "775e082e0a",
+  "en": "{c23.k21}, you ran off just now because you found one of the {w480}, didn't you?"
+ },
+ "s022:89": {
+  "src": "9c0817043d",
+  "en": "Yeah, well... I guess you could say that."
+ },
+ "s022:90": {
+  "src": "ba333a20b2",
+  "en": "The {w479} and the {w480} are drawn to each other."
+ },
+ "s022:91": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s022:92": {
+  "src": "533c5385f5",
+  "en": "Um... {c23.k24}. Would you lend me your strength?"
+ },
+ "s022:93": {
+  "src": "124ee9a0b8",
+  "en": "Well now, what should I do? I'm not in the mood...{c17.i10} Just kidding."
+ },
+ "s022:94": {
+  "src": "eee33f0f77",
+  "en": "All right. I'll go along with you."
+ },
+ "s022:95": {
+  "src": "114e32566d",
+  "en": "Really?! Thank you!"
+ },
+ "s022:96": {
+  "src": "7c55f1a106",
+  "en": "Heh. I'm interested in you, too, you know."
+ },
+ "s022:97": {
+  "src": "9a41ba67c8",
+  "en": "Pleased to meet you, my own Lady {w479}."
+ },
+ "s022:98": {
+  "src": "d20d1deb90",
+  "en": "That's wonderful, {c23.k21}."
+ },
+ "s022:99": {
+  "src": "ce2b88d045",
+  "en": "Hm...? So you're here, too?"
+ },
+ "s022:100": {
+  "src": "f974b5929f",
+  "en": "...Don't tell me you're one of the {w480}, too."
+ },
+ "s022:101": {
+  "src": "e172c3b3a5",
+  "en": "I'm sorry to have to break it to you, but I am."
+ },
+ "s022:102": {
+  "src": "1791e4e932",
+  "en": "Do you know each other, {c23.k25}?"
+ },
+ "s022:103": {
+  "src": "1ade125071",
+  "en": "Ugh. If I'd known you were around, I'd never have agreed to this."
+ },
+ "s022:104": {
+  "src": "496198406b",
+  "en": "I'm sure. So, will you back out?"
+ },
+ "s022:105": {
+  "src": "57cfc2c10d",
+  "en": "Don't be stupid. You think I'd go back on a promise to a princess just like that?"
+ },
+ "s022:106": {
+  "src": "e8e75aac8a",
+  "en": "--So, where are we headed now?"
+ },
+ "s022:107": {
+  "src": "472ca9f558",
+  "en": "Well, let's get out of {w66} first and then think about it."
+ }
+}

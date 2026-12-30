@@ -1,0 +1,557 @@
+{
+ "s103:0": {
+  "src": "3859ab7fb2",
+  "en": "{c23.k22}, she's an {w30}!"
+ },
+ "s103:1": {
+  "src": "86dcc7c43b",
+  "en": "Be careful, {c23.k23}! She's an {w30}!"
+ },
+ "s103:2": {
+  "src": "153fd22ab0",
+  "en": "I think... there's something suspicious about her, too."
+ },
+ "s103:3": {
+  "src": "153fd22ab0",
+  "en": "I think... there's something suspicious about her, too."
+ },
+ "s103:4": {
+  "src": "5e9747ffaa",
+  "en": "It'd be wrong to doubt her for no reason..."
+ },
+ "s103:5": {
+  "src": "51628f8a1c",
+  "en": "I'm with Masaomi and Kurou. I want to think about what's ahead."
+ },
+ "s103:6": {
+  "src": "377953434f",
+  "en": "I'm still worried about the {w30}."
+ },
+ "s103:7": {
+  "src": "d6133974d7",
+  "en": "I hope we can go home together."
+ },
+ "s103:8": {
+  "src": "44af8f6ec7",
+  "en": "I don't know yet what's going to happen."
+ },
+ "s103:9": {
+  "src": "ed5add1aba",
+  "en": "I can finally see the river. If there's something here, it should be around here."
+ },
+ "s103:10": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s103:11": {
+  "src": "813e7b9e09",
+  "en": "{c23.k23}, are you worried about having forced our way past the roadblock?"
+ },
+ "s103:12": {
+  "src": "03edf80f25",
+  "en": "A little. Maybe I didn't think it through..."
+ },
+ "s103:13": {
+  "src": "1456491cae",
+  "en": "There's no use worrying about what's done. Just forget about it."
+ },
+ "s103:14": {
+  "src": "a2818f79fc",
+  "en": "You've got it easy. I'm... not like you."
+ },
+ "s103:15": {
+  "src": "a32ceaa1c0",
+  "en": "This is the upper {w88}, isn't it?"
+ },
+ "s103:16": {
+  "src": "8bb44ee083",
+  "en": "Yes, this is the river, without a doubt."
+ },
+ "s103:17": {
+  "src": "3ae4f5f90a",
+  "en": "The water is high even this far upstream. It will be hard to cross."
+ },
+ "s103:18": {
+  "src": "38b7d5aab9",
+  "en": "The energies... have stopped. Something is coming."
+ },
+ "s103:19": {
+  "src": "2fda0aa807",
+  "en": "{c23.k21}, don't leave my side."
+ },
+ "s103:20": {
+  "src": "db2992ba63",
+  "en": "{c23.k21}... Something is coming."
+ },
+ "s103:21": {
+  "src": "4247f9f56d",
+  "en": "I've never seen {c23.k31} so tense. We'd better be careful."
+ },
+ "s103:22": {
+  "src": "8a95199a85",
+  "en": "We can't come all this way and just stand here watching."
+ },
+ "s103:23": {
+  "src": "b6145b7248",
+  "en": "Let's look for a place to cross."
+ },
+ "s103:24": {
+  "src": "09527e06c8",
+  "en": "You there, warriors! Do not cross this river."
+ },
+ "s103:25": {
+  "src": "f747f2400e",
+  "en": "Huh? Why are you stopping us?"
+ },
+ "s103:26": {
+  "src": "1fe91542b6",
+  "en": "There is a terrible {w30} lurking in this river..."
+ },
+ "s103:27": {
+  "src": "531b873b41",
+  "en": "My husband and our {w44}s came with me on a pilgrimage to {w48}, and it swallowed them up...",
+  "drop": [
+   "{w30}"
+  ]
+ },
+ "s103:28": {
+  "src": "16d9c265d8",
+  "en": "If it attacked us while we were crossing, we couldn't fight."
+ },
+ "s103:29": {
+  "src": "808d0a83c0",
+  "en": "We'll have to come up with some kind of plan."
+ },
+ "s103:30": {
+  "src": "4d70053cdd",
+  "en": "You're right... We can't be reckless when we know it's dangerous."
+ },
+ "s103:31": {
+  "src": "596608f27c",
+  "en": "Good grief, you're all too trusting..."
+ },
+ "s103:32": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s103:33": {
+  "src": "f59268cdd0",
+  "en": "So, {w41}. What are you still doing in a place like this?"
+ },
+ "s103:34": {
+  "src": "996c1affa6",
+  "en": "Your husband and your servants got eaten, so why don't you go home?"
+ },
+ "s103:35": {
+  "src": "56ec2729d8",
+  "en": "Won't you tell us why you have to warn everyone who tries to cross the river?"
+ },
+ "s103:36": {
+  "src": "941e2c5e8b",
+  "en": "Um... I... That is..."
+ },
+ "s103:37": {
+  "src": "0e55b7bc4a",
+  "en": "{c23.k22}! That's no way to talk to a woman."
+ },
+ "s103:38": {
+  "src": "6b7ddeeebc",
+  "en": "She's lost everyone she relied on. Don't talk as if you're accusing her."
+ },
+ "s103:39": {
+  "src": "5d39accc0b",
+  "en": "Oh... You are a kind person."
+ },
+ "s103:40": {
+  "src": "218046703b",
+  "en": "I thought there were only frightening warriors, like that one there..."
+ },
+ "s103:41": {
+  "src": "72d2e47b1b",
+  "en": "Look, {c23.k22}. You've scared her."
+ },
+ "s103:42": {
+  "src": "0c9a5303f1",
+  "en": "Hey, hey, enough with the knight in shining armor act."
+ },
+ "s103:43": {
+  "src": "519dea584d",
+  "en": "(If I remember right... she's an {w30} in disguise...)"
+ },
+ "s103:44": {
+  "src": "239f01f4c4",
+  "en": "{c23.k22} seems to suspect this {w41}, but..."
+ },
+ "s103:45": {
+  "src": "92378ecb7c",
+  "en": "Huh, bingo?"
+ },
+ "s103:46": {
+  "src": "b24bfa7e3a",
+  "en": "Well, if that's how it is, you'd better be ready."
+ },
+ "s103:47": {
+  "src": "c731c09dbc",
+  "en": "An {w30}?! What do you mean? On what grounds...?"
+ },
+ "s103:48": {
+  "src": "3555fe8261",
+  "en": "--Oh, right... A reflection. She has no... reflection. Look at the river!"
+ },
+ "s103:49": {
+  "src": "164d7e6fb2",
+  "en": "Her reflection in the river...?"
+ },
+ "s103:50": {
+  "src": "576e4fa493",
+  "en": "--She's the only one without a reflection? What does this mean...?"
+ },
+ "s103:51": {
+  "src": "0f45626157",
+  "en": "{c23.k21}, do you suspect her, too? How heartless."
+ },
+ "s103:52": {
+  "src": "0938c38168",
+  "en": "...Man, you're all such soft touches... I can't deal with this."
+ },
+ "s103:53": {
+  "src": "09deded1b6",
+  "en": "Oh... To be suspected because I warned you. How miserable."
+ },
+ "s103:54": {
+  "src": "384ee38d0a",
+  "en": "So this is what they mean by kindness being repaid with spite..."
+ },
+ "s103:55": {
+  "src": "1aabf74061",
+  "en": "Please calm down. I don't suspect you."
+ },
+ "s103:56": {
+  "src": "83247f2baf",
+  "en": "How kind you are. You are the only one I can rely on now."
+ },
+ "s103:57": {
+  "src": "efb437eee8",
+  "en": "...{c23.k23}. Look well at the surface of the river."
+ },
+ "s103:58": {
+  "src": "3097c0cc18",
+  "en": "{c23.k29}... The surface of the river?"
+ },
+ "s103:59": {
+  "src": "5e32109e8a",
+  "en": "There is no reflection on the water. Only that {w41}'s is missing."
+ },
+ "s103:60": {
+  "src": "74d71a1bed",
+  "en": "--It's true. What does this...?"
+ },
+ "s103:61": {
+  "src": "c4fde17fd4",
+  "en": "Curse you, {w379}. One step more, and I could have done away with the {w476} and all her kind!"
+ },
+ "s103:62": {
+  "src": "5534f1d9ee",
+  "en": "And I waited so long for an opening..."
+ },
+ "s103:63": {
+  "src": "f16366fed4",
+  "en": "Stubborn creatures. I shall swallow you up here!"
+ },
+ "s103:64": {
+  "src": "d152dfa138",
+  "en": "Oh, how I hate you!! {w477}."
+ },
+ "s103:65": {
+  "src": "d5e4df0c6c",
+  "en": "I stole the power of {w48}, and gathered this much..."
+ },
+ "s103:66": {
+  "src": "8569f9cb34",
+  "en": "If you seal me, it will all have been for nothing!"
+ },
+ "s103:67": {
+  "src": "5a8c6b1407",
+  "en": "She-- changed?!"
+ },
+ "s103:68": {
+  "src": "730d2f0eaa",
+  "en": "It's shown its true colors. Let's get it!"
+ },
+ "s103:69": {
+  "src": "feee7c79e9",
+  "en": "This time we're going to finish that {w30}."
+ },
+ "s103:70": {
+  "src": "400302fac0",
+  "en": "You have come again?"
+ },
+ "s103:71": {
+  "src": "05ae58fd15",
+  "en": "Just as well. This time I shall stop the breath of the {w476} and all her kind."
+ },
+ "s103:72": {
+  "src": "f021964c72",
+  "en": "Damn it... We pull back from here for now."
+ },
+ "s103:73": {
+  "src": "8e028071a4",
+  "en": "I didn't know what was going to happen for a while there. I'm glad we won."
+ },
+ "s103:74": {
+  "src": "748cc21784",
+  "en": "I'm surprised you noticed it was an {w30}."
+ },
+ "s103:75": {
+  "src": "401f598556",
+  "en": "Is that the {w479}'s power, too? You know, that something-or-other antenna."
+ },
+ "s103:76": {
+  "src": "c31bc90e37",
+  "en": "It's not like that."
+ },
+ "s103:77": {
+  "src": "99831ba0cb",
+  "en": "{c23.k21}, {c23.k22}. Let me thank you."
+ },
+ "s103:78": {
+  "src": "24bd43b43c",
+  "en": "If you hadn't been here, who knows what would have become of me?"
+ },
+ "s103:79": {
+  "src": "5e630c835e",
+  "en": "{c23.k21}, let me thank you."
+ },
+ "s103:80": {
+  "src": "7089cbcb39",
+  "en": "If you hadn't seen what that {w30} really was, we would've been in danger."
+ },
+ "s103:81": {
+  "src": "7f4cb500bc",
+  "en": "You too, {c23.k22}. You were the first to notice that something was wrong."
+ },
+ "s103:82": {
+  "src": "d678b6dae2",
+  "en": "Thank you."
+ },
+ "s103:83": {
+  "src": "c628ce5224",
+  "en": "I don't need thanks. I wasn't sure, either."
+ },
+ "s103:84": {
+  "src": "8ac02ee739",
+  "en": "It was just a fluke. I got lucky."
+ },
+ "s103:85": {
+  "src": "bb7b115e36",
+  "en": "\"Lucky\"?"
+ },
+ "s103:86": {
+  "src": "bdbe6e8ab7",
+  "en": "Is that what you call it in your world when your instincts are sharp?"
+ },
+ "s103:87": {
+  "src": "442fe275e8",
+  "en": "It means he had good fortune."
+ },
+ "s103:88": {
+  "src": "6ed5cd5311",
+  "en": "{c23.k29}, thank you very much."
+ },
+ "s103:89": {
+  "src": "4ce199581d",
+  "en": "Without your guidance, {c23.k29}, we would have been in danger."
+ },
+ "s103:90": {
+  "src": "cade897cec",
+  "en": "It was this man who set it off."
+ },
+ "s103:91": {
+  "src": "ff6f274fdf",
+  "en": "...Hm? You mean me?"
+ },
+ "s103:92": {
+  "src": "eb9d78709e",
+  "en": "That's right. {c23.k22} was the first of us to notice something was wrong with the {w30}."
+ },
+ "s103:93": {
+  "src": "924da730c3",
+  "en": "You have amazing insight."
+ },
+ "s103:94": {
+  "src": "f55f788f92",
+  "en": "I was just lucky. It was a fluke-- I had good fortune, that's all."
+ },
+ "s103:95": {
+  "src": "c3ce2aeca5",
+  "en": "Don't be modest. You'd have made a fine warrior if you'd been born to a warrior house."
+ },
+ "s103:96": {
+  "src": "5af11eea47",
+  "en": "Spare me the warrior stuff."
+ },
+ "s103:97": {
+  "src": "2f5ee96ad9",
+  "en": "Houses and all that are too stuffy for me."
+ },
+ "s103:98": {
+  "src": "4460f1a09a",
+  "en": "You're a strange one. Well, I don't mind."
+ },
+ "s103:99": {
+  "src": "c7ad200ae0",
+  "en": "After a while, the river began to go down."
+ },
+ "s103:100": {
+  "src": "1626bfe751",
+  "en": "From what {c23.k27} found out, that {w30} had been turning the energies of this whole area into {w485}."
+ },
+ "s103:101": {
+  "src": "68d3836b0d",
+  "en": "That was some {w30}, changing the energies of {w48} like that, but I'm glad you could seal it."
+ },
+ "s103:102": {
+  "src": "84f59c0ed6",
+  "en": "I can't stop thinking about that {w30} just now..."
+ },
+ "s103:103": {
+  "src": "46d8530640",
+  "en": "Right now I want to hurry on to {w87}, not think about {w30}."
+ },
+ "s103:104": {
+  "src": "3623ee9d33",
+  "en": "I'm with {c23.k23}."
+ },
+ "s103:105": {
+  "src": "adec071357",
+  "en": "We beat the {w30}, so that's that. Let's just forget about it."
+ },
+ "s103:106": {
+  "src": "1a98c09417",
+  "en": "Should we talk about that {w30}, or about what's ahead...?"
+ },
+ "s103:107": {
+  "src": "e5b3017377",
+  "en": "Why did an {w30} come to be with such great power that it could control a river?"
+ },
+ "s103:108": {
+  "src": "c1470dace2",
+  "en": "Could it be that someone was controlling it?"
+ },
+ "s103:109": {
+  "src": "07a665c0be",
+  "en": "As far as I know, there's no one who would gain from harming {w48}."
+ },
+ "s103:110": {
+  "src": "2a05405d9c",
+  "en": "The {w245}, the {w244} and the nobles of {w46} should all want to win {w48} over to their side."
+ },
+ "s103:111": {
+  "src": "23a0095cb0",
+  "en": "Rather than have them as an enemy, weaken them first..."
+ },
+ "s103:112": {
+  "src": "1619fddd57",
+  "en": "Couldn't there be someone who thought that way?"
+ },
+ "s103:113": {
+  "src": "5761fb9786",
+  "en": "You think of interesting things, {c23.k26}. But that's hard to imagine, too."
+ },
+ "s103:114": {
+  "src": "8982bc5fca",
+  "en": "If the plot came to light, they'd turn all of {w48} against them."
+ },
+ "s103:115": {
+  "src": "eab4651708",
+  "en": "The {w475} is being defiled. Even though {c23.k21} is bringing back its power."
+ },
+ "s103:116": {
+  "src": "b45bf03f64",
+  "en": "{w30} defile the land... and its energies, and the distortion gives birth to great defilement."
+ },
+ "s103:117": {
+  "src": "5ea574d779",
+  "en": "And this is the world I have to protect..."
+ },
+ "s103:118": {
+  "src": "212c476077",
+  "en": "The flow of energies is disturbed. Because there are {w30}."
+ },
+ "s103:119": {
+  "src": "25574c4412",
+  "en": "The {w30} disturb the {w475}, and the defilement grows."
+ },
+ "s103:120": {
+  "src": "e9b3370b4e",
+  "en": "Perhaps that {w30} came of the defilement spreading as the {w244} use {w30}, too."
+ },
+ "s103:121": {
+  "src": "e82b70f170",
+  "en": "If the distortion in the energies keeps growing like this..."
+ },
+ "s103:122": {
+  "src": "2e33217404",
+  "en": "{w30} like that one may often come to gain such power."
+ },
+ "s103:123": {
+  "src": "63f947e43c",
+  "en": "...That's not a nice story."
+ },
+ "s103:124": {
+  "src": "79fd2fa27d",
+  "en": "...So, what are you going to do once you're done in {w254}?"
+ },
+ "s103:125": {
+  "src": "8f1bffca00",
+  "en": "It'd be a pain if there were {w30} like this all over the place on the way back, too."
+ },
+ "s103:126": {
+  "src": "8db604d681",
+  "en": "If you're going back to {w46}, we're going the same way for a while. Want to go together?"
+ },
+ "s103:127": {
+  "src": "f61bb45f74",
+  "en": "I couldn't ask for more. If it works out, I'd be glad to go back together."
+ },
+ "s103:128": {
+  "src": "b2b50a06d1",
+  "en": "On the way back from {w87}, huh?"
+ },
+ "s103:129": {
+  "src": "656edad9cb",
+  "en": "I'm planning to go home by way of {w286}."
+ },
+ "s103:130": {
+  "src": "e00aaf0346",
+  "en": "With a little luck, maybe we'll meet again on the way back."
+ },
+ "s103:131": {
+  "src": "89c15abb3a",
+  "en": "You're going by {w286}? I hope we really can go together."
+ },
+ "s103:132": {
+  "src": "b2eec0e9d1",
+  "en": "I see. Well, there's no helping it, then."
+ },
+ "s103:133": {
+  "src": "1d3b9fa0ca",
+  "en": "Anyway, the way to {w254} is open now."
+ },
+ "s103:134": {
+  "src": "f9388a71de",
+  "en": "I think we'd better get moving, don't you?"
+ },
+ "s103:135": {
+  "src": "bf64c5ccb6",
+  "en": "The way to {w324} is open. Let us hurry on for now."
+ },
+ "s103:136": {
+  "src": "e91f0aa10a",
+  "en": "Yeah. You're right."
+ },
+ "s103:137": {
+  "src": "d81db487e8",
+  "en": "I'm glad. Now we can go to {w254}."
+ }
+}

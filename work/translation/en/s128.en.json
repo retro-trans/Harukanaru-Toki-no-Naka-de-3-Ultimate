@@ -1,0 +1,430 @@
+{
+ "s128:0": {
+  "src": "45fe02509d",
+  "en": "Wait, {c23.k27}!"
+ },
+ "s128:1": {
+  "src": "92e7256bc1",
+  "en": "I'll leave him be."
+ },
+ "s128:2": {
+  "src": "313d6fb3ba",
+  "en": "You give up so easily..."
+ },
+ "s128:3": {
+  "src": "9b1c471efe",
+  "en": "If you hate it, can't you stop it?"
+ },
+ "s128:4": {
+  "src": "19e7284681",
+  "en": "Are you that afraid of {c23.k34}?"
+ },
+ "s128:5": {
+  "src": "d21c43bbaa",
+  "en": "Doesn't it make you mad?!"
+ },
+ "s128:6": {
+  "src": "c9f8356350",
+  "en": "Why... do you smile when you say something like that?"
+ },
+ "s128:7": {
+  "src": "4f3ed549d4",
+  "en": "If you're that resigned to it, there's nothing I can say."
+ },
+ "s128:8": {
+  "src": "37d0d88420",
+  "en": "I won't laugh. Never!"
+ },
+ "s128:9": {
+  "src": "5fe5a70c1c",
+  "en": "You're not hopeless, {c23.k27}..."
+ },
+ "s128:10": {
+  "src": "88408b0d79",
+  "en": "I won't laugh. Because I think that you're strong."
+ },
+ "s128:11": {
+  "src": "2d7c05ac34",
+  "en": "I'll fight with you, {c23.k27}."
+ },
+ "s128:12": {
+  "src": "8bf3c4f1fa",
+  "en": "Please do your best..."
+ },
+ "s128:13": {
+  "src": "4c882661cd",
+  "en": "I wonder where {c23.k27} is."
+ },
+ "s128:14": {
+  "src": "ef48003b36",
+  "en": "Oh, is that him over there...?"
+ },
+ "s128:15": {
+  "src": "c57ea72d7f",
+  "en": "Haah..."
+ },
+ "s128:16": {
+  "src": "70d540565d",
+  "en": "{c23.k27}, what are you sighing about?"
+ },
+ "s128:17": {
+  "src": "830b9ae961",
+  "en": "Huh? Was I sighing?"
+ },
+ "s128:18": {
+  "src": "9251b8e723",
+  "en": "Oh, you must've seen me yawning just now."
+ },
+ "s128:19": {
+  "src": "b882cfd07f",
+  "en": "Yawning at a time like this isn't very proper. Would you keep it a secret?"
+ },
+ "s128:20": {
+  "src": "609e6035a3",
+  "en": "O-Okay. I don't mind, but..."
+ },
+ "s128:21": {
+  "src": "4562d90f65",
+  "en": "(That... was a sigh, wasn't it...?)"
+ },
+ "s128:22": {
+  "src": "cfbecf50ef",
+  "en": "({c23.k27} looked so serious.)"
+ },
+ "s128:23": {
+  "src": "95aba466cd",
+  "en": "I'm sure there are times when he wants to be alone."
+ },
+ "s128:24": {
+  "src": "83490611e1",
+  "en": "{c23.k27} didn't seem to be in good spirits."
+ },
+ "s128:25": {
+  "src": "2b9dd351c8",
+  "en": "But maybe it's not my place to say anything?"
+ },
+ "s128:26": {
+  "src": "7c73e8abfd",
+  "en": "We're not close enough for me to ask {c23.k27} about something personal..."
+ },
+ "s128:27": {
+  "src": "9f8d47afd3",
+  "en": "Hm? Oh, {c23.k21}. What's the matter?"
+ },
+ "s128:28": {
+  "src": "d21eae34cd",
+  "en": "{c23.k27}, are you all right? You... look really down."
+ },
+ "s128:29": {
+  "src": "015eae241f",
+  "en": "D-Do I? Hahaha..."
+ },
+ "s128:30": {
+  "src": "298fe7155b",
+  "en": "I see, so you can tell just by looking... Oh, man."
+ },
+ "s128:31": {
+  "src": "b6c77b4db7",
+  "en": "I have to lead the {w245} into battle any moment now. It's no good if their general's like this."
+ },
+ "s128:32": {
+  "src": "c98ff27958",
+  "en": "I'd better at least put on a cheerful face, before everyone sees me..."
+ },
+ "s128:33": {
+  "src": "727f2be685",
+  "en": "Lead the {w245} into battle...? You're not going to make peace with the {w244}?"
+ },
+ "s128:34": {
+  "src": "2c84e9e7a8",
+  "en": "There's no helping it. It's... {c23.k34}'s orders."
+ },
+ "s128:35": {
+  "src": "8c8dbee475",
+  "en": "No helping it...? Are you all right with that?"
+ },
+ "s128:36": {
+  "src": "faa7a8fb0b",
+  "en": "Don't make a face like that."
+ },
+ "s128:37": {
+  "src": "bdba190ebe",
+  "en": "If I get you down, too, I... won't know what to do..."
+ },
+ "s128:38": {
+  "src": "9e9779ecbc",
+  "en": "Then don't give up..."
+ },
+ "s128:39": {
+  "src": "ccc7bc93b3",
+  "en": "I... can't do that."
+ },
+ "s128:40": {
+  "src": "fc6cf6f982",
+  "en": "...Don't look at me with those eyes."
+ },
+ "s128:41": {
+  "src": "d96df42ce9",
+  "en": "Even if I hate it, what can't be done can't be done..."
+ },
+ "s128:42": {
+  "src": "eec1ca26a2",
+  "en": "Yeah... {c23.k34} is a frightening person."
+ },
+ "s128:43": {
+  "src": "b52b7f3687",
+  "en": "It's not someone that I could ever stand up to."
+ },
+ "s128:44": {
+  "src": "63ae5fa6fe",
+  "en": "Even so... You don't want to fight, do you, {c23.k27}? Then why...?"
+ },
+ "s128:45": {
+  "src": "b732646578",
+  "en": "It's not only that {c23.k34} is so amazing."
+ },
+ "s128:46": {
+  "src": "1ac203b999",
+  "en": "I'm a hopeless warrior... so all I can do is follow orders."
+ },
+ "s128:47": {
+  "src": "411e923b7c",
+  "en": "A hopeless warrior...? What do you mean?"
+ },
+ "s128:48": {
+  "src": "5452700e62",
+  "en": "You see, I've always been hopeless at everything..."
+ },
+ "s128:49": {
+  "src": "b8629a65d5",
+  "en": "I hated training in the martial arts, too. My father gave up on me, and said I'd never amount to anything as a warrior."
+ },
+ "s128:50": {
+  "src": "50ee56cec1",
+  "en": "So when I was a kid, I was sent to {w46} to train in onmyoudou."
+ },
+ "s128:51": {
+  "src": "177ab37d28",
+  "en": "But you're a fine {w247} now."
+ },
+ "s128:52": {
+  "src": "e9a2335b12",
+  "en": "To tell the truth, I'm not a proper {w247}."
+ },
+ "s128:53": {
+  "src": "590a00b6f8",
+  "en": "I worked pretty hard at my training in onmyoudou, too..."
+ },
+ "s128:54": {
+  "src": "934c37b971",
+  "en": "But no matter how long I kept at it, I was still an apprentice."
+ },
+ "s128:55": {
+  "src": "f60cdcb2df",
+  "en": "I was only halfway through when my father fell ill, and I had to go home..."
+ },
+ "s128:56": {
+  "src": "4812f9f6a6",
+  "en": "And that was the end of my training in onmyoudou."
+ },
+ "s128:57": {
+  "src": "28ec1798f4",
+  "en": "I've never once seen anything through to the end."
+ },
+ "s128:58": {
+  "src": "c7b9b84932",
+  "en": "Not up to now... And probably not from now on, either."
+ },
+ "s128:59": {
+  "src": "7bd215b184",
+  "en": "{c23.k27}, you'll be left halfway..."
+ },
+ "s128:60": {
+  "src": "be9984687e",
+  "en": "Being mad about it won't change anything. I'm... just me."
+ },
+ "s128:61": {
+  "src": "7555298e13",
+  "en": "Whether I cry or grieve... nothing changes."
+ },
+ "s128:62": {
+  "src": "7ae18dffb8",
+  "en": "However long it's been, I'll always be like this."
+ },
+ "s128:63": {
+  "src": "14911231b7",
+  "en": "Hahaha... I guess even you've given up on me now."
+ },
+ "s128:64": {
+  "src": "b4f738e596",
+  "en": "Well, there's no helping it."
+ },
+ "s128:65": {
+  "src": "691c11e174",
+  "en": "If that's how it is, don't you think it's better to at least be smiling?"
+ },
+ "s128:66": {
+  "src": "d92510a9d8",
+  "en": "Looking serious only wears you out..."
+ },
+ "s128:67": {
+  "src": "a01d90a8d8",
+  "en": "I'm just not made for being on edge."
+ },
+ "s128:68": {
+  "src": "fac181315c",
+  "en": "I want you to be smiling, too."
+ },
+ "s128:69": {
+  "src": "80bebca84e",
+  "en": "See, it's a waste to get so serious over somebody like me."
+ },
+ "s128:70": {
+  "src": "2d1aeca606",
+  "en": "You can just laugh, and say, \"What a hopeless guy he is.\""
+ },
+ "s128:71": {
+  "src": "6a49637b20",
+  "en": "You tell me to laugh at you, {c23.k27}, but..."
+ },
+ "s128:72": {
+  "src": "267df7eb18",
+  "en": "D-Did I say something wrong?"
+ },
+ "s128:73": {
+  "src": "144836aa52",
+  "en": "Hey, if I upset you, I'm sorry..."
+ },
+ "s128:74": {
+  "src": "aa0d24a9cb",
+  "en": "Ahaha, you're joking, right? Who's strong?"
+ },
+ "s128:75": {
+  "src": "37af656397",
+  "en": "You are, {c23.k27}."
+ },
+ "s128:76": {
+  "src": "4d36d14342",
+  "en": "...I'm glad you'd say that, but... I'm sorry. I'm just me..."
+ },
+ "s128:77": {
+  "src": "e408f8ff5c",
+  "en": "...I have to get going soon..."
+ },
+ "s128:78": {
+  "src": "6655ec371d",
+  "en": "I've been ordered to attack from {w269}, right in front of {w53}."
+ },
+ "s128:79": {
+  "src": "e47cbeae07",
+  "en": "So I'll be saying goodbye to {c23.k23} and the others for a little while."
+ },
+ "s128:80": {
+  "src": "b2eb7caa58",
+  "en": "{c23.k27}!"
+ },
+ "s128:81": {
+  "src": "646128ac48",
+  "en": "I can't leave you alone right now, {c23.k27}."
+ },
+ "s128:82": {
+  "src": "23da93aadc",
+  "en": "{c23.k21}... It may be a surprise attack, but {w269} is a head-on fight."
+ },
+ "s128:83": {
+  "src": "23fd1d79ea",
+  "en": "It'll be far more dangerous than with {c23.k23}'s force at the rear."
+ },
+ "s128:84": {
+  "src": "9579b9d3c5",
+  "en": "I don't care if it's dangerous or safe."
+ },
+ "s128:85": {
+  "src": "a6b3dd3a9f",
+  "en": "You're... serious. Okay. I'll go and talk to {c23.k23} and the others."
+ },
+ "s128:86": {
+  "src": "6744cbd685",
+  "en": "I understand."
+ },
+ "s128:87": {
+  "src": "79e58e8adc",
+  "en": "The rear attack on {w121}, we'll manage with {c23.k25}, {c23.k29} and myself."
+ },
+ "s128:88": {
+  "src": "94e298dc6d",
+  "en": "I leave the {w244} at the front, in the forest of {w269}, to you, {c23.k27}."
+ },
+ "s128:89": {
+  "src": "1b919e8d84",
+  "en": "As you command."
+ },
+ "s128:90": {
+  "src": "2d85bdc034",
+  "en": "A battle's about to start. What kind of example are you setting for the men?"
+ },
+ "s128:91": {
+  "src": "94e10755b1",
+  "en": "We're inside the camp, so it's fine."
+ },
+ "s128:92": {
+  "src": "82f98515a7",
+  "en": "It takes time to go around. We should set out soon."
+ },
+ "s128:93": {
+  "src": "3d26723689",
+  "en": "Yes, {c23.k29}."
+ },
+ "s128:94": {
+  "src": "d41ba31448",
+  "en": "Now that we've split up, it's a bit lonely with so few of us, but forgive me."
+ },
+ "s128:95": {
+  "src": "5f690d0279",
+  "en": "This many people is plenty."
+ },
+ "s128:96": {
+  "src": "b7f4eac5e0",
+  "en": "...What is the plan on our side?"
+ },
+ "s128:97": {
+  "src": "f8aafc62ad",
+  "en": "When {c23.k35} gives the signal, we attack {w53} from the forest of {w269}."
+ },
+ "s128:98": {
+  "src": "e02fc134bf",
+  "en": "It'll be a far fiercer battle than anything we've seen so far..."
+ },
+ "s128:99": {
+  "src": "667198caef",
+  "en": "But we'll manage, yep. We're the ones making the surprise attack, after all."
+ },
+ "s128:100": {
+  "src": "50fc8d0655",
+  "en": "We have a good chance of winning."
+ },
+ "s128:101": {
+  "src": "bb6302b764",
+  "en": "Lord Kagetoki! It's the signal from {w255}."
+ },
+ "s128:102": {
+  "src": "87ca5e85b1",
+  "en": "Huh? Already? That was fast."
+ },
+ "s128:103": {
+  "src": "563db5663e",
+  "en": "Well then, everyone, shall we go and make short work of the {w244}?"
+ },
+ "s128:104": {
+  "src": "754ebd0931",
+  "en": "The place we're going to attack is {w119}."
+ },
+ "s128:105": {
+  "src": "d951d8a80d",
+  "en": "Yeah, you're cheering for me, after all. I'll do the very best I can."
+ },
+ "s128:106": {
+  "src": "e6e629a469",
+  "en": "He went off with a smile... Was it right for me to just see him off?"
+ }
+}

@@ -1,0 +1,978 @@
+{
+ "s309:0": {
+  "src": "7629ed85da",
+  "en": "It's been a while since I came back to Kyou with Senpai, from that gap between the ages."
+ },
+ "s309:1": {
+  "src": "0466480de8",
+  "en": "Now that we're back, we're still staying at Kagetoki's house, but..."
+ },
+ "s309:2": {
+  "src": "068e83a608",
+  "en": "if we've decided to live in this world, we can't go on like this forever."
+ },
+ "s309:3": {
+  "src": "051c5b9364",
+  "en": "Oh, that'd be a help, of course."
+ },
+ "s309:4": {
+  "src": "86c32cf297",
+  "en": "But are you really sure?"
+ },
+ "s309:5": {
+  "src": "44b3674a1e",
+  "en": "Yes, please."
+ },
+ "s309:6": {
+  "src": "5985bdac37",
+  "en": "What? What's going on?"
+ },
+ "s309:7": {
+  "src": "fa71d2065a",
+  "en": "You know, they've been building an office in Rokuhara lately, for the guard of the capital."
+ },
+ "s309:8": {
+  "src": "ecdbf7b5b2",
+  "en": "We were talking about whether there's anyone who can work there."
+ },
+ "s309:9": {
+  "src": "0aad14cfc3",
+  "en": "The war's over, and the rewards have been handed out, too..."
+ },
+ "s309:10": {
+  "src": "6d0819ad30",
+  "en": "So everyone's started to go home to the east by now."
+ },
+ "s309:11": {
+  "src": "562417d8a0",
+  "en": "Then have you decided to work there, {c23.k26}?"
+ },
+ "s309:12": {
+  "src": "964b06b155",
+  "en": "Yes, I thought that I might be of a little help."
+ },
+ "s309:13": {
+  "src": "d6cf6fd560",
+  "en": "It's a lot more than a little! You did so well in the army, too, {c23.k26}."
+ },
+ "s309:14": {
+  "src": "53a6f7e21b",
+  "en": "The others are telling me to bring him along, even tomorrow."
+ },
+ "s309:15": {
+  "src": "61aa5fd168",
+  "en": "That's amazing! I'm glad for you, {c23.k26}."
+ },
+ "s309:16": {
+  "src": "3c5bd5fa88",
+  "en": "But, Brother, you don't look happy, when it's such a good offer."
+ },
+ "s309:17": {
+  "src": "ab89cc4ea3",
+  "en": "Is there something that you're worried about?"
+ },
+ "s309:18": {
+  "src": "13091bb915",
+  "en": "I was just thinking that it's a waste, with {c23.k26}'s gift for onmyoudou."
+ },
+ "s309:19": {
+  "src": "f5344a008d",
+  "en": "Of course, the {w795} work at Rokuhara is important, too."
+ },
+ "s309:20": {
+  "src": "8629b3912f",
+  "en": "Maybe it's because he's one of the {w464}... {c23.k26}'s gift for reading the trigrams is out of this world."
+ },
+ "s309:21": {
+  "src": "e70680c660",
+  "en": "If he went to the main house of the Abe, he wouldn't be a dropout like me."
+ },
+ "s309:22": {
+  "src": "fd9e24d40e",
+  "en": "I just feel like he could become an amazing {w247}..."
+ },
+ "s309:23": {
+  "src": "f5f7b8010b",
+  "en": "No... You think too highly of me."
+ },
+ "s309:24": {
+  "src": "b7bab7b363",
+  "en": "And I'm sorry to say this to you, {c23.k27}, but fortune-telling and things like that aren't really..."
+ },
+ "s309:25": {
+  "src": "0dcc468b48",
+  "en": "--I knew it. Hmm, that's too bad."
+ },
+ "s309:26": {
+  "src": "9142bac85a",
+  "en": "Oh? I wonder who that is. It looks as if we have a guest."
+ },
+ "s309:27": {
+  "src": "e90521d13e",
+  "en": "Excuse me. A guest has come to see Lord Arikawa."
+ },
+ "s309:28": {
+  "src": "1fbc6854d6",
+  "en": "Oh, right. It's already that late."
+ },
+ "s309:29": {
+  "src": "798cef5945",
+  "en": "I'm sorry. I have something to do, so... please excuse me."
+ },
+ "s309:30": {
+  "src": "1689181b8d",
+  "en": "Okay, then I'll tell you more about it later."
+ },
+ "s309:31": {
+  "src": "157d44ca1f",
+  "en": "I wonder who came to see {c23.k26}."
+ },
+ "s309:32": {
+  "src": "900623258b",
+  "en": "A friend or something?"
+ },
+ "s309:33": {
+  "src": "f4cf91ef8b",
+  "en": "If you're curious, why don't you go and see?"
+ },
+ "s309:34": {
+  "src": "6e8affab36",
+  "en": "Huh? But I wonder if it's all right."
+ },
+ "s309:35": {
+  "src": "5fda75fed7",
+  "en": "It didn't seem to be a secret guest, after all."
+ },
+ "s309:36": {
+  "src": "6b4e9bc77b",
+  "en": "I don't think he'd mind."
+ },
+ "s309:37": {
+  "src": "53d8d1cd4a",
+  "en": "And besides... you're dying to know, aren't you?"
+ },
+ "s309:38": {
+  "src": "ac0cf9b663",
+  "en": "Ugh... I can't hide anything from you, {c23.k30}."
+ },
+ "s309:39": {
+  "src": "a49feb7613",
+  "en": "Okay, then I'll go for a little while."
+ },
+ "s309:40": {
+  "src": "7ce068886b",
+  "en": "Let's see, {c23.k26} is..."
+ },
+ "s309:41": {
+  "src": "6781db12ea",
+  "en": "Oh, there he is!"
+ },
+ "s309:42": {
+  "src": "cfc469131d",
+  "en": "I'm sorry that I'm late."
+ },
+ "s309:43": {
+  "src": "9aaa143b1c",
+  "en": "No, I'm the one who got here early."
+ },
+ "s309:44": {
+  "src": "f5003485ca",
+  "en": "There's something that I wanted to talk about..."
+ },
+ "s309:45": {
+  "src": "acf1c261e6",
+  "en": "...Who's that? I don't think I know him..."
+ },
+ "s309:46": {
+  "src": "e2c1db24c8",
+  "en": "Oh, isn't that...?"
+ },
+ "s309:47": {
+  "src": "c9dde0077e",
+  "en": "Why, Lady Priestess. I am very glad to see you looking so well."
+ },
+ "s309:48": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s309:49": {
+  "src": "4e79675615",
+  "en": "(Have I met him? I can't remember him at all. Wh-What do I do?)"
+ },
+ "s309:50": {
+  "src": "ed32ee780f",
+  "en": "H-Hello. Um...?"
+ },
+ "s309:51": {
+  "src": "6cddd5f9c6",
+  "en": "Haha, I am sorry if I startled you."
+ },
+ "s309:52": {
+  "src": "cf6a719ca8",
+  "en": "I often saw you in the army, my lady, so..."
+ },
+ "s309:53": {
+  "src": "0ed133281d",
+  "en": "This is the first time that I have greeted you, isn't it?"
+ },
+ "s309:54": {
+  "src": "c6384b3151",
+  "en": "I am Nasu no Yoichi Munetaka."
+ },
+ "s309:55": {
+  "src": "453d7d9e91",
+  "en": "Nasu no Yoichi, I think you're..."
+ },
+ "s309:56": {
+  "src": "b415dc073b",
+  "en": "He's my archery teacher."
+ },
+ "s309:57": {
+  "src": "0a1128214b",
+  "en": "I knew it! I've wanted to meet you."
+ },
+ "s309:58": {
+  "src": "9b0c8c9421",
+  "en": "I was wondering what you were like."
+ },
+ "s309:59": {
+  "src": "7f8b43e241",
+  "en": "I hear a lot about you from Yuzuru."
+ },
+ "s309:60": {
+  "src": "2eb11c8a44",
+  "en": "Honestly, all this fellow ever talks about is you--"
+ },
+ "s309:61": {
+  "src": "759de93b0f",
+  "en": "{c23.k26} talks about me?"
+ },
+ "s309:62": {
+  "src": "864ae00d1a",
+  "en": "{c18}Ow! {c19}"
+ },
+ "s309:63": {
+  "src": "7ca555ff85",
+  "en": "I once told him that you're my childhood friend."
+ },
+ "s309:64": {
+  "src": "f0bc46e404",
+  "en": "What are you saying, all of a sudden, right in front of her--?"
+ },
+ "s309:65": {
+  "src": "4461bff61a",
+  "en": "What? What's the matter?"
+ },
+ "s309:66": {
+  "src": "5c4e5a2cfd",
+  "en": "We were going to practice archery today, weren't we?"
+ },
+ "s309:67": {
+  "src": "634fa47f73",
+  "en": "Never mind the idle talk. Let's go, quickly."
+ },
+ "s309:68": {
+  "src": "16fadeeb57",
+  "en": "Idle talk...?"
+ },
+ "s309:69": {
+  "src": "95a7092edb",
+  "en": "{c36}(Before he says something that he shouldn't...)"
+ },
+ "s309:70": {
+  "src": "475c8686fa",
+  "en": "{c36}(I'd better get him out of here.)"
+ },
+ "s309:71": {
+  "src": "cd4ebb1891",
+  "en": "...Oh, I see. So that's how it is."
+ },
+ "s309:72": {
+  "src": "6c6740754a",
+  "en": "\"Childhood friend,\" huh? I can't bear to watch it."
+ },
+ "s309:73": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s309:74": {
+  "src": "1d06e05620",
+  "en": "Yuzuru, let's not practice archery today."
+ },
+ "s309:75": {
+  "src": "74c36c99d7",
+  "en": "Not practice...? Why? You came to practice, didn't you?"
+ },
+ "s309:76": {
+  "src": "7add679d9e",
+  "en": "A change of plans. The wind's a little strong, too."
+ },
+ "s309:77": {
+  "src": "5c7288c797",
+  "en": "A wind like this is nothing at all."
+ },
+ "s309:78": {
+  "src": "7d3c140d23",
+  "en": "Besides, you said that if I aim with my mind's eye, the wind can't carry my arrow away--"
+ },
+ "s309:79": {
+  "src": "17137d4f04",
+  "en": "That's one thing, and this is another."
+ },
+ "s309:80": {
+  "src": "b8deadb3be",
+  "en": "So let's take the day off."
+ },
+ "s309:81": {
+  "src": "509059363a",
+  "en": "It isn't bad to see the sights of Kyou once in a while, is it?"
+ },
+ "s309:82": {
+  "src": "6529dd47d4",
+  "en": "Lady Priestess, are you busy today?"
+ },
+ "s309:83": {
+  "src": "83382e7a80",
+  "en": "Huh? Me?"
+ },
+ "s309:84": {
+  "src": "e02f7e8361",
+  "en": "Please wait. You can't drag Senpai into this."
+ },
+ "s309:85": {
+  "src": "fa2713fa5c",
+  "en": "If I can go with you, my lady, I can boast about it to everyone later."
+ },
+ "s309:86": {
+  "src": "af41d33498",
+  "en": "Since we have the chance, would you like to go and see the autumn leaves?"
+ },
+ "s309:87": {
+  "src": "eb9e104667",
+  "en": "Huh? Um, what should we do, {c23.k26}?"
+ },
+ "s309:88": {
+  "src": "e645d2084c",
+  "en": "They say that the leaves have begun to turn around Katsura..."
+ },
+ "s309:89": {
+  "src": "97bba7771b",
+  "en": "There is also a mountain there where a lot of {w796} chestnuts grow."
+ },
+ "s309:90": {
+  "src": "3a172976aa",
+  "en": "Chestnuts?"
+ },
+ "s309:91": {
+  "src": "ca031eee40",
+  "en": "{c36}(Oh, no. If this goes on, she'll definitely...)"
+ },
+ "s309:92": {
+  "src": "0047bb7371",
+  "en": "Yes, {w796} has been known for its chestnuts since long ago."
+ },
+ "s309:93": {
+  "src": "2bd628a5e5",
+  "en": "They're just in season now, so they are big and sweet, and said to be the finest of flavors..."
+ },
+ "s309:94": {
+  "src": "377b123fc8",
+  "en": "I'm going!"
+ },
+ "s309:95": {
+  "src": "ca7ef6ffa7",
+  "en": "{c36}(I knew it...)"
+ },
+ "s309:96": {
+  "src": "53083d8fa3",
+  "en": "{c36}(He's got us going along at his pace...)"
+ },
+ "s309:97": {
+  "src": "d522a904a1",
+  "en": "So it's decided, Yuzuru. It's fine once in a while, isn't it?"
+ },
+ "s309:98": {
+  "src": "de642c924b",
+  "en": "I don't... mind, but..."
+ },
+ "s309:99": {
+  "src": "576bef1167",
+  "en": "{c36}(What in the world is he thinking?)"
+ },
+ "s309:100": {
+  "src": "dcefaa0bb2",
+  "en": "{c36}(He's never skipped practice before.)"
+ },
+ "s309:101": {
+  "src": "ec662580ff",
+  "en": "Let's bring back lots of them for {c23.k30} and {c23.k27}, too."
+ },
+ "s309:102": {
+  "src": "fa32997100",
+  "en": "Right, {c23.k26}?"
+ },
+ "s309:103": {
+  "src": "595c46a8b5",
+  "en": "Huh? Y-Yes. You're right."
+ },
+ "s309:104": {
+  "src": "fe98f6ff63",
+  "en": "Wow... The water's so clear."
+ },
+ "s309:105": {
+  "src": "f2b63c8c9e",
+  "en": "The rocks are slippery, so please be careful."
+ },
+ "s309:106": {
+  "src": "d94926b125",
+  "en": "Don't worry, I'm fine."
+ },
+ "s309:107": {
+  "src": "2705cda009",
+  "en": "Oh, a fish. What is it? Is it a sweetfish, I wonder?"
+ },
+ "s309:108": {
+  "src": "02539ed65d",
+  "en": "Look, {c23.k26}, there's a little river crab over here."
+ },
+ "s309:109": {
+  "src": "8c6df0abec",
+  "en": "{c36}(She says that she's fine, but...)"
+ },
+ "s309:110": {
+  "src": "e4eab62769",
+  "en": "{c36}(at times like this, Senpai never watches her step at all.)"
+ },
+ "s309:111": {
+  "src": "6eb202db99",
+  "en": "{c36}(I have to keep an eye on her, so that she doesn't fall...)"
+ },
+ "s309:112": {
+  "src": "0183dcf2be",
+  "en": "Lady Priestess, your hand."
+ },
+ "s309:113": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s309:114": {
+  "src": "4f2ef2d3c4",
+  "en": "If we hold hands, you need not worry about falling, do you?"
+ },
+ "s309:115": {
+  "src": "d880af921c",
+  "en": "O-Okay. Then just for a little..."
+ },
+ "s309:116": {
+  "src": "9677336620",
+  "en": "Not just for a little. For as long as you like. Please do not hold back."
+ },
+ "s309:117": {
+  "src": "b8256a7cdd",
+  "en": "Ngh!"
+ },
+ "s309:118": {
+  "src": "60c70228f3",
+  "en": "...Hehe."
+ },
+ "s309:119": {
+  "src": "9d9e57f270",
+  "en": "{c36}(What was that strange laugh just now...?)"
+ },
+ "s309:120": {
+  "src": "bad3451c91",
+  "en": "{c36}(And isn't Senpai too careless, anyway?)"
+ },
+ "s309:121": {
+  "src": "4f8eed9645",
+  "en": "{c36}(Even if he was in the same army...)"
+ },
+ "s309:122": {
+  "src": "8292bf8bb3",
+  "en": "{c36}(to walk so close to him, holding hands...)"
+ },
+ "s309:123": {
+  "src": "48416055e0",
+  "en": "{c23.k26}! Watch your step there!"
+ },
+ "s309:124": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s309:125": {
+  "src": "b1a927a475",
+  "en": "A-Are you all right? That rock wobbles."
+ },
+ "s309:126": {
+  "src": "b06c4863a4",
+  "en": "Oh, dear. That's what you get for daydreaming."
+ },
+ "s309:127": {
+  "src": "997afa8297",
+  "en": "Did you hit yourself anywhere?"
+ },
+ "s309:128": {
+  "src": "0922b6470b",
+  "en": "I'm fine. ...I just got wet."
+ },
+ "s309:129": {
+  "src": "ae3eeae936",
+  "en": "{c36}(How uncool... What am I doing...?)"
+ },
+ "s309:130": {
+  "src": "6645a1457a",
+  "en": "But..."
+ },
+ "s309:131": {
+  "src": "3087511314",
+  "en": "...The sun's out, so I'll dry before long."
+ },
+ "s309:132": {
+  "src": "4626f87614",
+  "en": "Do you mean to stay like that? You'll catch a cold."
+ },
+ "s309:133": {
+  "src": "ae78a82546",
+  "en": "That's right. It's already gotten chilly."
+ },
+ "s309:134": {
+  "src": "52aa177b68",
+  "en": "Wait, I'll get a fire ready now."
+ },
+ "s309:135": {
+  "src": "b91dd6fdbf",
+  "en": "Senpai!"
+ },
+ "s309:136": {
+  "src": "f0d9c88e6f",
+  "en": "How cute."
+ },
+ "s309:137": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s309:138": {
+  "src": "69d3254840",
+  "en": "On the battlefield, I only ever saw her from far away."
+ },
+ "s309:139": {
+  "src": "ba609f3665",
+  "en": "I thought that she was a brave and noble lady, but..."
+ },
+ "s309:140": {
+  "src": "763e1d888e",
+  "en": "well, well, she's quite a cute one, isn't she?"
+ },
+ "s309:141": {
+  "src": "fe5cda3ea8",
+  "en": "Ngh...!"
+ },
+ "s309:142": {
+  "src": "b3ef312cf4",
+  "en": "{c36}(Don't tell me... he likes Senpai...?)"
+ },
+ "s309:143": {
+  "src": "27d7d2259a",
+  "en": "It's nice that her hands are soft, too, though she takes up a sword."
+ },
+ "s309:144": {
+  "src": "345ea5549c",
+  "en": "It'd be a waste to leave her alone."
+ },
+ "s309:145": {
+  "src": "e685a9f643",
+  "en": "That's..."
+ },
+ "s309:146": {
+  "src": "7e797b98d5",
+  "en": "{c36}(I guess it's no use asking him what he means by that...)"
+ },
+ "s309:147": {
+  "src": "aff4dab00e",
+  "en": "What's with that face?"
+ },
+ "s309:148": {
+  "src": "ee9550bd9b",
+  "en": "You're very wrong if you think that I'll teach you everything as long as you wait."
+ },
+ "s309:149": {
+  "src": "e63623090f",
+  "en": "You won't always have someone by your side to teach you, either."
+ },
+ "s309:150": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s309:151": {
+  "src": "67b261bc85",
+  "en": "Now, then--"
+ },
+ "s309:152": {
+  "src": "df3f0c494f",
+  "en": "Lady Priestess, please wait. I shall help you, too."
+ },
+ "s309:153": {
+  "src": "7c8330305a",
+  "en": "To think that you could get a fire ready so quickly..."
+ },
+ "s309:154": {
+  "src": "3745c93b69",
+  "en": "You're so good at this, Yoichi."
+ },
+ "s309:155": {
+  "src": "65cb4336bc",
+  "en": "It is only practice. We often camped out on the march."
+ },
+ "s309:156": {
+  "src": "2811eac4e7",
+  "en": "Oh, it seems that the chestnuts we put in are starting to pop."
+ },
+ "s309:157": {
+  "src": "85fe30edea",
+  "en": "Please, have some before they get cold."
+ },
+ "s309:158": {
+  "src": "9d8be3295b",
+  "en": "Oh, you're right."
+ },
+ "s309:159": {
+  "src": "1680df0977",
+  "en": "Hot, hot, hot! Let's eat!"
+ },
+ "s309:160": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s309:161": {
+  "src": "7cbba1926a",
+  "en": "It's delicious! It's hot, but it's sweet and soft."
+ },
+ "s309:162": {
+  "src": "743b893472",
+  "en": "You have some, too, {c23.k26}! I'll peel one for you."
+ },
+ "s309:163": {
+  "src": "78ff4f8df6",
+  "en": "No, it's all right. Please eat them yourself, Senpai."
+ },
+ "s309:164": {
+  "src": "2f8fb2a9ee",
+  "en": "Don't hold back. I'm pretty good at it."
+ },
+ "s309:165": {
+  "src": "76f421b8f8",
+  "en": "I see..."
+ },
+ "s309:166": {
+  "src": "f6f15962b7",
+  "en": "It seems that Yuzuru doesn't want any. Then would you give it to me?"
+ },
+ "s309:167": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s309:168": {
+  "src": "6f63b04216",
+  "en": "Oh, okay, sure."
+ },
+ "s309:169": {
+  "src": "940eaaa97a",
+  "en": "--Yes, it is delicious."
+ },
+ "s309:170": {
+  "src": "f7da0b9355",
+  "en": "{c36}(H-He doesn't have to have Senpai feed him from her own hand...)"
+ },
+ "s309:171": {
+  "src": "04a1bcb52d",
+  "en": "What is it? What's the matter? You look awfully serious."
+ },
+ "s309:172": {
+  "src": "0c4bc6e4a3",
+  "en": "You don't mind, do you? You're only her \"childhood friend,\" after all."
+ },
+ "s309:173": {
+  "src": "6642889c01",
+  "en": "...Ngh!"
+ },
+ "s309:174": {
+  "src": "e701cf42a4",
+  "en": "W-Wait, what's the matter with you two--?"
+ },
+ "s309:175": {
+  "src": "0b59171a0a",
+  "en": "No, it's nothing..."
+ },
+ "s309:176": {
+  "src": "221348c2ef",
+  "en": "If it's nothing, then you don't mind, do you?"
+ },
+ "s309:177": {
+  "src": "22b0e3aca8",
+  "en": "It looks as if Lady Priestess and I could become closer. Won't you give us your warm blessing?"
+ },
+ "s309:178": {
+  "src": "4e02e38708",
+  "en": "{c36}(My blessing? For Senpai, and him--?)"
+ },
+ "s309:179": {
+  "src": "11577f40d7",
+  "en": "{c36}(I'm supposed to watch over her while she falls in love with someone...?)"
+ },
+ "s309:180": {
+  "src": "045215d303",
+  "en": "There's no way that I could do that..."
+ },
+ "s309:181": {
+  "src": "c55c2723ff",
+  "en": "It's not as if you're her sweetheart, is it? Then..."
+ },
+ "s309:182": {
+  "src": "5c45ef3315",
+  "en": "Th-- That's enough!"
+ },
+ "s309:183": {
+  "src": "671d3c54b5",
+  "en": "All right, maybe I'm not her sweetheart."
+ },
+ "s309:184": {
+  "src": "18aeff0610",
+  "en": "But you know that Senpai isn't just a childhood friend to me!"
+ },
+ "s309:185": {
+  "src": "1ec81a588a",
+  "en": "The one who loves Senpai is..."
+ },
+ "s309:186": {
+  "src": "8fadd3aafd",
+  "en": "The one who's always loved her is me!"
+ },
+ "s309:187": {
+  "src": "9f1490af95",
+  "en": "Whatever happens, I'd never give her to you-- or to anyone!!"
+ },
+ "s309:188": {
+  "src": "39f745c13e",
+  "en": "Yu...zuru. Y-You love me...?"
+ },
+ "s309:189": {
+  "src": "339b56b9aa",
+  "en": "--...Oh..."
+ },
+ "s309:190": {
+  "src": "6c97129092",
+  "en": "--Haha."
+ },
+ "s309:191": {
+  "src": "d5f3c3de30",
+  "en": "You've finally said it."
+ },
+ "s309:192": {
+  "src": "bf11ba914a",
+  "en": "Wh...!"
+ },
+ "s309:193": {
+  "src": "b951d5b89a",
+  "en": "Honestly... I wondered what I'd do if you backed down."
+ },
+ "s309:194": {
+  "src": "0ba31275a5",
+  "en": "{c36}(So he did it... on purpose. To fire me up...!)"
+ },
+ "s309:195": {
+  "src": "3e08e965b6",
+  "en": "{c36}(And I fell right into it, and--)"
+ },
+ "s309:196": {
+  "src": "6c3bee64e7",
+  "en": "What... What did I just blurt out...?"
+ },
+ "s309:197": {
+  "src": "5d48afffa3",
+  "en": "I'm sorry, I wasn't myself. Please forget it."
+ },
+ "s309:198": {
+  "src": "487a5a2a12",
+  "en": "So he says, but will you forget it, Lady Priestess?"
+ },
+ "s309:199": {
+  "src": "2d2f8a63b1",
+  "en": "I won't forget it."
+ },
+ "s309:200": {
+  "src": "b91dd6fdbf",
+  "en": "Senpai!"
+ },
+ "s309:201": {
+  "src": "7983a0b208",
+  "en": "I can't. I don't want to forget it."
+ },
+ "s309:202": {
+  "src": "3bec07b250",
+  "en": "That Yuzuru--"
+ },
+ "s309:203": {
+  "src": "938c3b7e3f",
+  "en": "D-Don't say it. Please, I'm begging you..."
+ },
+ "s309:204": {
+  "src": "3215eae307",
+  "en": "Then... I won't say it."
+ },
+ "s309:205": {
+  "src": "062805a972",
+  "en": "But I'll keep it in my heart."
+ },
+ "s309:206": {
+  "src": "011cb16142",
+  "en": "Because it made me so happy."
+ },
+ "s309:207": {
+  "src": "8d4a03de3b",
+  "en": "Senpai..."
+ },
+ "s309:208": {
+  "src": "00a5413576",
+  "en": "...Yes..."
+ },
+ "s309:209": {
+  "src": "24c8c709a1",
+  "en": "Yuzuru, you're not bad with a bow, and yet you're such a troublesome student."
+ },
+ "s309:210": {
+  "src": "595a7c1b87",
+  "en": "Right to the end."
+ },
+ "s309:211": {
+  "src": "35046a7919",
+  "en": "Huh? What do you mean, the end?"
+ },
+ "s309:212": {
+  "src": "ce02d23341",
+  "en": "I am going home to the east tomorrow. Kyou has settled down, so it is about time."
+ },
+ "s309:213": {
+  "src": "2bcab4cbcb",
+  "en": "That's... so sudden."
+ },
+ "s309:214": {
+  "src": "d5c79313be",
+  "en": "It isn't sudden."
+ },
+ "s309:215": {
+  "src": "fd3777f08a",
+  "en": "They've been telling me to come back for some time, so that I can succeed my father."
+ },
+ "s309:216": {
+  "src": "176cbe8ba6",
+  "en": "After all, my older brothers sided with the Heike."
+ },
+ "s309:217": {
+  "src": "cc654b0151",
+  "en": "To keep our lands, I have to stay in {w278}'s good graces."
+ },
+ "s309:218": {
+  "src": "35fd9dfac3",
+  "en": "--...That's..."
+ },
+ "s309:219": {
+  "src": "1f29292c51",
+  "en": "Don't make a face like that. It's how we survive, whether the Genji or the Heike win."
+ },
+ "s309:220": {
+  "src": "7eb26a0577",
+  "en": "And I have ties with Lord Kurou and Lord Kajiwara. We'll be safe for a while."
+ },
+ "s309:221": {
+  "src": "60a17124dd",
+  "en": "You're the one who'll have it hard, guarding the capital and all."
+ },
+ "s309:222": {
+  "src": "12643b88ab",
+  "en": "You'll have to deal with the court nobles, and you'll be caught between Kamakura and Kyou."
+ },
+ "s309:223": {
+  "src": "dd3002c375",
+  "en": "I've been doing it for the past half a year, so I should know."
+ },
+ "s309:224": {
+  "src": "7f4c721153",
+  "en": "Huh? Is it such hard work?"
+ },
+ "s309:225": {
+  "src": "9f953da169",
+  "en": "He's exaggerating. {c23.k27} and the others are here, so I'll be fine."
+ },
+ "s309:226": {
+  "src": "44465bb76d",
+  "en": "If it goes well, it looks as if I could rise in rank, and even have my own house."
+ },
+ "s309:227": {
+  "src": "36b0d8ce1a",
+  "en": "Then the next time I come to Kyou, shall I have you put me up at your house, Yuzuru?"
+ },
+ "s309:228": {
+  "src": "3a31ec6f3e",
+  "en": "It might be such a mansion that it'll surprise you."
+ },
+ "s309:229": {
+  "src": "2fd6eba156",
+  "en": "Haha, I'm looking forward to it."
+ },
+ "s309:230": {
+  "src": "f688958019",
+  "en": "It'll be lonely once Yoichi goes home to the east."
+ },
+ "s309:231": {
+  "src": "e0ae66bfc1",
+  "en": "You're right... But I think he'll be all right in Kamakura, too."
+ },
+ "s309:232": {
+  "src": "ee6f359358",
+  "en": "I have to do my best, too, before he comes to Kyou again."
+ },
+ "s309:233": {
+  "src": "f2b8621c59",
+  "en": "That's nice..."
+ },
+ "s309:234": {
+  "src": "735defac23",
+  "en": "Maybe I should've been a boy, too."
+ },
+ "s309:235": {
+  "src": "3846e61d24",
+  "en": "Huh?!"
+ },
+ "s309:236": {
+  "src": "38f380f454",
+  "en": "I mean, you two seem to understand each other, and it looks like fun."
+ },
+ "s309:237": {
+  "src": "b219ea27c5",
+  "en": "Boys aren't fair."
+ },
+ "s309:238": {
+  "src": "e4dd576fa5",
+  "en": "Th-That's not..."
+ },
+ "s309:239": {
+  "src": "fd0f677b00",
+  "en": "Hehe, but it's all right."
+ },
+ "s309:240": {
+  "src": "24251579b2",
+  "en": "I got to hear something good today... and I haven't told you my answer to it yet."
+ },
+ "s309:241": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s309:242": {
+  "src": "adedf852ae",
+  "en": "You know..."
+ },
+ "s309:243": {
+  "src": "3b964e3972",
+  "en": "I love you, too, {c23.k26}."
+ }
+}

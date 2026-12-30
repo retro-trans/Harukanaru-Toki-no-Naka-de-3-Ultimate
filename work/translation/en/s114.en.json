@@ -1,0 +1,150 @@
+{
+ "s114:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s114:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s114:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s114:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s114:4": {
+  "src": "d065be317b",
+  "en": "Common A, Chapter 5"
+ },
+ "s114:5": {
+  "src": "f14eca2ba6",
+  "en": "Masaomi A, Chapter 5"
+ },
+ "s114:6": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s114:7": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s114:8": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s114:9": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s114:10": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s114:11": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s114:12": {
+  "src": "b9f3482ed5",
+  "en": "On the way back from {w48}, we decided to go home to {w46} by way of {w286}."
+ },
+ "s114:13": {
+  "src": "9b63feeb99",
+  "en": "It was because I remembered how we'd talked about maybe going home together with {c23.k22}."
+ },
+ "s114:14": {
+  "src": "9e294814fa",
+  "en": "We're now at {w99}. {c23.k24} led us along the {w287}, one of the roads to {w48}, as a shortcut to {w286}."
+ },
+ "s114:15": {
+  "src": "d7593e0b2f",
+  "en": "They say that the {w287} is a special road that links two holy places, {w254} in {w48} and {w99}."
+ },
+ "s114:16": {
+  "src": "bc6babc7e7",
+  "en": "Haah... That was a hard mountain road."
+ },
+ "s114:17": {
+  "src": "71873c451e",
+  "en": "Was it a little tough for you princesses?"
+ },
+ "s114:18": {
+  "src": "5f9edf4e6c",
+  "en": "Crossing three whole passes was a bit... Wasn't there any other way?"
+ },
+ "s114:19": {
+  "src": "7cf586aa3c",
+  "en": "There's the {w289}, too, which goes over {w288} straight to {w286}."
+ },
+ "s114:20": {
+  "src": "f8c3e5509e",
+  "en": "But I'd say that road's even steeper."
+ },
+ "s114:21": {
+  "src": "d50889fbe1",
+  "en": "It's harder than this one? There's no way I could do that..."
+ },
+ "s114:22": {
+  "src": "38883f3c3a",
+  "en": "Heh, if you're worn out, don't hold back. Just say so."
+ },
+ "s114:23": {
+  "src": "c910f9bb3b",
+  "en": "I'll take you up in my arms and carry you."
+ },
+ "s114:24": {
+  "src": "523de5bb91",
+  "en": "Honestly, {c23.k24}..."
+ },
+ "s114:25": {
+  "src": "7c307b8bd0",
+  "en": "It's a pity for {c23.k24}, but from here on the road is flat for a while."
+ },
+ "s114:26": {
+  "src": "f80ec8b46d",
+  "en": "Once you get as far as {w99}, there's a road along the {w49}."
+ },
+ "s114:27": {
+  "src": "484ae0d885",
+  "en": "I hope we'll run into {c23.k22} on the way."
+ },
+ "s114:28": {
+  "src": "9605a30145",
+  "en": "{w286} is wide. Can we... really meet him?"
+ },
+ "s114:29": {
+  "src": "eea6f10989",
+  "en": "We parted without deciding on a time or place to meet, after all."
+ },
+ "s114:30": {
+  "src": "adc07d48fc",
+  "en": "Maybe we should have at least settled on a place."
+ },
+ "s114:31": {
+  "src": "8f530da38e",
+  "en": "Well, it'll work out, won't it? With a little luck, we'll meet him."
+ },
+ "s114:32": {
+  "src": "fed7e6e5aa",
+  "en": "Now you're talking like {c23.k22}, too, {c23.k21}."
+ },
+ "s114:33": {
+  "src": "160b888ca4",
+  "en": "The {w479} and the {w480} are drawn to one another. I'm sure we can meet him."
+ },
+ "s114:34": {
+  "src": "81061cf928",
+  "en": "Let's get going. We have to head for {w101}."
+ },
+ "s114:35": {
+  "src": "bb9877c733",
+  "en": "The autumn leaves in {w286} should be beautiful at this time of year. I'm looking forward to it."
+ },
+ "s114:36": {
+  "src": "73bf98331d",
+  "en": "Let's go to {w101}."
+ }
+}

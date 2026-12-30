@@ -1,0 +1,160 @@
+{
+ "s113:0": {
+  "src": "6fe81fce33",
+  "en": "--{w259} with the {w245}. {c23.k42}, too, would seem to wish for them."
+ },
+ "s113:1": {
+  "src": "7183b66694",
+  "en": "...I am glad."
+ },
+ "s113:2": {
+  "src": "d7a00b186f",
+  "en": "{c23.k40}."
+ },
+ "s113:4": {
+  "src": "7a4cf10edc",
+  "en": "Open up."
+ },
+ "s113:5": {
+  "src": "47b097b3f4",
+  "en": "--Oh! Y-Yes, my lord!!"
+ },
+ "s113:6": {
+  "src": "924d8ee981",
+  "en": "\"The traitorous {w244} may be spared\"...? Heh..."
+ },
+ "s113:7": {
+  "src": "c46a643181",
+  "en": "That's an awfully gentle way to put it, for the {w268}."
+ },
+ "s113:8": {
+  "src": "1cd281e6d1",
+  "en": "The condition for the {w259} is the safe return of the {w263}."
+ },
+ "s113:9": {
+  "src": "66087a2f85",
+  "en": "But the {w263}..."
+ },
+ "s113:10": {
+  "src": "5f3633332b",
+  "en": "{c23.k40}, we shall discuss the terms of the {w259} from here on."
+ },
+ "s113:12": {
+  "src": "e77c2107f1",
+  "en": "Oh, welcome home, my lord!"
+ },
+ "s113:14": {
+  "src": "ae06c7c542",
+  "en": "I am glad that you are safe."
+ },
+ "s113:16": {
+  "src": "74ab305e27",
+  "en": "Is all well at {w271}, too?"
+ },
+ "s113:18": {
+  "src": "4abd11a6e2",
+  "en": "Yes, my lord!"
+ },
+ "s113:19": {
+  "src": "dbf5074d54",
+  "en": "Heh... Do you think we can make peace?",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s113:20": {
+  "src": "1ba4944b01",
+  "en": "{w418} is saying, \"whatever else, the {w263} come first.\""
+ },
+ "s113:21": {
+  "src": "833757bc06",
+  "en": "The {w284} is broken. Do you think that you can make it whole again?"
+ },
+ "s113:22": {
+  "src": "3b3a7d2dc1",
+  "en": "That is... It is true that the {w284} is already lost."
+ },
+ "s113:23": {
+  "src": "0e72848ba1",
+  "en": "But we should not give up on talking."
+ },
+ "s113:24": {
+  "src": "2fc8584727",
+  "en": "We cannot let ourselves be destroyed."
+ },
+ "s113:25": {
+  "src": "192ce5f982",
+  "en": "Is that not why {c23.k22}, too, is doing all he can?"
+ },
+ "s113:26": {
+  "src": "5640932ec5",
+  "en": "You are right."
+ },
+ "s113:27": {
+  "src": "c317975251",
+  "en": "These {w259}, too, came about because {c23.k22} went to {w46} in the spring."
+ },
+ "s113:28": {
+  "src": "7e3d94d2c1",
+  "en": "If it is he..."
+ },
+ "s113:29": {
+  "src": "e0b9b1bed1",
+  "en": "Has {c23.k22} not come back from {w48} yet?"
+ },
+ "s113:30": {
+  "src": "ff0ad41f7f",
+  "en": "He will be back before long."
+ },
+ "s113:31": {
+  "src": "1f0c369eb6",
+  "en": "If only {w48} does not side with the {w245}..."
+ },
+ "s113:33": {
+  "src": "b23946df03",
+  "en": "{w48} won't be joining the {w245}."
+ },
+ "s113:34": {
+  "src": "7a06eb9205",
+  "en": "{c23.k22}!"
+ },
+ "s113:35": {
+  "src": "4cce535c42",
+  "en": "And what of us?"
+ },
+ "s113:37": {
+  "src": "bbed6be048",
+  "en": "They won't side with the {w244}, either."
+ },
+ "s113:38": {
+  "src": "2e295057fa",
+  "en": "You're in a fine mood. Did the waters of {w48} agree with you?"
+ },
+ "s113:40": {
+  "src": "b4d0fa4635",
+  "en": "Yeah, it wasn't bad."
+ },
+ "s113:41": {
+  "src": "c12e755511",
+  "en": "--Oh, right, {c23.k37}. I've got some good news for you, too."
+ },
+ "s113:42": {
+  "src": "270d92cf0b",
+  "en": "I'll tell you later."
+ },
+ "s113:43": {
+  "src": "e5131b5239",
+  "en": "{c23.k22}, {c23.k42} has asked for {w259}."
+ },
+ "s113:45": {
+  "src": "1ea5dca1dc",
+  "en": "Yeah, it was in the letter from {c23.k37}. {w259}, huh--?"
+ },
+ "s113:47": {
+  "src": "d7003e7b70",
+  "en": "That's great. Let's make peace.",
+  "drop": [
+   "{w259}"
+  ]
+ }
+}

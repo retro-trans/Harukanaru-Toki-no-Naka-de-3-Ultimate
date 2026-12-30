@@ -1,0 +1,617 @@
+{
+ "s634:0": {
+  "src": "558837284f",
+  "en": "There's nothing..."
+ },
+ "s634:1": {
+  "src": "69818535f2",
+  "en": "Give me back {w226}."
+ },
+ "s634:2": {
+  "src": "d1622af6d8",
+  "en": "I want to see everyone once more."
+ },
+ "s634:3": {
+  "src": "ba5a01faa7",
+  "en": "Gh, Gnnngh...! So this is the end..."
+ },
+ "s634:5": {
+  "src": "61edd316f1",
+  "en": "Eeek! It's no use! They're too strong!"
+ },
+ "s634:6": {
+  "src": "73db50d89d",
+  "en": "Fuhahahaha! How little fight there is in them!"
+ },
+ "s634:7": {
+  "src": "7559941a7e",
+  "en": "After the war with the {w244} and their {w30}, this lot is nothing at all."
+ },
+ "s634:8": {
+  "src": "bcd5c89e37",
+  "en": "...There is a gap in their left wing. Tell the men to attack it."
+ },
+ "s634:9": {
+  "src": "edc7dc6835",
+  "en": "Yes, my lord, at once."
+ },
+ "s634:10": {
+  "src": "7bc32ae065",
+  "en": "{c36}(They may have the numbers, but it's the first real war for the warriors of {w395}.)"
+ },
+ "s634:11": {
+  "src": "ee6acc967e",
+  "en": "{c36}(If we go on attacking like this, we can't lose.)"
+ },
+ "s634:12": {
+  "src": "a644c23aa3",
+  "en": "Lord Yasuhira! The {w47} side has broken through the defenses at {w537}, and is heading this way."
+ },
+ "s634:13": {
+  "src": "0960f74c45",
+  "en": "Unless we hurry--!"
+ },
+ "s634:14": {
+  "src": "ee442d4c51",
+  "en": "Just... a little longer."
+ },
+ "s634:15": {
+  "src": "eeddb85a95",
+  "en": "My lord?"
+ },
+ "s634:16": {
+  "src": "8b41795d5c",
+  "en": "You may pull back. Let the {w47} side into {w528}."
+ },
+ "s634:17": {
+  "src": "0cea0751db",
+  "en": "B-But..."
+ },
+ "s634:18": {
+  "src": "98618873f8",
+  "en": "Did you not hear me?"
+ },
+ "s634:19": {
+  "src": "a28a02fcba",
+  "en": "--Yes, my lord..."
+ },
+ "s634:20": {
+  "src": "11259f0e1a",
+  "en": "Hahaha! Those weaklings of {w395} are pulling back in fear!"
+ },
+ "s634:21": {
+  "src": "20622d89e0",
+  "en": "{c36}(They're pulling back...? Even if they can't hold out, it's strange.)"
+ },
+ "s634:22": {
+  "src": "dd210b0cb7",
+  "en": "Forward, forward! We take it in one go!"
+ },
+ "s634:23": {
+  "src": "ce7453756d",
+  "en": "Wait! Something is wrong. Fall back for now."
+ },
+ "s634:24": {
+  "src": "ef0d9ae1e4",
+  "en": "What do you say? Have you lost your nerve, Lord Kajiwara? Let us go! Close in!!"
+ },
+ "s634:25": {
+  "src": "aa167683b0",
+  "en": "Lord Yasuhira! The {w245} soldiers are almost upon us!"
+ },
+ "s634:26": {
+  "src": "52d6ac9743",
+  "en": "If you are to withdraw, it must be now!!"
+ },
+ "s634:27": {
+  "src": "339aee5b42",
+  "en": "Withdraw? Do not be absurd. The time is ripe."
+ },
+ "s634:28": {
+  "src": "c4342af8cd",
+  "en": "Foolish soldiers of the {w245}. Learn the power of {w473}, who reigns over the heavens."
+ },
+ "s634:29": {
+  "src": "517aa926b7",
+  "en": "Teyaaaah!"
+ },
+ "s634:30": {
+  "src": "fb47f44e17",
+  "en": "N-Not yet! I won't let you into the town of {w528}!"
+ },
+ "s634:31": {
+  "src": "7b0bf4b50c",
+  "en": "Go! We take {w528} before the day is out!"
+ },
+ "s634:32": {
+  "src": "83323ee243",
+  "en": "Hmm? What is that light--?"
+ },
+ "s634:33": {
+  "src": "f40500cd1c",
+  "en": "Ugh... Uh..."
+ },
+ "s634:34": {
+  "src": "be00a4a331",
+  "en": "Gah... Hah..."
+ },
+ "s634:35": {
+  "src": "64baced421",
+  "en": "Wh-What...? This is... from the... {w539}..."
+ },
+ "s634:36": {
+  "src": "df25a9a31a",
+  "en": "...That light just now was..."
+ },
+ "s634:37": {
+  "src": "84c1d329f1",
+  "en": "{c36}(...What's going on?)"
+ },
+ "s634:38": {
+  "src": "d1cabdc9e3",
+  "en": "{c36}(What was that? This... leaning of the energies--)"
+ },
+ "s634:39": {
+  "src": "0255b37085",
+  "en": "I have a report..."
+ },
+ "s634:40": {
+  "src": "af9056f207",
+  "en": "The troops that marched on the town of {w528}... All of them are wiped out."
+ },
+ "s634:41": {
+  "src": "3661404081",
+  "en": "Lord {w627}, and Lord {w628}, too... in that light just now--"
+ },
+ "s634:42": {
+  "src": "ab15a4fe4e",
+  "en": "Lord Kajiwara! What was that?!"
+ },
+ "s634:43": {
+  "src": "d43e8fba05",
+  "en": "Is there a monster in {w395}?!"
+ },
+ "s634:44": {
+  "src": "7213b4dfdf",
+  "en": "... {c18}"
+ },
+ "s634:45": {
+  "src": "41db93ef66",
+  "en": "{c18}{c36}(I'm the one who wants to know that. But...)"
+ },
+ "s634:46": {
+  "src": "eee476df2b",
+  "en": "{c19}That light came from that strange building."
+ },
+ "s634:47": {
+  "src": "e64efcd8f5",
+  "en": "Go no closer than where the attack hit. Fall back, and re-form the ranks."
+ },
+ "s634:48": {
+  "src": "680c0f91ba",
+  "en": "My... Are you going to run away, {c23.k27}?"
+ },
+ "s634:49": {
+  "src": "670d37991b",
+  "en": "I will not run away."
+ },
+ "s634:50": {
+  "src": "65f1fc96e8",
+  "en": "But if we go forward like this, without a plan, we will only be wiped out."
+ },
+ "s634:51": {
+  "src": "4124ff80cc",
+  "en": "Then may I hear your plan?"
+ },
+ "s634:52": {
+  "src": "af8c276ca1",
+  "en": "We pull back, close off the roads to {w528}, and... cut off their {w326}."
+ },
+ "s634:53": {
+  "src": "88ac19df90",
+  "en": "Oh, my... Do you mean to starve them out, as at the {w616}?",
+  "drop": [
+   "{w326}"
+  ]
+ },
+ "s634:54": {
+  "src": "846fd7c5df",
+  "en": "How patient of you. I would like to see the cherry blossoms of {w686} in the spring, you know."
+ },
+ "s634:55": {
+  "src": "e0f642b6ac",
+  "en": "There are many common people in {w528}, too, so they will not hold out for long."
+ },
+ "s634:56": {
+  "src": "b55626b301",
+  "en": "They will surely make their move before spring."
+ },
+ "s634:57": {
+  "src": "b3e7bcb041",
+  "en": "Hehe, to take the people hostage... How cruel you have become, {c23.k27}."
+ },
+ "s634:58": {
+  "src": "f556304f17",
+  "en": "...You are right."
+ },
+ "s634:59": {
+  "src": "fa61be763d",
+  "en": "I cannot fire any more than this... There seems to be a limit to the yang energy, too."
+ },
+ "s634:60": {
+  "src": "2358790953",
+  "en": "{c18}{c36}(If the scale, and {w473}'s power, too... draw their strength from the {w475}...)"
+ },
+ "s634:61": {
+  "src": "c90b779892",
+  "en": "{c36}(then now that the {w475} is defiled, the limit comes sooner.)"
+ },
+ "s634:62": {
+  "src": "2939a1b29b",
+  "en": "No one but {c23.k21} can receive {w473}'s protection... is that it?"
+ },
+ "s634:63": {
+  "src": "b641e7c1e9",
+  "en": "Then I need only make {c23.k21} obey me..."
+ },
+ "s634:64": {
+  "src": "1e9c6ddb0d",
+  "en": "Now, how am I to tame that girl...?"
+ },
+ "s634:65": {
+  "src": "a9fbcbe04b",
+  "en": "{c23.k43}, I was waiting for your return."
+ },
+ "s634:66": {
+  "src": "0cbc9eb458",
+  "en": "There is something that I would like to ask of you."
+ },
+ "s634:67": {
+  "src": "5ca758de36",
+  "en": "You, ask something? How unusual."
+ },
+ "s634:68": {
+  "src": "b3814441fb",
+  "en": "I would like to take {c23.k21} to {w530}."
+ },
+ "s634:69": {
+  "src": "b1ed295ded",
+  "en": "Whether it is the {w531} or {w530}, she would still be a captive..."
+ },
+ "s634:70": {
+  "src": "85a87866df",
+  "en": "Are you a fool? I can confine them just because the {w479} and the {w480} are kept apart."
+ },
+ "s634:71": {
+  "src": "aff2985cc0",
+  "en": "What I need now is a way to make the {w479} obey me."
+ },
+ "s634:72": {
+  "src": "0a323c5cfc",
+  "en": "Now that the {w475} is defiled by the {w591}, to draw out the scale's yang energy--"
+ },
+ "s634:73": {
+  "src": "a4963d4403",
+  "en": "I must make use of {c23.k21}."
+ },
+ "s634:74": {
+  "src": "9961c59820",
+  "en": "Of {c23.k21}? But please..."
+ },
+ "s634:75": {
+  "src": "3f6781fe50",
+  "en": "{c23.k43}, {c23.k21}'s feelings, too--"
+ },
+ "s634:76": {
+  "src": "08d99ed24f",
+  "en": "Ngh...! ...Ugh... Uuh..."
+ },
+ "s634:77": {
+  "src": "a37f850915",
+  "en": "{c23.k32}, that pattern that has risen on your body is--"
+ },
+ "s634:78": {
+  "src": "deab902319",
+  "en": "Ngh..."
+ },
+ "s634:79": {
+  "src": "9c7f6e198e",
+  "en": "Haah... Hah... Haah..."
+ },
+ "s634:80": {
+  "src": "2ba61029c6",
+  "en": "{c36}(It vanished? That was...)"
+ },
+ "s634:81": {
+  "src": "a03236846a",
+  "en": "(Again. My body's... heavy...)"
+ },
+ "s634:82": {
+  "src": "222a14e280",
+  "en": "It's happening more and more often... Is the defilement getting stronger, I wonder?"
+ },
+ "s634:83": {
+  "src": "15ebb761d9",
+  "en": "Excuse me."
+ },
+ "s634:84": {
+  "src": "85673c72b0",
+  "en": "How are you--"
+ },
+ "s634:85": {
+  "src": "6040594ec8",
+  "en": "You do not seem to be well. I am very sorry."
+ },
+ "s634:86": {
+  "src": "b95efed534",
+  "en": "Why are you apologizing, {c23.k32}?"
+ },
+ "s634:87": {
+  "src": "6905613a5f",
+  "en": "It is my duty to see that {c23.k21} wants for nothing."
+ },
+ "s634:88": {
+  "src": "27a32f4068",
+  "en": "I asked {c23.k43} if you could not be moved to {w530}, but..."
+ },
+ "s634:89": {
+  "src": "447395fd2c",
+  "en": "He said no, didn't he...?"
+ },
+ "s634:90": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s634:91": {
+  "src": "77cf311487",
+  "en": "How is everyone? ...What'll happen to them?"
+ },
+ "s634:92": {
+  "src": "f933696990",
+  "en": "All of them are still at {w530}."
+ },
+ "s634:93": {
+  "src": "37fcbf32db",
+  "en": "We are in the middle of the war with {w47}, so we must keep you confined, but..."
+ },
+ "s634:94": {
+  "src": "4b44e0c66a",
+  "en": "when the war is over, I believe that {c23.k21} and the others will all be set free."
+ },
+ "s634:95": {
+  "src": "42bac19269",
+  "en": "So the war with {w47} has begun... How is it going?"
+ },
+ "s634:96": {
+  "src": "3c64426437",
+  "en": "They say that for a time, the enemy was about to break into the town of {w528} itself."
+ },
+ "s634:97": {
+  "src": "f36c4bd9ef",
+  "en": "But a light, loosed by the power of {c23.k21}'s scale, burned away the {w47} army--"
+ },
+ "s634:98": {
+  "src": "389726c3d6",
+  "en": "and we succeeded in driving them back, I hear."
+ },
+ "s634:99": {
+  "src": "e6765f054a",
+  "en": "No... You did that with {w226}?!"
+ },
+ "s634:100": {
+  "src": "eecfb4358c",
+  "en": "It is true. He says that the strong power of the yang energy that dwells in the scale can do it."
+ },
+ "s634:101": {
+  "src": "8897fdd334",
+  "en": "{c23.k43} said so, didn't he?"
+ },
+ "s634:102": {
+  "src": "19679a6678",
+  "en": "(I can't accept how he does it, but {c23.k43}'s way of fighting is working.)"
+ },
+ "s634:103": {
+  "src": "d865b24cec",
+  "en": "(If I do as {c23.k43} says, maybe we can win the war...)"
+ },
+ "s634:104": {
+  "src": "504ab041ef",
+  "en": "(But... is that really all right?)"
+ },
+ "s634:105": {
+  "src": "05a1027a4f",
+  "en": "{c23.k21}... Is there nothing that I can do for you?"
+ },
+ "s634:106": {
+  "src": "45f439b037",
+  "en": "What I want you to do for me, {c23.k32}..."
+ },
+ "s634:107": {
+  "src": "bb5171470d",
+  "en": "You know what it is. What I wish for is what {c23.k43} forbids."
+ },
+ "s634:108": {
+  "src": "9ec11afe90",
+  "en": "So you can't grant it."
+ },
+ "s634:109": {
+  "src": "df3bec3677",
+  "en": "...I... see."
+ },
+ "s634:110": {
+  "src": "3533205fcc",
+  "en": "To all of you, it may be a power that gives you the upper hand against {w47}."
+ },
+ "s634:111": {
+  "src": "2abe17ab26",
+  "en": "But I don't think that it's a power that you should use to burn people, just because they're enemies."
+ },
+ "s634:112": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s634:113": {
+  "src": "948462485a",
+  "en": "Please... wait for the war to end."
+ },
+ "s634:114": {
+  "src": "8333876bfe",
+  "en": "When the war is over, there will be no more reason to confine them."
+ },
+ "s634:115": {
+  "src": "04678eba2b",
+  "en": "That's not it..."
+ },
+ "s634:116": {
+  "src": "4166ffb667",
+  "en": "I want to see everyone now... before the war's over."
+ },
+ "s634:117": {
+  "src": "f6a321c1c9",
+  "en": "...I am very sorry."
+ },
+ "s634:118": {
+  "src": "7864c4c9ae",
+  "en": "...So I cannot be of any use to {c23.k21} at all..."
+ },
+ "s634:119": {
+  "src": "952734222f",
+  "en": "--Excuse me."
+ },
+ "s634:120": {
+  "src": "9dc74bf7c5",
+  "en": "{c36}(I cannot grant even one of Lady {w479}'s wishes...)"
+ },
+ "s634:121": {
+  "src": "1a369a6b75",
+  "en": "{c36}(Is there not even a single thing... that I can do for her?)"
+ },
+ "s634:122": {
+  "src": "a2ab25cae7",
+  "en": "{c23.k32}, you must have thoughts and feelings... and wishes that are only yours, {c23.k32}."
+ },
+ "s634:123": {
+  "src": "bbe7c522da",
+  "en": "Not just what {c23.k43} gave you."
+ },
+ "s634:124": {
+  "src": "d14a7a8493",
+  "en": "No. I have no such things--"
+ },
+ "s634:125": {
+  "src": "b5758558fa",
+  "en": "You tried to stop {c23.k43} for me, back at the {w539}, didn't you?"
+ },
+ "s634:126": {
+  "src": "922fd035d1",
+  "en": "I was happy, {c23.k32}. That you cared about me. That you felt that way."
+ },
+ "s634:127": {
+  "src": "cc158486fd",
+  "en": "It's not true that you have nothing. I want you to value them."
+ },
+ "s634:128": {
+  "src": "2e073588d3",
+  "en": "If you say that you have no self because you have nothing,"
+ },
+ "s634:129": {
+  "src": "5bd5b228d9",
+  "en": "then maybe it'd be better for you to remember."
+ },
+ "s634:130": {
+  "src": "b8e8e86603",
+  "en": "It may be... a painful past for you, {c23.k32}, but..."
+ },
+ "s634:131": {
+  "src": "1a2badfc6d",
+  "en": "if you do that, I don't think you could ever be no one."
+ },
+ "s634:132": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s634:133": {
+  "src": "0a0ed1bf98",
+  "en": "And if you still obey {c23.k43} after that, {c23.k32}, then that's {c23.k32}'s own will."
+ },
+ "s634:134": {
+  "src": "cabd85ee35",
+  "en": "Even if you obey {c23.k43}, I think... it'd be better that way."
+ },
+ "s634:135": {
+  "src": "f9aca1bb30",
+  "en": "To take back... that past..."
+ },
+ "s634:136": {
+  "src": "b4d08375f1",
+  "en": "{c36}(That is right... There was something that {c23.k21} wished of me...)"
+ },
+ "s634:137": {
+  "src": "d520b316e5",
+  "en": "But... what should I do...?"
+ },
+ "s634:138": {
+  "src": "fc0caca19a",
+  "en": "I do not know... I..."
+ },
+ "s634:139": {
+  "src": "f83635298b",
+  "en": "{c23.k21}... I... \"I\" am..."
+ },
+ "s634:140": {
+  "src": "4d77775fd7",
+  "en": "I want to know, too. If you're the {c23.k32} that I know..."
+ },
+ "s634:141": {
+  "src": "c2725e1bf2",
+  "en": "Who {c23.k32} is. I have to know."
+ },
+ "s634:142": {
+  "src": "8ff8933f8d",
+  "en": "Lady... {w479}...? No, this is not... This is..."
+ },
+ "s634:144": {
+  "src": "69a2cb5f90",
+  "en": "Shirogane... you say?"
+ },
+ "s634:145": {
+  "src": "87af49426d",
+  "en": "{c36}(This is...? Is this... me...?)"
+ },
+ "s634:147": {
+  "src": "9f3b2b7ea9",
+  "en": "{c18}Then what am I to call you, I wonder?"
+ },
+ "s634:148": {
+  "src": "b6d5dbcb29",
+  "en": "...The sixteenth night?"
+ },
+ "s634:149": {
+  "src": "af36291bf1",
+  "en": "{c36}(Lady... Prie... stess...?)"
+ },
+ "s634:150": {
+  "src": "210b0e84fe",
+  "en": "{c36}(No... She is...)"
+ },
+ "s634:151": {
+  "src": "2dabf51afa",
+  "en": "{c23.k32}, don't forget, I'll-- This time, I won't get it wrong."
+ },
+ "s634:152": {
+  "src": "e4cefebab9",
+  "en": "I'll save you."
+ },
+ "s634:153": {
+  "src": "091b5e4836",
+  "en": "Don't forget. I'm sure to meet you in the future to come...!"
+ },
+ "s634:154": {
+  "src": "965446a6fe",
+  "en": "{c23.k32}... \"{w693}\"..."
+ },
+ "s634:155": {
+  "src": "d99e9fe287",
+  "en": "--You are... the Lady of the Sixteenth Night..."
+ }
+}

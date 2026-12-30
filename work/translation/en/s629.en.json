@@ -1,0 +1,841 @@
+{
+ "s629:0": {
+  "src": "ed2d25385f",
+  "en": "But what should I do after this?"
+ },
+ "s629:1": {
+  "src": "96cf1521e2",
+  "en": "I won't lose over something like this!"
+ },
+ "s629:2": {
+  "src": "a5865b5854",
+  "en": "Everyone, lend me your strength!"
+ },
+ "s629:3": {
+  "src": "709a78fbc7",
+  "en": "(What does he mean, farewell?)"
+ },
+ "s629:4": {
+  "src": "dfc16166bb",
+  "en": "(Please don't say goodbye...)"
+ },
+ "s629:6": {
+  "src": "3365d2d310",
+  "en": "Teyaaaah!"
+ },
+ "s629:8": {
+  "src": "2768cc27ec",
+  "en": "Fuaaaah!"
+ },
+ "s629:10": {
+  "src": "5ad480cdb4",
+  "en": "Do not falter!"
+ },
+ "s629:11": {
+  "src": "6b3cca4e2b",
+  "en": "If we let them in any further than this, there is no future for {w395}! Go!"
+ },
+ "s629:13": {
+  "src": "e26f9c296b",
+  "en": "Gwaaah!"
+ },
+ "s629:14": {
+  "src": "636fe103a7",
+  "en": "So it's started. This may be a bit bad."
+ },
+ "s629:15": {
+  "src": "41203fde3c",
+  "en": "But we can't lose!"
+ },
+ "s629:16": {
+  "src": "e7ead251f4",
+  "en": "Let's go, everyone."
+ },
+ "s629:17": {
+  "src": "a2c2342818",
+  "en": "Re-form ranks! Archers, cover us from the pond! Horsemen, pull back!!"
+ },
+ "s629:19": {
+  "src": "bc38569ccf",
+  "en": "Oh... That's..."
+ },
+ "s629:20": {
+  "src": "cc78a22457",
+  "en": "It's Lord Kurou! Lord Kurou is here!"
+ },
+ "s629:22": {
+  "src": "0c4382b4ee",
+  "en": "L-Lord Kurou... Then the one over there is the Lady {w477}...?"
+ },
+ "s629:23": {
+  "src": "b48108fede",
+  "en": "You fools, why do you fall back?! He is a traitor who defies {w278}!"
+ },
+ "s629:24": {
+  "src": "9d68ead1ab",
+  "en": "He may be the Onzoushi, but there's no need to hold back!"
+ },
+ "s629:26": {
+  "src": "964de2f642",
+  "en": "But I... I was saved by the {w479} at {w53}."
+ },
+ "s629:27": {
+  "src": "f052b53826",
+  "en": "To fight the {w479}..."
+ },
+ "s629:29": {
+  "src": "7c4df81d28",
+  "en": "I've been fighting under Lord Kurou, too, ever since {w51}!"
+ },
+ "s629:30": {
+  "src": "72cf7823d8",
+  "en": "You wretches, have you forgotten what you owe {w278}?!"
+ },
+ "s629:31": {
+  "src": "568cbe54a7",
+  "en": "We can break them now. {c23.k23}, their soldiers are better trained than ours.",
+  "drop": [
+   "{w47}"
+  ]
+ },
+ "s629:32": {
+  "src": "3e7656f06f",
+  "en": "Let's re-form the horsemen into a {w752}, and break through the center."
+ },
+ "s629:33": {
+  "src": "138aecde14",
+  "en": "Yeah. Let's go! If you mean to win, follow me!!"
+ },
+ "s629:34": {
+  "src": "75ee05f42a",
+  "en": "Oh, my... How dreadful. Are we not about to lose?"
+ },
+ "s629:35": {
+  "src": "8bfda5eae7",
+  "en": "The soldiers who went out to fight the {w244} all know the same battlefields as the {w479} and the others."
+ },
+ "s629:36": {
+  "src": "fa47cb5405",
+  "en": "My... What a hateful way to put it, {c23.k27}."
+ },
+ "s629:37": {
+  "src": "313d21b4a4",
+  "en": "Do you mean to lose to them, too?"
+ },
+ "s629:38": {
+  "src": "e451804e5f",
+  "en": "{c18}...No."
+ },
+ "s629:39": {
+  "src": "bc9fb0f72f",
+  "en": "Hehehe, very well. I shall go myself."
+ },
+ "s629:40": {
+  "src": "29eda1162d",
+  "en": "{c23.k35}?"
+ },
+ "s629:41": {
+  "src": "e3e3deafac",
+  "en": "One must not waste {c23.k34}'s soldiers, must one?"
+ },
+ "s629:42": {
+  "src": "a913a77f28",
+  "en": "All right, for now, we broke through the {w47} army!"
+ },
+ "s629:43": {
+  "src": "d7fd85e41b",
+  "en": "{c23.k21}, you are unhurt."
+ },
+ "s629:44": {
+  "src": "3185b25650",
+  "en": "Yeah, I'm fine."
+ },
+ "s629:45": {
+  "src": "b072de3cae",
+  "en": "Now... what do we do, {c23.k23}? If we turn back and hit them from behind, they'll collapse."
+ },
+ "s629:46": {
+  "src": "78f1648fb8",
+  "en": "Yeah. All right, we're turning around!"
+ },
+ "s629:47": {
+  "src": "72a9eaf252",
+  "en": "Hehehe, no further than this."
+ },
+ "s629:48": {
+  "src": "07ea795e55",
+  "en": "{c23.k35}...? Why are you in a place like this?"
+ },
+ "s629:49": {
+  "src": "ca475e144c",
+  "en": "Oh, come now, {c23.k23}. I came to defeat you all."
+ },
+ "s629:50": {
+  "src": "589431f47c",
+  "en": "What other reason could there be?"
+ },
+ "s629:51": {
+  "src": "7d62da5e34",
+  "en": "Please stop joking. This is a battlefield!"
+ },
+ "s629:52": {
+  "src": "26998f0821",
+  "en": "It is not a joke."
+ },
+ "s629:53": {
+  "src": "3f11fed4cb",
+  "en": "You children seem to have been too naughty."
+ },
+ "s629:54": {
+  "src": "74b308936f",
+  "en": "{w255}...?"
+ },
+ "s629:55": {
+  "src": "6ae79938ae",
+  "en": "What is that? A monster?!"
+ },
+ "s629:56": {
+  "src": "9fd34b33ba",
+  "en": "{c23.k35}..."
+ },
+ "s629:57": {
+  "src": "ad1acde8fb",
+  "en": "...Everyone, let's fight! We can't beat the {w245} unless we defeat her!"
+ },
+ "s629:58": {
+  "src": "21ec13e421",
+  "en": "{c23.k21}, are you sane?"
+ },
+ "s629:59": {
+  "src": "edbac827d4",
+  "en": "How are we supposed to fight someone who's unarmed, and a woman at that?!"
+ },
+ "s629:60": {
+  "src": "d1a66f673a",
+  "en": "What...? Something's coming out of {c23.k35}'s body..."
+ },
+ "s629:61": {
+  "src": "010ecf81e5",
+  "en": "Stand back, {c23.k21}."
+ },
+ "s629:62": {
+  "src": "a5586bd936",
+  "en": "{c23.k29}?!"
+ },
+ "s629:63": {
+  "src": "5cf98e650d",
+  "en": "She is no mere woman. She has a power that is not human."
+ },
+ "s629:64": {
+  "src": "ff36e97cde",
+  "en": "Hehe, you are of the {w379}. You know me well."
+ },
+ "s629:65": {
+  "src": "6c8fd8c2a6",
+  "en": "Everyone, do you say that you will fight me? You, too, young lady?"
+ },
+ "s629:66": {
+  "src": "16d0ea8b2a",
+  "en": "Do not touch {c23.k21}!"
+ },
+ "s629:67": {
+  "src": "8e5f7b0b5f",
+  "en": "Hehehe, it is just like a gentle breeze."
+ },
+ "s629:68": {
+  "src": "0b02d4ca12",
+  "en": "How pitiful is a dragon who has lost his power. And you, too..."
+ },
+ "s629:69": {
+  "src": "93cbfc973f",
+  "en": "Uaaaaah!"
+ },
+ "s629:70": {
+  "src": "161cad990c",
+  "en": "{c23.k21}!"
+ },
+ "s629:71": {
+  "src": "14bfea2a43",
+  "en": "The {w475} is defiled. Does a {w479} who lacks her power have any chance to win, I wonder?"
+ },
+ "s629:72": {
+  "src": "94dffe3b6c",
+  "en": "(Ugh... I can't... move. My strength's...)"
+ },
+ "s629:73": {
+  "src": "b809352ff7",
+  "en": "...The defilement of the {w475}..."
+ },
+ "s629:74": {
+  "src": "a2e1ad7b5e",
+  "en": "I have no strength..."
+ },
+ "s629:75": {
+  "src": "8ac7925e76",
+  "en": "{c23.k21}... {c23.k21}!"
+ },
+ "s629:76": {
+  "src": "41e74f3d6d",
+  "en": "{c23.k31}..."
+ },
+ "s629:77": {
+  "src": "8a09ed6edb",
+  "en": "I am sorry. Because I have no power."
+ },
+ "s629:78": {
+  "src": "b259663032",
+  "en": "Because you and I are connected..."
+ },
+ "s629:79": {
+  "src": "565809d055",
+  "en": "It's all right. I'm still all right, {c23.k31}."
+ },
+ "s629:80": {
+  "src": "0cce136c36",
+  "en": "There's nothing for it. We've just got to do it."
+ },
+ "s629:81": {
+  "src": "8af130576a",
+  "en": "It's all right, Senpai."
+ },
+ "s629:82": {
+  "src": "556ffc8e49",
+  "en": "The {w480} can't use spells by ourselves, but that doesn't mean we can't fight."
+ },
+ "s629:83": {
+  "src": "a9c9ed0513",
+  "en": "Yes. Let us protect the {w479}. That is the duty of the {w480}, too."
+ },
+ "s629:84": {
+  "src": "c787426bd8",
+  "en": "You're right. We can't afford to lose here."
+ },
+ "s629:85": {
+  "src": "47014cba85",
+  "en": "Anyway, do you mean to take on all of us by yourself?"
+ },
+ "s629:86": {
+  "src": "6d63b8946c",
+  "en": "Yes, if we all attack her together, there's still a chance."
+ },
+ "s629:87": {
+  "src": "6b5bc9cf0e",
+  "en": "{c23.k35} isn't human. Then I..."
+ },
+ "s629:88": {
+  "src": "6f35135259",
+  "en": "There is no time to hesitate. {c23.k23}, that is {c23.k21}'s choice."
+ },
+ "s629:89": {
+  "src": "309fdf7537",
+  "en": "Yes. I'll give it my all, too."
+ },
+ "s629:90": {
+  "src": "9dc5974467",
+  "en": "Hehehehe, very well."
+ },
+ "s629:91": {
+  "src": "bb63230790",
+  "en": "Do come at me, all of you together."
+ },
+ "s629:92": {
+  "src": "ac8d2110d2",
+  "en": "Let's go, everyone!"
+ },
+ "s629:93": {
+  "src": "5d09a696e6",
+  "en": "Deyaaah!"
+ },
+ "s629:94": {
+  "src": "12874c8c5d",
+  "en": "Taaah!"
+ },
+ "s629:95": {
+  "src": "6411563249",
+  "en": "Oh!"
+ },
+ "s629:96": {
+  "src": "82b0ddd3c6",
+  "en": "Hehehe..."
+ },
+ "s629:97": {
+  "src": "26290b9ef5",
+  "en": "Gh..."
+ },
+ "s629:98": {
+  "src": "b447635b76",
+  "en": "{c18}Ngh... Ugh..."
+ },
+ "s629:99": {
+  "src": "dd33eeacf3",
+  "en": "Everyone..."
+ },
+ "s629:100": {
+  "src": "72fa2d9b7f",
+  "en": "That was easier than I thought."
+ },
+ "s629:101": {
+  "src": "9c73908e6c",
+  "en": "I must thank the one who defiled the {w475} for me for all of this."
+ },
+ "s629:102": {
+  "src": "4b09b4de63",
+  "en": "What do you mean...?"
+ },
+ "s629:103": {
+  "src": "e81abef435",
+  "en": "Oh, do you not know anything?"
+ },
+ "s629:104": {
+  "src": "f123a7c83c",
+  "en": "Well, you need not know. You are going to die here, after all."
+ },
+ "s629:105": {
+  "src": "1690f54568",
+  "en": "Farewell, {w477}."
+ },
+ "s629:106": {
+  "src": "0b92d72c2b",
+  "en": "Ngh!"
+ },
+ "s629:107": {
+  "src": "2784916764",
+  "en": "{c18}..."
+ },
+ "s629:108": {
+  "src": "d6723fb7d7",
+  "en": "Oh... Come to think of it, you did not join in that attack just now."
+ },
+ "s629:109": {
+  "src": "f3cd7b8251",
+  "en": "What a cold person. Or did it pain you too much to join in?"
+ },
+ "s629:110": {
+  "src": "57bd6be776",
+  "en": "{c19}You may think of it however you like."
+ },
+ "s629:111": {
+  "src": "33e3b385d0",
+  "en": "Hehe, how very uncharming."
+ },
+ "s629:112": {
+  "src": "ed314767cf",
+  "en": "Gh!"
+ },
+ "s629:113": {
+  "src": "75ed84104e",
+  "en": "Uaah...!"
+ },
+ "s629:114": {
+  "src": "2b5d8132a8",
+  "en": "{c23.k32}! Ngh, I have to... fight..."
+ },
+ "s629:115": {
+  "src": "7cd8b4c6ac",
+  "en": "{c23.k21}, you must not!"
+ },
+ "s629:116": {
+  "src": "aa3e7bdd2f",
+  "en": "Oh... Ah... Why can't I stand up?"
+ },
+ "s629:117": {
+  "src": "cdb7d4c683",
+  "en": "I have to fight, and yet..."
+ },
+ "s629:118": {
+  "src": "3a1d9a58a9",
+  "en": "I can't... go on like this, and yet..."
+ },
+ "s629:119": {
+  "src": "9fcfc4ed76",
+  "en": "I can't protect everyone if I... don't stand up..."
+ },
+ "s629:120": {
+  "src": "4a67f25a3d",
+  "en": "Why... don't I have... any strength...?"
+ },
+ "s629:121": {
+  "src": "161cad990c",
+  "en": "{c23.k21}!"
+ },
+ "s629:122": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s629:123": {
+  "src": "41ead496a4",
+  "en": "{c19}{c23.k21}... Will you please keep just one thing in your heart?"
+ },
+ "s629:124": {
+  "src": "b9bb00769a",
+  "en": "{w570}...?"
+ },
+ "s629:125": {
+  "src": "af755f5b4f",
+  "en": "I have loved you all this time."
+ },
+ "s629:126": {
+  "src": "b312a5391e",
+  "en": "{c18}I loved you. That is the one thing that is true in me."
+ },
+ "s629:127": {
+  "src": "719034ac8a",
+  "en": "That is my sin."
+ },
+ "s629:128": {
+  "src": "b86d72d913",
+  "en": "Your sin...? What do you mean, your sin?"
+ },
+ "s629:129": {
+  "src": "d1ccaa51ca",
+  "en": "I want to... ask {c23.k32}... but I can't... speak..."
+ },
+ "s629:130": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s629:131": {
+  "src": "27565fbbd6",
+  "en": "{c18}No, my Lady of the Sixteenth Night. Please forgive me for making you suffer."
+ },
+ "s629:132": {
+  "src": "0343833afb",
+  "en": "Me, who was drawn to you, and could not stop it."
+ },
+ "s629:133": {
+  "src": "bdfc39e2bd",
+  "en": "({c23.k32}...? No. I'm slowly...)"
+ },
+ "s629:134": {
+  "src": "a40f03d26a",
+  "en": "I knew that these feelings were defiled, and yet..."
+ },
+ "s629:135": {
+  "src": "3f12ca64e8",
+  "en": "Even so, I could not lose them."
+ },
+ "s629:136": {
+  "src": "f4fa5a86e0",
+  "en": "{c18}I did not want to lose the one precious thing that I had ever gained."
+ },
+ "s629:137": {
+  "src": "0699d7b456",
+  "en": "(Shiro... gane...?)"
+ },
+ "s629:138": {
+  "src": "3365beb532",
+  "en": "I love you."
+ },
+ "s629:139": {
+  "src": "5fd8bef152",
+  "en": "I am in love with you."
+ },
+ "s629:140": {
+  "src": "c650217995",
+  "en": "That alone is the real me."
+ },
+ "s629:141": {
+  "src": "ecd24b8574",
+  "en": "...Farewell... ...My Lady of the Sixteenth Night."
+ },
+ "s629:142": {
+  "src": "79f68265bf",
+  "en": "(Wait... {c23.k32}... I don't understand, I don't understand...)"
+ },
+ "s629:143": {
+  "src": "f7c9fdea22",
+  "en": "(Why do you say a thing like that?)"
+ },
+ "s629:144": {
+  "src": "21c1bfcff4",
+  "en": "(I don't want to lose anyone anymore.)"
+ },
+ "s629:145": {
+  "src": "8362657b8f",
+  "en": "(I don't want to lose you.)"
+ },
+ "s629:146": {
+  "src": "c1acf38966",
+  "en": "({c23.k32}... {c23.k32}? What's wrong?)"
+ },
+ "s629:147": {
+  "src": "316d7aaf4a",
+  "en": "(Answer... me--)"
+ },
+ "s629:148": {
+  "src": "66ffb1e34d",
+  "en": "{c23.k21}...!"
+ },
+ "s629:149": {
+  "src": "d259afd134",
+  "en": "The defilement of the {w475} has been cut off."
+ },
+ "s629:150": {
+  "src": "bfe1df6378",
+  "en": "{c23.k31}? H-Huh...? I..."
+ },
+ "s629:151": {
+  "src": "e772b0f01a",
+  "en": "All of my power is back. {c23.k21}, my {w479}'s power is back, too."
+ },
+ "s629:152": {
+  "src": "2f1fb5154b",
+  "en": "No... It cannot be. {c18}...What a foolish child."
+ },
+ "s629:153": {
+  "src": "69a5e36264",
+  "en": "--Where's {c23.k32}? Where is he?!"
+ },
+ "s629:154": {
+  "src": "603afed0aa",
+  "en": "Hehe, hehehehe. You should not look away."
+ },
+ "s629:155": {
+  "src": "0b92d72c2b",
+  "en": "Ngh!"
+ },
+ "s629:156": {
+  "src": "392476cc9d",
+  "en": "I can fight... It's the same as always."
+ },
+ "s629:157": {
+  "src": "a9c1c42278",
+  "en": "Why? I couldn't move until just now..."
+ },
+ "s629:158": {
+  "src": "0dabed2fc6",
+  "en": "--My body feels light."
+ },
+ "s629:159": {
+  "src": "9b0fd2c8a5",
+  "en": "So now we start fighting back."
+ },
+ "s629:160": {
+  "src": "7dca8a772f",
+  "en": "Let's go. It won't end until we beat her."
+ },
+ "s629:161": {
+  "src": "e099b41cd2",
+  "en": "{c23.k21}, make your decision."
+ },
+ "s629:162": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s629:163": {
+  "src": "713c5a6a63",
+  "en": "I'm going to defeat you."
+ },
+ "s629:164": {
+  "src": "a868fd18c5",
+  "en": "I'll never-- let you do as you like anymore!"
+ },
+ "s629:165": {
+  "src": "d10e99fe5d",
+  "en": "Even with this power, we cannot defeat her...?"
+ },
+ "s629:166": {
+  "src": "1130cee861",
+  "en": "{c23.k31}... I..."
+ },
+ "s629:167": {
+  "src": "8e43f678ee",
+  "en": "Haah... Haah... Haah..."
+ },
+ "s629:168": {
+  "src": "e4582a2ee6",
+  "en": "...Hehehe, it seems that I underestimated..."
+ },
+ "s629:169": {
+  "src": "e918f3aa8c",
+  "en": "you... and what they call the feelings of humans."
+ },
+ "s629:170": {
+  "src": "dcdc14d129",
+  "en": "What a pity. But... perhaps that is all right, too."
+ },
+ "s629:171": {
+  "src": "865ae04743",
+  "en": "{w255}?! {w255} has--!"
+ },
+ "s629:172": {
+  "src": "f680c54f85",
+  "en": "{w255} has...! Lord Kajiwara..."
+ },
+ "s629:173": {
+  "src": "5f52e2abb1",
+  "en": "We're pulling back. Take {c23.k35} with you. ...Hurry."
+ },
+ "s629:174": {
+  "src": "4abd11a6e2",
+  "en": "Yes, sir!"
+ },
+ "s629:175": {
+  "src": "10bea3fde0",
+  "en": "{c23.k27}..."
+ },
+ "s629:176": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s629:177": {
+  "src": "6a0945577f",
+  "en": "The whole army will withdraw."
+ },
+ "s629:178": {
+  "src": "8e85d16635",
+  "en": "Please wait! Lord Kajiwara!"
+ },
+ "s629:179": {
+  "src": "ffb98d0063",
+  "en": "We did it! We did it! We drove back {w47}!"
+ },
+ "s629:180": {
+  "src": "9069773344",
+  "en": "Lady {w479}! Thank you very much!"
+ },
+ "s629:181": {
+  "src": "f45385fc72",
+  "en": "Hehe, what a brilliant feat, {c23.k21}."
+ },
+ "s629:182": {
+  "src": "74e83c7feb",
+  "en": "It is amazing, {c23.k21}. Everyone is calling for you."
+ },
+ "s629:183": {
+  "src": "644e79610b",
+  "en": "The voices that praise you are echoing."
+ },
+ "s629:184": {
+  "src": "a196a1963b",
+  "en": "You're right. I hope that now... we won't have to fight {w47} anymore."
+ },
+ "s629:185": {
+  "src": "a45555a12a",
+  "en": "Yeah. You're right."
+ },
+ "s629:186": {
+  "src": "b0d68987cf",
+  "en": "Um, everyone, where's {c23.k32}? Do you know where {c23.k32} went?"
+ },
+ "s629:187": {
+  "src": "7562a5fe93",
+  "en": "--Oh... There he is. I'm glad. {c23.k32}!"
+ },
+ "s629:188": {
+  "src": "90718ea9c7",
+  "en": "{c23.k32}!"
+ },
+ "s629:189": {
+  "src": "e72c6595a7",
+  "en": "{c18}...Yes..."
+ },
+ "s629:190": {
+  "src": "d75c090f83",
+  "en": "Hey, we won! We won against {w47}!"
+ },
+ "s629:191": {
+  "src": "7ce37da9d5",
+  "en": "Now maybe we won't have to fight a war anymore."
+ },
+ "s629:192": {
+  "src": "e72c6595a7",
+  "en": "{c18}...Yes..."
+ },
+ "s629:193": {
+  "src": "5c8048d458",
+  "en": "Hey, {c23.k32}. Are you listening?"
+ },
+ "s629:194": {
+  "src": "c18b2b6515",
+  "en": "The fighting's over. Now--"
+ },
+ "s629:195": {
+  "src": "2be17a1ffe",
+  "en": "{c19}...Yes... Give me your orders."
+ },
+ "s629:196": {
+  "src": "904baa67cf",
+  "en": "{w570}...?"
+ },
+ "s629:197": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s629:198": {
+  "src": "6b51d56084",
+  "en": "{c23.k32}...?"
+ },
+ "s629:199": {
+  "src": "29a6a61459",
+  "en": "What's... wrong? {c23.k32}...?"
+ },
+ "s629:200": {
+  "src": "fb5140727b",
+  "en": "...Yes... Your orders..."
+ },
+ "s629:201": {
+  "src": "7e4715e0ba",
+  "en": "{c23.k32}! {c23.k32}, come back to us! Can you hear me?"
+ },
+ "s629:202": {
+  "src": "94088e4be6",
+  "en": "Can you hear my voice?!"
+ },
+ "s629:203": {
+  "src": "a434856786",
+  "en": "...Yes... As you order."
+ },
+ "s629:204": {
+  "src": "ed3a55bc09",
+  "en": "...{c23.k32}... Why...?"
+ },
+ "s629:205": {
+  "src": "69dc63a780",
+  "en": "{c23.k21}... Will you please keep just one thing in your heart?"
+ },
+ "s629:206": {
+  "src": "6947beb8b6",
+  "en": "I will carry out my duty to protect you, {c23.k21}, even at the cost of my life."
+ },
+ "s629:207": {
+  "src": "c9749a521f",
+  "en": "{c23.k32}..."
+ },
+ "s629:208": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s629:209": {
+  "src": "997213468f",
+  "en": "{c23.k32}, not like this... I don't want this."
+ },
+ "s629:210": {
+  "src": "6feb1fbf7b",
+  "en": "I... I... don't want this."
+ },
+ "s629:211": {
+  "src": "27bedaa779",
+  "en": "{c23.k21}... This warm thing that fills my breast... Is this what happiness is, I wonder?"
+ },
+ "s629:212": {
+  "src": "245123c16e",
+  "en": "{c23.k32}... Not this..."
+ },
+ "s629:213": {
+  "src": "69dc63a780",
+  "en": "{c23.k21}... Will you please keep just one thing in your heart?"
+ },
+ "s629:214": {
+  "src": "3365beb532",
+  "en": "I love you."
+ },
+ "s629:215": {
+  "src": "5fd8bef152",
+  "en": "I am in love with you."
+ },
+ "s629:216": {
+  "src": "83f09f7e83",
+  "en": "--{c23.k32}...!"
+ }
+}

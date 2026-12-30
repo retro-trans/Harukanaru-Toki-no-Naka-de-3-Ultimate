@@ -1,0 +1,34 @@
+{
+ "s763:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s763:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s763:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s763:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s763:4": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s763:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s763:6": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s763:7": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "s348:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s348:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s348:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s348:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s348:4": {
+  "src": "7402452ca9",
+  "en": "Masaomi B, Final Chapter"
+ },
+ "s348:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s348:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s348:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s348:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s348:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s348:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s348:11": {
+  "src": "87583d30df",
+  "en": "Beaten at {w54}, the {w244} fled to {w131}, at {w55}."
+ },
+ "s348:12": {
+  "src": "053597cdb3",
+  "en": "The {w245} went after the {w244} without resting, and closed in on {w55}."
+ },
+ "s348:13": {
+  "src": "9fb03d2366",
+  "en": "These are orders from {w278}. In this battle, you are to destroy the {w244}, of course..."
+ },
+ "s348:14": {
+  "src": "d378a3e59e",
+  "en": "and to win back the {w263}, which {w418} desires, from the {w244}, whatever it takes."
+ },
+ "s348:15": {
+  "src": "cf00a397ff",
+  "en": "Thank you for bringing the orders. I accept them."
+ },
+ "s348:16": {
+  "src": "5dfcdd8277",
+  "en": "The {w263}, huh...? It'd be terrible if they fell into the sea by mistake."
+ },
+ "s348:17": {
+  "src": "464ca22fc0",
+  "en": "I suppose that's exactly why {c23.k34} ordered us again to win them back."
+ },
+ "s348:18": {
+  "src": "1f04594fc5",
+  "en": "But do we even know where they are?"
+ },
+ "s348:19": {
+  "src": "3e40957723",
+  "en": "The {w263} are an important treasure to the {w244}, too."
+ },
+ "s348:20": {
+  "src": "ee968b8175",
+  "en": "They must be in the safest place, with {c23.k41}."
+ },
+ "s348:21": {
+  "src": "48c155f4db",
+  "en": "Now that they're cornered like this, there's no such thing as a safe place."
+ },
+ "s348:22": {
+  "src": "2583a1c465",
+  "en": "The fort on {w131}, or the {w285}. It's got to be one of them."
+ },
+ "s348:23": {
+  "src": "ac780f9282",
+  "en": "(I wonder if {c23.k22} is there, too...)"
+ },
+ "s348:24": {
+  "src": "199a1daaa6",
+  "en": "(No. I've already decided. I'm going to fight on the {w245} side.)"
+ },
+ "s348:25": {
+  "src": "458b7cacf8",
+  "en": "(I mustn't waver.)"
+ },
+ "s348:26": {
+  "src": "bb433420ca",
+  "en": "{c23.k21}...?"
+ },
+ "s348:27": {
+  "src": "ade8248735",
+  "en": "Yeah..."
+ },
+ "s348:28": {
+  "src": "2cdfbf742d",
+  "en": "...{w249} must be there, too."
+ },
+ "s348:29": {
+  "src": "27a00d39ba",
+  "en": "--Then is {c23.k22} there, too?!"
+ },
+ "s348:30": {
+  "src": "49bee2bc35",
+  "en": "Oh... I... Um... I'm sorry..."
+ },
+ "s348:31": {
+  "src": "e685a9f643",
+  "en": "Well..."
+ },
+ "s348:32": {
+  "src": "ea1b5a418c",
+  "en": "It is not a thing that can be hidden. {c23.k22} must be with {c23.k41}."
+ },
+ "s348:33": {
+  "src": "ec8eb5c044",
+  "en": "In this battle, you will fight him again."
+ },
+ "s348:34": {
+  "src": "17abe241d9",
+  "en": "I'll fight {c23.k22}... again..."
+ },
+ "s348:35": {
+  "src": "adbf2c2286",
+  "en": "Think about it later. For now... we're just headed for {w131}."
+ },
+ "s348:36": {
+  "src": "b71b7e99ec",
+  "en": "{c23.k22}, why do we leave the fort, and get on a ship?"
+ },
+ "s348:38": {
+  "src": "0a5953ecf4",
+  "en": "A fort isn't as safe as it looks."
+ },
+ "s348:39": {
+  "src": "6164a41f50",
+  "en": "If they surround you, it's all over."
+ },
+ "s348:40": {
+  "src": "9fd86139c1",
+  "en": "For now, it's safest to go to {c23.k36}-- to your grandfather."
+ },
+ "s348:41": {
+  "src": "2dd28ad33b",
+  "en": "I see. All right."
+ },
+ "s348:43": {
+  "src": "a653260243",
+  "en": "...I'm sorry, {c23.k40}."
+ },
+ "s348:44": {
+  "src": "3dd1f6691b",
+  "en": "If only I'd gotten hold of some ships, we could've escaped to the west..."
+ },
+ "s348:45": {
+  "src": "3bf963e24e",
+  "en": "Please do not blame yourself."
+ },
+ "s348:46": {
+  "src": "32b746e6d2",
+  "en": "You have done more than enough, {c23.k22}."
+ },
+ "s348:47": {
+  "src": "150f37c909",
+  "en": "We all know that there was no time to get hold of ships."
+ },
+ "s348:48": {
+  "src": "2ce79e084a",
+  "en": "If you had not held back the {w245} at {w54}, {c23.k22}, who knows what would have become of us...?"
+ },
+ "s348:49": {
+  "src": "67c6918220",
+  "en": "It is also thanks to you, {c23.k22}, that those who cannot fight were able to escape safely."
+ },
+ "s348:50": {
+  "src": "2af427857e",
+  "en": "You need not carry it all by yourself."
+ },
+ "s348:52": {
+  "src": "55861f60ec",
+  "en": "I don't mean to carry the {w244} on my back."
+ },
+ "s348:53": {
+  "src": "54324d4216",
+  "en": "I just want to protect what I decided to protect, to the end."
+ },
+ "s348:54": {
+  "src": "46d86d0054",
+  "en": "...But many of our generals fell at {w54}."
+ },
+ "s348:55": {
+  "src": "5209ddec4e",
+  "en": "How long can we protect them, with only those of us who are left...?"
+ },
+ "s348:56": {
+  "src": "df04f07b14",
+  "en": "If only {c23.k33} were here, it would be a little less of a burden..."
+ },
+ "s348:57": {
+  "src": "3882956e57",
+  "en": "To call away {c23.k33} at a time like this... What does {c23.k36} have in mind...?"
+ },
+ "s348:59": {
+  "src": "6e22c0f91c",
+  "en": "I told you, don't think about things when it's no use thinking about them."
+ },
+ "s348:60": {
+  "src": "2cd70aa3ba",
+  "en": "For now, the {w244} have to survive. Think only about that."
+ },
+ "s348:61": {
+  "src": "758a94cf37",
+  "en": "Let's go to {w131}. Whatever may be there."
+ }
+}

@@ -1,0 +1,898 @@
+{
+ "s380:0": {
+  "src": "dad8708b59",
+  "en": "I have no choice but to train, after all. {c23.k29}, please."
+ },
+ "s380:1": {
+  "src": "5dace101ad",
+  "en": "That's why we need allies, too, isn't it?"
+ },
+ "s380:2": {
+  "src": "bbe99452af",
+  "en": "Will {c23.k29} not answer my questions again, I wonder."
+ },
+ "s380:3": {
+  "src": "12d9f26787",
+  "en": "Maybe he'll talk to me about something this time."
+ },
+ "s380:4": {
+  "src": "25f5a8f2e1",
+  "en": "{c23.k29}, why did you take up the sword?"
+ },
+ "s380:5": {
+  "src": "96d55fcde6",
+  "en": "Did you train with the sword since you were small?"
+ },
+ "s380:6": {
+  "src": "6fabc14e61",
+  "en": "If there were no fighting, what would you be doing, {c23.k29}?"
+ },
+ "s380:7": {
+  "src": "9f7f8246c8",
+  "en": "(I never want him to hate me. It'd be too sad...)"
+ },
+ "s380:8": {
+  "src": "650d5a5eda",
+  "en": "(I want him to teach me many things. About himself...)"
+ },
+ "s380:9": {
+  "src": "6484e0b0ff",
+  "en": "(Whatever he thinks of me, I'll only respect him.)"
+ },
+ "s380:10": {
+  "src": "3cbd696585",
+  "en": "What a cliff... And the waves are amazing."
+ },
+ "s380:11": {
+  "src": "3667081825",
+  "en": "I wonder if the people of the {w48} {w251} train in places like this."
+ },
+ "s380:12": {
+  "src": "f4501bba06",
+  "en": "I'd think that you'd get incredibly strong in a place like this."
+ },
+ "s380:13": {
+  "src": "6180390cb3",
+  "en": "The current's fast, too. One little mistake, and your ship would turn over."
+ },
+ "s380:14": {
+  "src": "1790cf4486",
+  "en": "Yeah. But this much is nothing to the {w251} of {w48}."
+ },
+ "s380:15": {
+  "src": "f7dfa5b93a",
+  "en": "To you, too, {c23.k24}?"
+ },
+ "s380:16": {
+  "src": "35e57bd468",
+  "en": "Of course. Don't underestimate me, princess."
+ },
+ "s380:17": {
+  "src": "033d71e68a",
+  "en": "Maybe a strong {w251} is raised in surroundings like this."
+ },
+ "s380:18": {
+  "src": "a2095d2dab",
+  "en": "There is a kind of strength that your surroundings give you."
+ },
+ "s380:19": {
+  "src": "feb2455e34",
+  "en": "I suppose there's also the fact that you can't survive if you aren't strong."
+ },
+ "s380:20": {
+  "src": "bf8754f213",
+  "en": "Perhaps it raises the strength to protect your friends and family."
+ },
+ "s380:21": {
+  "src": "2acb87534f",
+  "en": "You can't survive if you aren't strong... The strength to protect your friends... huh?"
+ },
+ "s380:22": {
+  "src": "59bd0546d0",
+  "en": "{c23.k21}, is something wrong?"
+ },
+ "s380:23": {
+  "src": "f05ec9e210",
+  "en": "{c23.k21}, is something on your mind?"
+ },
+ "s380:24": {
+  "src": "501a6ab22c",
+  "en": "No, it's nothing."
+ },
+ "s380:25": {
+  "src": "af5b6d0bf4",
+  "en": "It's just that when I look at this cape..."
+ },
+ "s380:26": {
+  "src": "460bb8819a",
+  "en": "I wonder if I have to get stronger, too."
+ },
+ "s380:27": {
+  "src": "11774b78c7",
+  "en": "Hey, {c23.k21}. What are you thinking about?"
+ },
+ "s380:28": {
+  "src": "3fa2e68523",
+  "en": "Eek! ...{c23.k24}?"
+ },
+ "s380:29": {
+  "src": "3198831593",
+  "en": "Do you like this view? It's a nice place, isn't it?"
+ },
+ "s380:30": {
+  "src": "def5f36be8",
+  "en": "Hehe, or are you so happy to see me that you can't speak?"
+ },
+ "s380:31": {
+  "src": "183acf5525",
+  "en": "You're the same as ever, {c23.k24}."
+ },
+ "s380:32": {
+  "src": "2485906abc",
+  "en": "Hey, you're in the {w382}, too, so you must be strong, {c23.k24}."
+ },
+ "s380:33": {
+  "src": "25ae348d94",
+  "en": "What kind of riddle is this, all of a sudden?"
+ },
+ "s380:34": {
+  "src": "07e53171ee",
+  "en": "If you trained in a place like this, it looks like you'd get really strong."
+ },
+ "s380:35": {
+  "src": "d2c5d01eeb",
+  "en": "Maybe."
+ },
+ "s380:36": {
+  "src": "a8264d2b54",
+  "en": "...I envy you."
+ },
+ "s380:37": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s380:38": {
+  "src": "929dfdd6b9",
+  "en": "I want to get stronger, too."
+ },
+ "s380:39": {
+  "src": "3305172cb7",
+  "en": "I want the strength to really protect the people I care about."
+ },
+ "s380:40": {
+  "src": "bfd57a8029",
+  "en": "You are right. There is much that the strength of one cannot do."
+ },
+ "s380:41": {
+  "src": "4cf5d5841b",
+  "en": "That is why it is vital to gain help."
+ },
+ "s380:42": {
+  "src": "0f084463e6",
+  "en": "The help of {w48}... Let's hurry to {w254}."
+ },
+ "s380:43": {
+  "src": "2f140b36d2",
+  "en": "You're right. Maybe we'd better hurry on for now."
+ },
+ "s380:44": {
+  "src": "81148538d0",
+  "en": "...Training?"
+ },
+ "s380:45": {
+  "src": "7f7aeaf066",
+  "en": "You're awfully eager."
+ },
+ "s380:46": {
+  "src": "039bf8e121",
+  "en": "We'll wait for you a while, so have {c23.k29} go over the basics with you again."
+ },
+ "s380:47": {
+  "src": "45f90a797e",
+  "en": "I don't know what this training's for, but..."
+ },
+ "s380:48": {
+  "src": "e7a6a067b4",
+  "en": "you'll show me what comes of it, of course, right?"
+ },
+ "s380:49": {
+  "src": "bea091c90e",
+  "en": "Sounds interesting. I'll wait for you, so go and do your best."
+ },
+ "s380:50": {
+  "src": "c654316658",
+  "en": "Okay, look forward to it!"
+ },
+ "s380:51": {
+  "src": "f842bc45d1",
+  "en": "{c23.k29}, please."
+ },
+ "s380:52": {
+  "src": "7b1f29cca3",
+  "en": "...Very well. Then I will have everyone wait here."
+ },
+ "s380:53": {
+  "src": "539ed2711c",
+  "en": "To train you as you are now, half measures will not be enough."
+ },
+ "s380:54": {
+  "src": "d7ccb90b4c",
+  "en": "It will do you no good to have others there. Come, {c23.k21}."
+ },
+ "s380:55": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s380:56": {
+  "src": "6c16264b3e",
+  "en": "Everyone, wait for me. I'm off!"
+ },
+ "s380:57": {
+  "src": "5f53d608b2",
+  "en": "It isn't just the sea. The mountains are steep around here, too."
+ },
+ "s380:58": {
+  "src": "9f391c09e4",
+  "en": "It is ideal for training."
+ },
+ "s380:59": {
+  "src": "0610a4f9b2",
+  "en": "To train is to drive yourself to your limit, and to know yourself. Show me your limit."
+ },
+ "s380:60": {
+  "src": "88b91c9ab3",
+  "en": "I'm ready. Please teach me!"
+ },
+ "s380:61": {
+  "src": "3b25cce6b4",
+  "en": "Then come. With all your strength-- show me everything that you have."
+ },
+ "s380:62": {
+  "src": "b80f02bf26",
+  "en": "Please cross swords with me. --Hyah!"
+ },
+ "s380:63": {
+  "src": "7b7fe047f0",
+  "en": "Whoa--"
+ },
+ "s380:64": {
+  "src": "51e1de0db2",
+  "en": "What is the matter?"
+ },
+ "s380:65": {
+  "src": "1b7ebb0b4d",
+  "en": "I can still go on! Hyah--!!"
+ },
+ "s380:66": {
+  "src": "12374d407c",
+  "en": "Yaaah!!"
+ },
+ "s380:67": {
+  "src": "3ad1acc4c6",
+  "en": "Haah... haah..."
+ },
+ "s380:68": {
+  "src": "21224af468",
+  "en": "If you can still hold your stance after crossing swords so much..."
+ },
+ "s380:69": {
+  "src": "199219c9e0",
+  "en": "the training is over."
+ },
+ "s380:70": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s380:71": {
+  "src": "6f907f5126",
+  "en": "...You have become strong, {c23.k21}. Not only your sword, but your heart, too..."
+ },
+ "s380:72": {
+  "src": "47fa98486f",
+  "en": "{c23.k29}... Thank you very much."
+ },
+ "s380:73": {
+  "src": "82e62e5f27",
+  "en": "I'll do even better!"
+ },
+ "s380:74": {
+  "src": "4a070a8e1b",
+  "en": "...Oh!"
+ },
+ "s380:75": {
+  "src": "f9f0dd17fe",
+  "en": "Haah, haah..."
+ },
+ "s380:76": {
+  "src": "b43e0bc1da",
+  "en": "You must not let go of your sword."
+ },
+ "s380:77": {
+  "src": "d447f7bfd9",
+  "en": "I-I'm sorry."
+ },
+ "s380:78": {
+  "src": "562a471fb6",
+  "en": "You need not apologize. It is training. You need only devote yourself to it."
+ },
+ "s380:79": {
+  "src": "6b74d87aa8",
+  "en": "Your swordsmanship is far better than it was before. Have confidence."
+ },
+ "s380:80": {
+  "src": "2af80778f8",
+  "en": "Let's go on with the practice, please!"
+ },
+ "s380:81": {
+  "src": "9ef619a6b5",
+  "en": "No, it is time to rest."
+ },
+ "s380:82": {
+  "src": "256028571e",
+  "en": "It is not enough only to swing your sword blindly."
+ },
+ "s380:83": {
+  "src": "fa8921f58e",
+  "en": "Huh? B-But..."
+ },
+ "s380:84": {
+  "src": "209abaeb18",
+  "en": "... Sit down there."
+ },
+ "s380:85": {
+  "src": "45e5414fd6",
+  "en": "Okay... There we go."
+ },
+ "s380:86": {
+  "src": "3fe25ea370",
+  "en": "(Ugh... My whole body feels heavy all of a sudden... I guess I'm tired.)"
+ },
+ "s380:87": {
+  "src": "453b06a93f",
+  "en": "(I was so tense that I didn't notice until now...)"
+ },
+ "s380:88": {
+  "src": "94074a2945",
+  "en": "Do you see now? You should rest your body a little."
+ },
+ "s380:89": {
+  "src": "6c3f2706dd",
+  "en": "Yes. I'm sorry. Thank you very much."
+ },
+ "s380:90": {
+  "src": "719e67b34f",
+  "en": "Will you listen to me as you are?"
+ },
+ "s380:91": {
+  "src": "8dd462cb9c",
+  "en": "Your limit is still far off. You will still grow stronger."
+ },
+ "s380:92": {
+  "src": "1d7acada2b",
+  "en": "I will tell you now what you lack. Remember it."
+ },
+ "s380:93": {
+  "src": "006d0333ed",
+  "en": "You are quick to run out of breath."
+ },
+ "s380:94": {
+  "src": "242790a111",
+  "en": "Stamina and vigor... They are strength born from the flow of energy around your body."
+ },
+ "s380:95": {
+  "src": "2040e7db0b",
+  "en": "Hold back the needless flow of energy, and take care not to exhaust yourself."
+ },
+ "s380:96": {
+  "src": "7ab53aecd9",
+  "en": "To win is not to fall before your enemy does."
+ },
+ "s380:97": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s380:98": {
+  "src": "01970366de",
+  "en": "(So I have to raise my vigor... my {c29.k397} more.)"
+ },
+ "s380:99": {
+  "src": "fb2b0a1250",
+  "en": "Your blows are light. You must see the nature of your own sword."
+ },
+ "s380:100": {
+  "src": "2ec2df90c6",
+  "en": "With your sword, there is little use in cutting by force."
+ },
+ "s380:101": {
+  "src": "3f33e64b4b",
+  "en": "Read the vital points, and take care to strike quickly and precisely."
+ },
+ "s380:102": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s380:103": {
+  "src": "f83bfe99b9",
+  "en": "(So I have to raise my attack... my {c29.k399} more.)"
+ },
+ "s380:104": {
+  "src": "3788410aa7",
+  "en": "You are still slow to react when you are struck."
+ },
+ "s380:105": {
+  "src": "4793a96b0b",
+  "en": "Dodge the attack, turn it aside, or stop it..."
+ },
+ "s380:106": {
+  "src": "c0f16186f0",
+  "en": "If you decide and move quickly, you can take fewer wounds than you do now."
+ },
+ "s380:107": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s380:108": {
+  "src": "551ed38519",
+  "en": "(So I have to raise my endurance... my {c29.k400} more.)"
+ },
+ "s380:109": {
+  "src": "66b9af8b42",
+  "en": "To fight is not only to cross swords."
+ },
+ "s380:110": {
+  "src": "3524649952",
+  "en": "While you hold your sword, always keep your mind in it, to the very tip."
+ },
+ "s380:111": {
+  "src": "8206557665",
+  "en": "If you neglect to train your heart, you cannot fight {w30}."
+ },
+ "s380:112": {
+  "src": "9c79fe9c7b",
+  "en": "They will take advantage of you instead. Be careful."
+ },
+ "s380:113": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s380:114": {
+  "src": "c049d7b150",
+  "en": "(My mind... Training my heart... So I have to raise my {c29.k401}.)"
+ },
+ "s380:115": {
+  "src": "a124c0fd25",
+  "en": "Do not forget that you are the wind, and that you are the void."
+ },
+ "s380:116": {
+  "src": "062fdedb66",
+  "en": "The sword skill in your hands does not cut things."
+ },
+ "s380:117": {
+  "src": "24f2b8721a",
+  "en": "The heart that cuts the dancing flower is nothingness. With nothingness, there is nothing you cannot cut."
+ },
+ "s380:118": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s380:119": {
+  "src": "f5c8e27a4e",
+  "en": "(The heart that cuts the dancing flower... So I have to raise my {c29.k436}.)"
+ },
+ "s380:120": {
+  "src": "3d074642ee",
+  "en": "...And always think of living. Of surviving."
+ },
+ "s380:121": {
+  "src": "45b92f0751",
+  "en": "Of living... I understand."
+ },
+ "s380:122": {
+  "src": "011568f89e",
+  "en": "They say that where there's life, there's hope, after all!"
+ },
+ "s380:123": {
+  "src": "3706760180",
+  "en": "...That is true."
+ },
+ "s380:124": {
+  "src": "64d3ab2033",
+  "en": "Your words are always interesting, {c23.k21}."
+ },
+ "s380:125": {
+  "src": "a93755d616",
+  "en": "A-Are they?"
+ },
+ "s380:126": {
+  "src": "6f0c53b95b",
+  "en": "Yes. ...That should be long enough. We will begin again."
+ },
+ "s380:127": {
+  "src": "5d26067635",
+  "en": "Yes, please!"
+ },
+ "s380:128": {
+  "src": "85fe98ebfe",
+  "en": "Oh, they're back."
+ },
+ "s380:129": {
+  "src": "cb6ebe95c6",
+  "en": "I'm sorry to have kept you waiting. We're back."
+ },
+ "s380:130": {
+  "src": "f792367c93",
+  "en": "In battle, you must keep your senses sharp."
+ },
+ "s380:131": {
+  "src": "31d22c725b",
+  "en": "Set your energy in order, and see through your own attacks and your opponent's... And strike at the gaps in their heart."
+ },
+ "s380:132": {
+  "src": "4314e95c4c",
+  "en": "You must do all of it at the same time."
+ },
+ "s380:133": {
+  "src": "cb9d332cf5",
+  "en": "As you are now, you can do it. Your heart is an unclouded sword."
+ },
+ "s380:134": {
+  "src": "12b937c501",
+  "en": "Thank you very much. It's because you've trained me, {c23.k29}..."
+ },
+ "s380:135": {
+  "src": "8fb6dedcc2",
+  "en": "But if you neglect it, you will soon be unable to use your strength rightly."
+ },
+ "s380:136": {
+  "src": "6c7ba7cd9d",
+  "en": "You must not forget your daily training, and your resolve."
+ },
+ "s380:137": {
+  "src": "b4509e7f27",
+  "en": "Yes. Thank you very much!"
+ },
+ "s380:138": {
+  "src": "60c70228f3",
+  "en": "...Hehe."
+ },
+ "s380:139": {
+  "src": "51e1de0db2",
+  "en": "What is the matter?"
+ },
+ "s380:140": {
+  "src": "ce0ade9a97",
+  "en": "I was only thinking that it's kind of fun. It started to feel like club practice at school."
+ },
+ "s380:141": {
+  "src": "36dd722661",
+  "en": "...I do not understand it. But if you are enjoying yourself, that is fine."
+ },
+ "s380:142": {
+  "src": "9e739159bb",
+  "en": "You should rest a little longer."
+ },
+ "s380:143": {
+  "src": "b2d597f27c",
+  "en": "(Oh, right. Since I've got the chance, maybe I should ask {c23.k29} something.)"
+ },
+ "s380:144": {
+  "src": "4e1f7c596c",
+  "en": "{c23.k29}."
+ },
+ "s380:145": {
+  "src": "6b48cd162a",
+  "en": "If I ask about you, {c23.k29}... will you answer me this time?"
+ },
+ "s380:146": {
+  "src": "d4168e3d92",
+  "en": "{c23.k29}, may I ask you something?"
+ },
+ "s380:147": {
+  "src": "afa5097564",
+  "en": "I cannot answer."
+ },
+ "s380:148": {
+  "src": "d527d8e980",
+  "en": "Huh...?"
+ },
+ "s380:149": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s380:150": {
+  "src": "4c09b13f91",
+  "en": "Is that... all?"
+ },
+ "s380:151": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s380:152": {
+  "src": "ad6808d50d",
+  "en": "(That's all... He's so blunt, and there's no way to get close to him.)"
+ },
+ "s380:153": {
+  "src": "9286894b11",
+  "en": "({c23.k29} teaches me all sorts of things, but...)"
+ },
+ "s380:154": {
+  "src": "4ef4529ca8",
+  "en": "(there are lots of things that he won't answer, too...)"
+ },
+ "s380:155": {
+  "src": "e6278586f3",
+  "en": "(I do think that he's teaching me something important, but...)"
+ },
+ "s380:156": {
+  "src": "493cabc9d4",
+  "en": "(I can't really tell if he's very kind, or if he's pushing me away...)"
+ },
+ "s380:157": {
+  "src": "6267ff23a4",
+  "en": "(And {c23.k29} has hardly told me anything about himself.)"
+ },
+ "s380:158": {
+  "src": "527b6f4f37",
+  "en": "(I want to believe that {c23.k29} doesn't hate me...)"
+ },
+ "s380:159": {
+  "src": "401a965103",
+  "en": "({c23.k29}, I want you to...)"
+ },
+ "s380:160": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s380:161": {
+  "src": "2627eaf78a",
+  "en": "{c23.k21}."
+ },
+ "s380:162": {
+  "src": "1961e1755b",
+  "en": "...Y-Yes? I'm sorry, my mind was wandering a little."
+ },
+ "s380:163": {
+  "src": "0b87a23697",
+  "en": "Let us go back. You must be somewhat rested by now."
+ },
+ "s380:164": {
+  "src": "be590f24b7",
+  "en": "Wow..."
+ },
+ "s380:165": {
+  "src": "6af865cec8",
+  "en": "Wh-What?"
+ },
+ "s380:166": {
+  "src": "98ec3bde21",
+  "en": "I hardly recognized you for a second."
+ },
+ "s380:167": {
+  "src": "0579764b07",
+  "en": "You're turning into a fine woman, more and more worthy of me."
+ },
+ "s380:168": {
+  "src": "282775be0f",
+  "en": "Oh, you're always saying things like that!"
+ },
+ "s380:169": {
+  "src": "75308a01ec",
+  "en": "Hahaha, what's wrong with that? I'm praising you, you know?"
+ },
+ "s380:170": {
+  "src": "59b0356d55",
+  "en": "Then I guess I'll have you show me what came of your training. In the battles to come."
+ },
+ "s380:171": {
+  "src": "fa575f8ec3",
+  "en": "Leave it to me! Well then, let's go!"
+ },
+ "s380:172": {
+  "src": "8b1a30a596",
+  "en": "Um... {c23.k24}. I promised to show you what came of my training, didn't I?"
+ },
+ "s380:173": {
+  "src": "0cf5263b46",
+  "en": "Oh, that. Another time is fine."
+ },
+ "s380:174": {
+  "src": "8c4969cc37",
+  "en": "You look tired, and it's no fun that way, is it?"
+ },
+ "s380:175": {
+  "src": "b4d75a5bf9",
+  "en": "Show me the next time we meet. Well, see you."
+ },
+ "s380:176": {
+  "src": "3e4e944f1f",
+  "en": "({c23.k29} is someone special to me, after all...)"
+ },
+ "s380:177": {
+  "src": "e24e2c516a",
+  "en": "(Oh, no... Now that I'm thinking about it, I've started to feel embarrassed.)"
+ },
+ "s380:178": {
+  "src": "18dd50ad35",
+  "en": "...What is the matter?"
+ },
+ "s380:179": {
+  "src": "d4cad811c1",
+  "en": "I-It's nothing. Oh, right! Let's go on with the training, please!"
+ },
+ "s380:180": {
+  "src": "86e25bbfe5",
+  "en": "... {c17.i10}{c23.k21}, you have become strong."
+ },
+ "s380:181": {
+  "src": "264ede8c25",
+  "en": "There is nothing more for me to teach you."
+ },
+ "s380:182": {
+  "src": "7c87e3e5ee",
+  "en": "Huh...?"
+ },
+ "s380:183": {
+  "src": "a4055ceede",
+  "en": "You have strength. Enough of it."
+ },
+ "s380:184": {
+  "src": "a5f3bf8a7a",
+  "en": "The power of {w473}, and your own strength. The strength of your heart--"
+ },
+ "s380:185": {
+  "src": "046ce38db8",
+  "en": "You may have become too strong."
+ },
+ "s380:186": {
+  "src": "c1c394ddd6",
+  "en": "That can't be. I still need you to teach me, {c23.k29}...!"
+ },
+ "s380:187": {
+  "src": "0b909953c2",
+  "en": "No. Any more than this, and you will--"
+ },
+ "s380:188": {
+  "src": "6ce82f66d3",
+  "en": "Did I make a mistake again?"
+ },
+ "s380:189": {
+  "src": "07585310a5",
+  "en": "{c23.k21}, now that you have become this strong..."
+ },
+ "s380:190": {
+  "src": "baefdb4265",
+  "en": "I can no longer be with you."
+ },
+ "s380:191": {
+  "src": "8814ee54a7",
+  "en": "{c23.k29}! What do you mean?"
+ },
+ "s380:192": {
+  "src": "37cd0f663d",
+  "en": "You no longer need me. No, I would only..."
+ },
+ "s380:193": {
+  "src": "fdc2d53bba",
+  "en": "{c18}This is the only path."
+ },
+ "s380:194": {
+  "src": "368c677876",
+  "en": "You will be fine without me now. Forgive me for doing as I please."
+ },
+ "s380:195": {
+  "src": "2242ded877",
+  "en": "Wait, {c23.k29}, don't go!"
+ },
+ "s380:196": {
+  "src": "9be62b96ce",
+  "en": "I looked so hard, and he isn't anywhere..."
+ },
+ "s380:197": {
+  "src": "bd2077e202",
+  "en": "Are you really gone?! {c23.k29}!"
+ },
+ "s380:198": {
+  "src": "0f75f33b92",
+  "en": "{c23.k29}...!"
+ },
+ "s380:199": {
+  "src": "496cc4749e",
+  "en": "Why...? Was it because I was thinking about something silly...?"
+ },
+ "s380:200": {
+  "src": "d352d99751",
+  "en": "Is that why {c23.k29} was fed up with me...?"
+ },
+ "s380:201": {
+  "src": "113b92d8a9",
+  "en": "Hey!"
+ },
+ "s380:202": {
+  "src": "c33e94268a",
+  "en": "The weather's turning bad, so I came to get you."
+ },
+ "s380:203": {
+  "src": "540f556262",
+  "en": "And sure enough, it's started raining. I think it'll stop soon, but..."
+ },
+ "s380:204": {
+  "src": "f78f07e889",
+  "en": "...Hey. What's wrong?"
+ },
+ "s380:205": {
+  "src": "5643be1c89",
+  "en": "{c23.k29} is..."
+ },
+ "s380:206": {
+  "src": "bfc4702b23",
+  "en": "Come to think of it, he's not here. Where did he go?"
+ },
+ "s380:207": {
+  "src": "c7934b5f00",
+  "en": "He left... He's gone..."
+ },
+ "s380:208": {
+  "src": "69afbdd2da",
+  "en": "Sensei's fed up with me..."
+ },
+ "s380:209": {
+  "src": "093df6d103",
+  "en": "Pull yourself together... You know that can't be it."
+ },
+ "s380:210": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s380:211": {
+  "src": "ca088037f2",
+  "en": "Anyway, it's cold here. We've got to go back to the others."
+ },
+ "s380:212": {
+  "src": "dc0cb145b1",
+  "en": "{c23.k24}..."
+ },
+ "s380:213": {
+  "src": "19f7134353",
+  "en": "From now on, I'll be one of your allies."
+ },
+ "s380:214": {
+  "src": "5b0d5de694",
+  "en": "You're in good hands, so don't worry."
+ },
+ "s380:215": {
+  "src": "f13ef6ba47",
+  "en": "I'm by your side, right? And so are the others. Lean on us."
+ },
+ "s380:216": {
+  "src": "211977de9b",
+  "en": "Come on, let's go."
+ },
+ "s380:217": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s380:218": {
+  "src": "578f0ea4d4",
+  "en": "(It's all right... I'm sure... it's all right.)"
+ },
+ "s380:219": {
+  "src": "f6108c56fc",
+  "en": "(If we all look for Sensei, and I apologize properly, everything should be like it was.)"
+ },
+ "s380:220": {
+  "src": "f98cc121f6",
+  "en": "(And yet... why? I'm scared.)"
+ },
+ "s380:221": {
+  "src": "2b240b6fbf",
+  "en": "(I even feel like I'll never see Sensei again--)"
+ },
+ "s380:222": {
+  "src": "3706b05221",
+  "en": "Come on, {c23.k21}! We're going!"
+ },
+ "s380:223": {
+  "src": "5bb25aa310",
+  "en": "O-Oh... I'm coming!"
+ }
+}

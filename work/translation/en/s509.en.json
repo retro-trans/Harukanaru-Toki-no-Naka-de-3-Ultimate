@@ -1,0 +1,1182 @@
+{
+ "s509:0": {
+  "src": "8170fbb452",
+  "en": "Let's turn back, and look for another way."
+ },
+ "s509:1": {
+  "src": "368db40ff9",
+  "en": "We've come this far. Let's land on the beach, quickly."
+ },
+ "s509:2": {
+  "src": "aac9d531da",
+  "en": "Yeah, I think that's the only plan we've got."
+ },
+ "s509:3": {
+  "src": "16535fccc3",
+  "en": "Isn't there a safer way?"
+ },
+ "s509:4": {
+  "src": "0dfb84910f",
+  "en": "Let's go straight to the {w79}, with no detours."
+ },
+ "s509:5": {
+  "src": "3f2ab71ba0",
+  "en": "I can still keep going!"
+ },
+ "s509:6": {
+  "src": "f25b2458a9",
+  "en": "But it was reckless with only us..."
+ },
+ "s509:7": {
+  "src": "fd4ac599b0",
+  "en": "You're not the one to blame, {c23.k23}."
+ },
+ "s509:8": {
+  "src": "287fa71698",
+  "en": "You mustn't forget why we came this far."
+ },
+ "s509:9": {
+  "src": "407fb6464c",
+  "en": "{c23.k23}, don't let it beat you..."
+ },
+ "s509:10": {
+  "src": "85d29ee275",
+  "en": "We went down the {w620}, and reached the sea that same night."
+ },
+ "s509:11": {
+  "src": "5647e3cb23",
+  "en": "It was thanks to {c23.k24}, who took us down the river in a hurry."
+ },
+ "s509:12": {
+  "src": "f0cf2bb59d",
+  "en": "We changed ships in the harbor at the river's mouth, and now we were heading for {w47}."
+ },
+ "s509:13": {
+  "src": "6841274518",
+  "en": "Well, we've made it this far without any trouble."
+ },
+ "s509:14": {
+  "src": "2624f4d2ee",
+  "en": "How do you plan to get into {w47}?"
+ },
+ "s509:15": {
+  "src": "bbebd52942",
+  "en": "{w47} is a natural stronghold, surrounded by mountains on three sides."
+ },
+ "s509:16": {
+  "src": "e7e819fff0",
+  "en": "The ways in are limited, so it'd be hard to sneak in by land."
+ },
+ "s509:17": {
+  "src": "07e960502e",
+  "en": "Huh, you know a lot about it. And what's your plan, {w387} Yuzuru?"
+ },
+ "s509:18": {
+  "src": "6bb2904c70",
+  "en": "Don't make fun of me, {c23.k24}."
+ },
+ "s509:19": {
+  "src": "ab1003d9b0",
+  "en": "If we can't go by land, we'll have to get into {w47} by sea."
+ },
+ "s509:20": {
+  "src": "3580e45732",
+  "en": "I suppose that's reasonable. But we'll need some trick to get past the Miura Peninsula."
+ },
+ "s509:21": {
+  "src": "be236f2bdc",
+  "en": "Unless we have a plan, the Miura {w251} will find us right away."
+ },
+ "s509:22": {
+  "src": "1c6ef43c82",
+  "en": "I'd like to wait for a night without moonlight, and land under cover of darkness, but..."
+ },
+ "s509:23": {
+  "src": "cd2d28dcda",
+  "en": "If we guess, and land in some random spot, it won't be funny."
+ },
+ "s509:24": {
+  "src": "3a86e92bd2",
+  "en": "This should tell us which way to go. Can't we manage with it?"
+ },
+ "s509:25": {
+  "src": "4e5d8ab523",
+  "en": "Is this a compass?"
+ },
+ "s509:26": {
+  "src": "4cdc3198c6",
+  "en": "I told {c23.k27} about it once, and he said that it sounded fun, and made it for me."
+ },
+ "s509:27": {
+  "src": "943f2eabc6",
+  "en": "Huh... He did?"
+ },
+ "s509:28": {
+  "src": "cf05693d84",
+  "en": "It might help us on our way."
+ },
+ "s509:29": {
+  "src": "ada469b16f",
+  "en": "...I still can't help thinking so."
+ },
+ "s509:30": {
+  "src": "430794749f",
+  "en": "...You're right. Let's go with that plan."
+ },
+ "s509:31": {
+  "src": "3b068b1071",
+  "en": "We kept heading south by ship, and waited for a good night to enter {w47}."
+ },
+ "s509:32": {
+  "src": "17dbe26e37",
+  "en": "In {w395}, to the north, winter had come in earnest, but there were still signs of autumn in the Kantou."
+ },
+ "s509:33": {
+  "src": "bd8cddbb2a",
+  "en": "And on a night when thick clouds came out and hid the moonlight, we set out to land in {w47}."
+ },
+ "s509:34": {
+  "src": "7d007f5d01",
+  "en": "--But just when we'd almost made it to Yuigahama, in {w47}..."
+ },
+ "s509:35": {
+  "src": "1dced7e479",
+  "en": "This is bad... It looks like the clouds are going to clear."
+ },
+ "s509:36": {
+  "src": "d928b4aff9",
+  "en": "Ngh... For it to clear up, after we've come this far..."
+ },
+ "s509:37": {
+  "src": "3a943b2283",
+  "en": "They must have found us by now, with this."
+ },
+ "s509:38": {
+  "src": "7fa7151ad4",
+  "en": "We were so close to Yuigahama. What should we do?"
+ },
+ "s509:39": {
+  "src": "82fac12494",
+  "en": "No, even if we turn back now, the {w299} will only chase us down, and catch us."
+ },
+ "s509:40": {
+  "src": "23d2eba957",
+  "en": "Let's land at Yuigahama, and then hide."
+ },
+ "s509:41": {
+  "src": "fcffbf2e68",
+  "en": "You're right."
+ },
+ "s509:42": {
+  "src": "773446b146",
+  "en": "If we turn back here, it'll only get harder to enter {w47}."
+ },
+ "s509:43": {
+  "src": "0de5596761",
+  "en": "If we don't hurry, they'll send ships after us. Let's get to the beach, quick."
+ },
+ "s509:44": {
+  "src": "c2c1580ef3",
+  "en": "That's {c23.k24} for you. I can't believe that we landed before the Miura {w251} came out."
+ },
+ "s509:45": {
+  "src": "465fe6681a",
+  "en": "Of course. So... what do we do from here?"
+ },
+ "s509:46": {
+  "src": "cedc56ef65",
+  "en": "There is nowhere to hide on the shore. We are going toward the mountains."
+ },
+ "s509:47": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s509:48": {
+  "src": "99d5483a0a",
+  "en": "It seems that someone has broken into {w47}. Find them, whatever it takes!"
+ },
+ "s509:49": {
+  "src": "f732f16181",
+  "en": "Who would sneak in right under {w278}'s nose, I wonder?"
+ },
+ "s509:50": {
+  "src": "bc50e4c147",
+  "en": "Do not think about needless things. Just seize every suspicious person that you see."
+ },
+ "s509:51": {
+  "src": "edb76a9341",
+  "en": "It seems that they have let dogs loose. It may be hard to get away."
+ },
+ "s509:52": {
+  "src": "990e09e96d",
+  "en": "Ngh... We can't be caught in a place like this..."
+ },
+ "s509:53": {
+  "src": "54ac053735",
+  "en": "--Follow me."
+ },
+ "s509:54": {
+  "src": "6dc8d3821f",
+  "en": "{c23.k29}. If we move now, will they not find us?"
+ },
+ "s509:55": {
+  "src": "ff946f232d",
+  "en": "{c23.k29} must have something in mind. Let's go."
+ },
+ "s509:56": {
+  "src": "c1e4f7788e",
+  "en": "A river...?"
+ },
+ "s509:57": {
+  "src": "6301af9039",
+  "en": "If we cross the river, we can erase our scent. It is the only way to shake off the dogs."
+ },
+ "s509:58": {
+  "src": "68d3962415",
+  "en": "At night, the place where we come out of the river will also be hard to find."
+ },
+ "s509:59": {
+  "src": "7b211bee34",
+  "en": "Hurry. It is meaningless if they see us cross."
+ },
+ "s509:60": {
+  "src": "0bce63832f",
+  "en": "O-Okay--"
+ },
+ "s509:61": {
+  "src": "ab5f2de635",
+  "en": "...It seems that we have shaken them off."
+ },
+ "s509:62": {
+  "src": "e087b01a7e",
+  "en": "Thank you very much, {c23.k29}."
+ },
+ "s509:63": {
+  "src": "520d89b23b",
+  "en": "There is no need for thanks."
+ },
+ "s509:64": {
+  "src": "0567d6cf3a",
+  "en": "The question is how to get from here to {c23.k34}... to the {w79}."
+ },
+ "s509:65": {
+  "src": "02aa06c8aa",
+  "en": "It must be known everywhere that someone has broken into {w47}..."
+ },
+ "s509:66": {
+  "src": "ef7ead1ba6",
+  "en": "so it will be hard to go where people can see us."
+ },
+ "s509:67": {
+  "src": "919da2fd59",
+  "en": "...You're right. At this point, maybe it's better to make the fuss even bigger."
+ },
+ "s509:68": {
+  "src": "434c10fe8a",
+  "en": "How about we go and hit the west side real quick-- say, {w72}?"
+ },
+ "s509:69": {
+  "src": "34a9d20bda",
+  "en": "{w72}? That'd take us even further away from the {w79}."
+ },
+ "s509:70": {
+  "src": "c620b29d5b",
+  "en": "Just listen. If {w72} were attacked by what's left of the {w244}..."
+ },
+ "s509:71": {
+  "src": "94fde6e346",
+  "en": "what do you think the {w29}s in {w47} would do?"
+ },
+ "s509:72": {
+  "src": "ce2057d939",
+  "en": "They'd gather at {w72}, to defend {w47}."
+ },
+ "s509:73": {
+  "src": "3272f91cac",
+  "en": "And so the center of {w47} would be left thinly guarded, you mean?"
+ },
+ "s509:74": {
+  "src": "3238a6615f",
+  "en": "I don't know if it'll work, but it's better than sitting around here, right?"
+ },
+ "s509:75": {
+  "src": "7a768b0aa7",
+  "en": "A plan to make a fuss somewhere far away, and draw off the {w29}s..."
+ },
+ "s509:76": {
+  "src": "504ed7298a",
+  "en": "So you're up for it, too? All right. Then let's take the chance."
+ },
+ "s509:77": {
+  "src": "7aa8a9045d",
+  "en": "What do you mean, a safer way?"
+ },
+ "s509:78": {
+  "src": "592d7593c4",
+  "en": "Ugh... I can't think of one right away, but..."
+ },
+ "s509:79": {
+  "src": "f851cefa7d",
+  "en": "can't we wait for a moment when {c23.k34} drops his guard?"
+ },
+ "s509:80": {
+  "src": "898726e832",
+  "en": "We have neither the numbers nor the preparations."
+ },
+ "s509:81": {
+  "src": "a86ea38f2d",
+  "en": "Let's act before the {w47} side learns anything about us."
+ },
+ "s509:82": {
+  "src": "a1fc45ca1b",
+  "en": "We have no chance of winning unless we make the first move."
+ },
+ "s509:83": {
+  "src": "f1cf1605ea",
+  "en": "There's no time. Let's bet on {c23.k22}'s plan for now."
+ },
+ "s509:84": {
+  "src": "0ce920dab8",
+  "en": "It's nothing as fancy as a plan. It just came to me."
+ },
+ "s509:85": {
+  "src": "8730d253f8",
+  "en": "...You're right."
+ },
+ "s509:86": {
+  "src": "167dcc84c9",
+  "en": "If we take a detour, there's that much more danger that the {w29}s will find us."
+ },
+ "s509:87": {
+  "src": "f704bfa5bc",
+  "en": "Let's head for the {w79} before the night is over."
+ },
+ "s509:88": {
+  "src": "e8b43f727f",
+  "en": "But the {w79} was under heavy guard against intruders from the sea..."
+ },
+ "s509:89": {
+  "src": "f8428a73e9",
+  "en": "and we were soon found, and surrounded."
+ },
+ "s509:90": {
+  "src": "9d0521de5e",
+  "en": "Hyah!"
+ },
+ "s509:91": {
+  "src": "aedfe05478",
+  "en": "Ngh-- Not yet!"
+ },
+ "s509:92": {
+  "src": "22c87d6b90",
+  "en": "Raaaah!!"
+ },
+ "s509:93": {
+  "src": "1a86e3081d",
+  "en": "Uwaaah..."
+ },
+ "s509:94": {
+  "src": "04a6af7898",
+  "en": "How many does that make? However many we cut down, there's no end to them."
+ },
+ "s509:95": {
+  "src": "062afdb28a",
+  "en": "All we can do now is break through them, and run..."
+ },
+ "s509:96": {
+  "src": "043423b8ff",
+  "en": "What should we do...? At this rate..."
+ },
+ "s509:97": {
+  "src": "6a6f4761f0",
+  "en": "--Ugh..."
+ },
+ "s509:98": {
+  "src": "35bbbc29d8",
+  "en": "...I can still... I can still fight..."
+ },
+ "s509:99": {
+  "src": "a95e3a4baa",
+  "en": "In a place like this..."
+ },
+ "s509:100": {
+  "src": "a23eb0df93",
+  "en": "{c23.k21}! Hold on! Hey!"
+ },
+ "s509:101": {
+  "src": "b09fd5246f",
+  "en": "Then let's go to {w72}."
+ },
+ "s509:102": {
+  "src": "57b54447cf",
+  "en": "Wait a minute. We've got to make them think it's the {w244} attacking."
+ },
+ "s509:103": {
+  "src": "e22fd391f0",
+  "en": "Anyone whose face is well known to the {w245} had better sit this out."
+ },
+ "s509:104": {
+  "src": "e3d09e8676",
+  "en": "But then hardly any of us can join in."
+ },
+ "s509:105": {
+  "src": "1013884a95",
+  "en": "{c23.k28} was in the {w245} camp, too, so he's out."
+ },
+ "s509:106": {
+  "src": "9e6f497b24",
+  "en": "That only leaves me and {c23.k32}."
+ },
+ "s509:107": {
+  "src": "6d49fb2098",
+  "en": "Wait, {c23.k22}. Do you seriously mean to go with only the two of you?"
+ },
+ "s509:108": {
+  "src": "6d74a84c44",
+  "en": "Would I say something like this as a joke?"
+ },
+ "s509:109": {
+  "src": "7137385357",
+  "en": "It's fine, just leave the diversion to me."
+ },
+ "s509:110": {
+  "src": "7cbab72cc5",
+  "en": "I'm the right man to make them think it's what's left of the {w244}, aren't I?"
+ },
+ "s509:111": {
+  "src": "2b37135927",
+  "en": "It's true that if you use the name of {w249}, it may work in our favor."
+ },
+ "s509:112": {
+  "src": "d1d163e45d",
+  "en": "--But it's far too reckless to break through a checkpoint with only two people."
+ },
+ "s509:113": {
+  "src": "2519944985",
+  "en": "I do not know how many soldiers are posted at {w72}, but please do not worry about me."
+ },
+ "s509:114": {
+  "src": "ae10f1ceb1",
+  "en": "Unless there are hundreds of them, I shall scatter them for you."
+ },
+ "s509:115": {
+  "src": "4032370587",
+  "en": "Haha, I've got a partner that I can really count on."
+ },
+ "s509:116": {
+  "src": "b89c5102f6",
+  "en": "It's fine, so you guys go on ahead to the {w79}."
+ },
+ "s509:117": {
+  "src": "26060e1e70",
+  "en": "If we can spare the time, we'll slip away from {w72}, and come and back you up."
+ },
+ "s509:118": {
+  "src": "a63f49b62a",
+  "en": "... All right. I'm counting on you two."
+ },
+ "s509:119": {
+  "src": "a422ad2390",
+  "en": "But... don't you dare die."
+ },
+ "s509:120": {
+  "src": "ada9054e26",
+  "en": "Of course not."
+ },
+ "s509:121": {
+  "src": "4c9b9654f5",
+  "en": "As you command."
+ },
+ "s509:122": {
+  "src": "78ac7a7880",
+  "en": "See you."
+ },
+ "s509:123": {
+  "src": "027f3279f6",
+  "en": "The news probably won't get around until dawn. Get some rest until then."
+ },
+ "s509:124": {
+  "src": "4ea0c48a10",
+  "en": "It seems that someone suspicious has gotten into {w47}. We are ordered to be on our guard."
+ },
+ "s509:125": {
+  "src": "4abd11a6e2",
+  "en": "Yes, sir!"
+ },
+ "s509:126": {
+  "src": "45ba68b963",
+  "en": "It looks like they're on pretty high alert."
+ },
+ "s509:127": {
+  "src": "9116cad356",
+  "en": "But if there are only this many of them, the two of us are enough."
+ },
+ "s509:128": {
+  "src": "4ad3b66c62",
+  "en": "Am I wrong, {c23.k22}?"
+ },
+ "s509:129": {
+  "src": "c943eb6823",
+  "en": "Wh-Who are you...?"
+ },
+ "s509:130": {
+  "src": "8a39ee75fe",
+  "en": "That {w747}... I saw it at {w55}... I-It cannot be... {w249}?!"
+ },
+ "s509:131": {
+  "src": "52cfd0f181",
+  "en": "So there's somebody who's seen me before. That makes it easy."
+ },
+ "s509:133": {
+  "src": "80e326635c",
+  "en": "The {w244} have come to pay {w47} back!"
+ },
+ "s509:134": {
+  "src": "abb44df4c1",
+  "en": "{c23.k22}... {c23.k32}... Don't do anything reckless."
+ },
+ "s509:135": {
+  "src": "2cda75be4f",
+  "en": "The night's ending... Now it's our turn to fight."
+ },
+ "s509:136": {
+  "src": "893843c4a3",
+  "en": "They say that the {w244} are attacking from the west."
+ },
+ "s509:137": {
+  "src": "4cf40403a1",
+  "en": "Men, now is the time to repay what you owe to {w278}!"
+ },
+ "s509:138": {
+  "src": "a099d00282",
+  "en": "Were they waiting for a time like this, when we are attacking {w395}?"
+ },
+ "s509:139": {
+  "src": "b06fc883a7",
+  "en": "What's left of the {w244}! We will show them!"
+ },
+ "s509:140": {
+  "src": "0abb6b98b0",
+  "en": "What a fuss, so early in the morning. What's going on?"
+ },
+ "s509:141": {
+  "src": "dfee250ec4",
+  "en": "They say that {w249}'s come to attack {w47}, with the {w30} at his back."
+ },
+ "s509:142": {
+  "src": "6b30e16105",
+  "en": "I wonder if {w47} will be dragged into the war, too..."
+ },
+ "s509:143": {
+  "src": "ffc1c741a9",
+  "en": "The town's in a nice state of confusion."
+ },
+ "s509:144": {
+  "src": "854a022b30",
+  "en": "It looks like those two did a good job."
+ },
+ "s509:145": {
+  "src": "e8bbaa24e8",
+  "en": "If we're going to storm the {w79}, it has to be now."
+ },
+ "s509:146": {
+  "src": "e511fe7659",
+  "en": "{c18}..."
+ },
+ "s509:147": {
+  "src": "2b858ebf59",
+  "en": "{c23.k26}, I know very well that you're worried about {c23.k22}. I feel the same."
+ },
+ "s509:148": {
+  "src": "92aa35f17e",
+  "en": "But now is the time to believe in those two, and go forward."
+ },
+ "s509:149": {
+  "src": "4d7fcf35d9",
+  "en": "{c19}You're... right."
+ },
+ "s509:150": {
+  "src": "d422768254",
+  "en": "If I waver here, there'd be no meaning in {c23.k22} putting himself in danger..."
+ },
+ "s509:151": {
+  "src": "7abafc53d0",
+  "en": "That's right. Let's go to the {w79}, for their sake, too."
+ },
+ "s509:152": {
+  "src": "3a93f97533",
+  "en": "We'll be coming through."
+ },
+ "s509:153": {
+  "src": "c9037f01e1",
+  "en": "--You are {w370}! What does a rebel want at the {w79}?!"
+ },
+ "s509:154": {
+  "src": "b4979ef0e7",
+  "en": "I've come to see {c23.k34}."
+ },
+ "s509:155": {
+  "src": "be4f2e8082",
+  "en": "If you say that you won't let us through, we'll go through by force!"
+ },
+ "s509:156": {
+  "src": "599e369474",
+  "en": "To arms! To arms! {w370} is attacking!"
+ },
+ "s509:157": {
+  "src": "2b39d9d951",
+  "en": "Ngh... In a place like this, without even seeing {c23.k34}..."
+ },
+ "s509:158": {
+  "src": "23d2c80d54",
+  "en": "I can't let my strength run out."
+ },
+ "s509:159": {
+  "src": "e1ead86f68",
+  "en": "{c23.k23}!"
+ },
+ "s509:160": {
+  "src": "64d8fe3778",
+  "en": "Yes. We can all fight. As long as {c23.k21} does not give up."
+ },
+ "s509:161": {
+  "src": "0f4f611587",
+  "en": "All right-- The way is open."
+ },
+ "s509:162": {
+  "src": "3de980d39a",
+  "en": "Those footsteps are..."
+ },
+ "s509:163": {
+  "src": "3fe0fc68e9",
+  "en": "It looks like their reinforcements have come."
+ },
+ "s509:164": {
+  "src": "c27411f8fa",
+  "en": "Damn it... And we could get into the {w258} now."
+ },
+ "s509:165": {
+  "src": "c87526c5e7",
+  "en": "There is no time. {c23.k23}, go on ahead with {c23.k21}."
+ },
+ "s509:166": {
+  "src": "52e45bd40b",
+  "en": "We will hold them here."
+ },
+ "s509:167": {
+  "src": "a35e9e9fd4",
+  "en": "{c23.k29}, I can't abandon my friends here--"
+ },
+ "s509:168": {
+  "src": "f1938934ef",
+  "en": "You aren't abandoning us. We can hold off the enemy well enough here."
+ },
+ "s509:169": {
+  "src": "a0b2a169b6",
+  "en": "Please go on ahead. {c23.k23}, believe in us now."
+ },
+ "s509:170": {
+  "src": "0f0ce3b7b8",
+  "en": "{c23.k26}..."
+ },
+ "s509:171": {
+  "src": "2e316ba8f3",
+  "en": "--All right. I leave this to you."
+ },
+ "s509:172": {
+  "src": "1a0d980e31",
+  "en": "Let's go, {c23.k21}. To {c23.k34}."
+ },
+ "s509:173": {
+  "src": "d0fd4c6021",
+  "en": "Yes!"
+ },
+ "s509:174": {
+  "src": "234d5d76ae",
+  "en": "({c23.k34} is up ahead... The real showdown starts here.)"
+ },
+ "s509:175": {
+  "src": "81c38e2de3",
+  "en": "... Hm...?"
+ },
+ "s509:176": {
+  "src": "28991782d4",
+  "en": "{c23.k35}...? Is something the matter?"
+ },
+ "s509:177": {
+  "src": "db2971df72",
+  "en": "It seems that something strange is happening in {w47}."
+ },
+ "s509:178": {
+  "src": "0fceb3bc5a",
+  "en": "Huh...?"
+ },
+ "s509:179": {
+  "src": "04931d162b",
+  "en": "{c23.k27}, I leave this place to you. You do not mind, do you?"
+ },
+ "s509:180": {
+  "src": "2c36df4b2a",
+  "en": "Something strange... in {w47}?"
+ },
+ "s509:181": {
+  "src": "f4823911e1",
+  "en": "{c23.k34}! Are you not here, {c23.k34}?"
+ },
+ "s509:182": {
+  "src": "363ca704a5",
+  "en": "Maybe... he found out that we were coming, and took refuge somewhere."
+ },
+ "s509:183": {
+  "src": "fcb72d36ad",
+  "en": "After we went through so much to get here..."
+ },
+ "s509:184": {
+  "src": "b0d9b77743",
+  "en": "It's too early to give up. {c23.k34} isn't someone who would run."
+ },
+ "s509:185": {
+  "src": "f89d44c2f8",
+  "en": "You are noisy. What is it, {c23.k23}?"
+ },
+ "s509:186": {
+  "src": "ab01558c6e",
+  "en": "{c23.k34}... He was here."
+ },
+ "s509:187": {
+  "src": "5a580d154c",
+  "en": "I am {w2}. I have come because there is a matter that I must put to {w278} directly."
+ },
+ "s509:188": {
+  "src": "191fd42e7b",
+  "en": "I beg your pardon for coming here by such rough means."
+ },
+ "s509:189": {
+  "src": "bd9450bd15",
+  "en": "If need be, I am ready to accept punishment."
+ },
+ "s509:190": {
+  "src": "533da8ec00",
+  "en": "--But may I ask that you hear what I have to say first?"
+ },
+ "s509:191": {
+  "src": "3eac7d4616",
+  "en": "What is this matter that you would go so far to have me hear?"
+ },
+ "s509:192": {
+  "src": "ebd7961cdf",
+  "en": "I ask that you call off the campaign against {w395} at once, and pull back your troops."
+ },
+ "s509:193": {
+  "src": "cf69fde439",
+  "en": "{w528} has no will to fight with either the {w654} or {w47}."
+ },
+ "s509:194": {
+  "src": "6b965330f3",
+  "en": "{w528} is no {w746}. They only wish to live in peace."
+ },
+ "s509:195": {
+  "src": "4bafb71d14",
+  "en": "There is no {w246} in attacking {w395} now."
+ },
+ "s509:196": {
+  "src": "72fc28b125",
+  "en": "Is that all that you have to say?"
+ },
+ "s509:197": {
+  "src": "b1ceeb6d17",
+  "en": "{c23.k23}, you understand nothing at all of ruling."
+ },
+ "s509:198": {
+  "src": "8bdc8e7472",
+  "en": "Right and wrong do not matter."
+ },
+ "s509:199": {
+  "src": "f68ac68477",
+  "en": "For the sake of the {w245} age, even the smallest seed of danger must be plucked out."
+ },
+ "s509:200": {
+  "src": "875c232ddf",
+  "en": "...Was I, too, a seed of danger to the {w245}... and to you, {c23.k34}?"
+ },
+ "s509:201": {
+  "src": "29fe4287c2",
+  "en": "Do not flatter yourself. You are no more than an excuse to attack {w395}."
+ },
+ "s509:202": {
+  "src": "fb549c4c2e",
+  "en": "The one who broke the peace of {w395} that you care for is you, {c23.k23}, and no other."
+ },
+ "s509:203": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s509:204": {
+  "src": "a4e1cd278f",
+  "en": "(Yoritomo was using {c23.k23} to start this war...?)"
+ },
+ "s509:205": {
+  "src": "4cdfce5abf",
+  "en": "You were only being used, {c23.k23}."
+ },
+ "s509:206": {
+  "src": "49af696e25",
+  "en": "No, just because I was used doesn't mean that my foolishness is forgiven."
+ },
+ "s509:207": {
+  "src": "3c659398a2",
+  "en": "What he used was my softness, and my mistake."
+ },
+ "s509:208": {
+  "src": "404058ea85",
+  "en": "I know. There's no way that I'd forget."
+ },
+ "s509:209": {
+  "src": "380f5379b0",
+  "en": "I must have been a fool."
+ },
+ "s509:210": {
+  "src": "9dd4618cfb",
+  "en": "That's why I couldn't face {c23.k34}, and brought about the trouble that we're in now."
+ },
+ "s509:211": {
+  "src": "fb1a79f1d4",
+  "en": "Don't worry, {c23.k21}. I came here ready for this."
+ },
+ "s509:212": {
+  "src": "099c87f8e6",
+  "en": "I can't let something like this get me down."
+ },
+ "s509:213": {
+  "src": "2d3b8563e7",
+  "en": "I won't back down in front of you."
+ },
+ "s509:214": {
+  "src": "6369289f44",
+  "en": "({c23.k23}... He's different from the {c23.k23} until now...?)"
+ },
+ "s509:215": {
+  "src": "8f67537c96",
+  "en": "If it's as you say, {c23.k34}, and my foolishness broke the peace of {w395},"
+ },
+ "s509:216": {
+  "src": "1396ab2eef",
+  "en": "then I have to bring the peace back."
+ },
+ "s509:217": {
+  "src": "9738a0ea42",
+  "en": "I came here to right my own mistake."
+ },
+ "s509:218": {
+  "src": "03c1812da6",
+  "en": "You say that you stormed the {w79} to right your own mistake?"
+ },
+ "s509:219": {
+  "src": "9f768c76d3",
+  "en": "I did. Swear here that you'll pull back your troops."
+ },
+ "s509:220": {
+  "src": "177d20950e",
+  "en": "And if I say no, what will you do? Will you turn your sword on me?"
+ },
+ "s509:221": {
+  "src": "8cfc83feb4",
+  "en": "I'm ready for that. But I don't want to lay hands on you, {c23.k34}."
+ },
+ "s509:222": {
+  "src": "fb059687e3",
+  "en": "So swear it. That you'll pull back your troops."
+ },
+ "s509:223": {
+  "src": "ff74fb9472",
+  "en": "... {c23.k23}. That is where you are soft."
+ },
+ "s509:224": {
+  "src": "d71474d465",
+  "en": "This is... It's happening again?!"
+ },
+ "s509:225": {
+  "src": "6d48a5414f",
+  "en": "But I should be able to move, if it's only me!"
+ },
+ "s509:226": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s509:227": {
+  "src": "146014d145",
+  "en": "Hehe. I know, too, that this art does not work on you."
+ },
+ "s509:228": {
+  "src": "2763cb1f35",
+  "en": "Is this the power of the {w477}?"
+ },
+ "s509:229": {
+  "src": "02967ac9a6",
+  "en": "But even if the {w479} alone can move, it amounts to nothing."
+ },
+ "s509:230": {
+  "src": "f782a2577a",
+  "en": "--!!"
+ },
+ "s509:231": {
+  "src": "8e7912509e",
+  "en": "(I'm sorry, {c23.k23}. That it's come to this...)"
+ },
+ "s509:232": {
+  "src": "2060c53cfc",
+  "en": "Hehehe, what a pity."
+ },
+ "s509:233": {
+  "src": "630a30cc69",
+  "en": "I show no mercy to those who oppose {c23.k34}."
+ },
+ "s509:234": {
+  "src": "fc9869c7e5",
+  "en": "Even the {w476}, on whom this art does not work, is easily dealt with if she is alone."
+ },
+ "s509:235": {
+  "src": "fe21100480",
+  "en": "...This is the end. {c23.k35}, I leave the {w479} to you."
+ },
+ "s509:236": {
+  "src": "2e5cfb2372",
+  "en": "--I won't let you!"
+ },
+ "s509:237": {
+  "src": "2b2cc01397",
+  "en": "{c23.k23}?!"
+ },
+ "s509:238": {
+  "src": "1764fecd4d",
+  "en": "Even if it's you, {c23.k35}, I can't let you hurt her."
+ },
+ "s509:239": {
+  "src": "70bf028b95",
+  "en": "Inside my art... Why can you move?"
+ },
+ "s509:240": {
+  "src": "dd2c6e62fa",
+  "en": "Prepare yourself!"
+ },
+ "s509:241": {
+  "src": "6642889c01",
+  "en": "...!"
+ },
+ "s509:242": {
+  "src": "1e16478d74",
+  "en": "--! This is..."
+ },
+ "s509:243": {
+  "src": "4bc378c85d",
+  "en": "Has the art come undone? How are you? Is there anything wrong with your body?"
+ },
+ "s509:244": {
+  "src": "dff6f1491b",
+  "en": "My body's fine. ...I see, you protected me, {c23.k23}."
+ },
+ "s509:245": {
+  "src": "0be34610b5",
+  "en": "I don't really know, either... But it seems that strange art didn't work on me."
+ },
+ "s509:246": {
+  "src": "1b687b0091",
+  "en": "Maybe it's thanks to the charm that you gave me."
+ },
+ "s509:247": {
+  "src": "5db2fc7da0",
+  "en": "The power of the reverse scale protected {c23.k23}."
+ },
+ "s509:248": {
+  "src": "634d1ed42b",
+  "en": "You have played a clever little trick on me."
+ },
+ "s509:249": {
+  "src": "318ce48eb9",
+  "en": "I, too... may have to be serious."
+ },
+ "s509:250": {
+  "src": "3ee5d467e2",
+  "en": "{c23.k35}... Are you going to fight us?"
+ },
+ "s509:251": {
+  "src": "f53d332a37",
+  "en": "My power does more than twist the flow of time and space, you know."
+ },
+ "s509:252": {
+  "src": "4a819f5270",
+  "en": "--Be careful. There's something seriously wrong with {c23.k35}."
+ },
+ "s509:253": {
+  "src": "1212ec0481",
+  "en": "Forgive me for keeping you waiting. {c23.k21}, {c23.k23}."
+ },
+ "s509:254": {
+  "src": "5c3687bc59",
+  "en": "Looks like we just barely made it in time."
+ },
+ "s509:255": {
+  "src": "7c16ff57f6",
+  "en": "The {w29}s have retreated. The {w79} is now in our hands."
+ },
+ "s509:256": {
+  "src": "4a62b59fa1",
+  "en": "{c23.k29}, everyone... You're safe."
+ },
+ "s509:257": {
+  "src": "8a494a82a9",
+  "en": "{w249}, and... an {w379}, is it...?"
+ },
+ "s509:258": {
+  "src": "e59074fd74",
+  "en": "I do not mind how many of you come."
+ },
+ "s509:259": {
+  "src": "03b0bd2bce",
+  "en": "I need only swallow you all up, and it is done!"
+ },
+ "s509:260": {
+  "src": "5d1365e013",
+  "en": "Something's... coming from {c23.k35}--?"
+ },
+ "s509:261": {
+  "src": "01f9b56b35",
+  "en": "That must be Dakiniten. Let us go."
+ },
+ "s509:262": {
+  "src": "11e35b8b36",
+  "en": "Okay!"
+ },
+ "s509:263": {
+  "src": "11e35b8b36",
+  "en": "Yes, Sensei!"
+ },
+ "s509:264": {
+  "src": "860794f9ca",
+  "en": "No... To think that I would lose..."
+ },
+ "s509:265": {
+  "src": "876f693b4a",
+  "en": "--{c23.k35}..."
+ },
+ "s509:266": {
+  "src": "0cfbfb5416",
+  "en": "This is no time for you to worry about somebody else."
+ },
+ "s509:267": {
+  "src": "6a70541963",
+  "en": "Will you settle it here and now? {c23.k23}, choose."
+ },
+ "s509:268": {
+  "src": "02525b3b8e",
+  "en": "{c23.k29}, {c23.k22}... Please put away your swords."
+ },
+ "s509:269": {
+  "src": "113ed734ff",
+  "en": "...Are you serious? If you don't cut {c23.k34} down now, when will you?"
+ },
+ "s509:270": {
+  "src": "9525f8d538",
+  "en": "--It is {c23.k23}'s choice. Believe in it."
+ },
+ "s509:271": {
+  "src": "28f40d2bef",
+  "en": "Thank you. Even if I cut {c23.k34} down now, the war won't end."
+ },
+ "s509:272": {
+  "src": "89844c40f5",
+  "en": "--{c23.k34}, you will call off the campaign against {w395}, won't you?"
+ },
+ "s509:273": {
+  "src": "62a3c38254",
+  "en": "After you have caused such an uproar, in the end you cannot throw away the bonds of blood?"
+ },
+ "s509:274": {
+  "src": "33859dd1c5",
+  "en": "You are soft to the last, {c23.k23}."
+ },
+ "s509:275": {
+  "src": "4215606c6b",
+  "en": "It isn't because of the bonds of blood."
+ },
+ "s509:276": {
+  "src": "8f439be802",
+  "en": "I won't cut you down now, {c23.k34}, so that the {w245} troops will pull back quickly."
+ },
+ "s509:277": {
+  "src": "33b57e3676",
+  "en": "It's only that {w278}'s order is needed to end the war."
+ },
+ "s509:278": {
+  "src": "175fbc0c9c",
+  "en": "You take {w528}'s side as much as that?"
+ },
+ "s509:279": {
+  "src": "991db6c534",
+  "en": "I see that you could never truly be one of the {w245}."
+ },
+ "s509:280": {
+  "src": "57aebc2d30",
+  "en": "This is how I choose to be a warrior of the {w245}."
+ },
+ "s509:281": {
+  "src": "39c7e939bf",
+  "en": "I don't shed blood for nothing. When the battle's decided, I leave no grudges."
+ },
+ "s509:282": {
+  "src": "fc3e45a9c5",
+  "en": "That's exactly why I fight fair and square in battle."
+ },
+ "s509:283": {
+  "src": "748b1aba3f",
+  "en": "...I see."
+ },
+ "s509:284": {
+  "src": "2e3ce5a179",
+  "en": "It is you who have won this battle. Do as you like."
+ },
+ "s509:285": {
+  "src": "b696669e73",
+  "en": "Thank you, {c23.k34}."
+ },
+ "s509:286": {
+  "src": "2f954feedc",
+  "en": "...Wait a minute, {c23.k23}. Are you going to go home like this, with nothing but a promise?"
+ },
+ "s509:287": {
+  "src": "5221e9fb9e",
+  "en": "Do you think that this {c23.k34} will really pull back his army?"
+ },
+ "s509:288": {
+  "src": "61a3ea847a",
+  "en": "It's true... I'd be uneasy if we just went home like this."
+ },
+ "s509:289": {
+  "src": "8d6e1a0909",
+  "en": "I believe {c23.k34}. If {c23.k34} goes back on what he just said..."
+ },
+ "s509:290": {
+  "src": "ebd5a937fb",
+  "en": "--then I'll come up to {w47} again. And next time, I'll cut my brother down."
+ },
+ "s509:291": {
+  "src": "f45c8f0640",
+  "en": "...If you're going to say it outright like that, I guess there's no helping it."
+ },
+ "s509:292": {
+  "src": "80258b4410",
+  "en": "You're right. We'll believe in {c23.k23}'s choice, too."
+ },
+ "s509:293": {
+  "src": "2b1b4cc5a6",
+  "en": "Please do. Now, let's go back to {w395}."
+ },
+ "s509:294": {
+  "src": "4de82b2c87",
+  "en": "Hehehe, you were so close."
+ },
+ "s509:295": {
+  "src": "c4fede85a3",
+  "en": "But it ends here. You shall pay the price for defying {c23.k34}."
+ }
+}

@@ -1,0 +1,694 @@
+{
+ "s529:0": {
+  "src": "21cedf7dcd",
+  "en": "(I'd be lonely if I left everyone.)"
+ },
+ "s529:1": {
+  "src": "3a7abfe459",
+  "en": "(I want to stay the {w479}, with {c23.k31}.)"
+ },
+ "s529:2": {
+  "src": "25445a6127",
+  "en": "(I love {c23.k31}, even if I'm not the {w479}.)"
+ },
+ "s529:3": {
+  "src": "cadd8f784a",
+  "en": "(If someone will replace me, maybe that's fine.)"
+ },
+ "s529:4": {
+  "src": "448f40779e",
+  "en": "Is it all right for me to be the {w479}?"
+ },
+ "s529:5": {
+  "src": "82da618daf",
+  "en": "But... is it really all right?"
+ },
+ "s529:6": {
+  "src": "3750b835f9",
+  "en": "I wanted to stay the {w477}, too."
+ },
+ "s529:7": {
+  "src": "d97da71c03",
+  "en": "{c23.k21}, sorry to come so late at night."
+ },
+ "s529:8": {
+  "src": "bb54fdd515",
+  "en": "A letter came from {c23.k34}."
+ },
+ "s529:9": {
+  "src": "eba8dd41fa",
+  "en": "He wants to hold the rite now, to formally choose the {w479}..."
+ },
+ "s529:10": {
+  "src": "7be9acc662",
+  "en": "So the day has finally come."
+ },
+ "s529:11": {
+  "src": "9b4216071a",
+  "en": "Yes... {c23.k27}, may I go with you, too?"
+ },
+ "s529:12": {
+  "src": "cf7ce4c5c6",
+  "en": "Yeah, please do."
+ },
+ "s529:13": {
+  "src": "e06d8ef7b4",
+  "en": "Come to think of it, where's {c23.k31}?"
+ },
+ "s529:14": {
+  "src": "124531408b",
+  "en": "Well... I tried calling for him just now, but..."
+ },
+ "s529:15": {
+  "src": "1bd0472c3e",
+  "en": "he said that he'd go on ahead, and went out."
+ },
+ "s529:16": {
+  "src": "2ed1802ad6",
+  "en": "I see..."
+ },
+ "s529:17": {
+  "src": "ff23f1695a",
+  "en": "Oh, but you may be able to see him over there."
+ },
+ "s529:18": {
+  "src": "42ad79e02e",
+  "en": "Please wait in this room, then."
+ },
+ "s529:19": {
+  "src": "5e5d7978a7",
+  "en": "Huh, isn't {c23.k31} here?"
+ },
+ "s529:20": {
+  "src": "96cbc669b1",
+  "en": "Lord {w473} is in another room."
+ },
+ "s529:21": {
+  "src": "60ec946895",
+  "en": "We shall call for you as soon as the rite is ready."
+ },
+ "s529:22": {
+  "src": "cafbce0ddc",
+  "en": "Hey, {c23.k21}. It looks like there's still time before the rite."
+ },
+ "s529:23": {
+  "src": "893982794e",
+  "en": "Why don't you go and see {c23.k31}?"
+ },
+ "s529:24": {
+  "src": "ae5a02bd8d",
+  "en": "Yeah, there's something that I want to ask him, too."
+ },
+ "s529:25": {
+  "src": "35102c94d4",
+  "en": "But what if someone comes to get us?"
+ },
+ "s529:26": {
+  "src": "d8017f155b",
+  "en": "It's all right. I'll stay here."
+ },
+ "s529:27": {
+  "src": "e52af2ff45",
+  "en": "Thank you, {c23.k30}."
+ },
+ "s529:28": {
+  "src": "3c3e82b0b5",
+  "en": "{c36}(Do your best...! {c23.k21}.)"
+ },
+ "s529:29": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s529:30": {
+  "src": "fd01a2e9c2",
+  "en": "(Oh... There he is.)"
+ },
+ "s529:31": {
+  "src": "06499bf1b5",
+  "en": "{c23.k31}!!"
+ },
+ "s529:32": {
+  "src": "66ffb1e34d",
+  "en": "{c23.k21}...!"
+ },
+ "s529:33": {
+  "src": "14915abe7a",
+  "en": "No... {c21}."
+ },
+ "s529:34": {
+  "src": "e9261d87b6",
+  "en": "Huh...?"
+ },
+ "s529:35": {
+  "src": "adaf518ad1",
+  "en": "(And he's never called me by my name before...)"
+ },
+ "s529:36": {
+  "src": "9fb2983d3f",
+  "en": "If you are no longer the {w479}, I can no longer call you... {c23.k21}."
+ },
+ "s529:37": {
+  "src": "7fb7144cfc",
+  "en": "{c23.k31}..."
+ },
+ "s529:38": {
+  "src": "2295a1c09a",
+  "en": "Um... There's something that I wanted to ask you while I still can."
+ },
+ "s529:39": {
+  "src": "556253d309",
+  "en": "No. Do not come near me."
+ },
+ "s529:40": {
+  "src": "8664b28f59",
+  "en": "I will only... make you suffer again."
+ },
+ "s529:41": {
+  "src": "a390575be0",
+  "en": "I don't mind if it hurts. I want to talk with you properly."
+ },
+ "s529:42": {
+  "src": "685a590017",
+  "en": "{c18}{c23.k21}... You are strong."
+ },
+ "s529:43": {
+  "src": "4f1c076bd7",
+  "en": "{c18}I must have been relying on that strength all this time."
+ },
+ "s529:44": {
+  "src": "b54e59a93c",
+  "en": "Not knowing that it would make you suffer, and without any resolve."
+ },
+ "s529:45": {
+  "src": "2d3f89ca0c",
+  "en": "{c18}...I am sorry..."
+ },
+ "s529:46": {
+  "src": "96fd7cb1db",
+  "en": "What do you... mean by that...?"
+ },
+ "s529:47": {
+  "src": "8043b4bac4",
+  "en": "...!"
+ },
+ "s529:48": {
+  "src": "d4101d076c",
+  "en": "{c23.k21}... I do not want you to suffer any more than this."
+ },
+ "s529:49": {
+  "src": "7fb7144cfc",
+  "en": "{c23.k31}..."
+ },
+ "s529:50": {
+  "src": "5d62cfb19b",
+  "en": "It's starting..."
+ },
+ "s529:51": {
+  "src": "a5ecbf8d3a",
+  "en": "In the end, I couldn't say more than that to {c23.k31}..."
+ },
+ "s529:52": {
+  "src": "8cbf654776",
+  "en": "My, my... To think that so many girls would gather..."
+ },
+ "s529:53": {
+  "src": "69822ca7d7",
+  "en": "One can feel the glory of {w278}, which resounds through the {w350}."
+ },
+ "s529:54": {
+  "src": "b0f5e2c28c",
+  "en": "We shall now hold the rite to choose the {w479}."
+ },
+ "s529:55": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s529:56": {
+  "src": "7fb7144cfc",
+  "en": "{c23.k31}..."
+ },
+ "s529:57": {
+  "src": "14f65da86b",
+  "en": "My, how splendid. It is just like the inner palace, where the consorts live."
+ },
+ "s529:58": {
+  "src": "3e9863e1dc",
+  "en": "They are all girls with beautiful faces and kind hearts, and none is lesser than another."
+ },
+ "s529:59": {
+  "src": "308e0df466",
+  "en": "Surely there must be one among them who will please you."
+ },
+ "s529:60": {
+  "src": "05c63477eb",
+  "en": "Come, please speak to them."
+ },
+ "s529:61": {
+  "src": "e2efc3a942",
+  "en": "You tell me to choose from among these?"
+ },
+ "s529:62": {
+  "src": "3b1bff6bb7",
+  "en": "Yes. That is the very path by which everyone will be saved."
+ },
+ "s529:63": {
+  "src": "b410a436c3",
+  "en": "...I..."
+ },
+ "s529:64": {
+  "src": "479852269f",
+  "en": "(What will {c23.k31} do, I wonder?)"
+ },
+ "s529:65": {
+  "src": "5ca8eb9ec7",
+  "en": "(Is it really all right... if I'm not the {w479} anymore?)"
+ },
+ "s529:66": {
+  "src": "48f8d71fb6",
+  "en": "(It's all right now. Someone can take my place.)"
+ },
+ "s529:67": {
+  "src": "f4e54155ac",
+  "en": "(If somebody else will do it, it doesn't have to be me.)"
+ },
+ "s529:68": {
+  "src": "132e6d5d5a",
+  "en": "{c18}... I..."
+ },
+ "s529:69": {
+  "src": "1fde51fb10",
+  "en": "{c18}Anyone will do. ...It is the same, whoever it is."
+ },
+ "s529:70": {
+  "src": "811fd7e4f1",
+  "en": "{c19}If you have power enough not to suffer, then even you will do."
+ },
+ "s529:71": {
+  "src": "d146974835",
+  "en": "I?"
+ },
+ "s529:72": {
+  "src": "1c809e8b3f",
+  "en": "You would never be hurt by it."
+ },
+ "s529:73": {
+  "src": "1533065d2b",
+  "en": "Oh, how cruel."
+ },
+ "s529:74": {
+  "src": "2a578003ad",
+  "en": "But... very well. I shall accept that duty."
+ },
+ "s529:75": {
+  "src": "fb4b11c620",
+  "en": "With this-- the choice has been made. A new {w479} has been decided."
+ },
+ "s529:76": {
+  "src": "349bc12d40",
+  "en": "To think that you'd really... really stop being the {w479}..."
+ },
+ "s529:77": {
+  "src": "56f9d6deb6",
+  "en": "No, if there's someone suited to it, that's better."
+ },
+ "s529:78": {
+  "src": "7f1b7b2da1",
+  "en": "She'll take my place, so I'm fine with it."
+ },
+ "s529:79": {
+  "src": "e23bac0402",
+  "en": "{c21} {c20}, I wanted to talk with you, just once more."
+ },
+ "s529:80": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s529:81": {
+  "src": "b822fe007e",
+  "en": "I am truly-- sorry for bringing you to this world."
+ },
+ "s529:82": {
+  "src": "66ae11e5dd",
+  "en": "No..."
+ },
+ "s529:83": {
+  "src": "0d44cf4726",
+  "en": "But it is over now."
+ },
+ "s529:84": {
+  "src": "7fda995c43",
+  "en": "Thank you, for everything."
+ },
+ "s529:85": {
+  "src": "8ef988ef33",
+  "en": "Is this... school?"
+ },
+ "s529:86": {
+  "src": "da2ba95fb9",
+  "en": "(I see...)"
+ },
+ "s529:87": {
+  "src": "c125dc6b4e",
+  "en": "({c23.k31} gained power with {c23.k35}, and then...)"
+ },
+ "s529:88": {
+  "src": "7cff3ac429",
+  "en": "(he sent me home...)"
+ },
+ "s529:89": {
+  "src": "1268ea8f84",
+  "en": "(Something's missing...)"
+ },
+ "s529:90": {
+  "src": "3c8ab8c091",
+  "en": "(I feel as if... I've lost something precious...)"
+ },
+ "s529:91": {
+  "src": "9e063311e9",
+  "en": "(I'm not the {w479} anymore...)"
+ },
+ "s529:92": {
+  "src": "8a44c46892",
+  "en": "The reverse scale..."
+ },
+ "s529:93": {
+  "src": "8f6270ccca",
+  "en": "The reverse scale that {c23.k31} gave me that time will never shine again, either."
+ },
+ "s529:94": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s529:95": {
+  "src": "16530bbec1",
+  "en": "What is wrong, {w473}?"
+ },
+ "s529:96": {
+  "src": "9e6578e860",
+  "en": "...That is the only path... where no one suffers... So..."
+ },
+ "s529:97": {
+  "src": "5944fa609e",
+  "en": "I..."
+ },
+ "s529:98": {
+  "src": "2c95f358f3",
+  "en": "As the new {w479}, I..."
+ },
+ "s529:99": {
+  "src": "00aad8725f",
+  "en": "{c18}...cannot."
+ },
+ "s529:100": {
+  "src": "a3cbc24594",
+  "en": "...What?"
+ },
+ "s529:101": {
+  "src": "d70533c14c",
+  "en": "I cannot do it."
+ },
+ "s529:102": {
+  "src": "b80a2059a2",
+  "en": "I cannot choose anyone but {c23.k21} as the \"{w479}.\""
+ },
+ "s529:103": {
+  "src": "035ee810da",
+  "en": "{c23.k21} is precious to me, and has always fought beside me."
+ },
+ "s529:104": {
+  "src": "3ba5027dd6",
+  "en": "I cannot choose someone else now."
+ },
+ "s529:105": {
+  "src": "e34dfb19bd",
+  "en": "{c23.k21}... My {w479} is you."
+ },
+ "s529:106": {
+  "src": "1841ae113e",
+  "en": "My {w479} is {c23.k21}, and no one else."
+ },
+ "s529:107": {
+  "src": "8f54c24848",
+  "en": "There is no way that I could choose anyone else."
+ },
+ "s529:108": {
+  "src": "e37021514a",
+  "en": "{c23.k21}, my {w479} is you."
+ },
+ "s529:109": {
+  "src": "8d15766578",
+  "en": "Are you sure, {w473}?"
+ },
+ "s529:110": {
+  "src": "543f5d2b0c",
+  "en": "Even if it means that you go on making that girl suffer?"
+ },
+ "s529:111": {
+  "src": "92b7aa78b8",
+  "en": "I will look for a path where she does not suffer."
+ },
+ "s529:112": {
+  "src": "0beef7c4cb",
+  "en": "Did you not know? There is nothing that I cannot do."
+ },
+ "s529:113": {
+  "src": "689c4dd124",
+  "en": "{c23.k31} chose me..."
+ },
+ "s529:114": {
+  "src": "769135b757",
+  "en": "It has to be you."
+ },
+ "s529:115": {
+  "src": "04d85e0bd8",
+  "en": "...I was afraid that I would make you suffer again by choosing you."
+ },
+ "s529:116": {
+  "src": "0430d6ccd8",
+  "en": "It may be a misfortune for you."
+ },
+ "s529:117": {
+  "src": "cecc75dbc2",
+  "en": "Even so, there is no one special to me but you."
+ },
+ "s529:118": {
+  "src": "857c9977ae",
+  "en": "No one but you could ever be my {w479}."
+ },
+ "s529:119": {
+  "src": "3152fd15c6",
+  "en": "I will find a way that does not make you suffer."
+ },
+ "s529:120": {
+  "src": "0b125e02f6",
+  "en": "Please, will you not believe in me?"
+ },
+ "s529:121": {
+  "src": "fa146930f3",
+  "en": "If you believe in me, there is nothing that I cannot do."
+ },
+ "s529:122": {
+  "src": "4b0bc7888d",
+  "en": "...I see. We feel the same way."
+ },
+ "s529:123": {
+  "src": "0fddabfcda",
+  "en": "I was afraid. I chose you as my {w479} without even asking what you wanted."
+ },
+ "s529:124": {
+  "src": "9b1a6c2215",
+  "en": "It may have been a misfortune for you to become the {w479}."
+ },
+ "s529:125": {
+  "src": "7a5f99a830",
+  "en": "I bring you nothing but bad luck, and no happiness."
+ },
+ "s529:126": {
+  "src": "bd517e55c6",
+  "en": "That's not true!"
+ },
+ "s529:127": {
+  "src": "5bdc1814e9",
+  "en": "Yes. I must be able to make you happy."
+ },
+ "s529:128": {
+  "src": "673a19067e",
+  "en": "Because I love you... so very much."
+ },
+ "s529:129": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s529:130": {
+  "src": "0a86bf8b69",
+  "en": "{c23.k21}... Stay my {w479}. I want to be your dragon."
+ },
+ "s529:131": {
+  "src": "99f189b6cc",
+  "en": "Good morning. You're all up early this morning."
+ },
+ "s529:132": {
+  "src": "3e3eeb1646",
+  "en": "Good morning!"
+ },
+ "s529:133": {
+  "src": "534b09041a",
+  "en": "{c23.k21}, you're awfully cheerful, first thing in the morning."
+ },
+ "s529:134": {
+  "src": "5f97b3f929",
+  "en": "Did something good happen?"
+ },
+ "s529:135": {
+  "src": "bc91000244",
+  "en": "Yeah. They called me to the {w258} again yesterday."
+ },
+ "s529:136": {
+  "src": "e176aab208",
+  "en": "I was told to choose a {w479}. But I have no {w479} but {c23.k21}."
+ },
+ "s529:137": {
+  "src": "08de6950ff",
+  "en": "That's right. I was so moved, you know!"
+ },
+ "s529:138": {
+  "src": "087b79880b",
+  "en": "Huh, not bad, {c23.k31}."
+ },
+ "s529:139": {
+  "src": "b63e578b74",
+  "en": "We can't imagine the {w479} being anyone else, either."
+ },
+ "s529:140": {
+  "src": "b3efbefcd3",
+  "en": "...Then there is no problem with anything now."
+ },
+ "s529:141": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s529:142": {
+  "src": "c4d782ee32",
+  "en": "It'll be noisy, but when you're down, it throws me off."
+ },
+ "s529:143": {
+  "src": "a8e8e74fdc",
+  "en": "You're right. ...I'm relieved."
+ },
+ "s529:144": {
+  "src": "2e01210d63",
+  "en": "{c18}...Yes. A smile suits {c23.k21} best."
+ },
+ "s529:145": {
+  "src": "ac301c700a",
+  "en": "I'm glad for you, {c23.k21}."
+ },
+ "s529:146": {
+  "src": "029cc5a820",
+  "en": "{c23.k21}-- {w477}, I'm counting on you from now on, too."
+ },
+ "s529:147": {
+  "src": "456674a13d",
+  "en": "Yeah. Thank you, everyone!"
+ },
+ "s529:148": {
+  "src": "fef6c25fa9",
+  "en": "{c36}(I'm glad. Now I can rest easy. But...)"
+ },
+ "s529:149": {
+  "src": "6dff0a066d",
+  "en": "...{c23.k21}. I will be by your side. Always."
+ },
+ "s529:150": {
+  "src": "f1f4e94ba9",
+  "en": "Geez... There's no helping you."
+ },
+ "s529:151": {
+  "src": "6766ce018d",
+  "en": "{c36}(...A dragon and his Priestess... huh?)"
+ },
+ "s529:152": {
+  "src": "bcdd1f40dd",
+  "en": "Are you really sure, {c23.k31}?"
+ },
+ "s529:153": {
+  "src": "61d9c74b00",
+  "en": "Yes. I regained my power thanks to {c23.k21}."
+ },
+ "s529:154": {
+  "src": "77f3aa969b",
+  "en": "And {c23.k21} is the one whom the {w480} look up to, too."
+ },
+ "s529:155": {
+  "src": "3bdf73ede3",
+  "en": "I have no {w479} now but you."
+ },
+ "s529:156": {
+  "src": "f8352c467e",
+  "en": "Really...? {c23.k31}... I'm so glad..."
+ },
+ "s529:157": {
+  "src": "8e930519f0",
+  "en": "Then I can stay with everyone."
+ },
+ "s529:158": {
+  "src": "3393999ab2",
+  "en": "Let us go back to the mansion, {c23.k21}. You had better rest well today."
+ },
+ "s529:159": {
+  "src": "073f861d50",
+  "en": "{c23.k21}, it is morning. Wake up."
+ },
+ "s529:160": {
+  "src": "8289d94ea7",
+  "en": "Mmm... Five... more minutes..."
+ },
+ "s529:161": {
+  "src": "cd0fc5ce2a",
+  "en": "Oh! The bell...!"
+ },
+ "s529:162": {
+  "src": "a6077f2e51",
+  "en": "{c23.k21}? Does it still hurt? Are you not all right yet?"
+ },
+ "s529:163": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s529:164": {
+  "src": "fb7e1ed6e5",
+  "en": "...Huh, now that you mention it, my head doesn't hurt."
+ },
+ "s529:165": {
+  "src": "b4e23718a2",
+  "en": "I have learned the art of freely controlling the {w471} that flow through the {w475}."
+ },
+ "s529:166": {
+  "src": "34598bc70e",
+  "en": "I will no longer be a burden on {c23.k21}."
+ },
+ "s529:167": {
+  "src": "56f98d89ea",
+  "en": "Then does that mean that I can seal again, too?"
+ },
+ "s529:168": {
+  "src": "968b3414fe",
+  "en": "Yes. From now on, I will hold my power back properly when I use it, too."
+ },
+ "s529:169": {
+  "src": "5f2c9af09f",
+  "en": "It will be all right."
+ },
+ "s529:170": {
+  "src": "847a554a49",
+  "en": "(The reverse scale's shining, too!)"
+ },
+ "s529:171": {
+  "src": "1536a45876",
+  "en": "(I can cross time and space again, too...)"
+ },
+ "s529:172": {
+  "src": "f343c496ce",
+  "en": "Thank goodness..."
+ }
+}

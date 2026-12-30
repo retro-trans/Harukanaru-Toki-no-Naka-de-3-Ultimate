@@ -1,0 +1,478 @@
+{
+ "s408:0": {
+  "src": "8aaa0eacac",
+  "en": "(I already said no once. I'll just have to ignore them.)"
+ },
+ "s408:1": {
+  "src": "6ccab984e9",
+  "en": "I'm in the middle of training. I'll run and lose them."
+ },
+ "s408:2": {
+  "src": "0b3bf23700",
+  "en": "That's enough!!"
+ },
+ "s408:3": {
+  "src": "0cf19c6936",
+  "en": "They really were rude."
+ },
+ "s408:4": {
+  "src": "5a624b52e7",
+  "en": "They were cowards, weren't they?"
+ },
+ "s408:5": {
+  "src": "ba84d1246d",
+  "en": "What were they so afraid of?"
+ },
+ "s408:6": {
+  "src": "40d52f99b3",
+  "en": "I have to practice with my sword today, too."
+ },
+ "s408:7": {
+  "src": "dee36d8758",
+  "en": "...But it's the same routine every day, and I'm getting a little tired of it."
+ },
+ "s408:8": {
+  "src": "1e475d160b",
+  "en": "If I said that I was tired of it, {c23.k29} might scold me, but..."
+ },
+ "s408:9": {
+  "src": "579b494337",
+  "en": "maybe I'll try talking to him about it."
+ },
+ "s408:10": {
+  "src": "3b715d91aa",
+  "en": "...So that's how it is."
+ },
+ "s408:11": {
+  "src": "d85955df4c",
+  "en": "You want to know a new way to train."
+ },
+ "s408:12": {
+  "src": "41baec24e3",
+  "en": "What do you think your weak point is, {c23.k21}?"
+ },
+ "s408:13": {
+  "src": "636d2fb3b4",
+  "en": "My weak point?"
+ },
+ "s408:14": {
+  "src": "295de7283a",
+  "en": "There are times when I think that I just don't have enough stamina."
+ },
+ "s408:15": {
+  "src": "04c2ede4b5",
+  "en": "I sometimes run out of breath before everyone else."
+ },
+ "s408:16": {
+  "src": "09e65e4129",
+  "en": "To build stamina, the basis is to move for a long time. First, you must run."
+ },
+ "s408:17": {
+  "src": "d638056033",
+  "en": "I see, so it's running--"
+ },
+ "s408:18": {
+  "src": "ca0713c06f",
+  "en": "And then go straight on to practice with your sword."
+ },
+ "s408:19": {
+  "src": "ef7e67fcb0",
+  "en": "Whaaat?! I have to do sword practice right after it, too?"
+ },
+ "s408:20": {
+  "src": "595f3c63ad",
+  "en": "Do you not want to?"
+ },
+ "s408:21": {
+  "src": "500a5520b4",
+  "en": "No, it's not that."
+ },
+ "s408:22": {
+  "src": "243aec90c8",
+  "en": "(Though I'm not sure... if I'll have the strength.)"
+ },
+ "s408:23": {
+  "src": "7b83f79f1b",
+  "en": "I will change my clothes, and wait at {w666}."
+ },
+ "s408:24": {
+  "src": "4bcc898c9a",
+  "en": "The sooner you get there, {c23.k21}, the longer I can train you with the sword."
+ },
+ "s408:25": {
+  "src": "893aec5fac",
+  "en": "Okay. I'll do my best."
+ },
+ "s408:26": {
+  "src": "55a22c8ace",
+  "en": "Then I will be waiting."
+ },
+ "s408:27": {
+  "src": "32d2298d67",
+  "en": "Sensei, you've already gone?!"
+ },
+ "s408:28": {
+  "src": "b2bc74d062",
+  "en": "I have to hurry, too--"
+ },
+ "s408:29": {
+  "src": "c774bcae59",
+  "en": "He's doing this for me. I mustn't keep {c23.k29} waiting too long."
+ },
+ "s408:30": {
+  "src": "40f69342f9",
+  "en": "(...Am I getting a little out of breath?)"
+ },
+ "s408:31": {
+  "src": "6455843657",
+  "en": "(But it's about halfway from here. I'll do my best!)"
+ },
+ "s408:32": {
+  "src": "d0b4564fea",
+  "en": "Lady {w479}. Where are you running to?"
+ },
+ "s408:33": {
+  "src": "97929f788f",
+  "en": "--I'm training."
+ },
+ "s408:34": {
+  "src": "b290f3036f",
+  "en": "I'm sorry. So please don't talk to me."
+ },
+ "s408:35": {
+  "src": "c150bfc205",
+  "en": "Oh? The training of the {w477}, who they say did so well in taking {w53}?"
+ },
+ "s408:36": {
+  "src": "3bbb90cd28",
+  "en": "Let me come along, too, my lady."
+ },
+ "s408:37": {
+  "src": "5a51cdee55",
+  "en": "I'd like you to teach me how to fight the {w30}."
+ },
+ "s408:38": {
+  "src": "c5bd5dc030",
+  "en": "(No way! They're coming after me?)"
+ },
+ "s408:39": {
+  "src": "261d79da23",
+  "en": "I'm in the middle of training! Don't follow me."
+ },
+ "s408:40": {
+  "src": "d39fd85b53",
+  "en": "You need not be so cold."
+ },
+ "s408:41": {
+  "src": "bbc57093ae",
+  "en": "That's right. Let us keep you company in your training, too, my lady {w479}."
+ },
+ "s408:42": {
+  "src": "ab60fe4c08",
+  "en": "(Oh, no... They aren't listening at all.)"
+ },
+ "s408:43": {
+  "src": "b7c961b5be",
+  "en": "I've got my hands full with my own training."
+ },
+ "s408:44": {
+  "src": "2b08343264",
+  "en": "I'm sorry, but I can't keep you all company."
+ },
+ "s408:45": {
+  "src": "eb024002fe",
+  "en": "Oh... I'm sorry, my lady..."
+ },
+ "s408:46": {
+  "src": "effb3c2a02",
+  "en": "H-Hmph. Is that not a very haughty way of speaking?"
+ },
+ "s408:47": {
+  "src": "9827dbcb58",
+  "en": "They praise you as the {w477} who seals the {w30}, and it has gone to your head, has it not?"
+ },
+ "s408:48": {
+  "src": "f782a2577a",
+  "en": "--!!"
+ },
+ "s408:49": {
+  "src": "11a0be2c3f",
+  "en": "Lady {w479}, you are right to be angry. We are at fault here, for getting in your way."
+ },
+ "s408:50": {
+  "src": "0684dcfd5a",
+  "en": "Lord {w627}, please apologize to her as well."
+ },
+ "s408:51": {
+  "src": "01f6b2b1a3",
+  "en": "... Forgive me, {w477}."
+ },
+ "s408:52": {
+  "src": "f013f12896",
+  "en": "You have spoiled my fun. We are leaving."
+ },
+ "s408:53": {
+  "src": "1604ebf58e",
+  "en": "My lady {w479}, teach me how to fight the {w30} some other time."
+ },
+ "s408:54": {
+  "src": "8040701acf",
+  "en": "Phew... It's finally quiet."
+ },
+ "s408:55": {
+  "src": "88ee67835f",
+  "en": "--Oh, no. {c23.k29}'s waiting for me at {w666}!"
+ },
+ "s408:56": {
+  "src": "aca6e558e6",
+  "en": "Haaah... haaah..."
+ },
+ "s408:57": {
+  "src": "1524ffe238",
+  "en": "S-Sensei... haah... I'm sorry... that I'm late..."
+ },
+ "s408:58": {
+  "src": "79906a2361",
+  "en": "I do not mind. To run as hard as you can is training, too."
+ },
+ "s408:59": {
+  "src": "7ebbc93f95",
+  "en": "But when you are so out of breath, you cannot practice with the sword."
+ },
+ "s408:60": {
+  "src": "2180d39a6c",
+  "en": "Let us go home for today."
+ },
+ "s408:61": {
+  "src": "fe07f395e7",
+  "en": "Okay..."
+ },
+ "s408:62": {
+  "src": "6ce03fc626",
+  "en": "Ah! Lady {w479} has sped up!"
+ },
+ "s408:63": {
+  "src": "35f49e5e2e",
+  "en": "Hahaha! She will not lose us that easily."
+ },
+ "s408:64": {
+  "src": "47176c0971",
+  "en": "(Ugh... Aren't they enjoying chasing me?)"
+ },
+ "s408:65": {
+  "src": "60d2ce7ef5",
+  "en": "(And maybe it's because I sped up, but...)"
+ },
+ "s408:66": {
+  "src": "57ab94af16",
+  "en": "(it's getting a little hard... Can I run all the way to the beach?)"
+ },
+ "s408:67": {
+  "src": "da3ba8e07f",
+  "en": "({c23.k21}, leave {w76}, and go into the side street.)"
+ },
+ "s408:68": {
+  "src": "75d9e500d1",
+  "en": "(Was that... {c23.k29}...?)"
+ },
+ "s408:69": {
+  "src": "64740a04b6",
+  "en": "(Anyway, I'll do as he says.)"
+ },
+ "s408:70": {
+  "src": "4b9e5b2e09",
+  "en": "Lady {w479} went into the side street. After her! Follow her!"
+ },
+ "s408:71": {
+  "src": "0b810f4847",
+  "en": "Sensei!"
+ },
+ "s408:72": {
+  "src": "73f19fe67f",
+  "en": "You want to lose the ones following you, do you not? Stay still."
+ },
+ "s408:73": {
+  "src": "9a3c79fbb9",
+  "en": "Um... But if I'm here, they'll find me right away--"
+ },
+ "s408:74": {
+  "src": "552bb3c59c",
+  "en": "If we do this, they will not find you."
+ },
+ "s408:75": {
+  "src": "0690e9b50f",
+  "en": "(Th-This is... I'm inside {c23.k29}'s cloak?!)"
+ },
+ "s408:76": {
+  "src": "9ed6ac0e7a",
+  "en": "Lady {w479} went around that corner."
+ },
+ "s408:77": {
+  "src": "15d6e723c5",
+  "en": "(Oh, no! They've already caught up.)"
+ },
+ "s408:78": {
+  "src": "32068e5095",
+  "en": "--Wh-Who are you...?"
+ },
+ "s408:79": {
+  "src": "32047b5834",
+  "en": "{w8}."
+ },
+ "s408:80": {
+  "src": "5549b67973",
+  "en": "That name... I believe that he is Lord Kurou's teacher of the sword."
+ },
+ "s408:81": {
+  "src": "d309119aa6",
+  "en": "Yes. Stop chasing the {w479}."
+ },
+ "s408:82": {
+  "src": "2db821afe3",
+  "en": "Even if you are Lord Kurou's teacher, I have no reason to take orders from an {w379} like you."
+ },
+ "s408:83": {
+  "src": "e6f1f93db5",
+  "en": "--Then you say that you will go on following the {w479}?"
+ },
+ "s408:84": {
+  "src": "277b010cb6",
+  "en": "D-Does an {w379} mean to do violence at the very feet of {w278}?!"
+ },
+ "s408:85": {
+  "src": "46b5242ba5",
+  "en": "If you do not stop following the {w479}."
+ },
+ "s408:86": {
+  "src": "096970752a",
+  "en": "You mustn't, my lord... That's one of the {w379} from the legends. We'd be done for if he cursed us."
+ },
+ "s408:87": {
+  "src": "0ecab07476",
+  "en": "Ngh... And we cannot defile {w47} with the blood of an {w379}, either."
+ },
+ "s408:88": {
+  "src": "51cb1b3fe3",
+  "en": "We are leaving."
+ },
+ "s408:89": {
+  "src": "53f711988f",
+  "en": "Lord Kurou is an eccentric man, too. To choose an {w379} who is not even human as his teacher..."
+ },
+ "s408:90": {
+  "src": "db7251114c",
+  "en": "(Phew... Have they finally gone?)"
+ },
+ "s408:91": {
+  "src": "cd07a490f2",
+  "en": "Was it hard to breathe, {c23.k21}?"
+ },
+ "s408:92": {
+  "src": "35fb03eb3c",
+  "en": "No. Thank you very much for hiding me."
+ },
+ "s408:93": {
+  "src": "67b3868641",
+  "en": "But those people just now..."
+ },
+ "s408:94": {
+  "src": "00b028e1c9",
+  "en": "To say that you'd curse them, or that you're defiled, {c23.k29}..."
+ },
+ "s408:95": {
+  "src": "77463805b3",
+  "en": "You need not be angry, {c23.k21}."
+ },
+ "s408:96": {
+  "src": "c1e3c0459b",
+  "en": "The {w379} are shunned and avoided by people. That is how they naturally respond."
+ },
+ "s408:97": {
+  "src": "ff9f0ca0a3",
+  "en": "It may be natural in this world, but... I can't accept it."
+ },
+ "s408:98": {
+  "src": "55bee4ab62",
+  "en": "Not everything in this world is something that you can accept."
+ },
+ "s408:99": {
+  "src": "f3fc31e75a",
+  "en": "Besides, I have you, {c23.k21}, and our friends of the {w480}. That is enough."
+ },
+ "s408:100": {
+  "src": "f8b2924f6f",
+  "en": "They talked big, but in the end, they were afraid of you, {c23.k29}, and ran away."
+ },
+ "s408:101": {
+  "src": "c6e1980124",
+  "en": "They're spineless, aren't they?"
+ },
+ "s408:102": {
+  "src": "910527fe5a",
+  "en": "No, they are not especially cowardly."
+ },
+ "s408:103": {
+  "src": "960c2b0da1",
+  "en": "That is how anyone normally responds when they face an {w379}."
+ },
+ "s408:104": {
+  "src": "ac1848fa09",
+  "en": "They were afraid of me... of the {w379}."
+ },
+ "s408:105": {
+  "src": "9b20bed96b",
+  "en": "You say {w379}, but aren't you just normal people?"
+ },
+ "s408:106": {
+  "src": "ff25e442cb",
+  "en": "Only the color of your hair and eyes is a little different."
+ },
+ "s408:107": {
+  "src": "290ea3dd41",
+  "en": "It's not as if you'd curse them, or defile anything."
+ },
+ "s408:108": {
+  "src": "30ee706dc3",
+  "en": "There are also {w379} in this world who do such evil."
+ },
+ "s408:109": {
+  "src": "0218a43fdf",
+  "en": "But isn't it the same with people?"
+ },
+ "s408:110": {
+  "src": "dc381a70d6",
+  "en": "There are good people, and there are bad people."
+ },
+ "s408:111": {
+  "src": "90039789a2",
+  "en": "You didn't do anything wrong, {c23.k29}. It's strange for them to be afraid."
+ },
+ "s408:112": {
+  "src": "723b5c163d",
+  "en": "{c23.k21}, your heart is clear... and without a cloud."
+ },
+ "s408:113": {
+  "src": "e7814b53db",
+  "en": "I hope that it will never lead you into a mistake..."
+ },
+ "s408:114": {
+  "src": "fca5703311",
+  "en": "{c23.k29}...?"
+ },
+ "s408:115": {
+  "src": "e6391fbcd2",
+  "en": "We have wasted more time than I thought."
+ },
+ "s408:116": {
+  "src": "7f06c0c396",
+  "en": "If we begin now, there will not be much time for sword practice."
+ },
+ "s408:117": {
+  "src": "a87644c52d",
+  "en": "You're right... That's too bad."
+ },
+ "s408:118": {
+  "src": "b02cdc9b03",
+  "en": "Let us go home."
+ }
+}

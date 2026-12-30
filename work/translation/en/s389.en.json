@@ -1,0 +1,490 @@
+{
+ "s389:0": {
+  "src": "7cc530b1e9",
+  "en": "What were you talking about?"
+ },
+ "s389:1": {
+  "src": "8eb7be230e",
+  "en": "Did you ask {c23.k23} for something?"
+ },
+ "s389:2": {
+  "src": "345476c3b5",
+  "en": "(Maybe it's better not to ask anything.)"
+ },
+ "s389:3": {
+  "src": "eb5cbd1e18",
+  "en": "You'll come back again, won't you? Like you did today."
+ },
+ "s389:4": {
+  "src": "fbdad96de8",
+  "en": "Is it really true that you're leaving?!"
+ },
+ "s389:5": {
+  "src": "12343bbd72",
+  "en": "I'm not strong at all... Please don't go."
+ },
+ "s389:6": {
+  "src": "c086c0df00",
+  "en": "Why do you always go off by yourself, {c23.k29}?"
+ },
+ "s389:7": {
+  "src": "9ca0b8e50e",
+  "en": "...Stop."
+ },
+ "s389:8": {
+  "src": "0ded510568",
+  "en": "Huh...?"
+ },
+ "s389:9": {
+  "src": "1e58716f27",
+  "en": "They are lying in wait for us. You must not go any farther."
+ },
+ "s389:10": {
+  "src": "eef30d3fcf",
+  "en": "Y-Yes."
+ },
+ "s389:11": {
+  "src": "18ed44e149",
+  "en": "(Sensei looks so serious--)"
+ },
+ "s389:12": {
+  "src": "05ccd9cb16",
+  "en": "Priestess! Look out! Something is..."
+ },
+ "s389:13": {
+  "src": "b8256a7cdd",
+  "en": "--!"
+ },
+ "s389:14": {
+  "src": "1cc7f4edee",
+  "en": "Hmph...!"
+ },
+ "s389:15": {
+  "src": "fefc49ce46",
+  "en": "An arrow? Where are they aiming from? There's not a soul in sight."
+ },
+ "s389:16": {
+  "src": "c6d3f67f67",
+  "en": "Trace where this arrow came from."
+ },
+ "s389:17": {
+  "src": "8b9236cd4b",
+  "en": "Yes, sir."
+ },
+ "s389:18": {
+  "src": "fccdacfb48",
+  "en": "Do you mean to shoot an enemy you can't see?"
+ },
+ "s389:19": {
+  "src": "9c380197b3",
+  "en": "Be quiet. I'm concentrating."
+ },
+ "s389:20": {
+  "src": "b05530c93f",
+  "en": "With the mind's eye... There!"
+ },
+ "s389:21": {
+  "src": "7f749726d1",
+  "en": "Oh? So you have broken my spell of hiding. You do amuse me."
+ },
+ "s389:22": {
+  "src": "1404177065",
+  "en": "I thought that arrow would surely pierce the {w479}'s heart..."
+ },
+ "s389:23": {
+  "src": "be71a51c94",
+  "en": "I expected no less of the companions of that {w379} assassin. Little tricks do not work on you."
+ },
+ "s389:24": {
+  "src": "50969142c7",
+  "en": "Shall I dispose of you with my own hands?"
+ },
+ "s389:25": {
+  "src": "f3f41387ad",
+  "en": "Do not."
+ },
+ "s389:26": {
+  "src": "b26eaf46d2",
+  "en": "Oh? Are you begging for your life?"
+ },
+ "s389:27": {
+  "src": "29c003e28a",
+  "en": "Withdraw. As you are now, you are no match for {c23.k21}."
+ },
+ "s389:28": {
+  "src": "dbc1b32996",
+  "en": "Wh-Wh-Wh... What did you say?!"
+ },
+ "s389:29": {
+  "src": "3dea8a979f",
+  "en": "I cannot forgive you for mocking me like that!"
+ },
+ "s389:30": {
+  "src": "286205980c",
+  "en": "--You, a mere {c23.k29}... You have made me serious."
+ },
+ "s389:31": {
+  "src": "88052f2fbe",
+  "en": "...I will have you show me a wretched death."
+ },
+ "s389:32": {
+  "src": "ad411c3037",
+  "en": "Heheheh. Who was it that was no match for whom?"
+ },
+ "s389:33": {
+  "src": "98eac4b1cd",
+  "en": "Can I not protect {c23.k21} to the end...? ...Again..."
+ },
+ "s389:34": {
+  "src": "57dbe14865",
+  "en": "Be at ease. I shall give the others eternal life."
+ },
+ "s389:35": {
+  "src": "80a87abeeb",
+  "en": "But you alone are different, {c23.k29}. Die, here and now."
+ },
+ "s389:36": {
+  "src": "a9d6f9f056",
+  "en": "It cannot be! No, no... Am I to... lose?"
+ },
+ "s389:37": {
+  "src": "f8926f87d0",
+  "en": "{c23.k21}-- seal him. {w30} must be sealed."
+ },
+ "s389:38": {
+  "src": "7d22ca717e",
+  "en": "Yes, {c23.k29}!"
+ },
+ "s389:39": {
+  "src": "321964b4e3",
+  "en": "{c23.k39}... I'm going to seal you, here and now."
+ },
+ "s389:40": {
+  "src": "178ec80db9",
+  "en": "Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s389:41": {
+  "src": "ed76f74a7e",
+  "en": "N-No, I do not want to disappear...! Uwaaaah!!"
+ },
+ "s389:42": {
+  "src": "263373c24e",
+  "en": "Seal this being!"
+ },
+ "s389:43": {
+  "src": "12f874736a",
+  "en": "...It's over."
+ },
+ "s389:44": {
+  "src": "a0815dd166",
+  "en": "Well, I guess I'll be going."
+ },
+ "s389:45": {
+  "src": "a1cb01a4b6",
+  "en": "Hey, {c23.k22}! Where do you think you're going?"
+ },
+ "s389:46": {
+  "src": "80b7bf21d5",
+  "en": "They won't be making any more {w30} now, right?"
+ },
+ "s389:47": {
+  "src": "ae475ed569",
+  "en": "I've got to go and tell the people who are worried."
+ },
+ "s389:48": {
+  "src": "ba6f6efcf9",
+  "en": "See you. Take care. Let's meet again sometime."
+ },
+ "s389:49": {
+  "src": "7a06eb9205",
+  "en": "{c23.k22}!"
+ },
+ "s389:50": {
+  "src": "e7df339caf",
+  "en": "...Let him go. {c23.k22} has the path that {c23.k22} chose."
+ },
+ "s389:51": {
+  "src": "4628bdaa68",
+  "en": "...Okay."
+ },
+ "s389:52": {
+  "src": "514029eff6",
+  "en": "But you won't disappear anymore, will you, {c23.k29}?"
+ },
+ "s389:53": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s389:54": {
+  "src": "40694bcc71",
+  "en": "Sensei?"
+ },
+ "s389:55": {
+  "src": "a75cebc4ba",
+  "en": "The battle is only just over. You should rest now."
+ },
+ "s389:56": {
+  "src": "8e878f8c3c",
+  "en": "Huh? Hey, {c23.k30}, where are {c23.k29} and {c23.k23}?"
+ },
+ "s389:57": {
+  "src": "cc94988201",
+  "en": "Oh, they aren't here. I wonder where they went."
+ },
+ "s389:58": {
+  "src": "a4fc19346f",
+  "en": "If you mean those two, {c23.k29} said that he had something to talk about."
+ },
+ "s389:59": {
+  "src": "276beeda30",
+  "en": "They seem to have gone deep into the forest."
+ },
+ "s389:60": {
+  "src": "3baadc5c3a",
+  "en": "I wonder what they're talking about."
+ },
+ "s389:61": {
+  "src": "aafadbc920",
+  "en": "(I have a bad feeling about this. My heart won't settle...)"
+ },
+ "s389:62": {
+  "src": "d65f142cb0",
+  "en": "I'll go and see how they're doing. I'll be right back."
+ },
+ "s389:63": {
+  "src": "ff867e25c0",
+  "en": "Oh, {c23.k21}..."
+ },
+ "s389:64": {
+  "src": "c61b1ad728",
+  "en": "(I've come quite far already. Where are they...?)"
+ },
+ "s389:65": {
+  "src": "d276bd4378",
+  "en": "But that's--"
+ },
+ "s389:66": {
+  "src": "14113f477a",
+  "en": "--Quiet."
+ },
+ "s389:67": {
+  "src": "7e3c55ef5a",
+  "en": "{c23.k21}. So you did come looking."
+ },
+ "s389:68": {
+  "src": "5ac7fd0069",
+  "en": "...You..."
+ },
+ "s389:69": {
+  "src": "1f457fd5ad",
+  "en": "I-I'm sorry. I didn't mean to listen in, but..."
+ },
+ "s389:70": {
+  "src": "afa87b0ea9",
+  "en": "...Were you listening? To what we said, too?"
+ },
+ "s389:71": {
+  "src": "a19a55bd0a",
+  "en": "I couldn't make it out. {c23.k29} found me as soon as I came."
+ },
+ "s389:72": {
+  "src": "ac121ec23c",
+  "en": "It is nothing for {c23.k21} to hear."
+ },
+ "s389:73": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s389:74": {
+  "src": "94d090bb42",
+  "en": "...{c23.k29}, I'll do as you ask. Now, if you'll excuse me."
+ },
+ "s389:75": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s389:76": {
+  "src": "a004155d97",
+  "en": "I'm sorry for interrupting you."
+ },
+ "s389:77": {
+  "src": "3d3f761e40",
+  "en": "No. We were already finished."
+ },
+ "s389:78": {
+  "src": "3142c46a05",
+  "en": "O-Oh, I see."
+ },
+ "s389:79": {
+  "src": "afa5097564",
+  "en": "I cannot answer."
+ },
+ "s389:80": {
+  "src": "32f2490656",
+  "en": "Huh? Why not...?"
+ },
+ "s389:81": {
+  "src": "b88426c992",
+  "en": "Your choices are always right."
+ },
+ "s389:82": {
+  "src": "6fe1dbd5a7",
+  "en": "Huh? A-Are they?"
+ },
+ "s389:83": {
+  "src": "79a4870aed",
+  "en": "I am going now. This time--"
+ },
+ "s389:84": {
+  "src": "225336c9c7",
+  "en": "\"This time\"?"
+ },
+ "s389:85": {
+  "src": "6b8292b590",
+  "en": "...I will see fate through."
+ },
+ "s389:86": {
+  "src": "184221e6f1",
+  "en": "I must go."
+ },
+ "s389:87": {
+  "src": "d2c0a4de07",
+  "en": "P-Please wait. Where in the world are you going?"
+ },
+ "s389:88": {
+  "src": "afa5097564",
+  "en": "I cannot answer."
+ },
+ "s389:89": {
+  "src": "3fb6b4cc70",
+  "en": "It is dangerous for me to be by your side."
+ },
+ "s389:90": {
+  "src": "3b208893f8",
+  "en": "That's not true. It's definitely not true!"
+ },
+ "s389:91": {
+  "src": "fa8405e977",
+  "en": "You always say \"definitely.\""
+ },
+ "s389:92": {
+  "src": "aa99aa55ef",
+  "en": "Huh...? Do I?"
+ },
+ "s389:93": {
+  "src": "74ce1638ae",
+  "en": "You are strong enough now. You will be all right."
+ },
+ "s389:94": {
+  "src": "9fbe212d37",
+  "en": "Wait, {c23.k29}!"
+ },
+ "s389:95": {
+  "src": "8a6e915d3e",
+  "en": "This time, won't you decide on a place and a time to meet?"
+ },
+ "s389:96": {
+  "src": "ab668eae79",
+  "en": "You may know everything about us, {c23.k29}..."
+ },
+ "s389:97": {
+  "src": "6df3d0bcbb",
+  "en": "but we're uneasy when we don't know where you are, {c23.k29}."
+ },
+ "s389:98": {
+  "src": "6ac38adebf",
+  "en": "I will not come back. In the fate ahead... never again--"
+ },
+ "s389:99": {
+  "src": "bbf819042b",
+  "en": "Huh...? What do you... mean by--"
+ },
+ "s389:100": {
+  "src": "1eaddbf339",
+  "en": "Yes."
+ },
+ "s389:101": {
+  "src": "07870a842c",
+  "en": "That can't be!"
+ },
+ "s389:102": {
+  "src": "da16e7f0f6",
+  "en": "What reason could there be?! I don't understand..."
+ },
+ "s389:103": {
+  "src": "a3ed5593e7",
+  "en": "You have no need to know. You must only... think of surviving."
+ },
+ "s389:104": {
+  "src": "ee5e52d619",
+  "en": "I cannot grant that wish."
+ },
+ "s389:105": {
+  "src": "1388441d44",
+  "en": "Besides-- you have gained enough strength, and friends."
+ },
+ "s389:106": {
+  "src": "afe659ad0d",
+  "en": "You need not be afraid, even if I alone am not there."
+ },
+ "s389:107": {
+  "src": "7ed42eff9f",
+  "en": "That isn't true... Without you, Sensei..."
+ },
+ "s389:108": {
+  "src": "a5fccec3ac",
+  "en": "It seems that it will do you no good for me to stay here any longer..."
+ },
+ "s389:109": {
+  "src": "4003a5a575",
+  "en": "...I do not mean to tell you."
+ },
+ "s389:110": {
+  "src": "9d2f677e2b",
+  "en": "That's-- That's too cruel. Please give me a real answer, {c23.k29}!!"
+ },
+ "s389:111": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s389:112": {
+  "src": "98e5ea384d",
+  "en": "--Forgive me."
+ },
+ "s389:113": {
+  "src": "532c31c3e3",
+  "en": "{c23.k29}! {c23.k29}!"
+ },
+ "s389:114": {
+  "src": "6507d84fd1",
+  "en": "You must not follow me."
+ },
+ "s389:115": {
+  "src": "d282f8d3cc",
+  "en": "No, don't go!"
+ },
+ "s389:116": {
+  "src": "46cbe57327",
+  "en": "{c23.k21}. Go home to the place where you belong."
+ },
+ "s389:117": {
+  "src": "36b0f2f056",
+  "en": "{c23.k29}!"
+ },
+ "s389:118": {
+  "src": "7f19625308",
+  "en": "{c23.k29}! Where did you go...?"
+ },
+ "s389:119": {
+  "src": "622a447296",
+  "en": "However far I ran, I couldn't catch up with {c23.k29}."
+ },
+ "s389:120": {
+  "src": "0d4a97be32",
+  "en": "We looked for a long time after that, but we didn't find {c23.k29}."
+ },
+ "s389:121": {
+  "src": "d82f6e45c3",
+  "en": "We couldn't stay at {w50} forever, so we went home to {w46}. Without {c23.k29}..."
+ }
+}

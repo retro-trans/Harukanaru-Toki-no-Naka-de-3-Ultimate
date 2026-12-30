@@ -1,0 +1,777 @@
+{
+ "s055:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s055:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s055:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s055:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s055:4": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s055:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s055:6": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s055:7": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s055:8": {
+  "src": "d7d5bd6045",
+  "en": "Are you okay? You don't look well..."
+ },
+ "s055:9": {
+  "src": "d1c5b7d173",
+  "en": "Are you nervous? So am I."
+ },
+ "s055:10": {
+  "src": "7e839cb382",
+  "en": "Maybe you should rest here today."
+ },
+ "s055:11": {
+  "src": "8901996e7c",
+  "en": "Are you okay?"
+ },
+ "s055:12": {
+  "src": "d1c5b7d173",
+  "en": "Are you nervous? So am I."
+ },
+ "s055:13": {
+  "src": "7e839cb382",
+  "en": "Maybe you should rest here today."
+ },
+ "s055:14": {
+  "src": "e94d1683e8",
+  "en": "Are you... having trouble sleeping?"
+ },
+ "s055:15": {
+  "src": "6e6449e21d",
+  "en": "You're right. Let's go."
+ },
+ "s055:16": {
+  "src": "cda0c40832",
+  "en": "I think it might be dangerous."
+ },
+ "s055:17": {
+  "src": "9c3d007758",
+  "en": "You're right. Let's go."
+ },
+ "s055:18": {
+  "src": "cda0c40832",
+  "en": "I think it might be dangerous."
+ },
+ "s055:19": {
+  "src": "51fc4d1416",
+  "en": "No. We can't just attack like this!"
+ },
+ "s055:20": {
+  "src": "62d4bf84a2",
+  "en": "...Maybe we should attack after all."
+ },
+ "s055:21": {
+  "src": "a906106091",
+  "en": "Why don't we look into the {w244} camp first?"
+ },
+ "s055:22": {
+  "src": "62d4bf84a2",
+  "en": "...Maybe we should attack after all."
+ },
+ "s055:23": {
+  "src": "a906106091",
+  "en": "Why don't we look into the {w244} camp first?"
+ },
+ "s055:24": {
+  "src": "df92074da1",
+  "en": "Then it'd be better to go now, right?"
+ },
+ "s055:25": {
+  "src": "a906106091",
+  "en": "Why don't we look into the {w244} camp first?"
+ },
+ "s055:26": {
+  "src": "e4907f0374",
+  "en": "It seems {w30} are appearing in {w46} every day."
+ },
+ "s055:27": {
+  "src": "e21387b34d",
+  "en": "The {w244} truly mean to take {w46}."
+ },
+ "s055:28": {
+  "src": "daa9564a31",
+  "en": "I can't imagine that things will end here."
+ },
+ "s055:29": {
+  "src": "a7b3b18680",
+  "en": "Hey, this is bad, everyone. They say the {w244} army is gathering on {w52}."
+ },
+ "s055:30": {
+  "src": "194864bdad",
+  "en": "There are even rumors going around that they're getting ready to march on {w46}."
+ },
+ "s055:31": {
+  "src": "1ab4af4b96",
+  "en": "Hmm, what do we do? This is a real problem."
+ },
+ "s055:32": {
+  "src": "ae6eb2d630",
+  "en": "So it's true... We can't let {w46} become a battlefield."
+ },
+ "s055:33": {
+  "src": "facaffaac3",
+  "en": "We ought to go on the attack ourselves, while there's still time."
+ },
+ "s055:34": {
+  "src": "f3bda3b282",
+  "en": "We must stop the {w244} at {w52}, whatever it takes."
+ },
+ "s055:35": {
+  "src": "9f104ccfab",
+  "en": "We came to {w52}. The {w244} had made their camp there.",
+  "drop": [
+   "{w52}"
+  ]
+ },
+ "s055:36": {
+  "src": "33c2331c1f",
+  "en": "It was night when we arrived at {w52}."
+ },
+ "s055:37": {
+  "src": "d760ca9ba7",
+  "en": "If we moved now, we might have the advantage."
+ },
+ "s055:38": {
+  "src": "7b99b67291",
+  "en": "It was our first full-scale battle with the {w244}, and everyone seemed nervous."
+ },
+ "s055:40": {
+  "src": "51aeed006a",
+  "en": "Hey, did you hear? They say it's {w249} we're up against this time."
+ },
+ "s055:42": {
+  "src": "6a9e6ffd50",
+  "en": "K... {w249}?! Wh-What do we do? I don't want to die yet!"
+ },
+ "s055:44": {
+  "src": "185fec2088",
+  "en": "N-Neither do I!"
+ },
+ "s055:45": {
+  "src": "4790bc502a",
+  "en": "Hey, you two! What are you doing, quaking in your boots before a battle?!"
+ },
+ "s055:47": {
+  "src": "15c790d1fb",
+  "en": "But, sir, we're up against {w249}!"
+ },
+ "s055:48": {
+  "src": "5bdcda0ca4",
+  "en": "E-Even if you're scared, you must never show it!"
+ },
+ "s055:49": {
+  "src": "666310e21c",
+  "en": "{w249}'s name certainly carries weight..."
+ },
+ "s055:50": {
+  "src": "f2754a7e60",
+  "en": "(So {c23.k22} is here...)"
+ },
+ "s055:51": {
+  "src": "d41cd1495e",
+  "en": "What is it, {c23.k21}? Are you scared?"
+ },
+ "s055:52": {
+  "src": "404282cf0a",
+  "en": "No, I'm fine, {c23.k31}."
+ },
+ "s055:53": {
+  "src": "3e341b256e",
+  "en": "(First, we have to get through this battle.)"
+ },
+ "s055:54": {
+  "src": "4fdc248ed2",
+  "en": "Is {w249} really that scary?"
+ },
+ "s055:55": {
+  "src": "11a9c10afa",
+  "en": "We won't let {w249} have his way! Let's all do our best."
+ },
+ "s055:56": {
+  "src": "c29ad7f742",
+  "en": "But, {c23.k21}, you mustn't let your guard down."
+ },
+ "s055:57": {
+  "src": "f0af66d0ce",
+  "en": "They say {w249} is a terribly cold and frightening person."
+ },
+ "s055:58": {
+  "src": "7de6fc7a25",
+  "en": "When I visited {w53} in the third month, I looked into {w249}'s movements, too."
+ },
+ "s055:59": {
+  "src": "a4c4292b03",
+  "en": "His camp here on {w52} is just as my information said."
+ },
+ "s055:60": {
+  "src": "d66449b086",
+  "en": "There's no need to fear him more than he deserves."
+ },
+ "s055:61": {
+  "src": "1b8bdd0ba6",
+  "en": "To the {w245}, it must seem so."
+ },
+ "s055:62": {
+  "src": "3ad650c250",
+  "en": "A strong man is a threat when he is your enemy."
+ },
+ "s055:63": {
+  "src": "8d2a5a025a",
+  "en": "To the {w244}, {c23.k23} is a frightening figure as well."
+ },
+ "s055:64": {
+  "src": "40276e2017",
+  "en": "No, sir. {w249}'s not like Lord Kurou. He's a cruel man."
+ },
+ "s055:65": {
+  "src": "2c4f8c9269",
+  "en": "They say he even strikes down his enemies without giving his name."
+ },
+ "s055:66": {
+  "src": "501b981c7f",
+  "en": "He must be some kind of beast, with no manners and no reason."
+ },
+ "s055:67": {
+  "src": "cf4a5b2c7e",
+  "en": "So this is where you all were."
+ },
+ "s055:68": {
+  "src": "0fc518477a",
+  "en": "Yes, we were just talking about {w249}."
+ },
+ "s055:69": {
+  "src": "9972b1db67",
+  "en": "I see..."
+ },
+ "s055:70": {
+  "src": "aee8f6e9a9",
+  "en": "I don't expect this one to go the way the {w51} did."
+ },
+ "s055:71": {
+  "src": "5fcf208d3c",
+  "en": "Still, we can't attack until {c23.k27}'s army arrives."
+ },
+ "s055:72": {
+  "src": "77ccf0228c",
+  "en": "There's a little more time, so get some rest for now."
+ },
+ "s055:73": {
+  "src": "411ca3efa0",
+  "en": "I see... Then I'll go and rest over there for a while."
+ },
+ "s055:74": {
+  "src": "be5d5ef726",
+  "en": "{c23.k26}, you don't look so good."
+ },
+ "s055:75": {
+  "src": "8e3dee80a5",
+  "en": "No, I just haven't had enough sleep. Please don't worry."
+ },
+ "s055:76": {
+  "src": "9d65d53018",
+  "en": "I've been sleeping badly lately. My dreams haven't been very good..."
+ },
+ "s055:77": {
+  "src": "49202d48d1",
+  "en": "I'll be fine if I rest a little. Don't worry about me, Senpai. Please get some rest, too."
+ },
+ "s055:78": {
+  "src": "889e83ea63",
+  "en": "You must be tired, riding all the way here from {w46}."
+ },
+ "s055:79": {
+  "src": "0599c5c29e",
+  "en": "It will be all right. You only need to fight as you always do."
+ },
+ "s055:80": {
+  "src": "67c98d687d",
+  "en": "And you have us, the {w480}, with you. We will protect you."
+ },
+ "s055:81": {
+  "src": "2bfd62fbfa",
+  "en": "You're right. I'll try to keep calm, too."
+ },
+ "s055:82": {
+  "src": "5ec777ffb0",
+  "en": "I don't think you should push yourself."
+ },
+ "s055:83": {
+  "src": "39498c0d1b",
+  "en": "Oh, no... I just haven't had enough sleep."
+ },
+ "s055:84": {
+  "src": "6867a23a70",
+  "en": "I'm going into battle, too."
+ },
+ "s055:85": {
+  "src": "6e8c7ec892",
+  "en": "{c23.k26}, if you need medicine to help you sleep, I can prepare some."
+ },
+ "s055:86": {
+  "src": "ab9c0abfb6",
+  "en": "Though it may be better not to take it tonight."
+ },
+ "s055:87": {
+  "src": "8b294c3f76",
+  "en": "The princess is being kind to you. I'd be glad to take her up on it, myself."
+ },
+ "s055:88": {
+  "src": "9675e1aee5",
+  "en": "Or better yet, the two of us could share a pillow--"
+ },
+ "s055:89": {
+  "src": "da2879cfca",
+  "en": "...Sorry, but I'm not in the mood for your jokes."
+ },
+ "s055:90": {
+  "src": "350fb9563a",
+  "en": "Please be sure to call me when we leave. I'll be resting over there."
+ },
+ "s055:91": {
+  "src": "de276fd945",
+  "en": "Good grief. If we left him behind, we'd never hear the end of it."
+ },
+ "s055:92": {
+  "src": "0ee281c3e6",
+  "en": "{c23.k26}, you look pale..."
+ },
+ "s055:93": {
+  "src": "67d309ff47",
+  "en": "Yes... I haven't been sleeping well lately. My dreams aren't very good..."
+ },
+ "s055:94": {
+  "src": "ecde9a30c9",
+  "en": "Do I really look that bad?"
+ },
+ "s055:95": {
+  "src": "5890f90cac",
+  "en": "Yeah, you look more tired than usual. Are you okay?"
+ },
+ "s055:96": {
+  "src": "17427353b0",
+  "en": "Maybe I'm nervous. It's embarrassing, but..."
+ },
+ "s055:97": {
+  "src": "721b9f6e8c",
+  "en": "I'm sure I'll be fine if I rest a little."
+ },
+ "s055:98": {
+  "src": "4c3ccbdc62",
+  "en": "I'll take a nap so I'm ready when the battle starts. See you."
+ },
+ "s055:99": {
+  "src": "c64c24d2c1",
+  "en": "{c23.k21}, you should get a little rest, too."
+ },
+ "s055:100": {
+  "src": "9134b65c87",
+  "en": "When the time comes, we will need your power as the {w477}."
+ },
+ "s055:101": {
+  "src": "a612a01189",
+  "en": "This is more or less a first battle for both of you, after all."
+ },
+ "s055:102": {
+  "src": "052a5a712e",
+  "en": "It's no wonder you're nervous."
+ },
+ "s055:103": {
+  "src": "1483d3ceed",
+  "en": "Please take your time and rest until we're ready."
+ },
+ "s055:104": {
+  "src": "4ddd759955",
+  "en": "All right, then... I'll go and take a nap over there."
+ },
+ "s055:105": {
+  "src": "2347ac08ed",
+  "en": "Please call me if anything happens."
+ },
+ "s055:106": {
+  "src": "114db385a6",
+  "en": "So there's some time until {c23.k27} gets here..."
+ },
+ "s055:107": {
+  "src": "a8683dba03",
+  "en": "That {w30}... Is {c23.k28} going to come...? Will we have to fight...?"
+ },
+ "s055:108": {
+  "src": "a539144dc2",
+  "en": "Is that a flute...?"
+ },
+ "s055:109": {
+  "src": "cf6c40aca0",
+  "en": "I see... That's {c23.k28}'s flute. He's in the {w244} camp."
+ },
+ "s055:110": {
+  "src": "7bcfe4a7fb",
+  "en": "It's beautiful, but it sounds so sad..."
+ },
+ "s055:111": {
+  "src": "4daf5e0ba8",
+  "en": "{c23.k21}, are you awake? It seems {c23.k27} has arrived."
+ },
+ "s055:112": {
+  "src": "38f6486d03",
+  "en": "Yeah, I'm awake. I'll be right there."
+ },
+ "s055:113": {
+  "src": "4db4142f1d",
+  "en": "Maybe I'll rest, too."
+ },
+ "s055:114": {
+  "src": "6e1ea64bb8",
+  "en": "It's the same flute as before."
+ },
+ "s055:115": {
+  "src": "922c840ad2",
+  "en": "I don't think I'd find him even if I went looking..."
+ },
+ "s055:116": {
+  "src": "7e420f0480",
+  "en": "I wonder where he's playing..."
+ },
+ "s055:117": {
+  "src": "4db4142f1d",
+  "en": "Maybe I'll rest, too."
+ },
+ "s055:118": {
+  "src": "9b81185ab4",
+  "en": "Is that a flute...? Where is it coming from?"
+ },
+ "s055:119": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s055:120": {
+  "src": "394ca9c02b",
+  "en": "I wonder who's...{c17.i5} playing it."
+ },
+ "s055:121": {
+  "src": "acde85affa",
+  "en": "...{c17.i5} Maybe I'll go and have a look."
+ },
+ "s055:122": {
+  "src": "de17a53499",
+  "en": "Huh? I can't hear it anymore."
+ },
+ "s055:123": {
+  "src": "f3cbf1e13e",
+  "en": "{c23.k21}! You were out here? It's dangerous to wander around."
+ },
+ "s055:124": {
+  "src": "7640483bb5",
+  "en": "{c23.k27}."
+ },
+ "s055:125": {
+  "src": "a925dfa3ac",
+  "en": "We finally made it to {w52}. It's so far, isn't it?"
+ },
+ "s055:126": {
+  "src": "d404a0ac37",
+  "en": "But I'm glad I ran into you, even if it was by chance."
+ },
+ "s055:127": {
+  "src": "def3ebe85b",
+  "en": "If you're going back to the camp, let's go together."
+ },
+ "s055:128": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s055:129": {
+  "src": "f0dd0d72dd",
+  "en": "Oh! That reminds me, was someone playing the flute just now?"
+ },
+ "s055:130": {
+  "src": "ef1bb6a909",
+  "en": "Huh, a flute? Hmm, I didn't notice."
+ },
+ "s055:131": {
+  "src": "fcff422de4",
+  "en": "The guys who came with me are all a bunch of ruffians."
+ },
+ "s055:132": {
+  "src": "b71ba4f7be",
+  "en": "I wonder if any of them have such refined tastes."
+ },
+ "s055:133": {
+  "src": "82d9feb035",
+  "en": "That's not nice, Lord Kajiwara!"
+ },
+ "s055:134": {
+  "src": "245c64f584",
+  "en": "Hahaha, sorry, sorry. I'm only joking."
+ },
+ "s055:135": {
+  "src": "2cf91c8c23",
+  "en": "Sorry to keep you waiting, everyone!"
+ },
+ "s055:136": {
+  "src": "80771003bd",
+  "en": "{c23.k27}, how did it go with placing the troops to defend {w46}?"
+ },
+ "s055:137": {
+  "src": "d3c33b46ff",
+  "en": "Oh, it's all taken care of. We've strengthened the defenses, mostly along the highways."
+ },
+ "s055:138": {
+  "src": "d0fd950145",
+  "en": "And at {w68}, where the retired emperor is, too. It's all in order."
+ },
+ "s055:139": {
+  "src": "b29f9a9fb6",
+  "en": "Ah, but I guess it took quite a while. Sorry for the wait."
+ },
+ "s055:140": {
+  "src": "91bf979cf6",
+  "en": "No, you've been a great help. Now we can fight without worrying about our backs."
+ },
+ "s055:141": {
+  "src": "7f783f1df7",
+  "en": "I'm sorry I'm late, everyone."
+ },
+ "s055:142": {
+  "src": "74c1a65abf",
+  "en": "{c23.k26}, are you okay?"
+ },
+ "s055:143": {
+  "src": "df11f7379b",
+  "en": "I'm fine now. I got plenty of rest. ...I'm sorry for worrying you."
+ },
+ "s055:144": {
+  "src": "983a34ef50",
+  "en": "Good, that's everyone."
+ },
+ "s055:145": {
+  "src": "7ad1df17bd",
+  "en": "The {w244} general defending {w52} is {w249}."
+ },
+ "s055:146": {
+  "src": "c2732ad1b8",
+  "en": "It won't be as easy as the {w51}, but..."
+ },
+ "s055:147": {
+  "src": "aac9db61b3",
+  "en": "Even {w249} can't have guessed that we'd attack this very night."
+ },
+ "s055:148": {
+  "src": "bf59f83761",
+  "en": "Are we going to attack right now?"
+ },
+ "s055:149": {
+  "src": "5ac07148cc",
+  "en": "The {w244} know {w52} better than we do, don't they?"
+ },
+ "s055:150": {
+  "src": "f5f268dbb5",
+  "en": "And we've only just gotten here..."
+ },
+ "s055:151": {
+  "src": "d6a13aa3d2",
+  "en": "Oh, you've really thought about it. You're quite the {w387}."
+ },
+ "s055:152": {
+  "src": "a7e718081d",
+  "en": "Hey, don't tease me."
+ },
+ "s055:153": {
+  "src": "73c32b8a35",
+  "en": "I'm not. I'd love to have a {w387} this cute myself."
+ },
+ "s055:154": {
+  "src": "42ad480e3a",
+  "en": "Are we going to attack right now?"
+ },
+ "s055:155": {
+  "src": "c823228a28",
+  "en": "We don't even know if that {w244} camp is real, so I think it's dangerous."
+ },
+ "s055:156": {
+  "src": "17f0a5b0dc",
+  "en": "Oh! You mean we should scout it out."
+ },
+ "s055:157": {
+  "src": "ef9f16a478",
+  "en": "I was kind of thinking that might be better, too."
+ },
+ "s055:158": {
+  "src": "89b54fad4e",
+  "en": "(Whether we scout or attack, there's a trap waiting...)"
+ },
+ "s055:159": {
+  "src": "970c98f57b",
+  "en": "You may be right..."
+ },
+ "s055:160": {
+  "src": "6236d1f8b9",
+  "en": "No. When day breaks, the {w244} will find out that we've come to {w52}."
+ },
+ "s055:161": {
+  "src": "310dee5837",
+  "en": "After that it would only get harder, since they know the lay of the land."
+ },
+ "s055:162": {
+  "src": "0016ce2a54",
+  "en": "{c23.k21}, I studied the terrain of {w52} thoroughly beforehand."
+ },
+ "s055:163": {
+  "src": "c88d9ba6cf",
+  "en": "And this place is close to {w53}, the {w244}'s stronghold."
+ },
+ "s055:164": {
+  "src": "3d7ade4d82",
+  "en": "It's dangerous to spend too much time here."
+ },
+ "s055:165": {
+  "src": "2ea049e655",
+  "en": "Is it really all right to go?"
+ },
+ "s055:166": {
+  "src": "50bfff9d27",
+  "en": "(Whether we scout or attack, the {w244} have set a trap...)"
+ },
+ "s055:167": {
+  "src": "73ab46cbd8",
+  "en": "I'm sure the enemy will appear at the {w113}."
+ },
+ "s055:168": {
+  "src": "b5de78daf3",
+  "en": "Please tell everyone not to panic, and to run away if that happens."
+ },
+ "s055:169": {
+  "src": "708b73f713",
+  "en": "At the {w113}? Why do you think so?"
+ },
+ "s055:170": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s055:171": {
+  "src": "453727b2cd",
+  "en": "Um... Well..."
+ },
+ "s055:172": {
+  "src": "2c153cbb53",
+  "en": "There are things that can be known only because she is the {w477}. Is that not so, {c23.k21}?"
+ },
+ "s055:173": {
+  "src": "d8aa9347a7",
+  "en": "Huh? Oh, yes. I can tell."
+ },
+ "s055:174": {
+  "src": "02491aceff",
+  "en": "Is that how it works...?"
+ },
+ "s055:175": {
+  "src": "0b1e61a0bb",
+  "en": "All right... I'll trust you on this."
+ },
+ "s055:176": {
+  "src": "d323c5f7b0",
+  "en": "Good. Tell this to the whole army."
+ },
+ "s055:177": {
+  "src": "4abd11a6e2",
+  "en": "Yes, sir!"
+ },
+ "s055:178": {
+  "src": "89cdd2148a",
+  "en": "The {w244} camp is actually a fake."
+ },
+ "s055:179": {
+  "src": "fbebd1b7dc",
+  "en": "Really?"
+ },
+ "s055:180": {
+  "src": "4a5e5384b7",
+  "en": "Yes. That camp is a trap set by {w249}."
+ },
+ "s055:181": {
+  "src": "bae4990efe",
+  "en": "If we attack like this, we'll be attacked from behind."
+ },
+ "s055:182": {
+  "src": "0596b8890e",
+  "en": "But how do you know that? We've had no such information."
+ },
+ "s055:183": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s055:184": {
+  "src": "453727b2cd",
+  "en": "Um... Well..."
+ },
+ "s055:185": {
+  "src": "2c153cbb53",
+  "en": "There are things that can be known only because she is the {w477}. Is that not so, {c23.k21}?"
+ },
+ "s055:186": {
+  "src": "d8aa9347a7",
+  "en": "Huh? Oh, yes. I can tell."
+ },
+ "s055:187": {
+  "src": "02491aceff",
+  "en": "Is that how it works...?"
+ },
+ "s055:188": {
+  "src": "d478d68b62",
+  "en": "...All right. If you're that certain, I'll believe you."
+ },
+ "s055:189": {
+  "src": "e7d5107d0e",
+  "en": "But we can't just leave the whole army here, either."
+ },
+ "s055:190": {
+  "src": "4decbed7af",
+  "en": "I... can't leave them."
+ },
+ "s055:191": {
+  "src": "4ee789977d",
+  "en": "Then we'll go and scout it out."
+ },
+ "s055:192": {
+  "src": "9ad4616dde",
+  "en": "{c23.k23}, please look after things here."
+ },
+ "s055:193": {
+  "src": "f4dcf87c48",
+  "en": "All right. Everyone, be very careful."
+ },
+ "s055:194": {
+  "src": "b6f88b8061",
+  "en": "Is it really all right to go?"
+ },
+ "s055:195": {
+  "src": "626483e415",
+  "en": "Then shall we head for {w114}?"
+ },
+ "s055:196": {
+  "src": "6821e9d206",
+  "en": "This is where we have to go. {w114}."
+ }
+}

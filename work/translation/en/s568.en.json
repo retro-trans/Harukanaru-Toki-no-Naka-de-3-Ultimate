@@ -1,0 +1,482 @@
+{
+ "s568:0": {
+  "src": "bb802e3adc",
+  "en": "I can see the mansion now."
+ },
+ "s568:1": {
+  "src": "5ac18c93e2",
+  "en": "To think that {w29}s are surrounding the mansion..."
+ },
+ "s568:2": {
+  "src": "8f1a7ccbfa",
+  "en": "...Surely {c23.k34} doesn't mean to do something to Mother..."
+ },
+ "s568:3": {
+  "src": "4caf3b382f",
+  "en": "Let's look into how things stand first."
+ },
+ "s568:4": {
+  "src": "9b9a1e9eb7",
+  "en": "Yes. First, one must know the enemy."
+ },
+ "s568:5": {
+  "src": "8acf46f56d",
+  "en": "{c23.k27}, you are no fool. You know your place."
+ },
+ "s568:6": {
+  "src": "26b1ee55f3",
+  "en": "And you never betray what I expect of you. Even if you have to lie."
+ },
+ "s568:7": {
+  "src": "c28a10274c",
+  "en": "That is the very reason that I valued you highly."
+ },
+ "s568:8": {
+  "src": "f31d0f172d",
+  "en": "... I am not worthy of such words."
+ },
+ "s568:9": {
+  "src": "3d4e1b1ae5",
+  "en": "You know what I expect."
+ },
+ "s568:10": {
+  "src": "c68b6cfc73",
+  "en": "And what will become of your mother if you go against it."
+ },
+ "s568:11": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s568:12": {
+  "src": "a7ba944819",
+  "en": "Whatever you may say to me..."
+ },
+ "s568:13": {
+  "src": "3ae72aaaf8",
+  "en": "I only spoke just as I saw it."
+ },
+ "s568:14": {
+  "src": "60ef2af16e",
+  "en": "Do you want to anger me? {c23.k27}."
+ },
+ "s568:15": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s568:16": {
+  "src": "c3c92e820e",
+  "en": "I have listened to your wishes until now because you were obedient."
+ },
+ "s568:17": {
+  "src": "0ad3a72411",
+  "en": "You are not one who would fail to see that this is no mere threat."
+ },
+ "s568:18": {
+  "src": "3be20a45b2",
+  "en": "... I know."
+ },
+ "s568:19": {
+  "src": "9119acef7e",
+  "en": "But I cannot betray my comrades in arms."
+ },
+ "s568:20": {
+  "src": "58f81ce017",
+  "en": "Do you mean to abandon your mother?"
+ },
+ "s568:21": {
+  "src": "bb916377e2",
+  "en": "No. I would never be so undutiful a son."
+ },
+ "s568:22": {
+  "src": "bc6ed49e66",
+  "en": "{c36}(What is this...? There is no fear in {c23.k27}'s eyes.)"
+ },
+ "s568:23": {
+  "src": "5f051eaa05",
+  "en": "{c36}(To think that he would look straight back at me.)"
+ },
+ "s568:24": {
+  "src": "faf12a56fb",
+  "en": "{c36}(She promised me.)"
+ },
+ "s568:25": {
+  "src": "0785d5dbe4",
+  "en": "{c36}(She knows how many times I've lied...)"
+ },
+ "s568:26": {
+  "src": "7a5efd1168",
+  "en": "{c36}(and even so, she believed in me...)"
+ },
+ "s568:27": {
+  "src": "0c5c4bcb4b",
+  "en": "{c36}(I'll believe in her, too.)"
+ },
+ "s568:28": {
+  "src": "7ad0fbda93",
+  "en": "There are five guards around the mansion."
+ },
+ "s568:29": {
+  "src": "49cdc7dd76",
+  "en": "I cannot see how things are inside. Probably as many as the guards around it, or fewer."
+ },
+ "s568:30": {
+  "src": "9cc6fa7d32",
+  "en": "If it's only those guys, we can take care of them by ourselves, right?"
+ },
+ "s568:31": {
+  "src": "09ff3a56d6",
+  "en": "Yes, I am sure that {c23.k23} and {c23.k25} are waiting, too. Let us go quickly."
+ },
+ "s568:32": {
+  "src": "f56cac92c3",
+  "en": "We can't just go in without a plan. If even one of them gets away, we'll be in danger."
+ },
+ "s568:33": {
+  "src": "74c74800dc",
+  "en": "That is true. If they were to call other {w29}s..."
+ },
+ "s568:34": {
+  "src": "7628d223fe",
+  "en": "To keep even one of them from getting away, we have to gather the mansion's guards in one place."
+ },
+ "s568:35": {
+  "src": "f4605e370f",
+  "en": "I will gather the guards who are outside."
+ },
+ "s568:36": {
+  "src": "00b8fa6cf5",
+  "en": "{c23.k30}..."
+ },
+ "s568:37": {
+  "src": "07df422d09",
+  "en": "I'm the only one who can. When they've gathered there... I'm counting on you."
+ },
+ "s568:38": {
+  "src": "1cd7319bfe",
+  "en": "What is the meaning of this?"
+ },
+ "s568:39": {
+  "src": "ae809cdc9a",
+  "en": "What right do you have to surround my mansion?"
+ },
+ "s568:40": {
+  "src": "6933de7c49",
+  "en": "Are you Lord Kajiwara's sister? These are {w278}'s orders."
+ },
+ "s568:41": {
+  "src": "135c21468e",
+  "en": "Have you not heard of it from Lord Kajiwara?"
+ },
+ "s568:42": {
+  "src": "9ec8b9a938",
+  "en": "I have not."
+ },
+ "s568:43": {
+  "src": "67b662a790",
+  "en": "{c23.k27} is one whom {w278} trusts deeply."
+ },
+ "s568:44": {
+  "src": "041e115f1a",
+  "en": "To treat {c23.k27}'s mansion like this..."
+ },
+ "s568:45": {
+  "src": "e3b40df4eb",
+  "en": "Who is in charge here?"
+ },
+ "s568:46": {
+  "src": "cb9e6be23c",
+  "en": "You will explain it to me in detail, will you not?"
+ },
+ "s568:47": {
+  "src": "c7fba284c5",
+  "en": "You are noisy. What is it?"
+ },
+ "s568:48": {
+  "src": "dcc9f974cf",
+  "en": "(Three, four, five... All of the guards are coming.)"
+ },
+ "s568:49": {
+  "src": "83417f185b",
+  "en": "(Now!)"
+ },
+ "s568:50": {
+  "src": "702cc788e9",
+  "en": "That's all of the guards outside, isn't it?"
+ },
+ "s568:52": {
+  "src": "2a0112e5b4",
+  "en": "Intruders! I must tell {w278}..."
+ },
+ "s568:53": {
+  "src": "0df2242c17",
+  "en": "This is bad. A guard who was in the mansion?"
+ },
+ "s568:54": {
+  "src": "e87ef5c1f4",
+  "en": "It is no use... I cannot catch up with him."
+ },
+ "s568:55": {
+  "src": "b4752a877e",
+  "en": "Leave it to us."
+ },
+ "s568:57": {
+  "src": "c87c15d98d",
+  "en": "Y-You! When did you...?"
+ },
+ "s568:58": {
+  "src": "a561a0568e",
+  "en": "You paid too much attention to the noise outside."
+ },
+ "s568:60": {
+  "src": "5b1fdefcf3",
+  "en": "Uwah!"
+ },
+ "s568:61": {
+  "src": "2d36fdbb7d",
+  "en": "Too bad for you."
+ },
+ "s568:62": {
+  "src": "e7f5e57317",
+  "en": "M-{c23.k22}?!"
+ },
+ "s568:63": {
+  "src": "8d6d2815c8",
+  "en": "He was being held in the {w80}, just like us."
+ },
+ "s568:64": {
+  "src": "f8a9b5ec4f",
+  "en": "After all, this guy turned out to be {w249}."
+ },
+ "s568:65": {
+  "src": "416071a3b4",
+  "en": "{w249}...? {c23.k22}, what does that mean?!"
+ },
+ "s568:66": {
+  "src": "54133d5c5e",
+  "en": "What does it mean...? It means just that."
+ },
+ "s568:67": {
+  "src": "95a33d27f6",
+  "en": "I didn't know that {c23.k23} here was Yoshitsune, either."
+ },
+ "s568:68": {
+  "src": "71d4efc2a7",
+  "en": "I wondered what would happen when they found out who the other was."
+ },
+ "s568:69": {
+  "src": "effdfdf2c5",
+  "en": "Whether it would come to bloodshed."
+ },
+ "s568:70": {
+  "src": "dbdfcb82fd",
+  "en": "But this isn't the time to be fighting."
+ },
+ "s568:71": {
+  "src": "2ffa366b53",
+  "en": "I don't like not being able to settle things with {w249}, but..."
+ },
+ "s568:72": {
+  "src": "c7da50d9ae",
+  "en": "well, the way things are, there's no helping it."
+ },
+ "s568:73": {
+  "src": "e614cd7908",
+  "en": "We settled on a truce until we get out of {w47}."
+ },
+ "s568:74": {
+  "src": "ff176757fd",
+  "en": "So that's what it was."
+ },
+ "s568:75": {
+  "src": "c40ef3a59f",
+  "en": "But why were {c23.k23} and {c23.k22} locked up in the {w80}?"
+ },
+ "s568:76": {
+  "src": "3e94c725c5",
+  "en": "That is because this mansion is being watched through Lord Yoritomo's power."
+ },
+ "s568:77": {
+  "src": "f6631c33b7",
+  "en": "Mother! You're safe."
+ },
+ "s568:78": {
+  "src": "7e17e6aee3",
+  "en": "We came to save you."
+ },
+ "s568:79": {
+  "src": "e4fdceca07",
+  "en": "We heard from {c23.k27} that you were a hostage."
+ },
+ "s568:80": {
+  "src": "93020ea6d5",
+  "en": "I see... Thank you very much."
+ },
+ "s568:81": {
+  "src": "ca1fa0e37b",
+  "en": "And... um, what do you mean, it's being watched?"
+ },
+ "s568:82": {
+  "src": "7d4484ff64",
+  "en": "Lord Yoritomo has the blessing of a god called Dakiniten."
+ },
+ "s568:83": {
+  "src": "1e5cd3dafe",
+  "en": "With that god's power, he is always watching the mansions of every {w29} in {w47}."
+ },
+ "s568:84": {
+  "src": "c18dadee27",
+  "en": "Wherever one may be, he can sense any disquieting move..."
+ },
+ "s568:85": {
+  "src": "61697a5601",
+  "en": "All who tried to run away were sensed by Lord Yoritomo, and punished."
+ },
+ "s568:86": {
+  "src": "754e3e389e",
+  "en": "Even if it does not look like it, it is the same as always being Lord Yoritomo's hostage..."
+ },
+ "s568:87": {
+  "src": "88418fb9ef",
+  "en": "...So that's what it meant, that your mother was being watched."
+ },
+ "s568:88": {
+  "src": "34ec2be0a4",
+  "en": "Let us leave here quickly. {c23.k21}, I feel something watching us."
+ },
+ "s568:89": {
+  "src": "d479453016",
+  "en": "You're right. If it's always being watched--"
+ },
+ "s568:90": {
+  "src": "5c3c8d4028",
+  "en": "I'm sure that they know about what we just did, too."
+ },
+ "s568:91": {
+  "src": "48d90316e3",
+  "en": "But...!"
+ },
+ "s568:92": {
+  "src": "8c1bdc884d",
+  "en": "If they know, then {c23.k27}'s in danger!"
+ },
+ "s568:93": {
+  "src": "ff85dbef02",
+  "en": "But it really would be reckless to go to the {w79} with only this many of us."
+ },
+ "s568:94": {
+  "src": "9a72531e2e",
+  "en": "We have to think of the safety of {c23.k27}'s mother, too..."
+ },
+ "s568:95": {
+  "src": "5e34faa2a3",
+  "en": "I do not have long to live... You need not mind me."
+ },
+ "s568:96": {
+  "src": "b8511c079c",
+  "en": "Please, all of you, go and save Kagetoki..."
+ },
+ "s568:97": {
+  "src": "0cfc87d227",
+  "en": "We can't do that!"
+ },
+ "s568:98": {
+  "src": "c9c3fbb805",
+  "en": "I promised {c23.k27}. I promised that I'd save his mother."
+ },
+ "s568:99": {
+  "src": "57b485fb5e",
+  "en": "And {c23.k27} promised me to leave {c23.k34} to him."
+ },
+ "s568:100": {
+  "src": "caecdfcd31",
+  "en": "...So I'm sure that {c23.k27} will be all right."
+ },
+ "s568:101": {
+  "src": "c79ae677c0",
+  "en": "Let's believe in {c23.k27}, and get out of {w47}."
+ },
+ "s568:102": {
+  "src": "95d1630a88",
+  "en": "...I understand. I will believe in Kagetoki, too."
+ },
+ "s568:103": {
+  "src": "6ffb3453a4",
+  "en": "If we're leaving {w47}, it has to be {w81}. It's the closest of the ways out."
+ },
+ "s568:105": {
+  "src": "f064a28430",
+  "en": "What is Lord Yoritomo talking about with Lord Kajiwara...?"
+ },
+ "s568:107": {
+  "src": "d61258b278",
+  "en": "For that Lord Kajiwara to give {w278} his opinion... What can have happened...?"
+ },
+ "s568:108": {
+  "src": "d8f6fa80c3",
+  "en": "{c18}{c36}(This is bad... The {w29}s around us are getting suspicious, too...)"
+ },
+ "s568:109": {
+  "src": "f405ab9c54",
+  "en": "Your cunning tricks... So your plan was to have someone else help your mother escape."
+ },
+ "s568:110": {
+  "src": "4b272506d4",
+  "en": "{c36}(...He read my mind?)"
+ },
+ "s568:111": {
+  "src": "516920cb8c",
+  "en": "{c36}(No, maybe she managed it for me.)"
+ },
+ "s568:112": {
+  "src": "0f266fb4be",
+  "en": "{c36}(And he sensed it... with \"that power\"?)"
+ },
+ "s568:113": {
+  "src": "bc1a6f46b8",
+  "en": "You believe in your friends, but it is useless."
+ },
+ "s568:114": {
+  "src": "04852c241b",
+  "en": "You are not one who does not know its power."
+ },
+ "s568:115": {
+  "src": "f70062a4f4",
+  "en": "All of them will only be devoured by Dakiniten."
+ },
+ "s568:116": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s568:117": {
+  "src": "d0cb24b51a",
+  "en": "If you mend your ways now, I may spare the lives of your clan, at least."
+ },
+ "s568:118": {
+  "src": "6a0951df30",
+  "en": "Or do you wish for an end like that of the {w427}?"
+ },
+ "s568:119": {
+  "src": "be819f0756",
+  "en": "{c36}(...Just like I killed the {w427}...)"
+ },
+ "s568:120": {
+  "src": "ccdb60899f",
+  "en": "{c36}({c23.k34} has any number of assassins to take my place... huh?)"
+ },
+ "s568:121": {
+  "src": "1f4458718c",
+  "en": "{c36}(I guess so... Of course he does.)"
+ },
+ "s568:122": {
+  "src": "0d291e8f57",
+  "en": "Let's go to {w81} now. We'll get out of {w47} from there... and wait for Kagetoki."
+ },
+ "s568:124": {
+  "src": "fc1130a8de",
+  "en": "Intruders! I must tell {w278}..."
+ },
+ "s568:125": {
+  "src": "29d30fe4b8",
+  "en": "Oh, no, he got away... To think that we'd fail in a place like this..."
+ }
+}

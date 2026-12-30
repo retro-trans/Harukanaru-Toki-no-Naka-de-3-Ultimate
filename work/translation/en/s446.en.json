@@ -1,0 +1,590 @@
+{
+ "s446:0": {
+  "src": "cafa87ce7b",
+  "en": "I feel sort of... braced for it."
+ },
+ "s446:1": {
+  "src": "54c562458f",
+  "en": "Can we really win?"
+ },
+ "s446:2": {
+  "src": "7ccc6d8e65",
+  "en": "This will end the war, won't it? Let's do our best!"
+ },
+ "s446:3": {
+  "src": "fdb464bf63",
+  "en": "I can't decide what to do... What do you think, {c23.k25}?"
+ },
+ "s446:4": {
+  "src": "3af32763f2",
+  "en": "I don't want to part from you, {c23.k25}... so I can't go home."
+ },
+ "s446:5": {
+  "src": "a850b030f9",
+  "en": "If I go home, then together with you, {c23.k25}..."
+ },
+ "s446:6": {
+  "src": "61ccbadda7",
+  "en": "(I don't want to trouble {c23.k25}... so...)"
+ },
+ "s446:7": {
+  "src": "11eb48f553",
+  "en": "I wonder what he's doing now. Maybe I'll look for him."
+ },
+ "s446:8": {
+  "src": "106a01413e",
+  "en": "Oh, is that maybe...?"
+ },
+ "s446:9": {
+  "src": "cf6512348c",
+  "en": "Tomorrow will probably be a fiercer battle than any before."
+ },
+ "s446:10": {
+  "src": "7e0b782140",
+  "en": "It is the end of the {w244}, after all. We have been prepared for it from the start."
+ },
+ "s446:11": {
+  "src": "89a4c6294b",
+  "en": "(Are they maybe planning for tomorrow? ...He looks busy.)"
+ },
+ "s446:12": {
+  "src": "5ad0bf569d",
+  "en": "That's a reassuring answer."
+ },
+ "s446:13": {
+  "src": "08256c3aef",
+  "en": "Then let me check the tides one last time before the night is over."
+ },
+ "s446:14": {
+  "src": "9166bfac2f",
+  "en": "You got it."
+ },
+ "s446:15": {
+  "src": "cba7c66745",
+  "en": "We need you to win this battle for us, whatever it takes."
+ },
+ "s446:16": {
+  "src": "bf74d9f747",
+  "en": "Maybe... I shouldn't bother him? {c23.k25} looks busy..."
+ },
+ "s446:17": {
+  "src": "436f299ce3",
+  "en": "And he wouldn't want me getting all friendly at a time like this..."
+ },
+ "s446:18": {
+  "src": "26aceaeaad",
+  "en": "I'll stop thinking about this and that."
+ },
+ "s446:19": {
+  "src": "7d8d22d11c",
+  "en": "{c23.k25} is focused on tomorrow's battle. I have to follow his example."
+ },
+ "s446:20": {
+  "src": "4dede237b3",
+  "en": "If I don't look ahead, I can't win tomorrow's battle."
+ },
+ "s446:21": {
+  "src": "0165258a6d",
+  "en": "(Oh, no...)"
+ },
+ "s446:22": {
+  "src": "f29c30e62c",
+  "en": "...Hm? Is that--?"
+ },
+ "s446:23": {
+  "src": "96fab84e8f",
+  "en": "(I knew he'd find me...)"
+ },
+ "s446:24": {
+  "src": "1c5a3027d7",
+  "en": "I'm sorry, I'll be stepping away for a bit."
+ },
+ "s446:25": {
+  "src": "271b537560",
+  "en": "Please go ahead, and start checking the sea charts."
+ },
+ "s446:26": {
+  "src": "4abd11a6e2",
+  "en": "Yes, sir!"
+ },
+ "s446:27": {
+  "src": "8dabbd8e29",
+  "en": "Then come over to our ship."
+ },
+ "s446:28": {
+  "src": "5499de1c48",
+  "en": "I'm sorry. It looks like I interrupted you..."
+ },
+ "s446:29": {
+  "src": "5d482bd516",
+  "en": "Hehe, a visit from a sweet young lady is welcome anytime."
+ },
+ "s446:30": {
+  "src": "78b74e90db",
+  "en": "Besides, I was just thinking that I wanted to talk with you, too."
+ },
+ "s446:31": {
+  "src": "47a9371c2d",
+  "en": "Huh? You, too, {c23.k25}? Really?"
+ },
+ "s446:32": {
+  "src": "99b95a9e1b",
+  "en": "Yes. We don't have much time left, either."
+ },
+ "s446:33": {
+  "src": "044751f211",
+  "en": "Tomorrow's battle will probably be the last one for you."
+ },
+ "s446:34": {
+  "src": "4f49e2aac0",
+  "en": "So tomorrow really will be the last battle."
+ },
+ "s446:35": {
+  "src": "66ef66a7b5",
+  "en": "Hehe, I can feel your determination, too."
+ },
+ "s446:36": {
+  "src": "86c5d69658",
+  "en": "You look even finer than usual today."
+ },
+ "s446:37": {
+  "src": "8f56c57e82",
+  "en": "And with such a {w476} to lead us..."
+ },
+ "s446:38": {
+  "src": "66271ca579",
+  "en": "I'm sure that we'll win tomorrow's battle, too."
+ },
+ "s446:39": {
+  "src": "16053eed67",
+  "en": "Yes, it's all right. If you believe in your own power, and fight, I'm sure that you can win."
+ },
+ "s446:40": {
+  "src": "79c14883a5",
+  "en": "Besides, if it comes to that, I'll protect you."
+ },
+ "s446:41": {
+  "src": "e65e331a53",
+  "en": "Yes, of course."
+ },
+ "s446:42": {
+  "src": "6ddaa55d8c",
+  "en": "Hehe, you really are cheerful."
+ },
+ "s446:43": {
+  "src": "9b3dab720c",
+  "en": "You always light the way for us, and show us the path that we should take."
+ },
+ "s446:44": {
+  "src": "61eb29129d",
+  "en": "With a {w479} like you, I'm sure that we can win tomorrow, too."
+ },
+ "s446:45": {
+  "src": "f440c4ab0a",
+  "en": "{c23.k25}... It puts me at ease to hear you say that."
+ },
+ "s446:46": {
+  "src": "1c61df0fe9",
+  "en": "I'm glad. I'm happy if I could be of help to you."
+ },
+ "s446:47": {
+  "src": "f4b49075c0",
+  "en": "But I may have to apologize to you."
+ },
+ "s446:48": {
+  "src": "03c67fa763",
+  "en": "I was the one who dragged you into this war."
+ },
+ "s446:49": {
+  "src": "56b610d1df",
+  "en": "Um... Is that so?"
+ },
+ "s446:50": {
+  "src": "82a9f28a9b",
+  "en": "It's true that you needed to fight the {w30}, too, but..."
+ },
+ "s446:51": {
+  "src": "0144d5b97f",
+  "en": "I was the one who asked you to fight alongside the {w245}."
+ },
+ "s446:52": {
+  "src": "249a5deca1",
+  "en": "You've truly done your best until now. Thank you."
+ },
+ "s446:53": {
+  "src": "3e1b2ea204",
+  "en": "I think it's amazing that you've fought your way this far."
+ },
+ "s446:54": {
+  "src": "6206e56bae",
+  "en": "It's not amazing..."
+ },
+ "s446:55": {
+  "src": "c29eb97798",
+  "en": "I was only doing all that I could for my own sake. It's not amazing at all."
+ },
+ "s446:56": {
+  "src": "8e3aa0447b",
+  "en": "Hehe, please have confidence."
+ },
+ "s446:57": {
+  "src": "d0bb6a45c2",
+  "en": "I'm sure that you'll win tomorrow's battle, and go home to your own world."
+ },
+ "s446:58": {
+  "src": "f286204c68",
+  "en": "My own world... That's right."
+ },
+ "s446:59": {
+  "src": "506aa036c7",
+  "en": "Yes, just as you wished."
+ },
+ "s446:60": {
+  "src": "55a797e4a0",
+  "en": "(Going home to my own world... also means parting from {c23.k25}.)"
+ },
+ "s446:61": {
+  "src": "fd7f1d33cc",
+  "en": "...Is it all right to leave something so important up to me?"
+ },
+ "s446:62": {
+  "src": "f5cedcdd8f",
+  "en": "Yes. I think that you'd give it more thought than I would, {c23.k25}."
+ },
+ "s446:63": {
+  "src": "a08a3fe6a8",
+  "en": "All right. Then please promise that you'll do as I say."
+ },
+ "s446:64": {
+  "src": "3b2ec867d9",
+  "en": "Of course it is."
+ },
+ "s446:65": {
+  "src": "1753dd9cab",
+  "en": "{c18}You should go home to your own world. --Alone."
+ },
+ "s446:66": {
+  "src": "ff5ace9521",
+  "en": "Because that is your world, and the place where you should be."
+ },
+ "s446:67": {
+  "src": "ed1990c373",
+  "en": "Huh?! You won't come with me, {c23.k25}?!"
+ },
+ "s446:68": {
+  "src": "ee1ed91195",
+  "en": "I have to stay here. So this is goodbye."
+ },
+ "s446:69": {
+  "src": "e262d76aab",
+  "en": "It may be hard, but you've fought your way this far."
+ },
+ "s446:70": {
+  "src": "f0d62ac930",
+  "en": "I believe that you can bear it."
+ },
+ "s446:71": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s446:72": {
+  "src": "8a8512d00d",
+  "en": "You wouldn't trouble me, would you?"
+ },
+ "s446:73": {
+  "src": "70093d0088",
+  "en": "(If I'm with him... it would be a bother for {c23.k25}...)"
+ },
+ "s446:74": {
+  "src": "3932eb6323",
+  "en": "...Okay. I understand."
+ },
+ "s446:75": {
+  "src": "13dc827b5f",
+  "en": "Thank you. I'm glad that you do."
+ },
+ "s446:76": {
+  "src": "745ba2e274",
+  "en": "I don't want you to go through any more pain than this."
+ },
+ "s446:77": {
+  "src": "c239cc649a",
+  "en": "{c18}Please let me be a memory."
+ },
+ "s446:78": {
+  "src": "0352e55160",
+  "en": "I'd be happy if you could call it a good one."
+ },
+ "s446:79": {
+  "src": "53e320aa15",
+  "en": "I'm happy. To know that you care for me so much."
+ },
+ "s446:80": {
+  "src": "cd0cceda09",
+  "en": "You almost win me over, too. You're a bad girl."
+ },
+ "s446:81": {
+  "src": "fc760ee837",
+  "en": "You mean that you'll go home to your own world if I'm with you?"
+ },
+ "s446:82": {
+  "src": "f972969a80",
+  "en": "W-Well... yes."
+ },
+ "s446:83": {
+  "src": "5287568d3c",
+  "en": "What matters to me is being together with you, {c23.k25}."
+ },
+ "s446:84": {
+  "src": "6d753e17c7",
+  "en": "...I see."
+ },
+ "s446:85": {
+  "src": "f63dc58032",
+  "en": "Hehe, I'm happy. To know that you care for me so much."
+ },
+ "s446:86": {
+  "src": "6bf3a943e9",
+  "en": "I'm going to--"
+ },
+ "s446:87": {
+  "src": "acad184307",
+  "en": "You mustn't, {c23.k21}."
+ },
+ "s446:88": {
+  "src": "7cfe239140",
+  "en": "Please don't think of painful things that put such a wrinkle between your brows."
+ },
+ "s446:89": {
+  "src": "622c177483",
+  "en": "Let's think of something more fun. Let me see..."
+ },
+ "s446:90": {
+  "src": "1f457e1d3d",
+  "en": "If I could go back to your own world with you, what would you like to do?"
+ },
+ "s446:91": {
+  "src": "b8741b9c51",
+  "en": "You, {c23.k25}... in my world?"
+ },
+ "s446:92": {
+  "src": "91ff29a98d",
+  "en": "Yes. Please tell me what you'd like to do most of all now."
+ },
+ "s446:93": {
+  "src": "6ee39fd14a",
+  "en": "If {c23.k25} came to my own world..."
+ },
+ "s446:94": {
+  "src": "1a58889d23",
+  "en": "If you ask me all of a sudden, I can't think of anything."
+ },
+ "s446:95": {
+  "src": "bb9a192bc0",
+  "en": "Hehe, I suppose not. But ever since you told me about your world..."
+ },
+ "s446:96": {
+  "src": "cf4993b329",
+  "en": "there have been so many things that I'd like to see."
+ },
+ "s446:97": {
+  "src": "d4279e00e4",
+  "en": "Towers so high that you have to look up at them, and carriages that move by a power you can't see..."
+ },
+ "s446:98": {
+  "src": "4db82170de",
+  "en": "There are many strange things that we don't have in this world, aren't there?"
+ },
+ "s446:99": {
+  "src": "9c45a1e6e9",
+  "en": "I didn't know you were that interested. I'll show you all of it."
+ },
+ "s446:100": {
+  "src": "2b6d040b21",
+  "en": "Thank you. I look forward to it."
+ },
+ "s446:101": {
+  "src": "42890b94f8",
+  "en": "I'll be showing you around soon, {c23.k25}. Once the war's over tomorrow..."
+ },
+ "s446:102": {
+  "src": "bee9c9d282",
+  "en": "Yes, tomorrow, the {w476}'s battle to set the {w475} right will be over."
+ },
+ "s446:103": {
+  "src": "d4c506e1e4",
+  "en": "Tomorrow will be the last time that I can see our lovely {w479} in action, too."
+ },
+ "s446:104": {
+  "src": "bc1b5be7ca",
+  "en": "I'm truly glad that I could be one of your {w480}."
+ },
+ "s446:105": {
+  "src": "b18b02bf82",
+  "en": "Because I can help you to fulfill your role as the {w479}, and go home to your own world."
+ },
+ "s446:106": {
+  "src": "d609ceb0e1",
+  "en": "...Benkei?"
+ },
+ "s446:107": {
+  "src": "d881c4e571",
+  "en": "...We have to do our best tomorrow. Whatever it takes."
+ },
+ "s446:108": {
+  "src": "7e606493ad",
+  "en": "Wh-What on earth are you going to do?"
+ },
+ "s446:109": {
+  "src": "3fc5da711a",
+  "en": "Hehe, are you afraid of me?"
+ },
+ "s446:110": {
+  "src": "cced04144a",
+  "en": "W-Well... um..."
+ },
+ "s446:111": {
+  "src": "58e6a513d4",
+  "en": "I'm not... afraid."
+ },
+ "s446:112": {
+  "src": "0c7bca349e",
+  "en": "Is that so?"
+ },
+ "s446:113": {
+  "src": "9dc99421f5",
+  "en": "Benkei, you've always helped me, and everyone else."
+ },
+ "s446:114": {
+  "src": "595652f23a",
+  "en": "...Maybe I have. To protect you, I'd do anything."
+ },
+ "s446:115": {
+  "src": "2a0ad23aea",
+  "en": "I'm sure that I'd do anything at all..."
+ },
+ "s446:116": {
+  "src": "9c6efb61d7",
+  "en": "Lord Benkei! Have you got a moment?"
+ },
+ "s446:117": {
+  "src": "3a7db4a893",
+  "en": "...Oh, it seems that I've kept the soldiers waiting too long."
+ },
+ "s446:118": {
+  "src": "f1ed7ac5f5",
+  "en": "I'm sorry that this is all the time I have to talk with you, but..."
+ },
+ "s446:119": {
+  "src": "a97ffafda9",
+  "en": "It's your work, so there's no helping it."
+ },
+ "s446:120": {
+  "src": "47a368eec2",
+  "en": "I have to get back now."
+ },
+ "s446:121": {
+  "src": "8469116a40",
+  "en": "Please rest properly, and get ready for tomorrow."
+ },
+ "s446:122": {
+  "src": "f4ac9dfa92",
+  "en": "It's the duty of anyone who goes into battle to get proper rest, too."
+ },
+ "s446:123": {
+  "src": "b4507b706e",
+  "en": "Okay. Well, good night, {c23.k25}."
+ },
+ "s446:124": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s446:125": {
+  "src": "cf217f8934",
+  "en": "{c23.k21}..."
+ },
+ "s446:126": {
+  "src": "59e849d7af",
+  "en": "Please wait. You're--"
+ },
+ "s446:127": {
+  "src": "f61bfd0da7",
+  "en": "Huh? {c23.k25}, what is it?"
+ },
+ "s446:128": {
+  "src": "4e94199a6e",
+  "en": "{c18}...No."
+ },
+ "s446:129": {
+  "src": "6c70698a40",
+  "en": "But wasn't there something that you wanted to say?"
+ },
+ "s446:130": {
+  "src": "ff1a13ad11",
+  "en": "No, it's nothing."
+ },
+ "s446:131": {
+  "src": "511c33d7e0",
+  "en": "The night wind is cold, so I only thought that you shouldn't let yourself get chilled. Good night."
+ },
+ "s446:132": {
+  "src": "64633a231d",
+  "en": "Good night."
+ },
+ "s446:133": {
+  "src": "e6e580e39b",
+  "en": "{c18}I'm a fool, too..."
+ },
+ "s446:134": {
+  "src": "b89afc593f",
+  "en": "Lord Benkei. The {w47} {w251} is nothing to sneeze at, either."
+ },
+ "s446:135": {
+  "src": "611841a676",
+  "en": "They've been saving it up until now, all right. In numbers alone, it's really something."
+ },
+ "s446:136": {
+  "src": "0640ffc459",
+  "en": "So {w278} has kept more than enough forces in reserve."
+ },
+ "s446:137": {
+  "src": "d41e325b04",
+  "en": "Enough to go on fighting, even after beating the {w244}..."
+ },
+ "s446:138": {
+  "src": "71c55464a3",
+  "en": "...He must mean to stir up one more storm."
+ },
+ "s446:139": {
+  "src": "36ac840db9",
+  "en": "Against {w395}... or against {c23.k23}?"
+ },
+ "s446:140": {
+  "src": "2a67e4bfd7",
+  "en": "Please go on looking into what {w47} is up to for a little longer."
+ },
+ "s446:141": {
+  "src": "4372e5db7c",
+  "en": "Aye."
+ },
+ "s446:142": {
+  "src": "f97c9bc383",
+  "en": "There really is no other way. I have to have her go home to her own world."
+ },
+ "s446:143": {
+  "src": "73ee88fc93",
+  "en": "{c23.k21}, will you... be angry?"
+ },
+ "s446:144": {
+  "src": "c73b23d24b",
+  "en": "If you'd be angry instead of crying, that would be better."
+ },
+ "s446:145": {
+  "src": "bc2a5b1f70",
+  "en": "You have to go home. You mustn't be here. ...I mustn't hesitate."
+ },
+ "s446:146": {
+  "src": "395456a85b",
+  "en": "Because I've decided to protect you, whatever means I have to use."
+ }
+}

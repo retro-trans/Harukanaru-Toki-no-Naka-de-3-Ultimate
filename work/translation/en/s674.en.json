@@ -1,0 +1,242 @@
+{
+ "s674:0": {
+  "src": "eb70d8788f",
+  "en": "Did something happen?"
+ },
+ "s674:1": {
+  "src": "a7590d9a07",
+  "en": "Do you know where everyone else went?"
+ },
+ "s674:2": {
+  "src": "d5e02ab178",
+  "en": "(Is he thinking about something? It'd be bad to bother him.)"
+ },
+ "s674:3": {
+  "src": "e323ab989a",
+  "en": "You're up to something again, aren't you?"
+ },
+ "s674:4": {
+  "src": "b9f1b615ac",
+  "en": "You're right. It's as if everything outside were far away."
+ },
+ "s674:5": {
+  "src": "517cc51f27",
+  "en": "You really aren't the same as usual, {c23.k24}."
+ },
+ "s674:6": {
+  "src": "c2684ac4eb",
+  "en": "It's so quiet... I can't hear anything but the rain."
+ },
+ "s674:7": {
+  "src": "ab911f21d6",
+  "en": "I haven't seen anyone. Did they all go out somewhere, I wonder?"
+ },
+ "s674:8": {
+  "src": "3d74cd69da",
+  "en": "Oh, {c23.k24}--"
+ },
+ "s674:9": {
+  "src": "ea6bf6c319",
+  "en": "(Hm? What's wrong, I wonder? He doesn't seem to be in good spirits...)"
+ },
+ "s674:10": {
+  "src": "48ed30aebc",
+  "en": "The others? Come to think of it, I haven't seen them, either."
+ },
+ "s674:11": {
+  "src": "54e9cbb705",
+  "en": "Maybe they all went to {c23.k23}'s mansion at {w337}."
+ },
+ "s674:12": {
+  "src": "782648b074",
+  "en": "Do you have some business that you need to go out for?"
+ },
+ "s674:13": {
+  "src": "7882163478",
+  "en": "No, it's raining hard today, so I won't go."
+ },
+ "s674:14": {
+  "src": "eb231adb14",
+  "en": "What a pity."
+ },
+ "s674:15": {
+  "src": "8a4cf817ea",
+  "en": "And I thought that it was a good chance for just the two of us to go out."
+ },
+ "s674:16": {
+  "src": "235109d57b",
+  "en": "Hehe, there you go again."
+ },
+ "s674:17": {
+  "src": "860790c958",
+  "en": "({c23.k24} seems to be back to his usual self. It looks like I don't have to worry.)"
+ },
+ "s674:18": {
+  "src": "74611ba186",
+  "en": "I'll try someone else."
+ },
+ "s674:19": {
+  "src": "ab8fa8f62d",
+  "en": "Oh, {c23.k21}. You were here?"
+ },
+ "s674:20": {
+  "src": "a366c05fe6",
+  "en": "It's rare for you not to notice, {c23.k24}."
+ },
+ "s674:21": {
+  "src": "a7d94bf7aa",
+  "en": "Did something... happen?"
+ },
+ "s674:22": {
+  "src": "e15fe9a4be",
+  "en": "What, you're so kind. Are you worried about me, by any chance?"
+ },
+ "s674:23": {
+  "src": "955c567997",
+  "en": "I am."
+ },
+ "s674:24": {
+  "src": "86637fa779",
+  "en": "--I see."
+ },
+ "s674:25": {
+  "src": "b2caaf8b70",
+  "en": "It's nice to have you be kind to me."
+ },
+ "s674:26": {
+  "src": "f5732d1327",
+  "en": "{c18}When you spoil me, it feels so good that I might melt away. {c19}"
+ },
+ "s674:27": {
+  "src": "a33de469b4",
+  "en": "{c23.k24}, is {w48} on your mind, by any chance?"
+ },
+ "s674:28": {
+  "src": "bd717add72",
+  "en": "Maybe... it is."
+ },
+ "s674:29": {
+  "src": "5e3125dc04",
+  "en": "When I think about myself, I can't separate it from {w48}."
+ },
+ "s674:30": {
+  "src": "199c6e9d66",
+  "en": "The me who's {w253} of {w48}, the me who's one of the {w480}, and the me who's with you."
+ },
+ "s674:31": {
+  "src": "53c9312390",
+  "en": "It'd be easy if all of them wished for the same thing."
+ },
+ "s674:32": {
+  "src": "b81e712c1b",
+  "en": "But even if they don't, I can't split my body in three."
+ },
+ "s674:33": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s674:34": {
+  "src": "34c9f95c31",
+  "en": "{c18}...It's quiet. There's only the sound of the rain, and your voice."
+ },
+ "s674:35": {
+  "src": "1d18aa3c9a",
+  "en": "{c18}On a day like this, it's as if there were only you and me in the whole world. {c19}"
+ },
+ "s674:36": {
+  "src": "f64b699496",
+  "en": "{c23.k24}...?"
+ },
+ "s674:37": {
+  "src": "80e5a796ad",
+  "en": "Haha... You're harsh. I guess I can't blame you for thinking so."
+ },
+ "s674:38": {
+  "src": "e0b7c41414",
+  "en": "It's easier that way, too."
+ },
+ "s674:39": {
+  "src": "da785d56ae",
+  "en": "There's no way that I'd worry about something for real, right?"
+ },
+ "s674:40": {
+  "src": "c18852bad3",
+  "en": "Be careful, princess. Most of the time, it's you that I'm up to something about."
+ },
+ "s674:41": {
+  "src": "0bd947f776",
+  "en": "Yeah, the rain keeps us apart from everything in this world."
+ },
+ "s674:42": {
+  "src": "745d003050",
+  "en": "It wouldn't be bad to stay like this forever, just the two of us."
+ },
+ "s674:43": {
+  "src": "84dfda5fb3",
+  "en": "That's because you're even cuter than usual."
+ },
+ "s674:44": {
+  "src": "70dcf4fd25",
+  "en": "I don't want to let you go. I want to lock you up in my arms like this."
+ },
+ "s674:45": {
+  "src": "c22e847996",
+  "en": "If only it would go on raining like this forever."
+ },
+ "s674:46": {
+  "src": "005edb699e",
+  "en": "Why?"
+ },
+ "s674:47": {
+  "src": "b2871f8c75",
+  "en": "Because then the heavenly maiden couldn't go back to the heavens, even if she got her robe of feathers."
+ },
+ "s674:48": {
+  "src": "4f0f65b745",
+  "en": "...{c23.k24}."
+ },
+ "s674:49": {
+  "src": "ef2d2823b1",
+  "en": "Sorry. You can forget it."
+ },
+ "s674:50": {
+  "src": "5b19a4fb07",
+  "en": "I don't want to trouble you or anything."
+ },
+ "s674:51": {
+  "src": "6b9bfaf2ac",
+  "en": "Oh, is everyone back?"
+ },
+ "s674:52": {
+  "src": "378728752c",
+  "en": "What a pity. And just when it was getting good."
+ },
+ "s674:53": {
+  "src": "53dcd1b8ae",
+  "en": "If I want to enjoy time with just the two of us, I'd better sneak in at night after all."
+ },
+ "s674:54": {
+  "src": "08929754a9",
+  "en": "Geez! {c23.k24}!"
+ },
+ "s674:55": {
+  "src": "7ebd46ed17",
+  "en": "I'll sneak in when I love you so much that I can't stop myself anymore."
+ },
+ "s674:56": {
+  "src": "eb44e264d1",
+  "en": "Think of me until then."
+ },
+ "s674:57": {
+  "src": "147e1daecf",
+  "en": "\"Forget me not, though we be as far apart as the clouds, until we meet again, as the moon comes round.\""
+ },
+ "s674:58": {
+  "src": "e681853af6",
+  "en": "...Okay?"
+ },
+ "s674:59": {
+  "src": "7c9146c554",
+  "en": "See you, then, princess."
+ }
+}

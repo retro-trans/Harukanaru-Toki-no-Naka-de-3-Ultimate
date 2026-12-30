@@ -1,0 +1,694 @@
+{
+ "s414:0": {
+  "src": "e52c08a767",
+  "en": "That was amazing, wasn't it? The {w553} concert. It was so powerful."
+ },
+ "s414:1": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s414:2": {
+  "src": "343bde0ad3",
+  "en": "But {c23.k29}, was it really all right for us to come here?"
+ },
+ "s414:3": {
+  "src": "c48408c574",
+  "en": "You said the other day that you wanted to come, did you not?"
+ },
+ "s414:4": {
+  "src": "6bb2c7290b",
+  "en": "Huh? Is it because I said so?"
+ },
+ "s414:5": {
+  "src": "a1201f7cb0",
+  "en": "...Hmm... Then maybe I made a little mistake..."
+ },
+ "s414:6": {
+  "src": "be943cf2f1",
+  "en": "I wanted us to go where you wanted to go today, Sensei."
+ },
+ "s414:7": {
+  "src": "c5e49bcfeb",
+  "en": "Is there anywhere else that I would want to go?"
+ },
+ "s414:8": {
+  "src": "e6a5fed5b1",
+  "en": "After the war ended, I came to the Priestess's world."
+ },
+ "s414:9": {
+  "src": "135e7ae158",
+  "en": "This world is where I came to in the end, after all the turnings of fate."
+ },
+ "s414:10": {
+  "src": "afd6feecf1",
+  "en": "It is an unknown, distant land, and yet it feels somehow dear. Is that because it is the world where the Priestess was born?"
+ },
+ "s414:11": {
+  "src": "036ae63e06",
+  "en": "{c23.k29}, look. It looks like there are some street performers over there."
+ },
+ "s414:12": {
+  "src": "e38f55190c",
+  "en": "In fate, repeated over and over, she grieved, and was sad, and lost her life."
+ },
+ "s414:13": {
+  "src": "e1dfa101b7",
+  "en": "Only such sights were burned into my eyes."
+ },
+ "s414:14": {
+  "src": "9f714b663d",
+  "en": "The Priestess is a girl, so young, who laughs so brightly."
+ },
+ "s414:15": {
+  "src": "8bb7ec6a96",
+  "en": "A {c23.k21} that I do not know, and a world that I do not know."
+ },
+ "s414:16": {
+  "src": "5227910b0a",
+  "en": "That I... do not know..."
+ },
+ "s414:17": {
+  "src": "7293680264",
+  "en": "Wow... But maybe even I could do that..."
+ },
+ "s414:18": {
+  "src": "c7d2ccff09",
+  "en": "Hey, {c23.k29}."
+ },
+ "s414:19": {
+  "src": "7a09808951",
+  "en": "...{c23.k29}...?"
+ },
+ "s414:20": {
+  "src": "51e1de0db2",
+  "en": "What is the matter?"
+ },
+ "s414:21": {
+  "src": "3f045f2ab0",
+  "en": "I mean, you aren't watching the performer, {c23.k29}, you're only looking over here..."
+ },
+ "s414:22": {
+  "src": "27b33c2d64",
+  "en": "When you keep staring at me... I feel kind of embarrassed."
+ },
+ "s414:23": {
+  "src": "dd513a4614",
+  "en": "I see. I will stop."
+ },
+ "s414:24": {
+  "src": "5c0f7fdc04",
+  "en": "Oh... but! It's not that I don't like it."
+ },
+ "s414:25": {
+  "src": "cc799527ae",
+  "en": "I'm just a little shy, or it's bad for my heart..."
+ },
+ "s414:26": {
+  "src": "f69bc7d834",
+  "en": "It's not that I want you to stop."
+ },
+ "s414:27": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s414:28": {
+  "src": "a16fe01dad",
+  "en": "...I-It's gotten kind of hot, hasn't it? That's strange, when it's night."
+ },
+ "s414:29": {
+  "src": "102dc20129",
+  "en": "Should I go and buy us something to drink?"
+ },
+ "s414:30": {
+  "src": "ae630eb18b",
+  "en": "{c23.k21}, what is that?"
+ },
+ "s414:31": {
+  "src": "8165fc1dfa",
+  "en": "\"That\"...?"
+ },
+ "s414:32": {
+  "src": "d601091400",
+  "en": "Oh, they're selling frozen yogurt."
+ },
+ "s414:33": {
+  "src": "3dd3f159fa",
+  "en": "It's a cold, refreshing sweet."
+ },
+ "s414:34": {
+  "src": "cff8a0e79d",
+  "en": "So it is a food of this world."
+ },
+ "s414:35": {
+  "src": "7b7edd856c",
+  "en": "...!"
+ },
+ "s414:36": {
+  "src": "b619663c8a",
+  "en": "I'll go and buy some."
+ },
+ "s414:37": {
+  "src": "1b7860487a",
+  "en": "Which one do you want?"
+ },
+ "s414:38": {
+  "src": "061ac75045",
+  "en": "I do not know what is good."
+ },
+ "s414:39": {
+  "src": "c6be75e073",
+  "en": "Choose the one that you think is good."
+ },
+ "s414:40": {
+  "src": "4de6988b86",
+  "en": "Let me... see..."
+ },
+ "s414:41": {
+  "src": "af31f261f9",
+  "en": "If it's yogurt, I think that mango would go well with it..."
+ },
+ "s414:42": {
+  "src": "0db0feead7",
+  "en": "But maybe rum raisin is more grown-up, and better for you, {c23.k29}."
+ },
+ "s414:43": {
+  "src": "e824517fd9",
+  "en": "\"Rum raisin\"?"
+ },
+ "s414:44": {
+  "src": "a44b63fb9b",
+  "en": "It's raisins, soaked in a drink called rum."
+ },
+ "s414:45": {
+  "src": "a036db30c0",
+  "en": "I'm sure it's good."
+ },
+ "s414:46": {
+  "src": "587a18b61e",
+  "en": "Very well."
+ },
+ "s414:48": {
+  "src": "eb81d2cc4d",
+  "en": "Welcome! What can I get you?"
+ },
+ "s414:49": {
+  "src": "7e5c262cb2",
+  "en": "I will have one rum raisin."
+ },
+ "s414:51": {
+  "src": "95f82ba70b",
+  "en": "Sure. That'll be four hundred yen."
+ },
+ "s414:52": {
+  "src": "3b1a130f32",
+  "en": "Oh, {c23.k29}, I'll..."
+ },
+ "s414:54": {
+  "src": "334f4ece9b",
+  "en": "Thank you very much!"
+ },
+ "s414:55": {
+  "src": "f37e3e7f65",
+  "en": "Eat it."
+ },
+ "s414:56": {
+  "src": "48e21a0868",
+  "en": "Huh? Me?"
+ },
+ "s414:57": {
+  "src": "ac1bed67c7",
+  "en": "But didn't you buy it for yourself, {c23.k29}...?"
+ },
+ "s414:58": {
+  "src": "8edbf57988",
+  "en": "You were hot, were you not?"
+ },
+ "s414:59": {
+  "src": "cca76793ee",
+  "en": "You should eat it before it melts."
+ },
+ "s414:60": {
+  "src": "47ebd96c0b",
+  "en": "Th-Thank you..."
+ },
+ "s414:61": {
+  "src": "bfdca48829",
+  "en": "It's cold and delicious..."
+ },
+ "s414:62": {
+  "src": "f39dfbd63d",
+  "en": "(But I'm not supposed to let him treat me today...)"
+ },
+ "s414:63": {
+  "src": "105c7b4f45",
+  "en": "I'm sorry, {c23.k29}."
+ },
+ "s414:64": {
+  "src": "5a41db3fe0",
+  "en": "I'm just going to the restroom for a bit."
+ },
+ "s414:65": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s414:66": {
+  "src": "d0745cc199",
+  "en": "(I want to surprise him, so I'm still keeping it a secret, but...)"
+ },
+ "s414:67": {
+  "src": "3e1f3299d5",
+  "en": "(today is {c23.k29}'s birthday.)"
+ },
+ "s414:68": {
+  "src": "f68e44fe3d",
+  "en": "Thank you, {c23.k21}."
+ },
+ "s414:69": {
+  "src": "971b1bbc1d",
+  "en": "Why do you grant my wishes so much?"
+ },
+ "s414:70": {
+  "src": "772dcf8500",
+  "en": "Because today is your birthday, {c23.k29}."
+ },
+ "s414:71": {
+  "src": "008a833436",
+  "en": "{c23.k21}... I love you..."
+ },
+ "s414:72": {
+  "src": "06362d44b3",
+  "en": "(...I don't think that it'd go that far, though.)"
+ },
+ "s414:73": {
+  "src": "549c8fa13d",
+  "en": "(I wanted to make {c23.k29} happy all day...)"
+ },
+ "s414:74": {
+  "src": "e90f64e19d",
+  "en": "(and then surprise him by wishing him a happy birthday.)"
+ },
+ "s414:75": {
+  "src": "bf07a4261e",
+  "en": "(It isn't really going the way I'd planned...)"
+ },
+ "s414:76": {
+  "src": "ef92645f0c",
+  "en": "Let's see, where's {c23.k29}?"
+ },
+ "s414:77": {
+  "src": "d5cb2d065d",
+  "en": "Ah..."
+ },
+ "s414:78": {
+  "src": "655014d861",
+  "en": "(I wonder what {c23.k29}'s looking at...)"
+ },
+ "s414:79": {
+  "src": "9ac562179a",
+  "en": "(Is it maybe that Ferris wheel?)"
+ },
+ "s414:80": {
+  "src": "cdc0710427",
+  "en": "{c23.k29}, sorry to keep you waiting."
+ },
+ "s414:81": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s414:82": {
+  "src": "75fceb9a68",
+  "en": "That's a really big Ferris wheel, isn't it?"
+ },
+ "s414:83": {
+  "src": "08e76a2586",
+  "en": "And it's so pretty when they light it up at night."
+ },
+ "s414:84": {
+  "src": "0710690644",
+  "en": "{c18}...Yes, that is true."
+ },
+ "s414:85": {
+  "src": "b8f16f513f",
+  "en": "{c18}...It is happiness given form, going around and around without end. {c19}"
+ },
+ "s414:86": {
+  "src": "bfb3cafe4b",
+  "en": "(Does {c23.k29} maybe like the Ferris wheel?)"
+ },
+ "s414:87": {
+  "src": "1a92765923",
+  "en": "(In that case...)"
+ },
+ "s414:88": {
+  "src": "9cc25dd278",
+  "en": "{c23.k29}, would you like to ride on it?"
+ },
+ "s414:89": {
+  "src": "5b40007ccf",
+  "en": "Inside... that wheel?"
+ },
+ "s414:90": {
+  "src": "d462cd9273",
+  "en": "There are lots of gondolas on it, right?"
+ },
+ "s414:91": {
+  "src": "e9effa3944",
+  "en": "You can get on if you go to the building under that Ferris wheel."
+ },
+ "s414:92": {
+  "src": "f35ff4392e",
+  "en": "I'm sure that the night view will be beautiful, too..."
+ },
+ "s414:93": {
+  "src": "3e303745d3",
+  "en": "Come on, let's go, {c23.k29}!"
+ },
+ "s414:94": {
+  "src": "ddd144e8ca",
+  "en": "...Yes. If that is what you wish."
+ },
+ "s414:96": {
+  "src": "e18851af2f",
+  "en": "Thank you very much for coming today--"
+ },
+ "s414:97": {
+  "src": "e5023ee22d",
+  "en": "Maybe it's been a while since I rode on a Ferris wheel."
+ },
+ "s414:98": {
+  "src": "cd1799a4f1",
+  "en": "My heart's kind of pounding."
+ },
+ "s414:99": {
+  "src": "758905bb98",
+  "en": "Yes."
+ },
+ "s414:100": {
+  "src": "181dde2d78",
+  "en": "(I'm glad. He looks happy. This was the right answer.)"
+ },
+ "s414:101": {
+  "src": "46bcde8f56",
+  "en": "That tall building that you can see over there is the one that we just came out of."
+ },
+ "s414:102": {
+  "src": "f4731ae09f",
+  "en": "Wow... They've lit up the sailing ship, too."
+ },
+ "s414:103": {
+  "src": "04259d949a",
+  "en": "It goes up little by little."
+ },
+ "s414:104": {
+  "src": "ec630d294d",
+  "en": "Yes, we'll be at the top soon."
+ },
+ "s414:105": {
+  "src": "0b27e8b149",
+  "en": "Once it gets to the very top, it goes around and down."
+ },
+ "s414:106": {
+  "src": "093aa8384b",
+  "en": "What happens after it goes down?"
+ },
+ "s414:107": {
+  "src": "bb5b1ee28b",
+  "en": "After it goes down? Um..."
+ },
+ "s414:108": {
+  "src": "c3493e8a5d",
+  "en": "We get out of this gondola..."
+ },
+ "s414:109": {
+  "src": "3acf09d6d7",
+  "en": "and that's the end of it."
+ },
+ "s414:110": {
+  "src": "d3f51bf545",
+  "en": "{c18}I see... ...Of course."
+ },
+ "s414:111": {
+  "src": "ef4b84cff8",
+  "en": "{c23.k29}?"
+ },
+ "s414:112": {
+  "src": "09acc2e34b",
+  "en": "A beginning and an end."
+ },
+ "s414:113": {
+  "src": "376b9373e6",
+  "en": "In the world of people, there is nothing that goes around forever. Never..."
+ },
+ "s414:114": {
+  "src": "deb9d9c2e3",
+  "en": "{c23.k29}, is that...?"
+ },
+ "s414:115": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s414:116": {
+  "src": "cc832687fe",
+  "en": "Did the Ferris wheel... stop?"
+ },
+ "s414:117": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s414:118": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s414:119": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s414:120": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s414:121": {
+  "src": "76843fe52d",
+  "en": "I wonder what happened. That's strange."
+ },
+ "s414:122": {
+  "src": "a48e7ce04c",
+  "en": "The lights are on, so it can't be a blackout."
+ },
+ "s414:123": {
+  "src": "e12cf4f144",
+  "en": "But it's all right. I'm sure it'll start again right away--"
+ },
+ "s414:124": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s414:125": {
+  "src": "ef4b84cff8",
+  "en": "{c23.k29}?"
+ },
+ "s414:126": {
+  "src": "a464b833e1",
+  "en": "I do not mind if it stays still."
+ },
+ "s414:127": {
+  "src": "5764faea30",
+  "en": "Huh? Why do you say that...?"
+ },
+ "s414:128": {
+  "src": "5019d8d99f",
+  "en": "You may think that I am saying something foolish."
+ },
+ "s414:129": {
+  "src": "0424971428",
+  "en": "In the spiral of fate that went around and around..."
+ },
+ "s414:130": {
+  "src": "c918b12ab0",
+  "en": "Life and death, repeated in that world."
+ },
+ "s414:131": {
+  "src": "925234f25e",
+  "en": "It was also a place where endless meetings with you were promised."
+ },
+ "s414:132": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s414:133": {
+  "src": "8ad6379d37",
+  "en": "Ever since I came to this world that I do not know, there has been a thought that crosses my mind."
+ },
+ "s414:134": {
+  "src": "ff81b7a20d",
+  "en": "You gained a future where you do not lose your life."
+ },
+ "s414:135": {
+  "src": "000bbce24f",
+  "en": "But... what will become of what lies ahead?"
+ },
+ "s414:136": {
+  "src": "9b3c1eadec",
+  "en": "Now that I am freed from that eternal spiral, I cannot see the future."
+ },
+ "s414:137": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s414:138": {
+  "src": "50ec7446ee",
+  "en": "There is no way to stop time."
+ },
+ "s414:139": {
+  "src": "4256db070d",
+  "en": "Even so, somewhere in my heart, I wish for it."
+ },
+ "s414:140": {
+  "src": "6189a6c231",
+  "en": "That time would stop."
+ },
+ "s414:141": {
+  "src": "71b30ce50a",
+  "en": "{c23.k29}, are you maybe...?"
+ },
+ "s414:142": {
+  "src": "91200d0a50",
+  "en": "Are you afraid? Of going on to the future ahead?"
+ },
+ "s414:143": {
+  "src": "004741b03b",
+  "en": "The time that I spend with you is too happy."
+ },
+ "s414:144": {
+  "src": "095446e506",
+  "en": "I should have been used to loss..."
+ },
+ "s414:145": {
+  "src": "013a696d5c",
+  "en": "{c18}If, in time, I should lose you someday..."
+ },
+ "s414:146": {
+  "src": "5a6c377d5f",
+  "en": "what will I do then?"
+ },
+ "s414:147": {
+  "src": "bb4a751370",
+  "en": "At the end of a fate that I cannot see--"
+ },
+ "s414:148": {
+  "src": "8d3cf66b31",
+  "en": "{c23.k29}, I can see it. The future ahead."
+ },
+ "s414:149": {
+  "src": "e6767316a2",
+  "en": "{c19}{c23.k21}...?"
+ },
+ "s414:150": {
+  "src": "484ea1244d",
+  "en": "I don't know everything in the future, but there's one thing I do know."
+ },
+ "s414:151": {
+  "src": "0e4ce61bf9",
+  "en": "The future where you and I are always together, {c23.k29}."
+ },
+ "s414:152": {
+  "src": "65d5f7ea7a",
+  "en": "I know it."
+ },
+ "s414:153": {
+  "src": "2adaa14221",
+  "en": "You are..."
+ },
+ "s414:154": {
+  "src": "903b400395",
+  "en": "So it's all right."
+ },
+ "s414:155": {
+  "src": "5b4a839e1a",
+  "en": "Even if you can't see it, {c23.k29}, I'll take you there."
+ },
+ "s414:156": {
+  "src": "e22db06854",
+  "en": "I'll hold your hand, like this. To a future where the two of us can be together."
+ },
+ "s414:157": {
+  "src": "ecb5b431f8",
+  "en": "It is warm. The warmth of your hand... The proof that you are alive."
+ },
+ "s414:158": {
+  "src": "8fc47131cb",
+  "en": "What was I afraid of?"
+ },
+ "s414:159": {
+  "src": "55ceb4fb50",
+  "en": "{c23.k21}... If you say so..."
+ },
+ "s414:160": {
+  "src": "c2f343d6f3",
+  "en": "If it is the future that you seek, then I..."
+ },
+ "s414:161": {
+  "src": "76c73a2fe0",
+  "en": "can believe in it. I will not let go of this hand."
+ },
+ "s414:162": {
+  "src": "1738f7ca67",
+  "en": "Oh..."
+ },
+ "s414:163": {
+  "src": "c9e865c792",
+  "en": "It seems to have started to move."
+ },
+ "s414:164": {
+  "src": "5640932ec5",
+  "en": "Yeah, let's."
+ },
+ "s414:165": {
+  "src": "f51fb18159",
+  "en": "(And it was just getting good, too...)"
+ },
+ "s414:166": {
+  "src": "092801cb15",
+  "en": "Oh!"
+ },
+ "s414:167": {
+  "src": "0eef8d7ff6",
+  "en": "Oh, no, I was going to say it when we got to the top of the Ferris wheel."
+ },
+ "s414:168": {
+  "src": "db8ba65c09",
+  "en": "Say what?"
+ },
+ "s414:169": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s414:170": {
+  "src": "0775d66e7a",
+  "en": "{c23.k29}, happy birthday!"
+ },
+ "s414:171": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s414:172": {
+  "src": "304ba06089",
+  "en": "Were you trying to celebrate the day that I was born?"
+ },
+ "s414:173": {
+  "src": "a62ec2b8be",
+  "en": "Yes. It's an important day, after all."
+ },
+ "s414:174": {
+  "src": "9954f74b00",
+  "en": "Let's celebrate it together next year, too, and the year after that, always."
+ },
+ "s414:175": {
+  "src": "9972b1db67",
+  "en": "I see..."
+ },
+ "s414:176": {
+  "src": "c6069e2db6",
+  "en": "Thank you. It is the greatest of blessings."
+ }
+}

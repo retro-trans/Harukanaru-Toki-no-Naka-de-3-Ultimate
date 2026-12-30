@@ -1,0 +1,214 @@
+{
+ "s195:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s195:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s195:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s195:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s195:4": {
+  "src": "18abead580",
+  "en": "Common B, Chapter 7"
+ },
+ "s195:5": {
+  "src": "73ccce8675",
+  "en": "Atsumori, Chapter 7"
+ },
+ "s195:6": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s195:7": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s195:8": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s195:9": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s195:10": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s195:11": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s195:12": {
+  "src": "1f36958c60",
+  "en": "What kind of place is {w103}?"
+ },
+ "s195:13": {
+  "src": "2504ebaeca",
+  "en": "What kind of place is {w104}?"
+ },
+ "s195:14": {
+  "src": "72308a8d75",
+  "en": "What kind of place is {w105}?"
+ },
+ "s195:15": {
+  "src": "f67b6edf64",
+  "en": "What kind of place is {w106}?"
+ },
+ "s195:16": {
+  "src": "bba949a128",
+  "en": "We came to {w50}."
+ },
+ "s195:17": {
+  "src": "6c3e0cec3d",
+  "en": "{w103} is where the {w244} army was defeated by the {w245} army of Kiso."
+ },
+ "s195:18": {
+  "src": "a5820ed8a7",
+  "en": "It seems that the general of the {w244} army then was that same {w17}."
+ },
+ "s195:19": {
+  "src": "080a7db8ab",
+  "en": "It looks like the {w244} are trying to bring back {w30} somewhere on this mountain."
+ },
+ "s195:20": {
+  "src": "400f07132d",
+  "en": "A lot of people were lost in that battle, you know..."
+ },
+ "s195:21": {
+  "src": "94527f3faf",
+  "en": "There may be a lot of souls who died bearing a grudge, and are still wandering these mountains."
+ },
+ "s195:22": {
+  "src": "f082729c9c",
+  "en": "No... They have to suffer even after they've died?"
+ },
+ "s195:23": {
+  "src": "2d0e651fab",
+  "en": "That's just too sad."
+ },
+ "s195:24": {
+  "src": "d275d3e71a",
+  "en": "{c23.k21}, you can save them."
+ },
+ "s195:25": {
+  "src": "1c89200940",
+  "en": "Please... will you not seal them?"
+ },
+ "s195:26": {
+  "src": "94bd25a0c0",
+  "en": "I ask it of you, as one of the same clan..."
+ },
+ "s195:27": {
+  "src": "936cb0afa0",
+  "en": "I understand. Let's go around and seal as many of the {w30} as we can."
+ },
+ "s195:28": {
+  "src": "bb752f8298",
+  "en": "I am grateful... I, too, will do all that I can."
+ },
+ "s195:29": {
+  "src": "44192a659f",
+  "en": "But where are the {w244} who are trying to make {w30}?"
+ },
+ "s195:30": {
+  "src": "a5e36c2712",
+  "en": "In mountains like these, I haven't the faintest idea..."
+ },
+ "s195:31": {
+  "src": "943c43d39a",
+  "en": "Let us go."
+ },
+ "s195:32": {
+  "src": "a5586bd936",
+  "en": "{c23.k29}?!"
+ },
+ "s195:33": {
+  "src": "b89104df67",
+  "en": "If we have no idea, then we can only search everywhere. You must not hesitate."
+ },
+ "s195:34": {
+  "src": "1c9186806c",
+  "en": "Everywhere?"
+ },
+ "s195:35": {
+  "src": "b3d11857b1",
+  "en": "I understand, {c23.k29}."
+ },
+ "s195:36": {
+  "src": "ea22f519ce",
+  "en": "If we're to search the whole area of {w50}... there's {w103}, {w104}, and {w105}."
+ },
+ "s195:37": {
+  "src": "a7c20d938b",
+  "en": "It's a little far, but let's look as far as {w106} in the east, just to be sure."
+ },
+ "s195:38": {
+  "src": "da1278be12",
+  "en": "I see, so we just have to go to all of those."
+ },
+ "s195:39": {
+  "src": "cc393769f5",
+  "en": "{c23.k21}, let's go to {w103}. I am sure that something good is waiting."
+ },
+ "s195:40": {
+  "src": "b1c62f4d19",
+  "en": "The places to go next are {w103},"
+ },
+ "s195:41": {
+  "src": "52c7f9af57",
+  "en": "{w104},"
+ },
+ "s195:42": {
+  "src": "94b5171b3d",
+  "en": "{w105},"
+ },
+ "s195:43": {
+  "src": "c5ace6f077",
+  "en": "and {w106}. Let's go around those four."
+ },
+ "s195:44": {
+  "src": "ef74ed6c2c",
+  "en": "It looks like we'll have to go to a lot of places..."
+ },
+ "s195:45": {
+  "src": "3b2d8f7eed",
+  "en": "In our world, I think it was on the border of Ishikawa and Toyama."
+ },
+ "s195:46": {
+  "src": "fd86f7e6f3",
+  "en": "In this world, that would be the border of {w279} and {w280}, wouldn't it?"
+ },
+ "s195:47": {
+  "src": "2d5802efc7",
+  "en": "Yes, that's right. You've really gotten used to things here, {c23.k26}."
+ },
+ "s195:48": {
+  "src": "35c736a5f1",
+  "en": "It is where the main camp of the {w244} stood in the battle of {w103}."
+ },
+ "s195:49": {
+  "src": "5abb6bee87",
+  "en": "It is where many soldiers of the {w244} were driven over the edge of the valley in battle, and lost their lives."
+ },
+ "s195:50": {
+  "src": "5b714badff",
+  "en": "Maybe there was no helping it, since it was war, but it's a cruel thing."
+ },
+ "s195:51": {
+  "src": "457164fc69",
+  "en": "They say it's a mound for a woman warrior who was killed protecting {w281}."
+ },
+ "s195:52": {
+  "src": "8c5b4e4009",
+  "en": "You really do know all about it when it concerns a woman."
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "s664:0": {
+  "src": "b6efd4031c",
+  "en": "Hey, are you all right?!"
+ },
+ "s664:1": {
+  "src": "9947995fc6",
+  "en": "I can still fight! Let's keep at it."
+ },
+ "s664:2": {
+  "src": "a10fe15191",
+  "en": "{c23.k36}! Using the power of {w25} isn't fair!"
+ },
+ "s664:3": {
+  "src": "fe5b770c2a",
+  "en": "Why do you know so many things?"
+ },
+ "s664:4": {
+  "src": "56391bf941",
+  "en": "We were just one step away. What a shame."
+ },
+ "s664:5": {
+  "src": "16dac6158d",
+  "en": "You were hit by {c23.k36}'s curse. Are you all right?"
+ },
+ "s664:6": {
+  "src": "be7a83ffb0",
+  "en": "...There's no one here. Did {c23.k36} run away, I wonder?"
+ },
+ "s664:7": {
+  "src": "deb39b2117",
+  "en": "--He'd run away? That can't be..."
+ },
+ "s664:8": {
+  "src": "aa6a2b742e",
+  "en": "There!"
+ },
+ "s664:9": {
+  "src": "7708ac61dd",
+  "en": "Oh, you're first-class at running away, at least. Then how about this?"
+ },
+ "s664:10": {
+  "src": "ff961149f7",
+  "en": "The fire's so big-- It can't be. In that pot just now was..."
+ },
+ "s664:11": {
+  "src": "a315da598e",
+  "en": "I filled it with kusouzu. It goes up in one burst."
+ },
+ "s664:12": {
+  "src": "03bdc7ab07",
+  "en": "Good grief, what a noisy visit."
+ },
+ "s664:13": {
+  "src": "369f8343d2",
+  "en": "Like father, like son, is it, {w386}?"
+ },
+ "s664:14": {
+  "src": "2cbc8e394d",
+  "en": "{c23.k21}, stand back. ...He has something... very strong."
+ },
+ "s664:15": {
+  "src": "166098bcb5",
+  "en": "Who's this...?"
+ },
+ "s664:16": {
+  "src": "8f58f08928",
+  "en": "This child is {c23.k36}."
+ },
+ "s664:17": {
+  "src": "9886d55684",
+  "en": "Oh...? That's a monster for you. You've patched yourself up nicely."
+ },
+ "s664:18": {
+  "src": "929f506c81",
+  "en": "Do you not understand? You came here to look for me, did you not?"
+ },
+ "s664:19": {
+  "src": "da68eb9026",
+  "en": "In the end, humans can only measure things by human measures."
+ },
+ "s664:20": {
+  "src": "a6aa984e2b",
+  "en": "I suppose that you can never fathom the greatness of one who has gone beyond human."
+ },
+ "s664:21": {
+  "src": "bb02ea108b",
+  "en": "Hmm... So that's how it is..."
+ },
+ "s664:22": {
+  "src": "1470ab4d5f",
+  "en": "Huh, how what is? What about this child?"
+ },
+ "s664:23": {
+  "src": "c64308ae7f",
+  "en": "So you're {w13}."
+ },
+ "s664:24": {
+  "src": "c390606427",
+  "en": "Indeed, I am the head of the {w244} clan."
+ },
+ "s664:25": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s664:26": {
+  "src": "9b34886252",
+  "en": "Your father once challenged me, and was defeated."
+ },
+ "s664:27": {
+  "src": "cf24eac8c4",
+  "en": "Will the son commit the same folly? You do not know how to learn."
+ },
+ "s664:28": {
+  "src": "6102396ac5",
+  "en": "That's big talk, when you were so scared of us that you ran and hid."
+ },
+ "s664:29": {
+  "src": "236413139d",
+  "en": "Are you afraid of the crimson flames, Mr. Metal {w30}?"
+ },
+ "s664:30": {
+  "src": "6e87410935",
+  "en": "Kuku... Hahahaha!! Your spirit, at least, is good, {c23.k24}!"
+ },
+ "s664:31": {
+  "src": "997d46c879",
+  "en": "But I have already gained the power of {w25}."
+ },
+ "s664:32": {
+  "src": "455552850e",
+  "en": "What overcomes what among the {w471} means nothing anymore!! Behold, the power of {w25}!"
+ },
+ "s664:33": {
+  "src": "3be9d9362c",
+  "en": "Is it only your mouth that is quick?"
+ },
+ "s664:34": {
+  "src": "beeb5420fc",
+  "en": "As long as I have {w241}, the likes of you have no chance of winning!"
+ },
+ "s664:35": {
+  "src": "6833c36498",
+  "en": "Ngh..."
+ },
+ "s664:36": {
+  "src": "a0b8b0f3a5",
+  "en": "{c23.k24}!! What do I do?"
+ },
+ "s664:37": {
+  "src": "92b877d506",
+  "en": "Oh, can you still move in the midst of this whirl of curses?"
+ },
+ "s664:38": {
+  "src": "305062f1f1",
+  "en": "{c23.k21}, how stubborn you are."
+ },
+ "s664:39": {
+  "src": "5306a8b3b0",
+  "en": "But that, too, is over. This whelp will die!"
+ },
+ "s664:40": {
+  "src": "d80612d994",
+  "en": "Hehe, how proud he was, as if the flames were his own."
+ },
+ "s664:41": {
+  "src": "8515e00ae4",
+  "en": "Then I shall finish him with this sword, which mows down burning flames."
+ },
+ "s664:42": {
+  "src": "4e87ae1ce5",
+  "en": "Filled to the brim with the power of yang, this-- {c27.k351}!!"
+ },
+ "s664:43": {
+  "src": "689470a6d2",
+  "en": "(All right! He took out {c27.k351}!)"
+ },
+ "s664:44": {
+  "src": "5134756be2",
+  "en": "I won't let you do that!"
+ },
+ "s664:45": {
+  "src": "60feb3668d",
+  "en": "You let your guard down, {c23.k36}!!"
+ },
+ "s664:46": {
+  "src": "40f9f7bb7e",
+  "en": "Little girl! The likes of you, with {c27.k351}...!"
+ },
+ "s664:47": {
+  "src": "0df4e0a51e",
+  "en": "Undo the curse! Or else..."
+ },
+ "s664:48": {
+  "src": "be15628e10",
+  "en": "What?! What is this?!"
+ },
+ "s664:49": {
+  "src": "d5ae9a7337",
+  "en": "The sword's-- hot... It's resonating..."
+ },
+ "s664:50": {
+  "src": "1f6b081842",
+  "en": "It's ringing out-- It's singing loud and clear!"
+ },
+ "s664:51": {
+  "src": "5134756be2",
+  "en": "I won't let you do that!"
+ },
+ "s664:52": {
+  "src": "40f9f7bb7e",
+  "en": "Little girl! The likes of you, with {c27.k351}...!"
+ },
+ "s664:53": {
+  "src": "0df4e0a51e",
+  "en": "Undo the curse! Or else..."
+ },
+ "s664:54": {
+  "src": "be15628e10",
+  "en": "What?! What is this?!"
+ },
+ "s664:55": {
+  "src": "55298ecd06",
+  "en": "The sword's hot. It's resonating... It's singing loud and clear!"
+ },
+ "s664:56": {
+  "src": "3e09fa2ab2",
+  "en": "{c23.k36}, prepare yourself!"
+ },
+ "s664:57": {
+  "src": "896cbf2b21",
+  "en": "I see... Just raise {c27.k351} high like that!"
+ },
+ "s664:58": {
+  "src": "961e5ee52a",
+  "en": "Gyaaaaah!"
+ },
+ "s664:59": {
+  "src": "c9027c1d68",
+  "en": "All right! We sealed off {c23.k36}'s power. Let's seal him!"
+ },
+ "s664:60": {
+  "src": "40b4901283",
+  "en": "{c23.k36}, are you all right?"
+ },
+ "s664:61": {
+  "src": "d463e76a22",
+  "en": "Do not come here, {c23.k33}!"
+ },
+ "s664:62": {
+  "src": "a90aaf9434",
+  "en": "{c23.k36}... What are you...?"
+ },
+ "s664:63": {
+  "src": "eb585380fe",
+  "en": "{c23.k21}, draw your sword. Let's settle this in front of {c23.k36}..."
+ },
+ "s664:64": {
+  "src": "99e6777749",
+  "en": "No, {c23.k33}! Will you not listen to your father? Fall back with me now!"
+ },
+ "s664:65": {
+  "src": "5477e76b02",
+  "en": "{c23.k21} breathed a strange power into {c27.k351}. We are at too great a disadvantage now."
+ },
+ "s664:66": {
+  "src": "12014156fb",
+  "en": "The whole clan will meet them at {w55} with all its might. Do you understand?!"
+ },
+ "s664:67": {
+  "src": "544fc9c004",
+  "en": "--Yes, my lord."
+ },
+ "s664:68": {
+  "src": "bf3bf1703b",
+  "en": "...Come after me, {c23.k21}."
+ },
+ "s664:69": {
+  "src": "97cd990137",
+  "en": "Give me a good time at {w55}, for real this time. I'll be waiting for you..."
+ },
+ "s664:70": {
+  "src": "735d99becd",
+  "en": "Kuuugh! What on earth is this...?"
+ },
+ "s664:71": {
+  "src": "f5412c4b2f",
+  "en": "The energy of {c27.k351}... would harm me...?! Curse you, how vexing!!"
+ },
+ "s664:72": {
+  "src": "f0481a24e0",
+  "en": "{c23.k21}, the whole clan will meet you at {w55} with all its might."
+ },
+ "s664:73": {
+  "src": "663ee695df",
+  "en": "Next time, it will not go like this!"
+ },
+ "s664:74": {
+  "src": "b1154f66ee",
+  "en": "What's this? For all his big talk, he sure runs away fast."
+ },
+ "s664:75": {
+  "src": "defb0eab61",
+  "en": "--Ngh... Ugh..."
+ },
+ "s664:76": {
+  "src": "7b3a73dfee",
+  "en": "What's wrong, {c23.k28}?"
+ },
+ "s664:77": {
+  "src": "b109fec898",
+  "en": "Forgive me, {c23.k21}. Please, put the sword away."
+ },
+ "s664:78": {
+  "src": "034fbeb520",
+  "en": "The yang energy of that sword... is too strong..."
+ },
+ "s664:79": {
+  "src": "0366516c1e",
+  "en": "Whoops, hurry up and give me {c27.k351}."
+ },
+ "s664:80": {
+  "src": "4f21114f44",
+  "en": "The yang energy of that sword is harsh even for normal people."
+ },
+ "s664:81": {
+  "src": "0cace1fbc4",
+  "en": "Yang energy? There's yang energy in this sword?"
+ },
+ "s664:82": {
+  "src": "0878fb9bee",
+  "en": "Yeah, {c27.k351} is a sword that hides the power to cut open, and the power to smash."
+ },
+ "s664:83": {
+  "src": "e1b0dc49b2",
+  "en": "And the power of {w10} that you have is a power of yang, too."
+ },
+ "s664:84": {
+  "src": "177a7a073f",
+  "en": "Because you are my {w479}. Your power is the power to go forward, the power to change."
+ },
+ "s664:85": {
+  "src": "0c18e18a50",
+  "en": "The two yang energies came together, and an explosive power came out that even {c23.k36} never imagined."
+ },
+ "s664:86": {
+  "src": "54ed36ab81",
+  "en": "He took in strong yang energy, and the balance of his {w320} collapsed."
+ },
+ "s664:87": {
+  "src": "727b054ec2",
+  "en": "Even {c23.k36} cannot go against the flow of the energies in his own body."
+ },
+ "s664:88": {
+  "src": "d0716005ff",
+  "en": "I was saved because you snatched {c27.k351} away for me."
+ },
+ "s664:89": {
+  "src": "d3313c2698",
+  "en": "You did well."
+ },
+ "s664:90": {
+  "src": "544c344eda",
+  "en": "I was just desperate. I'm glad that it worked. But..."
+ },
+ "s664:91": {
+  "src": "e3cd50a5ec",
+  "en": "Didn't I ever tell you? I'm a priest, you know, for what it's worth."
+ },
+ "s664:92": {
+  "src": "0e24ae83a6",
+  "en": "I see. You're the {w386}, so you serve the gods of {w48}, don't you?"
+ },
+ "s664:93": {
+  "src": "d18e11d235",
+  "en": "The only human that I'd serve is a cute princess, though."
+ },
+ "s664:94": {
+  "src": "0a59ac5ff0",
+  "en": "We've cornered them this far. I won't let them get away next time."
+ },
+ "s664:95": {
+  "src": "e3066a901d",
+  "en": "Right, {c23.k21}?"
+ },
+ "s664:96": {
+  "src": "c7abc6bc3a",
+  "en": "Yeah, next time for sure."
+ },
+ "s664:97": {
+  "src": "66402dd114",
+  "en": "Yeah, I'm a little... numb, I guess."
+ },
+ "s664:98": {
+  "src": "8a55f8bf66",
+  "en": "Will you rub me gently?"
+ },
+ "s664:99": {
+  "src": "ef49881c5b",
+  "en": "Geez... You idiot! I shouldn't have worried about you!"
+ },
+ "s664:100": {
+  "src": "9d8c9bc8a0",
+  "en": "...He said that we'd settle things at {w55}, didn't he?"
+ },
+ "s664:101": {
+  "src": "74ceab2700",
+  "en": "Yeah, let's go."
+ },
+ "s664:102": {
+  "src": "7c55063006",
+  "en": "To beat him, win the war, and hold a grand banquet!"
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "s560:0": {
+  "src": "68687e0ccb",
+  "en": "It's okay, {c23.k27}."
+ },
+ "s560:1": {
+  "src": "67f173dffc",
+  "en": "Don't suffer anymore."
+ },
+ "s560:2": {
+  "src": "61ac9fc92f",
+  "en": "(I'll believe in {c23.k27} to the end.)"
+ },
+ "s560:3": {
+  "src": "9eda115d8c",
+  "en": "I've been waiting... {c23.k21}."
+ },
+ "s560:4": {
+  "src": "a3051d6b89",
+  "en": "{w14}..."
+ },
+ "s560:5": {
+  "src": "43e00321f9",
+  "en": "I thought that I could meet you if I waited here..."
+ },
+ "s560:6": {
+  "src": "a6d29f8c96",
+  "en": "I've been looking forward to it. Now... draw your sword."
+ },
+ "s560:7": {
+  "src": "1e485fbee1",
+  "en": "Fighting now won't change the {w244}'s fate, will it?"
+ },
+ "s560:8": {
+  "src": "7de61981ee",
+  "en": "Heh, the {w244}'s fate? You think that I'm fighting for something like that?"
+ },
+ "s560:9": {
+  "src": "59dcc85588",
+  "en": "The {w244} will be destroyed. I've known that for a long time."
+ },
+ "s560:10": {
+  "src": "a00ba8032a",
+  "en": "I only want a fight that I can enjoy."
+ },
+ "s560:11": {
+  "src": "d19d4a902b",
+  "en": "The way you handle your sword is fierce, and beautiful, like a dream."
+ },
+ "s560:12": {
+  "src": "f06c44dfe7",
+  "en": "What satisfies me... is the time I spend with you."
+ },
+ "s560:13": {
+  "src": "c4ec710a3c",
+  "en": "Now, that's enough talk. Let's enjoy ourselves..."
+ },
+ "s560:14": {
+  "src": "4eb31b31fd",
+  "en": "Show me a hot fight... of life or death."
+ },
+ "s560:15": {
+  "src": "df7129053f",
+  "en": "I was wrong about you... I thought you'd amuse me more..."
+ },
+ "s560:16": {
+  "src": "6df1eca804",
+  "en": "...So you weren't the one to satisfy me, huh...?"
+ },
+ "s560:17": {
+  "src": "585ba32ede",
+  "en": "...See you, Lady {w479}."
+ },
+ "s560:18": {
+  "src": "031c96fc39",
+  "en": "...{c23.k33}... Are you satisfied with this?"
+ },
+ "s560:19": {
+  "src": "3e5cc166ab",
+  "en": "...Yes, of course. It's been a long time since I was this satisfied."
+ },
+ "s560:20": {
+  "src": "9c69d10676",
+  "en": "I had fun... {c23.k21}."
+ },
+ "s560:21": {
+  "src": "5ea186d386",
+  "en": "{c18}It's enough... I've seen enough. Of war... and blood... and death..."
+ },
+ "s560:22": {
+  "src": "248fd7a852",
+  "en": "W-Wait a second! What are you going to do?"
+ },
+ "s560:23": {
+  "src": "a9bb79ccb1",
+  "en": "{c23.k34}, sitting there in {w47}... I've no wish to see the likes of him..."
+ },
+ "s560:24": {
+  "src": "972d19ecad",
+  "en": "...See you."
+ },
+ "s560:25": {
+  "src": "21fe02b836",
+  "en": "...! ..."
+ },
+ "s560:26": {
+  "src": "51c03991c4",
+  "en": "Did he mean to throw himself into the sea... from the start?"
+ },
+ "s560:27": {
+  "src": "cc4b390f73",
+  "en": "Not for his clan... not for anyone, but satisfied with only fighting..."
+ },
+ "s560:28": {
+  "src": "dffe35f17b",
+  "en": "I... don't understand it."
+ },
+ "s560:29": {
+  "src": "1dc1f455e5",
+  "en": "You're... right..."
+ },
+ "s560:30": {
+  "src": "a1b9284488",
+  "en": "{c23.k21}... That ship. It is running away-- it is going west."
+ },
+ "s560:31": {
+  "src": "ded45347f2",
+  "en": "Is it not a {w244} ship?"
+ },
+ "s560:32": {
+  "src": "7e58cbc099",
+  "en": "Is it {w249}?!"
+ },
+ "s560:33": {
+  "src": "92137f2129",
+  "en": "There should be nowhere to flee to west of here."
+ },
+ "s560:34": {
+  "src": "29df5c81cc",
+  "en": "If we let him get away here and now, it won't be settled. After him!!"
+ },
+ "s560:35": {
+  "src": "a7af02b01d",
+  "en": "There is no need for that. We shall capture it."
+ },
+ "s560:36": {
+  "src": "b8391d88af",
+  "en": "{c23.k35}. Thank you very--"
+ },
+ "s560:37": {
+  "src": "365082f76c",
+  "en": "Never mind that... {c23.k27}."
+ },
+ "s560:38": {
+  "src": "2784916764",
+  "en": "{c18}..."
+ },
+ "s560:39": {
+  "src": "2c8890a7a7",
+  "en": "Surely it is not that you have not read... {c23.k34}'s letter?"
+ },
+ "s560:40": {
+  "src": "096ac61e5a",
+  "en": "Y-Yes, my lord..."
+ },
+ "s560:41": {
+  "src": "33bf26284e",
+  "en": "Then hurry and do what you must do."
+ },
+ "s560:42": {
+  "src": "8431b129e3",
+  "en": "What he must do...?"
+ },
+ "s560:43": {
+  "src": "38b77e4484",
+  "en": "... ..."
+ },
+ "s560:44": {
+  "src": "a14f4c56b0",
+  "en": "Now, {c23.k27}."
+ },
+ "s560:45": {
+  "src": "6dc3a99ae1",
+  "en": "Huh...?"
+ },
+ "s560:46": {
+  "src": "2c515f8349",
+  "en": "{c18}{c23.k21}... ...I-I have no... other choice..."
+ },
+ "s560:47": {
+  "src": "85568d055f",
+  "en": "Kagetoki...? What are you...?"
+ },
+ "s560:48": {
+  "src": "5470904079",
+  "en": "Oh, {c23.k27}?! Pointing a gun at her... What are you doing?"
+ },
+ "s560:49": {
+  "src": "ec5d24d75a",
+  "en": "--{c23.k27}, this is going too far for a joke!"
+ },
+ "s560:50": {
+  "src": "db06533039",
+  "en": "Everyone, you must not get in the way of his duty."
+ },
+ "s560:51": {
+  "src": "9b3773e3b8",
+  "en": "Please do not move."
+ },
+ "s560:52": {
+  "src": "f067c4cfaa",
+  "en": "(We're surrounded... When did they...?)"
+ },
+ "s560:53": {
+  "src": "dd5b47ce6c",
+  "en": "(Like this, it doesn't look like I can run away, either.)"
+ },
+ "s560:54": {
+  "src": "e49f8c3102",
+  "en": "...Ngh."
+ },
+ "s560:55": {
+  "src": "0cb456f3f9",
+  "en": "{c23.k27}... What does this mean?"
+ },
+ "s560:56": {
+  "src": "8ec4e87e18",
+  "en": "This is... the order that was written in that letter..."
+ },
+ "s560:57": {
+  "src": "8140bf1bd1",
+  "en": "{c18}When the battle... is decided--"
+ },
+ "s560:58": {
+  "src": "cb468ead5c",
+  "en": "put an end to the {w477}..."
+ },
+ "s560:59": {
+  "src": "45169b4fa3",
+  "en": "({c23.k27} is going to... kill... me...?)"
+ },
+ "s560:60": {
+  "src": "d23b0c33ba",
+  "en": "{c23.k27}! Why would you obey an order like that?!"
+ },
+ "s560:61": {
+  "src": "08fbd97ae3",
+  "en": "Mother's life, and yours, and the Kajiwara retainers'... Everyone's lives are at stake."
+ },
+ "s560:62": {
+  "src": "5bb526be58",
+  "en": "You didn't know, did you? {c18}That mansion in {w47} is always being watched."
+ },
+ "s560:63": {
+  "src": "30853e6119",
+  "en": "No...?!"
+ },
+ "s560:64": {
+  "src": "85b446ebba",
+  "en": "{c18}I've shot people like this until now, too. On {c23.k34}'s orders."
+ },
+ "s560:65": {
+  "src": "2fab78f630",
+  "en": "{c23.k27}, the reason that you've gone on being an assassin is..."
+ },
+ "s560:66": {
+  "src": "9c7976e3f9",
+  "en": "{c18}I'm a traitor. There was no other way for me to protect my family..."
+ },
+ "s560:67": {
+  "src": "ed91b51841",
+  "en": "I can't ask you to understand, but..."
+ },
+ "s560:68": {
+  "src": "b5b2ac0599",
+  "en": "Now, {c23.k27}. There is not much time for chatting."
+ },
+ "s560:69": {
+  "src": "a39afa3a93",
+  "en": "We are supposed to be busy."
+ },
+ "s560:70": {
+  "src": "b522ec7de1",
+  "en": "{c18}...Y-Yes... {c23.k35}..."
+ },
+ "s560:71": {
+  "src": "66bbca223a",
+  "en": "Oh, my, you are trembling."
+ },
+ "s560:72": {
+  "src": "32d83a1735",
+  "en": "If you miss, you will only make her suffer more."
+ },
+ "s560:73": {
+  "src": "7a00e0b090",
+  "en": "...I..."
+ },
+ "s560:74": {
+  "src": "2956092593",
+  "en": "Please. Won't you run away with me?"
+ },
+ "s560:75": {
+  "src": "d0b54f0e5a",
+  "en": "Let's forget the {w245}... and the {w244}, and everything until now."
+ },
+ "s560:76": {
+  "src": "a520abdd51",
+  "en": "(This is what {c23.k27} was afraid of, all along--)"
+ },
+ "s560:77": {
+  "src": "01fa175c99",
+  "en": "(His eyes are frightened. He's scared, and wants to run, and yet he can't run.)"
+ },
+ "s560:78": {
+  "src": "bb433420ca",
+  "en": "{c23.k21}...?"
+ },
+ "s560:79": {
+  "src": "c7163cf770",
+  "en": "It'll be okay."
+ },
+ "s560:80": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s560:81": {
+  "src": "c7eacb42c2",
+  "en": "{c19}... ..."
+ },
+ "s560:82": {
+  "src": "dd95697ac5",
+  "en": "... Ah..."
+ },
+ "s560:83": {
+  "src": "6613566327",
+  "en": "Nooooooo...!"
+ },
+ "s560:84": {
+  "src": "97e9db7e68",
+  "en": "{c18}{c23.k21}... I'm sorry... I..."
+ },
+ "s560:85": {
+  "src": "400875f938",
+  "en": "Don't cry. Kagetoki..."
+ },
+ "s560:86": {
+  "src": "b497c997d6",
+  "en": "It's all right..."
+ },
+ "s560:87": {
+  "src": "374943b44b",
+  "en": "I hear {c23.k27}'s heartrending cry, far away."
+ },
+ "s560:88": {
+  "src": "1b6e095759",
+  "en": "I only didn't want him to suffer..."
+ },
+ "s560:89": {
+  "src": "16856e0ed1",
+  "en": "Did I go wrong somewhere, I wonder?"
+ },
+ "s560:90": {
+  "src": "6be74e91bd",
+  "en": "{c23.k21}!! {c23.k27}! What have you done?!"
+ },
+ "s560:91": {
+  "src": "53e306d036",
+  "en": "Please do not move."
+ },
+ "s560:92": {
+  "src": "a9982e23b0",
+  "en": "I have to send all of you to {w47}, on suspicion of rebellion."
+ },
+ "s560:93": {
+  "src": "74d950e41b",
+  "en": "{c23.k35}... She was... someone precious... to me."
+ },
+ "s560:94": {
+  "src": "aaa0e7fa15",
+  "en": "My... brother... And yet you did... something like this...!"
+ },
+ "s560:95": {
+  "src": "a51b2ff92c",
+  "en": "...At least... let me lay her to rest with my own hands..."
+ },
+ "s560:96": {
+  "src": "f06d8a4c7f",
+  "en": "I do not mind. Lay her to rest with all due care."
+ },
+ "s560:97": {
+  "src": "2169ab81a1",
+  "en": "...Thank... you... very much..."
+ }
+}

@@ -1,0 +1,950 @@
+{
+ "s243:0": {
+  "src": "c76f3470af",
+  "en": "No...! I don't want this. I don't want to fight!"
+ },
+ "s243:1": {
+  "src": "3d6c100617",
+  "en": "I don't mean to back down, either."
+ },
+ "s243:2": {
+  "src": "964c15dc9b",
+  "en": "There's no need to fight. You know that, don't you?"
+ },
+ "s243:3": {
+  "src": "175db5b45f",
+  "en": "I'll fight. I can't let you kill me."
+ },
+ "s243:4": {
+  "src": "b83b8ac529",
+  "en": "...I don't care what happens to me. I don't want to fight you."
+ },
+ "s243:5": {
+  "src": "aafc747770",
+  "en": "I'll... go to the {w244}. I'll abandon everyone... in the {w245}."
+ },
+ "s243:6": {
+  "src": "9e2375643a",
+  "en": "If you say that you have to, then I'll..."
+ },
+ "s243:7": {
+  "src": "b04fcb34c3",
+  "en": "What should I have done? Was it my fault?"
+ },
+ "s243:8": {
+  "src": "b186c23c20",
+  "en": "I won't let you die! Live!"
+ },
+ "s243:9": {
+  "src": "bbbdd6f69a",
+  "en": "You know that there's a way that we don't have to fight, too, don't you?"
+ },
+ "s243:10": {
+  "src": "8f92600fdd",
+  "en": "All right. I'll give it everything I have, too."
+ },
+ "s243:11": {
+  "src": "415d845188",
+  "en": "No, I don't want to fight."
+ },
+ "s243:12": {
+  "src": "2c6bd4a79b",
+  "en": "It looks like we can finally get to the {w244} {w285}."
+ },
+ "s243:13": {
+  "src": "8326121b3f",
+  "en": "If we defeat the {w244} general on that ship, this battle belongs to the {w245}."
+ },
+ "s243:14": {
+  "src": "9de985586a",
+  "en": "Be on your guard--"
+ },
+ "s243:15": {
+  "src": "4a7c42fe58",
+  "en": "You shall not pass! We will beat the {w245} here, and march on {w46}!"
+ },
+ "s243:16": {
+  "src": "9e08b4d77e",
+  "en": "The {w244} are fighting desperately, too. It may not be easy to reach the {w285}."
+ },
+ "s243:17": {
+  "src": "6d57b6e1f5",
+  "en": "Even so-- if we don't go forward, the war won't end."
+ },
+ "s243:18": {
+  "src": "dbacd5c87d",
+  "en": "General! The {w245} have finally come aboard! The {w479} of the {w245} is--"
+ },
+ "s243:19": {
+  "src": "1df89893da",
+  "en": "Gah!! Th-This ship is in danger, too... my lord."
+ },
+ "s243:20": {
+  "src": "7e5d79abea",
+  "en": "\"The rise and fall of a country has its own time...\""
+ },
+ "s243:21": {
+  "src": "06d48b45bc",
+  "en": "I take you for the general of the {w244}. Give your name!"
+ },
+ "s243:22": {
+  "src": "8f36226f23",
+  "en": "\"Why, then... do the people of Wu so blame Xi Shi?\""
+ },
+ "s243:23": {
+  "src": "c6395c0429",
+  "en": "I've seen him in {w53}! Th-That's {w14}!"
+ },
+ "s243:24": {
+  "src": "f609adba5c",
+  "en": "So you're {w256}, Lord {w14}. I'll take your head, and make my name! Come--"
+ },
+ "s243:25": {
+  "src": "6bf8d465b7",
+  "en": "Uwaaaaah!"
+ },
+ "s243:26": {
+  "src": "701fc5ab2d",
+  "en": "\"If Xi Shi knew how to topple the country of Wu... then who was it, when Yue fell in its turn?\""
+ },
+ "s243:27": {
+  "src": "c7567d25cc",
+  "en": "Eek! We're no match for him after all!"
+ },
+ "s243:28": {
+  "src": "6e02a25fa0",
+  "en": "Everyone, don't panic!"
+ },
+ "s243:29": {
+  "src": "baa8749465",
+  "en": "...So you've finally come."
+ },
+ "s243:30": {
+  "src": "8728478834",
+  "en": "I was waiting... \"{w479}.\""
+ },
+ "s243:31": {
+  "src": "047e39ce70",
+  "en": "Ever since I left you... I've been looking forward to the day that I'd meet you."
+ },
+ "s243:32": {
+  "src": "f5698d75ba",
+  "en": "{c23.k33}..."
+ },
+ "s243:33": {
+  "src": "56f5b4a454",
+  "en": "So {c23.k21}... knew {c23.k33}... Where on earth--"
+ },
+ "s243:34": {
+  "src": "d4e615522c",
+  "en": "It is no use to ask that now."
+ },
+ "s243:35": {
+  "src": "da4e3b3cb0",
+  "en": "Now that they have met on the battlefield, there is no path but to cross swords."
+ },
+ "s243:36": {
+  "src": "3fa133625f",
+  "en": "{c23.k29}... You are right."
+ },
+ "s243:37": {
+  "src": "baccbe0480",
+  "en": "I, too, have been looking forward...",
+  "drop": [
+   "{w245}",
+   "{w477}"
+  ]
+ },
+ "s243:38": {
+  "src": "aa6ac61103",
+  "en": "to meeting the famous \"{w477}\" of the {w245}, you know."
+ },
+ "s243:39": {
+  "src": "f5698d75ba",
+  "en": "{c23.k33}..."
+ },
+ "s243:40": {
+  "src": "58d4950559",
+  "en": "Come, you draw your sword... too."
+ },
+ "s243:41": {
+  "src": "75e297404c",
+  "en": "I didn't come here to fight you. I just want to end this war."
+ },
+ "s243:42": {
+  "src": "e9e624e0db",
+  "en": "If you hand over the {w263}, the war will be over, won't it? Then--"
+ },
+ "s243:43": {
+  "src": "893a8fbb8e",
+  "en": "Unfortunately... I was waiting for you so that I could fight..."
+ },
+ "s243:44": {
+  "src": "a3accf3636",
+  "en": "The {w263}...? If you want them, kill me, and then go and look for them."
+ },
+ "s243:45": {
+  "src": "df26bd6108",
+  "en": "I... don't mean to let you get away like this."
+ },
+ "s243:46": {
+  "src": "82b274d6ba",
+  "en": "I just don't want to lose the friends I have with me..."
+ },
+ "s243:47": {
+  "src": "a1d1ba2698",
+  "en": "Do you have to fight, no matter what?"
+ },
+ "s243:48": {
+  "src": "968923438c",
+  "en": "I can't... fight you, after we spent that summer together."
+ },
+ "s243:49": {
+  "src": "b5396624f2",
+  "en": "...Don't prattle on about foolish things, and... disappoint me."
+ },
+ "s243:50": {
+  "src": "b93877a363",
+  "en": "Then... why did you come? If you're not going to fight, why come to the battlefield?"
+ },
+ "s243:51": {
+  "src": "5ccc52b912",
+  "en": "Those are..."
+ },
+ "s243:52": {
+  "src": "c070da3b9c",
+  "en": "I have no idea what you're talking about."
+ },
+ "s243:53": {
+  "src": "363561272f",
+  "en": "But if you mean to hurt her, I'll fight you."
+ },
+ "s243:54": {
+  "src": "cc9434f452",
+  "en": "Heh... I see. So these are the {w480}... your friends... are they?"
+ },
+ "s243:55": {
+  "src": "39a3f576c9",
+  "en": "If I kill this man... will you feel a little more like it?"
+ },
+ "s243:56": {
+  "src": "16f23f8bd7",
+  "en": "{c23.k33}!"
+ },
+ "s243:57": {
+  "src": "1903a3d88c",
+  "en": "Yes... Those eyes."
+ },
+ "s243:58": {
+  "src": "1a23e74384",
+  "en": "Oh... You really are different on the battlefield."
+ },
+ "s243:59": {
+  "src": "b6b5c9b248",
+  "en": "So that's \"the {w479} of the {w245}.\" Not bad... No, it's better than I'd hoped."
+ },
+ "s243:60": {
+  "src": "3a4aa325f8",
+  "en": "Whether I fight... or don't fight..."
+ },
+ "s243:61": {
+  "src": "2bb38e2bec",
+  "en": "is it because the {w244} are doomed to perish... either way?"
+ },
+ "s243:62": {
+  "src": "5a00baf070",
+  "en": "You're a crueler {w479}... than I'd thought."
+ },
+ "s243:63": {
+  "src": "58f655f071",
+  "en": "...Ngh!"
+ },
+ "s243:64": {
+  "src": "42169a79ce",
+  "en": "Unfortunately, I'm... fighting for myself."
+ },
+ "s243:65": {
+  "src": "76c930636f",
+  "en": "Even if the {w244} had already perished..."
+ },
+ "s243:66": {
+  "src": "e06e1c68b0",
+  "en": "it won't end until I cut you down, or you cut me down."
+ },
+ "s243:67": {
+  "src": "00ded402e2",
+  "en": "If you've been holding on to some gentle dream... throw it away here."
+ },
+ "s243:68": {
+  "src": "93960a4b5c",
+  "en": "Ngh...!"
+ },
+ "s243:69": {
+  "src": "48e7d0bf6e",
+  "en": "Yes... However many words we exchange... they're meaningless."
+ },
+ "s243:70": {
+  "src": "b339cf8b8a",
+  "en": "Only the sword... will tell me about you."
+ },
+ "s243:71": {
+  "src": "a41229e40a",
+  "en": "Senpai!"
+ },
+ "s243:72": {
+  "src": "1d65307028",
+  "en": "No, it's dangerous! Stay back!"
+ },
+ "s243:73": {
+  "src": "e2b7a78c46",
+  "en": "Heh... I don't mind if you invite the {w480} to the banquet, too."
+ },
+ "s243:74": {
+  "src": "acd80fc352",
+  "en": "They're your pieces. They're part of your strength."
+ },
+ "s243:75": {
+  "src": "af757560da",
+  "en": "But... But I..."
+ },
+ "s243:76": {
+  "src": "77e0b60678",
+  "en": "(It's fine to cross swords, and to fight. But what comes after that?)"
+ },
+ "s243:77": {
+  "src": "ed72f5ac59",
+  "en": "(What comes after we've cut each other down?)"
+ },
+ "s243:78": {
+  "src": "8c28b643ac",
+  "en": "You're taking it easy... Don't think about other things."
+ },
+ "s243:79": {
+  "src": "6715c3e22f",
+  "en": "Uwaaah!"
+ },
+ "s243:80": {
+  "src": "161cad990c",
+  "en": "{c23.k21}!"
+ },
+ "s243:81": {
+  "src": "8f1c80a0ac",
+  "en": "Ngh... Ugh..."
+ },
+ "s243:82": {
+  "src": "b88979cbd2",
+  "en": "(My shoulder's... hot. Was I cut?)"
+ },
+ "s243:83": {
+  "src": "e0bd61a3d4",
+  "en": "(It's tingling and numb... It's not so much painful as hot...)"
+ },
+ "s243:84": {
+  "src": "4cb2113686",
+  "en": "...Ngh..."
+ },
+ "s243:85": {
+  "src": "1b3cfb8d04",
+  "en": "At least at a time like this, don't look away... Look only at me."
+ },
+ "s243:86": {
+  "src": "5801e0518e",
+  "en": "(He's... serious.)"
+ },
+ "s243:87": {
+  "src": "d36c7c6eb4",
+  "en": "(He's serious. He doesn't mean to back down without fighting.)"
+ },
+ "s243:88": {
+  "src": "d11f7ce0b8",
+  "en": "(Either I cut him down... or he cuts me down. That's all there is.)"
+ },
+ "s243:89": {
+  "src": "c33a42dfbc",
+  "en": "(It's already... No, I'm sure that it was like this from the start.)"
+ },
+ "s243:90": {
+  "src": "614b3d851c",
+  "en": "The battlefield isn't a place to hesitate. I'll--"
+ },
+ "s243:91": {
+  "src": "c286a9b439",
+  "en": "Even if I end up cutting you down with this sword, I'll fight with everything I have!"
+ },
+ "s243:92": {
+  "src": "5c4ecffbf0",
+  "en": "Yes, that's it... {w479}. You're serious... at last."
+ },
+ "s243:93": {
+  "src": "55e366df76",
+  "en": "No, I've finally... met the real you."
+ },
+ "s243:94": {
+  "src": "45aa737a99",
+  "en": "All this time... I wanted to... meet you, you know."
+ },
+ "s243:95": {
+  "src": "bd9b50efde",
+  "en": "...{w479}?"
+ },
+ "s243:96": {
+  "src": "df3e2fbb38",
+  "en": "I don't want to hurt you. I don't want to fight..."
+ },
+ "s243:97": {
+  "src": "4f376777c4",
+  "en": "Why not?"
+ },
+ "s243:98": {
+  "src": "0bde7fa1a6",
+  "en": "Because I..."
+ },
+ "s243:99": {
+  "src": "fc5c089a0e",
+  "en": "You love me... do you?"
+ },
+ "s243:100": {
+  "src": "f5698d75ba",
+  "en": "{c23.k33}..."
+ },
+ "s243:101": {
+  "src": "f2ceef15b6",
+  "en": "I see... What a sweet thing to say."
+ },
+ "s243:102": {
+  "src": "bd4f4f3d9a",
+  "en": "Even if you throw away your life... you'd think of me."
+ },
+ "s243:103": {
+  "src": "cd638b2dd3",
+  "en": "Should I... thank you for that kind heart of yours?"
+ },
+ "s243:104": {
+  "src": "57b8b2b17a",
+  "en": "I suppose I'll gratefully accept your feelings, miss."
+ },
+ "s243:105": {
+  "src": "262ab13577",
+  "en": "I don't know if I'll even remember them tomorrow, though. ...Well then, farewell."
+ },
+ "s243:106": {
+  "src": "a6ea8cb652",
+  "en": "Even if I lose everything that's precious to me--"
+ },
+ "s243:107": {
+  "src": "fa9d0a8c4e",
+  "en": "even if all of it, all of it is gone... as long as you're here."
+ },
+ "s243:108": {
+  "src": "44319d5113",
+  "en": "Oh...?"
+ },
+ "s243:109": {
+  "src": "ec2f9581a0",
+  "en": "Goodbye, {c23.k23}. Goodbye, {c23.k25}, {c23.k27}, {c23.k24}--"
+ },
+ "s243:110": {
+  "src": "8542964f04",
+  "en": "{c23.k26}, {c23.k28}, {c23.k29}..."
+ },
+ "s243:111": {
+  "src": "3b1cf0e541",
+  "en": "{c23.k21}... What are you saying?"
+ },
+ "s243:112": {
+  "src": "854a9ad03f",
+  "en": "Goodbye-- {c23.k30}."
+ },
+ "s243:113": {
+  "src": "da3bfe3141",
+  "en": "{c18}Kyaaaaah!"
+ },
+ "s243:114": {
+  "src": "5d298af8dd",
+  "en": "I don't remember what happened after that."
+ },
+ "s243:115": {
+  "src": "c062a015e1",
+  "en": "I don't remember how many times I swung my sword, either."
+ },
+ "s243:116": {
+  "src": "5beee4e4db",
+  "en": "Or... what happened to everyone."
+ },
+ "s243:117": {
+  "src": "641d089b07",
+  "en": "What was it that I'd lost?"
+ },
+ "s243:118": {
+  "src": "7f6c945050",
+  "en": "You've worked very hard."
+ },
+ "s243:119": {
+  "src": "7413cc45d0",
+  "en": "...{c23.k33}...?"
+ },
+ "s243:120": {
+  "src": "6e0320316d",
+  "en": "Heh, so you and I are the only ones left... It's more... than I expected."
+ },
+ "s243:121": {
+  "src": "cdca05bf8e",
+  "en": "{c23.k33}, I... Now I'll be... the {w244}'s--"
+ },
+ "s243:122": {
+  "src": "77bf310215",
+  "en": "{w479}, you've amused me. More than enough."
+ },
+ "s243:123": {
+  "src": "81379462fd",
+  "en": "...priestess... I thought that... I could be..."
+ },
+ "s243:124": {
+  "src": "c3532bc3c9",
+  "en": "I enjoyed myself... quite a lot."
+ },
+ "s243:125": {
+  "src": "bf01df5c93",
+  "en": "It's not a bad souvenir for the underworld."
+ },
+ "s243:126": {
+  "src": "91b90c12ca",
+  "en": "{c23.k33}..."
+ },
+ "s243:127": {
+  "src": "b613a72ef3",
+  "en": "Heh... Go on ahead, and wait for me... on the {w748}..."
+ },
+ "s243:128": {
+  "src": "c347564c4f",
+  "en": "{c18}Heh... Ugh..."
+ },
+ "s243:129": {
+  "src": "a98a89e9d5",
+  "en": "Hah... Hah..."
+ },
+ "s243:130": {
+  "src": "1e2198b54d",
+  "en": "...Heh... heh... haha..."
+ },
+ "s243:131": {
+  "src": "b08c447370",
+  "en": "Hahahahahaha!"
+ },
+ "s243:132": {
+  "src": "7d27e258e3",
+  "en": "{c23.k33}... What's so funny?"
+ },
+ "s243:133": {
+  "src": "b87a9f47e2",
+  "en": "So this is... the {w479} of the {w245}. I see, it's no wonder... that we can't win."
+ },
+ "s243:134": {
+  "src": "16f23f8bd7",
+  "en": "{c23.k33}!"
+ },
+ "s243:135": {
+  "src": "5dbce8dd64",
+  "en": "Don't look like that. Your battle... isn't over yet, is it?"
+ },
+ "s243:136": {
+  "src": "57c811bd7f",
+  "en": "Huh...?"
+ },
+ "s243:137": {
+  "src": "9c6d883704",
+  "en": "Lord Kurou! Please come back! {w278}-- {w278}'s force has come under a surprise attack by {w249}!!"
+ },
+ "s243:138": {
+  "src": "e62ef58b9e",
+  "en": "What?!"
+ },
+ "s243:139": {
+  "src": "f8886cea39",
+  "en": "So this was what you were after, {c23.k33}..."
+ },
+ "s243:140": {
+  "src": "7646174b77",
+  "en": "No...? I... only wanted to cross swords with the famous {w479} of the {w245}."
+ },
+ "s243:141": {
+  "src": "83bd01e8cb",
+  "en": "I have no interest... in Yoritomo's head."
+ },
+ "s243:142": {
+  "src": "3aa912ead1",
+  "en": "That was fun... It's more than enough... to crown the {w244}'s last banquet."
+ },
+ "s243:143": {
+  "src": "e2c5498a57",
+  "en": "{c23.k33}... What are you going to do? Wait!"
+ },
+ "s243:144": {
+  "src": "39ca119839",
+  "en": "Don't go. Don't be satisfied just because we've fought."
+ },
+ "s243:145": {
+  "src": "d56d6a4631",
+  "en": "Will you die with me?"
+ },
+ "s243:146": {
+  "src": "6089312778",
+  "en": "That's... fine with me, too."
+ },
+ "s243:147": {
+  "src": "01a68cff48",
+  "en": "Heh..."
+ },
+ "s243:148": {
+  "src": "440535811f",
+  "en": "Heh... Who knows?"
+ },
+ "s243:149": {
+  "src": "73e2c8e5e9",
+  "en": "What's \"good\" and what's \"bad\" isn't something that anyone can decide, is it?"
+ },
+ "s243:150": {
+  "src": "c66474fe24",
+  "en": "I've had my fun."
+ },
+ "s243:151": {
+  "src": "0015322a62",
+  "en": "That's... impossible."
+ },
+ "s243:152": {
+  "src": "f3138cea3c",
+  "en": "{c23.k33}!"
+ },
+ "s243:153": {
+  "src": "57626ecd2e",
+  "en": "{c18}It's impossible... {w479} of the {w245}. I've lived. You let me live. More than enough."
+ },
+ "s243:154": {
+  "src": "88da3c584d",
+  "en": "{c19}Even if you had the power of a god... you couldn't change me."
+ },
+ "s243:155": {
+  "src": "0a8588a439",
+  "en": "You're a beautiful woman."
+ },
+ "s243:156": {
+  "src": "4d2c2f35f1",
+  "en": "You're greedier for life than anyone... and that's why you're beautiful..."
+ },
+ "s243:157": {
+  "src": "f4614eec7e",
+  "en": "To have your tears... be the last thing I see... I couldn't ask for more."
+ },
+ "s243:158": {
+  "src": "147762a75c",
+  "en": "Oh--"
+ },
+ "s243:159": {
+  "src": "aca6492227",
+  "en": "See you."
+ },
+ "s243:160": {
+  "src": "559cfbfc52",
+  "en": "...Ah... Aah..."
+ },
+ "s243:161": {
+  "src": "88134f4452",
+  "en": "Uwaaaaaaaah!"
+ },
+ "s243:162": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s243:163": {
+  "src": "a84e026b08",
+  "en": "Lord Kurou! Please hurry! {w278} is!!"
+ },
+ "s243:164": {
+  "src": "96c4666d00",
+  "en": "I know that! Be quiet!!"
+ },
+ "s243:165": {
+  "src": "c747019b6e",
+  "en": "(I'm... I'm the one who survived.)"
+ },
+ "s243:166": {
+  "src": "05df2e1fe3",
+  "en": "(Even if there was no other way than for him to die, or for me to die...)"
+ },
+ "s243:167": {
+  "src": "8c788d12dc",
+  "en": "(I killed him... and I'm the one who survived.)"
+ },
+ "s243:168": {
+  "src": "0dbb13e19d",
+  "en": "(Only the wound he gave me... is left.)"
+ },
+ "s243:169": {
+  "src": "b87d4aabee",
+  "en": "{c23.k21}... I don't know what to say to you. But..."
+ },
+ "s243:170": {
+  "src": "b5d54c23db",
+  "en": "{c23.k30}, please wait here with her."
+ },
+ "s243:171": {
+  "src": "79bd732a18",
+  "en": "I believe that... it's safe here now."
+ },
+ "s243:172": {
+  "src": "6163175859",
+  "en": "We'll be going, but please... stay by her side."
+ },
+ "s243:173": {
+  "src": "169ccc8207",
+  "en": "--I'm going."
+ },
+ "s243:174": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s243:175": {
+  "src": "4a2d812e29",
+  "en": "But you're..."
+ },
+ "s243:176": {
+  "src": "1e6622068e",
+  "en": "--It's all right."
+ },
+ "s243:177": {
+  "src": "3aa912ead1",
+  "en": "That was fun... It's more than enough... to crown the {w244}'s last banquet."
+ },
+ "s243:178": {
+  "src": "f5698d75ba",
+  "en": "{c23.k33}..."
+ },
+ "s243:179": {
+  "src": "aca6492227",
+  "en": "See you."
+ },
+ "s243:180": {
+  "src": "f088595151",
+  "en": "If I stay here... I won't be able to think of anything but {c23.k33}."
+ },
+ "s243:181": {
+  "src": "f5754ff5af",
+  "en": "Anywhere is fine, as long as it isn't here."
+ },
+ "s243:182": {
+  "src": "eacb4f8d96",
+  "en": "({c23.k33}, you're fine... with this, aren't you?)"
+ },
+ "s243:183": {
+  "src": "610a62555b",
+  "en": "Let's go to {w129}... I don't want to stay here."
+ },
+ "s243:184": {
+  "src": "1c793162e2",
+  "en": "Do you really mean to fight, no matter what?"
+ },
+ "s243:185": {
+  "src": "86a44ecc80",
+  "en": "Then why won't you give us the {w263}?"
+ },
+ "s243:186": {
+  "src": "5123b594e8",
+  "en": "And?"
+ },
+ "s243:187": {
+  "src": "4e21678f16",
+  "en": "\"And\"...?"
+ },
+ "s243:188": {
+  "src": "2c3d86c1c7",
+  "en": "If I meant to hand them over, I wouldn't have drawn my sword..."
+ },
+ "s243:189": {
+  "src": "9ad9ddd220",
+  "en": "You prattle on about such foolish things... in such a sweet voice, miss."
+ },
+ "s243:190": {
+  "src": "f589f38a44",
+  "en": "You've known it for a long time, too... haven't you? That all you can do... is kill me."
+ },
+ "s243:191": {
+  "src": "eeadc5afef",
+  "en": "{c23.k33}--"
+ },
+ "s243:192": {
+  "src": "6ab27c78e2",
+  "en": "That's it... {w479} of the {w245}... Come. Let's do it."
+ },
+ "s243:193": {
+  "src": "72c0542890",
+  "en": "{w14}, prepare yourself!!"
+ },
+ "s243:194": {
+  "src": "d0c3392364",
+  "en": "{c23.k33}, she is the {w476}."
+ },
+ "s243:195": {
+  "src": "1c6c576514",
+  "en": "If you mean to harm her, then I must stop you."
+ },
+ "s243:196": {
+  "src": "b3a4538cfe",
+  "en": "Are you saying... that you'll be my opponent?"
+ },
+ "s243:197": {
+  "src": "9493f2c8d2",
+  "en": "Heh, can the likes of you satisfy me...?"
+ },
+ "s243:198": {
+  "src": "1055ed3ac6",
+  "en": "I am one of the {w480}. If it is to protect the {w479}, I will fight you."
+ },
+ "s243:199": {
+  "src": "faded7af93",
+  "en": "Prepare yourself."
+ },
+ "s243:200": {
+  "src": "b5150da14f",
+  "en": "Wait, {c23.k28}. No... I'm all right, I'll... I'll fight with you."
+ },
+ "s243:201": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s243:202": {
+  "src": "42c4113baa",
+  "en": "Heh... I'm jealous."
+ },
+ "s243:203": {
+  "src": "c2f401ecf6",
+  "en": "{c23.k21}... Share a little of that affection... with me, too."
+ },
+ "s243:204": {
+  "src": "aa1603775a",
+  "en": "Let me hear you cry out... in that lovely voice, for me..."
+ },
+ "s243:205": {
+  "src": "37eba4604a",
+  "en": "Ngh... I can't fall in a place like this..."
+ },
+ "s243:206": {
+  "src": "aa815a16c6",
+  "en": "They called you the {w479}... so I wondered how good you were."
+ },
+ "s243:207": {
+  "src": "0470b40a86",
+  "en": "To make an idol of a mere girl... {w370} has rather bad taste, too."
+ },
+ "s243:208": {
+  "src": "0a179f5875",
+  "en": "But... it wasn't bad, for a little sport on the battlefield..."
+ },
+ "s243:209": {
+  "src": "c0b325b89f",
+  "en": "Your screams... were sweet, too."
+ },
+ "s243:210": {
+  "src": "f5698d75ba",
+  "en": "{c23.k33}..."
+ },
+ "s243:211": {
+  "src": "b87a9f47e2",
+  "en": "So this is... the {w479} of the {w245}. I see, it's no wonder... that we can't win."
+ },
+ "s243:212": {
+  "src": "7d4e8cf99d",
+  "en": "The next battle... I wonder whose hands the blessing of {w473}... will pass to."
+ },
+ "s243:213": {
+  "src": "57c811bd7f",
+  "en": "Huh...?"
+ },
+ "s243:214": {
+  "src": "9c6d883704",
+  "en": "Lord Kurou! Please come back! {w278}-- {w278}'s force has come under a surprise attack by {w249}!!"
+ },
+ "s243:215": {
+  "src": "e62ef58b9e",
+  "en": "What?!"
+ },
+ "s243:216": {
+  "src": "f8886cea39",
+  "en": "So this was what you were after, {c23.k33}..."
+ },
+ "s243:217": {
+  "src": "3b057aae27",
+  "en": "No...? I... only wanted to cross swords with the famous {w479} of the {w245}."
+ },
+ "s243:218": {
+  "src": "83bd01e8cb",
+  "en": "I have no interest... in Yoritomo's head."
+ },
+ "s243:219": {
+  "src": "8e63809c16",
+  "en": "That sort of thing... is for {c23.k22} to decide..."
+ },
+ "s243:220": {
+  "src": "c98dedff1e",
+  "en": "It's part of his plan, but... well... that's fine."
+ },
+ "s243:221": {
+  "src": "f516585f1a",
+  "en": "I've... had my fun."
+ },
+ "s243:222": {
+  "src": "a01e24dc4e",
+  "en": "If you want to stop him... do as you like..."
+ },
+ "s243:223": {
+  "src": "f0cf584708",
+  "en": "{c23.k33}... What are you going to do? Wait!"
+ },
+ "s243:224": {
+  "src": "233f13234a",
+  "en": "My battle... ends here. It's enough... for me to go to the capital of dreams alone, isn't it?"
+ },
+ "s243:225": {
+  "src": "b3ce23c3f8",
+  "en": "{c23.k33}! {c23.k33}?!"
+ },
+ "s243:226": {
+  "src": "750b955d97",
+  "en": "He threw himself... into the sea...? He drew us here... and then, all alone..."
+ },
+ "s243:227": {
+  "src": "a84e026b08",
+  "en": "Lord Kurou! Please hurry! {w278} is!!"
+ },
+ "s243:228": {
+  "src": "de884e5924",
+  "en": "I know that!"
+ },
+ "s243:229": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s243:230": {
+  "src": "8801277f7f",
+  "en": "{c23.k21}, what will you do? Will you go back and strike down {w249}?"
+ },
+ "s243:231": {
+  "src": "4d8a50822d",
+  "en": "Or..."
+ },
+ "s243:232": {
+  "src": "ef4b84cff8",
+  "en": "{c23.k29}?"
+ },
+ "s243:233": {
+  "src": "e502197230",
+  "en": "No, I must not make your heart waver."
+ },
+ "s243:234": {
+  "src": "549b00ad91",
+  "en": "Decide. Decide on your path."
+ },
+ "s243:235": {
+  "src": "dbe97f5004",
+  "en": "Let's go back to {w129}. {w249} is there..."
+ }
+}

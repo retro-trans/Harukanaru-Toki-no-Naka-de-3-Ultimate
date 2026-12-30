@@ -1,0 +1,914 @@
+{
+ "s234:0": {
+  "src": "f570c04a8f",
+  "en": "So you mean that it doesn't like salt water?"
+ },
+ "s234:1": {
+  "src": "2ec98ee9fa",
+  "en": "Maybe it'll show its true form if we dunk it in sea water."
+ },
+ "s234:2": {
+  "src": "1ade6715e7",
+  "en": "But it's an {w30}, so it might not be what it looks like."
+ },
+ "s234:3": {
+  "src": "0685158d47",
+  "en": "(They haven't forgotten what we're here for, have they...?)"
+ },
+ "s234:4": {
+  "src": "13045f0304",
+  "en": "(He's amazing...)"
+ },
+ "s234:5": {
+  "src": "eda1c9177c",
+  "en": "Even if it's strong, all we can do now is defeat this {w30}."
+ },
+ "s234:6": {
+  "src": "19c3b3102c",
+  "en": "It's no use. We're no match for it."
+ },
+ "s234:7": {
+  "src": "1044194b6c",
+  "en": "We all sealed the {w30} together."
+ },
+ "s234:8": {
+  "src": "e8f9cda93f",
+  "en": "We needed to seal that {w30}, too."
+ },
+ "s234:9": {
+  "src": "5c84208ed7",
+  "en": "It's because you helped us, Your Majesty.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s234:10": {
+  "src": "06767e76d4",
+  "en": "The breeze is so cool and pleasant."
+ },
+ "s234:11": {
+  "src": "4a138cbb0c",
+  "en": "In {w46}, I never have a chance to see the sea. What of you?"
+ },
+ "s234:12": {
+  "src": "7b8a3c781b",
+  "en": "Well... I am quite used to seeing the sea."
+ },
+ "s234:13": {
+  "src": "01ccb9b683",
+  "en": "Hmm... Do you not like the sea?"
+ },
+ "s234:14": {
+  "src": "f0e67a7775",
+  "en": "N-No... It is not that I dislike it..."
+ },
+ "s234:15": {
+  "src": "4b31139475",
+  "en": "If I can be with you, Your Majesty, any place is like the {w761}.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s234:16": {
+  "src": "525712aa6c",
+  "en": "Hahaha, you are truly a sweet one."
+ },
+ "s234:17": {
+  "src": "ab87ece312",
+  "en": "Hello, {c23.k42}."
+ },
+ "s234:18": {
+  "src": "d8e5e5ff8a",
+  "en": "Oh, if it is not {c23.k21}. I am glad you came."
+ },
+ "s234:19": {
+  "src": "502de1ba3a",
+  "en": "Oh, to push your way into a place like this..."
+ },
+ "s234:20": {
+  "src": "651e3bb717",
+  "en": "Do not sulk so. There is still plenty of time for us to be alone."
+ },
+ "s234:21": {
+  "src": "8aa54a6a49",
+  "en": "But even if they have Your Majesty's leave, it is so tactless...",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s234:22": {
+  "src": "c65d96f8c7",
+  "en": "(Acting so innocent... I'll tear that disguise off you, just you wait.)"
+ },
+ "s234:23": {
+  "src": "44ec174112",
+  "en": "You mustn't rush. Now's the time to be patient, and find out that {w30}'s weakness."
+ },
+ "s234:24": {
+  "src": "3b1429bbf9",
+  "en": "Yes. You're right."
+ },
+ "s234:25": {
+  "src": "fbec5ef150",
+  "en": "Have you come out to the seaside for the cool today, {c23.k42}?"
+ },
+ "s234:26": {
+  "src": "5de7cc02b5",
+  "en": "Yes. The sun is strong in {w48}, but the cool breeze from the sea is pleasant."
+ },
+ "s234:27": {
+  "src": "71d80e9876",
+  "en": "It is far easier to bear than the sultry summers of {w46}."
+ },
+ "s234:28": {
+  "src": "c92fd7f483",
+  "en": "I would like to go up to {w46}. The sea wind is nothing but salty..."
+ },
+ "s234:29": {
+  "src": "70c50a8600",
+  "en": "But a woman's heart is a difficult thing in any land."
+ },
+ "s234:30": {
+  "src": "e048fffd8c",
+  "en": "As you see, she has come to dislike me."
+ },
+ "s234:31": {
+  "src": "0c5cf3baab",
+  "en": "N-No. All that I dislike is this smell of the sea..."
+ },
+ "s234:32": {
+  "src": "4f39fa8d03",
+  "en": "I could never dislike Your Majesty.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s234:33": {
+  "src": "99e48d948c",
+  "en": "Didn't that {w30} say in {w95}, too, that she didn't like the sea breeze?"
+ },
+ "s234:34": {
+  "src": "c8b456da43",
+  "en": "Does it dislike the smell of the sea so much? Or is it the sea itself...?"
+ },
+ "s234:35": {
+  "src": "704b684690",
+  "en": "Even if its form changes, its true nature does not."
+ },
+ "s234:36": {
+  "src": "6b6ed3db00",
+  "en": "I see... That {w30} was kind of like a frog, so..."
+ },
+ "s234:37": {
+  "src": "1eaddbf339",
+  "en": "Yes."
+ },
+ "s234:38": {
+  "src": "f45f185b36",
+  "en": "But it is an {w30} that controls the energy of water."
+ },
+ "s234:39": {
+  "src": "b5992e044a",
+  "en": "If this is a trap to draw {c23.k21} into the sea, is it not dangerous?"
+ },
+ "s234:40": {
+  "src": "43d6d33fe3",
+  "en": "Let me see..."
+ },
+ "s234:41": {
+  "src": "e980e8cc31",
+  "en": "Shall we test it?"
+ },
+ "s234:42": {
+  "src": "a2bbbdafc5",
+  "en": "(It might be a trap, but... we can't just do nothing here, either.)"
+ },
+ "s234:43": {
+  "src": "9d1e456a44",
+  "en": "Yeah. Let's test it."
+ },
+ "s234:44": {
+  "src": "16dc8f2435",
+  "en": "If we could get her closer to the sea, we might find out."
+ },
+ "s234:45": {
+  "src": "904c284efb",
+  "en": "Yes. You have a good eye, {c23.k21}."
+ },
+ "s234:46": {
+  "src": "8486e3c852",
+  "en": "We've decided what we want to do, but how exactly should we do it?"
+ },
+ "s234:47": {
+  "src": "a031098d20",
+  "en": "It doesn't look like that {w30} will go near the water's edge."
+ },
+ "s234:48": {
+  "src": "6bc7a07d20",
+  "en": "If she'd get closer to the sea, we'd have a chance..."
+ },
+ "s234:49": {
+  "src": "e6360abe1e",
+  "en": "Yep. We're up against an {w30} with amazing power, after all."
+ },
+ "s234:50": {
+  "src": "8f0223ce7d",
+  "en": "I think it's important to be careful."
+ },
+ "s234:51": {
+  "src": "dd1257763f",
+  "en": "Then shall we watch them for a little longer...?"
+ },
+ "s234:52": {
+  "src": "500d1b1712",
+  "en": "Eek!"
+ },
+ "s234:53": {
+  "src": "56b3357c7a",
+  "en": "Hahaha, you truly are afraid of the waves."
+ },
+ "s234:54": {
+  "src": "392432c0cc",
+  "en": "I can't stand this. It's no fun to just sit here and watch, is it?"
+ },
+ "s234:55": {
+  "src": "4944917701",
+  "en": "Do you have a good idea, {c23.k24}?"
+ },
+ "s234:56": {
+  "src": "036927cb0e",
+  "en": "It's nothing rough, so don't worry."
+ },
+ "s234:57": {
+  "src": "fca9e18d3d",
+  "en": "Then how about I put out a ship specially for you?"
+ },
+ "s234:58": {
+  "src": "51ce921723",
+  "en": "Then she'd have to get on it, wouldn't she?"
+ },
+ "s234:59": {
+  "src": "73e4639298",
+  "en": "I see. If she gets on a ship, she might get splashed with sea water."
+ },
+ "s234:60": {
+  "src": "34e9db910c",
+  "en": "Thank you, {c23.k24}."
+ },
+ "s234:61": {
+  "src": "85fb5f2fca",
+  "en": "(I see. {c23.k24} is the {w386}, so it's easy for him to get a ship ready...)"
+ },
+ "s234:62": {
+  "src": "dad7297e33",
+  "en": "What? You're making an awfully serious face."
+ },
+ "s234:63": {
+  "src": "b409570bb1",
+  "en": "We're going boating. I want to see you smile more."
+ },
+ "s234:64": {
+  "src": "a18587db22",
+  "en": "(Acting like he doesn't know anything...)"
+ },
+ "s234:65": {
+  "src": "6b5467b625",
+  "en": "You can get a ship ready pretty easily, {c23.k24}."
+ },
+ "s234:66": {
+  "src": "90cfa9dc4b",
+  "en": "An ordinary guy couldn't do it. I'm special, you see."
+ },
+ "s234:67": {
+  "src": "36d2950ddc",
+  "en": "My loving heart takes the shape of a ship and appears."
+ },
+ "s234:68": {
+  "src": "5f941592dd",
+  "en": "Honestly... You just say whatever you like and dodge the question."
+ },
+ "s234:69": {
+  "src": "749d6471eb",
+  "en": "But is it really all right? Isn't it hard to borrow a ship?"
+ },
+ "s234:70": {
+  "src": "2b51ad9c97",
+  "en": "Any man of {w48} would get a ship ready for his princess. It's only natural."
+ },
+ "s234:71": {
+  "src": "05f8299b9b",
+  "en": "{c23.k42}, if you wish, I shall have a ship of {w48} made ready for you."
+ },
+ "s234:72": {
+  "src": "5738adef66",
+  "en": "Oh? You say that you will put out a ship for me?"
+ },
+ "s234:73": {
+  "src": "862e34995a",
+  "en": "Out on the sea, the breeze will be even more pleasant."
+ },
+ "s234:74": {
+  "src": "57e38552e1",
+  "en": "It might be amusing to view the beauty of the {w48} coastline from the water, too."
+ },
+ "s234:75": {
+  "src": "fe91b1cf70",
+  "en": "I would like to see that. But can you get one ready so soon?"
+ },
+ "s234:76": {
+  "src": "48241bda2b",
+  "en": "Of course-- right away."
+ },
+ "s234:78": {
+  "src": "8a0e1c9f3a",
+  "en": "All right, pull the ship in!"
+ },
+ "s234:79": {
+  "src": "6d244a7382",
+  "en": "See? I told you I could get one ready right away."
+ },
+ "s234:80": {
+  "src": "a468ab671b",
+  "en": "It really was in no time at all."
+ },
+ "s234:81": {
+  "src": "8f45561ac9",
+  "en": "Well then, here's where the game begins."
+ },
+ "s234:82": {
+  "src": "fdfa9b01bf",
+  "en": "Haha, the ship is here already. Come, let us go aboard."
+ },
+ "s234:83": {
+  "src": "569926a2f2",
+  "en": "I-I... do not want to. I am afraid of ships."
+ },
+ "s234:84": {
+  "src": "f5e82ce528",
+  "en": "Hmm..."
+ },
+ "s234:85": {
+  "src": "4ca0d87685",
+  "en": "She doesn't want to get on the ship, after all."
+ },
+ "s234:86": {
+  "src": "add9cdaa60",
+  "en": "Well, I figured she wouldn't."
+ },
+ "s234:87": {
+  "src": "4c2afedf9a",
+  "en": "You have a way to get her on board, of course, don't you? I'm counting on you, {c23.k24}."
+ },
+ "s234:88": {
+  "src": "f00dcfde9c",
+  "en": "You could do a little work, too."
+ },
+ "s234:89": {
+  "src": "952749defa",
+  "en": "{c23.k42}, if you'll only give me leave..."
+ },
+ "s234:90": {
+  "src": "321729d299",
+  "en": "I'll not only provide the ship, but take on persuading that lady, too."
+ },
+ "s234:91": {
+  "src": "656448d1c4",
+  "en": "Oh...? You say that you can get her aboard the ship."
+ },
+ "s234:92": {
+  "src": "12909555b1",
+  "en": "Amusing. You have my leave."
+ },
+ "s234:93": {
+  "src": "a976b86ddd",
+  "en": "Oh, no... Whatever anyone says, I am afraid of ships."
+ },
+ "s234:94": {
+  "src": "3459776891",
+  "en": "It's all right. A ship of {w48} doesn't sink that easily."
+ },
+ "s234:95": {
+  "src": "3e69dabb68",
+  "en": "I got a ship ready for you. Are you going to make a fool of me?"
+ },
+ "s234:96": {
+  "src": "24206bfdff",
+  "en": "How sad..."
+ },
+ "s234:97": {
+  "src": "da2c21f97c",
+  "en": "...N-No. I did not mean that..."
+ },
+ "s234:98": {
+  "src": "f067fe865b",
+  "en": "I'm glad. Then... you'll come aboard, won't you?"
+ },
+ "s234:99": {
+  "src": "591ee12eec",
+  "en": "If you say that it will never sink... only for a little while..."
+ },
+ "s234:100": {
+  "src": "0cf9211f66",
+  "en": "Eek! The waves--"
+ },
+ "s234:101": {
+  "src": "fcb85a8420",
+  "en": "You must be uneasy. I understand how you feel. Come, give me your hand."
+ },
+ "s234:102": {
+  "src": "253776ed00",
+  "en": "L-Like this?"
+ },
+ "s234:103": {
+  "src": "d52952a93e",
+  "en": "You see? It isn't scary at all, is it?"
+ },
+ "s234:104": {
+  "src": "ac9d42e68d",
+  "en": "No... Once one is aboard, it is surprisingly far from the water."
+ },
+ "s234:105": {
+  "src": "1fe20d547c",
+  "en": "Oho. One would never think that she was so unwilling just now."
+ },
+ "s234:106": {
+  "src": "dd0ce7593e",
+  "en": "So these are the wiles of the men of {w48}. Splendid indeed."
+ },
+ "s234:107": {
+  "src": "5e84281e05",
+  "en": "({c23.k24} and {c23.k25} really are both used to handling women...)"
+ },
+ "s234:108": {
+  "src": "1e5c925879",
+  "en": "Come, {c23.k21}, let us go, too."
+ },
+ "s234:109": {
+  "src": "e922c95029",
+  "en": "Oh, okay."
+ },
+ "s234:110": {
+  "src": "1f33daf900",
+  "en": "Too bad, did you get on by yourself?"
+ },
+ "s234:111": {
+  "src": "a0cca753fc",
+  "en": "I wanted to be the one to help my princess aboard. To think that {c23.k28} would beat me to it."
+ },
+ "s234:112": {
+  "src": "4d061ea396",
+  "en": "Honestly... There you go, joking around again."
+ },
+ "s234:113": {
+  "src": "6e62609d3e",
+  "en": "Oh dear. When it's all for your sake..."
+ },
+ "s234:114": {
+  "src": "9299426c5c",
+  "en": "I couldn't bear for you to dislike me. Perhaps I'll restrain myself from now on."
+ },
+ "s234:115": {
+  "src": "6b510fec19",
+  "en": "Come, princess, I've come to get you. Give me your hand."
+ },
+ "s234:116": {
+  "src": "7a9820fabb",
+  "en": "Huh? I-I'm all right, I can get on by myself."
+ },
+ "s234:117": {
+  "src": "796e1830a0",
+  "en": "Hehe, I guess so. But..."
+ },
+ "s234:118": {
+  "src": "98a26a8eb4",
+  "en": "I really got this ship ready for you."
+ },
+ "s234:119": {
+  "src": "4d8c771e82",
+  "en": "I should be allowed at least this much of a reward, shouldn't I?"
+ },
+ "s234:120": {
+  "src": "8ca539c61e",
+  "en": "We managed to get her on the ship, but what should we do now?"
+ },
+ "s234:121": {
+  "src": "4b0d243379",
+  "en": "Haha, the wind is even more pleasant out at sea."
+ },
+ "s234:122": {
+  "src": "ab6430478d",
+  "en": "The coast of {w48} that I have heard so much about is splendid indeed. Do you not think so?"
+ },
+ "s234:123": {
+  "src": "752cae9eb2",
+  "en": "Yes. To see Your Majesty so happy...",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s234:124": {
+  "src": "de616ff11a",
+  "en": "makes it worth my while to have come along."
+ },
+ "s234:125": {
+  "src": "b58ce07d22",
+  "en": "{c23.k42} and the {w30} are completely enjoying the boat ride..."
+ },
+ "s234:126": {
+  "src": "eb0ec8db0b",
+  "en": "He has too many attendants for us to splash her with sea water."
+ },
+ "s234:127": {
+  "src": "14b4c12e79",
+  "en": "Want to try capsizing it on purpose?"
+ },
+ "s234:128": {
+  "src": "a5a1243343",
+  "en": "Hey, if we did that, even {c23.k42} might drown."
+ },
+ "s234:129": {
+  "src": "607a7f65cc",
+  "en": "I'm against it."
+ },
+ "s234:130": {
+  "src": "2311cbed29",
+  "en": "{c23.k24}, you never meant to do that in the first place, did you...?"
+ },
+ "s234:131": {
+  "src": "a712d280bb",
+  "en": "That woman keeps away from the side of the ship."
+ },
+ "s234:132": {
+  "src": "72a0b58c74",
+  "en": "It does not seem to be an act that she dislikes the sea... the salt water."
+ },
+ "s234:133": {
+  "src": "70a604062d",
+  "en": "It'd be nice if {c23.k42} invited her to go into the sea or something."
+ },
+ "s234:134": {
+  "src": "59b6a70c47",
+  "en": "Well, it's fine to think about it, but we've put out a ship, so enjoy yourselves."
+ },
+ "s234:135": {
+  "src": "73de065f54",
+  "en": "{c23.k24}, don't tell me that you really just put out the ship to have fun..."
+ },
+ "s234:136": {
+  "src": "2642fcbcaa",
+  "en": "The sea breeze is great after so long."
+ },
+ "s234:137": {
+  "src": "a1f685b5bd",
+  "en": "The weather's nice, too, so how about a swim?"
+ },
+ "s234:138": {
+  "src": "3b52281093",
+  "en": "You're telling me to swim in these clothes? ...I doubt your sanity."
+ },
+ "s234:139": {
+  "src": "5b7a7a92e3",
+  "en": "It feels good just to dip your hands in the water."
+ },
+ "s234:140": {
+  "src": "c858a2753c",
+  "en": "You're right, it feels good."
+ },
+ "s234:141": {
+  "src": "80508e83a9",
+  "en": "It looks nice and cool."
+ },
+ "s234:142": {
+  "src": "a09232868b",
+  "en": "Don't just watch. Want to cool off, too? There--"
+ },
+ "s234:143": {
+  "src": "f123900e92",
+  "en": "Whoa, whoa! ...I-It got in my eyes!"
+ },
+ "s234:144": {
+  "src": "2f51d4077e",
+  "en": "Honestly, {c23.k27}, don't thrash around!"
+ },
+ "s234:145": {
+  "src": "874a3a2282",
+  "en": "{c23.k24}, you've gone too far with your pranks. Now behave-- yourself!"
+ },
+ "s234:146": {
+  "src": "cb50e1f9a8",
+  "en": "...Ugh-- You sure splashed me good."
+ },
+ "s234:147": {
+  "src": "10d0bacb55",
+  "en": "Are you picking a fight with me on board a ship?"
+ },
+ "s234:148": {
+  "src": "44e9e90f55",
+  "en": "You're the one who got me soaking wet, you know."
+ },
+ "s234:149": {
+  "src": "689734e8cd",
+  "en": "Y-You two, don't fight in a place like this..."
+ },
+ "s234:150": {
+  "src": "a2b4e15480",
+  "en": "We're not children. This is no time for..."
+ },
+ "s234:151": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s234:152": {
+  "src": "7434c2942a",
+  "en": "Haha, a hit."
+ },
+ "s234:153": {
+  "src": "0ac8124388",
+  "en": "Hey! You're in front of {c23.k42}!"
+ },
+ "s234:154": {
+  "src": "7c04bec56e",
+  "en": "I know, I know."
+ },
+ "s234:155": {
+  "src": "eb103a2bd4",
+  "en": "We know how to behave. How about you, {c23.k23}?"
+ },
+ "s234:156": {
+  "src": "9dde352b12",
+  "en": "--You call this behaving?! That's enough!!"
+ },
+ "s234:157": {
+  "src": "2e4eb4a266",
+  "en": "Too bad, you have to take better aim."
+ },
+ "s234:158": {
+  "src": "fa019a318e",
+  "en": "Wh-What should I do...? They've started splashing each other..."
+ },
+ "s234:159": {
+  "src": "2683cf3c98",
+  "en": "Everyone looks like they are having fun. I wonder if it will make him envious."
+ },
+ "s234:160": {
+  "src": "9c4329b631",
+  "en": "Huh? You mean...?"
+ },
+ "s234:161": {
+  "src": "5f1cbdc54d",
+  "en": "\"Oh, let us bear them over on board, to the everlasting Buddha, to paradise...\""
+ },
+ "s234:162": {
+  "src": "fe66166ecb",
+  "en": "What an auspicious {w737}. How like you, Your Majesty...",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s234:163": {
+  "src": "0933539938",
+  "en": "...But do you not think that they seem to be having a great deal of fun on that other ship?"
+ },
+ "s234:164": {
+  "src": "5590ff8011",
+  "en": "What?"
+ },
+ "s234:165": {
+  "src": "8f412eec9c",
+  "en": "They are splashing each other, and it looks like great fun. Shall we try it, too?"
+ },
+ "s234:166": {
+  "src": "1b184ee56d",
+  "en": "What? Wh-What?! P-Please wait..."
+ },
+ "s234:167": {
+  "src": "4e424e3dd2",
+  "en": "Come, there are plenty of other clothes to change into. --There!"
+ },
+ "s234:168": {
+  "src": "08eba0d6af",
+  "en": "--Ngh!"
+ },
+ "s234:169": {
+  "src": "2da420d24b",
+  "en": "Kyaaaaaaah!"
+ },
+ "s234:170": {
+  "src": "9c67f1762d",
+  "en": "There, a great success."
+ },
+ "s234:171": {
+  "src": "ca43d42131",
+  "en": "That's the {w268} for you. Just as I'd hoped."
+ },
+ "s234:172": {
+  "src": "be70cb383e",
+  "en": "His mischievous side hasn't changed in the least."
+ },
+ "s234:173": {
+  "src": "80f1081aa9",
+  "en": "Don't tell me that you two were after this... and played around with the water on purpose?"
+ },
+ "s234:174": {
+  "src": "d1c8421f0a",
+  "en": "It's a secret."
+ },
+ "s234:175": {
+  "src": "4cdaba3ba4",
+  "en": "It's a secret."
+ },
+ "s234:176": {
+  "src": "8b23b9704b",
+  "en": "Let us go, {c23.k21}. The {w268} is in danger."
+ },
+ "s234:177": {
+  "src": "2ad7c23581",
+  "en": "Oh, right!"
+ },
+ "s234:178": {
+  "src": "e228c6808e",
+  "en": "Grgh... How dare you... do this to me..."
+ },
+ "s234:179": {
+  "src": "da2df6153f",
+  "en": "Your Majesty! Please run!!",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s234:180": {
+  "src": "e58699bc40",
+  "en": "How dare you... humiliate me like this...!"
+ },
+ "s234:181": {
+  "src": "f7acaf3964",
+  "en": "Wait!"
+ },
+ "s234:182": {
+  "src": "f3d65e9e12",
+  "en": "Oh... {c23.k21}. I am glad you came."
+ },
+ "s234:183": {
+  "src": "37b5a29b5a",
+  "en": "{w476}... I shall devour you first!"
+ },
+ "s234:184": {
+  "src": "4e9263ebfe",
+  "en": "Please stay back, Your Majesty. We'll take care of this {w30}--",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s234:185": {
+  "src": "59272f74b8",
+  "en": "Hahaha! Is this all there is to the power of the {w479} of {w473}?"
+ },
+ "s234:186": {
+  "src": "c8e3d7838f",
+  "en": "It's so strong... What should I do...?"
+ },
+ "s234:187": {
+  "src": "c7aea1d012",
+  "en": "Yes. If {c23.k21} is going to fight, I will not give up!"
+ },
+ "s234:188": {
+  "src": "823d0160b5",
+  "en": "Hehehe. You cannot run away on a ship. {w479} of {w473}, prepare yourself!"
+ },
+ "s234:189": {
+  "src": "cf483714f1",
+  "en": "We finally sealed the {w30}."
+ },
+ "s234:190": {
+  "src": "d215597c3a",
+  "en": "The source of the defilement has been cut off. Now the trouble on the {w88} should subside, too."
+ },
+ "s234:191": {
+  "src": "b1bfc551ec",
+  "en": "So that was the {w476}'s power to seal."
+ },
+ "s234:192": {
+  "src": "bf95333db4",
+  "en": "I have seen it with my own eyes. It is wonderful."
+ },
+ "s234:193": {
+  "src": "85b77de726",
+  "en": "No, it's nothing like that. More importantly, are you hurt, {c23.k42}?"
+ },
+ "s234:194": {
+  "src": "cc63befd88",
+  "en": "I am safe, thanks to you. You have saved me. I thank you, {c23.k21}."
+ },
+ "s234:195": {
+  "src": "50b23a37e8",
+  "en": "You don't have to thank me."
+ },
+ "s234:196": {
+  "src": "21b97bc949",
+  "en": "Do you mean the ones who fought beside you?"
+ },
+ "s234:197": {
+  "src": "913f3bce59",
+  "en": "Are they the {w480} who protect the {w479} in the legends...?"
+ },
+ "s234:198": {
+  "src": "87bd2ddf2d",
+  "en": "Yes. I didn't seal the {w30} with my power alone."
+ },
+ "s234:199": {
+  "src": "91afda352a",
+  "en": "I need everyone's help."
+ },
+ "s234:200": {
+  "src": "14d8c2ec50",
+  "en": "Yes, {c23.k21}. And it is the {w479}'s power to bring the {w480} together."
+ },
+ "s234:201": {
+  "src": "a3bd14519c",
+  "en": "Do you mean the trouble on the {w88} that you spoke of earlier?"
+ },
+ "s234:202": {
+  "src": "41faddbdbb",
+  "en": "Yes. That {w30} was making the {w88} flood."
+ },
+ "s234:203": {
+  "src": "9c886651f0",
+  "en": "Oh...? Then I can go on to {w254} now."
+ },
+ "s234:204": {
+  "src": "26467477df",
+  "en": "In that case, I must thank you all the more."
+ },
+ "s234:205": {
+  "src": "c93a6adcb8",
+  "en": "I'm glad for the many pilgrims who are headed for {w324}, too."
+ },
+ "s234:206": {
+  "src": "139c6c942c",
+  "en": "No, no. All I did was to be protected by you."
+ },
+ "s234:207": {
+  "src": "b3b972848e",
+  "en": "We could only seal the {w30} because you exposed its true form, {c23.k42}."
+ },
+ "s234:208": {
+  "src": "b2e2410177",
+  "en": "I was merely deceived the whole time."
+ },
+ "s234:209": {
+  "src": "033f970175",
+  "en": "She was charming, even if she was an {w30}. Do you not think so, {c23.k23}?"
+ },
+ "s234:210": {
+  "src": "fade778e68",
+  "en": "I, uh... I wouldn't know, Your Majesty."
+ },
+ "s234:211": {
+  "src": "2a2f4e0454",
+  "en": "{w30} or not, it is sad to part with her."
+ },
+ "s234:212": {
+  "src": "939f681ab9",
+  "en": "But it must be for her own good, to be sealed by you, and guided by the Buddha's teachings."
+ },
+ "s234:213": {
+  "src": "11aa4fc4b1",
+  "en": "(And he was almost attacked by an {w30}, too...)"
+ },
+ "s234:214": {
+  "src": "aafa7d7af8",
+  "en": "(Maybe {c23.k42} is pretty amazing, after all.)"
+ },
+ "s234:215": {
+  "src": "2529053c5d",
+  "en": "What will you do now? Will you go on to {w254}?"
+ },
+ "s234:216": {
+  "src": "9f34dde7a7",
+  "en": "Yes. I believe that we can cross the {w88} now."
+ },
+ "s234:217": {
+  "src": "203f13353f",
+  "en": "If you wish, shall we go with you as far as {w254}?"
+ },
+ "s234:218": {
+  "src": "8fe715adb0",
+  "en": "No, I shall be staying at {w94} for a while."
+ },
+ "s234:219": {
+  "src": "1e3edfb87a",
+  "en": "I must also clean up after this uproar. I envy you, who can travel so lightly."
+ },
+ "s234:220": {
+  "src": "1922714d10",
+  "en": "Farewell. I pray that you have a good pilgrimage to {w48}."
+ },
+ "s234:221": {
+  "src": "d0abe4c312",
+  "en": "Yes... I am honored by your gracious words."
+ },
+ "s234:222": {
+  "src": "82bae95128",
+  "en": "We should finally be able to go to {w254}."
+ }
+}

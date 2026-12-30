@@ -1,0 +1,778 @@
+{
+ "s527:0": {
+  "src": "5ae67207d6",
+  "en": "You're right. Maybe I'll go."
+ },
+ "s527:1": {
+  "src": "8ab7b8629a",
+  "en": "I don't feel like it, but I have to go."
+ },
+ "s527:2": {
+  "src": "915172e732",
+  "en": "I... don't really want to go."
+ },
+ "s527:3": {
+  "src": "132583414c",
+  "en": "Maybe it was hard, it's true..."
+ },
+ "s527:4": {
+  "src": "819846c3ea",
+  "en": "But I made it this far because of everyone."
+ },
+ "s527:5": {
+  "src": "2908ebe834",
+  "en": "No, it was fine."
+ },
+ "s527:6": {
+  "src": "67fbccf2bc",
+  "en": "What should I do...?"
+ },
+ "s527:7": {
+  "src": "5547ae98df",
+  "en": "If I can't fight, maybe there's no helping it."
+ },
+ "s527:8": {
+  "src": "6ad63cbfbe",
+  "en": "I can't imagine not being the {w479}."
+ },
+ "s527:9": {
+  "src": "434e8cf68d",
+  "en": "{c23.k21}, how do you feel? Are you all right now?"
+ },
+ "s527:10": {
+  "src": "a3238e6b95",
+  "en": "Yeah, I feel a lot better."
+ },
+ "s527:11": {
+  "src": "fbd159840f",
+  "en": "{c23.k31}. You'd better go back to your room and rest soon, too."
+ },
+ "s527:12": {
+  "src": "bffa703678",
+  "en": "Leave the rest to me."
+ },
+ "s527:13": {
+  "src": "f39fac7865",
+  "en": "You are right. I understand."
+ },
+ "s527:14": {
+  "src": "6286a4666d",
+  "en": "Hm...? Someone is coming. It must be {c23.k27}."
+ },
+ "s527:15": {
+  "src": "9f5f6b6061",
+  "en": "Sorry to come so late at night, {c23.k21}."
+ },
+ "s527:16": {
+  "src": "ba10718ca6",
+  "en": "I feel bad asking you at a time like this, but... could you come to the {w79}?"
+ },
+ "s527:17": {
+  "src": "dc3cdfd0c5",
+  "en": "A letter came, saying that {c23.k34} wants to see you."
+ },
+ "s527:18": {
+  "src": "a14e08b55e",
+  "en": "What could he want in the middle of the night like this...? {c23.k21}, what will you do?"
+ },
+ "s527:19": {
+  "src": "39faa0fbdd",
+  "en": "{c23.k34} wants something with me?"
+ },
+ "s527:20": {
+  "src": "51fcde2e20",
+  "en": "Thank you. ...I'm sorry."
+ },
+ "s527:21": {
+  "src": "80f9f440e5",
+  "en": "I will go with you, too."
+ },
+ "s527:22": {
+  "src": "5f37094107",
+  "en": "{c23.k21}... I will go, too."
+ },
+ "s527:23": {
+  "src": "2bd063c902",
+  "en": "Yes, {c23.k21} has only just collapsed. You had better rest."
+ },
+ "s527:24": {
+  "src": "2775709271",
+  "en": "That's... true, but... Sorry, {c23.k21}. I'm really... asking you."
+ },
+ "s527:25": {
+  "src": "efd621e346",
+  "en": "You only have to go to the {w79}."
+ },
+ "s527:26": {
+  "src": "0eb52e64cb",
+  "en": "I know that it's wrong of me to ask you for something like this, but..."
+ },
+ "s527:27": {
+  "src": "f302d1b48d",
+  "en": "(If I don't go... it'll cause trouble for {c23.k27}...)"
+ },
+ "s527:28": {
+  "src": "da41c3728d",
+  "en": "All right. I'll go."
+ },
+ "s527:29": {
+  "src": "2a64d96075",
+  "en": "{c23.k21}, are you truly sure?"
+ },
+ "s527:30": {
+  "src": "aab50c5eb5",
+  "en": "Yeah. I'm the one they sent for, after all."
+ },
+ "s527:31": {
+  "src": "767092734c",
+  "en": "Then I will go with you, too."
+ },
+ "s527:32": {
+  "src": "8f599ed611",
+  "en": "I cannot let {c23.k21} go alone."
+ },
+ "s527:33": {
+  "src": "b628255f9e",
+  "en": "I'll go along, too."
+ },
+ "s527:34": {
+  "src": "e8ea352579",
+  "en": "{c23.k30}... You stay here at the mansion."
+ },
+ "s527:35": {
+  "src": "6d53f2d90b",
+  "en": "I can't obey that order."
+ },
+ "s527:36": {
+  "src": "00b8fa6cf5",
+  "en": "{c23.k30}."
+ },
+ "s527:37": {
+  "src": "e859c32cb2",
+  "en": "It's no use, {c23.k27}. You don't have the time to persuade me, do you?"
+ },
+ "s527:38": {
+  "src": "d2f583f613",
+  "en": "You're right... Then I guess the four of us will go."
+ },
+ "s527:39": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s527:40": {
+  "src": "9a6d1cfa20",
+  "en": "Oh... So that is the Priestess of the White Dragon, who brings victory to the Genji..."
+ },
+ "s527:41": {
+  "src": "519724e7b5",
+  "en": "She looks just like an ordinary girl, though."
+ },
+ "s527:42": {
+  "src": "47c2c2a055",
+  "en": "But she is the girl chosen by the great god who protects Kyou."
+ },
+ "s527:43": {
+  "src": "74b7195cf5",
+  "en": "Despite how she looks, there must be strong sacred energy within her."
+ },
+ "s527:44": {
+  "src": "b350a77b98",
+  "en": "(I didn't think there'd be so many people here...)"
+ },
+ "s527:45": {
+  "src": "1665a096c1",
+  "en": "(What on earth... do they want?)"
+ },
+ "s527:46": {
+  "src": "4f51ba1ac0",
+  "en": "I am glad that you came, {w477}."
+ },
+ "s527:47": {
+  "src": "26e6a57b09",
+  "en": "I am sorry to have you come so late at night."
+ },
+ "s527:48": {
+  "src": "ef5b7133f5",
+  "en": "Oh, no... It's fine."
+ },
+ "s527:49": {
+  "src": "f8a5c0fe62",
+  "en": "Hehe, do not be so nervous. Please make yourself comfortable."
+ },
+ "s527:50": {
+  "src": "fde238dbdb",
+  "en": "I often hear of you from the soldiers of the {w245}."
+ },
+ "s527:51": {
+  "src": "d4edddc297",
+  "en": "It seems that you are doing splendid work."
+ },
+ "s527:52": {
+  "src": "8e5e28851f",
+  "en": "Y-Yes... Thank you very much."
+ },
+ "s527:53": {
+  "src": "c032dfaa1e",
+  "en": "I shall give you a reward for your work until now. Bring it here."
+ },
+ "s527:54": {
+  "src": "f318bdbd22",
+  "en": "Wow... What a beautifully made box."
+ },
+ "s527:55": {
+  "src": "8c0f82e1d0",
+  "en": "I chose it. I hope that it is to your liking."
+ },
+ "s527:56": {
+  "src": "e246028e70",
+  "en": "Th... Thank you very much."
+ },
+ "s527:57": {
+  "src": "6054dccedd",
+  "en": "Um... Is this what you sent for me for today?"
+ },
+ "s527:58": {
+  "src": "5ba3a7b1b4",
+  "en": "I was saying to {w278} that we must do something kind for you."
+ },
+ "s527:59": {
+  "src": "7a3b96f795",
+  "en": "For an ordinary young lady to do so much..."
+ },
+ "s527:60": {
+  "src": "f126464234",
+  "en": "It must have been so very hard on you until now."
+ },
+ "s527:61": {
+  "src": "f0b028fe91",
+  "en": "Until now..."
+ },
+ "s527:62": {
+  "src": "a8620ae872",
+  "en": "(Come to think of it, so many things have happened since I became the {w479}...)"
+ },
+ "s527:63": {
+  "src": "709219dc21",
+  "en": "I am sure that it was. I understand your troubles very well."
+ },
+ "s527:64": {
+  "src": "ae88cb186c",
+  "en": "You mean the {w480}, do you not? Did they all help you from the very beginning?"
+ },
+ "s527:65": {
+  "src": "6112a1464e",
+  "en": "They weren't all there at first."
+ },
+ "s527:66": {
+  "src": "becb71c116",
+  "en": "I met them as I went to all sorts of places."
+ },
+ "s527:67": {
+  "src": "1ad028d79a",
+  "en": "My, that is the famous {w477} for you."
+ },
+ "s527:68": {
+  "src": "f598db97c7",
+  "en": "Did you train in the martial arts since you were small, too?"
+ },
+ "s527:69": {
+  "src": "a605c0c678",
+  "en": "No, I studied that after I became the {w479}..."
+ },
+ "s527:70": {
+  "src": "7c0091f9e5",
+  "en": "Maybe it was hard, when I'd only just become the {w477}."
+ },
+ "s527:71": {
+  "src": "30c5565cf5",
+  "en": "Until then, I'd never even held a sword."
+ },
+ "s527:72": {
+  "src": "cd219ceaaa",
+  "en": "And I'd never thought about going onto the battlefield, either..."
+ },
+ "s527:73": {
+  "src": "032749392f",
+  "en": "My. Is that so?"
+ },
+ "s527:74": {
+  "src": "1e71b7b3c7",
+  "en": "You have had a hard time of it until now, have you not?"
+ },
+ "s527:75": {
+  "src": "390ea31670",
+  "en": "It would be nice if you could live at ease from now on, without such troubles."
+ },
+ "s527:76": {
+  "src": "be586f5309",
+  "en": "Oh, yes... The inside of that box is beautifully made, too. Why not try opening it?"
+ },
+ "s527:77": {
+  "src": "c1fdb5cfa7",
+  "en": "(It looks like I can't get away... with not opening it.)"
+ },
+ "s527:78": {
+  "src": "d6d1526e53",
+  "en": "(Not with everyone watching me like this.)"
+ },
+ "s527:79": {
+  "src": "042c058467",
+  "en": "Then, if you'll excuse me."
+ },
+ "s527:80": {
+  "src": "b2dd4d186f",
+  "en": "Wow, there are autumn flowers painted on the back of the lid, too. How pretty."
+ },
+ "s527:81": {
+  "src": "d2050c3a6c",
+  "en": "What's this comb, inside the box--?"
+ },
+ "s527:82": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s527:83": {
+  "src": "fc6e461e90",
+  "en": "What was that? It gave me a shock... Static electricity?"
+ },
+ "s527:84": {
+  "src": "151f1ce636",
+  "en": "{w255}, {w278}! Please run! There are {w30} in the courtyard!"
+ },
+ "s527:85": {
+  "src": "6672d9c109",
+  "en": "Oh, my."
+ },
+ "s527:86": {
+  "src": "de389e4382",
+  "en": "Do not panic. We have the {w479} of {w10}, who seals the {w30}."
+ },
+ "s527:87": {
+  "src": "150bdfd594",
+  "en": "Let us see this divine power of yours."
+ },
+ "s527:88": {
+  "src": "41aae53e2f",
+  "en": "It's no use... My body's so heavy..."
+ },
+ "s527:89": {
+  "src": "d0cf027d86",
+  "en": "...! I can touch Hakuryuu's reverse scale again."
+ },
+ "s527:90": {
+  "src": "3e9d10bfd8",
+  "en": "All I can do now is get away from here."
+ },
+ "s527:91": {
+  "src": "a7646c1afa",
+  "en": "Haah... Haah... Haah..."
+ },
+ "s527:92": {
+  "src": "73e97640bf",
+  "en": "It's no use, my head hurts..."
+ },
+ "s527:93": {
+  "src": "049bf8316b",
+  "en": "Kyeeeeeh!!"
+ },
+ "s527:94": {
+  "src": "3846f2d105",
+  "en": "L-Lady Priestess... It is weakened! Destroy it, quickly!"
+ },
+ "s527:95": {
+  "src": "0843de78a8",
+  "en": "Come around, voice of Heaven!"
+ },
+ "s527:96": {
+  "src": "547b18dbca",
+  "en": "(Please... Answer me--)"
+ },
+ "s527:97": {
+  "src": "1caf7079df",
+  "en": "...! ..."
+ },
+ "s527:98": {
+  "src": "b1aba39696",
+  "en": "Resound, voice... of Earth...!"
+ },
+ "s527:99": {
+  "src": "049bf8316b",
+  "en": "Kyeeeeeh!!"
+ },
+ "s527:100": {
+  "src": "11451865f7",
+  "en": "(It's no use... I can't hold it back!)"
+ },
+ "s527:101": {
+  "src": "86e08df695",
+  "en": "{c23.k21}!"
+ },
+ "s527:102": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s527:103": {
+  "src": "1ce19ad279",
+  "en": "Gyaaaaah!!"
+ },
+ "s527:104": {
+  "src": "496675ddbf",
+  "en": "Oh, my dear. You need not have gone out there yourself."
+ },
+ "s527:105": {
+  "src": "41638b9df8",
+  "en": "It seems to be true that the Priestess can no longer use the Ryuujin's power."
+ },
+ "s527:106": {
+  "src": "f18eca2cfa",
+  "en": "It was a duty too heavy for an ordinary girl."
+ },
+ "s527:107": {
+  "src": "e91fbb9875",
+  "en": "Give up the seat of the {w479} to someone with more power."
+ },
+ "s527:108": {
+  "src": "f24d8f8f25",
+  "en": "What are you saying?! That could never be!!"
+ },
+ "s527:109": {
+  "src": "1f8cde08a5",
+  "en": "That's right, I'm--!"
+ },
+ "s527:110": {
+  "src": "3acd456291",
+  "en": "Oh, my. {c23.k21}, your arm... Are you hurt?"
+ },
+ "s527:111": {
+  "src": "83893c42db",
+  "en": "(My arm? ...Come to think of it, in that battle the other day...)"
+ },
+ "s527:112": {
+  "src": "0dae696998",
+  "en": "(Huh? What? ...The wound... healed?!)"
+ },
+ "s527:113": {
+  "src": "3bae1770ca",
+  "en": "Hehe, why are you so surprised?"
+ },
+ "s527:114": {
+  "src": "76cb172a2a",
+  "en": "It is not unusual for one with great spiritual power to use the art of healing."
+ },
+ "s527:115": {
+  "src": "70b84b2052",
+  "en": "I am sure that {c23.k30}, who is the {w478}, could do it, too."
+ },
+ "s527:116": {
+  "src": "cb4072de35",
+  "en": "There must be any number of girls better suited to the duty of the {w479} than you."
+ },
+ "s527:117": {
+  "src": "cdbdbf0432",
+  "en": "...It may be that you have bathed in too much blood to be called a {w479}."
+ },
+ "s527:118": {
+  "src": "6ae9510253",
+  "en": "One who cannot even show her power can no longer be called a {w479}."
+ },
+ "s527:119": {
+  "src": "468010c02b",
+  "en": "It may be just as they both say... The war with the {w244} is not over yet."
+ },
+ "s527:120": {
+  "src": "e5372c1354",
+  "en": "It would be better if a girl with more spiritual power became the {w479}..."
+ },
+ "s527:121": {
+  "src": "fe809a461f",
+  "en": "With all due respect! There could never be anyone else. She's the only Priestess of the White Dragon."
+ },
+ "s527:122": {
+  "src": "6412d4abdb",
+  "en": "{c23.k27}, why won't you say anything?!"
+ },
+ "s527:123": {
+  "src": "6ab52b30ce",
+  "en": "Sit down. It's not your place to give an opinion here."
+ },
+ "s527:124": {
+  "src": "77be100941",
+  "en": "{c23.k27}!"
+ },
+ "s527:125": {
+  "src": "500ebf64eb",
+  "en": "Let us gather girls from the {w350}, superior in spiritual power and grace, and fit to be the Priestess."
+ },
+ "s527:126": {
+  "src": "fbbc42fda8",
+  "en": "There is no need."
+ },
+ "s527:127": {
+  "src": "6ba00ea5fa",
+  "en": "Hakuryuu..."
+ },
+ "s527:128": {
+  "src": "006a7d3478",
+  "en": "My Priestess is no one but her."
+ },
+ "s527:129": {
+  "src": "f9c4ffe04b",
+  "en": "Though you search to the ends of the earth, there is no one who can take her place."
+ },
+ "s527:130": {
+  "src": "51e9637085",
+  "en": "Let us go home, {c23.k21}. There is nothing more to talk about."
+ },
+ "s527:131": {
+  "src": "90107e4b99",
+  "en": "You would give her too great a duty, and go on making the girl suffer?"
+ },
+ "s527:132": {
+  "src": "7173bb7772",
+  "en": "What...?"
+ },
+ "s527:133": {
+  "src": "2f3537255a",
+  "en": "Gods are cruel things."
+ },
+ "s527:134": {
+  "src": "5d522d377b",
+  "en": "However much this girl may writhe in pain, you pay it no mind."
+ },
+ "s527:135": {
+  "src": "755d353860",
+  "en": "...! ..."
+ },
+ "s527:136": {
+  "src": "6c8e412513",
+  "en": "I... am..."
+ },
+ "s527:137": {
+  "src": "ec9483452c",
+  "en": "The duty of the {w479} isn't something to be handed over to someone else."
+ },
+ "s527:138": {
+  "src": "a0986939c6",
+  "en": "I'll say this, though I know that it's rude. You're both far too--"
+ },
+ "s527:139": {
+  "src": "fe4dccdaf5",
+  "en": "{c18}{c23.k34}... may I ask you for a little time?"
+ },
+ "s527:140": {
+  "src": "77be100941",
+  "en": "{c23.k27}!"
+ },
+ "s527:141": {
+  "src": "293b8cd7bf",
+  "en": "{c19}I am well... aware of the great duty of the {w479}."
+ },
+ "s527:142": {
+  "src": "61dcb0b79c",
+  "en": "For that very reason, I must tell all of the {w480} who serve the {w479} of this, too."
+ },
+ "s527:143": {
+  "src": "a3f2d3968c",
+  "en": "Please... for now..."
+ },
+ "s527:144": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s527:145": {
+  "src": "adba10c9e4",
+  "en": "Hehe, that is fine. Think it over at your leisure. It is an important matter."
+ },
+ "s527:146": {
+  "src": "1ab435ad54",
+  "en": "This is important to the {w245}, too... I look forward to a good answer."
+ },
+ "s527:147": {
+  "src": "4956bfed34",
+  "en": "{c18}... As you command."
+ },
+ "s527:148": {
+  "src": "61e444d8fe",
+  "en": "What do you think will become of that girl?"
+ },
+ "s527:149": {
+  "src": "057165cfe0",
+  "en": "Hehe, could {w473} ever do anything to hurt that child?"
+ },
+ "s527:150": {
+  "src": "30594f0e7c",
+  "en": "I would never let you go, though, even if you were covered in blood."
+ },
+ "s527:151": {
+  "src": "8c3838c323",
+  "en": "You are a frightening woman."
+ },
+ "s527:152": {
+  "src": "ea1f9ff6fb",
+  "en": "What's the matter, {c23.k21}? You seem... kind of down."
+ },
+ "s527:153": {
+  "src": "e7e32299a7",
+  "en": "Yeah... I was wondering if it's all right for me to be the {w479}."
+ },
+ "s527:154": {
+  "src": "3ec7f4637c",
+  "en": "Hmm... You've lost an awful lot of your nerve, haven't you?"
+ },
+ "s527:155": {
+  "src": "6740cd06c0",
+  "en": "I couldn't seal the {w30}, you know."
+ },
+ "s527:156": {
+  "src": "46784c579c",
+  "en": "If I don't have the power to seal, maybe I have no right to be the {w477}."
+ },
+ "s527:157": {
+  "src": "dd50ac24ab",
+  "en": "You don't have to take it that hard..."
+ },
+ "s527:158": {
+  "src": "48c692f980",
+  "en": "Are you an idiot?! There's no {w479} but you!"
+ },
+ "s527:159": {
+  "src": "f428d069cd",
+  "en": "Don't shout at her. She was told so last night, at the {w79}."
+ },
+ "s527:160": {
+  "src": "2d28b2dbe3",
+  "en": "That if she can't use her power, someone else should become the {w479}..."
+ },
+ "s527:161": {
+  "src": "11cdc9c422",
+  "en": "{c36}(...The {w79}...?)"
+ },
+ "s527:162": {
+  "src": "e98119d0e8",
+  "en": "What are you saying? Only the one that {w473} chose can become the {w479}, right?"
+ },
+ "s527:163": {
+  "src": "a347a42ba3",
+  "en": "Yes... In other words, anyone can become the {w479}, if only {w473} chooses her."
+ },
+ "s527:164": {
+  "src": "0aa7839107",
+  "en": "Through the ages, any number of people have been chosen as the {w476}."
+ },
+ "s527:165": {
+  "src": "de978867ae",
+  "en": "The {w479} changes with the generations. {w473} can choose a new {w479}."
+ },
+ "s527:166": {
+  "src": "7b7edd856c",
+  "en": "...!"
+ },
+ "s527:167": {
+  "src": "165f8d6dc6",
+  "en": "Are you saying that it doesn't have to be her?!"
+ },
+ "s527:168": {
+  "src": "36c706ce7d",
+  "en": "I'm saying that it isn't impossible for her to be replaced."
+ },
+ "s527:169": {
+  "src": "89511632dd",
+  "en": "{c23.k21}, if you could quit, what would you do?"
+ },
+ "s527:170": {
+  "src": "34293d6ed6",
+  "en": "I've never thought about not being the {w479} until now..."
+ },
+ "s527:171": {
+  "src": "b7ac945c39",
+  "en": "It is for you to decide."
+ },
+ "s527:172": {
+  "src": "2f135ce8e4",
+  "en": "No...!"
+ },
+ "s527:173": {
+  "src": "785fcd7341",
+  "en": "If you tell me now that someone else is the {w479}, and our friend, I... can't accept it!"
+ },
+ "s527:174": {
+  "src": "2d18bc5548",
+  "en": "...You're right."
+ },
+ "s527:175": {
+  "src": "17ca4c6385",
+  "en": "Like this, I'll only be a burden on everyone."
+ },
+ "s527:176": {
+  "src": "b4893000f0",
+  "en": "No... That's too sad..."
+ },
+ "s527:177": {
+  "src": "54f63fe01b",
+  "en": "{c23.k21}, I think that the {w30} are saved, too, precisely because it is you."
+ },
+ "s527:178": {
+  "src": "8caa0c4586",
+  "en": "But you should not have to suffer for that."
+ },
+ "s527:179": {
+  "src": "cd1b216c9a",
+  "en": "...Senpai..."
+ },
+ "s527:180": {
+  "src": "bb567efb86",
+  "en": "You're right. I want you to be the {w479}, too."
+ },
+ "s527:181": {
+  "src": "cad81b66fe",
+  "en": "You don't have to think about it so stiffly, do you?"
+ },
+ "s527:182": {
+  "src": "ee45d0ac3c",
+  "en": "If someone will take your place, isn't that fine?"
+ },
+ "s527:183": {
+  "src": "3a579c23f4",
+  "en": "Even if you aren't the {w479}, nothing changes about my princess."
+ },
+ "s527:184": {
+  "src": "f5c18f9444",
+  "en": "Hey, {c23.k31}, we're talking about your {w479}. What do you think?"
+ },
+ "s527:185": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s527:186": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s527:187": {
+  "src": "20843e816a",
+  "en": "I..."
+ },
+ "s527:188": {
+  "src": "835eda1baf",
+  "en": "{c18}I love my Priestess... She is precious to me. ...So..."
+ },
+ "s527:189": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s527:190": {
+  "src": "444d07649f",
+  "en": "...Well, there's no need to rush to a conclusion."
+ },
+ "s527:191": {
+  "src": "ee056c1ff3",
+  "en": "If it matters that much, how about you think a little more before you decide?"
+ },
+ "s527:192": {
+  "src": "d3e78edafb",
+  "en": "Yeah, you're right..."
+ },
+ "s527:193": {
+  "src": "070161189c",
+  "en": "{c23.k31}... Am I... \"the {w477}\"...?"
+ }
+}

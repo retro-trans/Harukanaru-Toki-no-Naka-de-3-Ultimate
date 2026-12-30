@@ -1,0 +1,610 @@
+{
+ "s035:0": {
+  "src": "6bc2c2cf32",
+  "en": "If only I had the power to fight at a time like this..."
+ },
+ "s035:1": {
+  "src": "a69100b33c",
+  "en": "I don't want anyone to get hurt!!"
+ },
+ "s035:2": {
+  "src": "a9a8b44c38",
+  "en": "This won't end until we defeat the {w30}! Move!"
+ },
+ "s035:3": {
+  "src": "57e8c03873",
+  "en": "Wh-What is this?! What do I do?"
+ },
+ "s035:4": {
+  "src": "d28e4edc75",
+  "en": "So you're here... {w335}."
+ },
+ "s035:5": {
+  "src": "9c14b453cc",
+  "en": "I'm still nothing compared to my teacher."
+ },
+ "s035:6": {
+  "src": "980104ac20",
+  "en": "Th-That's not true!"
+ },
+ "s035:7": {
+  "src": "29162a7b71",
+  "en": "Thank you very much."
+ },
+ "s035:8": {
+  "src": "0e4ec690e7",
+  "en": "It doesn't look like {c23.k27} is here."
+ },
+ "s035:9": {
+  "src": "8087f506e1",
+  "en": "But, {c23.k21}... Something is."
+ },
+ "s035:10": {
+  "src": "f20fb9f360",
+  "en": "There are {w30}... here, right?"
+ },
+ "s035:11": {
+  "src": "76cdc57de3",
+  "en": "(I knew there would be {w30} here. That's why I came, but...)"
+ },
+ "s035:12": {
+  "src": "27fd03db23",
+  "en": "(The {w30} won't go away unless I seal them. But...)"
+ },
+ "s035:13": {
+  "src": "a304227379",
+  "en": "(If I bring everyone to a place this dangerous and something happens...)"
+ },
+ "s035:14": {
+  "src": "3ab411d54b",
+  "en": "Senpai, you're as white as a sheet."
+ },
+ "s035:15": {
+  "src": "defb46c724",
+  "en": "Let's go back to the residence. If {c23.k27} isn't here, there's no need to take risks."
+ },
+ "s035:16": {
+  "src": "9e8f72b321",
+  "en": "Yeah, you're right."
+ },
+ "s035:18": {
+  "src": "9a4696ad03",
+  "en": "You shall not leave... {w479}..."
+ },
+ "s035:19": {
+  "src": "c27c6a2ee8",
+  "en": "Wh... Who's there?!"
+ },
+ "s035:20": {
+  "src": "cd6b7bfe94",
+  "en": "Whoa!"
+ },
+ "s035:21": {
+  "src": "ea9763e09b",
+  "en": "Is that-- an {w30}?! Senpai, stay back! Come here!"
+ },
+ "s035:22": {
+  "src": "2a4e76b1ea",
+  "en": "Whoa...!"
+ },
+ "s035:23": {
+  "src": "69b5a0e9f5",
+  "en": "It's no good! It's coming after us!"
+ },
+ "s035:24": {
+  "src": "a5e307631d",
+  "en": "But... I can't see it. Where on earth is it?"
+ },
+ "s035:25": {
+  "src": "2ff0d9c5eb",
+  "en": "{w10}'s-- {w479}...!"
+ },
+ "s035:26": {
+  "src": "aa0eca2043",
+  "en": "Huh...?"
+ },
+ "s035:27": {
+  "src": "c6fe3d3711",
+  "en": "No, look out! Get down!!"
+ },
+ "s035:28": {
+  "src": "e94c6f5851",
+  "en": "Ngh!"
+ },
+ "s035:29": {
+  "src": "1ec60eab47",
+  "en": "{c23.k26}!"
+ },
+ "s035:30": {
+  "src": "aa9bfad3c5",
+  "en": "--I'm fine. This is nothing..."
+ },
+ "s035:31": {
+  "src": "7aecb7986c",
+  "en": "{c23.k26}! Let go! I'm the one it's after!"
+ },
+ "s035:32": {
+  "src": "fd54a37775",
+  "en": "You want me to let go and run? I could never do that."
+ },
+ "s035:33": {
+  "src": "52899aba1a",
+  "en": "Where is it...? Where is it coming from...?!"
+ },
+ "s035:34": {
+  "src": "e94c6f5851",
+  "en": "Ngh!"
+ },
+ "s035:35": {
+  "src": "52e4aeff44",
+  "en": "{c23.k26}?!"
+ },
+ "s035:36": {
+  "src": "d62989d314",
+  "en": "No... We can't go on like this."
+ },
+ "s035:37": {
+  "src": "e76b74cd8f",
+  "en": "(If this goes on, because of me...)"
+ },
+ "s035:38": {
+  "src": "10faeb0a51",
+  "en": "(I could fight if I just knew where the enemy was...!)"
+ },
+ "s035:39": {
+  "src": "7df7af9b27",
+  "en": "Where on earth is the enemy hiding...?"
+ },
+ "s035:40": {
+  "src": "c7faa5a02a",
+  "en": "It makes no sound, and it casts no shadow--"
+ },
+ "s035:41": {
+  "src": "e80cbbfce2",
+  "en": "It attacks and leaves nothing behind but the wind..."
+ },
+ "s035:42": {
+  "src": "6e0ea0bfaf",
+  "en": "Nothing but the wind... The wind knows where the enemy is..."
+ },
+ "s035:43": {
+  "src": "743953264a",
+  "en": "Feel the wind. Let your heart move with it, and you can receive the petal and catch it."
+ },
+ "s035:44": {
+  "src": "ece63f87f5",
+  "en": "Let my heart move with the wind...? How do I do that...?"
+ },
+ "s035:45": {
+  "src": "73002d33a6",
+  "en": "Do not think. Feel the wind... the blossoms... all things that surround you and are joined to you."
+ },
+ "s035:46": {
+  "src": "1688b2c3f6",
+  "en": "The wind is within you, the stars are above you, and the earth is below you."
+ },
+ "s035:47": {
+  "src": "dbf018590e",
+  "en": "I see..."
+ },
+ "s035:48": {
+  "src": "160d59972a",
+  "en": "Senpai?"
+ },
+ "s035:49": {
+  "src": "d34d1d1d0a",
+  "en": "I've got it. I think I can defeat that {w30}."
+ },
+ "s035:50": {
+  "src": "cb6e6a8914",
+  "en": "Senpai... Are you really sure you'll be all right?"
+ },
+ "s035:51": {
+  "src": "19075c93ae",
+  "en": "Yeah. That {w30} is the same as a petal riding on the wind."
+ },
+ "s035:52": {
+  "src": "c596ae6926",
+  "en": "If I can use {c29.k436}, the sword that cuts blossoms as they flee on the wind--"
+ },
+ "s035:53": {
+  "src": "2b46e556ba",
+  "en": "If I can really do what he taught me, I can cut it."
+ },
+ "s035:54": {
+  "src": "052d5f918f",
+  "en": "I'll calm my breathing... and remember--"
+ },
+ "s035:55": {
+  "src": "1f77dd8baf",
+  "en": "Do not be afraid. Your sword is there to open the way to your future--"
+ },
+ "s035:56": {
+  "src": "4c88bd5e92",
+  "en": "(This is...?!)"
+ },
+ "s035:57": {
+  "src": "743953264a",
+  "en": "Feel the wind. Let your heart move with it, and you can receive the petal and catch it."
+ },
+ "s035:58": {
+  "src": "1688b2c3f6",
+  "en": "The wind is within you, the stars are above you, and the earth is below you."
+ },
+ "s035:59": {
+  "src": "6e32d8fb8e",
+  "en": "(He's gone...? Was that... an illusion...?)"
+ },
+ "s035:60": {
+  "src": "b4bf211abc",
+  "en": "Senpai! Pull yourself together!"
+ },
+ "s035:61": {
+  "src": "99d77ad990",
+  "en": "Feel the wind... Let my heart move with it... and I can receive the petal and catch it?"
+ },
+ "s035:62": {
+  "src": "7e75f08db0",
+  "en": "Petal? You mean these cherry petals?"
+ },
+ "s035:63": {
+  "src": "9400e4d2c9",
+  "en": "Come to think of it, that's strange. There isn't a cherry tree anywhere around."
+ },
+ "s035:64": {
+  "src": "4ee6b65699",
+  "en": "...You're... right. It's strange. These cherry petals--"
+ },
+ "s035:65": {
+  "src": "ce9c66724b",
+  "en": "Is the {w30}... this storm of petals?"
+ },
+ "s035:66": {
+  "src": "a38328a960",
+  "en": "The {w30} is somewhere among these petals. If that's the case..."
+ },
+ "s035:67": {
+  "src": "b775e2e0a6",
+  "en": "If only I could use \"{c29.k436},\" like {c23.k23} showed me..."
+ },
+ "s035:68": {
+  "src": "3b8debc353",
+  "en": "I might be able to cut through this storm of petals."
+ },
+ "s035:69": {
+  "src": "f1a11f7de3",
+  "en": "I might be able to cut down the {w30}."
+ },
+ "s035:70": {
+  "src": "375f2dee63",
+  "en": "Anyway, I have to face it!"
+ },
+ "s035:71": {
+  "src": "a583f5dd48",
+  "en": "Hah!"
+ },
+ "s035:72": {
+  "src": "becee09752",
+  "en": "Yaah!"
+ },
+ "s035:73": {
+  "src": "3480797b70",
+  "en": "Yaah!"
+ },
+ "s035:74": {
+  "src": "09caa61dff",
+  "en": "...It's no use. If I don't know where it is--"
+ },
+ "s035:75": {
+  "src": "dbb2dfd1de",
+  "en": "Heh heh heh... Are you {w479} in name alone? It is useless, {w479}."
+ },
+ "s035:76": {
+  "src": "99ca77c3cd",
+  "en": "Whoa!"
+ },
+ "s035:77": {
+  "src": "0a427cafb7",
+  "en": "Who's there? Are you the {w30}?!"
+ },
+ "s035:78": {
+  "src": "7a71a95f41",
+  "en": "The wind...?"
+ },
+ "s035:79": {
+  "src": "743953264a",
+  "en": "Feel the wind. Let your heart move with it, and you can receive the petal and catch it."
+ },
+ "s035:80": {
+  "src": "ece63f87f5",
+  "en": "Let my heart move with the wind...? How do I do that...?"
+ },
+ "s035:81": {
+  "src": "73002d33a6",
+  "en": "Do not think. Feel the wind... the blossoms... all things that surround you and are joined to you."
+ },
+ "s035:82": {
+  "src": "1688b2c3f6",
+  "en": "The wind is within you, the stars are above you, and the earth is below you."
+ },
+ "s035:83": {
+  "src": "8dc05138ba",
+  "en": "That's right... It's no good just swinging my sword around blindly."
+ },
+ "s035:84": {
+  "src": "dd630afdc8",
+  "en": "What I'm trying to cut... is that {w30}."
+ },
+ "s035:85": {
+  "src": "dd2d97259b",
+  "en": "I have to picture it in my heart--"
+ },
+ "s035:86": {
+  "src": "6cdee3fbb7",
+  "en": "The wind is within me, the stars are above me, and the earth is below me."
+ },
+ "s035:87": {
+  "src": "a1c375f6c4",
+  "en": "I feel the flow of the wind... and everything around me..."
+ },
+ "s035:88": {
+  "src": "1ad36c8686",
+  "en": "Gyaaaaaah!"
+ },
+ "s035:89": {
+  "src": "8c6bf73409",
+  "en": "There you are!"
+ },
+ "s035:90": {
+  "src": "5c8e025704",
+  "en": "Cherry petals...?"
+ },
+ "s035:91": {
+  "src": "df74ed904b",
+  "en": "{w479}, do you know me...? That cannot be..."
+ },
+ "s035:92": {
+  "src": "482dc3f452",
+  "en": "--Hm? Look out! {c23.k21}!"
+ },
+ "s035:93": {
+  "src": "9dc8237194",
+  "en": "A storm of petals. How very elegant."
+ },
+ "s035:94": {
+  "src": "fd2346bcba",
+  "en": "--Hm? Look out! Be careful, {c23.k21}!"
+ },
+ "s035:95": {
+  "src": "7030f42962",
+  "en": "I'm all right! Everyone, be careful, too!"
+ },
+ "s035:96": {
+  "src": "54d4b52e05",
+  "en": "Tch... The {w479} will not do. In that case...!"
+ },
+ "s035:97": {
+  "src": "ee4d8d9c98",
+  "en": "I won't let you lay a hand on my friends!"
+ },
+ "s035:98": {
+  "src": "01ae3c210b",
+  "en": "{c23.k21}... is amazing...!"
+ },
+ "s035:99": {
+  "src": "9de0e50124",
+  "en": "{w335}! Give it up!"
+ },
+ "s035:100": {
+  "src": "7b91b62a3e",
+  "en": "Gyaaaah!"
+ },
+ "s035:101": {
+  "src": "8ba0bf20d6",
+  "en": "There...!"
+ },
+ "s035:102": {
+  "src": "4c8432d6f8",
+  "en": "This time, let's defeat that {w30} for good."
+ },
+ "s035:103": {
+  "src": "9f15238f4c",
+  "en": "Please be careful, Senpai."
+ },
+ "s035:104": {
+  "src": "aa95506342",
+  "en": "{c23.k21}, here it comes!"
+ },
+ "s035:105": {
+  "src": "558291a6a2",
+  "en": "{c23.k21}, {c23.k21}!!"
+ },
+ "s035:106": {
+  "src": "24f054eeb8",
+  "en": "This is bad. Can you run, {c23.k21}? Everyone, back to the residence."
+ },
+ "s035:107": {
+  "src": "5ac09f76dd",
+  "en": "Well done, {c23.k21}."
+ },
+ "s035:108": {
+  "src": "4f1d0a3a76",
+  "en": "You fought splendidly. I was captivated."
+ },
+ "s035:109": {
+  "src": "35ea351a23",
+  "en": "Have I gotten a little stronger, I wonder?"
+ },
+ "s035:110": {
+  "src": "5cf2b34f98",
+  "en": "It was a hard fight this time too, so I feel like I still have a long way to go."
+ },
+ "s035:111": {
+  "src": "ccc2f78ed7",
+  "en": "No, you're amazing enough already."
+ },
+ "s035:112": {
+  "src": "6bd33ba7c0",
+  "en": "Few people can use a sword that well on their own."
+ },
+ "s035:113": {
+  "src": "7ebf3ef3df",
+  "en": "If you study under {c23.k23}'s master, you'll grow stronger still."
+ },
+ "s035:114": {
+  "src": "caee83fb71",
+  "en": "Th-Thank you very much."
+ },
+ "s035:115": {
+  "src": "988bc52cc5",
+  "en": "You're amazing, {c23.k21}. The {w30} is gone!"
+ },
+ "s035:116": {
+  "src": "14dfc17590",
+  "en": "Just as I'd expect."
+ },
+ "s035:117": {
+  "src": "20c5524af6",
+  "en": "That just now... looked like the same technique {c23.k23} used."
+ },
+ "s035:118": {
+  "src": "e0ac658925",
+  "en": "Senpai, have you learned how to do it?"
+ },
+ "s035:119": {
+  "src": "d171f5a82c",
+  "en": "Yeah... I was so caught up in it that I'm not really sure."
+ },
+ "s035:120": {
+  "src": "a372ad46ef",
+  "en": "--Wait, never mind that... {c23.k26}, are you okay?"
+ },
+ "s035:121": {
+  "src": "99eaef6969",
+  "en": "You got hurt, didn't you? Let me see."
+ },
+ "s035:122": {
+  "src": "8a1b33479f",
+  "en": "I'm fine. This is nothing at all."
+ },
+ "s035:123": {
+  "src": "fc9d61fb79",
+  "en": "I'm more happy for you. You can use that technique now."
+ },
+ "s035:124": {
+  "src": "7256110d57",
+  "en": "I wonder... Did I really do it... right?"
+ },
+ "s035:125": {
+  "src": "dcafb974a3",
+  "en": "I'd have to ask the person who taught me. I can't really tell."
+ },
+ "s035:126": {
+  "src": "ff9ba43454",
+  "en": "I see."
+ },
+ "s035:127": {
+  "src": "dcf4110556",
+  "en": "Honestly, where has {c23.k27} gone?"
+ },
+ "s035:128": {
+  "src": "9120301e2a",
+  "en": "We need him to undo that barrier."
+ },
+ "s035:129": {
+  "src": "f65b08adff",
+  "en": "He doesn't seem to be here... Maybe he went somewhere else."
+ },
+ "s035:130": {
+  "src": "81bbb8ba33",
+  "en": "Anyway, let's go back to the residence for today."
+ },
+ "s035:131": {
+  "src": "f9fe114631",
+  "en": "So that was the {w30} that had been attacking us all along."
+ },
+ "s035:132": {
+  "src": "7b298c8cb7",
+  "en": "{c23.k21}... It seems I misjudged your abilities."
+ },
+ "s035:133": {
+  "src": "a1e30ab34b",
+  "en": "To be honest, I never thought you were this skilled with a sword."
+ },
+ "s035:134": {
+  "src": "498713a790",
+  "en": "Really? I knew."
+ },
+ "s035:135": {
+  "src": "f0973049db",
+  "en": "Yes. I knew {c23.k21} was strong."
+ },
+ "s035:136": {
+  "src": "f9678e96bb",
+  "en": "Heh. It seems I was the only one too taken with your loveliness to see clearly."
+ },
+ "s035:137": {
+  "src": "9ec04688f6",
+  "en": "It's a surprise. When you're such a charming person."
+ },
+ "s035:138": {
+  "src": "f3add979f5",
+  "en": "Haah... You sure can come out with that kind of thing."
+ },
+ "s035:139": {
+  "src": "26d318603c",
+  "en": "With this much skill, haven't you done enough to convince {c23.k23}?"
+ },
+ "s035:140": {
+  "src": "89c49e95f5",
+  "en": "{c23.k25} says I'm strong enough, but..."
+ },
+ "s035:141": {
+  "src": "9fac7dfb8e",
+  "en": "You mean the man who's {c23.k23}'s teacher, too?"
+ },
+ "s035:142": {
+  "src": "a46076cfa6",
+  "en": "Yeah. That's why I want to find him and ask him to join us."
+ },
+ "s035:143": {
+  "src": "398666923b",
+  "en": "And he's the one who's on {w331}, isn't he?"
+ },
+ "s035:144": {
+  "src": "dbaf829582",
+  "en": "Is that true?"
+ },
+ "s035:145": {
+  "src": "0aff5ccf44",
+  "en": "There's a power hidden in you that even you don't know about yet."
+ },
+ "s035:146": {
+  "src": "43ab10af60",
+  "en": "One that goes beyond anything I imagined."
+ },
+ "s035:147": {
+  "src": "2eb672b6b4",
+  "en": "No, I... Um, well..."
+ },
+ "s035:148": {
+  "src": "ac8a84ff1e",
+  "en": "You really are amazing, {c23.k21}. You've been training every day, after all."
+ },
+ "s035:149": {
+  "src": "d761a450fe",
+  "en": "{c23.k21}, I will do my best, too!"
+ },
+ "s035:150": {
+  "src": "6df7eb8bfc",
+  "en": "We won thanks to everyone."
+ },
+ "s035:151": {
+  "src": "5c64020de9",
+  "en": "I think everyone's doing their best."
+ },
+ "s035:152": {
+  "src": "c93a11a60e",
+  "en": "But {c23.k27} wasn't here after all, was he?"
+ }
+}

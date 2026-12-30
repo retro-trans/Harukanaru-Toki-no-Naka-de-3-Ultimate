@@ -1,0 +1,332 @@
+{
+ "s632:0": {
+  "src": "c25a5eb247",
+  "en": "Go out? Where on earth to?"
+ },
+ "s632:1": {
+  "src": "1523c0ec2a",
+  "en": "But everyone told me to rest, and yet..."
+ },
+ "s632:2": {
+  "src": "42f843c6c9",
+  "en": "Yeah, all right. Let's go."
+ },
+ "s632:3": {
+  "src": "d7a0ae0534",
+  "en": "Because {c23.k44} had fallen, {c23.k43} took command of {w528} in his place."
+ },
+ "s632:4": {
+  "src": "2ab04522c1",
+  "en": "{c23.k43} refused {w47}'s demands, and made it clear that he would fight {w47} to the end."
+ },
+ "s632:5": {
+  "src": "b23483796c",
+  "en": "{c23.k44} meant to hold them at the border, but {c23.k43} means to lure {w47} to {w528}.",
+  "drop": [
+   "{w47}"
+  ]
+ },
+ "s632:6": {
+  "src": "a4a762a8f8",
+  "en": "In the town of {w528}, where winter had come early, preparations for war were picking up, too."
+ },
+ "s632:7": {
+  "src": "b74b1a98ba",
+  "en": "They say that the one leading {w47}'s army toward {w528} is {c23.k27}, whom I haven't seen since that day..."
+ },
+ "s632:8": {
+  "src": "659474a469",
+  "en": "Because {c23.k44} had passed away, {c23.k43} took his place as head of the family, and took command of {w528}."
+ },
+ "s632:9": {
+  "src": "2ab04522c1",
+  "en": "{c23.k43} refused {w47}'s demands, and made it clear that he would fight {w47} to the end."
+ },
+ "s632:10": {
+  "src": "b23483796c",
+  "en": "{c23.k44} meant to hold them at the border, but {c23.k43} means to lure {w47} to {w528}.",
+  "drop": [
+   "{w47}"
+  ]
+ },
+ "s632:11": {
+  "src": "040e5da7df",
+  "en": "{c23.k43} had gathered the warriors of {w395} at the {w539}, to strengthen their resolve for the decisive battle with {w47}."
+ },
+ "s632:12": {
+  "src": "9cb51ac920",
+  "en": "My father loved {w528}."
+ },
+ "s632:13": {
+  "src": "81e21721d9",
+  "en": "Not only I, but everyone who is here must know that well."
+ },
+ "s632:14": {
+  "src": "2714a7fb37",
+  "en": "But my father is not here now. Why is that?"
+ },
+ "s632:15": {
+  "src": "631699d127",
+  "en": "Yes... As you all know, he fell to a cowardly trick."
+ },
+ "s632:16": {
+  "src": "95cbd8b1b9",
+  "en": "By the blade of an assassin sent by {w47}, my father... {c18}My father..."
+ },
+ "s632:17": {
+  "src": "6b581e2986",
+  "en": "By rights, I ought to be in mourning..."
+ },
+ "s632:18": {
+  "src": "3461f77cd4",
+  "en": "But I must carry on my father's will."
+ },
+ "s632:19": {
+  "src": "623a9d1533",
+  "en": "The will of my father, who loved this great and splendid land of {w395}."
+ },
+ "s632:20": {
+  "src": "2d3719baa9",
+  "en": "I must protect this land from the cowardly hands of {w47}, to the last."
+ },
+ "s632:21": {
+  "src": "45a7ed358a",
+  "en": "And for that, I must ask for your help."
+ },
+ "s632:22": {
+  "src": "93eea9b208",
+  "en": "All of you. Please, lend me your strength in the war against {w47}."
+ },
+ "s632:23": {
+  "src": "6138c19527",
+  "en": "Give me the strength to fight {w47}, who shed my father's noble blood on this land-- to fight Yoritomo."
+ },
+ "s632:24": {
+  "src": "f5ced05db4",
+  "en": "In this war, we will protect our land--"
+ },
+ "s632:25": {
+  "src": "a7696f5155",
+  "en": "and we will punish the cowards of {w47} who harmed my father."
+ },
+ "s632:26": {
+  "src": "6235dc279a",
+  "en": "We must never retreat. We must fight on, until the day of victory."
+ },
+ "s632:27": {
+  "src": "414507a4ad",
+  "en": "That is the only way to repay the debt that we owe my father."
+ },
+ "s632:28": {
+  "src": "b2441b39ba",
+  "en": "All of you, now is the time to join forces, and fight {w47}!"
+ },
+ "s632:29": {
+  "src": "13508adbed",
+  "en": "Lord Yasuhira!!"
+ },
+ "s632:30": {
+  "src": "c62902dd6e",
+  "en": "That's right, we've got to avenge the Mitachi!"
+ },
+ "s632:31": {
+  "src": "5ea24a9c9a",
+  "en": "For my father, and for {w395}... I ask you to entrust your lives to me!"
+ },
+ "s632:32": {
+  "src": "af6dbe31d3",
+  "en": "...How easy they are."
+ },
+ "s632:33": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s632:34": {
+  "src": "2a8fe8288f",
+  "en": "Heh... It is a farce indeed. Does it not please you?"
+ },
+ "s632:35": {
+  "src": "17c5f3a30a",
+  "en": "No. It is something that must be done."
+ },
+ "s632:36": {
+  "src": "c2273a9f03",
+  "en": "The death of {c23.k44} brought {w528}... and the hearts of the warriors of {w395} together as one."
+ },
+ "s632:37": {
+  "src": "144e66d5f2",
+  "en": "In the town of {w528}, where winter had come early, preparations to meet the army of {w47} are moving steadily ahead."
+ },
+ "s632:38": {
+  "src": "b74b1a98ba",
+  "en": "They say that the one leading {w47}'s army toward {w528} is {c23.k27}, whom I haven't seen since that day..."
+ },
+ "s632:39": {
+  "src": "4695156bc3",
+  "en": "The battle with the {w47} forces was right before us, and yet... I had fallen ill."
+ },
+ "s632:40": {
+  "src": "4b15acbd5e",
+  "en": "We'd gotten rid of all of the {w591}s, but {c23.k31} and I still weren't back to ourselves, and I spent more days in bed."
+ },
+ "s632:41": {
+  "src": "3c3fe3ffd1",
+  "en": "{c23.k21}, may I come in?"
+ },
+ "s632:42": {
+  "src": "230a930c6c",
+  "en": "Oh, {c23.k32}, you came to see me. Come in, come in."
+ },
+ "s632:43": {
+  "src": "15ebb761d9",
+  "en": "Excuse me."
+ },
+ "s632:44": {
+  "src": "5becfae52c",
+  "en": "How are you feeling?"
+ },
+ "s632:45": {
+  "src": "556aed9177",
+  "en": "I'm not feeling that bad today, but everyone's such a worrier."
+ },
+ "s632:46": {
+  "src": "d4af3b85f0",
+  "en": "I'm happy that you came."
+ },
+ "s632:47": {
+  "src": "83f54a6282",
+  "en": "Everyone went out to get ready for the war, so I was bored."
+ },
+ "s632:48": {
+  "src": "a193d97be3",
+  "en": "Is that so?"
+ },
+ "s632:49": {
+  "src": "db96614485",
+  "en": "If you do not mind, would you go out with me?"
+ },
+ "s632:50": {
+  "src": "7c01d77146",
+  "en": "It would be a change of mood for {c23.k21}, too."
+ },
+ "s632:51": {
+  "src": "64d1d62708",
+  "en": "A change of mood with {c23.k32}, huh..."
+ },
+ "s632:52": {
+  "src": "a0ad9b79b5",
+  "en": "To the {w539}. The ceremony for its completion was held just the other day."
+ },
+ "s632:53": {
+  "src": "8e97ff962d",
+  "en": "I see, that {w539} is finished, isn't it?"
+ },
+ "s632:54": {
+  "src": "f871a93d04",
+  "en": "It looked like an amazing building even while they were working on it."
+ },
+ "s632:55": {
+  "src": "7596a3b1b7",
+  "en": "I bet it's even more amazing now that it's finished."
+ },
+ "s632:56": {
+  "src": "9cc8b600bb",
+  "en": "What do you say? Will you come?"
+ },
+ "s632:57": {
+  "src": "322d5aba13",
+  "en": "All right. Oh, since we're going, let's go with everyone--"
+ },
+ "s632:58": {
+  "src": "6f49b78d9f",
+  "en": "I would like to go out now, with {c23.k21}, just the two of us."
+ },
+ "s632:59": {
+  "src": "f86b661e12",
+  "en": "I know that this is selfish of me, but please..."
+ },
+ "s632:60": {
+  "src": "ef956982ab",
+  "en": "I-I see. Then shall the two of us go?"
+ },
+ "s632:61": {
+  "src": "190763281a",
+  "en": "If I just went out on my own, I'd feel bad for everyone."
+ },
+ "s632:62": {
+  "src": "057111d3b0",
+  "en": "...I am very sorry. It was presumptuous of me."
+ },
+ "s632:63": {
+  "src": "7d5ed84e6d",
+  "en": "(He came all this way to see how I was. Maybe I shouldn't have said that...)"
+ },
+ "s632:64": {
+  "src": "0589b933f6",
+  "en": "U-Um, where did you mean to take me?"
+ },
+ "s632:65": {
+  "src": "ba51a9860a",
+  "en": "To the {w539}."
+ },
+ "s632:66": {
+  "src": "87e40546d7",
+  "en": "...I believe that a pure place would be good for {c23.k21}'s illness, too."
+ },
+ "s632:67": {
+  "src": "cb0bfaffe9",
+  "en": "I see, so that {w539}'s finished."
+ },
+ "s632:68": {
+  "src": "47eca28b97",
+  "en": "He's worried about my health... Maybe it's all right, if it's only for a bit."
+ },
+ "s632:69": {
+  "src": "800b187daf",
+  "en": "...I am grateful."
+ },
+ "s632:70": {
+  "src": "4ad60274ce",
+  "en": "{c23.k32}...? Is something on your mind?"
+ },
+ "s632:71": {
+  "src": "c0e8002c0d",
+  "en": "No. Let us go."
+ },
+ "s632:72": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s632:73": {
+  "src": "79fd858932",
+  "en": "Where are you taking me?"
+ },
+ "s632:74": {
+  "src": "899ae4fb92",
+  "en": "To... the {w539}."
+ },
+ "s632:75": {
+  "src": "bb4d896eaa",
+  "en": "The {w539}?"
+ },
+ "s632:76": {
+  "src": "90ea557696",
+  "en": "Yes, the ceremony for its completion ended without trouble the other day, too."
+ },
+ "s632:77": {
+  "src": "87e40546d7",
+  "en": "...I believe that a pure place would be good for {c23.k21}'s illness, too."
+ },
+ "s632:78": {
+  "src": "679ec6ffc8",
+  "en": "So that's what it was. Then I guess I'll have you show me around."
+ },
+ "s632:79": {
+  "src": "4628bdaa68",
+  "en": "...Yes."
+ },
+ "s632:80": {
+  "src": "25438a824d",
+  "en": "I'll have {w570} show me around the {w539}."
+ }
+}

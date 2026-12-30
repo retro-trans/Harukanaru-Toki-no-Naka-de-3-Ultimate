@@ -1,0 +1,665 @@
+{
+ "s077:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s077:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s077:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s077:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s077:4": {
+  "src": "0d06681c81",
+  "en": "Common A Chapter 5"
+ },
+ "s077:5": {
+  "src": "16b1289621",
+  "en": "Common A Interlude"
+ },
+ "s077:6": {
+  "src": "fc745415d2",
+  "en": "Set another one"
+ },
+ "s077:7": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s077:8": {
+  "src": "bb9792ffd4",
+  "en": "(For monitoring) Set the story? (2nd time)"
+ },
+ "s077:9": {
+  "src": "c0084b7c27",
+  "en": "Common B Interlude"
+ },
+ "s077:10": {
+  "src": "08b1430ff6",
+  "en": "Ridvan A Chapter 5"
+ },
+ "s077:11": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s077:12": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s077:13": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s077:14": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s077:15": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s077:16": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s077:17": {
+  "src": "66c34da206",
+  "en": "Let's go later, {c23.k30}."
+ },
+ "s077:18": {
+  "src": "8e33b84f30",
+  "en": "It might have been a while since I did that."
+ },
+ "s077:19": {
+  "src": "e5537f3a3d",
+  "en": "It's a shame it's summer, when we have a hot spring here."
+ },
+ "s077:20": {
+  "src": "210cf02b58",
+  "en": "I think it's fine. You don't need to worry that much."
+ },
+ "s077:21": {
+  "src": "89a5ad19ec",
+  "en": "So you do want {w48} to help us?"
+ },
+ "s077:22": {
+  "src": "6a64ba5e61",
+  "en": "Yeah, let's be careful."
+ },
+ "s077:23": {
+  "src": "89a5ad19ec",
+  "en": "So you do want {w48} to help us?"
+ },
+ "s077:24": {
+  "src": "6a64ba5e61",
+  "en": "Yeah, let's be careful."
+ },
+ "s077:25": {
+  "src": "da2e385040",
+  "en": "Could that person from the {w244} be...?"
+ },
+ "s077:26": {
+  "src": "0390e87e0e",
+  "en": "Were you worried about your friends in {w46}?"
+ },
+ "s077:27": {
+  "src": "485dbac023",
+  "en": "Because {w48} was boring, right?"
+ },
+ "s077:28": {
+  "src": "18a6b23bc9",
+  "en": "To see how things were in {w46}?"
+ },
+ "s077:29": {
+  "src": "f6c752159f",
+  "en": "When we got back to {w46} from {w52}, a letter was waiting for {c23.k23}."
+ },
+ "s077:30": {
+  "src": "22afdce04a",
+  "en": "It was from his brother, who lived in {w47}."
+ },
+ "s077:31": {
+  "src": "37e281f596",
+  "en": "When we got back to {w46} from {w52}, a letter had come for {c23.k23}."
+ },
+ "s077:32": {
+  "src": "4b5c855334",
+  "en": "A letter from his brother-- from {w11}."
+ },
+ "s077:33": {
+  "src": "37e281f596",
+  "en": "When we got back to {w46} from {w52}, a letter had come for {c23.k23}."
+ },
+ "s077:34": {
+  "src": "4b5c855334",
+  "en": "A letter from his brother-- from {w11}."
+ },
+ "s077:35": {
+  "src": "b94bbd05c9",
+  "en": "\"Go and borrow the strength of {w48},\" huh...?"
+ },
+ "s077:36": {
+  "src": "91cd3f7e95",
+  "en": "{c23.k34} makes it sound so easy."
+ },
+ "s077:37": {
+  "src": "dd8be3e7b5",
+  "en": "But it's just as {c23.k34} says."
+ },
+ "s077:38": {
+  "src": "dde2a31169",
+  "en": "If we're going to fight the {w244}, having ships or not will make all the difference."
+ },
+ "s077:39": {
+  "src": "4d3494b6e6",
+  "en": "{w48}, you say? I can't recommend it."
+ },
+ "s077:40": {
+  "src": "8903469f5a",
+  "en": "But we do need people who can fight at sea if we're to attack {w53}, the {w244}'s stronghold."
+ },
+ "s077:41": {
+  "src": "441f24d54d",
+  "en": "So we are going to fight the {w244}."
+ },
+ "s077:42": {
+  "src": "72c67f8fb9",
+  "en": "It would be best if we could do without fighting, but I'm afraid that will be difficult."
+ },
+ "s077:43": {
+  "src": "6f3bb3165c",
+  "en": "In {w48}, there is a powerful {w251} with many ships, called the {w382}."
+ },
+ "s077:44": {
+  "src": "e0fa912ecb",
+  "en": "For now it was neutral, siding with neither the {w245} nor the {w244}, and taking no part in the war..."
+ },
+ "s077:45": {
+  "src": "eb1a54d941",
+  "en": "And so we set out on the {w86} in summer, to ask the {w382} for their help."
+ },
+ "s077:46": {
+  "src": "6aa0fc0cb4",
+  "en": "We finally made it to {w48}. My legs are worn out."
+ },
+ "s077:47": {
+  "src": "aaaf3c06d9",
+  "en": "{c23.k27}, you can't start whining over a road like that."
+ },
+ "s077:48": {
+  "src": "d844c7aa29",
+  "en": "Even {c23.k31} is walking and doing their best."
+ },
+ "s077:49": {
+  "src": "1d06d0d8b2",
+  "en": "You worked hard again today, {c23.k31}."
+ },
+ "s077:50": {
+  "src": "5bfea1ab96",
+  "en": "Yes. I will do my best, {c23.k21}."
+ },
+ "s077:51": {
+  "src": "d0f892f002",
+  "en": "There are hot springs in this land. If you rest well, your fatigue will soon pass."
+ },
+ "s077:52": {
+  "src": "6b053bd0c1",
+  "en": "Wow... Hot springs sound nice."
+ },
+ "s077:53": {
+  "src": "aae67de33c",
+  "en": "Yes, of course. Let's take our time and enjoy it."
+ },
+ "s077:54": {
+  "src": "5492cee8b0",
+  "en": "A big bath is such a luxury."
+ },
+ "s077:55": {
+  "src": "21c516e2c5",
+  "en": "We didn't get many chances like that in our own world, either."
+ },
+ "s077:56": {
+  "src": "c5da777f36",
+  "en": "You may be surprised. It might not be such a shame."
+ },
+ "s077:57": {
+  "src": "b8393acc19",
+  "en": "There's a river nearby, and a bath at night with fireflies drifting about is quite lovely, too."
+ },
+ "s077:58": {
+  "src": "b3186d2856",
+  "en": "It should ease the fatigue of the journey as well."
+ },
+ "s077:59": {
+  "src": "6b43f2de69",
+  "en": "Fireflies? That's nice. Then maybe I'd like to go and see."
+ },
+ "s077:60": {
+  "src": "ceee76e419",
+  "en": "I'm so glad that we were able to find lodging."
+ },
+ "s077:61": {
+  "src": "7f809f6c87",
+  "en": "Really, really. It's great that there was someone so kind."
+ },
+ "s077:62": {
+  "src": "c789ce959f",
+  "en": "Yes. Though it was a little difficult."
+ },
+ "s077:63": {
+  "src": "545e46b058",
+  "en": "It would be best to spend the night around here."
+ },
+ "s077:64": {
+  "src": "991a6d10d2",
+  "en": "Understood. Let's look for lodging."
+ },
+ "s077:65": {
+  "src": "a4ca5d1d55",
+  "en": "It isn't easy to find any."
+ },
+ "s077:66": {
+  "src": "e5d0731462",
+  "en": "No... Let's try asking that old man next."
+ },
+ "s077:67": {
+  "src": "78cfd3f3a9",
+  "en": "Excuse me, sir."
+ },
+ "s077:68": {
+  "src": "6afcdeb135",
+  "en": "Ah, a traveler. What is the matter?"
+ },
+ "s077:69": {
+  "src": "0db81f70fb",
+  "en": "We're terribly sorry to stop you."
+ },
+ "s077:70": {
+  "src": "7c3f074b22",
+  "en": "You see, we're looking for someone who will let us stay for a night."
+ },
+ "s077:71": {
+  "src": "2e9a0a651e",
+  "en": "Ah... is that so? You do look very tired."
+ },
+ "s077:72": {
+  "src": "8e0a1a9cd5",
+  "en": "Would you like to stay at my house, if it will do?"
+ },
+ "s077:73": {
+  "src": "5e91d1dae8",
+  "en": "What, really?"
+ },
+ "s077:74": {
+  "src": "c3b8df32ac",
+  "en": "You've saved us. Thank you very much."
+ },
+ "s077:75": {
+  "src": "654ccf1ad9",
+  "en": "No, no, there's no need to thank me. Make yourselves at home."
+ },
+ "s077:76": {
+  "src": "a6ef359a71",
+  "en": "Still, what a well-mannered young master you are, for one so young."
+ },
+ "s077:77": {
+  "src": "ba3a422418",
+  "en": "May I ask your name?"
+ },
+ "s077:78": {
+  "src": "f9c38b3ea4",
+  "en": "I'm honored by your praise. My name is Mina--"
+ },
+ "s077:79": {
+  "src": "5af1c7d0a1",
+  "en": "W-Wow, you've really saved us!"
+ },
+ "s077:80": {
+  "src": "b3aa4f85b1",
+  "en": "We were at our wits' end, wondering what we'd do if we couldn't find a place to stay."
+ },
+ "s077:81": {
+  "src": "d7811a87d4",
+  "en": "Hey, {c23.k27}!"
+ },
+ "s077:82": {
+  "src": "dc1462abc7",
+  "en": "Shh."
+ },
+ "s077:83": {
+  "src": "ba6a2325a5",
+  "en": "What?!"
+ },
+ "s077:84": {
+  "src": "2462992fc1",
+  "en": "That really gave me a scare."
+ },
+ "s077:85": {
+  "src": "a99dae175a",
+  "en": "And after I'd told {c23.k23} so many times before we came..."
+ },
+ "s077:86": {
+  "src": "0ff6eeef2a",
+  "en": "The {w244} are in {w48}, too, aren't they?"
+ },
+ "s077:87": {
+  "src": "fe0adf153e",
+  "en": "We absolutely can't let anyone know that we have anything to do with the {w245}."
+ },
+ "s077:88": {
+  "src": "9f0732f5fb",
+  "en": "Yes, exactly. And {c23.k23}, of all people, is so careless about it. What a problem."
+ },
+ "s077:89": {
+  "src": "1e9349706c",
+  "en": "So the {w244} are in {w48}, too..."
+ },
+ "s077:90": {
+  "src": "b638cacc23",
+  "en": "Well, yeah. We're on the {w86}, after all. I'd like to be able to relax more."
+ },
+ "s077:91": {
+  "src": "7cb6f4b5de",
+  "en": "{w48} is a land with deep ties to the {w244}."
+ },
+ "s077:92": {
+  "src": "ede881e263",
+  "en": "To the {w244}, {w48} is like a holy land deep in the mountains."
+ },
+ "s077:93": {
+  "src": "c4b68b38ba",
+  "en": "So you like {w48} too, {c23.k28}."
+ },
+ "s077:94": {
+  "src": "118487690a",
+  "en": "...I... I did not expect you to sum it up like that."
+ },
+ "s077:95": {
+  "src": "f0e913e2a6",
+  "en": "Yes, that's right. We'd better be careful."
+ },
+ "s077:96": {
+  "src": "f0e91aedb0",
+  "en": "You're the one who needs to be careful, {c23.k23}."
+ },
+ "s077:97": {
+  "src": "515dbfebd1",
+  "en": "{w48} has always been a land with deep ties to the {w244}, too."
+ },
+ "s077:98": {
+  "src": "80f3294286",
+  "en": "Some may not think well of us if they find out that we're {w245}."
+ },
+ "s077:99": {
+  "src": "1e9349706c",
+  "en": "So the {w244} are in {w48}, too..."
+ },
+ "s077:100": {
+  "src": "75ec43a8fc",
+  "en": "(I wonder if it's Masaomi...)"
+ },
+ "s077:101": {
+  "src": "54779585ba",
+  "en": "No, it's fine. You don't need to worry about it that much."
+ },
+ "s077:102": {
+  "src": "b638cacc23",
+  "en": "Well, yeah. We're on the {w86}, after all. I'd like to be able to relax more."
+ },
+ "s077:103": {
+  "src": "33cbacb406",
+  "en": "{c23.k21}, since we're here, please enjoy {w48}."
+ },
+ "s077:104": {
+  "src": "6610faee60",
+  "en": "There are many places in {w48} where you can experience the grandeur of nature."
+ },
+ "s077:105": {
+  "src": "b05256669e",
+  "en": "I'd love to take you to {w90} and {w84}, too."
+ },
+ "s077:106": {
+  "src": "e3aad0f72f",
+  "en": "You know a lot about {w48}, {c23.k25}."
+ },
+ "s077:107": {
+  "src": "26d528bdce",
+  "en": "Yes. To tell the truth, I come from {w48}."
+ },
+ "s077:108": {
+  "src": "a7c7591a84",
+  "en": "What, really?"
+ },
+ "s077:109": {
+  "src": "d4d1627b89",
+  "en": "Then if you asked, {c23.k25}, wouldn't they help us?"
+ },
+ "s077:110": {
+  "src": "1980f0e62e",
+  "en": "No, I don't think it will be that simple."
+ },
+ "s077:111": {
+  "src": "a4ca44dd77",
+  "en": "I can't imagine that anything I say would move the current {w386}."
+ },
+ "s077:112": {
+  "src": "b37262da28",
+  "en": "Don't you know the {w386}?"
+ },
+ "s077:113": {
+  "src": "399800557e",
+  "en": "With the last {w386}, it might have been possible..."
+ },
+ "s077:114": {
+  "src": "4180822278",
+  "en": "But I hear there's a new {w253}."
+ },
+ "s077:115": {
+  "src": "269ae8289d",
+  "en": "Then we're going to go and meet this new {w386}."
+ },
+ "s077:116": {
+  "src": "a352079120",
+  "en": "It won't be easy."
+ },
+ "s077:117": {
+  "src": "4ce578870b",
+  "en": "The chiefs of {w48} have been contrary people for generations.",
+  "drop": [
+   "{w252}"
+  ]
+ },
+ "s077:118": {
+  "src": "df34c51a75",
+  "en": "Heh, contrary people, huh?"
+ },
+ "s077:119": {
+  "src": "e9742f4294",
+  "en": "(I think I can see that.)"
+ },
+ "s077:120": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s077:121": {
+  "src": "a11ca768d9",
+  "en": "Sorry, I was just thinking that might be true."
+ },
+ "s077:122": {
+  "src": "01e992ecff",
+  "en": "I'm sure it won't be someone who's easy to deal with."
+ },
+ "s077:123": {
+  "src": "f09e7aab03",
+  "en": "...I see... Yes, perhaps that is so."
+ },
+ "s077:124": {
+  "src": "94a1aa2cf2",
+  "en": "This time I have to do my best, so that they'll accept me."
+ },
+ "s077:125": {
+  "src": "2530a25c38",
+  "en": "...I see... Yes, perhaps that is so."
+ },
+ "s077:126": {
+  "src": "2967873886",
+  "en": "I see... Then I'd better do my best."
+ },
+ "s077:127": {
+  "src": "d09fec5eb7",
+  "en": "{c23.k21}, the {w252} might listen to you."
+ },
+ "s077:128": {
+  "src": "04706dab65",
+  "en": "There are no men in {w48} so boorish that they won't listen to a lovely young lady."
+ },
+ "s077:129": {
+  "src": "53194a2783",
+  "en": "That's only you."
+ },
+ "s077:130": {
+  "src": "ce9dcdb6db",
+  "en": "Heh. Well, we won't know until we've met."
+ },
+ "s077:131": {
+  "src": "24d71f6985",
+  "en": "The {w386} should be in {w254}."
+ },
+ "s077:132": {
+  "src": "2dce2cfcb2",
+  "en": "Let's set out tomorrow."
+ },
+ "s077:133": {
+  "src": "5706454ae1",
+  "en": "Of course he does. This guy comes from {w48}, after all."
+ },
+ "s077:134": {
+  "src": "fc3eeec543",
+  "en": "Yes, that's right. But I haven't been back in several years."
+ },
+ "s077:135": {
+  "src": "831c9ef3d5",
+  "en": "I think {c23.k24} knows more about what {w48} is like these days."
+ },
+ "s077:136": {
+  "src": "31a270f7d4",
+  "en": "Huh, me?"
+ },
+ "s077:137": {
+  "src": "2aae8c21d8",
+  "en": "You're from the {w382}, aren't you? Don't you know {w48} better than anyone?"
+ },
+ "s077:138": {
+  "src": "42102a2d48",
+  "en": "What do you think? Will the {w382} move?"
+ },
+ "s077:139": {
+  "src": "4d1dd0f4b8",
+  "en": "(But {c23.k25} knows who {c23.k24} really is, too, doesn't he?)"
+ },
+ "s077:140": {
+  "src": "282b1a49e0",
+  "en": "Do you think they'll move?"
+ },
+ "s077:141": {
+  "src": "9b2e477475",
+  "en": "I can't say I approve of answering a question with a question."
+ },
+ "s077:142": {
+  "src": "4d6d562cc8",
+  "en": "Well, most likely they won't move."
+ },
+ "s077:143": {
+  "src": "4662e384fa",
+  "en": "What? That's a problem. It's an order from {c23.k34}."
+ },
+ "s077:144": {
+  "src": "92dac5b136",
+  "en": "And if {w48} were to side with the {w244}, that really would be a disaster."
+ },
+ "s077:145": {
+  "src": "87879da072",
+  "en": "With the {w244}...? I do not think that will happen, either, but..."
+ },
+ "s077:146": {
+  "src": "5f1f920d0b",
+  "en": "Hey, {c23.k21}. Why do you think I was in {w46}?"
+ },
+ "s077:147": {
+  "src": "b771fccc6e",
+  "en": "Huh? The reason you came to {w46}, {c23.k24}..."
+ },
+ "s077:148": {
+  "src": "f84f767856",
+  "en": "Yeah, well, that might be part of it."
+ },
+ "s077:149": {
+  "src": "bc0945b258",
+  "en": "But I'm sure they can manage somehow."
+ },
+ "s077:150": {
+  "src": "39525748d0",
+  "en": "You caught me. Well, it's true that I was bored."
+ },
+ "s077:151": {
+  "src": "cd756b69d9",
+  "en": "Whether {w48} joins the war or not, nothing will be decided by talking of it here."
+ },
+ "s077:152": {
+  "src": "9fdc33fe20",
+  "en": "In either case, we are going to meet the {w252}, are we not?"
+ },
+ "s077:153": {
+  "src": "9e1faa6d08",
+  "en": "Yeah. That's my princess, you're clever."
+ },
+ "s077:154": {
+  "src": "296f0d82a7",
+  "en": "What you hear from others isn't your own truth."
+ },
+ "s077:155": {
+  "src": "a1dd71915c",
+  "en": "It's the same with the truth of {w48}. If you want to know it, see it with your own eyes first."
+ },
+ "s077:156": {
+  "src": "f5fb030743",
+  "en": "So we'll just have to go and meet them."
+ },
+ "s077:157": {
+  "src": "0f6becbcf0",
+  "en": "Where is the {w252} of {w48}?"
+ },
+ "s077:158": {
+  "src": "7a3ade517f",
+  "en": "In {w254}. It's over the mountains, farther on from here."
+ },
+ "s077:159": {
+  "src": "a64b649615",
+  "en": "Is it that far?"
+ },
+ "s077:160": {
+  "src": "5bd6d6a5b9",
+  "en": "It looks like tomorrow will be another hard day."
+ },
+ "s077:161": {
+  "src": "5be0437727",
+  "en": "The roads of {w48} are steep, after all."
+ },
+ "s077:162": {
+  "src": "56859bae0e",
+  "en": "Senpai, you'd better go to bed early tonight."
+ },
+ "s077:163": {
+  "src": "aace814274",
+  "en": "Okay, got it."
+ },
+ "s077:164": {
+  "src": "50ce0251a8",
+  "en": "Well then, everyone, let's do our best tomorrow, too."
+ }
+}

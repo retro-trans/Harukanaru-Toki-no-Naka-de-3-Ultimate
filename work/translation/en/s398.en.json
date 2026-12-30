@@ -1,0 +1,266 @@
+{
+ "s398:0": {
+  "src": "5dc5f2b2ce",
+  "en": "I've made up my mind. I'll go alone."
+ },
+ "s398:1": {
+  "src": "9d66c6ee5f",
+  "en": "I really am scared of going alone..."
+ },
+ "s398:2": {
+  "src": "5b894417a6",
+  "en": "What would {c23.k29} think of me going alone?"
+ },
+ "s398:3": {
+  "src": "dab910d2e0",
+  "en": "I'll go and look for him. I want to know how {c23.k29} feels."
+ },
+ "s398:4": {
+  "src": "d7a7971ece",
+  "en": "I don't want {c23.k29} to push me away again. I'll give up."
+ },
+ "s398:5": {
+  "src": "68f561427f",
+  "en": "We followed the {w244} still farther west... and came to {w55}."
+ },
+ "s398:6": {
+  "src": "2d81838557",
+  "en": "There lies the last fort of the {w244}, {w131}."
+ },
+ "s398:7": {
+  "src": "25d92b005f",
+  "en": "In the fate before this, {c23.k29} fought {c23.k36} off {w131}... and vanished into the waves."
+ },
+ "s398:8": {
+  "src": "c551b37818",
+  "en": "{c23.k29} must mean to fight {c23.k36} alone again in this fate, too."
+ },
+ "s398:9": {
+  "src": "2c9ea146fe",
+  "en": "He must be heading for the {w244} ships off {w131}, all by himself."
+ },
+ "s398:10": {
+  "src": "2a665dfb36",
+  "en": "I have to find {c23.k29} before that, and stop him, whatever it takes."
+ },
+ "s398:11": {
+  "src": "b08d097a90",
+  "en": "But if I look for him while I fight the {w244} with everyone, I'm sure I won't make it in time..."
+ },
+ "s398:12": {
+  "src": "a34ac86d3c",
+  "en": "If I'm going to look for {c23.k29}... I have to leave the {w245}."
+ },
+ "s398:13": {
+  "src": "3472977af5",
+  "en": "Everyone has the battle with the {w244}."
+ },
+ "s398:14": {
+  "src": "31d099bbc2",
+  "en": "I can't drag them all into it, like I did at {w54}..."
+ },
+ "s398:15": {
+  "src": "4a54a052de",
+  "en": "If I'm going to look for {c23.k29}, I have no choice but to go alone."
+ },
+ "s398:16": {
+  "src": "6801e0360b",
+  "en": "I have neither {w226} nor {c23.k29}'s bracelet now."
+ },
+ "s398:17": {
+  "src": "83da8d63ae",
+  "en": "I can't do it over. There's nothing to guide me, either."
+ },
+ "s398:18": {
+  "src": "bf12a96e6a",
+  "en": "Even so... it's best that I go and look for him alone."
+ },
+ "s398:19": {
+  "src": "fca66a10ea",
+  "en": "I wonder if there's someone... who'd come with me."
+ },
+ "s398:20": {
+  "src": "ce7d0c9f43",
+  "en": "{c23.k21}, the battle will begin soon. Are you ready?"
+ },
+ "s398:21": {
+  "src": "b09647921c",
+  "en": "(I know, {c23.k23} might look for {c23.k29} with me.)"
+ },
+ "s398:22": {
+  "src": "d3eb88e09f",
+  "en": "Um, {c23.k23}, would you look for {c23.k29} with me?"
+ },
+ "s398:23": {
+  "src": "a69e68d26e",
+  "en": "...No. I have to lead the {w245} army."
+ },
+ "s398:24": {
+  "src": "82c17d0381",
+  "en": "...And I can't let you do as you please, either."
+ },
+ "s398:25": {
+  "src": "270f596b97",
+  "en": "I know that I'm being selfish... Even so..."
+ },
+ "s398:26": {
+  "src": "1cbb9793a6",
+  "en": "I heard that you met {c23.k29} once at {w54}, and that he went off and left you behind."
+ },
+ "s398:27": {
+  "src": "b68de83125",
+  "en": "Unless {c23.k29} chooses to be with us himself..."
+ },
+ "s398:28": {
+  "src": "ab1b8b0580",
+  "en": "you can't catch {c23.k29}. Even I couldn't."
+ },
+ "s398:29": {
+  "src": "8cd30067b8",
+  "en": "Am I wrong?"
+ },
+ "s398:30": {
+  "src": "5747b6f74c",
+  "en": "...I don't think that you are."
+ },
+ "s398:31": {
+  "src": "eea95a3ed2",
+  "en": "Then don't do anything reckless. Focus on fighting the {w244}."
+ },
+ "s398:32": {
+  "src": "d6f735576a",
+  "en": "...If we meet {c23.k29} on the battlefield, I'll ask him, too."
+ },
+ "s398:33": {
+  "src": "1f8a28a492",
+  "en": "So please, hold yourself back for now."
+ },
+ "s398:34": {
+  "src": "924d2a1abe",
+  "en": "...Okay."
+ },
+ "s398:35": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s398:36": {
+  "src": "e38bffcf7e",
+  "en": "I don't know..."
+ },
+ "s398:37": {
+  "src": "d67377fc8f",
+  "en": "{c23.k29} might tell me to go down the path that I chose for myself, but..."
+ },
+ "s398:38": {
+  "src": "029a5f5e15",
+  "en": "I don't think he'd want me to put everyone in danger by being selfish, either..."
+ },
+ "s398:39": {
+  "src": "554f59b5e7",
+  "en": "Even if I meet {c23.k29}... he might only leave me behind again..."
+ },
+ "s398:40": {
+  "src": "db9f486fee",
+  "en": "What do I do? Do I go and look for {c23.k29}, or not...?"
+ },
+ "s398:41": {
+  "src": "c8e93da563",
+  "en": "{c23.k29} told me so clearly not to follow him. I can't go after him anymore..."
+ },
+ "s398:42": {
+  "src": "7111a673ec",
+  "en": "And I can't be selfish, and cause everyone any more trouble, either."
+ },
+ "s398:43": {
+  "src": "ddc83cb30a",
+  "en": "Senpai, you look ready."
+ },
+ "s398:44": {
+  "src": "aa949daec6",
+  "en": "This is the last battle... I'm sure it'll be fierce."
+ },
+ "s398:45": {
+  "src": "dc106262f0",
+  "en": "So, about {c23.k29}..."
+ },
+ "s398:46": {
+  "src": "1dd4237def",
+  "en": "Yeah, I know. I'll try not to think about {c23.k29}."
+ },
+ "s398:47": {
+  "src": "911e2a1157",
+  "en": "{c23.k21}... ...I'm sorry."
+ },
+ "s398:48": {
+  "src": "77cc6d8952",
+  "en": "{c23.k26}, don't apologize. I'm the one who should. I've been making you worry all this time."
+ },
+ "s398:49": {
+  "src": "22ddfeb8eb",
+  "en": "(That's right... It's dangerous to have my head full of {c23.k29}, like at {w54}.)"
+ },
+ "s398:50": {
+  "src": "3fc5f17e29",
+  "en": "(And I'd cause everyone trouble again, too.)"
+ },
+ "s398:51": {
+  "src": "e342cb0117",
+  "en": "({c23.k29} said it, too: \"Think of surviving.\")"
+ },
+ "s398:52": {
+  "src": "67721b9470",
+  "en": "Fate didn't change."
+ },
+ "s398:53": {
+  "src": "bf54f2efca",
+  "en": "In the battle of {w55}, {c23.k29} fell into the sea with {c23.k36}... and never came back."
+ },
+ "s398:54": {
+  "src": "b252fad388",
+  "en": "I did as {c23.k29} told me, and survived. But..."
+ },
+ "s398:55": {
+  "src": "46cbe57327",
+  "en": "{c23.k21}. Go home to the place where you belong."
+ },
+ "s398:56": {
+  "src": "865c70d55f",
+  "en": "I don't have {w226} in my hand. I can't-- cross time and space anymore."
+ },
+ "s398:57": {
+  "src": "522d57b687",
+  "en": "This isn't the place where I belong."
+ },
+ "s398:58": {
+  "src": "e651429e02",
+  "en": "{c23.k29} isn't by my side..."
+ },
+ "s398:59": {
+  "src": "a2541a78ee",
+  "en": "...I'm selfish. I know that. But--"
+ },
+ "s398:60": {
+  "src": "aa5dd050d7",
+  "en": "{c23.k29} and {c23.k36} are going to strike each other down here. I know it."
+ },
+ "s398:61": {
+  "src": "683727fdfd",
+  "en": "I came back here to look for a different fate. To {w55}..."
+ },
+ "s398:62": {
+  "src": "9f317ca514",
+  "en": "If I'm going to stop {c23.k29}, and not leave him alone, this is my last chance."
+ },
+ "s398:63": {
+  "src": "8c5496de2c",
+  "en": "I can still make it now. Before {c23.k29} fights {c23.k36}..."
+ },
+ "s398:64": {
+  "src": "f2cfab4b62",
+  "en": "I'll go to {c23.k29}."
+ },
+ "s398:65": {
+  "src": "8d82b0827d",
+  "en": "Let's go to {w130}. --I'll catch up with Sensei there."
+ }
+}

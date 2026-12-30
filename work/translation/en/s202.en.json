@@ -1,0 +1,394 @@
+{
+ "s202:0": {
+  "src": "2ce26984a2",
+  "en": "Help me-- Someone! {c23.k28}!!"
+ },
+ "s202:1": {
+  "src": "763446262e",
+  "en": "No, I'm sure that everyone will help me."
+ },
+ "s202:2": {
+  "src": "c8c9bbfdae",
+  "en": "It's no use anymore! I know... With the reverse scale..."
+ },
+ "s202:3": {
+  "src": "fde42ed175",
+  "en": "Calm down... I have to calm down. I'm sure... it'll be all right."
+ },
+ "s202:4": {
+  "src": "1271dd9bd2",
+  "en": "But you're different from the other {w30}, {c23.k28}."
+ },
+ "s202:5": {
+  "src": "bd5e68ab9a",
+  "en": "You're not creepy at all."
+ },
+ "s202:6": {
+  "src": "535c04c843",
+  "en": "I'm glad that you saved me, but... still..."
+ },
+ "s202:7": {
+  "src": "31a00c048f",
+  "en": "Aaaaaaaaah!"
+ },
+ "s202:8": {
+  "src": "004b9a536f",
+  "en": "He's resisting... so hard! But just a little more... and I can seal him!"
+ },
+ "s202:9": {
+  "src": "d0f8634057",
+  "en": "What power-- To think that the ground would shake this much..."
+ },
+ "s202:10": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s202:11": {
+  "src": "333283605b",
+  "en": "{c23.k21}?!"
+ },
+ "s202:12": {
+  "src": "cbebf02624",
+  "en": "I-I'm all right. I just lost my balance--"
+ },
+ "s202:13": {
+  "src": "40f39e6cdc",
+  "en": "Huh?! What is this...? My foot-- It's caught?!"
+ },
+ "s202:14": {
+  "src": "70126ca008",
+  "en": "A remnant of the old battle? {c23.k21}?!"
+ },
+ "s202:15": {
+  "src": "8ed7fabfaf",
+  "en": "Ngh, I have to seal Koremori first."
+ },
+ "s202:16": {
+  "src": "c7b7d4a26b",
+  "en": "--Seal this being!!"
+ },
+ "s202:17": {
+  "src": "1451680f18",
+  "en": "Graaaah!!"
+ },
+ "s202:18": {
+  "src": "3b4cb1e0cd",
+  "en": "What's that sound?"
+ },
+ "s202:19": {
+  "src": "da4fcb8172",
+  "en": "Oh, no! The water from the falls is going to pour into this cave!"
+ },
+ "s202:20": {
+  "src": "3486aaca08",
+  "en": "What?! L-Let's get out of here!"
+ },
+ "s202:21": {
+  "src": "232b5eddd6",
+  "en": "I can't, my foot's caught, and I can't get away! Was it a trap?!"
+ },
+ "s202:22": {
+  "src": "cc28ceb365",
+  "en": "Stand aside."
+ },
+ "s202:23": {
+  "src": "4d8194609e",
+  "en": "It does not seem to come off easily."
+ },
+ "s202:24": {
+  "src": "51df2566aa",
+  "en": "More to the point, I think we're in trouble if we don't stop the water."
+ },
+ "s202:25": {
+  "src": "477408fb4e",
+  "en": "Ngh, I'll have something like this off in no time!"
+ },
+ "s202:26": {
+  "src": "0eb17e82d5",
+  "en": "You come too, {c23.k26}! We'll all hold the water back!"
+ },
+ "s202:27": {
+  "src": "31d7ac18ed",
+  "en": "{c23.k21}... I will not let you die. Whatever happens, I swear that I will save you."
+ },
+ "s202:28": {
+  "src": "813c0d0502",
+  "en": "The water... is rising so fast."
+ },
+ "s202:29": {
+  "src": "40e121a624",
+  "en": "If this goes on... I'm... I'm..."
+ },
+ "s202:30": {
+  "src": "0c39854ae9",
+  "en": "{c23.k21}, it is all right now. The water has stopped!"
+ },
+ "s202:31": {
+  "src": "182a36131d",
+  "en": "When the {w480} combine their strength, they have such amazing power."
+ },
+ "s202:32": {
+  "src": "4bc9e80e9c",
+  "en": "You must have been scared, {c23.k21}. But it's all right now."
+ },
+ "s202:33": {
+  "src": "cd803f34d3",
+  "en": "Show me your foot. Let's see if we can get the trap off."
+ },
+ "s202:34": {
+  "src": "6ac2b318e6",
+  "en": "It took a long time to get the trap off."
+ },
+ "s202:35": {
+  "src": "3e0feef24b",
+  "en": "If everyone hadn't stopped the water, I'm sure I would have drowned."
+ },
+ "s202:36": {
+  "src": "cfae6ad450",
+  "en": "Thank you, everyone. I'm all right now."
+ },
+ "s202:37": {
+  "src": "cde0cdfec8",
+  "en": "I am glad that {c23.k21} is safe."
+ },
+ "s202:38": {
+  "src": "3d8a6e0335",
+  "en": "The reverse scale... Where's... the reverse scale...?"
+ },
+ "s202:39": {
+  "src": "5927edd80f",
+  "en": "Oh, here it is! With this, I can--"
+ },
+ "s202:40": {
+  "src": "9661f0ecaa",
+  "en": "(Ngh...)"
+ },
+ "s202:41": {
+  "src": "2f7ec491b2",
+  "en": "(...I can't... breathe...)"
+ },
+ "s202:42": {
+  "src": "59acc588cc",
+  "en": "(Am I... Am I... done for...?)"
+ },
+ "s202:43": {
+  "src": "71ad822980",
+  "en": "It is no use, the water will not stop--"
+ },
+ "s202:44": {
+  "src": "333283605b",
+  "en": "{c23.k21}?!"
+ },
+ "s202:45": {
+  "src": "69475b291f",
+  "en": "(Atsu... mori...?)"
+ },
+ "s202:46": {
+  "src": "af13bb0f03",
+  "en": "You must not lose consciousness."
+ },
+ "s202:47": {
+  "src": "2719de0826",
+  "en": "You must not die!"
+ },
+ "s202:48": {
+  "src": "5d5427814d",
+  "en": "{c23.k21}! You must not die! I..."
+ },
+ "s202:49": {
+  "src": "2555d1d1a3",
+  "en": "I will not let you die. I will protect you, with all of my power."
+ },
+ "s202:50": {
+  "src": "960df9ba5b",
+  "en": "Even if I must use this defiled power...!"
+ },
+ "s202:51": {
+  "src": "f643e6f6ff",
+  "en": "I will... SAVE you... I SWEAR it...!!"
+ },
+ "s202:52": {
+  "src": "8e62a73ab4",
+  "en": "Gr... Graaaaaaaah!!"
+ },
+ "s202:53": {
+  "src": "910888dbd1",
+  "en": "--{c23.k21}... {c23.k21}...!"
+ },
+ "s202:54": {
+  "src": "8618b9df9e",
+  "en": "Mm..."
+ },
+ "s202:55": {
+  "src": "1c53fdd640",
+  "en": "{c23.k21}, please, hold on...!"
+ },
+ "s202:56": {
+  "src": "3a2e233086",
+  "en": "Oh... Am I...?"
+ },
+ "s202:57": {
+  "src": "518929dfa0",
+  "en": "Thank goodness... I thought that I was going to lose you, {c23.k21}..."
+ },
+ "s202:58": {
+  "src": "ff9bf5bbc3",
+  "en": "Why... am I... here...? That was..."
+ },
+ "s202:59": {
+  "src": "03a01220b5",
+  "en": "Was that you, {c23.k28}...? Did {c23.k28} save me?"
+ },
+ "s202:60": {
+  "src": "e1abddbfc1",
+  "en": "...Yes. I suppose that one could say so."
+ },
+ "s202:61": {
+  "src": "0a784635ca",
+  "en": "It is because I have a power that is not human."
+ },
+ "s202:62": {
+  "src": "4f908b999c",
+  "en": "No human could have done it."
+ },
+ "s202:63": {
+  "src": "091da65cd7",
+  "en": "...You must find it eerie."
+ },
+ "s202:64": {
+  "src": "f616ca66c7",
+  "en": "That strong power that tore the iron trap apart-- It was yours."
+ },
+ "s202:65": {
+  "src": "48764433cf",
+  "en": "So that's your true form, {c23.k28}..."
+ },
+ "s202:66": {
+  "src": "527738da30",
+  "en": "{c18}I am the same as they are! ...I, too, am nothing but an {w30}."
+ },
+ "s202:67": {
+  "src": "7bdd21003d",
+  "en": "I take human form now only because a power is at work to control me."
+ },
+ "s202:68": {
+  "src": "402a693ef8",
+  "en": "I am merely a defiled thing, steeped in hatred."
+ },
+ "s202:69": {
+  "src": "3eb181e090",
+  "en": "No! You saved me."
+ },
+ "s202:70": {
+  "src": "392a93628e",
+  "en": "Don't call yourself defiled!"
+ },
+ "s202:71": {
+  "src": "633d0b7974",
+  "en": "...I... saved... {c23.k21}?"
+ },
+ "s202:72": {
+  "src": "0765232a42",
+  "en": "If you hadn't saved me with that power, I wouldn't be alive."
+ },
+ "s202:73": {
+  "src": "656eab03bd",
+  "en": "But..."
+ },
+ "s202:74": {
+  "src": "2c89f19e9a",
+  "en": "It was that power of yours that saved me, {c23.k28}."
+ },
+ "s202:75": {
+  "src": "629a9dcc39",
+  "en": "I was saved because you used your power, {c23.k28}."
+ },
+ "s202:76": {
+  "src": "a6e1fedb65",
+  "en": "You saved my life."
+ },
+ "s202:77": {
+  "src": "3fb3706d49",
+  "en": "...I... saved... {c23.k21}'s...?"
+ },
+ "s202:78": {
+  "src": "b0da1f6b88",
+  "en": "Yes, it's thanks to your power."
+ },
+ "s202:79": {
+  "src": "f94ffd31c9",
+  "en": "It cannot be... My power is defiled."
+ },
+ "s202:80": {
+  "src": "a89e1783e7",
+  "en": "But I'm alive. I'm alive because you had that power."
+ },
+ "s202:81": {
+  "src": "4607340e46",
+  "en": "Is there any meaning in this defiled body of mine?"
+ },
+ "s202:82": {
+  "src": "3384c16769",
+  "en": "I... protected your life. Is that... so?"
+ },
+ "s202:83": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s202:84": {
+  "src": "938a92efe4",
+  "en": "{c23.k21}..."
+ },
+ "s202:85": {
+  "src": "faa4b198b8",
+  "en": "If I was able to protect you..."
+ },
+ "s202:86": {
+  "src": "77c938b04f",
+  "en": "then perhaps it was not without meaning that I came back as an {w30}."
+ },
+ "s202:87": {
+  "src": "40100641ad",
+  "en": "So there was some worth in clinging to this world, and going on existing..."
+ },
+ "s202:88": {
+  "src": "46e9fcebe9",
+  "en": "{c18}I was able to protect you."
+ },
+ "s202:89": {
+  "src": "3c045e7365",
+  "en": "{c23.k21}... I am glad that I came back.{c19}"
+ },
+ "s202:90": {
+  "src": "7f299d64ea",
+  "en": "{c23.k28}..."
+ },
+ "s202:91": {
+  "src": "72a7137211",
+  "en": "{c23.k21}! You're safe? Thank goodness..."
+ },
+ "s202:92": {
+  "src": "b3cfc0d87c",
+  "en": "Oh, {c23.k30}. Thank you. Yeah, I'm all right."
+ },
+ "s202:93": {
+  "src": "9987a55beb",
+  "en": "{c23.k28} saved me."
+ },
+ "s202:94": {
+  "src": "510b902b50",
+  "en": "I'm sorry that I made everyone worry."
+ },
+ "s202:95": {
+  "src": "3ee64a38d2",
+  "en": "That is only natural. People must keep away from {w30}."
+ },
+ "s202:96": {
+  "src": "30e33036c9",
+  "en": "All the more so if you are the {w476}. You must not let defilement near you."
+ },
+ "s202:97": {
+  "src": "12f9a5eda3",
+  "en": "Everyone wishes for {c23.k21} to be safe."
+ }
+}

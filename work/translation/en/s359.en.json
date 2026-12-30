@@ -1,0 +1,606 @@
+{
+ "s359:0": {
+  "src": "8afa50c059",
+  "en": "{c23.k22}, {c23.k22}. Hurry, come here."
+ },
+ "s359:1": {
+  "src": "ae08761803",
+  "en": "{c23.k41}. Did I not tell you that he is no longer Lord {w249}?"
+ },
+ "s359:2": {
+  "src": "5064e94419",
+  "en": "That is right. I am sorry, Lord Masaomi."
+ },
+ "s359:3": {
+  "src": "46aa11459f",
+  "en": "You don't have to apologize."
+ },
+ "s359:4": {
+  "src": "b14c605649",
+  "en": "Lord Masaomi... I do not know how to express our gratitude to you."
+ },
+ "s359:5": {
+  "src": "7d774e1a3b",
+  "en": "Without you, everyone could not have escaped."
+ },
+ "s359:6": {
+  "src": "6e6a8dacec",
+  "en": "You don't have to thank me. I also did it for myself."
+ },
+ "s359:7": {
+  "src": "046c097b93",
+  "en": "Lord Masaomi. What kind of place is an island in the south?"
+ },
+ "s359:8": {
+  "src": "295d05353f",
+  "en": "Who knows? I've never seen it yet, either."
+ },
+ "s359:9": {
+  "src": "48185cac67",
+  "en": "But there's no war there. That's enough, isn't it?"
+ },
+ "s359:10": {
+  "src": "7560854855",
+  "en": "There is no war? That is good fortune."
+ },
+ "s359:11": {
+  "src": "2efc20a84e",
+  "en": "{c23.k23}. Do you mean only to watch while the {w244} run away?"
+ },
+ "s359:12": {
+  "src": "b93c3bd425",
+  "en": "{c23.k34}, the {w244} are not our enemies."
+ },
+ "s359:13": {
+  "src": "a362d6fd1f",
+  "en": "Wherever they may escape to, what is there to fear if we let them go?"
+ },
+ "s359:14": {
+  "src": "b778c95e78",
+  "en": "I cut off every source of trouble. That is for the good of the {w245}."
+ },
+ "s359:15": {
+  "src": "76edcda624",
+  "en": "I don't believe so."
+ },
+ "s359:16": {
+  "src": "1a2c0291f3",
+  "en": "If we earn the hatred of the {w244}, the {w245} will be targeted, too, just as the {w244} once were."
+ },
+ "s359:17": {
+  "src": "8dfe8d2f4d",
+  "en": "If we forgive them here, the {w245} will be promised a hundred years of prosperity."
+ },
+ "s359:18": {
+  "src": "7b5a335c97",
+  "en": "Do you dare to give me your opinion?"
+ },
+ "s359:19": {
+  "src": "85f79a49a2",
+  "en": "It's because I think of the good of the {w245}."
+ },
+ "s359:20": {
+  "src": "c6fd57c02c",
+  "en": "If you will allow it, as my reward for this war--"
+ },
+ "s359:21": {
+  "src": "b0bb6272f2",
+  "en": "I ask that you leave the lives of those people in my care."
+ },
+ "s359:22": {
+  "src": "42e52c6500",
+  "en": "... Do as you like."
+ },
+ "s359:23": {
+  "src": "6c7746d51a",
+  "en": "{c23.k34}! I'm deeply grateful."
+ },
+ "s359:24": {
+  "src": "21de365afb",
+  "en": "{c23.k22}. So this is where you were."
+ },
+ "s359:25": {
+  "src": "698460f659",
+  "en": "Hey. Did you come to see me off? That's not like you."
+ },
+ "s359:26": {
+  "src": "5d8c5f1073",
+  "en": "{c23.k22}... are you really not going home? To our own world..."
+ },
+ "s359:27": {
+  "src": "cb7216aa60",
+  "en": "You really are persistent, too."
+ },
+ "s359:28": {
+  "src": "04c78c6a46",
+  "en": "I told you, I've decided. I'm going with them-- with all of the {w244}."
+ },
+ "s359:29": {
+  "src": "5e116f4d12",
+  "en": "You always go and decide things by yourself, {c23.k22}."
+ },
+ "s359:30": {
+  "src": "61e73603da",
+  "en": "That's just how I am. It's about time you got used to it."
+ },
+ "s359:31": {
+  "src": "a123d718e8",
+  "en": "I got used to it a long time ago."
+ },
+ "s359:32": {
+  "src": "89fde62beb",
+  "en": "Now that you're used to it, do you want to come with us?"
+ },
+ "s359:33": {
+  "src": "673041c3fe",
+  "en": "I bet it's paradise. An island in the south."
+ },
+ "s359:34": {
+  "src": "c3341fdf1d",
+  "en": "I'm going home. I can't keep up with you any longer, {c23.k22}."
+ },
+ "s359:35": {
+  "src": "6daec0ad81",
+  "en": "Oh, {c23.k26}, so this is where you were. I was looking for you."
+ },
+ "s359:36": {
+  "src": "ec83a5194d",
+  "en": "Everyone who's seeing them off is gathered over there."
+ },
+ "s359:37": {
+  "src": "a4860257db",
+  "en": "There's something that I'd like you to help with, so could you come?"
+ },
+ "s359:38": {
+  "src": "10980c2e58",
+  "en": "Me...? Sure, I don't mind."
+ },
+ "s359:39": {
+  "src": "68e42830c0",
+  "en": "{c23.k26}. --Take care."
+ },
+ "s359:40": {
+  "src": "56a580639d",
+  "en": "...The {w30} have all perished."
+ },
+ "s359:41": {
+  "src": "a0bdad0e96",
+  "en": "There is no longer... any reason for me to be here."
+ },
+ "s359:42": {
+  "src": "ea7d171b7d",
+  "en": "...Are you leaving?"
+ },
+ "s359:43": {
+  "src": "02c3357401",
+  "en": "--?! {c23.k29}..."
+ },
+ "s359:44": {
+  "src": "d15cc23285",
+  "en": "... I have already decided. Please do not stop me."
+ },
+ "s359:45": {
+  "src": "27c794a07e",
+  "en": "I will not stop you."
+ },
+ "s359:46": {
+  "src": "65e2951dda",
+  "en": "But if you do not see them off, you will regret it."
+ },
+ "s359:47": {
+  "src": "36ca0e7b3b",
+  "en": "But... But I am..."
+ },
+ "s359:48": {
+  "src": "42f064c489",
+  "en": "Whatever you may be, you are one of the {w480}, and fought beside us."
+ },
+ "s359:49": {
+  "src": "eaf3bfcb3c",
+  "en": "If the {w480} are not all here, it will make {c23.k21} uneasy."
+ },
+ "s359:50": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s359:51": {
+  "src": "c781c30862",
+  "en": "It will not be too late to leave once you are freed from the role of the {w480}."
+ },
+ "s359:52": {
+  "src": "53e3140853",
+  "en": "Yes..."
+ },
+ "s359:53": {
+  "src": "b4a659afeb",
+  "en": "So this is where you were, {c23.k28}, {c23.k29}. I was looking for you!"
+ },
+ "s359:54": {
+  "src": "9e0c006c4a",
+  "en": "You were... looking for me?"
+ },
+ "s359:55": {
+  "src": "5d4762b993",
+  "en": "...Hm? Well, of course."
+ },
+ "s359:56": {
+  "src": "c8ea31eac8",
+  "en": "Everyone who's seeing them off is gathered at the harbor, so come on!"
+ },
+ "s359:57": {
+  "src": "f15097febc",
+  "en": "Oh, right. Are you really not going with all of the {w244}?"
+ },
+ "s359:58": {
+  "src": "3f2281254e",
+  "en": "I am one who betrayed his clan."
+ },
+ "s359:59": {
+  "src": "8509403aae",
+  "en": "I don't think that anyone minds that now, though."
+ },
+ "s359:60": {
+  "src": "d5bab79f68",
+  "en": "I'm a traitor who used to be with the {w265}, too, but nobody hates me."
+ },
+ "s359:61": {
+  "src": "321950338f",
+  "en": "Oh, but I won't force you. Nope."
+ },
+ "s359:62": {
+  "src": "13eaceba20",
+  "en": "If it's what you decided, {c23.k28}, I think it's for the best."
+ },
+ "s359:63": {
+  "src": "1c27ad04dd",
+  "en": "{c23.k22} protected my clan to the end. And I am sure that from now on, too..."
+ },
+ "s359:64": {
+  "src": "ec7a151e08",
+  "en": "My role must be to see them off-- the {w244} clan who survived."
+ },
+ "s359:65": {
+  "src": "966428f145",
+  "en": "Phew... So he isn't here, either?"
+ },
+ "s359:66": {
+  "src": "e62f816746",
+  "en": "{c23.k25}, what's the matter? Are you looking for someone?"
+ },
+ "s359:67": {
+  "src": "c11c9fab6d",
+  "en": "Oh, {c23.k21}. Have you seen {c23.k24}?"
+ },
+ "s359:68": {
+  "src": "a97e488bce",
+  "en": "No... Isn't {c23.k24} around?"
+ },
+ "s359:69": {
+  "src": "30b72ac2da",
+  "en": "No. I didn't think that he'd disappear at a time like this."
+ },
+ "s359:70": {
+  "src": "208746c64a",
+  "en": "It seems that I was a little naive, too."
+ },
+ "s359:71": {
+  "src": "00b4f83821",
+  "en": "{c23.k25}... you look happy."
+ },
+ "s359:72": {
+  "src": "a5ae024f2c",
+  "en": "Do I? To tell you the truth... a little."
+ },
+ "s359:73": {
+  "src": "f798d19d86",
+  "en": "Looking for {c23.k24} gave me an excuse, and a chance to tell you my feelings."
+ },
+ "s359:74": {
+  "src": "f049a89137",
+  "en": "U-Um... {c23.k25}?!"
+ },
+ "s359:75": {
+  "src": "fe4778ee06",
+  "en": "Hehe. You really are a sweet princess."
+ },
+ "s359:76": {
+  "src": "2b221f83c5",
+  "en": "It was this purity of yours that became the power to bring {w473} back."
+ },
+ "s359:77": {
+  "src": "927e95f05e",
+  "en": "{c23.k21}. I wanted to thank you properly."
+ },
+ "s359:78": {
+  "src": "92760c5bfa",
+  "en": "Th-Then... When you said that you'd tell me your feelings...?"
+ },
+ "s359:79": {
+  "src": "44f00f3422",
+  "en": "I meant my gratitude to you."
+ },
+ "s359:80": {
+  "src": "748db0f507",
+  "en": "You're the one who brought {w473}'s protection and peace back to this world."
+ },
+ "s359:81": {
+  "src": "6149287455",
+  "en": "On behalf of the world, from me to you: Thank you very much, Lady {w477}."
+ },
+ "s359:82": {
+  "src": "9fda03d71e",
+  "en": "O... Okay."
+ },
+ "s359:83": {
+  "src": "ce728a93c8",
+  "en": "...{c23.k25}, I wondered where you were..."
+ },
+ "s359:84": {
+  "src": "c7716020a9",
+  "en": "Were you telling her strange things again?"
+ },
+ "s359:85": {
+  "src": "669edeee31",
+  "en": "Not at all. How you doubt me."
+ },
+ "s359:86": {
+  "src": "e3c370e424",
+  "en": "...It seems that I'm in the way, so I'll take my leave."
+ },
+ "s359:87": {
+  "src": "b544fd1aad",
+  "en": "{c23.k30}, are you looking for {c23.k24}, too?"
+ },
+ "s359:88": {
+  "src": "8fb697f373",
+  "en": "No. You're the one that I was looking for."
+ },
+ "s359:89": {
+  "src": "0ed4699078",
+  "en": "Huh? Me?"
+ },
+ "s359:90": {
+  "src": "9b108d40c6",
+  "en": "We've been so busy lately, getting ready for the ship to sail..."
+ },
+ "s359:91": {
+  "src": "8684d07410",
+  "en": "We never said a proper goodbye, did we?"
+ },
+ "s359:92": {
+  "src": "81f27812d5",
+  "en": "I see... So it's goodbye to you, too, {c23.k30}."
+ },
+ "s359:93": {
+  "src": "c1aa771b5a",
+  "en": "I won't forget you. ...Never."
+ },
+ "s359:94": {
+  "src": "de7772863f",
+  "en": "I don't think that we'll... ever see each other again... But I'm sure that I'll never forget you..."
+ },
+ "s359:95": {
+  "src": "fd8af7fc1b",
+  "en": "You can't say that we'll never see each other again."
+ },
+ "s359:96": {
+  "src": "06a9bd105f",
+  "en": "It's far away, but... it's not like I'm crossing worlds... or time and space."
+ },
+ "s359:97": {
+  "src": "db80248996",
+  "en": "The sky and the sea are both connected, after all."
+ },
+ "s359:98": {
+  "src": "856d21888c",
+  "en": "We can see each other. I'm sure that we'll see each other again."
+ },
+ "s359:99": {
+  "src": "b187671592",
+  "en": "Hehe. It's strange. When you say it, I start to think so, too."
+ },
+ "s359:100": {
+  "src": "193d558173",
+  "en": "...I won't say goodbye. I'll only send you off. Take care."
+ },
+ "s359:101": {
+  "src": "c932999c81",
+  "en": "I hear that the islands in the south are hot, so look after yourself."
+ },
+ "s359:102": {
+  "src": "b85c9d7042",
+  "en": "Okay. Come and visit us... someday, too, {c23.k30}."
+ },
+ "s359:103": {
+  "src": "720d4fa457",
+  "en": "{c23.k21}. It's about time to board the ship."
+ },
+ "s359:104": {
+  "src": "fef50b9aad",
+  "en": "{c23.k22}... Take good care of her."
+ },
+ "s359:105": {
+  "src": "a5f4c05650",
+  "en": "Yeah, I will."
+ },
+ "s359:106": {
+  "src": "3dbe67e9b5",
+  "en": "Oh. You're boarding already."
+ },
+ "s359:107": {
+  "src": "80bbabe9f8",
+  "en": "Sorry that not everyone's here."
+ },
+ "s359:108": {
+  "src": "17e96d9d1d",
+  "en": "{c23.k24}'s disappeared, and {c23.k23} isn't back from {w47}..."
+ },
+ "s359:109": {
+  "src": "f748a0cd74",
+  "en": "It's not your fault, {c23.k27}, so please cheer up."
+ },
+ "s359:110": {
+  "src": "bf4a7e1d96",
+  "en": "Thanks. You really are kind."
+ },
+ "s359:111": {
+  "src": "bc2c6e2b1c",
+  "en": "Come now, {c23.k27}. If you talk for too long, you'll be in everyone's way."
+ },
+ "s359:112": {
+  "src": "e599cc8d86",
+  "en": "I know, I know. Well, take care over there, too!"
+ },
+ "s359:113": {
+  "src": "faa73e8ae7",
+  "en": "...Take care. I mean it."
+ },
+ "s359:114": {
+  "src": "f6210f3d80",
+  "en": "{c23.k21}, {c23.k22}... I cannot go, but take care of everyone."
+ },
+ "s359:115": {
+  "src": "7c04bec56e",
+  "en": "I know, I know."
+ },
+ "s359:116": {
+  "src": "d3d75eabb6",
+  "en": "The islands in the south must be hot. Drink water often. But beware of water that is not boiled."
+ },
+ "s359:117": {
+  "src": "b84578dd5f",
+  "en": "You're giving us tips for daily life, at a time like this?"
+ },
+ "s359:118": {
+  "src": "20606ebf0a",
+  "en": "{c23.k21}... Be happy."
+ },
+ "s359:119": {
+  "src": "e063e717de",
+  "en": "...Yeah."
+ },
+ "s359:120": {
+  "src": "361310dd09",
+  "en": "It seems that {c23.k23} and {c23.k24} have somehow made it in time, too."
+ },
+ "s359:121": {
+  "src": "310e323a83",
+  "en": "Look at that. The {w244} ship's just leaving the harbor."
+ },
+ "s359:122": {
+  "src": "1b7607d0b9",
+  "en": "Did we really make it in time? That's impressive..."
+ },
+ "s359:123": {
+  "src": "5bb1f711ff",
+  "en": "I went to the trouble of flying here in a fast ship. It'd be a disgrace to be late."
+ },
+ "s359:124": {
+  "src": "56a0b986be",
+  "en": "Look, {c23.k22}. {c23.k23} and {c23.k24} are on that ship over there."
+ },
+ "s359:125": {
+  "src": "0cedab4640",
+  "en": "{c23.k23}! I hear that you won {c23.k34}'s forgiveness for us."
+ },
+ "s359:126": {
+  "src": "e6d6238cb0",
+  "en": "Thanks!! I owe you one."
+ },
+ "s359:127": {
+  "src": "9852048a61",
+  "en": "Don't thank me! It's not as if I wanted to destroy the {w244}."
+ },
+ "s359:128": {
+  "src": "c489d53b1c",
+  "en": "Look at those faces. They both look happy."
+ },
+ "s359:129": {
+  "src": "7da1e5169f",
+  "en": "It's almost a waste to send her off to the south like this."
+ },
+ "s359:130": {
+  "src": "10f2112ae2",
+  "en": "{c23.k21}! When you get to the island, wait for me."
+ },
+ "s359:131": {
+  "src": "fc3b0db88b",
+  "en": "I'll bring the {w382}, and come to steal you away."
+ },
+ "s359:132": {
+  "src": "21a15fb85d",
+  "en": "You'd better not. {c23.k22} will cut you to pieces."
+ },
+ "s359:133": {
+  "src": "e8b8bf8129",
+  "en": "Those guys... I'm glad that they made it in time."
+ },
+ "s359:134": {
+  "src": "f1e847047f",
+  "en": "Yeah!"
+ },
+ "s359:135": {
+  "src": "704684c6d9",
+  "en": "Come on, let's go. To a paradise where we can laugh."
+ },
+ "s359:136": {
+  "src": "ae7b9894dc",
+  "en": "{w477}. A thousand joys and ten thousand blessings on the road ahead of you."
+ },
+ "s359:137": {
+  "src": "0d4b66f6ef",
+  "en": "We will watch over you, as far as our power can reach."
+ },
+ "s359:138": {
+  "src": "630ee6d36e",
+  "en": "I used to think that to protect something, you had to take up a weapon."
+ },
+ "s359:139": {
+  "src": "1275309aa3",
+  "en": "That only the strength to lose to no one, and to drive off your enemies, could protect it."
+ },
+ "s359:140": {
+  "src": "bf9f5cd95e",
+  "en": "I was stupid."
+ },
+ "s359:141": {
+  "src": "49f69dd6ed",
+  "en": "At the end... at the very end, it wasn't a sword that protected the one I care about."
+ },
+ "s359:142": {
+  "src": "3941b6ab38",
+  "en": "It was this... empty hand, with nothing in it."
+ },
+ "s359:143": {
+  "src": "d89a70b390",
+  "en": "Because it's empty, I can take your hand. I can hold you in my arms."
+ },
+ "s359:144": {
+  "src": "013cb412e8",
+  "en": "Now, my hands hold the gifts of the island. I work the fields, and dive in the sea for our daily food."
+ },
+ "s359:145": {
+  "src": "aeecc69ce3",
+  "en": "I'm not afraid of anything. I don't worry about anything."
+ },
+ "s359:146": {
+  "src": "8fd5e1b6e9",
+  "en": "A warm, gentle world wraps around us."
+ },
+ "s359:147": {
+  "src": "6c168ed6ed",
+  "en": "There's nothing that I can't get, if I reach out my hand."
+ },
+ "s359:148": {
+  "src": "1c349ad266",
+  "en": "But I'll always keep my hands empty."
+ },
+ "s359:149": {
+  "src": "e63a1ef14f",
+  "en": "So that I can always catch you with them."
+ },
+ "s359:150": {
+  "src": "c5f769e183",
+  "en": "--I love you."
+ }
+}

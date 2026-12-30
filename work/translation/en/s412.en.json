@@ -1,0 +1,862 @@
+{
+ "s412:0": {
+  "src": "95b9cdea82",
+  "en": "I wasn't fighting to go home."
+ },
+ "s412:1": {
+  "src": "4eba76b73d",
+  "en": "I want to be with you, {c23.k29}. Is it wrong to feel that way?"
+ },
+ "s412:2": {
+  "src": "522a693495",
+  "en": "I don't want to part from you, {c23.k29}..."
+ },
+ "s412:3": {
+  "src": "7faeaf54ca",
+  "en": "I can't ignore what {c23.k29} taught me, and make him sad..."
+ },
+ "s412:4": {
+  "src": "d6d087672f",
+  "en": "Even so, I want to be with {c23.k29}."
+ },
+ "s412:5": {
+  "src": "007f9027f8",
+  "en": "I... can't be happy if I go home and leave {c23.k29}."
+ },
+ "s412:6": {
+  "src": "2ff3465161",
+  "en": "I'll break the peace. So that I can fight beside {c23.k29}."
+ },
+ "s412:7": {
+  "src": "7c87e3e5ee",
+  "en": "Huh...?"
+ },
+ "s412:8": {
+  "src": "2f8e931673",
+  "en": "What is this storm...? It was clear until just now."
+ },
+ "s412:9": {
+  "src": "e5d93aa1f8",
+  "en": "Do not panic."
+ },
+ "s412:10": {
+  "src": "019cc7225f",
+  "en": "You have fought your way here. There is nothing to be afraid of."
+ },
+ "s412:11": {
+  "src": "0e4f09d03b",
+  "en": "You are the {w476} and the {w480}, who have been sealing the {w30}?"
+ },
+ "s412:12": {
+  "src": "9eaa31e180",
+  "en": "{c23.k36}... That's right."
+ },
+ "s412:13": {
+  "src": "4ee4b2d478",
+  "en": "So you even know of me."
+ },
+ "s412:14": {
+  "src": "6d1c1e4916",
+  "en": "Then do you mean to seal me as well, {c23.k21}?"
+ },
+ "s412:15": {
+  "src": "a458214aea",
+  "en": "There's a child in a place like this...? Who are you?"
+ },
+ "s412:16": {
+  "src": "0e2170406f",
+  "en": "Hmph. You may be the {w479}, but it seems that you know nothing."
+ },
+ "s412:17": {
+  "src": "6fb8074d23",
+  "en": "I am {w13}, the {w318} of the {w244}."
+ },
+ "s412:18": {
+  "src": "a1dc333950",
+  "en": "Huh? I thought that {c23.k36} was much, much older."
+ },
+ "s412:19": {
+  "src": "af3f0349d0",
+  "en": "He came back to life as an {w30}. It is no wonder, even if he has twisted the {w246}."
+ },
+ "s412:20": {
+  "src": "8ce5de6676",
+  "en": "How dare you seal my undying clan, all this time?"
+ },
+ "s412:21": {
+  "src": "f6c4abf1f1",
+  "en": "I shall have my revenge, here and now!"
+ },
+ "s412:22": {
+  "src": "751faf5e7c",
+  "en": "Uwaaah!!"
+ },
+ "s412:23": {
+  "src": "40dfd17fea",
+  "en": "That was close."
+ },
+ "s412:24": {
+  "src": "16829de96a",
+  "en": "S-Sensei...?"
+ },
+ "s412:25": {
+  "src": "4161c83887",
+  "en": "You saved me. Thank you very much."
+ },
+ "s412:26": {
+  "src": "1ab7c46f87",
+  "en": "{c23.k21}, be on your guard."
+ },
+ "s412:27": {
+  "src": "b027d2d741",
+  "en": "Oh? So you can dodge my attack."
+ },
+ "s412:28": {
+  "src": "fb6a2be5b0",
+  "en": "That art just now... Are you an {w379}?"
+ },
+ "s412:29": {
+  "src": "1eaddbf339",
+  "en": "Yes."
+ },
+ "s412:30": {
+  "src": "e4151df373",
+  "en": "Hehehe, how amusing."
+ },
+ "s412:31": {
+  "src": "7c61cd9eba",
+  "en": "The {w379} clan once defiled {w46}, and fought the {w479}. How ironic that one was chosen for the {w480}."
+ },
+ "s412:32": {
+  "src": "9f8487c1b4",
+  "en": "Once you have destroyed my clan, do you not mean to destroy {w46} as well, {c23.k29}?"
+ },
+ "s412:33": {
+  "src": "a644712e2a",
+  "en": "What are you saying?! There's no way that {c23.k29} would do that!"
+ },
+ "s412:34": {
+  "src": "91338fff5f",
+  "en": "{c23.k21}, this is the battlefield. You must not lose your calm."
+ },
+ "s412:35": {
+  "src": "b495b0f5c8",
+  "en": "Y-Yes. You're right."
+ },
+ "s412:36": {
+  "src": "1ee51f62c0",
+  "en": "(I mustn't get angry... I can't let {c23.k36} provoke me.)"
+ },
+ "s412:37": {
+  "src": "4f8912d0ef",
+  "en": "It seems that {c23.k21} has been completely deceived by the {w379}."
+ },
+ "s412:38": {
+  "src": "a4cf912435",
+  "en": "It is true that the {w379} clan once threatened {w46}, and fought the {w476}."
+ },
+ "s412:39": {
+  "src": "73b6671149",
+  "en": "I cannot erase the fact that the blood of that clan flows in me, either."
+ },
+ "s412:40": {
+  "src": "b00c7edde5",
+  "en": "It is only natural that people loathe it."
+ },
+ "s412:41": {
+  "src": "8d2c1b9764",
+  "en": "But however much I am shunned, if the power of my clan is of use to {c23.k21}--"
+ },
+ "s412:42": {
+  "src": "9b4e9de02b",
+  "en": "then as one of the {w480}, I am not ashamed of it."
+ },
+ "s412:43": {
+  "src": "fb6718995e",
+  "en": "Hmph. Do you say that the bond of the {w479} and the {w480} is stronger than the ties of your clan?"
+ },
+ "s412:44": {
+  "src": "0fe17af4d1",
+  "en": "Very well. I shall test that bond."
+ },
+ "s412:45": {
+  "src": "10c037d017",
+  "en": "Hahahaha! Is that all there is to the bond of the {w479} and the {w480}?"
+ },
+ "s412:46": {
+  "src": "cc10aef6e0",
+  "en": "Farewell, {w379} of legend. And {w476}."
+ },
+ "s412:47": {
+  "src": "109fd35065",
+  "en": "No! To come this far, and lose..."
+ },
+ "s412:48": {
+  "src": "c392e66d3c",
+  "en": "Impossible! Are you saying that I have been beaten...?"
+ },
+ "s412:49": {
+  "src": "e588f9cda7",
+  "en": "You say that the bond of the {w479} and the {w480} goes beyond even the feuds of a clan?!"
+ },
+ "s412:50": {
+  "src": "b446ce6125",
+  "en": "It is not only the bond. You were beaten by {c23.k21}'s training, {c23.k36}."
+ },
+ "s412:51": {
+  "src": "36d95946b8",
+  "en": "{c23.k21}. Now is the time. Seal {c23.k36}, and end the war."
+ },
+ "s412:52": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s412:53": {
+  "src": "2dff3d9a23",
+  "en": "Come around, voice of Heaven!{c17.i5} Resound, voice of Earth!"
+ },
+ "s412:54": {
+  "src": "d892b19e1c",
+  "en": "I will not accept it. That we, the {w244}, should perish..."
+ },
+ "s412:55": {
+  "src": "3ff28faed1",
+  "en": "Even if they cannot reach the height of glory, the blood of a clan does not wholly die out."
+ },
+ "s412:56": {
+  "src": "a236cd8849",
+  "en": "Do not lump us, the {w244}, together with you {w379}, who were driven from {w46}!"
+ },
+ "s412:57": {
+  "src": "263373c24e",
+  "en": "Seal this being!"
+ },
+ "s412:58": {
+  "src": "38fe159ab4",
+  "en": "We will not perish... We must not perish... Uwaaaaah!"
+ },
+ "s412:59": {
+  "src": "351131c165",
+  "en": "You did well to seal {c23.k36}."
+ },
+ "s412:60": {
+  "src": "d6a6626357",
+  "en": "The {w318} of the {w244} has been defeated. This war will end."
+ },
+ "s412:61": {
+  "src": "872f3d9bf1",
+  "en": "Is it really over now?"
+ },
+ "s412:62": {
+  "src": "9f708711d1",
+  "en": "You need not worry about what comes next, {c23.k21}."
+ },
+ "s412:63": {
+  "src": "fb3425d604",
+  "en": "The {w244} who controlled the {w30} have perished. Your role as the {w479} is over."
+ },
+ "s412:64": {
+  "src": "c6c0f2d57b",
+  "en": "And my role as one of the {w480}, too..."
+ },
+ "s412:65": {
+  "src": "e58da99d76",
+  "en": "...This wind... Is it a sign that the power of the {w471} has begun to flow as it should?"
+ },
+ "s412:66": {
+  "src": "197ac14192",
+  "en": "{c23.k31}, the {w475} has been set right."
+ },
+ "s412:67": {
+  "src": "2d8861ac73",
+  "en": "The power of the {w475} is the power of {w474}. And of {c23.k31}, the yang of {w474}, too."
+ },
+ "s412:68": {
+  "src": "45ec0200d9",
+  "en": "Yes, the power of the {w471} is falling into order. My power is... coming back."
+ },
+ "s412:69": {
+  "src": "ed93467e2c",
+  "en": "Really? I'm glad."
+ },
+ "s412:70": {
+  "src": "5aa354ad96",
+  "en": "Now it will all be over. You can go home to your own world, too."
+ },
+ "s412:71": {
+  "src": "745afb04f2",
+  "en": "Huh? But, {c23.k29}, I..."
+ },
+ "s412:72": {
+  "src": "dd96817a92",
+  "en": "{c23.k21}, go home. That was what you fought for."
+ },
+ "s412:73": {
+  "src": "073cf48347",
+  "en": "It is also the wish of the {w480} who protect you."
+ },
+ "s412:74": {
+  "src": "c76748ddbe",
+  "en": "You tell me to go home, Sensei, but..."
+ },
+ "s412:75": {
+  "src": "2f2267cd91",
+  "en": "I've been fighting to see through a fate where you and the others don't get hurt, {c23.k29}..."
+ },
+ "s412:76": {
+  "src": "017ccbe0bc",
+  "en": "(That's why I came back to this time.)"
+ },
+ "s412:77": {
+  "src": "6e05847a54",
+  "en": "You have achieved that goal, too, and splendidly."
+ },
+ "s412:78": {
+  "src": "7eefbcc040",
+  "en": "There is nothing that binds you now."
+ },
+ "s412:79": {
+  "src": "114ddb5caa",
+  "en": "Wh-What are you saying?"
+ },
+ "s412:80": {
+  "src": "4b480d6658",
+  "en": "I wasn't fighting so that I could go home."
+ },
+ "s412:81": {
+  "src": "3e96e4052b",
+  "en": "(I could've gone home by myself anytime.)"
+ },
+ "s412:82": {
+  "src": "a5b3798b6c",
+  "en": "I'm sure that I was fighting so that I could be with you, Sensei--"
+ },
+ "s412:83": {
+  "src": "689dfd15a3",
+  "en": "No. You must not say any more."
+ },
+ "s412:84": {
+  "src": "8b744e7e90",
+  "en": "That is a wish that cannot be granted."
+ },
+ "s412:85": {
+  "src": "cb03b29703",
+  "en": "Why? Why do you... say that?"
+ },
+ "s412:86": {
+  "src": "904f5336fd",
+  "en": "Just as you have fulfilled the role of the {w477}, I have finished the role of the {w480}."
+ },
+ "s412:87": {
+  "src": "aba1aec3ef",
+  "en": "Now... it is time for me to go back to being only an {w379}."
+ },
+ "s412:88": {
+  "src": "19f436a7d0",
+  "en": "{c23.k36} is right. I am an {w379}."
+ },
+ "s412:89": {
+  "src": "0580e5a897",
+  "en": "I am of a clan that should be loathed, the very opposite of the {w479}."
+ },
+ "s412:90": {
+  "src": "84f909f93e",
+  "en": "I cannot be together with people."
+ },
+ "s412:91": {
+  "src": "4451d936da",
+  "en": "To be together with an {w379} is unhappiness."
+ },
+ "s412:92": {
+  "src": "23b07a86b5",
+  "en": "Don't talk as if you've given up on everything."
+ },
+ "s412:93": {
+  "src": "915673b786",
+  "en": "If you say that no one can be happy with an {w379}..."
+ },
+ "s412:94": {
+  "src": "174ecf91c1",
+  "en": "then what about your own happiness, {c23.k29}...?"
+ },
+ "s412:95": {
+  "src": "5ff6c39fd7",
+  "en": "If you can never be happy from now on, {c23.k29}, that's too sad..."
+ },
+ "s412:96": {
+  "src": "3b1dbf03d0",
+  "en": "I am happy."
+ },
+ "s412:97": {
+  "src": "fb578e32ee",
+  "en": "Even after you go home, the memory of the time that I spent with you will remain."
+ },
+ "s412:98": {
+  "src": "2ad94b38e8",
+  "en": "I was one of your {w480}. I have that truth."
+ },
+ "s412:99": {
+  "src": "63a62884ce",
+  "en": "With that joy in my heart... I can live on."
+ },
+ "s412:100": {
+  "src": "f25e1bb27e",
+  "en": "The time that you spent with me... was joy. If you say that, then from now on, too..."
+ },
+ "s412:101": {
+  "src": "f445df0084",
+  "en": "No."
+ },
+ "s412:102": {
+  "src": "ba30276d38",
+  "en": "That would make you unhappy. You must not wish for that."
+ },
+ "s412:103": {
+  "src": "2845f89364",
+  "en": "Go home."
+ },
+ "s412:104": {
+  "src": "1452383bde",
+  "en": "So that you may have peace... and happiness."
+ },
+ "s412:105": {
+  "src": "b6b2776b84",
+  "en": "If you are happy in your own world, that is enough."
+ },
+ "s412:106": {
+  "src": "2417f3a784",
+  "en": "That is for my sake, too--"
+ },
+ "s412:107": {
+  "src": "8a8d24ebd1",
+  "en": "{c23.k29}...?"
+ },
+ "s412:108": {
+  "src": "f761dbf24e",
+  "en": "{c23.k29}!!"
+ },
+ "s412:109": {
+  "src": "b99e799f84",
+  "en": "{c23.k29} disappeared from before our eyes."
+ },
+ "s412:110": {
+  "src": "96040fa62c",
+  "en": "I couldn't accept parting from {c23.k29} so suddenly... I asked them to give me time to choose whether to go home."
+ },
+ "s412:111": {
+  "src": "e51327de9a",
+  "en": "Back at the {w65}, I really felt that the war was over."
+ },
+ "s412:112": {
+  "src": "4bd2080c61",
+  "en": "The town was so much calmer than last year, when I'd only just come to {w46}, and it put me a little at ease."
+ },
+ "s412:113": {
+  "src": "0b09f8600f",
+  "en": "This is what it means not to be threatened by war and {w30}."
+ },
+ "s412:114": {
+  "src": "137ae904fa",
+  "en": "This is what the {w476} and the {w480} fought to protect. And yet..."
+ },
+ "s412:115": {
+  "src": "65ca58ba34",
+  "en": "Why does {c23.k29} have to be alone...?"
+ },
+ "s412:116": {
+  "src": "c2bff57f5c",
+  "en": "If the time that you spent with us was happy..."
+ },
+ "s412:117": {
+  "src": "1ed950182a",
+  "en": "why do you let it go?!"
+ },
+ "s412:118": {
+  "src": "2845f89364",
+  "en": "Go home."
+ },
+ "s412:119": {
+  "src": "1452383bde",
+  "en": "So that you may have peace... and happiness."
+ },
+ "s412:120": {
+  "src": "b6b2776b84",
+  "en": "If you are happy in your own world, that is enough."
+ },
+ "s412:121": {
+  "src": "2417f3a784",
+  "en": "That is for my sake, too--"
+ },
+ "s412:122": {
+  "src": "c3c2e12be4",
+  "en": "{c23.k29} said that my peace... that my going home to my own world, is {c23.k29}'s happiness..."
+ },
+ "s412:123": {
+  "src": "e3773a1683",
+  "en": "But... I'm not happy with a peace that leaves {c23.k29} alone..."
+ },
+ "s412:124": {
+  "src": "ed29703293",
+  "en": "What should I do...?"
+ },
+ "s412:125": {
+  "src": "f3ee84a0ee",
+  "en": "For me to go home... That's what {c23.k29} thinks my happiness is..."
+ },
+ "s412:126": {
+  "src": "4f55f40feb",
+  "en": "I don't want to ignore what {c23.k29} says, and make {c23.k29} sad..."
+ },
+ "s412:127": {
+  "src": "adbc0d89ef",
+  "en": "So... goodbye."
+ },
+ "s412:128": {
+  "src": "ead29b43ae",
+  "en": "I came home to my own world."
+ },
+ "s412:129": {
+  "src": "7e92aabf62",
+  "en": "My time in that other world seems like it was all a dream... and I almost forget it."
+ },
+ "s412:130": {
+  "src": "8374475a2e",
+  "en": "But sometimes, a pain runs through my heart."
+ },
+ "s412:131": {
+  "src": "487db0d078",
+  "en": "In that world, where they call {c23.k29} an {w379}, what is {c23.k29} doing now? Such sad thoughts cross my heart."
+ },
+ "s412:132": {
+  "src": "9c8fae9d2d",
+  "en": "Each time I feel that pain, I think again. {c23.k29} said that my happiness is {c23.k29}'s happiness."
+ },
+ "s412:133": {
+  "src": "a7af1a9582",
+  "en": "If I hang my head in this world that I chose to come home to, I'd be betraying {c23.k29}. So..."
+ },
+ "s412:134": {
+  "src": "667cfadf98",
+  "en": "{c23.k29}. Are you well, {c23.k29}?"
+ },
+ "s412:135": {
+  "src": "33b991e384",
+  "en": "I'm... doing well."
+ },
+ "s412:136": {
+  "src": "acb6d5adb7",
+  "en": "I left {w46}, all alone."
+ },
+ "s412:137": {
+  "src": "da89733163",
+  "en": "If this peace tears me and {c23.k29} apart... then I'll break it."
+ },
+ "s412:138": {
+  "src": "e5213f6d70",
+  "en": "I believed that it was the only way to be together with {c23.k29}..."
+ },
+ "s412:140": {
+  "src": "2d4503c370",
+  "en": "U-Uwaaah! The fire has spread all the way here...!"
+ },
+ "s412:141": {
+  "src": "649ea6f3d0",
+  "en": "I-It's no use! We can't beat the {w476}'s army!"
+ },
+ "s412:142": {
+  "src": "bdc4c843e3",
+  "en": "One more push! Once we break through this forest, {w46} is right there."
+ },
+ "s412:143": {
+  "src": "2eeccc3e6f",
+  "en": "We'll attack all at once!!"
+ },
+ "s412:144": {
+  "src": "f9c042297f",
+  "en": "I left {w46}, and joined the battles that broke out all over the country."
+ },
+ "s412:145": {
+  "src": "98e79e9f1a",
+  "en": "I have the sword that {c23.k29} taught me. I was sure that I wouldn't lose to any ordinary warrior."
+ },
+ "s412:146": {
+  "src": "dffa13ce2e",
+  "en": "Violence by runaway warriors, and fights over an {w617}... This land was full of conflicts that you'd never notice inside {w46}."
+ },
+ "s412:147": {
+  "src": "91b5e63cb7",
+  "en": "As I joined those battles, I gathered runaway warriors and deserters, until I had a band of my own."
+ },
+ "s412:148": {
+  "src": "b5d2586c54",
+  "en": "And then... I decided to attack {w46}. To break the peaceful capital that called {c23.k29} an {w379}, and loathed him."
+ },
+ "s412:149": {
+  "src": "cf9789e066",
+  "en": "{c23.k21}, why did you not go home? Why do you throw yourself into battle?"
+ },
+ "s412:150": {
+  "src": "04ed4d9ff8",
+  "en": "(--{c23.k29}! He did come, once the peace was disturbed...)"
+ },
+ "s412:151": {
+  "src": "33eb52cb68",
+  "en": "You said it, {c23.k29}. That when you fought beside me was your greatest joy, {c23.k29}."
+ },
+ "s412:152": {
+  "src": "71c63d454f",
+  "en": "If there's no fighting, you won't be by my side."
+ },
+ "s412:153": {
+  "src": "151e3f024d",
+  "en": "Your happiness is my happiness, {c23.k29}."
+ },
+ "s412:154": {
+  "src": "f1f9d69577",
+  "en": "If losing a reason to fight together means that my happiness with you is broken, {c23.k29}..."
+ },
+ "s412:155": {
+  "src": "aacd187f42",
+  "en": "then I'll start the fighting myself."
+ },
+ "s412:156": {
+  "src": "a991ee7294",
+  "en": "For me...?! For that alone, you would attack {w46}?"
+ },
+ "s412:157": {
+  "src": "574a0e650a",
+  "en": "Yes. I won't forgive the capital that scorns you as an {w379}, {c23.k29}!!"
+ },
+ "s412:158": {
+  "src": "995df2d8f4",
+  "en": "...Where... did I go wrong...?"
+ },
+ "s412:159": {
+  "src": "822208e82d",
+  "en": "No, this, too, is {c23.k21}'s decision. It is my fate."
+ },
+ "s412:160": {
+  "src": "fca5cb8b54",
+  "en": "--Then I will only follow it. {c23.k21}, let us fight together."
+ },
+ "s412:161": {
+  "src": "9448391a66",
+  "en": "Even if we must fight all of this world, I will always be by your side."
+ },
+ "s412:162": {
+  "src": "c101bde709",
+  "en": "To the end, until my strength is gone--"
+ },
+ "s412:163": {
+  "src": "1af642d29d",
+  "en": "Yes, {c23.k29}!"
+ },
+ "s412:164": {
+  "src": "841e1418fc",
+  "en": "We'll go on fighting. From now on, and forever."
+ },
+ "s412:165": {
+  "src": "fbcdd232de",
+  "en": "If the bond between me and {c23.k29} can only be tied in battle... then this was the only way."
+ },
+ "s412:166": {
+  "src": "bd9bf1fc95",
+  "en": "This is a forgotten village. A place where one who has strayed from the world of people can be at ease."
+ },
+ "s412:167": {
+  "src": "7267f60411",
+  "en": "It is not right for you. I will never invite you here again."
+ },
+ "s412:168": {
+  "src": "02153c5da2",
+  "en": "So forget about this place. You must not come here anymore."
+ },
+ "s412:169": {
+  "src": "314f99a885",
+  "en": "One who has strayed from the world of people... I'm sure that this is where {c23.k29} would come back to."
+ },
+ "s412:170": {
+  "src": "4dc93db262",
+  "en": "Why didn't I notice it until now?"
+ },
+ "s412:171": {
+  "src": "a47679306a",
+  "en": "{c23.k21}. Why are you here?"
+ },
+ "s412:172": {
+  "src": "19cf331940",
+  "en": "Why did you not go home?"
+ },
+ "s412:173": {
+  "src": "1759da7acb",
+  "en": "You should not have chosen this world."
+ },
+ "s412:174": {
+  "src": "0f81e25455",
+  "en": "{c23.k29}... aren't you happy for me?"
+ },
+ "s412:175": {
+  "src": "c567fb53ab",
+  "en": "I'm so happy to see you again, {c23.k29}."
+ },
+ "s412:176": {
+  "src": "d78cfd29fa",
+  "en": "You do not understand. What it is to live as an {w379}, or to walk together with an {w379}."
+ },
+ "s412:177": {
+  "src": "b311be127b",
+  "en": "I do not want you to bear the pain of living as one who is not human."
+ },
+ "s412:178": {
+  "src": "1e6dd63d70",
+  "en": "... That's no pain at all."
+ },
+ "s412:179": {
+  "src": "27f7289550",
+  "en": "Being together with you is my happiness, {c23.k29}."
+ },
+ "s412:180": {
+  "src": "aa0c2821fe",
+  "en": "Compared to going off, and leaving you alone, {c23.k29},"
+ },
+ "s412:181": {
+  "src": "d644652669",
+  "en": "I can bear anything."
+ },
+ "s412:182": {
+  "src": "7b01694a27",
+  "en": "You must... live your life. Walk your own life."
+ },
+ "s412:183": {
+  "src": "9a36c18c54",
+  "en": "You must not think of me."
+ },
+ "s412:184": {
+  "src": "7f67d9e12c",
+  "en": "Time goes by. An end comes to all things."
+ },
+ "s412:185": {
+  "src": "80bdf0e736",
+  "en": "Now that the war is over, and the role of the {w480} is ending--"
+ },
+ "s412:186": {
+  "src": "17c78687ea",
+  "en": "there is no longer any reason for you to be with me."
+ },
+ "s412:187": {
+  "src": "44b9ba0b77",
+  "en": "{c23.k29}...!"
+ },
+ "s412:188": {
+  "src": "8b4cd3b253",
+  "en": "In time, all that shaped this war will fade away with the years."
+ },
+ "s412:189": {
+  "src": "6c4fb63ad6",
+  "en": "But the past will not change. I was one of your {w480}."
+ },
+ "s412:190": {
+  "src": "4f20eaa4d2",
+  "en": "That is my happiness."
+ },
+ "s412:191": {
+  "src": "3c73e6a1de",
+  "en": "I met you, I taught you the sword, and you survived."
+ },
+ "s412:192": {
+  "src": "666b745db7",
+  "en": "The memory of living together with you will remain. That is enough for me."
+ },
+ "s412:193": {
+  "src": "1b09b9d165",
+  "en": "With this memory, I can live on. Alone..."
+ },
+ "s412:194": {
+  "src": "2a7d21ad7f",
+  "en": "I am now an {w379} who leads you astray. One who bewilders people, and brings them to mistakes."
+ },
+ "s412:195": {
+  "src": "a571737135",
+  "en": "You must not be caught by me."
+ },
+ "s412:196": {
+  "src": "ea9df6f1e0",
+  "en": "{c23.k29}, you say that I don't understand, but..."
+ },
+ "s412:197": {
+  "src": "161cb31390",
+  "en": "you don't understand me, either, {c23.k29}."
+ },
+ "s412:198": {
+  "src": "6523a78412",
+  "en": "...I do not understand... you?"
+ },
+ "s412:199": {
+  "src": "f7fcba19cc",
+  "en": "My heart, and my feelings... You're closing your eyes to all of it, too, {c23.k29}, just the same."
+ },
+ "s412:200": {
+  "src": "cf53adee81",
+  "en": "I didn't fight only to live. That's not why I got stronger."
+ },
+ "s412:201": {
+  "src": "9a50b3c56c",
+  "en": "Not only to live, but to live together with you, {c23.k29}..."
+ },
+ "s412:202": {
+  "src": "f4aba69e0b",
+  "en": "For me, that's what it really means to be \"alive.\""
+ },
+ "s412:203": {
+  "src": "bde8bf81e0",
+  "en": "Why... do you not understand? To live here will not be your happiness."
+ },
+ "s412:204": {
+  "src": "f3bea1ef5d",
+  "en": "Just as {c23.k29} decides what {c23.k29}'s happiness is..."
+ },
+ "s412:205": {
+  "src": "280fd07b53",
+  "en": "I decide what mine is."
+ },
+ "s412:206": {
+  "src": "80624cae9b",
+  "en": "However hard it may be to live with one of the {w379} clan, I want to be with you, {c23.k29}."
+ },
+ "s412:207": {
+  "src": "4f0bcfa776",
+  "en": "That's the happiness that I choose."
+ },
+ "s412:208": {
+  "src": "efafdbbc80",
+  "en": "Have you already chosen?"
+ },
+ "s412:209": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s412:210": {
+  "src": "1ca2cd5200",
+  "en": "Will you not think it over?"
+ },
+ "s412:211": {
+  "src": "31a618c0d1",
+  "en": "No, I won't."
+ },
+ "s412:212": {
+  "src": "68d4593966",
+  "en": "{c18}Then..."
+ },
+ "s412:213": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s412:214": {
+  "src": "8f54b28182",
+  "en": "I will follow you."
+ },
+ "s412:215": {
+  "src": "954ae6fec4",
+  "en": "Your choice is my fate."
+ }
+}

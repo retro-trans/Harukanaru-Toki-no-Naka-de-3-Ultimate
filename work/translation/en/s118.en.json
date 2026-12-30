@@ -1,0 +1,662 @@
+{
+ "s118:0": {
+  "src": "031d09f5eb",
+  "en": "So that's how we look, too..."
+ },
+ "s118:1": {
+  "src": "2de3d6bb53",
+  "en": "Don't be rude!"
+ },
+ "s118:2": {
+  "src": "868e0f50c6",
+  "en": "No, we're not. How do we look like runaway warriors?"
+ },
+ "s118:3": {
+  "src": "a2eee5827b",
+  "en": "I can't get in his way."
+ },
+ "s118:4": {
+  "src": "6ab52ca14f",
+  "en": "But... I want to be at {c23.k22}'s side."
+ },
+ "s118:5": {
+  "src": "3ac64c4138",
+  "en": "...I don't want to leave him alone. I mustn't."
+ },
+ "s118:6": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s118:7": {
+  "src": "93af1fd5ad",
+  "en": "I... feel the same."
+ },
+ "s118:8": {
+  "src": "fc2fb41ed1",
+  "en": "I wonder if we can do something, too."
+ },
+ "s118:9": {
+  "src": "faf0e2b044",
+  "en": "I... feel the same."
+ },
+ "s118:10": {
+  "src": "fc2fb41ed1",
+  "en": "I wonder if we can do something, too."
+ },
+ "s118:11": {
+  "src": "2d02ce82d8",
+  "en": "So this is {w101}. It has... changed a great deal."
+ },
+ "s118:12": {
+  "src": "30c9c122af",
+  "en": "It feels like that line, \"The old village lies cold, and I hear the beating of cloth.\""
+ },
+ "s118:13": {
+  "src": "b8b23f8b54",
+  "en": "There's nobody in sight. It doesn't look like an abandoned village, but..."
+ },
+ "s118:14": {
+  "src": "13f9f38305",
+  "en": "There are people. They just are not showing themselves. I wonder why."
+ },
+ "s118:15": {
+  "src": "133bea8873",
+  "en": "Maybe they're wary of us."
+ },
+ "s118:16": {
+  "src": "5af3debed1",
+  "en": "These are times of endless war. It cannot be helped."
+ },
+ "s118:17": {
+  "src": "d6ec28d49a",
+  "en": "Hey! I know you're hiding and listening. Come on out!"
+ },
+ "s118:18": {
+  "src": "514be00ad3",
+  "en": "{c23.k22}? Won't that put the villagers even more on guard?"
+ },
+ "s118:19": {
+  "src": "f8923e190c",
+  "en": "They won't come out if we leave them alone, either."
+ },
+ "s118:20": {
+  "src": "c73cf8beee",
+  "en": "U-Um... What... do you want with this village?"
+ },
+ "s118:21": {
+  "src": "d601326113",
+  "en": "You finally came out. We're just travelers."
+ },
+ "s118:22": {
+  "src": "c768947bc6",
+  "en": "We're looking for a place to stay tonight. Do you know anywhere we could sleep?"
+ },
+ "s118:23": {
+  "src": "800862bd37",
+  "en": "So you are travelers?"
+ },
+ "s118:24": {
+  "src": "ecb803948b",
+  "en": "G-Grandpa... I told you to stay hidden in the house..."
+ },
+ "s118:25": {
+  "src": "7c39243833",
+  "en": "(I knew it, they're wary of us.)"
+ },
+ "s118:26": {
+  "src": "5283f28083",
+  "en": "If we are to sleep outdoors, it is best to get ready early. Shall we begin?"
+ },
+ "s118:27": {
+  "src": "0f02316e83",
+  "en": "Well, there's no helping it."
+ },
+ "s118:28": {
+  "src": "ade1e9762a",
+  "en": "Sorry for the commotion. Don't worry, we'll be gone soon."
+ },
+ "s118:29": {
+  "src": "bad8bdd71d",
+  "en": "You people... You're not runaway warriors or something...?"
+ },
+ "s118:30": {
+  "src": "1965a0f3a6",
+  "en": "Us, runaway warriors?!"
+ },
+ "s118:31": {
+  "src": "ce85f28bdb",
+  "en": "Well, I suppose it's a reasonable view."
+ },
+ "s118:32": {
+  "src": "4af11bc130",
+  "en": "We're armed, and dressed in all sorts of ways."
+ },
+ "s118:33": {
+  "src": "3efcace8be",
+  "en": "Runaway warriors, or bandits. It's only natural that we'd look like that."
+ },
+ "s118:34": {
+  "src": "0fceb3bc5a",
+  "en": "What...?"
+ },
+ "s118:35": {
+  "src": "d1c2f4775f",
+  "en": "It's only natural for Saku and me to look like runaway warriors, too?"
+ },
+ "s118:36": {
+  "src": "64f1629b60",
+  "en": "Of course it is. What's wrong with being a lady bandit?"
+ },
+ "s118:37": {
+  "src": "4c03aa1c1a",
+  "en": "Everything!"
+ },
+ "s118:38": {
+  "src": "ea050f290c",
+  "en": "Don't be so touchy. It makes you look even more like one."
+ },
+ "s118:39": {
+  "src": "5a79c00b09",
+  "en": "Honestly, {c23.k22}, you act like it has nothing to do with you..."
+ },
+ "s118:40": {
+  "src": "00987288bb",
+  "en": "You idiot, nobody's going to give a straight answer if you ask like that."
+ },
+ "s118:41": {
+  "src": "6b7966594a",
+  "en": "What? You think so?"
+ },
+ "s118:42": {
+  "src": "ff5e1b32cb",
+  "en": "Ahaha! You're funny."
+ },
+ "s118:43": {
+  "src": "01cd337268",
+  "en": "(Th-They laughed at me...)"
+ },
+ "s118:44": {
+  "src": "50a320dafc",
+  "en": "H-Hey... That's rude..."
+ },
+ "s118:45": {
+  "src": "3a17c45729",
+  "en": "Hahaha, it's fine."
+ },
+ "s118:46": {
+  "src": "39047bce99",
+  "en": "Are these people really travelers...?"
+ },
+ "s118:47": {
+  "src": "298f1da3c1",
+  "en": "I guess so, Grandpa."
+ },
+ "s118:48": {
+  "src": "0cb6c29cba",
+  "en": "Travelers, I'm sorry I doubted you."
+ },
+ "s118:49": {
+  "src": "20267b8565",
+  "en": "There's nothing in this village, but if it's just for one night, we'll manage somehow."
+ },
+ "s118:50": {
+  "src": "54a14e5d2a",
+  "en": "Then there is no need to prepare to sleep outdoors."
+ },
+ "s118:51": {
+  "src": "7c1dcd0d7a",
+  "en": "After that, we decided to help with the work in the fields, to thank them for putting us up."
+ },
+ "s118:52": {
+  "src": "53aae8d367",
+  "en": "The village didn't seem very well off, so I wanted to give something back for their help."
+ },
+ "s118:53": {
+  "src": "2a9207e602",
+  "en": "Out in the fields, I could see places that were burned or had caved in, and it was painful to look at."
+ },
+ "s118:54": {
+  "src": "30a1bccdf6",
+  "en": "They said that this was all because of the war."
+ },
+ "s118:55": {
+  "src": "0ba4fd283a",
+  "en": "Even away from the battlefields, bands of runaway warriors and bandits often turn up and plunder..."
+ },
+ "s118:56": {
+  "src": "23b989066e",
+  "en": "You never know when they'll come and wreck it again, do you...? Then why...?"
+ },
+ "s118:57": {
+  "src": "aac13615a3",
+  "en": "This village is all I know."
+ },
+ "s118:58": {
+  "src": "1280ac81ae",
+  "en": "Some have left it, but I don't know a thing about the world outside."
+ },
+ "s118:59": {
+  "src": "9a5f601b59",
+  "en": "So all I can do is work this land."
+ },
+ "s118:60": {
+  "src": "1e81effbcc",
+  "en": "I don't know anything, but I do know the soil and the water of this village, very well."
+ },
+ "s118:61": {
+  "src": "56bd00f4f7",
+  "en": "So I'll keep on working it, always."
+ },
+ "s118:62": {
+  "src": "04b9561f01",
+  "en": "That night, the villagers held a small banquet to welcome us as their guests."
+ },
+ "s118:63": {
+  "src": "492bc6d9ba",
+  "en": "Travelers, this is all we can offer you... But please, don't hold back. Eat."
+ },
+ "s118:64": {
+  "src": "52eb9cbb71",
+  "en": "What we usually ate was never anything fancy, but the meal that night was very plain."
+ },
+ "s118:65": {
+  "src": "92f7209c9a",
+  "en": "Even so, the people of this ravaged village had put their whole hearts into it."
+ },
+ "s118:66": {
+  "src": "fa947ce15b",
+  "en": "They must struggle to eat every day, and still they were welcoming us."
+ },
+ "s118:67": {
+  "src": "1873c7bcd3",
+  "en": "That feeling... made me happy."
+ },
+ "s118:68": {
+  "src": "1d0e0ca19b",
+  "en": "But... that small joy was suddenly shattered."
+ },
+ "s118:69": {
+  "src": "b39a5521ad",
+  "en": "Wh-What? What's going on?!"
+ },
+ "s118:70": {
+  "src": "f9abdc6776",
+  "en": "They've set fire to the fields. Pretty slick for a bunch of bandits."
+ },
+ "s118:71": {
+  "src": "08adb443ef",
+  "en": "This is no time to be impressed. Let's go. We'll meet them head-on."
+ },
+ "s118:72": {
+  "src": "e82041ad49",
+  "en": "I wanted to stop the tragedy that lay ahead."
+ },
+ "s118:73": {
+  "src": "fdb638d075",
+  "en": "I had everyone keep watch around the village, and checked the ways out--"
+ },
+ "s118:74": {
+  "src": "12346994f7",
+  "en": "and still, I couldn't undo the tragedy."
+ },
+ "s118:75": {
+  "src": "bdd1a01211",
+  "en": "(That time... when {c23.k22} and I saved the village--)"
+ },
+ "s118:76": {
+  "src": "7d59bbac40",
+  "en": "(was it really nothing but a coincidence...?)"
+ },
+ "s118:77": {
+  "src": "7287a8e271",
+  "en": "That voice... It can't be?!"
+ },
+ "s118:78": {
+  "src": "deb0a39d70",
+  "en": "So they really came..."
+ },
+ "s118:80": {
+  "src": "118926772b",
+  "en": "Anything'll do! Food, clothes, tools, kids!"
+ },
+ "s118:81": {
+  "src": "5d92b3f820",
+  "en": "If we can grab it, we're taking it!"
+ },
+ "s118:82": {
+  "src": "4fa4fb21de",
+  "en": "If we leave it, it'll only burn, anyway! Gahahahaha!!"
+ },
+ "s118:83": {
+  "src": "dbd0068c01",
+  "en": "Daddy, why are you burning the fields?"
+ },
+ "s118:84": {
+  "src": "17c0dade3a",
+  "en": "... I'm not burning them... They're being burned."
+ },
+ "s118:85": {
+  "src": "d70e784d06",
+  "en": "Come on, we've got to hurry..."
+ },
+ "s118:86": {
+  "src": "36d525293b",
+  "en": "Okay. But the fields... are pretty."
+ },
+ "s118:87": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s118:89": {
+  "src": "7c2ae51c2b",
+  "en": "I found the villagers!"
+ },
+ "s118:90": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s118:91": {
+  "src": "72d590e971",
+  "en": "Hey, everybody, over here!!"
+ },
+ "s118:92": {
+  "src": "d8d2ce77fc",
+  "en": "(They found us...)"
+ },
+ "s118:93": {
+  "src": "d3d563301d",
+  "en": "We'll hold them off! You go on and get away."
+ },
+ "s118:94": {
+  "src": "c31dfe884b",
+  "en": "Y-Yes, sir..."
+ },
+ "s118:95": {
+  "src": "44ca193318",
+  "en": "{c23.k22}, we'll help, too."
+ },
+ "s118:96": {
+  "src": "7277962818",
+  "en": "Of course you will. I'm counting on you."
+ },
+ "s118:97": {
+  "src": "183c3370e2",
+  "en": "Haah... Haah..."
+ },
+ "s118:98": {
+  "src": "f6ba635e2c",
+  "en": "You can still fight, right, {c23.k21}?"
+ },
+ "s118:99": {
+  "src": "f8a8aa78f6",
+  "en": "... Yeah!"
+ },
+ "s118:100": {
+  "src": "78c8edae4e",
+  "en": "(I can't lose... I won't let myself lose!)"
+ },
+ "s118:102": {
+  "src": "a2dbab023e",
+  "en": "Eeeek! They're too strong. Run! Ruuun!"
+ },
+ "s118:103": {
+  "src": "f7acaf3964",
+  "en": "Wait!"
+ },
+ "s118:104": {
+  "src": "03e37e07dd",
+  "en": "{c23.k21}, don't go after them. It's dangerous... and we'd never catch up."
+ },
+ "s118:105": {
+  "src": "2eea4abf81",
+  "en": "They knew what they were doing. They had even prepared their escape..."
+ },
+ "s118:106": {
+  "src": "7f7198ad1a",
+  "en": "... Nearly all of our fields are burned..."
+ },
+ "s118:107": {
+  "src": "09dd11bf4c",
+  "en": "How... are we supposed to get through the winter...?"
+ },
+ "s118:108": {
+  "src": "631ffd4e01",
+  "en": "Everything burned... There is nothing... left."
+ },
+ "s118:109": {
+  "src": "476547b14b",
+  "en": "--Damn it! Even with us here..."
+ },
+ "s118:110": {
+  "src": "2fdf38b62b",
+  "en": "(In the end... I couldn't protect them. I couldn't do anything...)"
+ },
+ "s118:111": {
+  "src": "21ea95db36",
+  "en": "--After all that talk, this is all I'm good for."
+ },
+ "s118:112": {
+  "src": "d444eac986",
+  "en": "...Huh? What?"
+ },
+ "s118:113": {
+  "src": "5f3d4ef1a8",
+  "en": "I can't even protect one village that took us in..."
+ },
+ "s118:114": {
+  "src": "e914e9dbdd",
+  "en": "I'm going to go cool my head for a bit. Leave me alone."
+ },
+ "s118:115": {
+  "src": "d635679394",
+  "en": "{c23.k22}... It's better to leave him be for now, isn't it...?"
+ },
+ "s118:116": {
+  "src": "647652d23e",
+  "en": "{c23.k22} said that he wants to be alone..."
+ },
+ "s118:117": {
+  "src": "0a418e7044",
+  "en": "Maybe I'm being selfish... But... I still--"
+ },
+ "s118:118": {
+  "src": "c3b8f3622b",
+  "en": "It's not right for {c23.k22} to be the only one suffering."
+ },
+ "s118:119": {
+  "src": "00fb9c5b27",
+  "en": "So you really aren't coming with us to {w46}."
+ },
+ "s118:120": {
+  "src": "14af8a6104",
+  "en": "Yeah, I said so from the start, didn't I?"
+ },
+ "s118:121": {
+  "src": "31a7732dba",
+  "en": "{w48} was fun. --I guess that's why I almost forgot."
+ },
+ "s118:122": {
+  "src": "2380f5d6d3",
+  "en": "I've got something I have to do, too."
+ },
+ "s118:123": {
+  "src": "3c714ef783",
+  "en": "See you, {c23.k21}."
+ },
+ "s118:124": {
+  "src": "8001357227",
+  "en": "...You followed me? I told you not to come."
+ },
+ "s118:125": {
+  "src": "ff3dc91028",
+  "en": "But... I wanted to."
+ },
+ "s118:126": {
+  "src": "097cd675f8",
+  "en": "...Do what you like."
+ },
+ "s118:127": {
+  "src": "ce6518bb7d",
+  "en": "Yeah... I will."
+ },
+ "s118:128": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s118:129": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s118:130": {
+  "src": "0f7f50a262",
+  "en": "It's... not that burned here."
+ },
+ "s118:131": {
+  "src": "7440fe30f2",
+  "en": "Yeah, you're right."
+ },
+ "s118:132": {
+  "src": "6434bff39f",
+  "en": "But... it's only here. Almost everything's burned."
+ },
+ "s118:133": {
+  "src": "2d18bc5548",
+  "en": "...Yeah."
+ },
+ "s118:134": {
+  "src": "3bf02f11eb",
+  "en": "Is that all you can say?"
+ },
+ "s118:135": {
+  "src": "014ae793a7",
+  "en": "I... guess so... I don't know what to say..."
+ },
+ "s118:136": {
+  "src": "53b52019ee",
+  "en": "Me... neither."
+ },
+ "s118:137": {
+  "src": "b4b30601bb",
+  "en": "What can anyone say, with this right in front of them...? Whatever I say, it's too late."
+ },
+ "s118:138": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s118:139": {
+  "src": "9337412745",
+  "en": "If the war goes on, the same thing's going to happen over and over."
+ },
+ "s118:140": {
+  "src": "ebde4c26dc",
+  "en": "Even far from the battlefields... Even when it's nothing to do with the {w244} or the {w245}..."
+ },
+ "s118:141": {
+  "src": "13dec96ba7",
+  "en": "The only way to stop it is to end the war. To end it..."
+ },
+ "s118:142": {
+  "src": "57e0fb5773",
+  "en": "End... the war. I wonder if there's anything I can do to end this war."
+ },
+ "s118:143": {
+  "src": "28acc703d7",
+  "en": "You're not going to say anything, huh?"
+ },
+ "s118:144": {
+  "src": "3580380aae",
+  "en": "It's okay. I know it, too. It's not something... I can do anything about by myself."
+ },
+ "s118:145": {
+  "src": "2c57a19a5f",
+  "en": "But... there might be a way."
+ },
+ "s118:146": {
+  "src": "61316f9b9d",
+  "en": "That's why... I'm going."
+ },
+ "s118:147": {
+  "src": "8ce194d933",
+  "en": "...I thought you'd laugh at me."
+ },
+ "s118:148": {
+  "src": "64bf3690e8",
+  "en": "I won't laugh. How could I?"
+ },
+ "s118:149": {
+  "src": "f07f72c107",
+  "en": "It's a childish wish, for both of us."
+ },
+ "s118:150": {
+  "src": "4049a0810a",
+  "en": "But... it's not like there's no way at all... So I'm going."
+ },
+ "s118:151": {
+  "src": "409600c34e",
+  "en": "I guess... there's nothing we can do by ourselves."
+ },
+ "s118:152": {
+  "src": "5aec997424",
+  "en": "I knew it... So that's how it is."
+ },
+ "s118:153": {
+  "src": "1d941941cb",
+  "en": "That's why I have to go."
+ },
+ "s118:154": {
+  "src": "4792c6f0e8",
+  "en": "...There might be a way."
+ },
+ "s118:155": {
+  "src": "1c0d3a0eb6",
+  "en": "({c23.k22} believes in the {w259} at {w53}.)"
+ },
+ "s118:156": {
+  "src": "6290583046",
+  "en": "Can't I come with you?"
+ },
+ "s118:157": {
+  "src": "8499a21048",
+  "en": "You stay with everyone."
+ },
+ "s118:158": {
+  "src": "562b2cc70b",
+  "en": "This is a fight that I have to fight alone."
+ },
+ "s118:159": {
+  "src": "d473d976c7",
+  "en": "--Okay. I'll do what I can, too."
+ },
+ "s118:160": {
+  "src": "45c2c19a95",
+  "en": "Let's meet again when it's all over."
+ },
+ "s118:161": {
+  "src": "82fd96ac99",
+  "en": "Don't look so serious. We'll meet again."
+ },
+ "s118:162": {
+  "src": "3744ce7b39",
+  "en": "...We did manage to meet three times in this other world, after all."
+ },
+ "s118:163": {
+  "src": "a648b2ff4a",
+  "en": "That's right. We'll meet again."
+ },
+ "s118:164": {
+  "src": "644b811796",
+  "en": "As long as we're alive, as many times as we like."
+ },
+ "s118:165": {
+  "src": "ad04dc22a5",
+  "en": "And that was how I parted from {c23.k22}."
+ },
+ "s118:166": {
+  "src": "eb5f86940d",
+  "en": "{c23.k22} never told me what he'd made up his mind to do... but I didn't think I could stop those feelings."
+ },
+ "s118:167": {
+  "src": "6582ec7ab3",
+  "en": "No matter what was waiting beyond them..."
+ }
+}

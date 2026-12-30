@@ -1,0 +1,418 @@
+{
+ "s223:0": {
+  "src": "05133bccb9",
+  "en": "I'm embarrassed when you put it like that..."
+ },
+ "s223:1": {
+  "src": "c1995d49a7",
+  "en": "I'm not kind at all. I cut it down with my sword."
+ },
+ "s223:2": {
+  "src": "d9ec25ec63",
+  "en": "I don't know if I'm really saving them."
+ },
+ "s223:3": {
+  "src": "d73eeb89e3",
+  "en": "Most of the {w244} army fled out to sea from {w120}."
+ },
+ "s223:4": {
+  "src": "c12480fbc1",
+  "en": "The battle ended in victory for the {w245}. After the {w244} had fled, the {w245} gathered at the harbor and celebrated."
+ },
+ "s223:5": {
+  "src": "970a534481",
+  "en": "To win such a great victory... I am glad I believed in Lord Kurou."
+ },
+ "s223:7": {
+  "src": "fa27823d2a",
+  "en": "I broke out in a cold sweat when I heard the rumor that {w249} was coming back, though..."
+ },
+ "s223:8": {
+  "src": "7f9f327707",
+  "en": "Bah, {w249} is nothing to be afraid of."
+ },
+ "s223:9": {
+  "src": "71dabc27bf",
+  "en": "No matter how many {w30} the {w244} use, we have the {w476} on our side."
+ },
+ "s223:11": {
+  "src": "1ac6a7a294",
+  "en": "You've got that right."
+ },
+ "s223:12": {
+  "src": "d838fbdc49",
+  "en": "With the {w479} here, this war might be over sooner than we think."
+ },
+ "s223:13": {
+  "src": "4e8339a5cf",
+  "en": "(I'm so glad... that everyone's safe... But...)"
+ },
+ "s223:14": {
+  "src": "0066072ed3",
+  "en": "(I'm sure there'll be sad things that happen because of it, too...)"
+ },
+ "s223:15": {
+  "src": "15be49fe06",
+  "en": "(When that time comes, I have to... protect everyone...)"
+ },
+ "s223:16": {
+  "src": "86e9e01084",
+  "en": "(But... what is it...? Why do I feel so uneasy...?)"
+ },
+ "s223:17": {
+  "src": "a8790d13e5",
+  "en": "Is something the matter, {c23.k21}? You look troubled."
+ },
+ "s223:18": {
+  "src": "f424d2541c",
+  "en": "Oh... No, it's nothing. It's nothing..."
+ },
+ "s223:19": {
+  "src": "055e0913ee",
+  "en": "Maybe you're still on edge. It was your first battle, after all."
+ },
+ "s223:20": {
+  "src": "312143d735",
+  "en": "You should get some proper rest."
+ },
+ "s223:21": {
+  "src": "4c1bdb9a9a",
+  "en": "The soldiers who are used to battle are making merry, but you must be tired."
+ },
+ "s223:22": {
+  "src": "e52af2ff45",
+  "en": "Thank you, {c23.k30}."
+ },
+ "s223:23": {
+  "src": "1a687f0fda",
+  "en": "But I don't think I can sleep... I'll go for a little walk."
+ },
+ "s223:24": {
+  "src": "1497d3f69b",
+  "en": "A walk, now? And all by yourself...?"
+ },
+ "s223:25": {
+  "src": "86372d6eca",
+  "en": "I'll be all right. Really, it's only for a little while."
+ },
+ "s223:26": {
+  "src": "584e990494",
+  "en": "...All right. Take care."
+ },
+ "s223:27": {
+  "src": "3f516b7b88",
+  "en": "So the {w285}... has already left..."
+ },
+ "s223:28": {
+  "src": "18664d4951",
+  "en": "The land of {w53} now belongs to the {w245}..."
+ },
+ "s223:29": {
+  "src": "23624fa323",
+  "en": "Grgh, grrrrrgh..."
+ },
+ "s223:30": {
+  "src": "86f8701051",
+  "en": "...So you and I have been left behind..."
+ },
+ "s223:31": {
+  "src": "b7103d2ca3",
+  "en": "Someone... is coming."
+ },
+ "s223:32": {
+  "src": "2a0ea31871",
+  "en": "The battle has been decided."
+ },
+ "s223:33": {
+  "src": "6cca36a365",
+  "en": "If I am not to add to my sins, it is better that we do not meet."
+ },
+ "s223:34": {
+  "src": "73ad95bd98",
+  "en": "...You had better hide, too."
+ },
+ "s223:35": {
+  "src": "aaeba32dd8",
+  "en": "...Kih."
+ },
+ "s223:36": {
+  "src": "e77687270a",
+  "en": "...It's so quiet... I see, there's a full moon tonight..."
+ },
+ "s223:37": {
+  "src": "92cdb54b48",
+  "en": "Is that... a woman of the {w245}?"
+ },
+ "s223:38": {
+  "src": "6effdd79c3",
+  "en": "Kih... Kih-hih-hih..."
+ },
+ "s223:39": {
+  "src": "948f2014ff",
+  "en": "Ngh! Wait...!"
+ },
+ "s223:40": {
+  "src": "dc52f26705",
+  "en": "--Oh... Is somebody there?"
+ },
+ "s223:41": {
+  "src": "88bfe2c120",
+  "en": "Graaaaah!"
+ },
+ "s223:43": {
+  "src": "10f4f16bd2",
+  "en": "--Run!"
+ },
+ "s223:44": {
+  "src": "94a8d7999a",
+  "en": "...An {w30}...!"
+ },
+ "s223:45": {
+  "src": "a51bdb2797",
+  "en": "Hah...!"
+ },
+ "s223:46": {
+  "src": "d4850dbb27",
+  "en": "Khh... Ah... Aah..."
+ },
+ "s223:47": {
+  "src": "4aa4041ba2",
+  "en": "Even when I cut it down, it still moves..."
+ },
+ "s223:48": {
+  "src": "58eb744735",
+  "en": "Ah, aah..."
+ },
+ "s223:49": {
+  "src": "decf146be5",
+  "en": "It's still trying to fight..."
+ },
+ "s223:50": {
+  "src": "f54847702d",
+  "en": "Ah, aaaah..."
+ },
+ "s223:51": {
+  "src": "545a99e699",
+  "en": "You're in pain, aren't you?"
+ },
+ "s223:52": {
+  "src": "8564bad948",
+  "en": "The pain never ends... {c23.k30} told me so. That {w30} are sad beings."
+ },
+ "s223:53": {
+  "src": "e621b8794c",
+  "en": "...Uh?"
+ },
+ "s223:54": {
+  "src": "664208297f",
+  "en": "I'm sorry."
+ },
+ "s223:55": {
+  "src": "13c2647ec9",
+  "en": "--Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s223:56": {
+  "src": "9f60e52610",
+  "en": "Seal this being!"
+ },
+ "s223:57": {
+  "src": "3bcc89519b",
+  "en": "...Rest in peace..."
+ },
+ "s223:58": {
+  "src": "2fc1062d98",
+  "en": "You are..."
+ },
+ "s223:59": {
+  "src": "6e246f5b32",
+  "en": "How did you make the {w30} vanish?"
+ },
+ "s223:60": {
+  "src": "ca3f8893b2",
+  "en": "Can you do away with {w30}?"
+ },
+ "s223:61": {
+  "src": "7634253e91",
+  "en": "Yes. They say it's the power to seal {w30} and purify them."
+ },
+ "s223:62": {
+  "src": "1018a7ca64",
+  "en": "Seal... and purify...? But that is not something that an ordinary person could have."
+ },
+ "s223:63": {
+  "src": "e0d9b395a1",
+  "en": "Who are you? That power... You seem to me like the child of the gods in the legends."
+ },
+ "s223:64": {
+  "src": "8adcef7194",
+  "en": "You mean the {w476}, don't you? I'm one of the two, the {w477}."
+ },
+ "s223:65": {
+  "src": "b504933237",
+  "en": "{c18}So it is true..."
+ },
+ "s223:66": {
+  "src": "6e07b49846",
+  "en": "Then I understand."
+ },
+ "s223:67": {
+  "src": "67ef653a04",
+  "en": "What a salvation that light was..."
+ },
+ "s223:68": {
+  "src": "4d80872458",
+  "en": "And how pure a being you are."
+ },
+ "s223:69": {
+  "src": "b429fb1d7c",
+  "en": "I'm... pure?"
+ },
+ "s223:70": {
+  "src": "d47fe0e894",
+  "en": "{c18}Yes. You are pure, kind salvation... itself."
+ },
+ "s223:71": {
+  "src": "ce8d8bee47",
+  "en": "It's true that I sealed that {w30}, but I..."
+ },
+ "s223:72": {
+  "src": "1b3d5b7964",
+  "en": "Is that... so?"
+ },
+ "s223:73": {
+  "src": "26a39decc7",
+  "en": "Are you not aware of your own purity?"
+ },
+ "s223:74": {
+  "src": "bc0a9d561c",
+  "en": "...No, perhaps it is because you are not aware of it that you are so pure."
+ },
+ "s223:75": {
+  "src": "f23faad34c",
+  "en": "I cut down {w30} with this sword."
+ },
+ "s223:76": {
+  "src": "5ca388a6e6",
+  "en": "And I can't stop anymore, either."
+ },
+ "s223:77": {
+  "src": "3b9942d5bc",
+  "en": "I'm not such a fine person."
+ },
+ "s223:78": {
+  "src": "15e8bdd0ac",
+  "en": "{c36}(Eyes that seem to gaze at somewhere far away...)"
+ },
+ "s223:79": {
+  "src": "d93eea66e3",
+  "en": "{c36}(So lonely, and so beautiful. She is--)"
+ },
+ "s223:80": {
+  "src": "371c22be25",
+  "en": "To vanish is itself salvation for {w30}."
+ },
+ "s223:81": {
+  "src": "1e75687737",
+  "en": "There is nothing else to wish for."
+ },
+ "s223:82": {
+  "src": "f299415f5b",
+  "en": "Dawn is breaking-- I have kept you talking for a long time. Forgive me."
+ },
+ "s223:83": {
+  "src": "55d858caa1",
+  "en": "No, I'm glad that I met you."
+ },
+ "s223:84": {
+  "src": "c8904ff635",
+  "en": "I was thinking that I had to meet you, too."
+ },
+ "s223:85": {
+  "src": "6e9c5c045c",
+  "en": "I see. You must strike down those of the {w244}."
+ },
+ "s223:86": {
+  "src": "898e563fdf",
+  "en": "To you, I must be a fine enemy to take."
+ },
+ "s223:87": {
+  "src": "5f826dde7f",
+  "en": "No, it's not because you're one of the {w244}."
+ },
+ "s223:88": {
+  "src": "3cf5780aef",
+  "en": "It's because you're one of my {w480}."
+ },
+ "s223:89": {
+  "src": "83e523e16c",
+  "en": "{c18}{w476}. ...You are mistaken."
+ },
+ "s223:90": {
+  "src": "057d801d3f",
+  "en": "You and I can never stand together. I am--"
+ },
+ "s223:91": {
+  "src": "e45324fae3",
+  "en": "I know. I know that you're {w7}... and that you're one of the {w244}."
+ },
+ "s223:92": {
+  "src": "14400232da",
+  "en": "But you're one of my {w480}, {w506}."
+ },
+ "s223:93": {
+  "src": "656102b6e9",
+  "en": "Please, show me your hand."
+ },
+ "s223:94": {
+  "src": "dc8ea0ef85",
+  "en": "You must not, {w479}. You must not come too close to me..."
+ },
+ "s223:95": {
+  "src": "d4e5976a4b",
+  "en": "{c23.k28}. The {w472} in this hand is proof that you're one of the {w480}."
+ },
+ "s223:96": {
+  "src": "6af82cbf67",
+  "en": "I'm fighting the {w244}."
+ },
+ "s223:97": {
+  "src": "dea38ae3e6",
+  "en": "But please, won't you lend me your strength?"
+ },
+ "s223:98": {
+  "src": "f04e66e0a2",
+  "en": "...{c23.k21}..."
+ },
+ "s223:99": {
+  "src": "2a227f6efc",
+  "en": "I know that I'm saying something terrible."
+ },
+ "s223:100": {
+  "src": "99300f229d",
+  "en": "It's the same as telling you to fight your family."
+ },
+ "s223:101": {
+  "src": "a67429b0b3",
+  "en": "But even so... I need you."
+ },
+ "s223:102": {
+  "src": "56931b85e0",
+  "en": "...I see."
+ },
+ "s223:103": {
+  "src": "8b698fe2f2",
+  "en": "If that is the will of heaven..."
+ },
+ "s223:104": {
+  "src": "6720969c3d",
+  "en": "You must be the only one who can save my clan, lost on its dark path."
+ },
+ "s223:105": {
+  "src": "5fd9a8e81d",
+  "en": "You who save all sorrowful things. It is I who should ask it of you."
+ },
+ "s223:106": {
+  "src": "b029835e4c",
+  "en": "If there is anything that this body of mine can do, use it as your strength."
+ }
+}

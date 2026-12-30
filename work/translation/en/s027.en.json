@@ -1,0 +1,346 @@
+{
+ "s027:0": {
+  "src": "86cbf11918",
+  "en": "I have to find out what's going on."
+ },
+ "s027:1": {
+  "src": "b6630eaf68",
+  "en": "But it's dangerous to go out this late at night."
+ },
+ "s027:2": {
+  "src": "c0383f4ca7",
+  "en": "Did you just clear that wall in one jump?"
+ },
+ "s027:3": {
+  "src": "ffdb54935f",
+  "en": "You'll stand out, walking around dressed like a noble."
+ },
+ "s027:4": {
+  "src": "35db5fd9f9",
+  "en": "You're hurt! Did it happen when they were chasing you?"
+ },
+ "s027:5": {
+  "src": "fd4ae18f21",
+  "en": "Be careful on your way back."
+ },
+ "s027:6": {
+  "src": "50fa39e32e",
+  "en": "Let's meet again."
+ },
+ "s027:7": {
+  "src": "95b4e53ec9",
+  "en": "You mustn't do anything this dangerous again."
+ },
+ "s027:8": {
+  "src": "60cf75538b",
+  "en": "Huh? It sounds noisy out front-- What could it be?"
+ },
+ "s027:10": {
+  "src": "6f492d36ac",
+  "en": "Did you find him?"
+ },
+ "s027:12": {
+  "src": "9792831aaa",
+  "en": "That way."
+ },
+ "s027:14": {
+  "src": "a26f0ffe70",
+  "en": "He's got some nerve, coming back to {w46}."
+ },
+ "s027:16": {
+  "src": "01922822e2",
+  "en": "Search every blade of grass for him, then report to the general."
+ },
+ "s027:17": {
+  "src": "8cbbae991a",
+  "en": "Hmm, I wonder what happened."
+ },
+ "s027:18": {
+  "src": "9ca2700160",
+  "en": "Maybe I'll step outside and take a look."
+ },
+ "s027:19": {
+  "src": "ad58eb297f",
+  "en": "I think it was around here..."
+ },
+ "s027:20": {
+  "src": "fb0118f7e4",
+  "en": "Whoa!!"
+ },
+ "s027:22": {
+  "src": "201f1ddb1d",
+  "en": "--Don't make a sound!"
+ },
+ "s027:23": {
+  "src": "b13093a504",
+  "en": "Oh, you're...!"
+ },
+ "s027:24": {
+  "src": "2af4394139",
+  "en": "({c23.k28}!)"
+ },
+ "s027:25": {
+  "src": "4244af2d24",
+  "en": "Do you know me?"
+ },
+ "s027:26": {
+  "src": "3c32355038",
+  "en": "Um, I wouldn't say I know you..."
+ },
+ "s027:27": {
+  "src": "439e3e7938",
+  "en": "I guess I do, in a way, but..."
+ },
+ "s027:28": {
+  "src": "e6e25d32dd",
+  "en": "Never mind that. What happened to you?"
+ },
+ "s027:29": {
+  "src": "8ba480fa00",
+  "en": "I'm sorry, but it will have to wait."
+ },
+ "s027:30": {
+  "src": "04ddd21059",
+  "en": "All right. Come over here."
+ },
+ "s027:31": {
+  "src": "0fceb3bc5a",
+  "en": "What...?"
+ },
+ "s027:32": {
+  "src": "9215051bfc",
+  "en": "They're chasing you, aren't they? Hurry!"
+ },
+ "s027:34": {
+  "src": "f290b0c296",
+  "en": "It looks like he ran into this residence."
+ },
+ "s027:36": {
+  "src": "f3f02ec423",
+  "en": "He can't have. This residence belongs to Lord Kajiwara, the {w296}."
+ },
+ "s027:37": {
+  "src": "533581b1cb",
+  "en": "If he did, he's a moth that's flown into the flame."
+ },
+ "s027:39": {
+  "src": "af7b4d507a",
+  "en": "Still, we'd better have them let us search inside, to be safe."
+ },
+ "s027:41": {
+  "src": "6f492d36ac",
+  "en": "Did you find him?"
+ },
+ "s027:43": {
+  "src": "0c07bb7cc0",
+  "en": "No, there's no sign of him."
+ },
+ "s027:44": {
+  "src": "17c8a849c9",
+  "en": "...!"
+ },
+ "s027:45": {
+  "src": "ac4d47230e",
+  "en": "Shh, be quiet. It's all right. I'll protect you."
+ },
+ "s027:47": {
+  "src": "269c179621",
+  "en": "Hey, not over there. Those are the rooms of Lord Kajiwara's sister."
+ },
+ "s027:48": {
+  "src": "415dced7f6",
+  "en": "Go poking around too much and we'll never hear the end of it from him."
+ },
+ "s027:50": {
+  "src": "eea7f8fc80",
+  "en": "There's no helping it. Let's pull back for now."
+ },
+ "s027:51": {
+  "src": "ade666d962",
+  "en": "Wait."
+ },
+ "s027:52": {
+  "src": "674a8541f0",
+  "en": "Ah..."
+ },
+ "s027:53": {
+  "src": "49c6bb41b5",
+  "en": "Just a little longer, until they're gone. Keep still."
+ },
+ "s027:54": {
+  "src": "1a3b94681b",
+  "en": "I've caused you trouble. I'm sorry."
+ },
+ "s027:55": {
+  "src": "dec437b4cd",
+  "en": "Why did you come back to {w46}?"
+ },
+ "s027:56": {
+  "src": "66f7ec1e21",
+  "en": "You knew it would be dangerous, didn't you?"
+ },
+ "s027:57": {
+  "src": "b47fddba22",
+  "en": "--I meant to... return a flute."
+ },
+ "s027:58": {
+  "src": "58ceca04c3",
+  "en": "A flute?"
+ },
+ "s027:59": {
+  "src": "abe06b8565",
+  "en": "A fine flute, given to me by the {w432}. It would be a pity for it to be lost in the war."
+ },
+ "s027:60": {
+  "src": "0145b1f466",
+  "en": "When {c23.k37} fled the capital, he returned the famous {w434} {w433} to the {w435} of {w58}."
+ },
+ "s027:61": {
+  "src": "219e6a2f4a",
+  "en": "I thought that I, too, must return my flute to the {w432}."
+ },
+ "s027:62": {
+  "src": "9bafb1f2c3",
+  "en": "Is it such an amazing flute?"
+ },
+ "s027:63": {
+  "src": "a38c3d4951",
+  "en": "No, perhaps it isn't, but..."
+ },
+ "s027:64": {
+  "src": "e2e42e4bf0",
+  "en": "Even in wartime, I can't think it right that the sound of music should be lost as well."
+ },
+ "s027:65": {
+  "src": "4e1dc29f14",
+  "en": "You really love the flute, don't you?"
+ },
+ "s027:66": {
+  "src": "bc1dea6214",
+  "en": "Perhaps. ...I don't dislike it."
+ },
+ "s027:67": {
+  "src": "8f82a8c5d0",
+  "en": "Wasn't it hard, giving back a flute you cared about?"
+ },
+ "s027:68": {
+  "src": "a7898b2056",
+  "en": "...Why do you think so?"
+ },
+ "s027:69": {
+  "src": "178a0429dd",
+  "en": "It is only right to return it."
+ },
+ "s027:70": {
+  "src": "b84af73a11",
+  "en": "But I love the sound of your flute."
+ },
+ "s027:71": {
+  "src": "4e842ad873",
+  "en": "When you play, it's as if the flute were speaking to me."
+ },
+ "s027:72": {
+  "src": "cb9fb02e79",
+  "en": "I thought it must be because you understand how the flute feels."
+ },
+ "s027:73": {
+  "src": "48f727df7c",
+  "en": "So-- I thought it must be sad for you to part with a flute that matters so much."
+ },
+ "s027:74": {
+  "src": "40c29f5793",
+  "en": "I thought it must hurt..."
+ },
+ "s027:75": {
+  "src": "6e1ebabc74",
+  "en": "Perhaps you're right... I told myself it was only natural, and yet my heart ached."
+ },
+ "s027:76": {
+  "src": "4522a12974",
+  "en": "You can sense even feelings that I'm not aware of myself..."
+ },
+ "s027:77": {
+  "src": "0abd95bedd",
+  "en": "...It's gone quiet. I think it's safe now."
+ },
+ "s027:78": {
+  "src": "d059a7fbf3",
+  "en": "Then I will go. You have been a great help. Thank you."
+ },
+ "s027:79": {
+  "src": "d9beb9fab0",
+  "en": "({c23.k28} is going back to the {w244} in {w53}...)"
+ },
+ "s027:80": {
+  "src": "17eed6a31c",
+  "en": "Are you worried for me? I'm sorry..."
+ },
+ "s027:81": {
+  "src": "8200f3ce89",
+  "en": "No... It would be better if we didn't meet again."
+ },
+ "s027:82": {
+  "src": "5f64d684ed",
+  "en": "Please forget that you met me here, too."
+ },
+ "s027:83": {
+  "src": "5d6dad39eb",
+  "en": "That is for me to decide. It has nothing to do with you."
+ },
+ "s027:84": {
+  "src": "b67512683c",
+  "en": "Farewell, then..."
+ },
+ "s027:85": {
+  "src": "128ab57731",
+  "en": "I'd better get to bed."
+ },
+ "s027:86": {
+  "src": "1bbca90659",
+  "en": "Good morning, Senpai."
+ },
+ "s027:87": {
+  "src": "7166a9d7bd",
+  "en": "...Mmm, ten more minutes...{c17.i5} Even five..."
+ },
+ "s027:88": {
+  "src": "878cf7e0b8",
+  "en": "You're hopeless. Breakfast will get cold."
+ },
+ "s027:89": {
+  "src": "f394b0c195",
+  "en": "Oh, right, {c23.k26}."
+ },
+ "s027:90": {
+  "src": "6b0fee32d3",
+  "en": "It was noisy outside last night. Did something happen?"
+ },
+ "s027:91": {
+  "src": "9fc17e9b36",
+  "en": "It seems someone from the {w244} sneaked into {w46}. That's a scary thought."
+ },
+ "s027:92": {
+  "src": "43a741e7fd",
+  "en": "Should we make sure everything's locked up?"
+ },
+ "s027:93": {
+  "src": "c7876223a8",
+  "en": "Yes. It would be terrible if anything happened."
+ },
+ "s027:94": {
+  "src": "6f3cf7c133",
+  "en": "We can't be too careful."
+ },
+ "s027:95": {
+  "src": "87cf55187f",
+  "en": "Okay. You be careful too, {c23.k26}."
+ },
+ "s027:96": {
+  "src": "0c0010b8f9",
+  "en": "You don't need to worry about me. As long as you don't do anything reckless, Senpai."
+ },
+ "s027:97": {
+  "src": "37c378452d",
+  "en": "What? That's so mean!"
+ }
+}

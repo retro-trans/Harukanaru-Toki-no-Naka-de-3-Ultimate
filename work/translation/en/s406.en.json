@@ -1,0 +1,746 @@
+{
+ "s406:0": {
+  "src": "ee51fa5f08",
+  "en": "Um... Was it all right for me to know about it?"
+ },
+ "s406:1": {
+  "src": "66933db6da",
+  "en": "I should have brought us lunch."
+ },
+ "s406:2": {
+  "src": "a22ae2c516",
+  "en": "You had such a pretty place all to yourself?"
+ },
+ "s406:3": {
+  "src": "66933db6da",
+  "en": "I should have brought us lunch."
+ },
+ "s406:4": {
+  "src": "a22ae2c516",
+  "en": "You had such a pretty place all to yourself?"
+ },
+ "s406:5": {
+  "src": "1a0cb75855",
+  "en": "(But this isn't a place that's right for me...)"
+ },
+ "s406:6": {
+  "src": "7ebe5cb6e1",
+  "en": "Did I maybe say something thoughtless?"
+ },
+ "s406:7": {
+  "src": "091ee794f1",
+  "en": "But it isn't a forsaken place now, is it?"
+ },
+ "s406:8": {
+  "src": "16fb090394",
+  "en": "Please tell me more. About this place, and your clan."
+ },
+ "s406:9": {
+  "src": "675f7930cb",
+  "en": "How could they do something so cruel?!"
+ },
+ "s406:10": {
+  "src": "e1f700bea1",
+  "en": "What happened?"
+ },
+ "s406:11": {
+  "src": "2e3e1e125d",
+  "en": "Why don't the people of {w46} know about this place?"
+ },
+ "s406:12": {
+  "src": "5b57d564c0",
+  "en": "{c23.k29}... don't you hate them?"
+ },
+ "s406:13": {
+  "src": "27fa428648",
+  "en": "What do you think about it, Sensei?"
+ },
+ "s406:14": {
+  "src": "6be0ecde16",
+  "en": "I feel like I understand why the {w379} are feared, too..."
+ },
+ "s406:15": {
+  "src": "cd6b01f16d",
+  "en": "{c23.k21}, you have come at a good time."
+ },
+ "s406:16": {
+  "src": "0ef5376527",
+  "en": "I am going out for a while. Is it all right if I am away now?"
+ },
+ "s406:17": {
+  "src": "c865e9befb",
+  "en": "Yes, I don't mind."
+ },
+ "s406:18": {
+  "src": "5f0d058943",
+  "en": "But..."
+ },
+ "s406:19": {
+  "src": "6e96f328dc",
+  "en": "Is something bothering you?"
+ },
+ "s406:20": {
+  "src": "e92d44f94d",
+  "en": "No... I was only wondering where you're going."
+ },
+ "s406:21": {
+  "src": "c364d0246a",
+  "en": "If you wonder, will you come?"
+ },
+ "s406:22": {
+  "src": "e4b3d822a8",
+  "en": "Huh?! May I really come with you?"
+ },
+ "s406:23": {
+  "src": "467c002d2e",
+  "en": "Of course. If that is the {w479}'s choice, the {w480} will only grant it."
+ },
+ "s406:24": {
+  "src": "008f1d2100",
+  "en": "If I won't be in the way..."
+ },
+ "s406:25": {
+  "src": "d461544ba0",
+  "en": "then please take me with you."
+ },
+ "s406:26": {
+  "src": "3ee5452450",
+  "en": "Follow me."
+ },
+ "s406:27": {
+  "src": "a71812f9d9",
+  "en": "Wow..."
+ },
+ "s406:28": {
+  "src": "41c6907f42",
+  "en": "I didn't know that there was such a pretty meadow so close to the town of {w46}."
+ },
+ "s406:29": {
+  "src": "d52c8500e9",
+  "en": "This place is not known to people."
+ },
+ "s406:30": {
+  "src": "afec5b7a96",
+  "en": "It is a hidden place."
+ },
+ "s406:31": {
+  "src": "438f79afa1",
+  "en": "So it's your secret place, Sensei."
+ },
+ "s406:32": {
+  "src": "f551ae511a",
+  "en": "It's so pretty here."
+ },
+ "s406:33": {
+  "src": "3801397075",
+  "en": "I do not mind."
+ },
+ "s406:34": {
+  "src": "3f38106f05",
+  "en": "I'm happy that you let me into your secret place, {c23.k29}."
+ },
+ "s406:35": {
+  "src": "0786266a59",
+  "en": "Is it something to be so happy about?"
+ },
+ "s406:36": {
+  "src": "8796a0e4a1",
+  "en": "But if it makes you glad, {c23.k21}, then it was good that I showed you."
+ },
+ "s406:37": {
+  "src": "91c6c3c061",
+  "en": "The weather's so nice today, too. I'm sure that it would've been a lovely lunch."
+ },
+ "s406:38": {
+  "src": "758905bb98",
+  "en": "Yes."
+ },
+ "s406:39": {
+  "src": "4cd9457d48",
+  "en": "I was not hiding it."
+ },
+ "s406:40": {
+  "src": "495b69a16e",
+  "en": "There was only never a chance to show it to anyone."
+ },
+ "s406:41": {
+  "src": "f6435cf588",
+  "en": "Am I maybe the first one that you've shown it to, Sensei?"
+ },
+ "s406:42": {
+  "src": "5584825816",
+  "en": "Yes. You are the first."
+ },
+ "s406:43": {
+  "src": "926f3ad0b3",
+  "en": "And I do not think that I will show it to anyone else from now on, either."
+ },
+ "s406:44": {
+  "src": "635e7867f6",
+  "en": "Really...?"
+ },
+ "s406:45": {
+  "src": "7c3ba51401",
+  "en": "(It's like {c23.k29}'s treating me as someone special...)"
+ },
+ "s406:46": {
+  "src": "ee892850a3",
+  "en": "What is the matter, {c23.k21}? Your face seems red."
+ },
+ "s406:47": {
+  "src": "5fe8ac7312",
+  "en": "N-No-- It's nothing."
+ },
+ "s406:48": {
+  "src": "e4f243bc78",
+  "en": "(That's what {c23.k29} said.)"
+ },
+ "s406:49": {
+  "src": "71d30ee038",
+  "en": "...It seems that you cannot be at ease here."
+ },
+ "s406:50": {
+  "src": "bd0551283c",
+  "en": "If you do not feel well, shall we go home?"
+ },
+ "s406:51": {
+  "src": "95f7585a86",
+  "en": "No, it's not that I feel sick."
+ },
+ "s406:52": {
+  "src": "c2e7c28714",
+  "en": "Oh, I'm sorry. This is no time for me to be so carried away."
+ },
+ "s406:53": {
+  "src": "09f26175ce",
+  "en": "Um, never mind that. There's something more important--"
+ },
+ "s406:54": {
+  "src": "f6f67bfe4c",
+  "en": "{c23.k29}, you came here because you had something to do, didn't you?"
+ },
+ "s406:55": {
+  "src": "e9cb956e57",
+  "en": "I mustn't get in the way of that."
+ },
+ "s406:56": {
+  "src": "61c8bcf945",
+  "en": "Do not worry. It is already done."
+ },
+ "s406:57": {
+  "src": "14f9dab47a",
+  "en": "I came to make sure that nothing has changed here. As one who has the blood of the clan."
+ },
+ "s406:58": {
+  "src": "0c82862fd9",
+  "en": "It has been a long time since there was anyone in this place."
+ },
+ "s406:59": {
+  "src": "bd8d0f0555",
+  "en": "Once a year, I look around to see if anything is wrong."
+ },
+ "s406:60": {
+  "src": "7ac0e196f7",
+  "en": "It seems that this place is kept in quiet."
+ },
+ "s406:61": {
+  "src": "0d83d3022e",
+  "en": "It really is a quiet, peaceful place. Even the birds look like they feel safe."
+ },
+ "s406:62": {
+  "src": "ed814ca67d",
+  "en": "The wind and the sunlight are gentle, and it feels so good..."
+ },
+ "s406:63": {
+  "src": "3897f1da80",
+  "en": "It's just like paradise."
+ },
+ "s406:64": {
+  "src": "bedd716c7c",
+  "en": "I see. So that is how it looks to your eyes, {c23.k21}."
+ },
+ "s406:65": {
+  "src": "8d913b3c27",
+  "en": "{c18}Paradise-- a blessed land, a promised place without suffering or sin."
+ },
+ "s406:66": {
+  "src": "4d0f0054e3",
+  "en": "{c19}That is the true meaning of my name."
+ },
+ "s406:67": {
+  "src": "c64c595126",
+  "en": "{c23.k29}'s name... {w8} means \"paradise\"?"
+ },
+ "s406:68": {
+  "src": "23690a154b",
+  "en": "Yes. And it is also a hidden place."
+ },
+ "s406:69": {
+  "src": "3457fc4769",
+  "en": "A hidden place, guarded by {c23.k29}, whose name means \"paradise\"..."
+ },
+ "s406:70": {
+  "src": "7c76b7f966",
+  "en": "How romantic. It's like a secret garden."
+ },
+ "s406:71": {
+  "src": "74a6e620d3",
+  "en": "Ro... mantic?"
+ },
+ "s406:72": {
+  "src": "c39201a0d5",
+  "en": "Um, it's a word from my world..."
+ },
+ "s406:73": {
+  "src": "d2d6c0e32e",
+  "en": "It means that it's happy, like in a story."
+ },
+ "s406:74": {
+  "src": "907e61b41e",
+  "en": "This is not such a happy place. Not yet..."
+ },
+ "s406:75": {
+  "src": "3b7c0183aa",
+  "en": "(Not yet...? What does he mean--?)"
+ },
+ "s406:76": {
+  "src": "3d2b0272c6",
+  "en": "This place is not a secret. It is a forgotten place."
+ },
+ "s406:77": {
+  "src": "66c5dd8ef1",
+  "en": "A forsaken place, which no one visits. It belonged to a clan that is no more..."
+ },
+ "s406:78": {
+  "src": "aa32594415",
+  "en": "A forsaken place? A clan that's no more?"
+ },
+ "s406:79": {
+  "src": "fcb63379e6",
+  "en": "No, do not mind it."
+ },
+ "s406:80": {
+  "src": "eb11c4c6fb",
+  "en": "But I got carried away all by myself, without knowing anything about how you feel, {c23.k29}, or about your clan..."
+ },
+ "s406:81": {
+  "src": "2d496e8fc5",
+  "en": "Do not mind it. It is not your fault, {c23.k21}."
+ },
+ "s406:82": {
+  "src": "94440d18ba",
+  "en": "It is not a thing that is anyone's fault."
+ },
+ "s406:83": {
+  "src": "92aabc7d89",
+  "en": "That is history-- that is fate."
+ },
+ "s406:84": {
+  "src": "7fe1851575",
+  "en": "You and I are here, after all, {c23.k29}."
+ },
+ "s406:85": {
+  "src": "5257f8e37e",
+  "en": "That is true..."
+ },
+ "s406:86": {
+  "src": "89461deeb4",
+  "en": "If it could gladden your heart, {c23.k21}, this land must be comforted, too."
+ },
+ "s406:87": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s406:88": {
+  "src": "97f952de91",
+  "en": "{c19}No, it is not a story for you to hear."
+ },
+ "s406:89": {
+  "src": "df3f031e5d",
+  "en": "There is no longer anyone who knows this land."
+ },
+ "s406:90": {
+  "src": "477d5ffab3",
+  "en": "That is why it will be a place of rest for one whose role is over. When I have done everything, I will stand here."
+ },
+ "s406:91": {
+  "src": "7ca0cc48df",
+  "en": "Then, for the first time, this will be a happy place."
+ },
+ "s406:92": {
+  "src": "e03b4e3f3d",
+  "en": "Then it's a place where happiness is promised."
+ },
+ "s406:93": {
+  "src": "d692465406",
+  "en": "I hope so."
+ },
+ "s406:94": {
+  "src": "df99ceb46a",
+  "en": "We have stayed too long. Let us go home soon."
+ },
+ "s406:95": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s406:96": {
+  "src": "f447bb32b3",
+  "en": "Thank you very much for showing me such a nice place today."
+ },
+ "s406:97": {
+  "src": "d375b7e3a1",
+  "en": "I hope that we can come together again."
+ },
+ "s406:98": {
+  "src": "8c65af9c86",
+  "en": "No. I do not think that I will visit this place with you again after this."
+ },
+ "s406:99": {
+  "src": "64ef62d58b",
+  "en": "{c23.k29}, please tell me about this place, and about the {w379} clan."
+ },
+ "s406:100": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s406:101": {
+  "src": "4b77a8ef0e",
+  "en": "...It seems that I cannot hide it from you, as you are now."
+ },
+ "s406:102": {
+  "src": "b889925f30",
+  "en": "This is where there was once a village of the clan called the {w379}."
+ },
+ "s406:103": {
+  "src": "28724c32ba",
+  "en": "What happened to the people of the village?"
+ },
+ "s406:104": {
+  "src": "83677b3b77",
+  "en": "The {w379} clan was defeated by the people of {w46}, and driven from the village. There is no one here."
+ },
+ "s406:105": {
+  "src": "ce55dc6821",
+  "en": "You mean that the people of {w46} drove them out of their village?"
+ },
+ "s406:106": {
+  "src": "ddf9646f46",
+  "en": "It is not a thing to be angry about."
+ },
+ "s406:107": {
+  "src": "e71e9e39c5",
+  "en": "Once, the {w379} clan tried to rule {w46}, and fought with people--"
+ },
+ "s406:108": {
+  "src": "4bfc5ee8d5",
+  "en": "and they were defeated. They were driven from this village because of it."
+ },
+ "s406:109": {
+  "src": "948b2fda62",
+  "en": "The people of {w46} and the {w379} clan... One cannot say which of them was evil."
+ },
+ "s406:110": {
+  "src": "31533b2d0e",
+  "en": "The direct cause was that the {w379} clan fought with the people of {w46}, and lost."
+ },
+ "s406:111": {
+  "src": "a8c2ae8811",
+  "en": "Why did they have to fight?"
+ },
+ "s406:112": {
+  "src": "f2c382d736",
+  "en": "People and {w379} are the same. They loathe those who are different from them, and try to drive them out."
+ },
+ "s406:113": {
+  "src": "4c92a89da7",
+  "en": "They say that the {w379}, who were fewer, were persecuted as beings different from people."
+ },
+ "s406:114": {
+  "src": "ae20cbb34d",
+  "en": "And so the {w379} clan began to fight, to rule {w46} instead."
+ },
+ "s406:115": {
+  "src": "b52eb9e627",
+  "en": "The {w379}, who were fewer, defiled the land of {w46} for the sake of the fight--"
+ },
+ "s406:116": {
+  "src": "60151a3cc3",
+  "en": "and they came to be feared and shunned even more."
+ },
+ "s406:117": {
+  "src": "140771b750",
+  "en": "Isn't it strange that they don't even know where the village of the people they drove out is?"
+ },
+ "s406:118": {
+  "src": "09358f0964",
+  "en": "This was a hidden village. There was a barrier around it, and people who tried to set foot in it lost their way."
+ },
+ "s406:119": {
+  "src": "208149de17",
+  "en": "The barrier is weak now, but it still remains."
+ },
+ "s406:120": {
+  "src": "51ef273d83",
+  "en": "And so, to this day, it is unknown to the people of {w46}."
+ },
+ "s406:121": {
+  "src": "7aea4b9915",
+  "en": "Even if there were someone who knew where the village was,"
+ },
+ "s406:122": {
+  "src": "dd9ac9f36b",
+  "en": "they could not reach it unless they had a strong will."
+ },
+ "s406:123": {
+  "src": "49a8ae9e1d",
+  "en": "If it was hidden by a barrier, I wish that the {w379} had just stayed hidden..."
+ },
+ "s406:124": {
+  "src": "d7fc191a6d",
+  "en": "One cannot cut all ties with the outside, and live only in a small village."
+ },
+ "s406:125": {
+  "src": "6dcf8d3a81",
+  "en": "At least, it was so for the {w379} who lived here."
+ },
+ "s406:126": {
+  "src": "cc7d04d256",
+  "en": "Some of them left this village, and fled far away..."
+ },
+ "s406:127": {
+  "src": "89d5f1c965",
+  "en": "and others fought the {w654} in {w46} to the last. So they were divided."
+ },
+ "s406:128": {
+  "src": "7348228405",
+  "en": "What happened to the ones who stayed and fought?"
+ },
+ "s406:129": {
+  "src": "07073b84b9",
+  "en": "They perished."
+ },
+ "s406:130": {
+  "src": "7c22f66d27",
+  "en": "(And the one who fought the {w379} clan, and won-- was the {w476}.)"
+ },
+ "s406:131": {
+  "src": "8ed01ba811",
+  "en": "I didn't know that the {w379} clan had a past like that..."
+ },
+ "s406:132": {
+  "src": "018057c7f6",
+  "en": "The people of {w46}, who destroyed your clan... and the {w476}."
+ },
+ "s406:133": {
+  "src": "7ad084b0c3",
+  "en": "There is nothing for me to hate."
+ },
+ "s406:134": {
+  "src": "16b653f02d",
+  "en": "How the {w379} clan was treated, and the people of {w46}..."
+ },
+ "s406:135": {
+  "src": "42c27f7dec",
+  "en": "And the {w476}, who beat the {w379} clan."
+ },
+ "s406:136": {
+  "src": "a196113ec2",
+  "en": "Nothing in particular. There is nothing that I feel."
+ },
+ "s406:137": {
+  "src": "46c5e53430",
+  "en": "I'm sure that the people of {w46} feel guilty..."
+ },
+ "s406:138": {
+  "src": "7f28c72382",
+  "en": "Maybe that's why they're afraid of the {w379} clan."
+ },
+ "s406:139": {
+  "src": "96f71823a3",
+  "en": "They must think that they might be paid back, and that they'd deserve it..."
+ },
+ "s406:140": {
+  "src": "8730d253f8",
+  "en": "...That may be so."
+ },
+ "s406:141": {
+  "src": "facc056808",
+  "en": "Once a conflict has begun, it leaves deep wounds even in those who won."
+ },
+ "s406:142": {
+  "src": "23eb3b78f3",
+  "en": "It's sad, but... Isn't there anything that we can do now?"
+ },
+ "s406:143": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s406:144": {
+  "src": "77a7c5ee75",
+  "en": "--There is not. It must be hard for you, but that is history, and that is fate."
+ },
+ "s406:145": {
+  "src": "ed043971fd",
+  "en": "Whatever power you may gain, there are things that you can only accept..."
+ },
+ "s406:146": {
+  "src": "76676c277a",
+  "en": "(We can only... accept them? The conflicts of the past... and what happened to the {w379} clan...?)"
+ },
+ "s406:147": {
+  "src": "c38b2573cd",
+  "en": "It seems that I have told you a story that is only painful, {c23.k21}."
+ },
+ "s406:148": {
+  "src": "80c858d477",
+  "en": "...I have nothing more to do here. Let us go home."
+ },
+ "s406:149": {
+  "src": "fb90d5bf4c",
+  "en": "Okay... {c23.k29}."
+ },
+ "s406:150": {
+  "src": "fc7627f61d",
+  "en": "It all ended long before I was born."
+ },
+ "s406:151": {
+  "src": "71284c4889",
+  "en": "It would do no good for me to hate {w46}, or its people, now."
+ },
+ "s406:152": {
+  "src": "d1d30d22a0",
+  "en": "Nothing is born from being caught up in hatred."
+ },
+ "s406:153": {
+  "src": "0c569388ff",
+  "en": "You're strong, {c23.k29}."
+ },
+ "s406:154": {
+  "src": "e2378b231d",
+  "en": "What I can change as I am now, and what I cannot..."
+ },
+ "s406:155": {
+  "src": "eec84d3bb4",
+  "en": "I only know the difference between them."
+ },
+ "s406:156": {
+  "src": "e8703420ca",
+  "en": "I can't put it well, but... that's sad."
+ },
+ "s406:157": {
+  "src": "d2ea4656a4",
+  "en": "It will not change that I am an {w379}."
+ },
+ "s406:158": {
+  "src": "737f0a9586",
+  "en": "But I am not ashamed of it, and I do not grieve over it."
+ },
+ "s406:159": {
+  "src": "414c78e90a",
+  "en": "I know that even an {w379} can form bonds with people."
+ },
+ "s406:160": {
+  "src": "3b56d8686b",
+  "en": "{c23.k23}, and our friends of the {w480}... And you, {w479}. You taught me that."
+ },
+ "s406:161": {
+  "src": "b2e0350e17",
+  "en": "{c23.k29}..."
+ },
+ "s406:162": {
+  "src": "c02a2dca5d",
+  "en": "That's right. We're on your side, {c23.k29}."
+ },
+ "s406:163": {
+  "src": "aaccbf29da",
+  "en": "I could never forgive it if they did something terrible to you just because you're an {w379}."
+ },
+ "s406:164": {
+  "src": "107b61a6aa",
+  "en": "If something happened to you, Sensei, I'd--"
+ },
+ "s406:165": {
+  "src": "b468b221a2",
+  "en": "No."
+ },
+ "s406:166": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s406:167": {
+  "src": "24027c209b",
+  "en": "This is the karma of the {w379}."
+ },
+ "s406:168": {
+  "src": "80c73d2205",
+  "en": "I am an {w379}. But you are not."
+ },
+ "s406:169": {
+  "src": "86f69e94b4",
+  "en": "Even those who walk together must each live bearing their own karma."
+ },
+ "s406:170": {
+  "src": "7ebc181b2c",
+  "en": "Do not mistake it. You cannot take on my battle for me."
+ },
+ "s406:171": {
+  "src": "1e8099b699",
+  "en": "Your battle... Sensei?"
+ },
+ "s406:172": {
+  "src": "d8d07f1136",
+  "en": "Yes. The battle that I chose, for the happiness that I seek."
+ },
+ "s406:173": {
+  "src": "af1279293a",
+  "en": "It lies outside this land-- at the end of the battle."
+ },
+ "s406:174": {
+  "src": "de2d11d841",
+  "en": "It was a mistake to bring you here, {c23.k21}."
+ },
+ "s406:175": {
+  "src": "aba418343c",
+  "en": "It wasn't a mistake--"
+ },
+ "s406:176": {
+  "src": "bd50fed2f8",
+  "en": "Do not be led astray by an {w379}."
+ },
+ "s406:177": {
+  "src": "2773d83fe0",
+  "en": "I am an {w379}... One who leads people astray."
+ },
+ "s406:178": {
+  "src": "3f5a063043",
+  "en": "You must not be caught up in the feelings of a moment."
+ },
+ "s406:179": {
+  "src": "bd9bf1fc95",
+  "en": "This is a forgotten village. A place where one who has strayed from the world of people can be at ease."
+ },
+ "s406:180": {
+  "src": "7267f60411",
+  "en": "It is not right for you. I will never invite you here again."
+ },
+ "s406:181": {
+  "src": "982191b521",
+  "en": "Never again...? Why?"
+ },
+ "s406:182": {
+  "src": "a2635e80cd",
+  "en": "This war should be over by next spring. And your battle, too..."
+ },
+ "s406:183": {
+  "src": "02153c5da2",
+  "en": "So forget about this place. You must not come here anymore."
+ },
+ "s406:184": {
+  "src": "d9c575ed7a",
+  "en": "This is not a place that is right for you to enter, {c23.k21}."
+ },
+ "s406:185": {
+  "src": "6700f1c9db",
+  "en": "(A place that isn't right for me to enter... Why?)"
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "s091:0": {
+  "src": "64f8d65df3",
+  "en": "Don't dodge the question!"
+ },
+ "s091:1": {
+  "src": "ec7734b23e",
+  "en": "Did you want to be alone? Did I disturb you?"
+ },
+ "s091:2": {
+  "src": "f5a1b4c731",
+  "en": "I mean... I'm worried. You're thinking so hard."
+ },
+ "s091:3": {
+  "src": "1969f92d26",
+  "en": "Because if nothing changes, the world will overflow with {w30}."
+ },
+ "s091:4": {
+  "src": "73008cf81d",
+  "en": "Because we need to, to get {w10}'s power back."
+ },
+ "s091:5": {
+  "src": "369b35990b",
+  "en": "Because the people who are dear to me are on the {w245} side."
+ },
+ "s091:6": {
+  "src": "d5807ca15a",
+  "en": "Huh, {c23.k24} isn't here? I wonder where he went."
+ },
+ "s091:7": {
+  "src": "38ca131b59",
+  "en": "Oh, {c23.k24}."
+ },
+ "s091:8": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s091:9": {
+  "src": "60925ee006",
+  "en": "({c23.k24} looks so serious... Is he thinking about something?)"
+ },
+ "s091:10": {
+  "src": "4ef94bb00f",
+  "en": "{c23.k24}?"
+ },
+ "s091:11": {
+  "src": "ba6d3c2f99",
+  "en": "Huh, {c23.k21}?"
+ },
+ "s091:12": {
+  "src": "2675e74319",
+  "en": "Did you come all the way after me because you wanted to see me?"
+ },
+ "s091:13": {
+  "src": "f94ba6b03c",
+  "en": "{c23.k24}... is something wrong?"
+ },
+ "s091:14": {
+  "src": "18fd2ea163",
+  "en": "You look like something's troubling you."
+ },
+ "s091:15": {
+  "src": "66099c6284",
+  "en": "No, it's nothing."
+ },
+ "s091:16": {
+  "src": "bad6b06245",
+  "en": "Or does a man with a shadow over him stir your heart?"
+ },
+ "s091:17": {
+  "src": "e49a88fa36",
+  "en": "{c23.k24}, are you trying to change the subject...?"
+ },
+ "s091:18": {
+  "src": "b0aa7c2a7f",
+  "en": "...{c23.k21}..."
+ },
+ "s091:19": {
+  "src": "2e62093ccb",
+  "en": "{c23.k24}, you're trying to change the subject, aren't you?"
+ },
+ "s091:20": {
+  "src": "ef0b1ef5e2",
+  "en": "...Not really."
+ },
+ "s091:21": {
+  "src": "6614a808fb",
+  "en": "Hey, why do you do that?"
+ },
+ "s091:22": {
+  "src": "e54a742d58",
+  "en": "No... You didn't. Did I make you worry?"
+ },
+ "s091:23": {
+  "src": "559c6134a4",
+  "en": "Huh? Oh, no, it's fine. I'm the one who came after you..."
+ },
+ "s091:24": {
+  "src": "f645821568",
+  "en": "...Heh. You're kind, princess."
+ },
+ "s091:25": {
+  "src": "b2bdc56dc7",
+  "en": "Did I look that troubled?"
+ },
+ "s091:26": {
+  "src": "99038fd3cc",
+  "en": "Yeah... And you're all by yourself in a place like this..."
+ },
+ "s091:27": {
+  "src": "feb80b32f1",
+  "en": "I see... I guess I can't fool you."
+ },
+ "s091:28": {
+  "src": "eb980aad11",
+  "en": "Well, I guess I can tell you."
+ },
+ "s091:29": {
+  "src": "2e8ec06279",
+  "en": "The home base of the {w382} is near here."
+ },
+ "s091:30": {
+  "src": "d0d44e7ca1",
+  "en": "The {w382}'s...?"
+ },
+ "s091:31": {
+  "src": "b41449ff66",
+  "en": "{w48} has deep ties to both the {w245} and the {w244}."
+ },
+ "s091:32": {
+  "src": "de78509543",
+  "en": "Whichever side we join, there'll always be someone who weeps for it."
+ },
+ "s091:33": {
+  "src": "acaffc9440",
+  "en": "This is a good chance, so let me ask you something."
+ },
+ "s091:34": {
+  "src": "aabe42ef94",
+  "en": "You weren't {w245} or {w244} to begin with, were you?"
+ },
+ "s091:35": {
+  "src": "0737d02c28",
+  "en": "Why are you siding with the {w245}?"
+ },
+ "s091:36": {
+  "src": "6e618d07d9",
+  "en": "The reason I'm siding with the {w245} is..."
+ },
+ "s091:37": {
+  "src": "a82be2909a",
+  "en": "If only the {w244} would stop using {w30}..."
+ },
+ "s091:38": {
+  "src": "a6fc88a8bb",
+  "en": "They say it's the only way for all of us to go back to our own world."
+ },
+ "s091:39": {
+  "src": "a6a936cc23",
+  "en": "I want to protect my friends, after all."
+ },
+ "s091:40": {
+  "src": "8c55eedb08",
+  "en": "I see. ...But that alone won't move {w48}."
+ },
+ "s091:41": {
+  "src": "e563fa5d87",
+  "en": "Only a fool sets out on a war he can't win."
+ },
+ "s091:42": {
+  "src": "b07bb2f4f7",
+  "en": "Unless they're sure there's a real chance of winning, I think {w48} will stay neutral."
+ },
+ "s091:43": {
+  "src": "42582c7a17",
+  "en": "...You think... so?"
+ },
+ "s091:44": {
+  "src": "24c289a82c",
+  "en": "Oh, no. I made you sad after all."
+ },
+ "s091:45": {
+  "src": "05ddc0c41b",
+  "en": "But nothing's been decided yet."
+ },
+ "s091:46": {
+  "src": "cfd7d2bf6c",
+  "en": "Think about it a little more before you meet the {w252}."
+ },
+ "s091:47": {
+  "src": "3aaaacabfe",
+  "en": "Find a reason so tempting that a man of the sea would jump at it."
+ }
+}

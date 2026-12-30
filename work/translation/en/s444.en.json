@@ -1,0 +1,574 @@
+{
+ "s444:0": {
+  "src": "758d9eda46",
+  "en": "We've got time today, so why don't we play with her?"
+ },
+ "s444:1": {
+  "src": "c0a61e2ba3",
+  "en": "I'm sorry, we were talking about something important."
+ },
+ "s444:2": {
+  "src": "32984af5c8",
+  "en": "Sure, what should we play?"
+ },
+ "s444:3": {
+  "src": "ce1150b015",
+  "en": "Please tell me properly!"
+ },
+ "s444:4": {
+  "src": "b9b9e48d03",
+  "en": "(His eyes are so quiet-- Maybe I was imagining it.)"
+ },
+ "s444:5": {
+  "src": "a7fa42caec",
+  "en": "(Once the Oni's gone, I'll ask him properly.)"
+ },
+ "s444:6": {
+  "src": "4e45d89bf1",
+  "en": "--But we can't just stay like this forever!"
+ },
+ "s444:7": {
+  "src": "a8108b697c",
+  "en": "I know, but... There's just nothing we can do about this one."
+ },
+ "s444:8": {
+  "src": "a072365a2d",
+  "en": "What's the matter?"
+ },
+ "s444:9": {
+  "src": "cd344ff54d",
+  "en": "It's about the {w88}. We didn't expect that we wouldn't be able to get to {w254}, you see."
+ },
+ "s444:10": {
+  "src": "a16d0cf343",
+  "en": "We were just talking about whether there's any way besides crossing the {w88}."
+ },
+ "s444:11": {
+  "src": "ee83f200b0",
+  "en": "I think {c23.k23}'s worried about {w46}."
+ },
+ "s444:12": {
+  "src": "1fc38ab236",
+  "en": "But we did make arrangements in case the talks with {w48} dragged on."
+ },
+ "s444:13": {
+  "src": "c71e29036b",
+  "en": "We expected to stay about this long. You don't need to let it bother you so much."
+ },
+ "s444:14": {
+  "src": "1b41fbb7fe",
+  "en": "What we expected was for the talks to drag on."
+ },
+ "s444:15": {
+  "src": "9202dd4cd4",
+  "en": "We never even thought that we wouldn't get to {w254}, did we?"
+ },
+ "s444:16": {
+  "src": "1139a98366",
+  "en": "And there's no guarantee that the talks will go smoothly after this."
+ },
+ "s444:17": {
+  "src": "1729622bd4",
+  "en": "Please don't be so on edge."
+ },
+ "s444:18": {
+  "src": "7aa165b6db",
+  "en": "To stay in {w48}, and learn how things stand, is a necessary part of the talks, too."
+ },
+ "s444:19": {
+  "src": "7e39aae523",
+  "en": "Besides, isn't it nice to take it easy like this?"
+ },
+ "s444:20": {
+  "src": "de97efd547",
+  "en": "We need time to get to know each other as the {w480}, too. Right, {c23.k21}?"
+ },
+ "s444:21": {
+  "src": "5a6a8bfd92",
+  "en": "You're right... This is about the only time that we can all be together."
+ },
+ "s444:22": {
+  "src": "cb373c52d0",
+  "en": "Yep, yep, we want to take it easy."
+ },
+ "s444:23": {
+  "src": "83713f2405",
+  "en": "It's been nothing but battles since the new year."
+ },
+ "s444:24": {
+  "src": "abb4be72fe",
+  "en": "That's only natural for a warrior."
+ },
+ "s444:25": {
+  "src": "69157e12bd",
+  "en": "A warrior lives in battle. {w278}'s--"
+ },
+ "s444:26": {
+  "src": "b01cfcd9f6",
+  "en": "Shh... You mustn't. Not that name."
+ },
+ "s444:27": {
+  "src": "fca8ce56e0",
+  "en": "Hey, mister, miss, what are you doing?"
+ },
+ "s444:28": {
+  "src": "cd4078efd5",
+  "en": "What, it's just..."
+ },
+ "s444:29": {
+  "src": "3532a45464",
+  "en": "Aren't you on edge, too, {c23.k25}?"
+ },
+ "s444:30": {
+  "src": "4fda53b103",
+  "en": "...Maybe I am. Are you a child of this inn?"
+ },
+ "s444:31": {
+  "src": "f655ea3ef0",
+  "en": "Yeah. You've all been staying at our place for a long time, right?"
+ },
+ "s444:32": {
+  "src": "02b3e13e05",
+  "en": "Mom said that you're good customers."
+ },
+ "s444:33": {
+  "src": "90a2a555a3",
+  "en": "Haha, I'll bet she did."
+ },
+ "s444:34": {
+  "src": "8b49e2bdee",
+  "en": "So, do you have something to tell us?"
+ },
+ "s444:35": {
+  "src": "0333b8886b",
+  "en": "Kae from next door has a fever, and can't play today."
+ },
+ "s444:36": {
+  "src": "d83bb8743d",
+  "en": "If you've got nothing to do, either, play with me."
+ },
+ "s444:37": {
+  "src": "58bdcfc35d",
+  "en": "Nothing to do... Maybe there's no helping it if we look like that."
+ },
+ "s444:38": {
+  "src": "aafa3b04d3",
+  "en": "Hey, we're talking about something important--"
+ },
+ "s444:39": {
+  "src": "6e3ccf812d",
+  "en": "I agree, too."
+ },
+ "s444:40": {
+  "src": "adcbf46e98",
+  "en": "Even if we go on talking like this, it doesn't seem that we'll get anywhere."
+ },
+ "s444:41": {
+  "src": "9af0ec26b1",
+  "en": "In that case, we may come up with a better idea if we play, and take a break."
+ },
+ "s444:42": {
+  "src": "95fefe0041",
+  "en": "What? That's a lie."
+ },
+ "s444:43": {
+  "src": "3dfadfe58d",
+  "en": "Mom said so. That until people can cross the river, none of the guests have anything to do."
+ },
+ "s444:44": {
+  "src": "410043e7ea",
+  "en": "Miss, are you being mean because you don't want to play with me?"
+ },
+ "s444:45": {
+  "src": "7e7f7d0fb2",
+  "en": "I'm not being mean. Hmm, what should I do?"
+ },
+ "s444:46": {
+  "src": "e1e3f54bfa",
+  "en": "It's because we can't cross the river that we were thinking about how to go on."
+ },
+ "s444:47": {
+  "src": "a4b84efd2e",
+  "en": "We aren't being mean to you."
+ },
+ "s444:48": {
+  "src": "b462925173",
+  "en": "You can't get to {w254} without crossing the river. Don't you even know that?"
+ },
+ "s444:49": {
+  "src": "37e87e74ad",
+  "en": "Fine, then. I'll play by myself."
+ },
+ "s444:50": {
+  "src": "1dd98287aa",
+  "en": "She's finally gone, hasn't she?"
+ },
+ "s444:51": {
+  "src": "2179e1d520",
+  "en": "Why don't we call it a day with this talk, too?"
+ },
+ "s444:52": {
+  "src": "515d5ba5c2",
+  "en": "Even a local child has told us so, after all."
+ },
+ "s444:53": {
+  "src": "375b97655e",
+  "en": "\"You can't get to {w254} without crossing the river.\""
+ },
+ "s444:54": {
+  "src": "334cc768f8",
+  "en": "It doesn't seem that we'll gain anything by talking here any longer."
+ },
+ "s444:55": {
+  "src": "b00e45b30f",
+  "en": "You must be lonely if you can't play with your friend."
+ },
+ "s444:56": {
+  "src": "7a3a6764c0",
+  "en": "{c23.k21}, you're kind."
+ },
+ "s444:57": {
+  "src": "5c0dc9f86b",
+  "en": "I know, how about we take a breather here, too?"
+ },
+ "s444:58": {
+  "src": "4006baf39a",
+  "en": "You two need a change of pace. {c23.k23}, {c23.k25}."
+ },
+ "s444:59": {
+  "src": "d381221453",
+  "en": "I don't think we'd come up with a brilliant idea by talking on like this, either."
+ },
+ "s444:60": {
+  "src": "bdd258cbcf",
+  "en": "That's right. We need times like this, too, don't we?"
+ },
+ "s444:61": {
+  "src": "b04d6a5321",
+  "en": "...Well, all right. It's not something that we can decide right away."
+ },
+ "s444:62": {
+  "src": "c80ad45623",
+  "en": "But what will we play?"
+ },
+ "s444:63": {
+  "src": "702e580e58",
+  "en": "I want to play hide-and-seek."
+ },
+ "s444:64": {
+  "src": "f8f58c82fe",
+  "en": "Hide-and-seek..."
+ },
+ "s444:65": {
+  "src": "69ac5a2e38",
+  "en": "How do you play it?"
+ },
+ "s444:66": {
+  "src": "da11452e92",
+  "en": "You pick one person to be the Oni, and everyone else hides."
+ },
+ "s444:67": {
+  "src": "7e6b12ccde",
+  "en": "The fun of it is hiding so that the Oni won't find you."
+ },
+ "s444:68": {
+  "src": "48b7980dd6",
+  "en": "The Oni takes on everyone else, all alone? That's a hard role."
+ },
+ "s444:69": {
+  "src": "5df49f4fea",
+  "en": "You're right. But that's fun in its own way."
+ },
+ "s444:70": {
+  "src": "10aa1fcb39",
+  "en": "Sure, I'll be the Oni first. You all go and hide."
+ },
+ "s444:71": {
+  "src": "a3dc003279",
+  "en": "No, don't trouble yourself. If we do it, it's no fun unless it's fair."
+ },
+ "s444:72": {
+  "src": "3a40955567",
+  "en": "Then why don't we decide by rock-paper-scissors?"
+ },
+ "s444:73": {
+  "src": "2ac19e2269",
+  "en": "Rock-paper-scissors...?"
+ },
+ "s444:74": {
+  "src": "39c2644bfd",
+  "en": "Maybe you don't have it in this world. Rock-paper-scissors is..."
+ },
+ "s444:75": {
+  "src": "7d138d095f",
+  "en": "Okay, here we go! Rock-paper--"
+ },
+ "s444:76": {
+  "src": "d43845254e",
+  "en": "Scissors."
+ },
+ "s444:77": {
+  "src": "0db31551e9",
+  "en": "And scissors."
+ },
+ "s444:78": {
+  "src": "612a595c4f",
+  "en": "There's no helping it, now that it's decided. All of you, go and hide."
+ },
+ "s444:79": {
+  "src": "c9bbbe9794",
+  "en": "Are you sure?"
+ },
+ "s444:80": {
+  "src": "9e6ce48f51",
+  "en": "Yeah. If you don't hide properly, I'll find you easily."
+ },
+ "s444:81": {
+  "src": "bbc81139fe",
+  "en": "I won't lose, either. You'll never find me."
+ },
+ "s444:82": {
+  "src": "2886b5b6d5",
+  "en": "Then I'll go and hide."
+ },
+ "s444:83": {
+  "src": "6c20621769",
+  "en": "{c18}We need times like this, too... huh?"
+ },
+ "s444:84": {
+  "src": "a670077a6b",
+  "en": "{c19}She's still only sixteen, after all. If she can smile like that, then... I guess it's all right."
+ },
+ "s444:85": {
+  "src": "8656caef21",
+  "en": "{c19}She's still only seventeen, after all. If she can smile like that, then... I guess it's all right."
+ },
+ "s444:86": {
+  "src": "053879e56a",
+  "en": "Let's see... Where should I hide?"
+ },
+ "s444:87": {
+  "src": "cebcc79072",
+  "en": "The usual place would be a closet or something."
+ },
+ "s444:88": {
+  "src": "df9a69a2cd",
+  "en": "...Hm? What room is this?"
+ },
+ "s444:89": {
+  "src": "109a9518cf",
+  "en": "Huh? It's pitch-dark. It seems like a good place to hide, but..."
+ },
+ "s444:90": {
+  "src": "c82447a02f",
+  "en": "...? What's this?"
+ },
+ "s444:91": {
+  "src": "87f2b356fc",
+  "en": "That voice... {c23.k21}?"
+ },
+ "s444:92": {
+  "src": "8822c67119",
+  "en": "{c23.k25}?"
+ },
+ "s444:93": {
+  "src": "19e2a06d78",
+  "en": "Shhh..."
+ },
+ "s444:94": {
+  "src": "ae37c912f3",
+  "en": "You mustn't. If you make too much noise, they'll find us, won't they?"
+ },
+ "s444:95": {
+  "src": "ad4acc300f",
+  "en": "So you came here, too."
+ },
+ "s444:96": {
+  "src": "31bb46611a",
+  "en": "To hide in a {w658}, of all places. We think alike, don't we?"
+ },
+ "s444:97": {
+  "src": "fb4d0078aa",
+  "en": "Is this room called a {w658}?"
+ },
+ "s444:98": {
+  "src": "7d2d6d1049",
+  "en": "Yes. Please wait a moment."
+ },
+ "s444:99": {
+  "src": "0ff0560b76",
+  "en": "This place has walls all around, so there's no light. You can see now, can't you?"
+ },
+ "s444:100": {
+  "src": "9447ff2936",
+  "en": "Is it all right to light a lamp?"
+ },
+ "s444:101": {
+  "src": "1e397c8686",
+  "en": "If you really want to hide so that no one finds you, then it isn't."
+ },
+ "s444:102": {
+  "src": "1c497d3d8f",
+  "en": "When you never did this as a child, and come to it at this age, it's hard to know how far to go."
+ },
+ "s444:103": {
+  "src": "f5986b2f3f",
+  "en": "I'm sure that {c23.k23}'s having trouble, too."
+ },
+ "s444:104": {
+  "src": "6c2c358b61",
+  "en": "\"Never did this as a child\"...? What do you mean?"
+ },
+ "s444:105": {
+  "src": "159cccdab3",
+  "en": "{c23.k23} and I both had little to do with children's games like this."
+ },
+ "s444:106": {
+  "src": "aff6b2c26c",
+  "en": "I grew up on {w63} from the time I was small, and {c23.k23} was raised in the mountains of {w61}, too."
+ },
+ "s444:107": {
+  "src": "a7911e26d1",
+  "en": "Then it's your first time playing hide-and-seek."
+ },
+ "s444:108": {
+  "src": "60395b745f",
+  "en": "Yes. So it's fresh to me."
+ },
+ "s444:109": {
+  "src": "20f0d31c2d",
+  "en": "Calm and quiet... I wonder if this is what an ordinary life is like."
+ },
+ "s444:110": {
+  "src": "14ac529168",
+  "en": "...It's kind of surprising that calm feels fresh to you."
+ },
+ "s444:111": {
+  "src": "f4f0969ad1",
+  "en": "You're always so calm, {c23.k25}."
+ },
+ "s444:112": {
+  "src": "69d07b7c29",
+  "en": "... Is that how I look to you?"
+ },
+ "s444:113": {
+  "src": "cdeb28395f",
+  "en": "Don't I stand out, in an everyday life like this?"
+ },
+ "s444:114": {
+  "src": "d589b7e781",
+  "en": "{c18}They say that a warrior lives in battle... No, that he can only live in battle, but..."
+ },
+ "s444:115": {
+  "src": "731b8524a3",
+  "en": "{c18}that's not only warriors. The truth is, I'm the one who-- {c19}"
+ },
+ "s444:116": {
+  "src": "066325b7ed",
+  "en": "{c23.k25}?"
+ },
+ "s444:117": {
+  "src": "43f8102516",
+  "en": "Shhh, it seems that the Oni's just outside."
+ },
+ "s444:118": {
+  "src": "83b14102f1",
+  "en": "But what did you mean by that?"
+ },
+ "s444:119": {
+  "src": "1a97566b87",
+  "en": "You mustn't. If you raise your voice like that--"
+ },
+ "s444:120": {
+  "src": "153ef8640f",
+  "en": "In here? I found you, both of you."
+ },
+ "s444:121": {
+  "src": "a74e9a863c",
+  "en": "So close! And you picked a pretty good place to hide, too."
+ },
+ "s444:122": {
+  "src": "338a269a55",
+  "en": "Now there's only that child left. She's quite a tough one."
+ },
+ "s444:123": {
+  "src": "c3a449467f",
+  "en": "Come on, let's go."
+ },
+ "s444:124": {
+  "src": "2e9d15463a",
+  "en": "Are we looking for her, too?"
+ },
+ "s444:125": {
+  "src": "194a38b8d2",
+  "en": "Yeah. Now that it's come to this, we have to find her quickly, or I'd feel sorry for her."
+ },
+ "s444:126": {
+  "src": "ac19133f0a",
+  "en": "(Or...)"
+ },
+ "s444:127": {
+  "src": "7c54c793a5",
+  "en": "I don't think it's around here."
+ },
+ "s444:128": {
+  "src": "6f88603f5c",
+  "en": "Let's take a look at the garden, too."
+ },
+ "s444:129": {
+  "src": "91b78dd8c4",
+  "en": "It looks like they've gone."
+ },
+ "s444:130": {
+  "src": "99a2ac6201",
+  "en": "Hehe, it's nice to have this sort of tension once in a while."
+ },
+ "s444:131": {
+  "src": "9e410fc5ba",
+  "en": "See...? Your heart's beating fast, too."
+ },
+ "s444:132": {
+  "src": "c2b7e3c5c6",
+  "en": "{c23.k25}, what you said just now--"
+ },
+ "s444:133": {
+  "src": "05f54a0a67",
+  "en": "Just now? Um... What were we talking about?"
+ },
+ "s444:134": {
+  "src": "d530b212e3",
+  "en": "I was so tense that it's gone clean out of my head."
+ },
+ "s444:135": {
+  "src": "7a7bd40e54",
+  "en": "You said just now that you might stand out in an everyday life like this."
+ },
+ "s444:136": {
+  "src": "f9cd415b8a",
+  "en": "Oh, that. I'm sorry, I didn't mean anything much by it."
+ },
+ "s444:137": {
+  "src": "58fc916496",
+  "en": "The {w245} supreme commander, a {w296}, and a {w387}, all three of us together..."
+ },
+ "s444:138": {
+  "src": "c5140ba902",
+  "en": "I wondered what we were doing, and it was funny."
+ },
+ "s444:139": {
+  "src": "2298e1c359",
+  "en": "We can't let the soldiers see it, can we?"
+ },
+ "s444:140": {
+  "src": "3253760923",
+  "en": "(Did he really not mean anything by it...? Or is he trying to cover something up?)"
+ },
+ "s444:141": {
+  "src": "1b21b1cbe5",
+  "en": "They may find us if we stay here."
+ },
+ "s444:142": {
+  "src": "773cb24e84",
+  "en": "Shall we go and hide somewhere else, while we have the chance?"
+ }
+}

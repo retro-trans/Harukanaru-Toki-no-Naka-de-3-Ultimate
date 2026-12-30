@@ -1,0 +1,422 @@
+{
+ "s107:0": {
+  "src": "54bdd3880d",
+  "en": "We can win!"
+ },
+ "s107:1": {
+  "src": "6dd1d0eb2e",
+  "en": "Um... in my world, the {w245} win."
+ },
+ "s107:2": {
+  "src": "3320af21d6",
+  "en": "The {w244} are using {w30}."
+ },
+ "s107:3": {
+  "src": "52f68893cc",
+  "en": "Is it because of me?"
+ },
+ "s107:4": {
+  "src": "a5dc1d6c9c",
+  "en": "Is the {w245}'s situation really that bad?"
+ },
+ "s107:5": {
+  "src": "d0114ac1c2",
+  "en": "Why won't they understand?"
+ },
+ "s107:6": {
+  "src": "a7f6a5bde2",
+  "en": "You'll come with us? I'm so happy."
+ },
+ "s107:7": {
+  "src": "6f6fdd873a",
+  "en": "Then from now on, you're one of us."
+ },
+ "s107:8": {
+  "src": "fb3bbea856",
+  "en": "It feels like there's a catch."
+ },
+ "s107:9": {
+  "src": "6300bdf4a4",
+  "en": "Hey, princess. Did you enjoy your trip through {w48}?"
+ },
+ "s107:10": {
+  "src": "56fefc0b82",
+  "en": "Oh, {c23.k24}!"
+ },
+ "s107:11": {
+  "src": "2b4639250f",
+  "en": "You've finally made it to {w87}."
+ },
+ "s107:12": {
+  "src": "1a5684cb5c",
+  "en": "You came to meet the {w252}, right? I'll show you the way, so follow me."
+ },
+ "s107:14": {
+  "src": "329c40ce2a",
+  "en": "Are you the ones who say you have something to discuss with the {w252}?"
+ },
+ "s107:15": {
+  "src": "6531c16da2",
+  "en": "I am in charge of the {w382}. Let me hear your business."
+ },
+ "s107:16": {
+  "src": "eb98036026",
+  "en": "(Whoa... He doesn't have to glare that hard...)"
+ },
+ "s107:17": {
+  "src": "8465471f36",
+  "en": "The {w252} is listening properly, whatever it looks like. Take it easy and tell your story."
+ },
+ "s107:18": {
+  "src": "ade13f506b",
+  "en": "O-Okay. I will."
+ },
+ "s107:19": {
+  "src": "d36ac668be",
+  "en": "...So that's how it is. Won't you please lend us the strength of {w48}?"
+ },
+ "s107:21": {
+  "src": "4b3acb239d",
+  "en": "I understand the situation."
+ },
+ "s107:22": {
+  "src": "025675c8c8",
+  "en": "But before I answer, there is something I must ask."
+ },
+ "s107:23": {
+  "src": "e70db5d9a0",
+  "en": "Yes. What is it?"
+ },
+ "s107:25": {
+  "src": "4ebca6079c",
+  "en": "Can the {w245} win this war?"
+ },
+ "s107:26": {
+  "src": "7d1f613a6a",
+  "en": "Can the {w245} win...?"
+ },
+ "s107:27": {
+  "src": "d2bcfc3c59",
+  "en": "It's not about winning or losing."
+ },
+ "s107:28": {
+  "src": "101c032a44",
+  "en": "The {w245}, skilled in war on land, and {w48}, with its mighty {w251}..."
+ },
+ "s107:29": {
+  "src": "ba22338c81",
+  "en": "If the two join hands, we should be able to bring down the {w244}."
+ },
+ "s107:30": {
+  "src": "c9375bcf4b",
+  "en": "...Our crows report that things don't look good for the {w245}."
+ },
+ "s107:31": {
+  "src": "1fbb6d51e5",
+  "en": "Crows...?"
+ },
+ "s107:32": {
+  "src": "60ca41482e",
+  "en": "He means spies. That's what they call them in {w48}."
+ },
+ "s107:33": {
+  "src": "337b87ca71",
+  "en": "Going by what the crows say--"
+ },
+ "s107:34": {
+  "src": "a996a327f0",
+  "en": "even with {w48}'s help, the {w245} probably can't win."
+ },
+ "s107:35": {
+  "src": "f90d759aab",
+  "en": "What did you say?!"
+ },
+ "s107:36": {
+  "src": "110c8be1eb",
+  "en": "{c23.k23}, quiet. Please calm down."
+ },
+ "s107:38": {
+  "src": "c296997ad1",
+  "en": "Even now that I have heard you out, I cannot believe that the {w245} have a plan to turn this around."
+ },
+ "s107:39": {
+  "src": "b86ee0810d",
+  "en": "{w48} cannot take part in a losing war. We cannot help you."
+ },
+ "s107:40": {
+  "src": "66ae11e5dd",
+  "en": "Oh, no..."
+ },
+ "s107:41": {
+  "src": "9bdb19f6c5",
+  "en": "But we're not siding with the {w244}, either."
+ },
+ "s107:43": {
+  "src": "5f4c1f0f17",
+  "en": "{w48} will side with neither the {w245} nor the {w244}. We will remain neutral."
+ },
+ "s107:44": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s107:45": {
+  "src": "f821685fb0",
+  "en": "Well, don't be too disappointed."
+ },
+ "s107:46": {
+  "src": "8e55c7305d",
+  "en": "We can't help you, but we're always happy to have guests."
+ },
+ "s107:48": {
+  "src": "2ed7da0019",
+  "en": "Mm. Stay here and make yourselves at home."
+ },
+ "s107:49": {
+  "src": "b4514e125f",
+  "en": "Damn it! Of all the..."
+ },
+ "s107:50": {
+  "src": "5185e7c9de",
+  "en": "{w48} was once defeated by the {w244}."
+ },
+ "s107:51": {
+  "src": "18308c006d",
+  "en": "It's no wonder that they're being careful."
+ },
+ "s107:52": {
+  "src": "d30486afd1",
+  "en": "Just getting their word that they'll stay neutral is a result in itself."
+ },
+ "s107:53": {
+  "src": "c470866b6f",
+  "en": "Yeah, but..."
+ },
+ "s107:54": {
+  "src": "d2245a13f4",
+  "en": "You look disappointed, princess."
+ },
+ "s107:55": {
+  "src": "43ea0f90c3",
+  "en": "{c23.k24}."
+ },
+ "s107:56": {
+  "src": "f11bcb62d1",
+  "en": "How about it? Want to come out with me for a change of air?"
+ },
+ "s107:57": {
+  "src": "936687e47e",
+  "en": "Please bring her back before it gets too late."
+ },
+ "s107:58": {
+  "src": "21ad9d24fa",
+  "en": "I know. Well, shall we go?"
+ },
+ "s107:59": {
+  "src": "f86ae91741",
+  "en": "Was it that much of a letdown?"
+ },
+ "s107:60": {
+  "src": "ba94309827",
+  "en": "Yeah..."
+ },
+ "s107:61": {
+  "src": "84f6ae962c",
+  "en": "I wonder if it would have helped if I'd explained it better."
+ },
+ "s107:62": {
+  "src": "7407608706",
+  "en": "To be blunt, it looks bad. Probably worse than you all think."
+ },
+ "s107:63": {
+  "src": "312a183cc0",
+  "en": "At this rate, the {w30} are going to get everyone."
+ },
+ "s107:64": {
+  "src": "c0e8da2255",
+  "en": "...{c23.k21}. I'll ask you the same thing one more time."
+ },
+ "s107:65": {
+  "src": "799d2ae9f3",
+  "en": "Can the {w245} win this war?"
+ },
+ "s107:66": {
+  "src": "5ccc52b912",
+  "en": "Those are..."
+ },
+ "s107:67": {
+  "src": "3cdaca9b7d",
+  "en": "Geeh... Gigigi..."
+ },
+ "s107:68": {
+  "src": "26102ba416",
+  "en": "--Showing up in a sacred forest? That's one {w30} with no manners."
+ },
+ "s107:69": {
+  "src": "a08f6ce429",
+  "en": "I don't remember loosening the barrier."
+ },
+ "s107:70": {
+  "src": "4c4150b2bc",
+  "en": "Let's clean this up fast. Leave it to me and stand back, princess."
+ },
+ "s107:71": {
+  "src": "c1b4834dd2",
+  "en": "No, I'm going to fight, too!"
+ },
+ "s107:72": {
+  "src": "e8c9c23b82",
+  "en": "Hey, wait! This one's no weakling!"
+ },
+ "s107:73": {
+  "src": "671f69e4ef",
+  "en": "I can't lose in a place like this!"
+ },
+ "s107:74": {
+  "src": "b1f33f58ba",
+  "en": "{c23.k31}... You'll lend me your strength? Thank you."
+ },
+ "s107:75": {
+  "src": "c85d94a325",
+  "en": "Huh... That's a surprise."
+ },
+ "s107:76": {
+  "src": "4dfbd23952",
+  "en": "A princess like a flower picks up a sword, and it turns out she's a master."
+ },
+ "s107:77": {
+  "src": "9f68498d9a",
+  "en": "Is it that surprising that I use a sword?"
+ },
+ "s107:78": {
+  "src": "615fd315c5",
+  "en": "I wasn't quite expecting it, but it's absolutely wonderful."
+ },
+ "s107:79": {
+  "src": "546663f8fa",
+  "en": "I'd love to get to know you better."
+ },
+ "s107:80": {
+  "src": "29973b828e",
+  "en": "I'd get to travel with such a lovely princess. Being one of the {w480} doesn't sound half bad."
+ },
+ "s107:81": {
+  "src": "4c07c72cca",
+  "en": "What? Then..."
+ },
+ "s107:82": {
+  "src": "ea360d6859",
+  "en": "It's not good to jump to conclusions."
+ },
+ "s107:83": {
+  "src": "a7bd378516",
+  "en": "I can't just go along with it that easily, either."
+ },
+ "s107:84": {
+  "src": "7f6bd50b7f",
+  "en": "Will you give me a little time?"
+ },
+ "s107:85": {
+  "src": "e680347462",
+  "en": "I've had rooms made ready for you in {w254} today. Go and get a good rest."
+ },
+ "s107:86": {
+  "src": "0c75427a1c",
+  "en": "Maybe I'll have a talk with {c23.k28}."
+ },
+ "s107:87": {
+  "src": "fc3aab7738",
+  "en": "Come to think of it, why didn't he come to {w254}?"
+ },
+ "s107:88": {
+  "src": "2955e0811f",
+  "en": "Knowing him, I was sure he'd want to come."
+ },
+ "s107:89": {
+  "src": "66418a1b1e",
+  "en": "...Yeah..."
+ },
+ "s107:90": {
+  "src": "0fe6ea6c16",
+  "en": "Well, never mind."
+ },
+ "s107:91": {
+  "src": "921069bfdc",
+  "en": "You must be tired, princess. Get a good rest today."
+ },
+ "s107:92": {
+  "src": "fc3df0ba5f",
+  "en": "In the end, we couldn't get the {w382} on our side..."
+ },
+ "s107:93": {
+  "src": "4142e16493",
+  "en": "So many things happened in {w48}."
+ },
+ "s107:94": {
+  "src": "0d79fd15a8",
+  "en": "I even got to see {c23.k22}."
+ },
+ "s107:95": {
+  "src": "bbfc1dd2d4",
+  "en": "And {c23.k24}... I think he'll be a memory I'll never forget."
+ },
+ "s107:96": {
+  "src": "8a31d05838",
+  "en": "Would you wait a moment, princess?"
+ },
+ "s107:97": {
+  "src": "4438b327b5",
+  "en": "I'd rather you didn't turn people into memories without asking."
+ },
+ "s107:98": {
+  "src": "d49cc1f24c",
+  "en": "Oh, {c23.k24}!"
+ },
+ "s107:99": {
+  "src": "e3fe087cba",
+  "en": "Here I finally feel like going with you, and that's how you treat me?"
+ },
+ "s107:100": {
+  "src": "b1f6951349",
+  "en": "What, really?!"
+ },
+ "s107:101": {
+  "src": "8597b0eec9",
+  "en": "There's no other way for me to see that flower-like smile up close all the time, is there?"
+ },
+ "s107:102": {
+  "src": "c63c8208ea",
+  "en": "Being friends is fine for now. I'll be your number one before long."
+ },
+ "s107:103": {
+  "src": "48a3dbb187",
+  "en": "Like maybe you want to find out more about us."
+ },
+ "s107:104": {
+  "src": "6f8390343b",
+  "en": "That's exactly it. You know me well, princess."
+ },
+ "s107:105": {
+  "src": "8394e65ae7",
+  "en": "But it's true that I'll lend you my strength."
+ },
+ "s107:106": {
+  "src": "df93add153",
+  "en": "Well, I'll be in your care for a while."
+ },
+ "s107:107": {
+  "src": "7fe47932d7",
+  "en": "And so our journey to {w48} came to an end."
+ },
+ "s107:108": {
+  "src": "4d80d80257",
+  "en": "We couldn't get the {w382} to help us, but--"
+ },
+ "s107:109": {
+  "src": "f817c6a155",
+  "en": "in their place, {w3}, the {w502}, joined us."
+ },
+ "s107:110": {
+  "src": "470236a513",
+  "en": "I think it was a fruitful journey in its own way."
+ }
+}

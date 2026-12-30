@@ -1,0 +1,454 @@
+{
+ "s057:0": {
+  "src": "e31121bf82",
+  "en": "Sorry, I think I went the wrong way."
+ },
+ "s057:1": {
+  "src": "b4712680df",
+  "en": "I'd like to think... by myself for a bit, I guess."
+ },
+ "s057:2": {
+  "src": "f08879bb76",
+  "en": "I still have to do it."
+ },
+ "s057:3": {
+  "src": "e11f53e599",
+  "en": "I wonder if I could still turn back now."
+ },
+ "s057:4": {
+  "src": "55b8288e9e",
+  "en": "Can I really fight, feeling like this...?"
+ },
+ "s057:5": {
+  "src": "60d91c71d4",
+  "en": "I've already made my choice..."
+ },
+ "s057:6": {
+  "src": "a521355bd3",
+  "en": "But what it leads to feels too big for me."
+ },
+ "s057:7": {
+  "src": "60d91c71d4",
+  "en": "I've already made my choice..."
+ },
+ "s057:8": {
+  "src": "a521355bd3",
+  "en": "But what it leads to feels too big for me."
+ },
+ "s057:9": {
+  "src": "d9cf2309a6",
+  "en": "Would it be better if I didn't go into battle?"
+ },
+ "s057:10": {
+  "src": "658f0834cd",
+  "en": "Hey, {c23.k21}. This is the wrong way."
+ },
+ "s057:11": {
+  "src": "2c92afcaec",
+  "en": "Unless you want to take a detour with me, that is."
+ },
+ "s057:12": {
+  "src": "afc32d6dc6",
+  "en": "Huh? {c23.k21}, this is the wrong way."
+ },
+ "s057:13": {
+  "src": "d4134afbc2",
+  "en": "Are you tired, maybe? Don't push yourself. Want to rest a bit?"
+ },
+ "s057:14": {
+  "src": "c6bcc7e6de",
+  "en": "Oh, right... We're not going this way, we're going to {w114}."
+ },
+ "s057:15": {
+  "src": "e4f4e3801b",
+  "en": "I have to turn back-- but I kind of feel like being alone for a little while, too..."
+ },
+ "s057:16": {
+  "src": "e4dc4f9a3a",
+  "en": "What, you really just went the wrong way?"
+ },
+ "s057:17": {
+  "src": "7a3784c48c",
+  "en": "But a walk in the night, just the two of us, wouldn't be bad, would it?"
+ },
+ "s057:18": {
+  "src": "264330100a",
+  "en": "Oh, there you go again, saying things like that..."
+ },
+ "s057:19": {
+  "src": "e3d6084458",
+  "en": "I'll just leave you behind, {c23.k24}!"
+ },
+ "s057:20": {
+  "src": "c82da8bd9c",
+  "en": "Heh. No need to be shy."
+ },
+ "s057:21": {
+  "src": "c6ea115c47",
+  "en": "Whether it's {w114} or anywhere else, I'll take you there."
+ },
+ "s057:22": {
+  "src": "efa0bd4920",
+  "en": "Oh... I see. Yeah, it's dark. It's easy to take the wrong path."
+ },
+ "s057:23": {
+  "src": "3016fd0666",
+  "en": "But I'm glad. You looked kind of worried, I thought."
+ },
+ "s057:24": {
+  "src": "bba3fb26a3",
+  "en": "You were worried about me. Thank you, {c23.k27}."
+ },
+ "s057:25": {
+  "src": "6368067265",
+  "en": "No, no, no, it's nothing at all."
+ },
+ "s057:26": {
+  "src": "868971f1c5",
+  "en": "If anything's bothering you, you can talk to me about it, okay?"
+ },
+ "s057:27": {
+  "src": "70ed67a614",
+  "en": "Well, we should get going, {c23.k21}."
+ },
+ "s057:28": {
+  "src": "84c28a4734",
+  "en": "Think by yourself?"
+ },
+ "s057:29": {
+  "src": "ece87176b9",
+  "en": "I can't leave a princess alone this late at night."
+ },
+ "s057:30": {
+  "src": "f775c30cb6",
+  "en": "Think? But it's dangerous by yourself."
+ },
+ "s057:31": {
+  "src": "11694003e5",
+  "en": "There is no danger. And there is still time."
+ },
+ "s057:32": {
+  "src": "041dccaea0",
+  "en": "Rather than rush to the battlefield, it is vital that she settle her heart now."
+ },
+ "s057:33": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s057:34": {
+  "src": "edded572bb",
+  "en": "Well, I suppose there are times when you need that. If you're asking me, I'll allow it."
+ },
+ "s057:35": {
+  "src": "c4df84343f",
+  "en": "If you get lonely, you can jump into my arms anytime, {c23.k21}."
+ },
+ "s057:36": {
+  "src": "7edfd3686b",
+  "en": "...You're right. No one can ever make up your mind but you."
+ },
+ "s057:37": {
+  "src": "811429651f",
+  "en": "We'll be waiting here."
+ },
+ "s057:38": {
+  "src": "197aceb78c",
+  "en": "...Thank you. I'm sorry for being selfish."
+ },
+ "s057:39": {
+  "src": "e91a7ed5f4",
+  "en": "Let me think by myself for a bit. I'll be right back."
+ },
+ "s057:40": {
+  "src": "05a9f29c20",
+  "en": "(...There really isn't much time. I know that...)"
+ },
+ "s057:41": {
+  "src": "8daa998ed1",
+  "en": "(But I'm a little scared... Going to the battlefield to fight, by my own choice...)"
+ },
+ "s057:42": {
+  "src": "2d85640bdb",
+  "en": "(Even though there's no other way to get back to our own world...)"
+ },
+ "s057:43": {
+  "src": "3d9407440b",
+  "en": "(We're going to fight, and... people are going to get hurt.)"
+ },
+ "s057:44": {
+  "src": "00fa81c547",
+  "en": "(Some of us will be wounded. I know that...)"
+ },
+ "s057:45": {
+  "src": "97dc4dd5c2",
+  "en": "(Battles-- They had nothing at all to do with me back in my own world...)"
+ },
+ "s057:46": {
+  "src": "b0fecf8fbc",
+  "en": "(And yet I'm about to go onto the battlefield and fight.)"
+ },
+ "s057:47": {
+  "src": "32737e8978",
+  "en": "(Even though... all of us... might get hurt...)"
+ },
+ "s057:48": {
+  "src": "2460f0f14a",
+  "en": "(I'm scared... I'm scared of what's going to happen...)"
+ },
+ "s057:49": {
+  "src": "69f04ea39e",
+  "en": "(Even if I'm scared... I can't hesitate. I have to hide it.)"
+ },
+ "s057:50": {
+  "src": "0f940ed675",
+  "en": "(But if I did that, I'd only cause trouble for everyone.)"
+ },
+ "s057:51": {
+  "src": "4c80e39290",
+  "en": "(I'm so full of worry and fear...)"
+ },
+ "s057:52": {
+  "src": "713b045099",
+  "en": "(But I don't want to cause trouble for everyone.)"
+ },
+ "s057:53": {
+  "src": "5f0fade9c2",
+  "en": "...What was that? What's that sound?"
+ },
+ "s057:54": {
+  "src": "27e1894cc3",
+  "en": "(Someone's coming...)"
+ },
+ "s057:55": {
+  "src": "b8184004d2",
+  "en": "{c23.k21}. Do not go too far."
+ },
+ "s057:56": {
+  "src": "4c49cd359a",
+  "en": "Huh? Did I walk that far?"
+ },
+ "s057:57": {
+  "src": "7ab9db9210",
+  "en": "I'm sorry for making you worry."
+ },
+ "s057:58": {
+  "src": "d01925d99a",
+  "en": "I do not mind. Now is the time to look at yourself."
+ },
+ "s057:59": {
+  "src": "47c92cee31",
+  "en": "The time to look at myself...?"
+ },
+ "s057:60": {
+  "src": "15a26d0b74",
+  "en": "(...What I'm afraid of--)"
+ },
+ "s057:61": {
+  "src": "dec60c70af",
+  "en": "(Maybe it's not the battle itself. Maybe it's that I decided to fight.)"
+ },
+ "s057:62": {
+  "src": "3016d9ece9",
+  "en": "(Because I, the {w477}, chose to fight, everyone...)"
+ },
+ "s057:63": {
+  "src": "b62492e17b",
+  "en": "(Maybe I dragged {c23.k29} into it, too. That's what scares me...)"
+ },
+ "s057:64": {
+  "src": "d68a565d18",
+  "en": "{c23.k21}, do you doubt?"
+ },
+ "s057:65": {
+  "src": "c1fcd125a3",
+  "en": "Um, well..."
+ },
+ "s057:66": {
+  "src": "5cdcf6baee",
+  "en": "To decide is to choose. Everyone is always choosing something."
+ },
+ "s057:67": {
+  "src": "bf5be04dc2",
+  "en": "Always choosing something... Then..."
+ },
+ "s057:68": {
+  "src": "0fce492a87",
+  "en": "We're throwing away the things we didn't choose."
+ },
+ "s057:69": {
+  "src": "bd190ed350",
+  "en": "...Yes."
+ },
+ "s057:70": {
+  "src": "93a082c47a",
+  "en": "But what you have chosen stays in your hands."
+ },
+ "s057:71": {
+  "src": "a09d531ca6",
+  "en": "You're... right. I think that's what it means to choose."
+ },
+ "s057:72": {
+  "src": "6a98d7213f",
+  "en": "We throw something away, and gain something... Everyone is always choosing..."
+ },
+ "s057:73": {
+  "src": "2627eaf78a",
+  "en": "{c23.k21}."
+ },
+ "s057:74": {
+  "src": "2184993ae4",
+  "en": "Y-Yes!"
+ },
+ "s057:75": {
+  "src": "06efc7c07c",
+  "en": "You must not fear decisions without reason."
+ },
+ "s057:76": {
+  "src": "414c25bc81",
+  "en": "Fear and doubt are for times that allow them. You are standing on a battlefield."
+ },
+ "s057:77": {
+  "src": "caa96fbd2d",
+  "en": "A battlefield..."
+ },
+ "s057:78": {
+  "src": "38a830583d",
+  "en": "On the battlefield, think first of living... of staying alive."
+ },
+ "s057:79": {
+  "src": "c546b3220b",
+  "en": "While there is life, there is hope. Is that not what they say?"
+ },
+ "s057:80": {
+  "src": "721d6df5f5",
+  "en": "W-Well, that's true, but..."
+ },
+ "s057:81": {
+  "src": "c2d962b70e",
+  "en": "Everyone chooses. The path they will live by, and what they live for."
+ },
+ "s057:82": {
+  "src": "a4647df285",
+  "en": "In order to go on living..."
+ },
+ "s057:83": {
+  "src": "1efbaf0c99",
+  "en": "In order to go on living... You're right."
+ },
+ "s057:84": {
+  "src": "a4b3c0f09e",
+  "en": "I feel a little clearer now. Thank you very much."
+ },
+ "s057:85": {
+  "src": "ff65549332",
+  "en": "Is that decision a heavy burden for you?"
+ },
+ "s057:86": {
+  "src": "0fceb3bc5a",
+  "en": "Huh...?"
+ },
+ "s057:87": {
+  "src": "b9490cc00a",
+  "en": "You have the eyes of one who has been cornered."
+ },
+ "s057:88": {
+  "src": "3916218e66",
+  "en": "{c23.k21}, there is no need to be afraid."
+ },
+ "s057:89": {
+  "src": "be2eb10f40",
+  "en": "Even when you choose one thing and cast others aside, at times it is possible to decide anew."
+ },
+ "s057:90": {
+  "src": "b1b051ca08",
+  "en": "Take the path you believe is right, and do not fear being wrong."
+ },
+ "s057:91": {
+  "src": "dcccaaa948",
+  "en": "I cannot answer that question."
+ },
+ "s057:92": {
+  "src": "1b17024637",
+  "en": "But... you always make your decision. That is one of the reasons you are the {w479}."
+ },
+ "s057:93": {
+  "src": "29d12d8b4f",
+  "en": "Do as you think best, {c23.k21}. Do not be afraid."
+ },
+ "s057:94": {
+  "src": "4a3fcc222a",
+  "en": "But sometimes I am afraid."
+ },
+ "s057:95": {
+  "src": "08204944f8",
+  "en": "{c23.k29}, maybe you don't have doubts because you're strong, but..."
+ },
+ "s057:96": {
+  "src": "1106a98649",
+  "en": "But I... I'm afraid of dragging everyone into the fighting."
+ },
+ "s057:97": {
+  "src": "232576d094",
+  "en": "Your heart is fate."
+ },
+ "s057:98": {
+  "src": "636c0f25df",
+  "en": "I am here of my own will."
+ },
+ "s057:99": {
+  "src": "0f4d8e1005",
+  "en": "At the least, you need not grieve that you have \"dragged me in.\""
+ },
+ "s057:100": {
+  "src": "9389c394bf",
+  "en": "Whatever happens from here on, everyone who is there has chosen it for themselves."
+ },
+ "s057:101": {
+  "src": "b2280c1331",
+  "en": "You, too, need only make your own choice."
+ },
+ "s057:102": {
+  "src": "1a2977d2ff",
+  "en": "As you wish."
+ },
+ "s057:103": {
+  "src": "5b3cea0b4f",
+  "en": "You need not be afraid. Only go where your heart points you. That alone is enough."
+ },
+ "s057:104": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s057:105": {
+  "src": "6f3a632476",
+  "en": "Your heart is itself the whole of fate."
+ },
+ "s057:106": {
+  "src": "862945cc29",
+  "en": "Fate... My own fate, that I decide for myself. You're right..."
+ },
+ "s057:107": {
+  "src": "8848a1ba0f",
+  "en": "--I'll choose for myself. I'll go on like this. I won't run away from fate."
+ },
+ "s057:108": {
+  "src": "09ae343c74",
+  "en": "...Thank you very much, {c23.k29}."
+ },
+ "s057:109": {
+  "src": "53bcb9d199",
+  "en": "...No, I do not mind. I have done nothing."
+ },
+ "s057:110": {
+  "src": "eb4cf736da",
+  "en": "You should go back soon."
+ },
+ "s057:111": {
+  "src": "6965612087",
+  "en": "Yes, you're right. Let's go back to the others..."
+ },
+ "s057:112": {
+  "src": "52285965c9",
+  "en": "And go forward."
+ }
+}

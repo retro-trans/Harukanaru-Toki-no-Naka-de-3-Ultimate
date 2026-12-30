@@ -1,0 +1,293 @@
+{
+ "s131:0": {
+  "src": "4a286f506a",
+  "en": "Oh? It's awfully quiet here."
+ },
+ "s131:1": {
+  "src": "0bffc5d896",
+  "en": "Is {c23.k21} the only one who will receive me?"
+ },
+ "s131:2": {
+  "src": "3005c79f9e",
+  "en": "And here I came all this way for {w259} with the {w244}."
+ },
+ "s131:3": {
+  "src": "0c764a4a20",
+  "en": "{c23.k35}, is that true?"
+ },
+ "s131:4": {
+  "src": "370e11899f",
+  "en": "Hehe... Hehehe... My, how frightening."
+ },
+ "s131:5": {
+  "src": "0a4e6325ab",
+  "en": "To be glared at like that by such a sweet young lady..."
+ },
+ "s131:6": {
+  "src": "3b5e2ebbd6",
+  "en": "What should I do, I wonder?"
+ },
+ "s131:7": {
+  "src": "7d39cb878b",
+  "en": "--Yes, you are right. It isn't true."
+ },
+ "s131:8": {
+  "src": "3d756a34b5",
+  "en": "I came to make the {w245} win."
+ },
+ "s131:9": {
+  "src": "9103600fcb",
+  "en": "By pretending to hold {w259}..."
+ },
+ "s131:10": {
+  "src": "6631b0eb0d",
+  "en": "Correct. Hehe, how well informed you are."
+ },
+ "s131:11": {
+  "src": "d8bc037341",
+  "en": "I'm... going to stop you."
+ },
+ "s131:12": {
+  "src": "7e415ef175",
+  "en": "My... But things are already in motion, you know."
+ },
+ "s131:13": {
+  "src": "83ce9dcb65",
+  "en": "I am here, and yet I am already no longer here."
+ },
+ "s131:14": {
+  "src": "e9784f0a13",
+  "en": "What a pity. The {w259}, too, will begin at any moment."
+ },
+ "s131:15": {
+  "src": "70154bb44a",
+  "en": "I wonder about that, {c23.k35}."
+ },
+ "s131:16": {
+  "src": "0e5acf51b5",
+  "en": "Everyone, I have a favor to ask."
+ },
+ "s131:17": {
+  "src": "ea30e6b604",
+  "en": "I don't know if you'll believe me, but..."
+ },
+ "s131:18": {
+  "src": "ddcea5745d",
+  "en": "I want to change fate, no matter what."
+ },
+ "s131:19": {
+  "src": "07155decfd",
+  "en": "Lord {w249}, a letter has come for you."
+ },
+ "s131:21": {
+  "src": "da6f6d3008",
+  "en": "--This is..."
+ },
+ "s131:22": {
+  "src": "6f491d1da2",
+  "en": "I may not be able to stop you all by myself."
+ },
+ "s131:23": {
+  "src": "8f16b7c9b3",
+  "en": "I've never been able to stop you."
+ },
+ "s131:24": {
+  "src": "f4fc3bee10",
+  "en": "But I... am not alone."
+ },
+ "s131:25": {
+  "src": "8edbe70bf4",
+  "en": "I have the {w480}, and {c23.k31}, and {c23.k30}-- so I'm not alone."
+ },
+ "s131:26": {
+  "src": "9b0e140c78",
+  "en": "My, what do you mean to do?"
+ },
+ "s131:27": {
+  "src": "513861269f",
+  "en": "I'm going to have you make a real peace.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s131:28": {
+  "src": "1df9f46ba2",
+  "en": "You're going to stop this war with the {w244}, and end the fighting."
+ },
+ "s131:29": {
+  "src": "907f7e5a38",
+  "en": "My..."
+ },
+ "s131:30": {
+  "src": "293877dd52",
+  "en": "Have you noticed that the wind has changed, {c23.k42}?"
+ },
+ "s131:31": {
+  "src": "590b2c635f",
+  "en": "{w386}... I must say, I did not expect you to make a move."
+ },
+ "s131:32": {
+  "src": "57afb72d1c",
+  "en": "A ship moves when the spring breeze fills its sails."
+ },
+ "s131:33": {
+  "src": "aae80046b6",
+  "en": "{w48} has always been that way."
+ },
+ "s131:34": {
+  "src": "f6c08aa5ff",
+  "en": "Listen, everyone."
+ },
+ "s131:35": {
+  "src": "3bc9f8eb91",
+  "en": "Even if the {w244} pick a fight, you must never raise a hand against them."
+ },
+ "s131:36": {
+  "src": "d7494958b1",
+  "en": "Will there really be {w259}?"
+ },
+ "s131:37": {
+  "src": "723d64e0bb",
+  "en": "Yes, without fail. Please, believe in {c23.k27}... in us."
+ },
+ "s131:38": {
+  "src": "1f966c79a9",
+  "en": "If Lord Kajiwara says so, I'm sure it'll be all right!"
+ },
+ "s131:39": {
+  "src": "5cb199d9ab",
+  "en": "{c23.k22}, are you serious?!"
+ },
+ "s131:40": {
+  "src": "bee1378b4b",
+  "en": "Yeah."
+ },
+ "s131:41": {
+  "src": "57fb6ff6e4",
+  "en": "I beg you, {c23.k36}...!"
+ },
+ "s131:42": {
+  "src": "7a2bebd51c",
+  "en": "You mean it...? You would have me meet that whelp of the {w245}?"
+ },
+ "s131:43": {
+  "src": "0e2e998c23",
+  "en": "Ridiculous."
+ },
+ "s131:44": {
+  "src": "f8826a4377",
+  "en": "{c23.k34}!"
+ },
+ "s131:45": {
+  "src": "b81e2344ff",
+  "en": "If the {w244} make their move, the {w267} will change, too."
+ },
+ "s131:46": {
+  "src": "0f613e9471",
+  "en": "Will you be the ones to be called rebels?"
+ },
+ "s131:47": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s131:48": {
+  "src": "7fb3b0c134",
+  "en": "To build an age where the {w245}... where everyone can live in happiness..."
+ },
+ "s131:49": {
+  "src": "d451dec8e8",
+  "en": "{c23.k34}... it all depends on your decision!"
+ },
+ "s131:50": {
+  "src": "631f47a367",
+  "en": "Everyone is fighting for me."
+ },
+ "s131:51": {
+  "src": "65bdb4f84c",
+  "en": "I won't give up. I'm going to stop you right here."
+ },
+ "s131:52": {
+  "src": "11de79edc3",
+  "en": "I see... You have a sweet face, but you're a frightening child."
+ },
+ "s131:53": {
+  "src": "195ae33d4d",
+  "en": "But you've left something undone. You can't stop me all alone."
+ },
+ "s131:54": {
+  "src": "3defc19ec2",
+  "en": "Hehe, for example... what would become of all this if I made you disappear?"
+ },
+ "s131:55": {
+  "src": "b714acd42a",
+  "en": "I'll have to ask you to step away from Senpai, {w12}."
+ },
+ "s131:56": {
+  "src": "2a46515bb0",
+  "en": "We will protect {c23.k21}."
+ },
+ "s131:57": {
+  "src": "9116010942",
+  "en": "Ngh...!"
+ },
+ "s131:58": {
+  "src": "0cb110549f",
+  "en": "You are..."
+ },
+ "s131:59": {
+  "src": "08f078f8d2",
+  "en": "I can't let you get away."
+ },
+ "s131:60": {
+  "src": "44a771f9f7",
+  "en": "I can't let you start the fighting."
+ },
+ "s131:61": {
+  "src": "28c0d1570b",
+  "en": "Because that... is what {c23.k21} wishes."
+ },
+ "s131:62": {
+  "src": "3a95301d7e",
+  "en": "{w255}! A letter has come from {w47}."
+ },
+ "s131:63": {
+  "src": "092801cb15",
+  "en": "Oh!"
+ },
+ "s131:64": {
+  "src": "b7933b3038",
+  "en": "So everything has gone just as you wanted."
+ },
+ "s131:65": {
+  "src": "3c93d752c8",
+  "en": "You really are... a frightening child."
+ },
+ "s131:66": {
+  "src": "c476a801eb",
+  "en": "{c23.k35}, this battle is..."
+ },
+ "s131:67": {
+  "src": "f20c8cebf9",
+  "en": "{c23.k34}'s will is everything..."
+ },
+ "s131:68": {
+  "src": "7f9520fc85",
+  "en": "Don't you know that, too?"
+ },
+ "s131:69": {
+  "src": "9a4b7c6e57",
+  "en": "If that is what my lord wishes..."
+ },
+ "s131:70": {
+  "src": "93e889bb70",
+  "en": "Then...!"
+ },
+ "s131:71": {
+  "src": "062eeca8bb",
+  "en": "Hehe, to think that this farce of {w259}..."
+ },
+ "s131:72": {
+  "src": "a71243dd28",
+  "en": "would really end in peace."
+ }
+}

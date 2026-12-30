@@ -1,0 +1,474 @@
+{
+ "s026:0": {
+  "src": "6b01b32f77",
+  "en": "I want a taste, too."
+ },
+ "s026:1": {
+  "src": "0b0e102166",
+  "en": "You look good with your sleeves tied up, {c23.k26}."
+ },
+ "s026:2": {
+  "src": "d6d77aff51",
+  "en": "Is there anything I can do to help?"
+ },
+ "s026:3": {
+  "src": "567696144f",
+  "en": "Is it so you won't forget our own world?"
+ },
+ "s026:4": {
+  "src": "e8eb75b25e",
+  "en": "Did you make this to cheer me up?"
+ },
+ "s026:5": {
+  "src": "e7fe07308a",
+  "en": "(I don't need to ask. I'll concentrate on eating.)"
+ },
+ "s026:6": {
+  "src": "089206c7a6",
+  "en": "We're home! It's always a relief to get back to the {w65}."
+ },
+ "s026:7": {
+  "src": "36376a4e55",
+  "en": "It is. I feel bad for making ourselves so much at home, though."
+ },
+ "s026:8": {
+  "src": "9ead7b9576",
+  "en": "Don't worry about that. Please relax, as if it were your own house."
+ },
+ "s026:9": {
+  "src": "fa575b7dad",
+  "en": "I'm sorry. You really do so much for us..."
+ },
+ "s026:10": {
+  "src": "8e696b7c3c",
+  "en": "It's nearly time for lunch. I thought I'd make something from our own world today."
+ },
+ "s026:11": {
+  "src": "2260b7dc94",
+  "en": "Food from {c23.k21}'s world? Is it tasty?"
+ },
+ "s026:12": {
+  "src": "6a3388afaf",
+  "en": "Yeah, it's something I really like."
+ },
+ "s026:13": {
+  "src": "b589cc699e",
+  "en": "I hope I can live up to your expectations. I'll go and get things ready."
+ },
+ "s026:14": {
+  "src": "a4eec05ed1",
+  "en": "I can't wait. Maybe I'll go and have a look."
+ },
+ "s026:15": {
+  "src": "761a414a6e",
+  "en": "Heh. You can't wait? You're like a child."
+ },
+ "s026:16": {
+  "src": "ad1e3ab4d1",
+  "en": "But Yuzuru's cooking is so good."
+ },
+ "s026:17": {
+  "src": "542409674c",
+  "en": "...See, something's starting to smell nice."
+ },
+ "s026:18": {
+  "src": "cfab50c149",
+  "en": "You're hopeless. Why don't you go and help him?"
+ },
+ "s026:19": {
+  "src": "6900a6ecf9",
+  "en": "Okay, I'll be right back."
+ },
+ "s026:20": {
+  "src": "b2bd485e16",
+  "en": "Hmm... Maybe a little longer."
+ },
+ "s026:21": {
+  "src": "e884c85b65",
+  "en": "Oh, there he is, hard at work."
+ },
+ "s026:22": {
+  "src": "a17275f8eb",
+  "en": "Senpai? Is something wrong?"
+ },
+ "s026:23": {
+  "src": "3ffd2d9559",
+  "en": "I was curious how it was going, so I came to look."
+ },
+ "s026:24": {
+  "src": "2186caedd2",
+  "en": "Don't worry. I won't serve you anything strange."
+ },
+ "s026:25": {
+  "src": "1a86d234a2",
+  "en": "It'll take a little longer, so please go and rest."
+ },
+ "s026:26": {
+  "src": "b5000c3a4e",
+  "en": "It'd be a waste to go right back to the room."
+ },
+ "s026:27": {
+  "src": "67f4668185",
+  "en": "All right. Then let me get you a small dish--"
+ },
+ "s026:28": {
+  "src": "e99f76b559",
+  "en": "That one's fine."
+ },
+ "s026:29": {
+  "src": "c0520dc2b7",
+  "en": "Huh...?"
+ },
+ "s026:30": {
+  "src": "b9e54fd20d",
+  "en": "Mm. The bonito stock really comes through."
+ },
+ "s026:31": {
+  "src": "6362df9ba2",
+  "en": "What are you playing the gourmet for? I'm sorry to say that's kelp stock."
+ },
+ "s026:32": {
+  "src": "16dc053010",
+  "en": "Huh? Really?"
+ },
+ "s026:33": {
+  "src": "debf6e0482",
+  "en": "Haha."
+ },
+ "s026:34": {
+  "src": "0c7bca349e",
+  "en": "You think so?"
+ },
+ "s026:35": {
+  "src": "6eaee881b8",
+  "en": "Yeah. I like that look, with the sleeves tied up."
+ },
+ "s026:36": {
+  "src": "8903fe43a7",
+  "en": "You have strange tastes."
+ },
+ "s026:37": {
+  "src": "ea534fac48",
+  "en": "You think? I like it."
+ },
+ "s026:38": {
+  "src": "9fd12d39cd",
+  "en": "...Please don't stare at me like that. It's distracting."
+ },
+ "s026:39": {
+  "src": "5159b04dbd",
+  "en": "It's all right. You don't have to worry about me. I can manage by myself."
+ },
+ "s026:40": {
+  "src": "9bf38511b6",
+  "en": "But I want to help out once in a while."
+ },
+ "s026:41": {
+  "src": "8f26546146",
+  "en": "What should I do...? Well then..."
+ },
+ "s026:42": {
+  "src": "05f0821dd6",
+  "en": "I know. Could you get the dishes ready so I can serve the food?"
+ },
+ "s026:43": {
+  "src": "d357e9e0ee",
+  "en": "Okay."
+ },
+ "s026:44": {
+  "src": "8251746144",
+  "en": "(Dishes, huh... Doesn't he want help with the cooking itself?)"
+ },
+ "s026:45": {
+  "src": "327977bd15",
+  "en": "Good, that's nicely arranged, too."
+ },
+ "s026:46": {
+  "src": "a4fbfd3e91",
+  "en": "Here you are."
+ },
+ "s026:47": {
+  "src": "1d2db29ee0",
+  "en": "Wow, it looks delicious!"
+ },
+ "s026:48": {
+  "src": "31fad19aec",
+  "en": "You're right, it's amazing!"
+ },
+ "s026:49": {
+  "src": "a0007cf962",
+  "en": "Go ahead, please eat."
+ },
+ "s026:50": {
+  "src": "9b982b0267",
+  "en": "Then I'll take a bite..."
+ },
+ "s026:51": {
+  "src": "568b5da59d",
+  "en": "Oh, it's so fluffy. Is there milk in it?"
+ },
+ "s026:52": {
+  "src": "ce2a90614b",
+  "en": "Yes. I tried to make something close to the omelets we're used to."
+ },
+ "s026:53": {
+  "src": "1d2db29ee0",
+  "en": "Wow, it looks delicious!"
+ },
+ "s026:54": {
+  "src": "31fad19aec",
+  "en": "You're right, it's amazing!"
+ },
+ "s026:55": {
+  "src": "2ae9b9ce3c",
+  "en": "I fried it in sesame oil. How is it?"
+ },
+ "s026:56": {
+  "src": "e979863782",
+  "en": "Wow, it's exactly like what we eat in our own world."
+ },
+ "s026:57": {
+  "src": "0f5f52523e",
+  "en": "It's so light and crisp. It's delicious."
+ },
+ "s026:58": {
+  "src": "e2f309012a",
+  "en": "That's because everything in it is in season."
+ },
+ "s026:59": {
+  "src": "6597602554",
+  "en": "It's good with either grated radish or salt."
+ },
+ "s026:60": {
+  "src": "1d2db29ee0",
+  "en": "Wow, it looks delicious!"
+ },
+ "s026:61": {
+  "src": "31fad19aec",
+  "en": "You're right, it's amazing!"
+ },
+ "s026:62": {
+  "src": "94329fa900",
+  "en": "I took on doria today."
+ },
+ "s026:63": {
+  "src": "c5cfa052c0",
+  "en": "Amazing... How did you make this?"
+ },
+ "s026:64": {
+  "src": "f29cd277e0",
+  "en": "Actually, white sauce isn't that hard to make."
+ },
+ "s026:65": {
+  "src": "abfec1135e",
+  "en": "You can get both wheat and milk in {w46}, after all."
+ },
+ "s026:66": {
+  "src": "833271ddb4",
+  "en": "If anything, it was harder to brown the top."
+ },
+ "s026:67": {
+  "src": "41c3258249",
+  "en": "I used garlic for flavor."
+ },
+ "s026:68": {
+  "src": "ce94ca8e7c",
+  "en": "They have garlic in this world, too?"
+ },
+ "s026:69": {
+  "src": "6c66b34375",
+  "en": "Yes, though it seems to be used mostly as medicine."
+ },
+ "s026:70": {
+  "src": "384a0e2ef8",
+  "en": "It must've been hard to get all this ready."
+ },
+ "s026:71": {
+  "src": "9ff5636530",
+  "en": "I've gotten pretty used to life here."
+ },
+ "s026:72": {
+  "src": "9ed6a680df",
+  "en": "Of course, it is inconvenient compared with our own world."
+ },
+ "s026:73": {
+  "src": "eb0977fbbb",
+  "en": "It really is. They don't have things we take for granted in our world."
+ },
+ "s026:74": {
+  "src": "d792fb9113",
+  "en": "And on top of that, there are {w30}, and danger everywhere..."
+ },
+ "s026:75": {
+  "src": "1767d95bc8",
+  "en": "I'm sorry for dragging you into this."
+ },
+ "s026:76": {
+  "src": "271cb0f04f",
+  "en": "Why are you apologizing?"
+ },
+ "s026:77": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s026:78": {
+  "src": "cea513ea64",
+  "en": "I'd be far more worried if you'd come to this world alone, Senpai."
+ },
+ "s026:79": {
+  "src": "033378c554",
+  "en": "I'm glad I was able to come with you."
+ },
+ "s026:80": {
+  "src": "b3991ec385",
+  "en": "After all, you let your guard down, you forget things, you trip..."
+ },
+ "s026:81": {
+  "src": "ae37f709ee",
+  "en": "What? I'm not that hopeless!"
+ },
+ "s026:82": {
+  "src": "61ee5ab3d8",
+  "en": "You're right. I probably just worry too much."
+ },
+ "s026:83": {
+  "src": "b828c1bfc2",
+  "en": "But please let me worry, at least."
+ },
+ "s026:84": {
+  "src": "87d2066b25",
+  "en": "You have the heavy duty of being the {w477}, and you work too hard at it, Senpai."
+ },
+ "s026:85": {
+  "src": "c3e257b4b4",
+  "en": "There's so little that I can do."
+ },
+ "s026:86": {
+  "src": "6826061cc9",
+  "en": "Oh, no. Look, the food will get cold."
+ },
+ "s026:87": {
+  "src": "aacc48fb80",
+  "en": "Yeah. It's good!"
+ },
+ "s026:88": {
+  "src": "e714f8d099",
+  "en": "(It tastes kind of like home. It makes me feel better...)"
+ },
+ "s026:89": {
+  "src": "d9397a852c",
+  "en": "(Maybe that's because it's food from our own world.)"
+ },
+ "s026:90": {
+  "src": "dcbafc7304",
+  "en": "Say, Yuzuru. Is the reason you made this--"
+ },
+ "s026:91": {
+  "src": "1d525ad92f",
+  "en": "Huh? Me?"
+ },
+ "s026:92": {
+  "src": "862690cf30",
+  "en": "Didn't you want to taste something from home, too?"
+ },
+ "s026:93": {
+  "src": "281bae9645",
+  "en": "And doing things you've always done helps you calm down, doesn't it?"
+ },
+ "s026:94": {
+  "src": "9a3dfe1b8b",
+  "en": "You've been practicing archery, too, like you did in your club."
+ },
+ "s026:95": {
+  "src": "b5ac87fe52",
+  "en": "{c18}Maybe you're right. Let's leave it at that."
+ },
+ "s026:96": {
+  "src": "aee2c699ac",
+  "en": "What's that supposed to mean? If I'm wrong, just say so."
+ },
+ "s026:97": {
+  "src": "3253c19f44",
+  "en": "It's fine. You don't have to understand, Senpai."
+ },
+ "s026:98": {
+  "src": "b212f7dc77",
+  "en": "Huh...?"
+ },
+ "s026:99": {
+  "src": "9a93f40bb9",
+  "en": "{c18}Well... I suppose you could put it that way."
+ },
+ "s026:100": {
+  "src": "fcca939b9f",
+  "en": "I knew it. Thank you."
+ },
+ "s026:101": {
+  "src": "8523529611",
+  "en": "I couldn't think of any other good way to do it."
+ },
+ "s026:102": {
+  "src": "6f003b5a98",
+  "en": "It's only for my own satisfaction, though."
+ },
+ "s026:103": {
+  "src": "4f24f114f3",
+  "en": "But it did cheer me up."
+ },
+ "s026:104": {
+  "src": "8e2d058755",
+  "en": "Did it? ...Then I'm glad."
+ },
+ "s026:105": {
+  "src": "b9b127d232",
+  "en": "All right, I'm going to eat the rest!"
+ },
+ "s026:106": {
+  "src": "b18045100c",
+  "en": "It's delicious!"
+ },
+ "s026:107": {
+  "src": "0570420a8f",
+  "en": "I've never eaten anything this delicious before."
+ },
+ "s026:108": {
+  "src": "8fee6e0370",
+  "en": "Yeah, I'm glad I asked for it."
+ },
+ "s026:109": {
+  "src": "18229eb6b5",
+  "en": "Hearing that makes it worth the effort."
+ },
+ "s026:110": {
+  "src": "c194ca8da3",
+  "en": "Will we eat all of this now? It seems like a waste."
+ },
+ "s026:111": {
+  "src": "519e17550a",
+  "en": "Then should I set a little aside and pack it as a boxed lunch for later?"
+ },
+ "s026:112": {
+  "src": "9b20da62d2",
+  "en": "Yes!"
+ },
+ "s026:113": {
+  "src": "21f111c937",
+  "en": "Oh, right. I made honey pudding for dessert, too."
+ },
+ "s026:114": {
+  "src": "20964b7c88",
+  "en": "Would you like to try that later as well? I'm proud of it."
+ },
+ "s026:115": {
+  "src": "268a099d95",
+  "en": "Honey... pudding?"
+ },
+ "s026:116": {
+  "src": "388cb17a00",
+  "en": "It's a sweet made with eggs. It's so good it melts in your mouth."
+ },
+ "s026:117": {
+  "src": "59b00763cf",
+  "en": "Wow!"
+ }
+}

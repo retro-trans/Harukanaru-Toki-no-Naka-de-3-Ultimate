@@ -1,0 +1,370 @@
+{
+ "s431:0": {
+  "src": "e5e03f10dd",
+  "en": "Where are they?! Where are the {w244}?!"
+ },
+ "s431:1": {
+  "src": "68d948ca08",
+  "en": "{c23.k23}, I sense no one here. It seems that there are no {w30} lying in wait, either."
+ },
+ "s431:2": {
+  "src": "7bd2d3e9fc",
+  "en": "I'll bet. Look, out at sea."
+ },
+ "s431:3": {
+  "src": "aa0cfa6121",
+  "en": "Those are {w244} ships. They're already making a run for it."
+ },
+ "s431:4": {
+  "src": "c9616fa2dc",
+  "en": "The {w244} got away a long time ago?"
+ },
+ "s431:5": {
+  "src": "e33e1f31b3",
+  "en": "Then what was that report about {w30} gathering?"
+ },
+ "s431:6": {
+  "src": "728c103369",
+  "en": "(Something terrible is about to happen... to the {w245}...)"
+ },
+ "s431:7": {
+  "src": "f39fd63ee5",
+  "en": "(But there's nothing that I can do...)"
+ },
+ "s431:8": {
+  "src": "243af8c87d",
+  "en": "(Just like at {w53}, there's nothing that I can do...)"
+ },
+ "s431:9": {
+  "src": "a4b0370122",
+  "en": "We couldn't take {c23.k41} into our care, or get the {w263}, either."
+ },
+ "s431:10": {
+  "src": "a435c8cba5",
+  "en": "{c18}I'd meant to end it all with this battle, so I feel a bit let down."
+ },
+ "s431:11": {
+  "src": "728c103369",
+  "en": "(Something terrible is about to happen... to the {w245}...)"
+ },
+ "s431:12": {
+  "src": "603fc1b6ee",
+  "en": "(But {c23.k25} wouldn't do it for no reason...)"
+ },
+ "s431:13": {
+  "src": "132165acab",
+  "en": "(I want to believe that.)"
+ },
+ "s431:14": {
+  "src": "178a31d3cf",
+  "en": "Don't let your guard down!! This is a trap!"
+ },
+ "s431:15": {
+  "src": "aef48c1c62",
+  "en": "A trap...?"
+ },
+ "s431:16": {
+  "src": "e6f916b23f",
+  "en": "Gaaaaaah!"
+ },
+ "s431:17": {
+  "src": "a023d0b73c",
+  "en": "Is this... an enemy attack?!"
+ },
+ "s431:18": {
+  "src": "7083a4b07f",
+  "en": "{c23.k25}! Look out!!"
+ },
+ "s431:19": {
+  "src": "26290b9ef5",
+  "en": "Ngh..."
+ },
+ "s431:20": {
+  "src": "3b050aca1e",
+  "en": "{c23.k23}!!"
+ },
+ "s431:21": {
+  "src": "626b45bea5",
+  "en": "Stay back! Get behind something!"
+ },
+ "s431:22": {
+  "src": "94cd773a36",
+  "en": "{c23.k27}! Where's the attack coming from?"
+ },
+ "s431:23": {
+  "src": "82b36fee4c",
+  "en": "Behind us. The {w244} army's pouring in from {w124}."
+ },
+ "s431:24": {
+  "src": "758bf3b357",
+  "en": "There's a whole lot of them."
+ },
+ "s431:25": {
+  "src": "024f9628e8",
+  "en": "From {w124}?"
+ },
+ "s431:26": {
+  "src": "7e365fc7e7",
+  "en": "That's impossible... {c23.k25}'s unit is there!"
+ },
+ "s431:27": {
+  "src": "d38a0a98a7",
+  "en": "{c23.k25}, look out!"
+ },
+ "s431:28": {
+  "src": "cf3be51fa2",
+  "en": "--Ah! {c23.k21}?"
+ },
+ "s431:29": {
+  "src": "4bdf5cea03",
+  "en": "What's going on?!"
+ },
+ "s431:30": {
+  "src": "a363430796",
+  "en": "The {w244}... attacked us from behind."
+ },
+ "s431:31": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s431:32": {
+  "src": "d9fe7bbcaa",
+  "en": "The unit that we left at {w124} is already..."
+ },
+ "s431:33": {
+  "src": "2b4cba86ed",
+  "en": "The enemy is close at hand. If we do not abandon this place, we will be surrounded."
+ },
+ "s431:34": {
+  "src": "c82bb95d29",
+  "en": "Ngh... They got us completely..."
+ },
+ "s431:35": {
+  "src": "f4c983edfd",
+  "en": "Pull back! If we're surrounded, we'll be wiped out."
+ },
+ "s431:36": {
+  "src": "46281e6f88",
+  "en": "All we can do is break through the enemy and escape! Hurry!"
+ },
+ "s431:37": {
+  "src": "5a7ae173bb",
+  "en": "I see. So the {w245} are pulling back."
+ },
+ "s431:38": {
+  "src": "658af49715",
+  "en": "Then this is where I say goodbye."
+ },
+ "s431:39": {
+  "src": "ea75220821",
+  "en": "{c23.k25}...? What are you...?"
+ },
+ "s431:40": {
+  "src": "85afb8ebea",
+  "en": "{c23.k25}?! What are you doing?"
+ },
+ "s431:41": {
+  "src": "470d3561dc",
+  "en": "(...I don't have the power to change this fate, after all...)"
+ },
+ "s431:42": {
+  "src": "95786802c6",
+  "en": "...{c23.k25}. You're..."
+ },
+ "s431:43": {
+  "src": "d29f0367cb",
+  "en": "(I kept {c23.k23} from getting hurt.)"
+ },
+ "s431:44": {
+  "src": "cc99465588",
+  "en": "(But is that all that I can do?)"
+ },
+ "s431:45": {
+  "src": "da2b89a711",
+  "en": "Would you please keep still?"
+ },
+ "s431:46": {
+  "src": "32b2ba1ef4",
+  "en": "I don't want to hurt my precious hostage."
+ },
+ "s431:47": {
+  "src": "febd56cbc9",
+  "en": "--You're a strange person."
+ },
+ "s431:48": {
+  "src": "0351286a0c",
+  "en": "To be so calm in a situation like this."
+ },
+ "s431:49": {
+  "src": "c7aa894244",
+  "en": "...What's the meaning of this, {c23.k25}? What on earth are you thinking?!"
+ },
+ "s431:50": {
+  "src": "5019f9594e",
+  "en": "My goal is to end the war."
+ },
+ "s431:51": {
+  "src": "10c7e4b042",
+  "en": "But it doesn't seem that I can end it if I stay with all of you."
+ },
+ "s431:52": {
+  "src": "12e2a5f1ce",
+  "en": "So I've decided to go over to the {w244}."
+ },
+ "s431:53": {
+  "src": "0c1537ad76",
+  "en": "With the power of the {w30}, the {w244} will go on growing."
+ },
+ "s431:54": {
+  "src": "e12e5ab0e3",
+  "en": "Once there's a winner, the war will end. Whichever side it is."
+ },
+ "s431:55": {
+  "src": "84677f1e78",
+  "en": "The {w244} will be the ones to win this war."
+ },
+ "s431:56": {
+  "src": "b797bb7ea3",
+  "en": "...What kind of... joke is this? You'd betray us...?"
+ },
+ "s431:57": {
+  "src": "260710f931",
+  "en": "You're too soft, {c23.k23}."
+ },
+ "s431:58": {
+  "src": "d89aa74eb3",
+  "en": "Even now, you can't bring yourself to cut me down."
+ },
+ "s431:59": {
+  "src": "f49cc187ed",
+  "en": "Enough of your logic. It has nothing to do with {c23.k21}!"
+ },
+ "s431:60": {
+  "src": "d27750bc90",
+  "en": "The {w244} have quite a grudge against me, too, from our battles so far."
+ },
+ "s431:61": {
+  "src": "699c5317e1",
+  "en": "They won't trust me only for betraying you here. I need a gift to bring them."
+ },
+ "s431:62": {
+  "src": "37b350ae12",
+  "en": "A gift...?"
+ },
+ "s431:63": {
+  "src": "fc3cf61aa3",
+  "en": "If you want a hostage, let her go. I'll go, as {w278}'s {w266}."
+ },
+ "s431:64": {
+  "src": "346ae8e142",
+  "en": "{c23.k23}, you shouldn't think too highly of yourself."
+ },
+ "s431:65": {
+  "src": "0cd3d0bc9b",
+  "en": "If it were {c23.k34} himself, perhaps, but you're only his {w266}. You're worth nothing."
+ },
+ "s431:66": {
+  "src": "f5aea683c9",
+  "en": "{c23.k36} will be more pleased with the {w477}."
+ },
+ "s431:67": {
+  "src": "5804cd9849",
+  "en": "I'm sorry, but you'll be coming with me, Lady {w479}."
+ },
+ "s431:68": {
+  "src": "0969cb5672",
+  "en": "N-No!"
+ },
+ "s431:69": {
+  "src": "1d496aced0",
+  "en": "... All right."
+ },
+ "s431:70": {
+  "src": "7aec35173b",
+  "en": "I'm surprised. I didn't know that you had this much courage."
+ },
+ "s431:71": {
+  "src": "ad7005b75f",
+  "en": "Not that it doesn't help me..."
+ },
+ "s431:72": {
+  "src": "c54c429417",
+  "en": "{c23.k25}... What happened to your men that we left at {w124}?"
+ },
+ "s431:73": {
+  "src": "3e759b393b",
+  "en": "Did you betray them, too?"
+ },
+ "s431:74": {
+  "src": "f8ee7dadc3",
+  "en": "They were wiped out long ago. Right after we set out for the {w122}..."
+ },
+ "s431:75": {
+  "src": "83f8f2c693",
+  "en": "They fought alongside you... How can you cast them aside so easily?!"
+ },
+ "s431:76": {
+  "src": "036ac82db2",
+  "en": "There was no other way."
+ },
+ "s431:77": {
+  "src": "381202639c",
+  "en": "{c23.k25}! You're the one man I'll never forgive!!"
+ },
+ "s431:78": {
+  "src": "b3b58836a3",
+  "en": "You can't, {c23.k23}! We can't hold off the {w244} army any longer!"
+ },
+ "s431:79": {
+  "src": "3fcfb79292",
+  "en": "Do you want us to fall for his plan, and get wiped out?"
+ },
+ "s431:80": {
+  "src": "6ca6c7e032",
+  "en": "Count me out. If we're pulling back, it's got to be now."
+ },
+ "s431:81": {
+  "src": "b6d0e9598c",
+  "en": "{c23.k21}... I'm sorry. If only I'd believed what you said..."
+ },
+ "s431:82": {
+  "src": "6ee85cb733",
+  "en": "{c23.k25}! The next time we meet... I'll pay you back for this."
+ },
+ "s431:83": {
+  "src": "a0cb9167dd",
+  "en": "Pull back! Cut your way out, and stay alive!!"
+ },
+ "s431:84": {
+  "src": "67aef2a693",
+  "en": "Senpai...!"
+ },
+ "s431:85": {
+  "src": "a527e9e9f4",
+  "en": "Everyone, run!"
+ },
+ "s431:86": {
+  "src": "5950d92efd",
+  "en": "Is that {c23.k21}, {c23.k25}?"
+ },
+ "s431:87": {
+  "src": "c1aa2ebdc5",
+  "en": "Yes, she is. I'm honored that you believed in my plan, {c23.k38}."
+ },
+ "s431:88": {
+  "src": "ee0f2e8a2e",
+  "en": "...I do not believe in you. Not in a man who would betray his friends."
+ },
+ "s431:89": {
+  "src": "ef76138762",
+  "en": "That's harsh. But could you have driven back the {w245} without my help?"
+ },
+ "s431:90": {
+  "src": "380e42af56",
+  "en": "Besides, {c23.k36} must be pleased, too."
+ },
+ "s431:91": {
+  "src": "89961f44a1",
+  "en": "Now that he has the {w477} as an offering..."
+ }
+}

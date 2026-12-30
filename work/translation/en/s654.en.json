@@ -1,0 +1,326 @@
+{
+ "s654:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s654:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s654:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s654:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s654:4": {
+  "src": "dea981410e",
+  "en": "Hinoe, Chapter 7"
+ },
+ "s654:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s654:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s654:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s654:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s654:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s654:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s654:11": {
+  "src": "73d0f51321",
+  "en": "Didn't they come because they gave up on the {w244}?"
+ },
+ "s654:12": {
+  "src": "c315d0ec53",
+  "en": "You mean that they came to scout us out?"
+ },
+ "s654:13": {
+  "src": "ffc8fef7f3",
+  "en": "Maybe they came to see which side looks like it'll win?"
+ },
+ "s654:14": {
+  "src": "1b8124e63d",
+  "en": "You seem to be having fun."
+ },
+ "s654:15": {
+  "src": "a72b8233ee",
+  "en": "If you say that much, you must be pretty sure of yourself."
+ },
+ "s654:16": {
+  "src": "b438a66eea",
+  "en": "It suits you too well to come up with plans like that."
+ },
+ "s654:17": {
+  "src": "b30ad0c738",
+  "en": "The {w245} army went after the {w244}, and headed for {w301}-- for {w54}, in what's called Kagawa Prefecture in our world."
+ },
+ "s654:18": {
+  "src": "ea46dc1148",
+  "en": "The Watanabe of {w303} have come to join you! And next, the {w304} has arrived!"
+ },
+ "s654:19": {
+  "src": "0713186006",
+  "en": "Ever since we won at {w53}, a lot more bands of warriors have come over to our side."
+ },
+ "s654:20": {
+  "src": "7b80c57228",
+  "en": "All the ones who'd been waiting to see how it'd go went over to the {w245} at once."
+ },
+ "s654:21": {
+  "src": "df99900296",
+  "en": "But as long as the {w244} hold {w54}, the {w312} belong to the {w244}."
+ },
+ "s654:22": {
+  "src": "4a8223a1d7",
+  "en": "The {w244} won't grow weaker, and the war won't end."
+ },
+ "s654:23": {
+  "src": "5da4ba951d",
+  "en": "So the key is whether we can take {w54}."
+ },
+ "s654:24": {
+  "src": "5cbabd7d89",
+  "en": "If we lose, the warriors who came over to the {w245} may go over to the {w244}..."
+ },
+ "s654:25": {
+  "src": "4210d4c62b",
+  "en": "That's right. You're as clever as ever, {c23.k21}."
+ },
+ "s654:26": {
+  "src": "281ab45f88",
+  "en": "I have a report! The {w264} asks to join our side."
+ },
+ "s654:27": {
+  "src": "bd0b074136",
+  "en": "--The {w264}?"
+ },
+ "s654:28": {
+  "src": "e1e0aae6c7",
+  "en": "Is something on your mind, {c23.k24}?"
+ },
+ "s654:29": {
+  "src": "04871d80c8",
+  "en": "The {w264} is like the leader of all the {w251}s that sided with the {w244}."
+ },
+ "s654:30": {
+  "src": "ed5cf05823",
+  "en": "Maybe I'm thinking too much, but... I wonder what they came for."
+ },
+ "s654:31": {
+  "src": "6ee5791a76",
+  "en": "What the {w264} came for..."
+ },
+ "s654:32": {
+  "src": "1468630d7d",
+  "en": "Well, if that's it, there's no problem at all."
+ },
+ "s654:33": {
+  "src": "cf66cdf71e",
+  "en": "If so, they've got nerve. I don't dislike that sort of thing, though."
+ },
+ "s654:34": {
+  "src": "1edeebd12a",
+  "en": "If they're up to something that half-hearted, I'll have to teach them a little lesson."
+ },
+ "s654:35": {
+  "src": "e119895d19",
+  "en": "Then let's meet them ourselves, and hear what they have to say."
+ },
+ "s654:36": {
+  "src": "9caff67fe1",
+  "en": "...You're right. I guess that's the quickest way."
+ },
+ "s654:37": {
+  "src": "950653bd6c",
+  "en": "Then let's have someone call them in."
+ },
+ "s654:39": {
+  "src": "cad23302ed",
+  "en": "Pleased to meet you, {w252} of {w48}."
+ },
+ "s654:40": {
+  "src": "42e73ee9cd",
+  "en": "I'm the {w386}, {w257}. Nice to meet you."
+ },
+ "s654:42": {
+  "src": "cb68747ce5",
+  "en": "I'd heard that there was a new one, but, well, you sure are young."
+ },
+ "s654:43": {
+  "src": "d66ca4ea5b",
+  "en": "--And who's this beauty here?"
+ },
+ "s654:44": {
+  "src": "a820cec77e",
+  "en": "Huh, m-me?"
+ },
+ "s654:45": {
+  "src": "3126e6342f",
+  "en": "Hey, {w264}. If you want to feast your eyes, would you do it somewhere else?"
+ },
+ "s654:46": {
+  "src": "57674231d8",
+  "en": "I don't really feel like fighting someone on my own side, either."
+ },
+ "s654:48": {
+  "src": "026528d0b7",
+  "en": "Whoa, beg your pardon."
+ },
+ "s654:49": {
+  "src": "bff8e4cf82",
+  "en": "Well, leaving that aside. Thank you for coming all this way to join us."
+ },
+ "s654:50": {
+  "src": "5da978074e",
+  "en": "It must be a big blow to the {w244} that the {w264} left them, huh?"
+ },
+ "s654:51": {
+  "src": "c666b6b84a",
+  "en": "And of course, you'll tell us the {w244}'s important secrets, too, right?"
+ },
+ "s654:53": {
+  "src": "161d1933d7",
+  "en": "Heheh, so you want me to bring you a story as a gift, to prove that we're on your side?"
+ },
+ "s654:54": {
+  "src": "7fc61cffce",
+  "en": "Then how about this one?"
+ },
+ "s654:55": {
+  "src": "dbaed3d0c5",
+  "en": "Across the water from {w54}, the {w244} have built a hidden harbor called the {w375}."
+ },
+ "s654:56": {
+  "src": "49e1249e9a",
+  "en": "In the bay north of {w123}, they're hiding ships to escape with if it comes to that."
+ },
+ "s654:57": {
+  "src": "423db2edac",
+  "en": "Oh, that's a good thing to know."
+ },
+ "s654:59": {
+  "src": "0485cf502b",
+  "en": "Do you believe that the {w264}'s sincere now? Then I'll be off."
+ },
+ "s654:60": {
+  "src": "4cd197009d",
+  "en": "{c23.k21}, will you get in touch with {c23.k23}?"
+ },
+ "s654:61": {
+  "src": "5febd19c49",
+  "en": "Okay, but why?"
+ },
+ "s654:62": {
+  "src": "83fa874471",
+  "en": "To check if that story just now was true."
+ },
+ "s654:63": {
+  "src": "1d90da5ab0",
+  "en": "We'd be in trouble if he meant to throw us into confusion with false information, right?"
+ },
+ "s654:64": {
+  "src": "d8cc503659",
+  "en": "Y-Yeah. Okay."
+ },
+ "s654:65": {
+  "src": "295c833833",
+  "en": "They sent out scouts to check, and the {w244}'s hidden harbor really was where he said it was."
+ },
+ "s654:66": {
+  "src": "9e88d6f464",
+  "en": "Hmm, I see. Something still bothers me about it, but..."
+ },
+ "s654:67": {
+  "src": "6710472ff3",
+  "en": "it looks like we can believe the story itself."
+ },
+ "s654:68": {
+  "src": "55faebf58b",
+  "en": "While we're at it, it might be good to make use of that story, and come up with a plan."
+ },
+ "s654:69": {
+  "src": "6953b2db10",
+  "en": "A plan? What on earth are you going to do?"
+ },
+ "s654:70": {
+  "src": "ed3a6f0d9b",
+  "en": "A schemer who shows off his plans is second-rate. I can't tell you."
+ },
+ "s654:71": {
+  "src": "44fba73510",
+  "en": "What kind of plan does {c23.k24} mean to make, I wonder?"
+ },
+ "s654:72": {
+  "src": "55c72ff5a4",
+  "en": "I like taking things, after all. Be it an enemy camp, or a girl's heart."
+ },
+ "s654:73": {
+  "src": "71ca8d06c7",
+  "en": "Who knows? It might be a bluff."
+ },
+ "s654:74": {
+  "src": "48e904c6c7",
+  "en": "Do you like this better, princess?"
+ },
+ "s654:75": {
+  "src": "a152d25c98",
+  "en": "Then I'm off to talk it over with them."
+ },
+ "s654:76": {
+  "src": "c81a5708f1",
+  "en": "Now, then. Let me explain it, one thing at a time."
+ },
+ "s654:77": {
+  "src": "7b9a1b6477",
+  "en": "The first place we'll take is {w124}."
+ },
+ "s654:78": {
+  "src": "be444c017b",
+  "en": "It's the {w244}'s forward camp, so we have to take that first."
+ },
+ "s654:79": {
+  "src": "42fe50d731",
+  "en": "Then what's next?"
+ },
+ "s654:80": {
+  "src": "8327783b9f",
+  "en": "You know how they say that \"a plot is best kept secret\"?"
+ },
+ "s654:81": {
+  "src": "86e8a9b4b4",
+  "en": "I can't tell you yet."
+ },
+ "s654:82": {
+  "src": "e3c17ffb05",
+  "en": "Aww..."
+ },
+ "s654:83": {
+  "src": "918df83a63",
+  "en": "You'll find out by yourself, if you can keep up with me."
+ },
+ "s654:84": {
+  "src": "26841422ff",
+  "en": "Come on, then, princess. Please, come along with me."
+ },
+ "s654:85": {
+  "src": "443f0884e5",
+  "en": "It looks like we have no choice but to go to {w124} first."
+ }
+}

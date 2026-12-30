@@ -1,0 +1,446 @@
+{
+ "s232:0": {
+  "src": "392c96c376",
+  "en": "It'll be a pain if we get split up. I'll go and look for {c23.k33}."
+ },
+ "s232:1": {
+  "src": "ce99a0fc5f",
+  "en": "I wonder where {c23.k33} means to go."
+ },
+ "s232:2": {
+  "src": "8735965f3d",
+  "en": "I guess there's no use thinking about it. I'll do as I like, too."
+ },
+ "s232:3": {
+  "src": "68eb2575ad",
+  "en": "Aah, so this is where you were."
+ },
+ "s232:4": {
+  "src": "35dab10cdf",
+  "en": "...Huh? Who are you?"
+ },
+ "s232:5": {
+  "src": "66a3bda4ea",
+  "en": "He's someone we know. What do you want?"
+ },
+ "s232:6": {
+  "src": "6a9b4a21b8",
+  "en": "Is it something from the {w343}?"
+ },
+ "s232:7": {
+  "src": "c65f37f7c9",
+  "en": "(Tajima no Kami...?)"
+ },
+ "s232:8": {
+  "src": "66e2c31869",
+  "en": "I have a letter for you--"
+ },
+ "s232:9": {
+  "src": "636cd71368",
+  "en": "Oh, hold on. Do I have to read it right away?"
+ },
+ "s232:10": {
+  "src": "f0b6cd3527",
+  "en": "If possible, I was told to bring back your reply at once."
+ },
+ "s232:11": {
+  "src": "d4b5bfe038",
+  "en": "It can't be helped. I guess I'll have to read it around here and write a reply."
+ },
+ "s232:12": {
+  "src": "2c1f228ad3",
+  "en": "Sorry, but wait here for a bit."
+ },
+ "s232:13": {
+  "src": "6c70f47e94",
+  "en": "I'll look for a place where I can write a letter."
+ },
+ "s232:14": {
+  "src": "09dd85056b",
+  "en": "Can't you write it here?"
+ },
+ "s232:15": {
+  "src": "0cab8a97a9",
+  "en": "It's with ink and a brush, you know. I can't write anything readable standing up."
+ },
+ "s232:16": {
+  "src": "67752e1eff",
+  "en": "I guess you're right. It can't be helped."
+ },
+ "s232:17": {
+  "src": "69003a98c7",
+  "en": "Sorry. I'll make it up to you later."
+ },
+ "s232:18": {
+  "src": "469c6d1ad9",
+  "en": "This way, then..."
+ },
+ "s232:19": {
+  "src": "4ba44183e0",
+  "en": "Now then..."
+ },
+ "s232:20": {
+  "src": "3605f6b1a3",
+  "en": "Huh? {c23.k33}, where are you going?"
+ },
+ "s232:21": {
+  "src": "0571591710",
+  "en": "{c23.k22} told us to wait here, didn't he?"
+ },
+ "s232:22": {
+  "src": "92793a6320",
+  "en": "If you want to follow his orders, you're free to wait, {w479}."
+ },
+ "s232:23": {
+  "src": "1ef04b63eb",
+  "en": "...I'll do as I like."
+ },
+ "s232:24": {
+  "src": "8ed0d33ea8",
+  "en": "Oh... He really left..."
+ },
+ "s232:25": {
+  "src": "25824bc270",
+  "en": "Honestly... They're both so selfish!"
+ },
+ "s232:26": {
+  "src": "153a1dc571",
+  "en": "I guess he's... not this way?"
+ },
+ "s232:27": {
+  "src": "43be1d2839",
+  "en": "He doesn't seem to be... this way, either."
+ },
+ "s232:28": {
+  "src": "d84922f0e5",
+  "en": "Not here, either..."
+ },
+ "s232:29": {
+  "src": "2275538036",
+  "en": "I guess there's no helping it. I'll go back to the mountain path."
+ },
+ "s232:30": {
+  "src": "a074387233",
+  "en": "It's hot in the mountains in summer, and the cicadas are so noisy..."
+ },
+ "s232:31": {
+  "src": "eea8573c26",
+  "en": "It's not a good place to wait around doing nothing."
+ },
+ "s232:32": {
+  "src": "1d3712efc9",
+  "en": "--Honestly! Where did those two go?"
+ },
+ "s232:33": {
+  "src": "83904c18d8",
+  "en": "Whoa, scary. I hurried back, and you look like you're in a bad mood."
+ },
+ "s232:34": {
+  "src": "bb60bac16c",
+  "en": "I am. You both went off somewhere and left me behind."
+ },
+ "s232:35": {
+  "src": "a3a9199da7",
+  "en": "So {c23.k33} went off somewhere, after all."
+ },
+ "s232:36": {
+  "src": "66ba347987",
+  "en": "If you knew, don't ask me to wait."
+ },
+ "s232:37": {
+  "src": "cfba13eb3e",
+  "en": "I feel like an idiot for waiting here all by myself like a good girl."
+ },
+ "s232:38": {
+  "src": "438da63e91",
+  "en": "I said I'm sorry."
+ },
+ "s232:39": {
+  "src": "f2ff9c2cb0",
+  "en": "So I brought something to make it up to you. Here, plums."
+ },
+ "s232:40": {
+  "src": "bcf323e111",
+  "en": "They're not cold..."
+ },
+ "s232:41": {
+  "src": "c730ccef48",
+  "en": "--Huh? Well, of course they're not."
+ },
+ "s232:42": {
+  "src": "0af7ee35c8",
+  "en": "They're not cold."
+ },
+ "s232:43": {
+  "src": "d24e5f54dd",
+  "en": "All right, all right. I'll go find a stream or something, and cool them."
+ },
+ "s232:44": {
+  "src": "507d0242a0",
+  "en": "There, I cooled them for you, princess."
+ },
+ "s232:45": {
+  "src": "29f861165d",
+  "en": "Mm, they are nice and cold."
+ },
+ "s232:46": {
+  "src": "dff80c8e7e",
+  "en": "The taste... leaves nothing to be desired, either. You have done well."
+ },
+ "s232:47": {
+  "src": "6e76b1f103",
+  "en": "--Geez... It was my fault today. Cheer up now, will you?"
+ },
+ "s232:48": {
+  "src": "27e6e65e06",
+  "en": "Haha, I'll forgive you for the sake of the cold plums."
+ },
+ "s232:49": {
+  "src": "c08413c1f1",
+  "en": "I'll have one, too."
+ },
+ "s232:50": {
+  "src": "1470686834",
+  "en": "{c23.k33}, you didn't wait..."
+ },
+ "s232:51": {
+  "src": "3d90d86123",
+  "en": "Thank you for the treat."
+ },
+ "s232:52": {
+  "src": "6cd3c9a6dd",
+  "en": "I wonder if {c23.k33} went this way."
+ },
+ "s232:53": {
+  "src": "35f0d944fd",
+  "en": "Oh, there he is."
+ },
+ "s232:54": {
+  "src": "953315c890",
+  "en": "...Lying down in a place like that... Is he taking a nap?"
+ },
+ "s232:55": {
+  "src": "cf1f1f8dd7",
+  "en": "(I shouldn't wake him. Quietly now...)"
+ },
+ "s232:56": {
+  "src": "d30ded8298",
+  "en": "(Oh, when he's asleep, {c23.k33}'s face is surprisingly--)"
+ },
+ "s232:57": {
+  "src": "6a822e7964",
+  "en": "--Aren't you going to cut me down?"
+ },
+ "s232:58": {
+  "src": "34ed53ab57",
+  "en": "T-Tomomori... You were awake?"
+ },
+ "s232:59": {
+  "src": "14c2d5d496",
+  "en": "You crept up so quietly... that I thought the {w479} had come to take my head."
+ },
+ "s232:60": {
+  "src": "b40045cb87",
+  "en": "What are you talking about? I'd never do that."
+ },
+ "s232:61": {
+  "src": "5a357dc5c8",
+  "en": "Why not?"
+ },
+ "s232:62": {
+  "src": "d805afbea6",
+  "en": "Well..."
+ },
+ "s232:63": {
+  "src": "8f90ca18b4",
+  "en": "You'd never have a better chance... to strike down a {w244} general."
+ },
+ "s232:64": {
+  "src": "016248617e",
+  "en": "You're the {w479} who sides with the {w245}. The {w244} are your enemies."
+ },
+ "s232:65": {
+  "src": "346e1c8c41",
+  "en": "And you know who {c23.k22} and I are, {w479}."
+ },
+ "s232:66": {
+  "src": "4b17412b33",
+  "en": "Even so, I don't cut down people in their sleep."
+ },
+ "s232:67": {
+  "src": "345893e0e3",
+  "en": "I... see."
+ },
+ "s232:68": {
+  "src": "6165b09f6b",
+  "en": "At first, I wondered when you'd catch me off guard and turn your sword on me, but..."
+ },
+ "s232:69": {
+  "src": "031c47c4f3",
+  "en": "it doesn't look like you'll do that... either."
+ },
+ "s232:70": {
+  "src": "a3d364ecfd",
+  "en": "What are you doing all of a sudden?!"
+ },
+ "s232:71": {
+  "src": "73ee191f60",
+  "en": "Still not... huh? ...You won't show it to me?"
+ },
+ "s232:72": {
+  "src": "d706626b18",
+  "en": "Show you...? What are you talking about?"
+ },
+ "s232:73": {
+  "src": "dc27dcd16e",
+  "en": "The childhood friend that you show to {c23.k22}..."
+ },
+ "s232:74": {
+  "src": "2323a91f7f",
+  "en": "Your gentle smile, your sulky face--"
+ },
+ "s232:75": {
+  "src": "876787227b",
+  "en": "Besides that carefree girl's face... you're hiding another, aren't you?"
+ },
+ "s232:76": {
+  "src": "faab02dcae",
+  "en": "Now and then, you look at me with faraway eyes, as if you were thinking of the dead."
+ },
+ "s232:77": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s232:78": {
+  "src": "3e3a8647f8",
+  "en": "Is that the nature... of the one called the {w477}...? No, that's not it..."
+ },
+ "s232:79": {
+  "src": "5d066cbb21",
+  "en": "Show me... that you're serious."
+ },
+ "s232:80": {
+  "src": "86d05cd76c",
+  "en": "S-Stop it."
+ },
+ "s232:81": {
+  "src": "d0f7580a08",
+  "en": "Don't come slashing at me in a place like this--"
+ },
+ "s232:82": {
+  "src": "b48695957d",
+  "en": "...How dull."
+ },
+ "s232:83": {
+  "src": "ec245fe3ec",
+  "en": "(Phew... He's finally put away his sword--)"
+ },
+ "s232:84": {
+  "src": "e7aa85753f",
+  "en": "Oh!!"
+ },
+ "s232:85": {
+  "src": "06f018feac",
+  "en": "(I can't move... It's {c23.k33}'s {c29.k429}.)"
+ },
+ "s232:86": {
+  "src": "53af7020dd",
+  "en": "(I knew about it... And I couldn't dodge it again.)"
+ },
+ "s232:87": {
+  "src": "c931a58345",
+  "en": "(What...? What is this? I can't move--)"
+ },
+ "s232:88": {
+  "src": "5e799f86b9",
+  "en": "To have a {w479} with no will to kill as my opponent..."
+ },
+ "s232:89": {
+  "src": "de624b7b4e",
+  "en": "is like hunting a baby rabbit..."
+ },
+ "s232:90": {
+  "src": "c6ca46ceee",
+  "en": "It's not even good sport."
+ },
+ "s232:91": {
+  "src": "303cc3a1aa",
+  "en": "Stop teasing me."
+ },
+ "s232:92": {
+  "src": "0610d59ce6",
+  "en": "You'll amuse me with those eyes, and these pretty lips, won't you?"
+ },
+ "s232:93": {
+  "src": "e1bd731319",
+  "en": "I've been looking forward to it... all this time."
+ },
+ "s232:94": {
+  "src": "268396a392",
+  "en": "What? No, wait a minute!"
+ },
+ "s232:95": {
+  "src": "c3e3a9c67c",
+  "en": "If you really don't want it, why don't you try killing me?"
+ },
+ "s232:96": {
+  "src": "5517712a84",
+  "en": "I could never--"
+ },
+ "s232:97": {
+  "src": "f1a2fc0b5f",
+  "en": "That's a good face. It's not so bad to show off, but... shall we go on?"
+ },
+ "s232:98": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s232:99": {
+  "src": "97432c27cf",
+  "en": "--Huh? What are you two doing?"
+ },
+ "s232:100": {
+  "src": "7a06eb9205",
+  "en": "{c23.k22}!"
+ },
+ "s232:101": {
+  "src": "ce646dbf1b",
+  "en": "It's... nothing! It's nothing at all."
+ },
+ "s232:102": {
+  "src": "7deed56a83",
+  "en": "...Is that so?"
+ },
+ "s232:103": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ },
+ "s232:104": {
+  "src": "93d7c83046",
+  "en": "...Well, all right, then. Sorry to keep you waiting."
+ },
+ "s232:105": {
+  "src": "4b02db3484",
+  "en": "Heh... She got away."
+ },
+ "s232:106": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s232:107": {
+  "src": "e6e7209d82",
+  "en": "{c23.k33}, stop messing around with her."
+ },
+ "s232:108": {
+  "src": "d054ad6bf0",
+  "en": "Heh, I'm hurt... I thought that I was serious."
+ },
+ "s232:109": {
+  "src": "019cbe6f92",
+  "en": "I shouldn't need her childhood friend's permission each time I touch her."
+ },
+ "s232:110": {
+  "src": "b41bcda3d2",
+  "en": "...Well, no."
+ }
+}

@@ -1,0 +1,498 @@
+{
+ "s648:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s648:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s648:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s648:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s648:4": {
+  "src": "8a9f4caa4b",
+  "en": "Hinoe, Chapter 6"
+ },
+ "s648:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s648:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s648:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s648:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s648:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s648:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s648:11": {
+  "src": "e15744732e",
+  "en": "What's wrong? You look like you're brooding."
+ },
+ "s648:12": {
+  "src": "abce9023de",
+  "en": "Don't you have any good ideas?"
+ },
+ "s648:13": {
+  "src": "8368b00461",
+  "en": "(He isn't asleep, is he...?)"
+ },
+ "s648:14": {
+  "src": "5316bfb5f0",
+  "en": "We'll do everything that we can, too."
+ },
+ "s648:15": {
+  "src": "f2e7e1ea50",
+  "en": "Okay. I'll believe in you, {c23.k24}, and wait."
+ },
+ "s648:16": {
+  "src": "e67703eeba",
+  "en": "I'll go with you, too, {c23.k24}."
+ },
+ "s648:17": {
+  "src": "93abdb3ea8",
+  "en": "Without you, {c23.k24}... it's kind of lonely."
+ },
+ "s648:18": {
+  "src": "ddb3db62a7",
+  "en": "Tsunemasa, {w343}, has just returned."
+ },
+ "s648:20": {
+  "src": "b777661144",
+  "en": "Hey, good work."
+ },
+ "s648:21": {
+  "src": "0778081d76",
+  "en": "...And how did it go...?"
+ },
+ "s648:22": {
+  "src": "a3d5a99600",
+  "en": "Please be at ease. I have done everything that had to be done."
+ },
+ "s648:23": {
+  "src": "dac68c824a",
+  "en": "The Tomogashima Channel and Naruto-- both straits are now completely sealed off."
+ },
+ "s648:24": {
+  "src": "0d4aa6adc4",
+  "en": "Oh...? Then we won't be seeing any {w245} ships off {w53} for a while..."
+ },
+ "s648:25": {
+  "src": "a6545480c7",
+  "en": "So you used {w30}, did you? ...You went all out, {c23.k37}..."
+ },
+ "s648:26": {
+  "src": "ea60b8d484",
+  "en": "I would have liked to avoid using {w30}, if I could, but..."
+ },
+ "s648:27": {
+  "src": "9cf840b9bc",
+  "en": "Truly... if only there were any other way... But it cannot be helped."
+ },
+ "s648:29": {
+  "src": "201faad26a",
+  "en": "Now we don't have to worry that they'll attack {w53} from the sea if it comes to war."
+ },
+ "s648:30": {
+  "src": "c26ea2e981",
+  "en": "When I heard that {w97} was attacked, I really thought that we were in trouble, but..."
+ },
+ "s648:31": {
+  "src": "4e5e079612",
+  "en": "now we can put up a fight. Thanks, {c23.k37}."
+ },
+ "s648:32": {
+  "src": "7ae58dd278",
+  "en": "I am glad. What are the plans for the next battle?"
+ },
+ "s648:33": {
+  "src": "e22b209142",
+  "en": "{c23.k22} has {w121}. And I'm to defend the {w269} woods..."
+ },
+ "s648:34": {
+  "src": "f514f51745",
+  "en": "Then we may be at ease. Now, to pray for the lasting fortune in battle of the {w244} clan--"
+ },
+ "s648:36": {
+  "src": "de2ea06801",
+  "en": "How about a drink, the three of us, for old times' sake?"
+ },
+ "s648:37": {
+  "src": "1d3f54eda6",
+  "en": "{c23.k23}, do you really mean to go to battle at {w53}?"
+ },
+ "s648:38": {
+  "src": "006e458c02",
+  "en": "The time isn't ripe for battle yet, you know."
+ },
+ "s648:39": {
+  "src": "a1e96a35fc",
+  "en": "But {w47} keeps on telling us to hurry up and start the battle, you see."
+ },
+ "s648:40": {
+  "src": "82393897aa",
+  "en": "I don't think that we can put it off any longer than this."
+ },
+ "s648:41": {
+  "src": "c2a3333aa9",
+  "en": "Sure, {w47} might say so."
+ },
+ "s648:42": {
+  "src": "9e47c01dbd",
+  "en": "But you know what they say: \"There are orders from one's lord that one need not obey.\""
+ },
+ "s648:43": {
+  "src": "9d512629b1",
+  "en": "If you follow every reckless order, you'll lose even the battles that you could win."
+ },
+ "s648:44": {
+  "src": "b624f02529",
+  "en": "But I'm only one to whom {c23.k34} entrusted the {w245} army."
+ },
+ "s648:45": {
+  "src": "0dd1f0f744",
+  "en": "I have to follow {c23.k34}'s orders."
+ },
+ "s648:46": {
+  "src": "60ac100cb4",
+  "en": "What does everyone think? If something's on your mind, speak up."
+ },
+ "s648:47": {
+  "src": "a3d1e15627",
+  "en": "The question is whether we have any chance of winning, if it comes to battle."
+ },
+ "s648:48": {
+  "src": "079c822501",
+  "en": "The one who defends {w269}, to the front, is {w256}, {w14}."
+ },
+ "s648:49": {
+  "src": "1d0849b943",
+  "en": "The one who defends {w121} is {w249}... {w409}."
+ },
+ "s648:50": {
+  "src": "764cb0ffaf",
+  "en": "Both are brave generals, praised as the pride of the {w244}."
+ },
+ "s648:51": {
+  "src": "078bc2da05",
+  "en": "Either one... would be hard to take."
+ },
+ "s648:52": {
+  "src": "0824f5ad98",
+  "en": "Hmm, if we really have to choose, then I'd attack {w269}, to the front, I guess."
+ },
+ "s648:53": {
+  "src": "b78b93e966",
+  "en": "Because of the battle of {w52}, everyone's scared of {w249}, you see."
+ },
+ "s648:54": {
+  "src": "cc2434f5d9",
+  "en": "But they expect us to attack from the {w269} side, don't they?"
+ },
+ "s648:55": {
+  "src": "28d8f93348",
+  "en": "Naturally, they'll have made all the preparations for it..."
+ },
+ "s648:56": {
+  "src": "ca9e597095",
+  "en": "If so, do you have some kind of plan?"
+ },
+ "s648:57": {
+  "src": "7b2ab7edec",
+  "en": "Let me see... Couldn't we land behind {w269} from the sea, and catch them between us?"
+ },
+ "s648:58": {
+  "src": "e902c6fa16",
+  "en": "On the map, from around here--"
+ },
+ "s648:59": {
+  "src": "1744b8c740",
+  "en": "I see. That plan's worth a try."
+ },
+ "s648:60": {
+  "src": "3350c0db86",
+  "en": "If we can take {w120} from the sea, we'll have quite the advantage in the battle."
+ },
+ "s648:61": {
+  "src": "1cdbe2b2ec",
+  "en": "But does the {w245} have a {w251}?"
+ },
+ "s648:62": {
+  "src": "69b721b5ac",
+  "en": "Even among the {w245}, the {w299} is famous, you know."
+ },
+ "s648:63": {
+  "src": "fdb52699ab",
+  "en": "We of the Kajiwara have ties to the {w251}, too."
+ },
+ "s648:64": {
+  "src": "3410d7c892",
+  "en": "But the {w251} of the {w245} is shut out of {w294}, so..."
+ },
+ "s648:65": {
+  "src": "e9d725a3bb",
+  "en": "I see. It was such a good idea, too. What a shame."
+ },
+ "s648:66": {
+  "src": "e18932bbae",
+  "en": "{c18}...No, but..."
+ },
+ "s648:67": {
+  "src": "9b57dbff14",
+  "en": "({c23.k24}'s gone quiet. What on earth is wrong, I wonder?)"
+ },
+ "s648:68": {
+  "src": "cea1f8b3d3",
+  "en": "{c19}Just thinking. I'm of two minds about it, but..."
+ },
+ "s648:69": {
+  "src": "36e307e8b2",
+  "en": "What am I to do with you? You've gotten really good at begging."
+ },
+ "s648:70": {
+  "src": "4f57a03092",
+  "en": "When you make a cute face like that, I want to do something for you."
+ },
+ "s648:71": {
+  "src": "c0293b2beb",
+  "en": "Weren't you just thinking something really rude?"
+ },
+ "s648:72": {
+  "src": "33478ce428",
+  "en": "N-No! I wasn't at all."
+ },
+ "s648:73": {
+  "src": "bd32835423",
+  "en": "Hehe. You can think whatever you like, but you mustn't let it show, okay?"
+ },
+ "s648:74": {
+  "src": "656c48eabc",
+  "en": "Oh well, there's no helping it. It looks like I'll just have to lend a hand here."
+ },
+ "s648:75": {
+  "src": "8dc63c8d45",
+  "en": "{c23.k24}, what are you going to do?"
+ },
+ "s648:76": {
+  "src": "59093042b5",
+  "en": "Only a fool joins a battle that he can't win. I meant to watch a little longer--"
+ },
+ "s648:77": {
+  "src": "2e74acc06a",
+  "en": "and bring {w48} into the war once I was sure that we could win."
+ },
+ "s648:78": {
+  "src": "ef68a37304",
+  "en": "But it looks like I can't afford to say that."
+ },
+ "s648:79": {
+  "src": "22fe462b2e",
+  "en": "{c23.k24}, then..."
+ },
+ "s648:80": {
+  "src": "e56716b41a",
+  "en": "If the {w382} joins in now, it's seven to three that the {w245} wins."
+ },
+ "s648:81": {
+  "src": "34e726136f",
+  "en": "But if we miss this, the chance to win will never come again. ...It's a close call."
+ },
+ "s648:82": {
+  "src": "bfb3207d01",
+  "en": "To put the {w245} in a position to win, there's nothing for it but to bring {w48} into the war now."
+ },
+ "s648:83": {
+  "src": "78fae13146",
+  "en": "I'll take that gamble."
+ },
+ "s648:84": {
+  "src": "1a34d0975a",
+  "en": "Really?! The {w382} will be on our side?"
+ },
+ "s648:85": {
+  "src": "75fccbb1cb",
+  "en": "Yeah, I promise you as the {w386}, {w257}."
+ },
+ "s648:86": {
+  "src": "f6e874c987",
+  "en": "As long as we have you, our {w477} princess, the {w245} will win, after all."
+ },
+ "s648:87": {
+  "src": "d7cd0ce2ac",
+  "en": "I'm grateful. As supreme commander of the {w245}, I thank the {w382} for its help."
+ },
+ "s648:88": {
+  "src": "f3cd9e506c",
+  "en": "--And what do you mean to do, exactly?"
+ },
+ "s648:89": {
+  "src": "f63c0d8405",
+  "en": "Can you give me half a month?"
+ },
+ "s648:90": {
+  "src": "a0f5322b36",
+  "en": "In half a month, I'll appear off {w120} with the {w48} fleet."
+ },
+ "s648:91": {
+  "src": "080c792c22",
+  "en": "You just have to go out to the coast, and stand by until I come."
+ },
+ "s648:92": {
+  "src": "76363d53e2",
+  "en": "But the straits are sealed off, right?"
+ },
+ "s648:93": {
+  "src": "61d3bfe224",
+  "en": "How will you bring the {w48} ships here?"
+ },
+ "s648:94": {
+  "src": "947252a3d9",
+  "en": "That's a secret. All I can say is to trust me, and leave it to me."
+ },
+ "s648:95": {
+  "src": "9d423cf0fd",
+  "en": "Huh? But we're comrades now, so I want you to tell me."
+ },
+ "s648:96": {
+  "src": "57bc32c29d",
+  "en": "Let's see. If you want to know that badly--"
+ },
+ "s648:97": {
+  "src": "c891364f90",
+  "en": "I could whisper it softly in your ear, but..."
+ },
+ "s648:98": {
+  "src": "7f72b89db4",
+  "en": "Eek!"
+ },
+ "s648:99": {
+  "src": "d2d221808f",
+  "en": "What if the {w244} were using {w30} to spy on us?"
+ },
+ "s648:100": {
+  "src": "20255104ed",
+  "en": "The enemy would hear all about our brilliant plan, wouldn't they?"
+ },
+ "s648:101": {
+  "src": "9cb10f0891",
+  "en": "That's-- true, but..."
+ },
+ "s648:102": {
+  "src": "098b5fc9d6",
+  "en": "All right. We'll believe in you, and wait for half a month."
+ },
+ "s648:103": {
+  "src": "6c627a13fc",
+  "en": "When we see the {w48} fleet off the coast, we'll attack by land and sea at the same time."
+ },
+ "s648:104": {
+  "src": "20890c4e3c",
+  "en": "I'm counting on you, then."
+ },
+ "s648:105": {
+  "src": "cb6f3abf7b",
+  "en": "Don't start the battle until I'm back with the fleet, okay?"
+ },
+ "s648:106": {
+  "src": "54d9424a2d",
+  "en": "Unless we attack from sea and land at the same time, the {w245} has no chance of winning."
+ },
+ "s648:107": {
+  "src": "4fee420257",
+  "en": "--It's a promise, {c23.k21}, okay?"
+ },
+ "s648:108": {
+  "src": "c2d8709afc",
+  "en": "So we'll wait the whole half a month, until you come back, {c23.k24}."
+ },
+ "s648:109": {
+  "src": "a42504d6c9",
+  "en": "Hehe, it's cute that you're so eager, but will you really be all right?"
+ },
+ "s648:110": {
+  "src": "70daad9c41",
+  "en": "Now listen, wait like a good girl until I come back, okay?"
+ },
+ "s648:111": {
+  "src": "2ff6cd0c33",
+  "en": "I'd hate to come back with the ships, and find that you'd lost long ago."
+ },
+ "s648:112": {
+  "src": "d92613a8b9",
+  "en": "That's a good answer."
+ },
+ "s648:113": {
+  "src": "c8ff4b26db",
+  "en": "Don't worry, I'll come back to you no matter what."
+ },
+ "s648:114": {
+  "src": "670339c8ad",
+  "en": "I'm happy to hear you say so, but just this once, I'm going alone."
+ },
+ "s648:115": {
+  "src": "75edb922de",
+  "en": "It'll be a pretty hard march. I'm sure that your body couldn't take it."
+ },
+ "s648:116": {
+  "src": "2a5c40a61d",
+  "en": "I know that. ...I'm lonely, too, you know?"
+ },
+ "s648:117": {
+  "src": "3270f9b8fb",
+  "en": "I'll comfort you plenty when I come back, so forgive me, okay?"
+ },
+ "s648:118": {
+  "src": "c3901fb0b5",
+  "en": "I'm off, then. You'll send me off with a smile, won't you, princess?"
+ },
+ "s648:119": {
+  "src": "9a82463099",
+  "en": "Yeah. {c23.k24}, please be safe."
+ },
+ "s648:120": {
+  "src": "f1fe1c1887",
+  "en": "We're counting on you, {c23.k24}."
+ },
+ "s648:121": {
+  "src": "6642508b14",
+  "en": "Yeah, let's meet again in half a month!"
+ },
+ "s648:122": {
+  "src": "dfb5fc5fcb",
+  "en": "Then let's go south from here, too, and set up camp along the coast."
+ },
+ "s648:123": {
+  "src": "797d611d04",
+  "en": "If we can hold that camp for half a month, until {w3} comes back--"
+ },
+ "s648:124": {
+  "src": "e2f576cf05",
+  "en": "then a chance to win will come to us for the first time."
+ },
+ "s648:125": {
+  "src": "62421c56b5",
+  "en": "I understand. Let's go, to the coast."
+ },
+ "s648:126": {
+  "src": "792b6f663f",
+  "en": "Let's go here, and wait for {w3} to come back."
+ }
+}

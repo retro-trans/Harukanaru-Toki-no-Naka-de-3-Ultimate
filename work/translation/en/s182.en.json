@@ -1,0 +1,286 @@
+{
+ "s182:0": {
+  "src": "f02d54aad1",
+  "en": "What did it really say?"
+ },
+ "s182:1": {
+  "src": "fe4d3b1845",
+  "en": "It makes me sad when you hide things from me..."
+ },
+ "s182:2": {
+  "src": "9ff18d4f36",
+  "en": "So it's something that we're not supposed to know."
+ },
+ "s182:3": {
+  "src": "5180c15036",
+  "en": "So this is goodbye to {w47}, too."
+ },
+ "s182:4": {
+  "src": "4eeb023c05",
+  "en": "It would have been nice if we could have stayed a little longer."
+ },
+ "s182:5": {
+  "src": "2a13a33396",
+  "en": "Hold there, wait. You are the party of Lord {w370}, are you not?"
+ },
+ "s182:6": {
+  "src": "419a20f4f0",
+  "en": "Yes, we are. Do you want something from us?"
+ },
+ "s182:7": {
+  "src": "62ad21fd15",
+  "en": "Lord Kajiwara. I have brought you a letter from {w278}."
+ },
+ "s182:8": {
+  "src": "146ed7e008",
+  "en": "Here it is..."
+ },
+ "s182:9": {
+  "src": "d6e947229e",
+  "en": "F-For me...? I wonder why it's addressed to me, and not to {c23.k23}."
+ },
+ "s182:10": {
+  "src": "fc350d6c65",
+  "en": "Is there nothing for me?"
+ },
+ "s182:11": {
+  "src": "07ba72a46c",
+  "en": "No, my lord. I was given only the letter to Lord Kajiwara."
+ },
+ "s182:12": {
+  "src": "fcc0635687",
+  "en": "Now I have delivered it into your hands. Farewell."
+ },
+ "s182:13": {
+  "src": "9fde0c15d0",
+  "en": "H-He was in quite a hurry, wasn't he?"
+ },
+ "s182:14": {
+  "src": "eaa3389a73",
+  "en": "So, {c23.k27}. What does the letter say?"
+ },
+ "s182:15": {
+  "src": "96207dbdac",
+  "en": "Huh...? I have to read it here?"
+ },
+ "s182:16": {
+  "src": "ce8d851c5a",
+  "en": "It may be some urgent matter, after all."
+ },
+ "s182:17": {
+  "src": "add17155f2",
+  "en": "I think you'd better look it over."
+ },
+ "s182:18": {
+  "src": "d1b9100b73",
+  "en": "It may mean that we have to go back to {w47}."
+ },
+ "s182:19": {
+  "src": "5fa66a6f84",
+  "en": "I-I don't think it's anything... that important."
+ },
+ "s182:20": {
+  "src": "93f6e1bd72",
+  "en": "U-Um, let me see..."
+ },
+ "s182:21": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s182:22": {
+  "src": "fb918224ba",
+  "en": "{c23.k27}... Was there bad news in it?"
+ },
+ "s182:23": {
+  "src": "95091e37f1",
+  "en": "N-No... Nothing like that. Nope, not at all."
+ },
+ "s182:24": {
+  "src": "14681053d7",
+  "en": "Then what did it say?"
+ },
+ "s182:25": {
+  "src": "8221fee6ca",
+  "en": "...U-Um..."
+ },
+ "s182:26": {
+  "src": "e446841926",
+  "en": "It's something personal, so I think it might be a bad idea to tell anyone..."
+ },
+ "s182:27": {
+  "src": "4d25f0735e",
+  "en": "Personal? It's rare for {c23.k34} to send a letter like that..."
+ },
+ "s182:28": {
+  "src": "be4f6b8f51",
+  "en": "O-Oh, all right. Keep it a secret that I told you."
+ },
+ "s182:29": {
+  "src": "d81fe6a2cb",
+  "en": "He asked me for a souvenir from {w46}."
+ },
+ "s182:30": {
+  "src": "c98bf405f4",
+  "en": "A souvenir?"
+ },
+ "s182:31": {
+  "src": "aac6ceec01",
+  "en": "It seems that {c23.k35} liked the {w46} souvenir that she bought in {w53}."
+ },
+ "s182:32": {
+  "src": "e2ed4b955d",
+  "en": "So he told me to be sure to bring one when I come back from {w46}..."
+ },
+ "s182:33": {
+  "src": "e90c2bd78f",
+  "en": "...{c23.k34}, asking for a souvenir? I can't believe it..."
+ },
+ "s182:34": {
+  "src": "bedebc538b",
+  "en": "{c23.k34} is human, too, so there must be times like that."
+ },
+ "s182:35": {
+  "src": "53df9b760b",
+  "en": "For all we know, it's a present for {c23.k35}."
+ },
+ "s182:36": {
+  "src": "3bed817252",
+  "en": "Y-Yep, I'm sure that's it..."
+ },
+ "s182:37": {
+  "src": "2d9f042dcb",
+  "en": "I see... {c23.k34} is very kind to {c23.k35}, too."
+ },
+ "s182:38": {
+  "src": "a613f6de93",
+  "en": "We can't stand around here for too long."
+ },
+ "s182:39": {
+  "src": "bac6550f26",
+  "en": "Let's hurry on."
+ },
+ "s182:40": {
+  "src": "bf60c7ce1c",
+  "en": "Phew..."
+ },
+ "s182:41": {
+  "src": "6eed6cfa26",
+  "en": "({c23.k27} is acting strange.)"
+ },
+ "s182:42": {
+  "src": "e66802ae26",
+  "en": "(Is it because of that letter?)"
+ },
+ "s182:43": {
+  "src": "42d7b3a3c7",
+  "en": "{c23.k27}, I'm sorry if I'm wrong."
+ },
+ "s182:44": {
+  "src": "2616bd888e",
+  "en": "But what you said just now... Didn't you make it up?"
+ },
+ "s182:45": {
+  "src": "3ef05a6950",
+  "en": "Oh, h-hahaha. O-Of course not..."
+ },
+ "s182:46": {
+  "src": "73616e2d7e",
+  "en": "*Sigh*... I can't hide it from you, huh...?"
+ },
+ "s182:47": {
+  "src": "e3c88ff20a",
+  "en": "I knew it... You made it up."
+ },
+ "s182:48": {
+  "src": "b67a79a575",
+  "en": "U-Um. Well..."
+ },
+ "s182:49": {
+  "src": "b8769c6e05",
+  "en": "Well?"
+ },
+ "s182:50": {
+  "src": "f8c683d82b",
+  "en": "...It's a secret."
+ },
+ "s182:51": {
+  "src": "b2eb7caa58",
+  "en": "{c23.k27}!"
+ },
+ "s182:52": {
+  "src": "546b8d733c",
+  "en": "Whoa! Sorry, sorry."
+ },
+ "s182:53": {
+  "src": "c981b86fb0",
+  "en": "Um... could you wait for now?"
+ },
+ "s182:54": {
+  "src": "ad9c40904e",
+  "en": "I think the time will come someday... when I have to tell you."
+ },
+ "s182:55": {
+  "src": "12a7a9a7a2",
+  "en": "Okay. It's a promise."
+ },
+ "s182:56": {
+  "src": "e4a4b3c280",
+  "en": "Sorry..."
+ },
+ "s182:57": {
+  "src": "2ad0a2dfac",
+  "en": "But... this is the one thing I can't tell you."
+ },
+ "s182:58": {
+  "src": "67139d982e",
+  "en": "Please understand. ...That's too convenient, isn't it...?"
+ },
+ "s182:59": {
+  "src": "ead71efc64",
+  "en": "But right now, I can't tell you..."
+ },
+ "s182:60": {
+  "src": "16c991d827",
+  "en": "You, of all people..."
+ },
+ "s182:61": {
+  "src": "2431f75274",
+  "en": "..."
+ },
+ "s182:62": {
+  "src": "ca81c7e07b",
+  "en": "Wh-Why do you think that?"
+ },
+ "s182:63": {
+  "src": "37b9d9a32e",
+  "en": "Because you're not someone who tells lies for no reason, {c23.k27}."
+ },
+ "s182:64": {
+  "src": "7fa542f9c6",
+  "en": "I think there must be a reason why you have to lie."
+ },
+ "s182:65": {
+  "src": "c01f4f3a57",
+  "en": "{c23.k21}... But... I... Sorry..."
+ },
+ "s182:66": {
+  "src": "31bbdf2d29",
+  "en": "You don't have to apologize."
+ },
+ "s182:67": {
+  "src": "c459c15607",
+  "en": "I believe that you're not to blame, {c23.k27}."
+ },
+ "s182:68": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s182:69": {
+  "src": "907cfc33c8",
+  "en": "{c23.k21}! {c23.k27}! Did something happen?"
+ },
+ "s182:70": {
+  "src": "2ca6888e39",
+  "en": "Oh, it's nothing. We'll be right there."
+ }
+}

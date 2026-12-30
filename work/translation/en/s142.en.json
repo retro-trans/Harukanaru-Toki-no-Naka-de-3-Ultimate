@@ -1,0 +1,257 @@
+{
+ "s142:0": {
+  "src": "ebf6671494",
+  "en": "{c23.k21}, the camp at {w121} will soon come into view."
+ },
+ "s142:1": {
+  "src": "fdb00651b1",
+  "en": "Okay, let's be careful."
+ },
+ "s142:2": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s142:4": {
+  "src": "bec4538b8e",
+  "en": "Hey, {c23.k37}."
+ },
+ "s142:5": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s142:7": {
+  "src": "348e212d95",
+  "en": "Hey, what's the matter?"
+ },
+ "s142:8": {
+  "src": "8bb5b549e1",
+  "en": "--Oh. Yes, forgive me, {c23.k22}."
+ },
+ "s142:10": {
+  "src": "160bb5bec4",
+  "en": "You haven't said a word for a while now. ...You haven't even put your {w434} away."
+ },
+ "s142:11": {
+  "src": "bb06493b3a",
+  "en": "Is something bothering you?"
+ },
+ "s142:12": {
+  "src": "92b1dadbfc",
+  "en": "--Yes, I have many things to think about..."
+ },
+ "s142:14": {
+  "src": "4bd56bf8d7",
+  "en": "Was it that much of a shock that you trusted the {w245} and they betrayed us?"
+ },
+ "s142:15": {
+  "src": "66308980b0",
+  "en": "A \"shock\"...?"
+ },
+ "s142:16": {
+  "src": "08f96fcc0a",
+  "en": "--Ah. That means to be shaken, does it not? Yes, it certainly is a shock."
+ },
+ "s142:17": {
+  "src": "fc85ed1dc8",
+  "en": "Both that the {w245} betrayed us, and that I was naive enough to trust them...",
+  "drop": [
+   "{w245}"
+  ]
+ },
+ "s142:19": {
+  "src": "1cb832070e",
+  "en": "What's up, {c23.k37}? If you've got something to think about, do it later."
+ },
+ "s142:20": {
+  "src": "b0886e95db",
+  "en": "I know it's a shock that the {w259} were a {w245} trap, but save the moping for after the battle."
+ },
+ "s142:21": {
+  "src": "05af99a201",
+  "en": "You are... right. War tears apart even the trust between people..."
+ },
+ "s142:22": {
+  "src": "d21fab7c93",
+  "en": "Nothing will change if I alone worry over it."
+ },
+ "s142:23": {
+  "src": "a197d289b9",
+  "en": "When both sides withdrew from {w116} at {w52} without fighting..."
+ },
+ "s142:24": {
+  "src": "5cb08a4761",
+  "en": "I hoped that we might not have to fight the {w245}..."
+ },
+ "s142:25": {
+  "src": "a066b1f172",
+  "en": "When they did not pursue us at {w52}..."
+ },
+ "s142:26": {
+  "src": "5cb08a4761",
+  "en": "I hoped that we might not have to fight the {w245}..."
+ },
+ "s142:27": {
+  "src": "3ba2a73545",
+  "en": "I am naive, after all. I must not be fit to be a general."
+ },
+ "s142:29": {
+  "src": "c846c16dbc",
+  "en": "If you're naive, then so am I."
+ },
+ "s142:30": {
+  "src": "608ba8f6e0",
+  "en": "I'm the one who took the idea of {w259} to {c23.k42}."
+ },
+ "s142:31": {
+  "src": "a983816632",
+  "en": "Oh... No, I did not mean to blame you, {c23.k22}..."
+ },
+ "s142:33": {
+  "src": "b85339b5e0",
+  "en": "I know. You were only hoping that the {w259} would work."
+ },
+ "s142:34": {
+  "src": "8d30277c56",
+  "en": "But... that's over. What we've got to think about now is not losing to the {w245} here."
+ },
+ "s142:35": {
+  "src": "9038d7816f",
+  "en": "Lord {w249}... Forgive me."
+ },
+ "s142:36": {
+  "src": "6e0a8a3012",
+  "en": "I bring word! The {w245} army has appeared in the west."
+ },
+ "s142:38": {
+  "src": "16abe8189f",
+  "en": "--The west? Not the cliff in the north?"
+ },
+ "s142:39": {
+  "src": "fa0730c265",
+  "en": "Yes, my lord! They are coming this way from Shioya, in the west."
+ },
+ "s142:41": {
+  "src": "2e5a9be941",
+  "en": "So the ambush is a failure. Guess they're not that stupid."
+ },
+ "s142:42": {
+  "src": "b7bec1cfde",
+  "en": "Let us hurry and call back the men we hid in ambush for the northern cliff."
+ },
+ "s142:44": {
+  "src": "782ef0eec3",
+  "en": "--No. {c18}Even if we call them back, there's no time to form ranks."
+ },
+ "s142:45": {
+  "src": "694efea76e",
+  "en": "{c19}We won't be able to hold off the {w245} when they charge us head-on."
+ },
+ "s142:47": {
+  "src": "0e92bc1f17",
+  "en": "...We pull out. Even if we stay here, we'll lose in the end."
+ },
+ "s142:48": {
+  "src": "7087a280f3",
+  "en": "Do you know that we will lose... without fighting?"
+ },
+ "s142:50": {
+  "src": "82a1791221",
+  "en": "If we don't pull out right now, yeah. If we do, it's only a loss by default."
+ },
+ "s142:51": {
+  "src": "c4116e91b0",
+  "en": "...{c23.k41} and {c23.k40} are at {w269}, right?"
+ },
+ "s142:52": {
+  "src": "31dde2b343",
+  "en": "Yes. {c23.k38} is said to have taken them to {c23.k33}, at the camp in {w269}."
+ },
+ "s142:54": {
+  "src": "f1e6dd5799",
+  "en": "Have them get away to safety offshore. Tell {c23.k33}!"
+ },
+ "s142:55": {
+  "src": "0d481d7a59",
+  "en": "As you command. Then--"
+ },
+ "s142:56": {
+  "src": "5f2e5ad0ae",
+  "en": "Send a messenger to {w269}! Tell them to move {c23.k41} out to sea. Go!"
+ },
+ "s142:57": {
+  "src": "4abd11a6e2",
+  "en": "Yes, my lord!"
+ },
+ "s142:59": {
+  "src": "863aae9b84",
+  "en": "We're pulling out, too. We'll wait for {c23.k41} off {w120}."
+ },
+ "s142:60": {
+  "src": "ba8e7d9d6f",
+  "en": "Tell the men to board the ships at {w120}. Hurry."
+ },
+ "s142:61": {
+  "src": "72a8c2269c",
+  "en": "What's this--?! Have the {w244} abandoned the camp at {w121}?"
+ },
+ "s142:62": {
+  "src": "8aeaad3a1e",
+  "en": "This is the back way into {w53}, so they must have had only a few men ready."
+ },
+ "s142:63": {
+  "src": "1b9c4290f9",
+  "en": "They must have seen that they couldn't hold us off, and withdrawn."
+ },
+ "s142:64": {
+  "src": "18417b6b2b",
+  "en": "They know when to withdraw. They are the enemy, but I must say it was well done."
+ },
+ "s142:65": {
+  "src": "f17a2cd0f6",
+  "en": "Anyway, it looks like we got by without fighting."
+ },
+ "s142:66": {
+  "src": "a8add431bd",
+  "en": "This isn't the end of it."
+ },
+ "s142:67": {
+  "src": "d56cdd0d32",
+  "en": "I hope that our breaking through here will help {c23.k27}..."
+ },
+ "s142:68": {
+  "src": "0185a4d3f9",
+  "en": "I bring word! It seems that {w249}, who was defending this place, has gone east."
+ },
+ "s142:69": {
+  "src": "e7d1d5ae96",
+  "en": "East of {w121} would be..."
+ },
+ "s142:70": {
+  "src": "538a99bed8",
+  "en": "The center of {w53}. Did he go to {w120}, or to {w269}, still farther east...?"
+ },
+ "s142:71": {
+  "src": "07dd1f1022",
+  "en": "According to a {w244} soldier we captured, {w311} is at {w269}."
+ },
+ "s142:72": {
+  "src": "2c2ebf4893",
+  "en": "If {w249} has gone to {w269} to protect {c23.k41}..."
+ },
+ "s142:73": {
+  "src": "e726bda00a",
+  "en": "It'll be rough on {c23.k27}."
+ },
+ "s142:74": {
+  "src": "c7324b97ea",
+  "en": "Even if we break through {w121}, if they beat us back at {w269}, the {w245} lose this battle."
+ },
+ "s142:75": {
+  "src": "a4e9e69d3e",
+  "en": "I won't let that happen. To {w269}-- Let's hurry and back up {c23.k27}."
+ },
+ "s142:76": {
+  "src": "fd8f1b217a",
+  "en": "Let's hurry to {w119} to save Kagetoki."
+ }
+}

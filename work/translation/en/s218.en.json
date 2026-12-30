@@ -1,0 +1,354 @@
+{
+ "s218:0": {
+  "src": "560b444048",
+  "en": "I guess all we can do is search for the {w244}."
+ },
+ "s218:1": {
+  "src": "9cfb3b52ec",
+  "en": "All we can do is tell {c23.k34} how it is."
+ },
+ "s218:2": {
+  "src": "40272b6bd5",
+  "en": "It's no use... The {w244} ships are gone."
+ },
+ "s218:3": {
+  "src": "72193b5f09",
+  "en": "If we put out a ship right now, we might catch up. What do we do?"
+ },
+ "s218:4": {
+  "src": "3f9e138e14",
+  "en": "But... which way should we go?"
+ },
+ "s218:5": {
+  "src": "add0b69cfc",
+  "en": "All we know is that they headed west, isn't it?"
+ },
+ "s218:6": {
+  "src": "66cbfe63cb",
+  "en": "We let them get away, but we did drive the {w244} out of {w55}."
+ },
+ "s218:7": {
+  "src": "ce5adaadbc",
+  "en": "That means the war is over, doesn't it?"
+ },
+ "s218:8": {
+  "src": "b27cc36162",
+  "en": "Well... yep, that's true, but... {c23.k34}, you know..."
+ },
+ "s218:9": {
+  "src": "6991f5311b",
+  "en": "{c23.k34} told us to get hold of the {w263}."
+ },
+ "s218:10": {
+  "src": "e8fa25a0c4",
+  "en": "And we couldn't do that..."
+ },
+ "s218:11": {
+  "src": "1ca18823b7",
+  "en": "This is... a bit of a problem."
+ },
+ "s218:12": {
+  "src": "df43c3b062",
+  "en": "One of the {w263} is already missing."
+ },
+ "s218:13": {
+  "src": "f671bf0134",
+  "en": "We could never have won back all of them, in any case."
+ },
+ "s218:14": {
+  "src": "d7fdca49be",
+  "en": "We couldn't get back the {w263}, but..."
+ },
+ "s218:15": {
+  "src": "2094f27f4d",
+  "en": "{c23.k21}. We can no longer pursue them."
+ },
+ "s218:16": {
+  "src": "718032518e",
+  "en": "We know neither where they have gone, nor what will become of them."
+ },
+ "s218:17": {
+  "src": "03ba5db8d8",
+  "en": "Did we lose too much time with {c23.k33}...?"
+ },
+ "s218:18": {
+  "src": "e2003adc24",
+  "en": "...You're right. If I explain it to {c23.k34}, he should understand."
+ },
+ "s218:19": {
+  "src": "4ccaa87694",
+  "en": "...I guess so."
+ },
+ "s218:20": {
+  "src": "d6f51b375c",
+  "en": "But... I wonder where {w249} went."
+ },
+ "s218:21": {
+  "src": "5e48176420",
+  "en": "There can't be anywhere left for the {w244} to take refuge."
+ },
+ "s218:22": {
+  "src": "e38bffcf7e",
+  "en": "I do not know..."
+ },
+ "s218:23": {
+  "src": "221e2fd16c",
+  "en": "But Lord {w249} must have been preparing for escape for some time."
+ },
+ "s218:24": {
+  "src": "510f5f4193",
+  "en": "They couldn't have gotten away so neatly otherwise."
+ },
+ "s218:25": {
+  "src": "839c649bc0",
+  "en": "{c23.k21}, what will you do?"
+ },
+ "s218:26": {
+  "src": "e1720dfaac",
+  "en": "The fighting is over. There should be nothing to bind {c23.k21} to this land."
+ },
+ "s218:27": {
+  "src": "2bc41cd6ee",
+  "en": "If you can return, then go home to your own world."
+ },
+ "s218:28": {
+  "src": "a20ef5dddb",
+  "en": "{c23.k21}, I can open a path through the gap between the ages now."
+ },
+ "s218:29": {
+  "src": "dd72fc39b5",
+  "en": "{c23.k21} and {c23.k26}. If it is only you two, I can send you home to your own time and space."
+ },
+ "s218:30": {
+  "src": "19dadee3a5",
+  "en": "Huh...? We can go back to our own world?"
+ },
+ "s218:31": {
+  "src": "cd7b96e999",
+  "en": "It is thanks to the {w479}. {c23.k21} sealed so many {w30} that my power grew."
+ },
+ "s218:32": {
+  "src": "866b740250",
+  "en": "I see... I'm glad."
+ },
+ "s218:33": {
+  "src": "36868b4e2d",
+  "en": "But... I'm grateful that we can go home. I'm really happy, but..."
+ },
+ "s218:34": {
+  "src": "535ad61f1e",
+  "en": "...we can't leave {c23.k22} behind..."
+ },
+ "s218:35": {
+  "src": "bb2d4221ea",
+  "en": "You're right..."
+ },
+ "s218:36": {
+  "src": "4bb8e089d5",
+  "en": "I understand. If {c23.k22} wishes to go home, I will send {c23.k22} back to your world, too."
+ },
+ "s218:37": {
+  "src": "9d4af77961",
+  "en": "If that is what my {c23.k21} wishes."
+ },
+ "s218:38": {
+  "src": "d678b6dae2",
+  "en": "Thank you."
+ },
+ "s218:39": {
+  "src": "624ea34b06",
+  "en": "Oh, sorry, {c23.k31}... There's one more thing I'm worried about."
+ },
+ "s218:40": {
+  "src": "57c7f05783",
+  "en": "It's these {w472} that are in all of our bodies... What should we do about them?"
+ },
+ "s218:41": {
+  "src": "f485a314b6",
+  "en": "I want to give them back to the {w464} of this world."
+ },
+ "s218:42": {
+  "src": "ca94aaa9c0",
+  "en": "The {w472} that dwell in the {w480} will turn back in time, into the {w472} of the dragon."
+ },
+ "s218:43": {
+  "src": "1c42c13cef",
+  "en": "When {c23.k21}'s duty is done, the {w480} will be released from theirs, too."
+ },
+ "s218:44": {
+  "src": "3f3edd5668",
+  "en": "When will they turn back into the {w472} of the dragon?"
+ },
+ "s218:45": {
+  "src": "c9eaab3006",
+  "en": "I do not know."
+ },
+ "s218:46": {
+  "src": "0c78319773",
+  "en": "When the {w472} judge that you have been released, and are no longer the {w480}."
+ },
+ "s218:47": {
+  "src": "5d881415d2",
+  "en": "This is a problem... Then there's no telling when I can give them back to the {w464}..."
+ },
+ "s218:48": {
+  "src": "ae91753a08",
+  "en": "Don't worry. When they've turned back into the {w472} of the dragon, I'll return them for you."
+ },
+ "s218:49": {
+  "src": "780160a5b4",
+  "en": "I'm sorry to trouble you. Thank you very much."
+ },
+ "s218:50": {
+  "src": "3534110054",
+  "en": "So we can finally go home to our own world..."
+ },
+ "s218:51": {
+  "src": "9a52905fa1",
+  "en": "Yes. You always wanted to go home, {c23.k26}. Are you happy?"
+ },
+ "s218:52": {
+  "src": "23bda6fe13",
+  "en": "I suppose so. It's a shame that I can't see you turn into a dragon, {c23.k31}, but..."
+ },
+ "s218:53": {
+  "src": "c591fe0579",
+  "en": "{c23.k21}, what about you? Do you have any regrets about going back to your own world?"
+ },
+ "s218:54": {
+  "src": "add2503a60",
+  "en": "Regrets...?"
+ },
+ "s218:55": {
+  "src": "9cb2340b86",
+  "en": "(I wonder if I really don't have any.)"
+ },
+ "s218:56": {
+  "src": "2391e5ed4e",
+  "en": "(I wonder if it's really all right to leave it like this.)"
+ },
+ "s218:57": {
+  "src": "91f12114d4",
+  "en": "(Will {c23.k34} forgive us, without the {w263}...?)"
+ },
+ "s218:58": {
+  "src": "3b126ebaa2",
+  "en": "(Was I able... to save everyone?)"
+ },
+ "s218:59": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s218:60": {
+  "src": "00bb85da79",
+  "en": "N-No. It's nothing."
+ },
+ "s218:61": {
+  "src": "660ca44edd",
+  "en": "It's all right. I'm all right."
+ },
+ "s218:62": {
+  "src": "b235a4e79f",
+  "en": "Please, everyone... stay well."
+ },
+ "s218:63": {
+  "src": "eb54558274",
+  "en": "It'll be lonely when you two are gone."
+ },
+ "s218:64": {
+  "src": "40dc841db9",
+  "en": "The house is going to feel so empty."
+ },
+ "s218:65": {
+  "src": "6416640566",
+  "en": "{c23.k27}, if you say things like that, it'll be hard for them to go."
+ },
+ "s218:66": {
+  "src": "ad0ab35230",
+  "en": "{c23.k21}, you may not need it in your world, but don't neglect your sword practice."
+ },
+ "s218:67": {
+  "src": "2ffc8751be",
+  "en": "We were able to get through such a hard war because you were here."
+ },
+ "s218:68": {
+  "src": "21d8e413bf",
+  "en": "{c23.k21}, {c23.k26}. Thank you, truly. I'm glad that we met you."
+ },
+ "s218:69": {
+  "src": "dedd7c7d88",
+  "en": "A heavenly maiden always goes back to the heavens. Maybe there's no helping it."
+ },
+ "s218:70": {
+  "src": "9fd93ff0f3",
+  "en": "It's a huge loss for this world to have a lovely princess vanish from it, though."
+ },
+ "s218:71": {
+  "src": "0f07add177",
+  "en": "I think that it is... good, that what you have always wished for will come true."
+ },
+ "s218:72": {
+  "src": "e5bb0d889a",
+  "en": "We were always being saved by {c23.k21}, but..."
+ },
+ "s218:73": {
+  "src": "e395bec4d3",
+  "en": "{c23.k21}, this time that I spent as one of your {w480}... is my pride."
+ },
+ "s218:74": {
+  "src": "35a40efdca",
+  "en": "Go home. To the world that is your own."
+ },
+ "s218:75": {
+  "src": "ea9b97e098",
+  "en": "To the {w480}, nothing is more precious than to send you home safely."
+ },
+ "s218:76": {
+  "src": "f667d08dcb",
+  "en": "Yes, {c23.k29}. Thank you for everything."
+ },
+ "s218:77": {
+  "src": "2af0c98770",
+  "en": "Mm."
+ },
+ "s218:78": {
+  "src": "e1f8c50a3c",
+  "en": "Goodbye-- {c23.k21}. Please stay well."
+ },
+ "s218:79": {
+  "src": "09e9c3e137",
+  "en": "--{c23.k21}. Let me give you my blessing."
+ },
+ "s218:80": {
+  "src": "888b103220",
+  "en": "So that you may be happy in your time and space, too."
+ },
+ "s218:81": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s218:82": {
+  "src": "dd27d238e4",
+  "en": "My-- {c23.k21}. Thank you, for all this time."
+ },
+ "s218:83": {
+  "src": "c408de5948",
+  "en": "Goodbye, everyone... Goodbye, my dear world..."
+ },
+ "s218:84": {
+  "src": "8e1ce9380f",
+  "en": "There are things that I couldn't do, and things that I don't know."
+ },
+ "s218:85": {
+  "src": "a7a89b8bb1",
+  "en": "It's not as if I have no regrets, but..."
+ },
+ "s218:86": {
+  "src": "be227c93a9",
+  "en": "There's nothing left for me to do here as the {w477}."
+ },
+ "s218:87": {
+  "src": "981a8464f4",
+  "en": "So... I'll go home now. To my world, where I was born--"
+ }
+}

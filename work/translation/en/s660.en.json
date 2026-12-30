@@ -1,0 +1,866 @@
+{
+ "s660:0": {
+  "src": "fd11fa27a4",
+  "en": "Isn't there any way that you don't have to fight?"
+ },
+ "s660:1": {
+  "src": "b1d90a0373",
+  "en": "So this is what it means for {w48} to join the war."
+ },
+ "s660:2": {
+  "src": "f9a9ddaf22",
+  "en": "Now that it's come to this, let's fight fair and square."
+ },
+ "s660:3": {
+  "src": "bea46c3f74",
+  "en": "Let's go after him!"
+ },
+ "s660:4": {
+  "src": "1dfab8f8d1",
+  "en": "What can I do, I wonder...?"
+ },
+ "s660:5": {
+  "src": "ed64e8cab7",
+  "en": "Maybe it's better to leave him alone."
+ },
+ "s660:6": {
+  "src": "2c2b6fa7f1",
+  "en": "It's no good. We can't win with the strength that we have now..."
+ },
+ "s660:7": {
+  "src": "e376ff671f",
+  "en": "I won't give up! Let's fight again!!"
+ },
+ "s660:8": {
+  "src": "4d10101915",
+  "en": "We can't stay here like this. Let's go to {w56} right away!"
+ },
+ "s660:9": {
+  "src": "66cae52c3b",
+  "en": "We mustn't get impatient. We have to be careful."
+ },
+ "s660:10": {
+  "src": "408b959d69",
+  "en": "It's all right! You and I can definitely beat him, {c23.k24}!"
+ },
+ "s660:11": {
+  "src": "baaf71aa05",
+  "en": "I'm sorry. It's my fault."
+ },
+ "s660:12": {
+  "src": "011c5a45e6",
+  "en": "...{c23.k24}..."
+ },
+ "s660:13": {
+  "src": "06e192ccb7",
+  "en": "I can't forgive them!"
+ },
+ "s660:14": {
+  "src": "1f80c2e4d4",
+  "en": "Let's pay them back double for this."
+ },
+ "s660:15": {
+  "src": "dab8b2add3",
+  "en": "In a war, you really have to read what's behind what's behind, don't you?"
+ },
+ "s660:16": {
+  "src": "55a847bd70",
+  "en": "That was close. I'm really glad that we were saved."
+ },
+ "s660:17": {
+  "src": "8fa6d068ab",
+  "en": "...It seems that the one who guards the {w122} is {c23.k38}."
+ },
+ "s660:18": {
+  "src": "4df6559790",
+  "en": "{c23.k24}, will you... really fight? Your aunt is {c23.k38}'s..."
+ },
+ "s660:19": {
+  "src": "7d578684d4",
+  "en": "Are you one to say that? You've got it worse than me."
+ },
+ "s660:20": {
+  "src": "7f27c97b36",
+  "en": "I have made up my mind. I knew long ago that I would fight the {w244} clan."
+ },
+ "s660:21": {
+  "src": "a15073cc56",
+  "en": "I made up my mind long ago, too."
+ },
+ "s660:22": {
+  "src": "7c4f1ff7f7",
+  "en": "Whatever ties we may have, he's the one we're fighting now-- right?"
+ },
+ "s660:23": {
+  "src": "1f602628e7",
+  "en": "That is a fine resolve."
+ },
+ "s660:24": {
+  "src": "c307c68f39",
+  "en": "Well, even so, the truth is that I didn't want to run into you."
+ },
+ "s660:25": {
+  "src": "f22c4007dc",
+  "en": "...I wonder if my aunt will cry when she hears that I fought you."
+ },
+ "s660:26": {
+  "src": "e15911b94a",
+  "en": "She, too, is a warrior's wife. She must be prepared for it."
+ },
+ "s660:27": {
+  "src": "32ff62f30f",
+  "en": "{c23.k24}, are you related to {c23.k38}?"
+ },
+ "s660:28": {
+  "src": "c2bb4fe5d2",
+  "en": "There isn't. Sadly."
+ },
+ "s660:29": {
+  "src": "7a0f8d69d9",
+  "en": "Now that we've sided with the {w245}, there's nothing for it but to fight here, and win."
+ },
+ "s660:30": {
+  "src": "e02cc3d740",
+  "en": "If we take {w54}, the {w312} will lean over to the {w245} side in one go."
+ },
+ "s660:31": {
+  "src": "241e3b546f",
+  "en": "I am sure that they will."
+ },
+ "s660:32": {
+  "src": "f77fa523f2",
+  "en": "And that is why I will stop you with all my might. Let us begin!"
+ },
+ "s660:33": {
+  "src": "9d5ce72722",
+  "en": "It's not for you to worry about. I'm the one who decided."
+ },
+ "s660:34": {
+  "src": "37badbd006",
+  "en": "And once I've decided, I win."
+ },
+ "s660:35": {
+  "src": "588a807bab",
+  "en": "Now that we have met on the battlefield, I only do my duty as a warrior to the end. Let us begin!"
+ },
+ "s660:36": {
+  "src": "691c377511",
+  "en": "Yeah, once you go out to the battlefield, everyone's prepared for it."
+ },
+ "s660:37": {
+  "src": "d686366cc6",
+  "en": "I left my doubts behind long ago."
+ },
+ "s660:38": {
+  "src": "546a79bc07",
+  "en": "You speak like a full-grown man now. But I shall not go easy on you."
+ },
+ "s660:39": {
+  "src": "52835e9518",
+  "en": "He's so strong..."
+ },
+ "s660:40": {
+  "src": "17975a05a2",
+  "en": "What will you do?"
+ },
+ "s660:41": {
+  "src": "89c40f1772",
+  "en": "Yes, {c23.k21}, if that is your wish, if it is what you want..."
+ },
+ "s660:42": {
+  "src": "6ed0511b46",
+  "en": "So this is the end. Come, strike me down quickly."
+ },
+ "s660:43": {
+  "src": "1f777a6222",
+  "en": "...Understood."
+ },
+ "s660:44": {
+  "src": "54dd0ecc9f",
+  "en": "Oh! W-Wait a minute! You can't, {c23.k23}."
+ },
+ "s660:45": {
+  "src": "82cdcacbfa",
+  "en": "{c23.k34} has ordered it. Captured generals aren't to be killed, but sent to {w47} for {w295}."
+ },
+ "s660:46": {
+  "src": "a6d7254b56",
+  "en": "What? I haven't heard anything about that. {c23.k34} gave an order like that...?"
+ },
+ "s660:47": {
+  "src": "1e4d19b464",
+  "en": "You didn't... know? Well, you see, I'm the {w296}."
+ },
+ "s660:48": {
+  "src": "f20ea0d88c",
+  "en": "Maybe {c23.k34} just forgot to mention it to you..."
+ },
+ "s660:49": {
+  "src": "cb2a0b9e82",
+  "en": "Don't try to comfort me. {c23.k34} trusts you more than me."
+ },
+ "s660:50": {
+  "src": "4034370b7f",
+  "en": "{c18}--That's all there is to it."
+ },
+ "s660:51": {
+  "src": "f4af02cea5",
+  "en": "We are ready to escort the prisoner, my lord."
+ },
+ "s660:52": {
+  "src": "60b5c37104",
+  "en": "{c23.k38}..."
+ },
+ "s660:53": {
+  "src": "1db746534f",
+  "en": "{c23.k21}, there is no need for this to trouble you."
+ },
+ "s660:54": {
+  "src": "e77cb9aaee",
+  "en": "I fought as a warrior. And you answered me as a warrior."
+ },
+ "s660:55": {
+  "src": "0f42dfa3c3",
+  "en": "For one born to a warrior house, it was a good last fight... I am proud of it."
+ },
+ "s660:56": {
+  "src": "34ba75a02c",
+  "en": "--I have one favor to ask of you. Please take this letter to her."
+ },
+ "s660:57": {
+  "src": "b6dc09f8b4",
+  "en": "All right. I'll keep it safe."
+ },
+ "s660:58": {
+  "src": "5448073520",
+  "en": "...Snow...? I took it for petals."
+ },
+ "s660:59": {
+  "src": "0f71cea484",
+  "en": "{c18}\"Benighted on my way, should I take shelter beneath this tree, the blossoms would be my host tonight.\""
+ },
+ "s660:60": {
+  "src": "e85f768dc4",
+  "en": "But spring is still... farther away than I thought."
+ },
+ "s660:61": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s660:62": {
+  "src": "dc0cb145b1",
+  "en": "{c23.k24}..."
+ },
+ "s660:63": {
+  "src": "8984d921df",
+  "en": "...Sorry. I guess even I'm tired out after that."
+ },
+ "s660:64": {
+  "src": "4e7fe40855",
+  "en": "That old man was strong, too..."
+ },
+ "s660:65": {
+  "src": "d0ec486d7a",
+  "en": "Clean up the rest for me, will you?"
+ },
+ "s660:66": {
+  "src": "ffb7911cdb",
+  "en": "I feel like it's the first time I've seen {c23.k24} so down..."
+ },
+ "s660:67": {
+  "src": "80dad59157",
+  "en": "Wait! {c23.k24}!"
+ },
+ "s660:68": {
+  "src": "0b1ddf9a26",
+  "en": "{c23.k21}, won't you go to {c23.k24} for me?"
+ },
+ "s660:69": {
+  "src": "61f4681733",
+  "en": "I'm used to fighting people with ties to {w48} by now."
+ },
+ "s660:70": {
+  "src": "18e144421a",
+  "en": "But it seems that {c23.k24} isn't as calm about it as he makes out."
+ },
+ "s660:71": {
+  "src": "40077a9f5f",
+  "en": "But I don't know what I should say to {c23.k24}."
+ },
+ "s660:72": {
+  "src": "fe53f6a17b",
+  "en": "I'm sure that if it's you, you don't need to say anything. Least of all to {c23.k24} now."
+ },
+ "s660:73": {
+  "src": "352b570a7f",
+  "en": "I understand. There may be nothing I can do, but... I'll go."
+ },
+ "s660:74": {
+  "src": "8852fccad1",
+  "en": "But... are you really sure?"
+ },
+ "s660:75": {
+  "src": "3b57012f34",
+  "en": "...It's on my mind after all. I'll go after him!"
+ },
+ "s660:76": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s660:77": {
+  "src": "1e73fe946d",
+  "en": "Sorry, {c23.k24}. I was worried about you, so I came."
+ },
+ "s660:78": {
+  "src": "931cf56bcd",
+  "en": "{c18}No, I don't mind being chased by a princess. {c19}"
+ },
+ "s660:79": {
+  "src": "a71af71693",
+  "en": "Shall we walk a little?"
+ },
+ "s660:80": {
+  "src": "5257f8e37e",
+  "en": "Let me see..."
+ },
+ "s660:81": {
+  "src": "29bdef58c1",
+  "en": "I'd like to, but it looks like we don't have time to take it slow and be sentimental."
+ },
+ "s660:82": {
+  "src": "dc79d2d564",
+  "en": "--Come on out."
+ },
+ "s660:83": {
+  "src": "0762d0b8bb",
+  "en": "So {c23.k38} couldn't stop you after all."
+ },
+ "s660:84": {
+  "src": "faa490b270",
+  "en": "I was hoping... that you'd come this far, {c23.k21}."
+ },
+ "s660:85": {
+  "src": "b11716b6ec",
+  "en": "{c23.k33}?!"
+ },
+ "s660:86": {
+  "src": "6f110d05dd",
+  "en": "Those are really good eyes..."
+ },
+ "s660:87": {
+  "src": "58ce6c5cfb",
+  "en": "The thrill of battle's made them shine even brighter. You and I are the same kind..."
+ },
+ "s660:88": {
+  "src": "96ce522359",
+  "en": "Good grief... Talk about jumping to conclusions."
+ },
+ "s660:89": {
+  "src": "b8b373616b",
+  "en": "Jumping to conclusions... huh?"
+ },
+ "s660:90": {
+  "src": "efe841358c",
+  "en": "So even one of the {w480} can't see what this woman really is, unless he faces her on the battlefield."
+ },
+ "s660:91": {
+  "src": "203c76009f",
+  "en": "You probably only know the sides of her that look pure, and innocent..."
+ },
+ "s660:92": {
+  "src": "6332a080d2",
+  "en": "Too bad for you. You only know how she looks on the battlefield."
+ },
+ "s660:93": {
+  "src": "e866f6ecd2",
+  "en": "I know all of her, even the cute sides that you couldn't imagine."
+ },
+ "s660:94": {
+  "src": "4d89c7a451",
+  "en": "{c23.k24}?! Geez...!"
+ },
+ "s660:95": {
+  "src": "ad60d728c5",
+  "en": "So? You didn't come all this way just to say that, did you?"
+ },
+ "s660:96": {
+  "src": "87ce79dd0a",
+  "en": "You got in the way of our tryst. If you want to settle things, I'll take you on in return."
+ },
+ "s660:97": {
+  "src": "21f28f677f",
+  "en": "Unfortunately... I'm not in the mood today... Let's save the fun for later."
+ },
+ "s660:98": {
+  "src": "9385d1569a",
+  "en": "The stage was set long ago."
+ },
+ "s660:99": {
+  "src": "6722816f97",
+  "en": "{w56} is beautiful at sunset... The sky shines red, the color of blood. It's a stage that suits you..."
+ },
+ "s660:100": {
+  "src": "3a2b76230e",
+  "en": "And if I say that I won't go?"
+ },
+ "s660:101": {
+  "src": "c60d1b05c3",
+  "en": "You'll come. You want to stop {w30} from being made, don't you?"
+ },
+ "s660:102": {
+  "src": "067f1e1a29",
+  "en": "If you want to settle things with the {w244}, you'll have to come..."
+ },
+ "s660:103": {
+  "src": "199b6046f8",
+  "en": "{c23.k36}-- Lord Kiyomori is waiting for you, too."
+ },
+ "s660:104": {
+  "src": "95e7ad688a",
+  "en": "{c23.k36}?"
+ },
+ "s660:105": {
+  "src": "67fa576015",
+  "en": "I'm looking forward to it. See you..."
+ },
+ "s660:106": {
+  "src": "f7acaf3964",
+  "en": "Wait!"
+ },
+ "s660:107": {
+  "src": "2a2e1342ba",
+  "en": "{c23.k36} should've died long ago, but..."
+ },
+ "s660:108": {
+  "src": "c5e553b292",
+  "en": "with this many {w30} around, it wouldn't be strange if Kiyomori were here, too."
+ },
+ "s660:109": {
+  "src": "51e695b827",
+  "en": "Sorry, {w252}..."
+ },
+ "s660:110": {
+  "src": "1826a2c71b",
+  "en": "You've got no tact. You were really in the way."
+ },
+ "s660:111": {
+  "src": "ac417a2831",
+  "en": "Well, never mind. You've got something to report, right?"
+ },
+ "s660:112": {
+  "src": "1b99b10f49",
+  "en": "We caught some {w244} generals!"
+ },
+ "s660:113": {
+  "src": "13a76e5ec0",
+  "en": "It looks like the enemy's gathering at {w56}."
+ },
+ "s660:114": {
+  "src": "b889b2abaa",
+  "en": "Oh...? I see."
+ },
+ "s660:115": {
+  "src": "282057f14d",
+  "en": "Hm? What is it-- Is there something else?"
+ },
+ "s660:116": {
+  "src": "893e45151b",
+  "en": "Well... these guys say that Kiyomori's come back to life."
+ },
+ "s660:117": {
+  "src": "04ea58b379",
+  "en": "Hmm. There are this many {w30} swarming around, after all."
+ },
+ "s660:118": {
+  "src": "7cc55b1b1c",
+  "en": "Of course the {w249} wouldn't be the only one who came back to life."
+ },
+ "s660:119": {
+  "src": "a0193fdc99",
+  "en": "So {c23.k36} is leading the {w244}."
+ },
+ "s660:120": {
+  "src": "37ad436ba6",
+  "en": "\"In war, speed is everything\"... huh? I'm with you there."
+ },
+ "s660:121": {
+  "src": "7ff2e31791",
+  "en": "You're right. He's a tough opponent, that's for sure."
+ },
+ "s660:122": {
+  "src": "0ea9376911",
+  "en": "Yeah, victory suits you. And me, too."
+ },
+ "s660:123": {
+  "src": "a8d1d0f9de",
+  "en": "({c23.k24} seems to have cheered up a little.)"
+ },
+ "s660:125": {
+  "src": "903a9a143b",
+  "en": "Hey, {w252} of {w48}!"
+ },
+ "s660:126": {
+  "src": "855d948832",
+  "en": "Hey, {w264}."
+ },
+ "s660:127": {
+  "src": "dbc62e7e40",
+  "en": "We could win thanks to what the {w264} told us about the {w375}."
+ },
+ "s660:128": {
+  "src": "4f76685c8b",
+  "en": "You have my thanks."
+ },
+ "s660:130": {
+  "src": "d60c59cc6a",
+  "en": "This much is nothing."
+ },
+ "s660:131": {
+  "src": "6e6f9f09c9",
+  "en": "Never mind that, we caught one of the enemy generals out at sea. We've got him on our ship now."
+ },
+ "s660:132": {
+  "src": "3861c26607",
+  "en": "That general... It couldn't be {c23.k33}?"
+ },
+ "s660:134": {
+  "src": "e48b9b72e6",
+  "en": "We can't tell who he is."
+ },
+ "s660:135": {
+  "src": "9c29683d4f",
+  "en": "But if we hand him over to the Genji, they'll send him off to Kamakura right away..."
+ },
+ "s660:136": {
+  "src": "fef7108b08",
+  "en": "I thought you might want to get something out of him before that."
+ },
+ "s660:137": {
+  "src": "8a6c419f15",
+  "en": "I see... All right. Let's go and see, {c23.k21}."
+ },
+ "s660:139": {
+  "src": "937e5f0b20",
+  "en": "Hehe... Then get on this ship. I'll show you the way."
+ },
+ "s660:140": {
+  "src": "60f797bb04",
+  "en": "So? Where's this {w244} general?"
+ },
+ "s660:142": {
+  "src": "56b930ee76",
+  "en": "Now, get them!"
+ },
+ "s660:143": {
+  "src": "fb0118f7e4",
+  "en": "Whoa!!"
+ },
+ "s660:144": {
+  "src": "b947d1f507",
+  "en": "You guys...!"
+ },
+ "s660:146": {
+  "src": "7a54f2bbac",
+  "en": "Whoa, hold it! Don't you care what happens to this woman?"
+ },
+ "s660:148": {
+  "src": "cbea4ac497",
+  "en": "That story about a {w244} general was a barefaced lie."
+ },
+ "s660:149": {
+  "src": "fd2cac35ac",
+  "en": "If we do away with the head of {w48}, and go over to the {w244}, we'll get a fat reward!"
+ },
+ "s660:150": {
+  "src": "e4ae753d2a",
+  "en": "If you value this woman's life, let us chain you up nice and quiet!"
+ },
+ "s660:151": {
+  "src": "74989c03bb",
+  "en": "You've got no class. Is it that much fun to put on a villain's face?"
+ },
+ "s660:153": {
+  "src": "4749e3129d",
+  "en": "That's enough of your lip, {w386}."
+ },
+ "s660:154": {
+  "src": "d60efb11c8",
+  "en": "...Tch..."
+ },
+ "s660:155": {
+  "src": "548334ece8",
+  "en": "Don't listen to them! These people don't mean to keep their promise anyway!"
+ },
+ "s660:156": {
+  "src": "a0ba754e7f",
+  "en": "Maybe so. But..."
+ },
+ "s660:157": {
+  "src": "f60f3a2025",
+  "en": "I'm not so clever that I could abandon the woman I love, and run away."
+ },
+ "s660:158": {
+  "src": "db06387d73",
+  "en": "{c23.k24}!"
+ },
+ "s660:160": {
+  "src": "dad4601c2c",
+  "en": "Serves you right, {w252} of {w48}."
+ },
+ "s660:161": {
+  "src": "9c4644e701",
+  "en": "Tied up this tight, you can't get away anymore."
+ },
+ "s660:163": {
+  "src": "444c4e9b1c",
+  "en": "Even if we go over to the {w245} now, we won't get any of the cream."
+ },
+ "s660:164": {
+  "src": "edf3e1fc70",
+  "en": "It's a real windfall if Kumano goes downhill here."
+ },
+ "s660:166": {
+  "src": "740eb07c22",
+  "en": "We'll give you the woman back, then. Here you go!"
+ },
+ "s660:168": {
+  "src": "692cfc48f3",
+  "en": "So long! Burn up with your ship. Gahahaha!"
+ },
+ "s660:169": {
+  "src": "00453c33b8",
+  "en": "Oh, no, there's a fire--"
+ },
+ "s660:170": {
+  "src": "809d02bbb0",
+  "en": "Tch, they were so kind as to tie me up good and tight before they left."
+ },
+ "s660:171": {
+  "src": "ea59d24009",
+  "en": "It's no good... I don't think that my sword can cut this chain..."
+ },
+ "s660:172": {
+  "src": "483ec203c6",
+  "en": "Huh? The {w264} are the ones to blame, right?"
+ },
+ "s660:173": {
+  "src": "264c729218",
+  "en": "You're the last one who should apologize. Lift up your face."
+ },
+ "s660:174": {
+  "src": "3c7d4f1877",
+  "en": "Silly... Don't cry. I can't wipe away your tears now, you know."
+ },
+ "s660:175": {
+  "src": "9611aff32f",
+  "en": "I told you, don't worry. They've gone far enough by now, right?"
+ },
+ "s660:176": {
+  "src": "48314b561e",
+  "en": "There we go..."
+ },
+ "s660:177": {
+  "src": "50954b334d",
+  "en": "What?! You got out of the chains?!"
+ },
+ "s660:178": {
+  "src": "c790fb223a",
+  "en": "Hehe, how about it? What do you think of my great escape trick?"
+ },
+ "s660:179": {
+  "src": "a40c374d1c",
+  "en": "You're amazing, {c23.k24}."
+ },
+ "s660:180": {
+  "src": "fb969c994f",
+  "en": "All right! That's all I needed to hear. Then let's jump into the sea."
+ },
+ "s660:181": {
+  "src": "8ea2c4fbc3",
+  "en": "Relax. I'll take you to shore."
+ },
+ "s660:182": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s660:183": {
+  "src": "4ef94bb00f",
+  "en": "{c23.k24}?"
+ },
+ "s660:184": {
+  "src": "b392e0fb7f",
+  "en": "In this battle... we tricked the enemy by spreading false information."
+ },
+ "s660:185": {
+  "src": "5669075170",
+  "en": "But the enemy did the opposite, and trapped us by giving us true information."
+ },
+ "s660:186": {
+  "src": "921f6ab28b",
+  "en": "They were far better at it than us."
+ },
+ "s660:187": {
+  "src": "64c6eef17b",
+  "en": "We won on the battlefield, but we were about to lose the war."
+ },
+ "s660:188": {
+  "src": "4d97d99b4c",
+  "en": "They even meant to sacrifice {c23.k38} to bury us."
+ },
+ "s660:189": {
+  "src": "5fe2ef56fc",
+  "en": "...I couldn't read that. I'm really naive, too."
+ },
+ "s660:190": {
+  "src": "e550c3c533",
+  "en": "{c18}They've got me good."
+ },
+ "s660:191": {
+  "src": "e7a39637c6",
+  "en": "The guys from {w302} don't have the brains to come up with this. --The {w244} put them up to it. {c19}"
+ },
+ "s660:192": {
+  "src": "efde01d980",
+  "en": "Yeah, I think that it was a trap of the {w244}, too."
+ },
+ "s660:193": {
+  "src": "613dac5926",
+  "en": "You're right. It's not like me to go on losing."
+ },
+ "s660:194": {
+  "src": "ce2221ec4c",
+  "en": "I've learned that well now."
+ },
+ "s660:195": {
+  "src": "02eebc73f3",
+  "en": "Yeah, I guess I should say, \"Thank you for the lesson.\""
+ },
+ "s660:196": {
+  "src": "f542343a8a",
+  "en": "While we're at it, maybe I'll give them plenty of thanks, too."
+ },
+ "s660:197": {
+  "src": "deaf350bdc",
+  "en": "Yeah, I'm glad that I didn't have to make you cry."
+ },
+ "s660:198": {
+  "src": "23126d2184",
+  "en": "Your tears are beautiful, like pearls, but a smile like a flower suits you better."
+ },
+ "s660:199": {
+  "src": "8dc9c0b328",
+  "en": "I'll have to give a painful punishment to those who'd scatter such a lovely flower."
+ },
+ "s660:200": {
+  "src": "812cd24cc7",
+  "en": "I can't forgive them for putting you in danger, after all."
+ },
+ "s660:201": {
+  "src": "a456ec8132",
+  "en": "Shall we give them a taste of the anger of {w253} {w300}?"
+ },
+ "s660:202": {
+  "src": "139436a97e",
+  "en": "Let's go to {w56}, {c23.k24}. To settle things."
+ },
+ "s660:203": {
+  "src": "0dc1b10c9c",
+  "en": "Of course. Now, let's go, {c23.k21}."
+ },
+ "s660:204": {
+  "src": "45f47e7de1",
+  "en": "Damn it! If only I'd learned how to slip out even when I'm tied up..."
+ },
+ "s660:205": {
+  "src": "58f655f071",
+  "en": "...Ngh!"
+ },
+ "s660:206": {
+  "src": "319e6b14de",
+  "en": "This is bad. Throw that board over there into the sea!"
+ },
+ "s660:207": {
+  "src": "0e4b180558",
+  "en": "Hold on to it, and get as far away from the ship as you can!!"
+ },
+ "s660:208": {
+  "src": "f2031a3ac4",
+  "en": "I could never do that!"
+ },
+ "s660:209": {
+  "src": "b23c70fe7d",
+  "en": "I can't leave you here, {c23.k24}!"
+ },
+ "s660:210": {
+  "src": "e63629ddc4",
+  "en": "I see. That makes me happy."
+ },
+ "s660:211": {
+  "src": "69acc2b596",
+  "en": "Usually, I could say that I wouldn't mind dying, as long as I'm with you, but..."
+ },
+ "s660:212": {
+  "src": "c0e844aa1a",
+  "en": "But no."
+ },
+ "s660:213": {
+  "src": "98469b4a68",
+  "en": "{c23.k24}..."
+ },
+ "s660:214": {
+  "src": "3b377e5b84",
+  "en": "Go! Quickly!"
+ },
+ "s660:215": {
+  "src": "bdc729b4a5",
+  "en": "That's right, step back like that. Good..."
+ },
+ "s660:216": {
+  "src": "459373c655",
+  "en": "But I..."
+ },
+ "s660:217": {
+  "src": "5fafa36e0d",
+  "en": "{c23.k21}, don't you give up on life just because you'll never find a better man than me."
+ },
+ "s660:218": {
+  "src": "4a847a114f",
+  "en": "You have to live on, no matter what."
+ },
+ "s660:219": {
+  "src": "2c1a37016a",
+  "en": "Now, jump into the sea. I'm sure that you can swim to shore."
+ },
+ "s660:220": {
+  "src": "381258ab3a",
+  "en": "No, I--"
+ },
+ "s660:221": {
+  "src": "f4ff40d60a",
+  "en": "Don't look back, just head straight for land. Go!"
+ },
+ "s660:222": {
+  "src": "bcf677adf6",
+  "en": "Even if we parted like that, maybe Hinoe would come back to me..."
+ },
+ "s660:223": {
+  "src": "b15b84cdec",
+  "en": "I couldn't let go of that feeling, and I waited all that time on the beach."
+ },
+ "s660:224": {
+  "src": "0eb88286b5",
+  "en": "If he came back with that smile, and said, \"I fooled you,\" I'd get mad, and tell him, \"That's mean.\""
+ },
+ "s660:225": {
+  "src": "b1343b47b7",
+  "en": "But... Hinoe never came back."
+ },
+ "s660:226": {
+  "src": "f436a1edc1",
+  "en": "{c23.k24}... Is there really no way to save him? Even if I can't cut those chains..."
+ },
+ "s660:227": {
+  "src": "28de814519",
+  "en": "is there really... no way for him to slip out of his \"bonds,\" I wonder...?"
+ }
+}

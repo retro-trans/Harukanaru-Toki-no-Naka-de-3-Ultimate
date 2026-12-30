@@ -1,0 +1,1098 @@
+{
+ "s007:0": {
+  "src": "89bf5a30e0",
+  "en": "What should we do for Christmas?"
+ },
+ "s007:1": {
+  "src": "7e65d1d8a6",
+  "en": "Where should we go for our first shrine visit?"
+ },
+ "s007:2": {
+  "src": "22003bc2f4",
+  "en": "I'd love to take a trip somewhere while we can."
+ },
+ "s007:3": {
+  "src": "d06851e61d",
+  "en": "Let's laze around at the kotatsu and eat mandarins."
+ },
+ "s007:4": {
+  "src": "7c1717ef2a",
+  "en": "This year I want a buche de Noel for the cake."
+ },
+ "s007:5": {
+  "src": "feb1c7b982",
+  "en": "I wonder what color ribbon to put on the presents."
+ },
+ "s007:6": {
+  "src": "ab6e96eda5",
+  "en": "The party's fun, but getting ready for it is so much work."
+ },
+ "s007:7": {
+  "src": "6276d097dc",
+  "en": "For a first shrine visit in {w47}, it's got to be {w78}."
+ },
+ "s007:8": {
+  "src": "cd2892df60",
+  "en": "Maybe I'll go see the first sunrise at {w73}."
+ },
+ "s007:9": {
+  "src": "27bcb2dd22",
+  "en": "Hey, let's go to the shrine near our houses."
+ },
+ "s007:10": {
+  "src": "b0c117d7ea",
+  "en": "I want to go to an island down south and see a beautiful ocean."
+ },
+ "s007:11": {
+  "src": "537e44fba1",
+  "en": "Skiing would be nice. It feels so good."
+ },
+ "s007:12": {
+  "src": "3c1962a0fa",
+  "en": "I want to go somewhere far away, somewhere I've never been."
+ },
+ "s007:13": {
+  "src": "96dfcd35a9",
+  "en": "I want to catch up on all those shows I recorded, too."
+ },
+ "s007:14": {
+  "src": "4ad2451b39",
+  "en": "Kotatsu are so retro. I always end up dozing off in one."
+ },
+ "s007:15": {
+  "src": "e749ca256a",
+  "en": "Isn't it kind of nice when the mandarins still have their leaves on?"
+ },
+ "s007:16": {
+  "src": "d501aa312c",
+  "en": "I think it was classical literature."
+ },
+ "s007:17": {
+  "src": "5ebde7eab9",
+  "en": "Wasn't it Japanese history?"
+ },
+ "s007:18": {
+  "src": "b8be87ad9d",
+  "en": "I'm pretty sure it was geography."
+ },
+ "s007:19": {
+  "src": "cd254c8f7d",
+  "en": "Oh, maybe it was self-study."
+ },
+ "s007:20": {
+  "src": "53b3abc499",
+  "en": "It was about something from around eight hundred years ago, right?"
+ },
+ "s007:21": {
+  "src": "79178e7cca",
+  "en": "I think it's the story that starts, \"The bells of Gion monastery...\""
+ },
+ "s007:22": {
+  "src": "6ce88ae0d1",
+  "en": "It's the one where the {w244} lose to the {w245} and get wiped out, right?"
+ },
+ "s007:23": {
+  "src": "3863336247",
+  "en": "I think we got up to where the {w245} and the {w244} fight."
+ },
+ "s007:24": {
+  "src": "6cc14146ce",
+  "en": "Did we get to where {w11} founds the {w376}?"
+ },
+ "s007:25": {
+  "src": "84cca5c289",
+  "en": "...{c23.k22}, are you taking notes?"
+ },
+ "s007:26": {
+  "src": "fc88d5f437",
+  "en": "It was about the {w51}, right? The one that runs south of Kyoto?"
+ },
+ "s007:27": {
+  "src": "03e3822bd1",
+  "en": "It was about Kobe. They say it used to be called {w53}."
+ },
+ "s007:28": {
+  "src": "4274dcd9ed",
+  "en": "It was about the Kii Peninsula. {w48} is a World Heritage Site, you know."
+ },
+ "s007:29": {
+  "src": "5e41a81a69",
+  "en": "Let's go practice for the ball game tournament."
+ },
+ "s007:30": {
+  "src": "1472f33d4d",
+  "en": "Perfect timing. Let's hurry up and eat our lunches."
+ },
+ "s007:31": {
+  "src": "efd4cd68e9",
+  "en": "Want to go laze around in the sun somewhere?"
+ },
+ "s007:32": {
+  "src": "d501aa312c",
+  "en": "I think it was classical literature."
+ },
+ "s007:33": {
+  "src": "5ebde7eab9",
+  "en": "Wasn't it Japanese history?"
+ },
+ "s007:34": {
+  "src": "b8be87ad9d",
+  "en": "I'm pretty sure it was geography."
+ },
+ "s007:35": {
+  "src": "81d880fb1a",
+  "en": "Oh, maybe it was self-study."
+ },
+ "s007:36": {
+  "src": "53b3abc499",
+  "en": "It was about something from around eight hundred years ago, right?"
+ },
+ "s007:37": {
+  "src": "79178e7cca",
+  "en": "I think it's the story that starts, \"The bells of Gion monastery...\""
+ },
+ "s007:38": {
+  "src": "6ce88ae0d1",
+  "en": "It's the one where the {w244} lose to the {w245} and get wiped out, right?"
+ },
+ "s007:39": {
+  "src": "3863336247",
+  "en": "I think we got up to where the {w245} and the {w244} fight."
+ },
+ "s007:40": {
+  "src": "6cc14146ce",
+  "en": "Did we get to where {w11} founds the {w376}?"
+ },
+ "s007:41": {
+  "src": "84cca5c289",
+  "en": "...{c23.k22}, are you taking notes?"
+ },
+ "s007:42": {
+  "src": "a8612bf2f4",
+  "en": "It was about the {w51}. The one that runs south of Kyoto, right?"
+ },
+ "s007:43": {
+  "src": "03e3822bd1",
+  "en": "It was about Kobe. They say it used to be called {w53}."
+ },
+ "s007:44": {
+  "src": "4274dcd9ed",
+  "en": "It was about the Kii Peninsula. {w48} is a World Heritage Site, you know."
+ },
+ "s007:45": {
+  "src": "5e41a81a69",
+  "en": "Let's go practice for the ball game tournament."
+ },
+ "s007:46": {
+  "src": "1472f33d4d",
+  "en": "Perfect timing. Let's hurry up and eat our lunches."
+ },
+ "s007:47": {
+  "src": "efd4cd68e9",
+  "en": "Want to go laze around in the sun somewhere?"
+ },
+ "s007:48": {
+  "src": "d501aa312c",
+  "en": "I think it was classical literature."
+ },
+ "s007:49": {
+  "src": "5ebde7eab9",
+  "en": "Wasn't it Japanese history?"
+ },
+ "s007:50": {
+  "src": "b8be87ad9d",
+  "en": "I'm pretty sure it was geography."
+ },
+ "s007:51": {
+  "src": "81d880fb1a",
+  "en": "Oh, maybe it was self-study."
+ },
+ "s007:52": {
+  "src": "53b3abc499",
+  "en": "It was about something from around eight hundred years ago, right?"
+ },
+ "s007:53": {
+  "src": "79178e7cca",
+  "en": "I think it's the story that starts, \"The bells of Gion monastery...\""
+ },
+ "s007:54": {
+  "src": "6ce88ae0d1",
+  "en": "It's the one where the {w244} lose to the {w245} and get wiped out, right?"
+ },
+ "s007:55": {
+  "src": "3863336247",
+  "en": "I think we got up to where the {w245} and the {w244} fight."
+ },
+ "s007:56": {
+  "src": "6cc14146ce",
+  "en": "Did we get to where {w11} founds the {w376}?"
+ },
+ "s007:57": {
+  "src": "84cca5c289",
+  "en": "...{c23.k22}, are you taking notes?"
+ },
+ "s007:58": {
+  "src": "a8612bf2f4",
+  "en": "It was about the {w51}. The one that runs south of Kyoto, right?"
+ },
+ "s007:59": {
+  "src": "03e3822bd1",
+  "en": "It was about Kobe. They say it used to be called {w53}."
+ },
+ "s007:60": {
+  "src": "4274dcd9ed",
+  "en": "It was about the Kii Peninsula. {w48} is a World Heritage Site, you know."
+ },
+ "s007:61": {
+  "src": "5e41a81a69",
+  "en": "Let's go practice for the ball game tournament."
+ },
+ "s007:62": {
+  "src": "1472f33d4d",
+  "en": "Perfect timing. Let's hurry up and eat our lunches."
+ },
+ "s007:63": {
+  "src": "efd4cd68e9",
+  "en": "Want to go laze around in the sun somewhere?"
+ },
+ "s007:64": {
+  "src": "d501aa312c",
+  "en": "I think it was classical literature."
+ },
+ "s007:65": {
+  "src": "5ebde7eab9",
+  "en": "Wasn't it Japanese history?"
+ },
+ "s007:66": {
+  "src": "b8be87ad9d",
+  "en": "I'm pretty sure it was geography."
+ },
+ "s007:67": {
+  "src": "81d880fb1a",
+  "en": "Oh, maybe it was self-study."
+ },
+ "s007:68": {
+  "src": "53b3abc499",
+  "en": "It was about something from around eight hundred years ago, right?"
+ },
+ "s007:69": {
+  "src": "79178e7cca",
+  "en": "I think it's the story that starts, \"The bells of Gion monastery...\""
+ },
+ "s007:70": {
+  "src": "6ce88ae0d1",
+  "en": "It's the one where the {w244} lose to the {w245} and get wiped out, right?"
+ },
+ "s007:71": {
+  "src": "3863336247",
+  "en": "I think we got up to where the {w245} and the {w244} fight."
+ },
+ "s007:72": {
+  "src": "6cc14146ce",
+  "en": "Did we get to where {w11} founds the {w376}?"
+ },
+ "s007:73": {
+  "src": "84cca5c289",
+  "en": "...{c23.k22}, are you taking notes?"
+ },
+ "s007:74": {
+  "src": "a8612bf2f4",
+  "en": "It was about the {w51}. The one that runs south of Kyoto, right?"
+ },
+ "s007:75": {
+  "src": "03e3822bd1",
+  "en": "It was about Kobe. They say it used to be called {w53}."
+ },
+ "s007:76": {
+  "src": "4274dcd9ed",
+  "en": "It was about the Kii Peninsula. {w48} is a World Heritage Site, you know."
+ },
+ "s007:77": {
+  "src": "5e41a81a69",
+  "en": "Let's go practice for the ball game tournament."
+ },
+ "s007:78": {
+  "src": "1472f33d4d",
+  "en": "Perfect timing. Let's hurry up and eat our lunches."
+ },
+ "s007:79": {
+  "src": "efd4cd68e9",
+  "en": "Want to go laze around in the sun somewhere?"
+ },
+ "s007:80": {
+  "src": "d501aa312c",
+  "en": "I think it was classical literature."
+ },
+ "s007:81": {
+  "src": "5ebde7eab9",
+  "en": "Wasn't it Japanese history?"
+ },
+ "s007:82": {
+  "src": "b8be87ad9d",
+  "en": "I'm pretty sure it was geography."
+ },
+ "s007:83": {
+  "src": "81d880fb1a",
+  "en": "Oh, maybe it was self-study."
+ },
+ "s007:84": {
+  "src": "53b3abc499",
+  "en": "It was about something from around eight hundred years ago, right?"
+ },
+ "s007:85": {
+  "src": "79178e7cca",
+  "en": "I think it's the story that starts, \"The bells of Gion monastery...\""
+ },
+ "s007:86": {
+  "src": "6ce88ae0d1",
+  "en": "It's the one where the {w244} lose to the {w245} and get wiped out, right?"
+ },
+ "s007:87": {
+  "src": "3863336247",
+  "en": "I think we got up to where the {w245} and the {w244} fight."
+ },
+ "s007:88": {
+  "src": "6cc14146ce",
+  "en": "Did we get to where {w11} founds the {w376}?"
+ },
+ "s007:89": {
+  "src": "c1bfb51bd4",
+  "en": "...{c23.k22}, are you taking notes?"
+ },
+ "s007:90": {
+  "src": "a8612bf2f4",
+  "en": "It was about the {w51}. The one that runs south of Kyoto, right?"
+ },
+ "s007:91": {
+  "src": "03e3822bd1",
+  "en": "It was about Kobe. They say it used to be called {w53}."
+ },
+ "s007:92": {
+  "src": "4274dcd9ed",
+  "en": "It was about the Kii Peninsula. {w48} is a World Heritage Site, you know."
+ },
+ "s007:93": {
+  "src": "5e41a81a69",
+  "en": "Let's go practice for the ball game tournament."
+ },
+ "s007:94": {
+  "src": "1472f33d4d",
+  "en": "Perfect timing. Let's hurry up and eat our lunches."
+ },
+ "s007:95": {
+  "src": "efd4cd68e9",
+  "en": "Want to go laze around in the sun somewhere?"
+ },
+ "s007:96": {
+  "src": "e8e4a9842c",
+  "en": "December 10th. {w47}"
+ },
+ "s007:97": {
+  "src": "465cf92962",
+  "en": "Phew... That's physics finally over for today. I could barely stay awake."
+ },
+ "s007:98": {
+  "src": "d1b6ba48c0",
+  "en": "Zzz... Zzz..."
+ },
+ "s007:99": {
+  "src": "58c44f8e00",
+  "en": "And here's someone who's out like a light."
+ },
+ "s007:100": {
+  "src": "427dba6c3f",
+  "en": "{c23.k22}, the bell already rang. Come on."
+ },
+ "s007:101": {
+  "src": "c37eeb6c2f",
+  "en": "Mmgh..."
+ },
+ "s007:102": {
+  "src": "607d42eb55",
+  "en": "*yawn* What, is it break time already?"
+ },
+ "s007:103": {
+  "src": "b29312e8a0",
+  "en": "He didn't even notice..."
+ },
+ "s007:104": {
+  "src": "a748af78f4",
+  "en": "Left alone, he'd probably sleep right through till school lets out."
+ },
+ "s007:105": {
+  "src": "5c07ad8d33",
+  "en": "Maybe so. In that case, wake me up on your way home."
+ },
+ "s007:106": {
+  "src": "626995fb03",
+  "en": "Whaaat?"
+ },
+ "s007:107": {
+  "src": "a5a9ade6e7",
+  "en": "It's a real lifesaver, having such a reliable childhood friend in the next seat."
+ },
+ "s007:108": {
+  "src": "7ff0ed5889",
+  "en": "Honestly... You always know just what to say, don't you?"
+ },
+ "s007:109": {
+  "src": "4a40686cca",
+  "en": "But for someone who sleeps all the time, {c23.k22}, you sure get good test scores."
+ },
+ "s007:110": {
+  "src": "1085cef7b6",
+  "en": "I've got a real knack for guessing what's on the test."
+ },
+ "s007:111": {
+  "src": "ea172cd183",
+  "en": "Well, if worst comes to worst, I'll teach you."
+ },
+ "s007:112": {
+  "src": "22bca1154c",
+  "en": "Maybe I'll take you up on that. Once finals are over, I want to have a fun winter break."
+ },
+ "s007:113": {
+  "src": "02eebac031",
+  "en": "We're all having a party again this year, right?"
+ },
+ "s007:114": {
+  "src": "5357304172",
+  "en": "We're all going to the shrine together again this year, right?"
+ },
+ "s007:115": {
+  "src": "2b553226c3",
+  "en": "Once we're third-years next year, we'll be busy. If we're going to go, it's now or never."
+ },
+ "s007:116": {
+  "src": "86b9d15058",
+  "en": "And your mom just gave us a whole pile of mandarins, too."
+ },
+ "s007:117": {
+  "src": "46147f5e65",
+  "en": "Right now we're on... the {w744}, was it?"
+ },
+ "s007:118": {
+  "src": "b04c6d3876",
+  "en": "I think last time we'd just finished the Heian period..."
+ },
+ "s007:119": {
+  "src": "0f65de49d1",
+  "en": "Umm, last time, I think we..."
+ },
+ "s007:120": {
+  "src": "a57a2f9a43",
+  "en": "Yay! What should we do?"
+ },
+ "s007:121": {
+  "src": "dd1ff1fe56",
+  "en": "Boosh doh no what?"
+ },
+ "s007:122": {
+  "src": "367cd7fb8a",
+  "en": "You don't know what that is, {c23.k22}?"
+ },
+ "s007:123": {
+  "src": "931b697a07",
+  "en": "It's the cake that looks like a log. Like a tree stump."
+ },
+ "s007:124": {
+  "src": "459821020d",
+  "en": "Oh, that chocolate thing."
+ },
+ "s007:125": {
+  "src": "945a3c938d",
+  "en": "They make them with whipped cream, too. And ones decorated with berries."
+ },
+ "s007:126": {
+  "src": "24c923cff8",
+  "en": "Huh. You sure know a lot about it."
+ },
+ "s007:127": {
+  "src": "e9435a93e5",
+  "en": "I do love cake. I only handle the eating part, though."
+ },
+ "s007:128": {
+  "src": "63f8a8c911",
+  "en": "There you go again, agonizing over something that doesn't matter."
+ },
+ "s007:129": {
+  "src": "9ac71891e8",
+  "en": "It does so matter."
+ },
+ "s007:130": {
+  "src": "d2e84cb026",
+  "en": "I think it's nicer to get a present when even the wrapping's been given some thought."
+ },
+ "s007:131": {
+  "src": "2ca1347f20",
+  "en": "So basically, you're using the wrapping to hide how cheap the stuff inside is."
+ },
+ "s007:132": {
+  "src": "ef1283356f",
+  "en": "I am not!"
+ },
+ "s007:133": {
+  "src": "e943f10d3a",
+  "en": "Hahaha, I know, I know."
+ },
+ "s007:134": {
+  "src": "93e2cf4907",
+  "en": "Well, why not just go with whatever feels right to you?"
+ },
+ "s007:135": {
+  "src": "77c039447b",
+  "en": "If you put that much thought into choosing it, anybody'd be happy with it."
+ },
+ "s007:136": {
+  "src": "4e9cc29e83",
+  "en": "It's only a lot of work because you go overboard with the decorations and stuff."
+ },
+ "s007:137": {
+  "src": "eb13a88699",
+  "en": "Isn't the food enough?"
+ },
+ "s007:138": {
+  "src": "73c33ae7fd",
+  "en": "But I want to set the mood, with a tree, and candles, and all that."
+ },
+ "s007:139": {
+  "src": "bdd062fb0b",
+  "en": "You think? Well, I'm not the one doing it, so whatever."
+ },
+ "s007:140": {
+  "src": "c9e8e0ffb1",
+  "en": "Just figure out what you need before we go shopping."
+ },
+ "s007:141": {
+  "src": "bdef317626",
+  "en": "I'm the one carrying the bags. I can't take it if you start dithering in the middle of the store."
+ },
+ "s007:142": {
+  "src": "d357e9e0ee",
+  "en": "Okay."
+ },
+ "s007:143": {
+  "src": "cfa7902f56",
+  "en": "You're planning on going again this year?"
+ },
+ "s007:144": {
+  "src": "f6ff596597",
+  "en": "It was so packed last year, we could hardly even pray."
+ },
+ "s007:145": {
+  "src": "82ca4ac470",
+  "en": "But when you're in the middle of that crowd, doesn't it really feel like New Year's?"
+ },
+ "s007:146": {
+  "src": "584d617a6c",
+  "en": "Plus, if we're lucky, we might even end up on TV."
+ },
+ "s007:147": {
+  "src": "eda325aaf7",
+  "en": "Now that you mention it, wasn't there a news van there?"
+ },
+ "s007:148": {
+  "src": "30f5f981f7",
+  "en": "You're more starstruck than I thought."
+ },
+ "s007:149": {
+  "src": "620fc56326",
+  "en": "You're going to wait at {w73} from the middle of the night on New Year's Eve?"
+ },
+ "s007:150": {
+  "src": "baa9cd696d",
+  "en": "Urk... Just picturing it, that sounds freezing..."
+ },
+ "s007:151": {
+  "src": "c4288f8842",
+  "en": "When the wind's strong, you seriously freeze. You've got to bundle up like you're climbing a mountain in winter."
+ },
+ "s007:152": {
+  "src": "26cdcd30aa",
+  "en": "{c23.k22}, you've seen the first sunrise at {w73}?"
+ },
+ "s007:153": {
+  "src": "0c3c6a915e",
+  "en": "Yeah. That's the voice of experience talking."
+ },
+ "s007:154": {
+  "src": "01663fa62a",
+  "en": "Then I guess I'd be in good hands if you came with me, {c23.k22}."
+ },
+ "s007:155": {
+  "src": "cc2448b152",
+  "en": "Sure. But you're treating me to something."
+ },
+ "s007:156": {
+  "src": "9e562202c1",
+  "en": "Yeah, keeping it low-key like that is the way to go."
+ },
+ "s007:157": {
+  "src": "76a7ff01ff",
+  "en": "Go all out and head for some famous place, and you'll just regret it."
+ },
+ "s007:158": {
+  "src": "9ade462b79",
+  "en": "Yeah. It was unbelievable that time we went to {w78}."
+ },
+ "s007:159": {
+  "src": "c51e7030ef",
+  "en": "That's 'cause you went and wore a kimono."
+ },
+ "s007:160": {
+  "src": "81872d8c03",
+  "en": "{c18}{c23.k26} and I were worried sick you'd bump into something and stain it."
+ },
+ "s007:161": {
+  "src": "7b8924c67d",
+  "en": "True. When it gets this cold, I'm fine with anywhere warm."
+ },
+ "s007:162": {
+  "src": "b5ded93fbb",
+  "en": "Warm isn't enough. It's got to have an ocean."
+ },
+ "s007:163": {
+  "src": "0eb1168a97",
+  "en": "So, what, the usual? Hawaii?"
+ },
+ "s007:164": {
+  "src": "bedc76622a",
+  "en": "New Year's in Hawaii. What are we, celebrities?"
+ },
+ "s007:165": {
+  "src": "df9b76a188",
+  "en": "Honestly... You don't have a romantic bone in your body, {c23.k22}."
+ },
+ "s007:166": {
+  "src": "435da5636c",
+  "en": "Well, excuse me for being a guy with no romance in him."
+ },
+ "s007:167": {
+  "src": "4505dc5c9e",
+  "en": "Yeah, it does feel good while you're on the slope."
+ },
+ "s007:168": {
+  "src": "406bc931c6",
+  "en": "You make it sound like you hate everything else about it."
+ },
+ "s007:169": {
+  "src": "7d20bc9d49",
+  "en": "It's cold going and coming, you have to wait for the lift... Don't you think it's a pain?"
+ },
+ "s007:170": {
+  "src": "6d64b31ef8",
+  "en": "For someone who says that, you're pretty good at skiing, {c23.k22}."
+ },
+ "s007:171": {
+  "src": "65cc4a34f8",
+  "en": "And here I was hoping you'd teach me..."
+ },
+ "s007:172": {
+  "src": "0742fb08da",
+  "en": "Yeah? Well, if I'll do, I'll teach you."
+ },
+ "s007:173": {
+  "src": "b195e90d3b",
+  "en": "Then I'll take you up on that. When should we go?"
+ },
+ "s007:174": {
+  "src": "717f18685d",
+  "en": "Oh, now that's more my style."
+ },
+ "s007:175": {
+  "src": "31c3f4d413",
+  "en": "Deserts, desert islands... Places no human's ever set foot in sound like fun."
+ },
+ "s007:176": {
+  "src": "edc81ac35e",
+  "en": "Okay, those are way too far."
+ },
+ "s007:177": {
+  "src": "bb6b625814",
+  "en": "I meant somewhere a little more normal..."
+ },
+ "s007:178": {
+  "src": "f8a682ab21",
+  "en": "Like where?"
+ },
+ "s007:179": {
+  "src": "c47b0f1e94",
+  "en": "Let's see... Another country?"
+ },
+ "s007:180": {
+  "src": "d64683a292",
+  "en": "Could be good. A country where we can't even speak the language sounds fun."
+ },
+ "s007:181": {
+  "src": "110419ab63",
+  "en": "So you're going to stay holed up all winter break?"
+ },
+ "s007:182": {
+  "src": "216eabbfef",
+  "en": "Urk... Is that kind of sad?"
+ },
+ "s007:183": {
+  "src": "7b0dab18b9",
+  "en": "What's wrong with that? If anything, I'm the type to sleep right through New Year's myself."
+ },
+ "s007:184": {
+  "src": "963cf35241",
+  "en": "Yeah, that's right. When you fall asleep in a kotatsu, you wake up feeling weirdly sluggish."
+ },
+ "s007:185": {
+  "src": "2c3c9a70f1",
+  "en": "Yeah, I wonder why that is."
+ },
+ "s007:186": {
+  "src": "619b1406ba",
+  "en": "You know it'll happen, and you fall asleep anyway. That's the magic of the kotatsu."
+ },
+ "s007:187": {
+  "src": "c04342e27b",
+  "en": "Ahaha, it really is."
+ },
+ "s007:188": {
+  "src": "f93b05e605",
+  "en": "You think? They're all the same."
+ },
+ "s007:189": {
+  "src": "18ba5bb370",
+  "en": "Fine. You don't have to get it, {c23.k22}."
+ },
+ "s007:190": {
+  "src": "3f74bb011d",
+  "en": "Hey, don't sulk. If we like different things, there's nothing to fight over, right?"
+ },
+ "s007:191": {
+  "src": "732800ea6c",
+  "en": "...? What do you mean?"
+ },
+ "s007:192": {
+  "src": "3f8011e83d",
+  "en": "...I mean, from now on, you can have every last mandarin that's got leaves on it."
+ },
+ "s007:193": {
+  "src": "7035da0663",
+  "en": "And I get every one that doesn't. Good deal, right?"
+ },
+ "s007:194": {
+  "src": "909c0e9c57",
+  "en": "That's... You'd definitely be getting the better end of that, {c23.k22}..."
+ },
+ "s007:195": {
+  "src": "fb6b593b22",
+  "en": "Busted."
+ },
+ "s007:196": {
+  "src": "65928f6a72",
+  "en": "Oh, class is about to start."
+ },
+ "s007:197": {
+  "src": "4d3d71f8bb",
+  "en": "{c18}Next up's... PE, huh? Basketball's a pain, too.{c19}"
+ },
+ "s007:198": {
+  "src": "0180001453",
+  "en": "You say that, but once you start playing, you get totally into it."
+ },
+ "s007:199": {
+  "src": "612f6299e0",
+  "en": "Hm?"
+ },
+ "s007:200": {
+  "src": "90e5d451f1",
+  "en": "Oh, nothing!"
+ },
+ "s007:201": {
+  "src": "e9155fc483",
+  "en": "I need to get my things ready for after PE, too. Umm, what was fourth period again?"
+ },
+ "s007:202": {
+  "src": "d4680fe47a",
+  "en": "It's kind of amazing that a story that old's still around."
+ },
+ "s007:203": {
+  "src": "5c8bece5d1",
+  "en": "That just shows how many people loved it."
+ },
+ "s007:204": {
+  "src": "6518164ffa",
+  "en": "They were called {w434} players, right? There were actually people whose job was reciting the {w744}."
+ },
+ "s007:205": {
+  "src": "eb83750b4a",
+  "en": "Speaking of {w434} players, it makes me think of that ghost story where the guy gets his ears torn off."
+ },
+ "s007:206": {
+  "src": "78dcbfe86c",
+  "en": "No, no, no! You know I can't stand that kind of thing."
+ },
+ "s007:207": {
+  "src": "fb3513dee9",
+  "en": "My bad, my bad."
+ },
+ "s007:208": {
+  "src": "e34b0b9e97",
+  "en": "{c18}I never want to hear that line again..."
+ },
+ "s007:209": {
+  "src": "5e8794d2c8",
+  "en": "{c19}They made us memorize it all because it'd be on the test, remember? We had to read it out loud over and over."
+ },
+ "s007:210": {
+  "src": "e850169c3b",
+  "en": "Oh yeah, that did happen..."
+ },
+ "s007:211": {
+  "src": "8b6ff11097",
+  "en": "Thanks to that, I'm about to start hating classical lit."
+ },
+ "s007:212": {
+  "src": "e1d93834b7",
+  "en": "Huh? {c23.k22}, did you ever like classical lit?"
+ },
+ "s007:213": {
+  "src": "79d95fa722",
+  "en": "No way. I mean it's about to level up from \"bad at it\" to \"hate it.\""
+ },
+ "s007:214": {
+  "src": "56baa320be",
+  "en": "According to the history books, yeah."
+ },
+ "s007:215": {
+  "src": "bfb5db1a17",
+  "en": "But I hear there are still quite a few legends about {w244} fugitives."
+ },
+ "s007:216": {
+  "src": "25c3449f33",
+  "en": "Legends about fugitives?"
+ },
+ "s007:217": {
+  "src": "ca75fc9053",
+  "en": "Stories about how the {w244} who lost the war got away and built hidden villages."
+ },
+ "s007:218": {
+  "src": "db9be8d23f",
+  "en": "There's supposed to be a lot of them out in western Japan."
+ },
+ "s007:219": {
+  "src": "8373698ce2",
+  "en": "Huh. I think I can see why people would come up with legends like that."
+ },
+ "s007:220": {
+  "src": "7ec323898f",
+  "en": "I mean, if they just got wiped out and that was the end of it... it'd be so sad."
+ },
+ "s007:221": {
+  "src": "3f5cc7cd2f",
+  "en": "They're not all just legends, though. Sounds like some villages really were settled by {w244} fugitives."
+ },
+ "s007:222": {
+  "src": "0ac5b320be",
+  "en": "The Genpei War's just memorizing dates and places in the end. Isn't it boring?"
+ },
+ "s007:223": {
+  "src": "4f2ab23fce",
+  "en": "It's not so much that it's boring... I'm just not good at Japanese history in general."
+ },
+ "s007:224": {
+  "src": "9d32facd81",
+  "en": "Oh, right. Well, hang in there and tough it out."
+ },
+ "s007:225": {
+  "src": "dfc63da560",
+  "en": "It's hard to believe {w47} was ever the center of Japan."
+ },
+ "s007:226": {
+  "src": "5e0501a535",
+  "en": "I know, right? There are a lot of old temples, but it's not a big city at all."
+ },
+ "s007:227": {
+  "src": "71c79ea665",
+  "en": "You do seem like you'd be bad at Japanese history."
+ },
+ "s007:228": {
+  "src": "1c37dbe5cd",
+  "en": "I can show you my notes later, but you'll owe me one."
+ },
+ "s007:229": {
+  "src": "a6379aa39e",
+  "en": "O-Okay. Please do."
+ },
+ "s007:230": {
+  "src": "465702f1c5",
+  "en": "(Who knows what he'll want in return, though...)"
+ },
+ "s007:231": {
+  "src": "649a03f446",
+  "en": "When I hear {w659}, the only thing that comes to mind is matcha sweets."
+ },
+ "s007:232": {
+  "src": "0ebe550bbe",
+  "en": "I know, I know. {w659}-style shaved ice is so good."
+ },
+ "s007:233": {
+  "src": "586796d4ab",
+  "en": "Shaved ice? What time of year do you think it is? It's winter."
+ },
+ "s007:234": {
+  "src": "a7b63a08f3",
+  "en": "Eat something like that now and you'll catch a cold."
+ },
+ "s007:235": {
+  "src": "17d3e76707",
+  "en": "I've never even been to Kobe."
+ },
+ "s007:236": {
+  "src": "eaf61ef4ce",
+  "en": "I've had Kobe beef, though."
+ },
+ "s007:237": {
+  "src": "b6ffaaec58",
+  "en": "Don't they have those Western-style houses? It's a port town, right?"
+ },
+ "s007:238": {
+  "src": "cb312348de",
+  "en": "Oh, so it's kind of like Yokohama."
+ },
+ "s007:239": {
+  "src": "2c5a6f70f0",
+  "en": "Let's see... \"Sacred Sites and Pilgrimage Routes in the Kii Mountain Range,\" was it?"
+ },
+ "s007:240": {
+  "src": "298662b4c6",
+  "en": "What a mouthful. They could've come up with something more compact."
+ },
+ "s007:241": {
+  "src": "511bec20b3",
+  "en": "Like \"{w56} Shrine.\" But wasn't there a World Heritage Site with an even longer name?"
+ },
+ "s007:242": {
+  "src": "46a8616a63",
+  "en": "{c18}What was it called again..."
+ },
+ "s007:243": {
+  "src": "db81e51dfc",
+  "en": "{c19}Right, \"Gusuku Sites and Related Properties of the Kingdom of Ryukyu.\""
+ },
+ "s007:244": {
+  "src": "f7a5274d3f",
+  "en": "Wow... That's a real tongue twister."
+ },
+ "s007:245": {
+  "src": "186e594b44",
+  "en": "How do you even remember that?"
+ },
+ "s007:246": {
+  "src": "0a78ac4b23",
+  "en": "We just went there on the class trip. The bus guide kept repeating it, so I learned it in my sleep."
+ },
+ "s007:247": {
+  "src": "ef3b8f138c",
+  "en": "Practicing for the tournament right after PE? Good luck with that."
+ },
+ "s007:248": {
+  "src": "d0109b4bd5",
+  "en": "What are you talking about? You're on the team, {c23.k22}, so don't skip practice."
+ },
+ "s007:249": {
+  "src": "59bf456832",
+  "en": "If I don't start saving my strength now, I'll end up sitting out the real thing."
+ },
+ "s007:250": {
+  "src": "3b9d837e45",
+  "en": "Come on, don't talk like a little kid."
+ },
+ "s007:251": {
+  "src": "5ced652757",
+  "en": "Our class actually has a shot at winning, so let's give it our all."
+ },
+ "s007:252": {
+  "src": "9e9483fc6c",
+  "en": "I'm just not feeling it..."
+ },
+ "s007:253": {
+  "src": "53e5bdc0f8",
+  "en": "If you promise to treat me when we win, I might get motivated."
+ },
+ "s007:254": {
+  "src": "40f0074abb",
+  "en": "Even if I promise, you won't practice..."
+ },
+ "s007:255": {
+  "src": "fc759b59df",
+  "en": "I'm not falling for that one."
+ },
+ "s007:256": {
+  "src": "a6a43b9403",
+  "en": "What, were you that hungry?"
+ },
+ "s007:257": {
+  "src": "7c36a04bd8",
+  "en": "Yeah. I kind of missed breakfast this morning."
+ },
+ "s007:258": {
+  "src": "2598fb4ad4",
+  "en": "So you're eating lunch early. But won't that leave you starving after school?"
+ },
+ "s007:259": {
+  "src": "75577c6317",
+  "en": "I'll... worry about that when it happens."
+ },
+ "s007:260": {
+  "src": "8f5db7afc8",
+  "en": "In that case, want to stop at a curry place or something on the way home?"
+ },
+ "s007:261": {
+  "src": "e2221a2544",
+  "en": "I know a good one."
+ },
+ "s007:262": {
+  "src": "8f247fac45",
+  "en": "What?! Curry after school...? I don't think I could finish it."
+ },
+ "s007:263": {
+  "src": "7eaf7f74b2",
+  "en": "Laze in the sun? Didn't you notice it's raining?"
+ },
+ "s007:264": {
+  "src": "1ba9818ac4",
+  "en": "Huh? No way. ...It really is..."
+ },
+ "s007:265": {
+  "src": "ad754fbe1b",
+  "en": "What do I do? I didn't bring an umbrella today..."
+ },
+ "s007:266": {
+  "src": "e7b91b2f02",
+  "en": "You'd better not be counting on me. I didn't bring one either."
+ },
+ "s007:267": {
+  "src": "4a051df401",
+  "en": "Well, don't worry. It'll probably let up by evening."
+ },
+ "s007:268": {
+  "src": "08363b7110",
+  "en": "Huh...?"
+ },
+ "s007:269": {
+  "src": "7fcbb89fda",
+  "en": "Hm? What's up?"
+ },
+ "s007:270": {
+  "src": "8623010e17",
+  "en": "I thought I heard something like a bell."
+ },
+ "s007:271": {
+  "src": "70cd09c59a",
+  "en": "Yeah? I didn't notice anything."
+ },
+ "s007:272": {
+  "src": "f6702a2e05",
+  "en": "Oh, never mind that. Let's get to the gym. We'll never hear the end of it if we're late."
+ },
+ "s007:273": {
+  "src": "154015ecf1",
+  "en": "--Come on, let's go."
+ }
+}

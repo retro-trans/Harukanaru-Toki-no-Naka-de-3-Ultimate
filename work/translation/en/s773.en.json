@@ -1,0 +1,46 @@
+{
+ "s773:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s773:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s773:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s773:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s773:4": {
+  "src": "db4cbfaa3c",
+  "en": "Ridvan B, Chapter 6"
+ },
+ "s773:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s773:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s773:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s773:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s773:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s773:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "s201:0": {
+  "src": "e0932199dd",
+  "en": "I'll stop you, even if I have to fight."
+ },
+ "s201:1": {
+  "src": "4102718910",
+  "en": "Stop this. Let's talk."
+ },
+ "s201:2": {
+  "src": "3610f62051",
+  "en": "I understand. I'll try."
+ },
+ "s201:3": {
+  "src": "4d5b1c4886",
+  "en": "But... I don't know what to do..."
+ },
+ "s201:4": {
+  "src": "413faf2a9e",
+  "en": "I'll try to persuade him once more."
+ },
+ "s201:5": {
+  "src": "175696806e",
+  "en": "We walked around that much, and in the end we didn't find anything..."
+ },
+ "s201:6": {
+  "src": "dd851b274e",
+  "en": "When you have lost your way, return to where you started."
+ },
+ "s201:7": {
+  "src": "a9caaa1ddb",
+  "en": "Yes, Sensei. Um, where we started..."
+ },
+ "s201:8": {
+  "src": "1a6be526d8",
+  "en": "The first place that we visited in this land--"
+ },
+ "s201:9": {
+  "src": "ef6fc1050c",
+  "en": "It is true. The energies have gathered here. {c23.k21}, this way."
+ },
+ "s201:10": {
+  "src": "717ebf0e48",
+  "en": "Huh? Where are you going, {c23.k31}? Wait!"
+ },
+ "s201:11": {
+  "src": "0890d310ed",
+  "en": "{c23.k31}, is it here? Huh? Was there... a cave like this before?"
+ },
+ "s201:12": {
+  "src": "00e63ded5d",
+  "en": "I see. So the entrance of the cave was hidden by a spell."
+ },
+ "s201:13": {
+  "src": "2d8cc2a135",
+  "en": "You mean we broke the spell without knowing it?"
+ },
+ "s201:14": {
+  "src": "8698c951fd",
+  "en": "We did it! That's amazing!"
+ },
+ "s201:15": {
+  "src": "675234232b",
+  "en": "But {c23.k27}, are all of the spells really broken?"
+ },
+ "s201:16": {
+  "src": "72d347c457",
+  "en": "{c23.k31} said that the energies had gathered here."
+ },
+ "s201:17": {
+  "src": "2a91c0dec3",
+  "en": "We have to make sure. Let's go and see."
+ },
+ "s201:18": {
+  "src": "c43b435e98",
+  "en": "You're really going? I think you'd better not."
+ },
+ "s201:19": {
+  "src": "cae5e0ebd1",
+  "en": "Why?"
+ },
+ "s201:20": {
+  "src": "578fd8f714",
+  "en": "Kiso and the {w244} were fighting here just the other day, you know."
+ },
+ "s201:21": {
+  "src": "4da304dd5f",
+  "en": "It wouldn't be strange if there was some kind of trap. Be careful, {c23.k21}."
+ },
+ "s201:22": {
+  "src": "4067762c42",
+  "en": "Heheheh, now, come back to life, grudges of my clan..."
+ },
+ "s201:23": {
+  "src": "55c240f4e8",
+  "en": "Let us wrap the capital of {w46} in crimson flames together!"
+ },
+ "s201:24": {
+  "src": "05e588c08a",
+  "en": "That's far enough, {c23.k39}!"
+ },
+ "s201:25": {
+  "src": "3ef6305619",
+  "en": "What is it? What a noise. This is why I detest the country samurai of the {w276}."
+ },
+ "s201:26": {
+  "src": "01cfa66510",
+  "en": "You... You were trying to make {w30}?"
+ },
+ "s201:27": {
+  "src": "2dafd185b9",
+  "en": "They're {w244}, like you! They were at rest, and you'd turn them into {w30}?!"
+ },
+ "s201:28": {
+  "src": "4b7fd2f976",
+  "en": "How many brave men of my clan do you suppose fell here?"
+ },
+ "s201:29": {
+  "src": "c25a943821",
+  "en": "It would be a waste not to put them to use again."
+ },
+ "s201:30": {
+  "src": "843a685619",
+  "en": "They will join our ranks anew, as {w30}."
+ },
+ "s201:31": {
+  "src": "869a430a05",
+  "en": "I am going to the trouble of bringing them back, so they had better be of some use."
+ },
+ "s201:32": {
+  "src": "599238b471",
+  "en": "{c23.k39}..."
+ },
+ "s201:33": {
+  "src": "dd6ff1f80b",
+  "en": "That you, who were so kind, would wish for such a thing..."
+ },
+ "s201:34": {
+  "src": "59bbd175fb",
+  "en": "You must know... the pain and suffering of being brought back."
+ },
+ "s201:35": {
+  "src": "dedbd5ed7f",
+  "en": "Oh, there is a traitor here. How pitiful."
+ },
+ "s201:36": {
+  "src": "30259e88f3",
+  "en": "Your clan would have nothing to do with you, so you ran to the enemy at last, did you?"
+ },
+ "s201:37": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s201:38": {
+  "src": "3a5ddd6ef3",
+  "en": "You sure talk a lot."
+ },
+ "s201:39": {
+  "src": "1a8743e1b5",
+  "en": "You are...!"
+ },
+ "s201:40": {
+  "src": "fb0b68836e",
+  "en": "Sure, from where the {w244} stand, maybe {c23.k28}'s a traitor who drew his bow on the clan."
+ },
+ "s201:41": {
+  "src": "b0955490cc",
+  "en": "But what you're doing drives the clan into a corner, too. If that's betrayal, you're no different."
+ },
+ "s201:42": {
+  "src": "6b75772624",
+  "en": "How high and mighty... Just who do you think you are?!"
+ },
+ "s201:43": {
+  "src": "6b9af5d3d0",
+  "en": "It causes me trouble, too, when you do things you shouldn't."
+ },
+ "s201:44": {
+  "src": "1afad6ffe3",
+  "en": "I can still let you go now. Promise you'll never do this again. If you do..."
+ },
+ "s201:45": {
+  "src": "ab10f8611e",
+  "en": "You must be joking."
+ },
+ "s201:46": {
+  "src": "1c904e21bb",
+  "en": "If my scheme displeases you, then I am all the more eager to go on with it."
+ },
+ "s201:47": {
+  "src": "5ebfff1aeb",
+  "en": "...If he were the kind to listen to reason, it wouldn't have come to this, huh?"
+ },
+ "s201:48": {
+  "src": "bd908feb6a",
+  "en": "{c23.k39}, we came to stop you."
+ },
+ "s201:49": {
+  "src": "bf944ef3f0",
+  "en": "Yes, do stop me. If you can, that is!"
+ },
+ "s201:50": {
+  "src": "ab05813941",
+  "en": "If you do--"
+ },
+ "s201:51": {
+  "src": "57a86ca2cc",
+  "en": "I have not fallen so low as to accept mercy from the likes of you."
+ },
+ "s201:52": {
+  "src": "afbab564ae",
+  "en": "Then I shall come to you!"
+ },
+ "s201:53": {
+  "src": "8c4338d336",
+  "en": "Go, {w30} {w360}. Teach these fools our power!"
+ },
+ "s201:54": {
+  "src": "03ff171f32",
+  "en": "So you have come again, without learning your lesson. It is the same however often we fight."
+ },
+ "s201:55": {
+  "src": "09b82930dd",
+  "en": "If you wish to spill blood, there is no helping it. I shall come to you."
+ },
+ "s201:56": {
+  "src": "784224a578",
+  "en": "Ngh! My sweet {w360}... How cruel of you..."
+ },
+ "s201:57": {
+  "src": "6843c8419a",
+  "en": "You've lost. The {w30}'s been sealed. It's about time you gave up."
+ },
+ "s201:58": {
+  "src": "e511fe7659",
+  "en": "{c18}..."
+ },
+ "s201:59": {
+  "src": "0f8bf1d21b",
+  "en": "The {w30} has been sealed? What are you gloating about? There is still an {w30} here."
+ },
+ "s201:60": {
+  "src": "1084fa2f4c",
+  "en": "Yes, I am here. Heheheh, can you seal me?"
+ },
+ "s201:61": {
+  "src": "2f86b3ed95",
+  "en": "I, who have the power of immortality, could never yield to the likes of you!"
+ },
+ "s201:62": {
+  "src": "39bfbd6eeb",
+  "en": "{c23.k39}!"
+ },
+ "s201:63": {
+  "src": "38b48b0e1b",
+  "en": "Die!"
+ },
+ "s201:64": {
+  "src": "3794d0e4f4",
+  "en": "Ngh... Can't I even stop this guy?"
+ },
+ "s201:65": {
+  "src": "eb6ee0d56c",
+  "en": "Tch, {c23.k39}'s tougher than I thought."
+ },
+ "s201:66": {
+  "src": "bceed5495a",
+  "en": "Let's pull back for now and regroup."
+ },
+ "s201:67": {
+  "src": "a7247c273a",
+  "en": "No! It cannot be... I... am defeated...?"
+ },
+ "s201:68": {
+  "src": "f362e44346",
+  "en": "{c23.k21}, seal him."
+ },
+ "s201:69": {
+  "src": "377235b56f",
+  "en": "I wonder if I have to... seal {c23.k39}."
+ },
+ "s201:70": {
+  "src": "4dcb204e36",
+  "en": "You left yourself open!"
+ },
+ "s201:71": {
+  "src": "80389c28ae",
+  "en": "Whoa?!"
+ },
+ "s201:72": {
+  "src": "85c162b25b",
+  "en": "Heheh, so I missed."
+ },
+ "s201:73": {
+  "src": "24ba5449f0",
+  "en": "And I was going to give you a beautiful death."
+ },
+ "s201:74": {
+  "src": "61b37d1026",
+  "en": "How kind of you."
+ },
+ "s201:75": {
+  "src": "80d3f22267",
+  "en": "So if I beg for my life here, you will spare me, is that it?"
+ },
+ "s201:76": {
+  "src": "5e792371e9",
+  "en": "A mere human would take pity on me, an immortal {w30}."
+ },
+ "s201:77": {
+  "src": "cd3fd951ca",
+  "en": "{c18}Ngh..."
+ },
+ "s201:78": {
+  "src": "551f96cd0b",
+  "en": "Ngh... Graaah... Aaagh! My head, again..."
+ },
+ "s201:79": {
+  "src": "afee5f8638",
+  "en": "{c23.k39}... You are..."
+ },
+ "s201:80": {
+  "src": "9e978d9a0c",
+  "en": "{c23.k21}, purify him. With your power to seal."
+ },
+ "s201:81": {
+  "src": "9a51eaeb8e",
+  "en": "...I understand."
+ },
+ "s201:82": {
+  "src": "061effaafa",
+  "en": "{c23.k39}, I'm going to seal you, here and now."
+ },
+ "s201:83": {
+  "src": "2dff3d9a23",
+  "en": "Come around, voice of Heaven!{c17.i5} Resound, voice of Earth!"
+ },
+ "s201:84": {
+  "src": "8daffe427a",
+  "en": "N-No, I do not want to vanish...!"
+ },
+ "s201:85": {
+  "src": "263373c24e",
+  "en": "Seal this being!"
+ },
+ "s201:86": {
+  "src": "eea423e78a",
+  "en": "Father, help me... Father! Aaaaaah!!"
+ },
+ "s201:87": {
+  "src": "be4f6f6425",
+  "en": "... It's over."
+ },
+ "s201:88": {
+  "src": "44d38fdb6c",
+  "en": "What are you going to do now?"
+ },
+ "s201:89": {
+  "src": "fdb2b92652",
+  "en": "We mean to head for {w46}."
+ },
+ "s201:90": {
+  "src": "031bd0542a",
+  "en": "I'm worried that the {w30} may have laid it waste while we were away."
+ },
+ "s201:91": {
+  "src": "d33bc4baf9",
+  "en": "Perfect. I'm going toward {w46}, too."
+ },
+ "s201:92": {
+  "src": "d89c347b44",
+  "en": "Then I'll be with you for a while longer."
+ },
+ "s201:93": {
+  "src": "5b10f9b75e",
+  "en": "We left {w50} behind us, and headed for {w46}."
+ },
+ "s201:94": {
+  "src": "11e8aabdd2",
+  "en": "The {w30} were still doing harm, and the war wasn't over yet, but it was so reassuring to have all of our friends together."
+ },
+ "s201:95": {
+  "src": "dbe34b9045",
+  "en": "It was as if those happy days in {w48} had come back--"
+ },
+ "s201:96": {
+  "src": "068d60daf2",
+  "en": "and more than once or twice, I wished that this journey could go on forever."
+ },
+ "s201:97": {
+  "src": "901dfdc9fb",
+  "en": "But at last, the day came when we reached {w46}."
+ },
+ "s201:98": {
+  "src": "6af5cb39b1",
+  "en": "{w50} was closer than I thought."
+ },
+ "s201:99": {
+  "src": "602930bb90",
+  "en": "I had fun being with you all. See you."
+ },
+ "s201:100": {
+  "src": "637b58ef08",
+  "en": "What, are you going off somewhere again?"
+ },
+ "s201:101": {
+  "src": "ecc685b4ff",
+  "en": "Yeah. I... stopped {c23.k39}, after all. Sorry, but I don't have time to stick around."
+ },
+ "s201:102": {
+  "src": "db0547e6eb",
+  "en": "There are people I've got to tell about this."
+ },
+ "s201:103": {
+  "src": "269dcb27b3",
+  "en": "I see. It's a shame, but there's no helping it."
+ },
+ "s201:104": {
+  "src": "aeb1f2f292",
+  "en": "Yeah, see you."
+ },
+ "s201:105": {
+  "src": "a2c087ce00",
+  "en": "It seems that the {w244} army is gathering at {w54} now."
+ },
+ "s201:106": {
+  "src": "69798bb7e5",
+  "en": "There'll be another battle."
+ },
+ "s201:107": {
+  "src": "e8590ce4ae",
+  "en": "Yes, we'd better at least be ready for it."
+ }
+}

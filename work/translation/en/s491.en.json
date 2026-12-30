@@ -1,0 +1,530 @@
+{
+ "s491:0": {
+  "src": "b2138c6ef0",
+  "en": "I want to know... what he's really thinking."
+ },
+ "s491:1": {
+  "src": "bf3a906501",
+  "en": "We've come this far, and he can't tell us how he really feels?!"
+ },
+ "s491:2": {
+  "src": "ca6941fcb8",
+  "en": "...It must be something that I'm not supposed to get involved in."
+ },
+ "s491:3": {
+  "src": "1a0216a9f6",
+  "en": "I can't accept it unless I hear how you really feel!"
+ },
+ "s491:4": {
+  "src": "7f7c85afaf",
+  "en": "(In that case, I can't leave him alone all the more.)"
+ },
+ "s491:5": {
+  "src": "4cf82424d3",
+  "en": "Fine, I don't care anymore... Do as you like."
+ },
+ "s491:6": {
+  "src": "f168dab6fc",
+  "en": "It won't do any good to whine about it!!"
+ },
+ "s491:7": {
+  "src": "c3e783bec9",
+  "en": "Even if you're worried, you can't throw it all away."
+ },
+ "s491:8": {
+  "src": "64c75b71f2",
+  "en": "You'll be all right, Kurou."
+ },
+ "s491:9": {
+  "src": "f4bf0a8c0d",
+  "en": "(I can't find the words to say to him...)"
+ },
+ "s491:10": {
+  "src": "2aa00c9a17",
+  "en": "The {w245} had won the battle at {w54}, and the momentum was theirs."
+ },
+ "s491:11": {
+  "src": "4c33ff20b4",
+  "en": "There were still some who sided with the {w244}, but most of the powers in the {w312} joined the {w245}."
+ },
+ "s491:12": {
+  "src": "4b47bdb7e5",
+  "en": "Everyone seemed to think that the {w245} army that {c23.k23} led would win."
+ },
+ "s491:13": {
+  "src": "dfd29627d2",
+  "en": "The {w245} ships gathered at a place called {w127}, in the {w721}, to prepare for the decisive battle at {w55}."
+ },
+ "s491:14": {
+  "src": "45ae29a71a",
+  "en": "How has the enemy set up their camp?"
+ },
+ "s491:15": {
+  "src": "b51382c9ce",
+  "en": "It isn't like a battle on land, so there's no camp to speak of."
+ },
+ "s491:16": {
+  "src": "fc635ffe19",
+  "en": "As if to block the way to {w131}--"
+ },
+ "s491:17": {
+  "src": "2ab35c591e",
+  "en": "{w244} fleets have gathered at {w128} and {w129}."
+ },
+ "s491:18": {
+  "src": "89c168f3f6",
+  "en": "I suppose that we'll have to crush them one by one."
+ },
+ "s491:19": {
+  "src": "6dd872feae",
+  "en": "Beyond {w131}, there is nowhere left for the {w244} to flee. Will it... end with this?"
+ },
+ "s491:20": {
+  "src": "29027752d4",
+  "en": "Yeah. I'll finally be able to settle things with {w249}, too."
+ },
+ "s491:21": {
+  "src": "334c2f9adf",
+  "en": "If we return the {w263} to the {w268}, and take {c23.k41} into our care, there can be a truce."
+ },
+ "s491:22": {
+  "src": "c7add21ae6",
+  "en": "The {w245} army's getting bigger, too. Won't it be easier than the last time?"
+ },
+ "s491:23": {
+  "src": "fe9c72c5e0",
+  "en": "Those are the {w29}s who serve directly under {w278}."
+ },
+ "s491:24": {
+  "src": "38eda80593",
+  "en": "They say that {c23.k35} is leading them again."
+ },
+ "s491:25": {
+  "src": "276c488f3f",
+  "en": "...I just can't bring myself to believe that they're really on our side."
+ },
+ "s491:26": {
+  "src": "20ab6c0756",
+  "en": "They're men who gathered under {c23.k34}, too."
+ },
+ "s491:27": {
+  "src": "90d04e7aad",
+  "en": "You're right... No, they're the only ones who did."
+ },
+ "s491:28": {
+  "src": "8bdda82faa",
+  "en": "What do you mean by that?"
+ },
+ "s491:29": {
+  "src": "d338c0005c",
+  "en": "The \"{w245} army\" that's gathered like this at {w55}..."
+ },
+ "s491:30": {
+  "src": "e5cc718abf",
+  "en": "Who do you think is at the heart of this patchwork army? It isn't {c23.k34}, is it?"
+ },
+ "s491:31": {
+  "src": "3e53c691c2",
+  "en": "Of course not."
+ },
+ "s491:32": {
+  "src": "ad132b5d30",
+  "en": "The ones who brought together all these people are {c23.k23}, who's kept on winning, and the {w479}."
+ },
+ "s491:33": {
+  "src": "87f1c3adca",
+  "en": "Are they watching the people from {w48} and the {w312}?"
+ },
+ "s491:34": {
+  "src": "e5b0f5f20b",
+  "en": "No, we must be the ones who are being watched."
+ },
+ "s491:35": {
+  "src": "4900aec5cd",
+  "en": "To be exact, {c23.k23}, who has gained power."
+ },
+ "s491:36": {
+  "src": "89d1155e70",
+  "en": "{c23.k23} is fighting for {c23.k34}'s sake!"
+ },
+ "s491:37": {
+  "src": "e9bc834739",
+  "en": "Yeah... But, you know, even so, I think we'd better be careful."
+ },
+ "s491:38": {
+  "src": "b880e98604",
+  "en": "So that he's never suspected."
+ },
+ "s491:39": {
+  "src": "665e6bc8b5",
+  "en": "I have nothing to be careful about!! What would {c23.k34} suspect me of?!"
+ },
+ "s491:40": {
+  "src": "881661b718",
+  "en": "{c23.k23}, please calm down, and think."
+ },
+ "s491:41": {
+  "src": "b34af50cfa",
+  "en": "Don't say another word!!"
+ },
+ "s491:42": {
+  "src": "a1ef05e1e8",
+  "en": "Even if it's you, I can't overlook it if you speak ill of {c23.k34}."
+ },
+ "s491:43": {
+  "src": "fc65c3b815",
+  "en": "I guess... you're right..."
+ },
+ "s491:44": {
+  "src": "71020beaee",
+  "en": "... Haah..."
+ },
+ "s491:45": {
+  "src": "f004764cbe",
+  "en": "That's all for the plan."
+ },
+ "s491:46": {
+  "src": "bd81bd7c13",
+  "en": "Tell each of the fleets, and have them get ready for battle. Dismissed."
+ },
+ "s491:47": {
+  "src": "a422dd723a",
+  "en": "{c23.k23} trusts his brother that much..."
+ },
+ "s491:48": {
+  "src": "add93ae7aa",
+  "en": "There are also times when the general of an army cannot say what he truly feels."
+ },
+ "s491:49": {
+  "src": "3bdb26abc0",
+  "en": "You mean that what {c23.k23} said just now isn't how he really feels?"
+ },
+ "s491:50": {
+  "src": "af7db81150",
+  "en": "Can't he even tell us, his friends?"
+ },
+ "s491:51": {
+  "src": "9972b1db67",
+  "en": "I see..."
+ },
+ "s491:52": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s491:53": {
+  "src": "6cdc09fcd1",
+  "en": "{c23.k34}, I..."
+ },
+ "s491:54": {
+  "src": "ec52564ba6",
+  "en": "(Even {c23.k23} really knows it...)"
+ },
+ "s491:55": {
+  "src": "11c96bbfbb",
+  "en": "--Hm? ...Oh, it's you."
+ },
+ "s491:56": {
+  "src": "765173e6e6",
+  "en": "There's still time before the battle starts. Rest as much as you can."
+ },
+ "s491:57": {
+  "src": "52d201bd48",
+  "en": "Yeah, I am resting. I'm taking a little time off from being the {w479}."
+ },
+ "s491:58": {
+  "src": "d14d974c9a",
+  "en": "Why don't you take some time off from being a {w245} general, just for now, {c23.k23}?"
+ },
+ "s491:59": {
+  "src": "bfe48d3151",
+  "en": "Just for now, can't you be a {c23.k23} who isn't a {w245} general?"
+ },
+ "s491:60": {
+  "src": "6063b531fe",
+  "en": "Then... I think it'd be all right to talk about what's bothering you, too."
+ },
+ "s491:61": {
+  "src": "f018b7f3c5",
+  "en": "This is mine to bear, alone."
+ },
+ "s491:62": {
+  "src": "327531f67b",
+  "en": "I was born into the {w245} clan, and swore to bring down the {w244}. It's my problem, and mine alone."
+ },
+ "s491:63": {
+  "src": "038f161b3d",
+  "en": "(I can't even hear what's bothering {c23.k23}...)"
+ },
+ "s491:64": {
+  "src": "e3471376e9",
+  "en": "I'm sorry. But it's nothing that I should drag you into."
+ },
+ "s491:65": {
+  "src": "8262c429e5",
+  "en": "...You're a strange one."
+ },
+ "s491:66": {
+  "src": "53bd25b598",
+  "en": "{c18}It's wrong to talk about something like this."
+ },
+ "s491:67": {
+  "src": "3aab201fc4",
+  "en": "{c18}As one of the {w245}, and as a general who leads an army..."
+ },
+ "s491:68": {
+  "src": "3c20a30c88",
+  "en": "{c19}But right now-- to you..."
+ },
+ "s491:69": {
+  "src": "33b8eb2871",
+  "en": "Can I tell you, if it's you?"
+ },
+ "s491:70": {
+  "src": "069014ab8f",
+  "en": "Yeah. That's why I came here, after all."
+ },
+ "s491:71": {
+  "src": "dbb0a5ca3b",
+  "en": "Don't tell anyone. You might come to harm for it."
+ },
+ "s491:72": {
+  "src": "652f0d9b98",
+  "en": "You asked me after the battle at {w54}, didn't you?"
+ },
+ "s491:73": {
+  "src": "b25df2b0d4",
+  "en": "About the future, after this war with the {w244} is all over."
+ },
+ "s491:74": {
+  "src": "472a3ae46d",
+  "en": "Ever since then, I've been thinking a lot about what comes next."
+ },
+ "s491:75": {
+  "src": "9f7e7b3e68",
+  "en": "I joked the other day that I'd like to see your world, but--"
+ },
+ "s491:76": {
+  "src": "78de52319b",
+  "en": "{c18}I thought, in my own way, about what comes after the war."
+ },
+ "s491:77": {
+  "src": "f4c9f1f628",
+  "en": "And what did you think?"
+ },
+ "s491:78": {
+  "src": "ab04913da5",
+  "en": "I'm... worried."
+ },
+ "s491:79": {
+  "src": "48e6705310",
+  "en": "Even though the war will end?"
+ },
+ "s491:80": {
+  "src": "fe8ca48c13",
+  "en": "Until now, I thought that if we brought down the {w244}, the fighting would end, and there'd be peace."
+ },
+ "s491:81": {
+  "src": "54d4872ad0",
+  "en": "A land at peace, ruled by {c23.k34}."
+ },
+ "s491:82": {
+  "src": "d7c99bd8ad",
+  "en": "{c18}But will I be in that land?"
+ },
+ "s491:83": {
+  "src": "4696bcf080",
+  "en": "I've borne the grudges and the ambitions of the {w245} clan, and lived on the battlefield."
+ },
+ "s491:84": {
+  "src": "9ec19700f8",
+  "en": "Ever since I was a child, I've learned the martial arts, and what a general needs to know."
+ },
+ "s491:85": {
+  "src": "9ad136baed",
+  "en": "I met {c23.k34} again, and was entrusted with an army."
+ },
+ "s491:86": {
+  "src": "9765f174ec",
+  "en": "{c18}From the time that I was small, to lead an army as a general, and win, was everything to me."
+ },
+ "s491:87": {
+  "src": "92cb90c82b",
+  "en": "I've realized it. I'm a man who knows nothing but the battlefield."
+ },
+ "s491:88": {
+  "src": "79ed172e45",
+  "en": "{c18}Maybe there's no place for me anywhere else."
+ },
+ "s491:89": {
+  "src": "55134f164b",
+  "en": "No place for you but the battlefield...?"
+ },
+ "s491:90": {
+  "src": "081fde610b",
+  "en": "You say that, but there won't be an enemy anymore."
+ },
+ "s491:91": {
+  "src": "dd55328571",
+  "en": "{c18}There will... Me. The fighting may go on because of me."
+ },
+ "s491:92": {
+  "src": "863544a858",
+  "en": "{c23.k23}..."
+ },
+ "s491:93": {
+  "src": "26a59b91a4",
+  "en": "I've thought of nothing but striking down the {w244} for {c23.k34}'s sake--"
+ },
+ "s491:94": {
+  "src": "541e53f74b",
+  "en": "and I may become an obstacle to {c23.k34}."
+ },
+ "s491:95": {
+  "src": "0f9bfa7c34",
+  "en": "(Before I wrote over fate, Yoritomo made {c23.k23} out to be a rebel.)"
+ },
+ "s491:96": {
+  "src": "73a6d96b6d",
+  "en": "(It wouldn't be strange if Yoritomo suspected {c23.k23} again...)"
+ },
+ "s491:97": {
+  "src": "f7d55c3d7d",
+  "en": "I'm afraid of settling this war. When the war ends..."
+ },
+ "s491:98": {
+  "src": "c2292167e2",
+  "en": "the path that {c23.k34} and I walk together will be lost."
+ },
+ "s491:99": {
+  "src": "aeac3bcdbe",
+  "en": "({c23.k23}'s worried...)"
+ },
+ "s491:100": {
+  "src": "18527c4f89",
+  "en": "...{c23.k21}!!"
+ },
+ "s491:101": {
+  "src": "15299f9dac",
+  "en": "I think there's no helping it if you're worried."
+ },
+ "s491:102": {
+  "src": "385de746bb",
+  "en": "But because you're worried, you mustn't let yourself be swept away now."
+ },
+ "s491:103": {
+  "src": "f21162f0d3",
+  "en": "...You're right. For now, I'll do what I have to do as a {w245} general."
+ },
+ "s491:104": {
+  "src": "83133c6537",
+  "en": "As a commander who's been entrusted with so many lives."
+ },
+ "s491:105": {
+  "src": "7e5bc3ddce",
+  "en": "...{c23.k21}!!"
+ },
+ "s491:106": {
+  "src": "7db8c2823b",
+  "en": "...You're right."
+ },
+ "s491:107": {
+  "src": "37219725e2",
+  "en": "A worry is only a worry. It isn't a problem that I have now."
+ },
+ "s491:108": {
+  "src": "f68b3012af",
+  "en": "I can't let suspicion take hold of me, and look away from what I should be doing."
+ },
+ "s491:109": {
+  "src": "798f23b30e",
+  "en": "I threw myself into the war with the {w244} to make a new land."
+ },
+ "s491:110": {
+  "src": "1213b44d0b",
+  "en": "I can't be allowed to throw it away now."
+ },
+ "s491:111": {
+  "src": "41c46e38cf",
+  "en": "I'm doubting {c23.k34} even now, and trembling at myself, and you say that I'll be all right?"
+ },
+ "s491:112": {
+  "src": "e82c88e743",
+  "en": "{c18}What do you know about it?!"
+ },
+ "s491:113": {
+  "src": "742317e7ca",
+  "en": "I do know. Because I've always been with you, {c23.k23}, and watched you."
+ },
+ "s491:114": {
+  "src": "47ed89715b",
+  "en": "Whatever happens, {c23.k23}, you can get through it."
+ },
+ "s491:115": {
+  "src": "5de5f0ded9",
+  "en": "...{c23.k21}...!!"
+ },
+ "s491:116": {
+  "src": "bdfa76434e",
+  "en": "...You've got me. If you say something like that to me--"
+ },
+ "s491:117": {
+  "src": "4571d6b713",
+  "en": "then I'm like an idiot for wavering, aren't I?"
+ },
+ "s491:118": {
+  "src": "7bb7c46da6",
+  "en": "All I can do now is look ahead, and go forward."
+ },
+ "s491:119": {
+  "src": "6864b41027",
+  "en": "{c18}Whatever may lie beyond that..."
+ },
+ "s491:120": {
+  "src": "1c880fed64",
+  "en": "This is no time to stop, afraid of something that hasn't even happened."
+ },
+ "s491:121": {
+  "src": "6334251290",
+  "en": "That's right, {c23.k23}."
+ },
+ "s491:122": {
+  "src": "094bba2ab4",
+  "en": "I'm glad that I could talk to you."
+ },
+ "s491:123": {
+  "src": "45cf0e53d7",
+  "en": "It's pathetic, but by myself, I couldn't have made up my mind."
+ },
+ "s491:124": {
+  "src": "acf6f4f459",
+  "en": "If you'd like to, then from now on, too, always, together--"
+ },
+ "s491:125": {
+  "src": "37a37d160c",
+  "en": "N-No, it's nothing! Um, anyway... I'm grateful. Thanks."
+ },
+ "s491:126": {
+  "src": "70cdaf03a0",
+  "en": "...I'm sorry."
+ },
+ "s491:127": {
+  "src": "c956b1040f",
+  "en": "I only told you painful things."
+ },
+ "s491:128": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s491:129": {
+  "src": "3e7080962a",
+  "en": "This is mine to bear. Forget about it."
+ },
+ "s491:130": {
+  "src": "e335ee7f50",
+  "en": "If you don't speak of it, no harm should come to you."
+ },
+ "s491:131": {
+  "src": "451fa1c975",
+  "en": "Let's head for {w129}. It's time to end the war with the {w244}."
+ }
+}

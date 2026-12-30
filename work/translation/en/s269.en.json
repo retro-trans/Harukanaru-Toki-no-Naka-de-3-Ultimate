@@ -1,0 +1,662 @@
+{
+ "s269:0": {
+  "src": "0daa81f1fc",
+  "en": "What should we do?"
+ },
+ "s269:1": {
+  "src": "89ea6a531c",
+  "en": "Let's hurry back."
+ },
+ "s269:2": {
+  "src": "61241d08eb",
+  "en": "I'm so glad you're safe..."
+ },
+ "s269:3": {
+  "src": "943ad9778d",
+  "en": "What happened to Dakiniten?!"
+ },
+ "s269:4": {
+  "src": "dfb58a3837",
+  "en": "Teyaaaah!"
+ },
+ "s269:6": {
+  "src": "f2d9a11843",
+  "en": "Fwoooah!"
+ },
+ "s269:8": {
+  "src": "101022a963",
+  "en": "Don't flinch!"
+ },
+ "s269:9": {
+  "src": "031db59a36",
+  "en": "If you let them get any farther in, {w395} has no future! Charge!"
+ },
+ "s269:10": {
+  "src": "e26f9c296b",
+  "en": "Gwaaah!"
+ },
+ "s269:11": {
+  "src": "e5902e7334",
+  "en": "This is a pretty tough battle."
+ },
+ "s269:12": {
+  "src": "41203fde3c",
+  "en": "But we can't lose!"
+ },
+ "s269:13": {
+  "src": "4d4fbc4ae9",
+  "en": "Don't panic! Get back in formation. We can hold them off!"
+ },
+ "s269:14": {
+  "src": "bc38569ccf",
+  "en": "Oh... That's..."
+ },
+ "s269:15": {
+  "src": "4da62634d6",
+  "en": "It's Lord Kurou! Lord Kurou is here!"
+ },
+ "s269:16": {
+  "src": "b0eed6c2a0",
+  "en": "L-Lord Kurou... Then that's the {w477}...?"
+ },
+ "s269:17": {
+  "src": "b48108fede",
+  "en": "You fools, why do you fall back?! He is a traitor who defies {w278}!"
+ },
+ "s269:18": {
+  "src": "9d68ead1ab",
+  "en": "He may be the Onzoushi, but there's no need to hold back!"
+ },
+ "s269:20": {
+  "src": "964de2f642",
+  "en": "But I... I was saved by the {w479} at {w53}."
+ },
+ "s269:21": {
+  "src": "f052b53826",
+  "en": "To fight the {w479}..."
+ },
+ "s269:23": {
+  "src": "7c4df81d28",
+  "en": "I've been fighting under Lord Kurou, too, ever since {w51}!"
+ },
+ "s269:24": {
+  "src": "72cf7823d8",
+  "en": "You wretches, have you forgotten what you owe {w278}?!"
+ },
+ "s269:25": {
+  "src": "9d5dac0673",
+  "en": "It looks as though {w47} has lost its momentum."
+ },
+ "s269:26": {
+  "src": "754c124652",
+  "en": "But we can't go on fighting forever."
+ },
+ "s269:27": {
+  "src": "6dd83ffde5",
+  "en": "If we're going to go--"
+ },
+ "s269:28": {
+  "src": "f1d3bab5d5",
+  "en": "Of course, we're going on the attack. If you mean to win, follow me!!"
+ },
+ "s269:29": {
+  "src": "910d18727e",
+  "en": "So {c23.k23}'s come out. {c18}..."
+ },
+ "s269:30": {
+  "src": "1ca863f327",
+  "en": "I was ready for some losses, but it's not a good idea to meet him head-on..."
+ },
+ "s269:31": {
+  "src": "178efb4197",
+  "en": "{c36}(It hurts that we don't have a general who could stand up to {c23.k23}, but--)"
+ },
+ "s269:32": {
+  "src": "db745b0cfd",
+  "en": "I'll go around to the rear. The main force will let {w528} attack, and fall back."
+ },
+ "s269:33": {
+  "src": "ac9e9328b7",
+  "en": "Fall back! Fall baaack!!"
+ },
+ "s269:34": {
+  "src": "819f954d04",
+  "en": "...Ngh, there's nothing to them. Is this {w47}'s main force?"
+ },
+ "s269:35": {
+  "src": "0ed1471086",
+  "en": "--It can't be... Is {c23.k27} already gone from here?"
+ },
+ "s269:36": {
+  "src": "dc415a23e9",
+  "en": "But then where did he go?"
+ },
+ "s269:37": {
+  "src": "001b339d39",
+  "en": "It'd be reasonable to think that he went around to the rear."
+ },
+ "s269:38": {
+  "src": "5a2f1eeb75",
+  "en": "I guess he's after our commander... {c23.k43}'s head."
+ },
+ "s269:39": {
+  "src": "7d21f37aeb",
+  "en": "If {c23.k43} were struck down..."
+ },
+ "s269:40": {
+  "src": "5365e91e83",
+  "en": "We've got no choice but to turn back. To that {w539}."
+ },
+ "s269:41": {
+  "src": "b151d6f940",
+  "en": "We won't make it in time if we take all our men with us,"
+ },
+ "s269:42": {
+  "src": "f016ce5b76",
+  "en": "but if it's just us, we're fast. We should be able to catch up."
+ },
+ "s269:43": {
+  "src": "1c99b57725",
+  "en": "You're right. Even if we beat {w47}'s main force here..."
+ },
+ "s269:44": {
+  "src": "46ee9b3a9a",
+  "en": "there's no point if they get {c23.k43}, or the town of {w528}."
+ },
+ "s269:45": {
+  "src": "2160f038ac",
+  "en": "{w296}! Lord Kurou's unit has left the line, and it's coming after us!"
+ },
+ "s269:46": {
+  "src": "c47d059373",
+  "en": "They seem to have noticed our movements."
+ },
+ "s269:47": {
+  "src": "e511fe7659",
+  "en": "{c18}..."
+ },
+ "s269:48": {
+  "src": "279b940851",
+  "en": "We'll split the unit in two. Half of you, hold {c23.k23} here."
+ },
+ "s269:49": {
+  "src": "1a19776397",
+  "en": "The rest, follow me."
+ },
+ "s269:50": {
+  "src": "de0b9e5617",
+  "en": "Yes, sir."
+ },
+ "s269:51": {
+  "src": "98d952f1bc",
+  "en": "We can't let them go after the {w296}. We'll stop them here."
+ },
+ "s269:52": {
+  "src": "6676828c5e",
+  "en": "And we'd almost caught up with him..."
+ },
+ "s269:53": {
+  "src": "d6ff900c8f",
+  "en": "All we can do is scatter them, and go on."
+ },
+ "s269:54": {
+  "src": "2cde6ad7bb",
+  "en": "Okay!"
+ },
+ "s269:55": {
+  "src": "d2f6d1b7e5",
+  "en": "Lord Yasuhira! The {w245}'s rear force is almost upon us--"
+ },
+ "s269:56": {
+  "src": "36d81a027a",
+  "en": "I can see them. ...This is good. Just a little more--"
+ },
+ "s269:57": {
+  "src": "ba5cf8fb7b",
+  "en": "Just a little more... If we strike down {c23.k43} alone, we can win this battle--"
+ },
+ "s269:58": {
+  "src": "265ebefa6a",
+  "en": "U-U-Ugh... And we'd come this far..."
+ },
+ "s269:59": {
+  "src": "84f5bf607a",
+  "en": "--A battle cry... Did they still have soldiers in reserve?"
+ },
+ "s269:60": {
+  "src": "05d8b784fa",
+  "en": "{w47} is shaken. Now is the time to cut down their numbers with arrows, as much as we can."
+ },
+ "s269:61": {
+  "src": "3796d76015",
+  "en": "Until they reach the {w539}, do not cross swords with them."
+ },
+ "s269:62": {
+  "src": "57d9a2f3d4",
+  "en": "Yes, sir. Understood."
+ },
+ "s269:63": {
+  "src": "0abca530c4",
+  "en": "How calm he is... Was he the general who was leading {w528}'s men before?"
+ },
+ "s269:64": {
+  "src": "5b06a5cf7a",
+  "en": "{w296}, the ones chasing us are almost here..."
+ },
+ "s269:65": {
+  "src": "b2eb7caa58",
+  "en": "{c23.k27}!"
+ },
+ "s269:66": {
+  "src": "6ac7e8f5d7",
+  "en": "{c18}So they caught up with us..."
+ },
+ "s269:67": {
+  "src": "4b8311a204",
+  "en": "Oh, my. It seems that this is the end of the road, {c23.k27}."
+ },
+ "s269:68": {
+  "src": "28d60a0663",
+  "en": "...Now that it's come to this, please, you at least must get away, {c23.k35}."
+ },
+ "s269:69": {
+  "src": "dbd060c29e",
+  "en": "I am happy that you feel that way, but I do not like running away, or losing."
+ },
+ "s269:70": {
+  "src": "06e760e0dd",
+  "en": "There is no helping it... It was right for me to come along."
+ },
+ "s269:71": {
+  "src": "5604c811a6",
+  "en": "{c23.k35}?"
+ },
+ "s269:72": {
+  "src": "60b6dc278d",
+  "en": "It is you who should run. If you do not want to be eaten, that is..."
+ },
+ "s269:73": {
+  "src": "dbad98e605",
+  "en": "Wh-What the...?! This storm...!"
+ },
+ "s269:74": {
+  "src": "7de5cf8710",
+  "en": "I don't know what it is, but... if we just shoot that woman in there--"
+ },
+ "s269:75": {
+  "src": "e9d43ef5a6",
+  "en": "Heeheehee... Do you mean to fight?"
+ },
+ "s269:76": {
+  "src": "53a2ac9baf",
+  "en": "Uwaaaah!"
+ },
+ "s269:77": {
+  "src": "84f9d89520",
+  "en": "Wh-What was that...? Isn't that woman human...?"
+ },
+ "s269:78": {
+  "src": "36ccc058b6",
+  "en": "Eek!! There's no way that we can beat a monster like that!"
+ },
+ "s269:79": {
+  "src": "c037b5ee6a",
+  "en": "I am not done yet."
+ },
+ "s269:80": {
+  "src": "e629a2def0",
+  "en": "Gyaah! My eyes... My eyes are burning!"
+ },
+ "s269:81": {
+  "src": "00b1e01293",
+  "en": "Eeeeeek!!"
+ },
+ "s269:82": {
+  "src": "9a3cdeb709",
+  "en": "H-Half of our side, in an instant-- We're done for..."
+ },
+ "s269:83": {
+  "src": "9fd34b33ba",
+  "en": "{c23.k35}..."
+ },
+ "s269:84": {
+  "src": "dfd79b1e05",
+  "en": "...Everyone, let's fight! We can't beat the {w245} unless we defeat her!"
+ },
+ "s269:85": {
+  "src": "f9977d47fd",
+  "en": "{c23.k21}, are you out of your mind?"
+ },
+ "s269:86": {
+  "src": "23d2568d29",
+  "en": "She's unarmed, and she's a woman! How do you expect us to fight her?!"
+ },
+ "s269:87": {
+  "src": "d1a66f673a",
+  "en": "What...? Something's coming out of {c23.k35}'s body..."
+ },
+ "s269:88": {
+  "src": "010ecf81e5",
+  "en": "Stand back, {c23.k21}."
+ },
+ "s269:89": {
+  "src": "a5586bd936",
+  "en": "{c23.k29}?!"
+ },
+ "s269:90": {
+  "src": "5cf98e650d",
+  "en": "She is no mere woman. She has a power that is not human."
+ },
+ "s269:91": {
+  "src": "ff36e97cde",
+  "en": "Hehe, you are of the {w379}. You know me well."
+ },
+ "s269:92": {
+  "src": "59aadda266",
+  "en": "I don't know what you are, but..."
+ },
+ "s269:93": {
+  "src": "faad88e820",
+  "en": "{c23.k35}! If we can just strike you down--"
+ },
+ "s269:94": {
+  "src": "1c36360908",
+  "en": "Oh, what a tomboy you are, young lady."
+ },
+ "s269:95": {
+  "src": "b85ecd6d49",
+  "en": "I never thought that you would be so full of life."
+ },
+ "s269:96": {
+  "src": "6517a5644d",
+  "en": "And I had such hopes for you... I thought that you would save people's hearts."
+ },
+ "s269:97": {
+  "src": "7f5576c259",
+  "en": "What do you mean?!"
+ },
+ "s269:98": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s269:99": {
+  "src": "111f326a34",
+  "en": "{c23.k21}--!"
+ },
+ "s269:100": {
+  "src": "bcc6671949",
+  "en": "Good grief. It looks like we can't get out of this one."
+ },
+ "s269:101": {
+  "src": "d93c28f24d",
+  "en": "I'll cover you. While I do--"
+ },
+ "s269:102": {
+  "src": "fcb9a88c40",
+  "en": "{c23.k24}, now!"
+ },
+ "s269:103": {
+  "src": "0e89ff342e",
+  "en": "Oh, my. How frightening."
+ },
+ "s269:104": {
+  "src": "bd971e5ebb",
+  "en": "--Ngh! She disappeared..."
+ },
+ "s269:105": {
+  "src": "49ff8f4ff9",
+  "en": "Heeheehee... Over here."
+ },
+ "s269:106": {
+  "src": "fe2e422ba1",
+  "en": "Ngh..."
+ },
+ "s269:107": {
+  "src": "2e19303a7a",
+  "en": "Whoa--!"
+ },
+ "s269:108": {
+  "src": "2fda112f66",
+  "en": "{c23.k28}! {c23.k24}!"
+ },
+ "s269:109": {
+  "src": "0cc37ef0c6",
+  "en": "{c23.k21}... I am all right."
+ },
+ "s269:110": {
+  "src": "a259dcd92e",
+  "en": "I can't let you see me looking pathetic, after all."
+ },
+ "s269:111": {
+  "src": "ecec8001dd",
+  "en": "How brave of you. But I have no use for you."
+ },
+ "s269:112": {
+  "src": "32f27b50f0",
+  "en": "Be quiet for a while, would you?"
+ },
+ "s269:113": {
+  "src": "b637d5a603",
+  "en": "What did you do?!"
+ },
+ "s269:114": {
+  "src": "320cec000e",
+  "en": "Heeheehee... Everyone has stopped, you see."
+ },
+ "s269:115": {
+  "src": "b9f8120b35",
+  "en": "Now I can take my time with you, young lady."
+ },
+ "s269:116": {
+  "src": "3a25fd3e0b",
+  "en": "Stop!"
+ },
+ "s269:117": {
+  "src": "c57c1bff86",
+  "en": "How sweet the soul of the {w479} is. What an unexpected harvest."
+ },
+ "s269:118": {
+  "src": "30ea6e3c28",
+  "en": "So you have shown yourself-- I have been waiting for you, Dakiniten."
+ },
+ "s269:119": {
+  "src": "53566c2ae0",
+  "en": "I will not let you do as you please with {w528}."
+ },
+ "s269:120": {
+  "src": "13ddee708e",
+  "en": "What are you going to do to me--?"
+ },
+ "s269:122": {
+  "src": "b1501205f0",
+  "en": "First, perhaps I will have you hand over your sacred energy as the {w477}."
+ },
+ "s269:123": {
+  "src": "2de4c371ce",
+  "en": "Ugh... Aah..."
+ },
+ "s269:125": {
+  "src": "1f71247d53",
+  "en": "Graaah! What is this power--?"
+ },
+ "s269:126": {
+  "src": "eef30ea28f",
+  "en": "--It is from that shrine?! How annoying... Perhaps I should take care of that first."
+ },
+ "s269:127": {
+  "src": "70f3ea577f",
+  "en": "Ah..."
+ },
+ "s269:128": {
+  "src": "01026d4982",
+  "en": "Senpai! Are you all right?!"
+ },
+ "s269:129": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s269:130": {
+  "src": "8f53178458",
+  "en": "I'm all right. More importantly, where's Masako?"
+ },
+ "s269:131": {
+  "src": "48e228fb75",
+  "en": "So you are the one who cast the spell. How dare you meddle with me?"
+ },
+ "s269:132": {
+  "src": "8b01f0ca1f",
+  "en": "Dakiniten-- So you were dwelling in the body of {w47}'s Midai."
+ },
+ "s269:133": {
+  "src": "4b5acddae6",
+  "en": "I am surprised. You know well what I am."
+ },
+ "s269:134": {
+  "src": "4adf3a7e11",
+  "en": "I have become famous, too."
+ },
+ "s269:135": {
+  "src": "380ba2b091",
+  "en": "This cannot be the first time that you have come to {w395}."
+ },
+ "s269:136": {
+  "src": "cd2add8ed1",
+  "en": "You are right... I came before, too. When was it, I wonder...?"
+ },
+ "s269:137": {
+  "src": "3b0525f368",
+  "en": "A hundred years ago, monster."
+ },
+ "s269:138": {
+  "src": "76abb804d1",
+  "en": "Then, too, you came to {w395} with the {w245}, and wielded your monstrous power."
+ },
+ "s269:139": {
+  "src": "35fdb1fea8",
+  "en": "Your name was left in the old records. I always thought that it was only a legend, though."
+ },
+ "s269:140": {
+  "src": "465c6a82b3",
+  "en": "Until I learned what happened in the battle of {w398}..."
+ },
+ "s269:141": {
+  "src": "7ba8b458c3",
+  "en": "Oh, did you look into that time, when I helped {c23.k34}?"
+ },
+ "s269:142": {
+  "src": "9cc34dfbd5",
+  "en": "A demon god who protects the {w245}, and slaughters people in war."
+ },
+ "s269:143": {
+  "src": "a5e8fc194e",
+  "en": "I will never let you prey on {w395} again."
+ },
+ "s269:144": {
+  "src": "77c51da9c9",
+  "en": "Oh, how frightening."
+ },
+ "s269:145": {
+  "src": "c94b9e1529",
+  "en": "But it is no use. A spell like this can never hold me down."
+ },
+ "s269:146": {
+  "src": "cebc87150e",
+  "en": "Give up. You cannot defeat me with human strength."
+ },
+ "s269:147": {
+  "src": "63d301ba43",
+  "en": "Not with the strength of a human... no."
+ },
+ "s269:148": {
+  "src": "7173bb7772",
+  "en": "What...?"
+ },
+ "s269:149": {
+  "src": "bbd27f3298",
+  "en": "You will regret setting foot in this {w539}."
+ },
+ "s269:150": {
+  "src": "7893d7e710",
+  "en": "{c18}Naumaku sanmanda bodanan... {c19}Makakaraya sowaka."
+ },
+ "s269:151": {
+  "src": "c7dc836bb9",
+  "en": "Gu... U... Aaaaah! It can't be, this shrine is--!"
+ },
+ "s269:152": {
+  "src": "ed9978389a",
+  "en": "It is the power of {w651}, who buries all in darkness. You must know it well."
+ },
+ "s269:153": {
+  "src": "d1d6e2908f",
+  "en": "I will bring down to {w395} the god that will devour you."
+ },
+ "s269:154": {
+  "src": "95f8365359",
+  "en": "You mean to use a god's power, when you're no {w479}, and have no god's protection...?"
+ },
+ "s269:155": {
+  "src": "74689e7ae1",
+  "en": "The price for that will not be cheap. You yourself would..."
+ },
+ "s269:156": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s269:157": {
+  "src": "67a40ee9d8",
+  "en": "{c18}Let us stop this. Oh, I know, I could speak to {w278} for you."
+ },
+ "s269:158": {
+  "src": "bcb7f6e353",
+  "en": "If you hand over {c23.k23}--"
+ },
+ "s269:159": {
+  "src": "db11409a0f",
+  "en": "I do not make deals with demons. Begone--!"
+ },
+ "s269:161": {
+  "src": "f371984cfe",
+  "en": "Aaaaaaaaah!"
+ },
+ "s269:162": {
+  "src": "b45661e606",
+  "en": "{c18}...{c17.i5}"
+ },
+ "s269:163": {
+  "src": "cdfa06cc6c",
+  "en": "{c23.k43}!!"
+ },
+ "s269:164": {
+  "src": "a39b45cb45",
+  "en": "{c23.k43}! You're all right!"
+ },
+ "s269:165": {
+  "src": "e5a1597e74",
+  "en": "{w479}... You should save such words for someone else."
+ },
+ "s269:166": {
+  "src": "ce659e7378",
+  "en": "It is gone. There is no longer anyone to protect Yoritomo."
+ },
+ "s269:167": {
+  "src": "cf374d351f",
+  "en": "Everything has gone as planned. So far... that is."
+ },
+ "s269:168": {
+  "src": "27aeb530fd",
+  "en": "Yasuhira? Where are you...?"
+ },
+ "s269:169": {
+  "src": "01e62b3585",
+  "en": "Is it not obvious? All that is left is to go and win, in a war of the human world."
+ },
+ "s269:170": {
+  "src": "db2432e356",
+  "en": "Shall we go, {c23.k43}?"
+ },
+ "s269:171": {
+  "src": "e3e6492c8d",
+  "en": "{c18}Yes. This is the last battle."
+ }
+}

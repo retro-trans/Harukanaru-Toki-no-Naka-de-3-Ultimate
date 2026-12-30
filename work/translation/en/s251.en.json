@@ -1,0 +1,446 @@
+{
+ "s251:0": {
+  "src": "421e59c820",
+  "en": "But never mind. Let's go."
+ },
+ "s251:1": {
+  "src": "4083e39e69",
+  "en": "Then maybe I'll have you show it to me, just for a little while."
+ },
+ "s251:2": {
+  "src": "3373c898ee",
+  "en": "Yeah, I'm sure that's it."
+ },
+ "s251:3": {
+  "src": "5e2266c26f",
+  "en": "I wonder... I don't really know, myself."
+ },
+ "s251:4": {
+  "src": "fdc46b752b",
+  "en": "No. It's just that you looked so much like him."
+ },
+ "s251:5": {
+  "src": "ddb226a501",
+  "en": "All of the buildings in the town of {w528} are so big. What's this gate?"
+ },
+ "s251:6": {
+  "src": "b602ce0df7",
+  "en": "It is the gate of {w532}."
+ },
+ "s251:7": {
+  "src": "94de7d7b88",
+  "en": "{w532} is a temple that {c23.k44} had built."
+ },
+ "s251:8": {
+  "src": "01bdab9e0c",
+  "en": "Does it interest you? If you like, I will show you around."
+ },
+ "s251:9": {
+  "src": "f1fba9366d",
+  "en": "It might be interesting..."
+ },
+ "s251:10": {
+  "src": "a9d9096d0b",
+  "en": "Oh, but {c23.k44} is waiting, isn't he?"
+ },
+ "s251:11": {
+  "src": "8ace4ad942",
+  "en": "{c23.k44} has also ordered me to show you around {w528}, {c23.k21}."
+ },
+ "s251:12": {
+  "src": "9e2714de04",
+  "en": "We cannot stay long, but it should be no trouble to show you the gardens."
+ },
+ "s251:13": {
+  "src": "6be58846ee",
+  "en": "He says that he'll show me around {w532}, but what should I do...?"
+ },
+ "s251:14": {
+  "src": "b4d02b41fe",
+  "en": "It wouldn't be any fun to take a detour when we're keeping someone waiting."
+ },
+ "s251:15": {
+  "src": "48c7f8568b",
+  "en": "Is that so? You are kind, {c23.k21}."
+ },
+ "s251:16": {
+  "src": "aebf1b59f6",
+  "en": "Then let us go. {w531} is just over there."
+ },
+ "s251:17": {
+  "src": "151be005e3",
+  "en": "Certainly. Then I will show you around."
+ },
+ "s251:18": {
+  "src": "5b54fcc478",
+  "en": "Wow, it's so big, and such a beautiful temple."
+ },
+ "s251:19": {
+  "src": "976a681513",
+  "en": "I could ask for nothing more than that it pleases you."
+ },
+ "s251:20": {
+  "src": "8c2aceef32",
+  "en": "But... I feel like I've seen this temple somewhere before..."
+ },
+ "s251:21": {
+  "src": "768f1e6341",
+  "en": "Perhaps you saw it in {w46}."
+ },
+ "s251:22": {
+  "src": "c7ac0744b6",
+  "en": "I hear that {w532} was built to look like {w109} in {w659}."
+ },
+ "s251:23": {
+  "src": "c7550f0d54",
+  "en": "Oh, I knew it. I saw it during the battle of {w51}."
+ },
+ "s251:24": {
+  "src": "b41f582180",
+  "en": "And {w109} is on the back of the ten-yen coin, too."
+ },
+ "s251:25": {
+  "src": "9cced369df",
+  "en": "You say strange things at times, {c23.k21}."
+ },
+ "s251:26": {
+  "src": "d9e62ffcad",
+  "en": "Is it because you have come from a different world--"
+ },
+ "s251:27": {
+  "src": "07f342fc01",
+  "en": "or is it because of who you yourself are...?"
+ },
+ "s251:28": {
+  "src": "f7b5c2399d",
+  "en": "(Huh? Wh-What?)"
+ },
+ "s251:29": {
+  "src": "202aa6e7f9",
+  "en": "...Pardon me. There was a butterfly on your hair."
+ },
+ "s251:30": {
+  "src": "ec75c7a6f8",
+  "en": "It must have taken your hair for a flower, {c23.k21}. It is no wonder that it was drawn to you."
+ },
+ "s251:31": {
+  "src": "3038e2c48e",
+  "en": "Oh... It was a butterfly. That surprised me."
+ },
+ "s251:32": {
+  "src": "1418e4380d",
+  "en": "(Huh? But did he just say something amazing, as if it was nothing?)"
+ },
+ "s251:33": {
+  "src": "2d05cd73cb",
+  "en": "{c23.k21}, is something the matter?"
+ },
+ "s251:34": {
+  "src": "c78b4c6033",
+  "en": "No, it's nothing."
+ },
+ "s251:35": {
+  "src": "c81fac3b44",
+  "en": "(This is no good... I'm sure I'm just too aware of him.)"
+ },
+ "s251:36": {
+  "src": "42786321c7",
+  "en": "If so, I am glad. But if there is anything at all, please tell me."
+ },
+ "s251:37": {
+  "src": "2349a42aa6",
+  "en": "During the journey, too... it looked to me as if you had something to say to me, {c23.k21}."
+ },
+ "s251:38": {
+  "src": "fed9944ef1",
+  "en": "Yeah... A lot of things."
+ },
+ "s251:39": {
+  "src": "f7f635dbed",
+  "en": "It's hard to ask when everyone's around, though."
+ },
+ "s251:40": {
+  "src": "daedce549a",
+  "en": "Then I am glad that I showed you here."
+ },
+ "s251:41": {
+  "src": "3d67fe6cf9",
+  "en": "We are alone now, so please ask without reserve."
+ },
+ "s251:42": {
+  "src": "eb63ac0da8",
+  "en": "(If I'm going to ask, it has to be now. He told me then that he wasn't Tomomori, but...)"
+ },
+ "s251:43": {
+  "src": "1d6c60b72d",
+  "en": "(is that really the truth--?)"
+ },
+ "s251:44": {
+  "src": "7d2f6f63b2",
+  "en": "{c23.k21}, is it the one called \"Tomomori\" who is on your mind?"
+ },
+ "s251:45": {
+  "src": "275e0e38ed",
+  "en": "How did you know?"
+ },
+ "s251:46": {
+  "src": "dcaeca2ef1",
+  "en": "At times you follow me with your eyes, {c23.k21}, and gaze at me."
+ },
+ "s251:47": {
+  "src": "6f407278a2",
+  "en": "{c18}But... you do not seem to be looking at me."
+ },
+ "s251:48": {
+  "src": "2350efd719",
+  "en": "{c23.k32}..."
+ },
+ "s251:49": {
+  "src": "7fd0ef13b0",
+  "en": "Through me, you are searching for someone else-- the one called Tomomori."
+ },
+ "s251:50": {
+  "src": "7e596ab2c6",
+  "en": "If I am mistaken... please forgive me."
+ },
+ "s251:51": {
+  "src": "10e88ff611",
+  "en": "No, I'm sorry, I'm the one who should--"
+ },
+ "s251:52": {
+  "src": "4c63315ae7",
+  "en": "No, it is quite all right."
+ },
+ "s251:53": {
+  "src": "c2d1b998b9",
+  "en": "At first, I wondered why you looked at me like that, {c23.k21}."
+ },
+ "s251:54": {
+  "src": "cd4b61aac5",
+  "en": "Because I have lost my memory--"
+ },
+ "s251:55": {
+  "src": "428efd19b9",
+  "en": "I worried that I might have been rude to you, in a past that I have forgotten."
+ },
+ "s251:56": {
+  "src": "24fcccde98",
+  "en": "You lost your memory? You don't remember the past?"
+ },
+ "s251:57": {
+  "src": "27acc06ec8",
+  "en": "No, I remember nothing at all of what I did before I came to {w528}."
+ },
+ "s251:58": {
+  "src": "6498c3f0b7",
+  "en": "Then..."
+ },
+ "s251:59": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s251:60": {
+  "src": "1844f46c75",
+  "en": "The one called Lord Tomomori was dear to you, {c23.k21}."
+ },
+ "s251:61": {
+  "src": "44b71cc5cd",
+  "en": "So dear that you would mistake me for him."
+ },
+ "s251:62": {
+  "src": "b0046d4132",
+  "en": "{c23.k33}... was dear to me?"
+ },
+ "s251:63": {
+  "src": "b6f1e0877d",
+  "en": "I fought him as an enemy, but... Even though he was an enemy..."
+ },
+ "s251:64": {
+  "src": "5d94a466f5",
+  "en": "I can't forget him, even now. So I'm sure that-- he's dear to me."
+ },
+ "s251:65": {
+  "src": "2d18982aae",
+  "en": "If there is anything that I can do to stop your tears, {c23.k21}..."
+ },
+ "s251:66": {
+  "src": "37912e01c6",
+  "en": "If my face reminds you of him, and it pains you--"
+ },
+ "s251:67": {
+  "src": "2d47a38bb9",
+  "en": "would it be best if I gouged this face away?"
+ },
+ "s251:68": {
+  "src": "deacd2017a",
+  "en": "No! You can't! Don't do anything like that."
+ },
+ "s251:69": {
+  "src": "41a49b7ffb",
+  "en": "...As you wish."
+ },
+ "s251:70": {
+  "src": "e9884b094d",
+  "en": "(That scared me...)"
+ },
+ "s251:71": {
+  "src": "741f3e7522",
+  "en": "({c23.k32}... says really extreme things sometimes.)"
+ },
+ "s251:72": {
+  "src": "45dbf4533d",
+  "en": "It's true that I can't forget him, even now, but he was... our enemy."
+ },
+ "s251:73": {
+  "src": "64188a53d6",
+  "en": "I'd been thinking that I mustn't hold him dear..."
+ },
+ "s251:74": {
+  "src": "0e419f52f6",
+  "en": "Does it look like he's dear to me?"
+ },
+ "s251:75": {
+  "src": "919a93a784",
+  "en": "{c23.k21}... {c18}I cannot tell what the truth is.{c19}"
+ },
+ "s251:76": {
+  "src": "c3352e40fa",
+  "en": "After all, there is no way to measure what is in a person's heart."
+ },
+ "s251:77": {
+  "src": "2350efd719",
+  "en": "{c23.k32}..."
+ },
+ "s251:78": {
+  "src": "5970daaf3f",
+  "en": "So it was just on my mind. That's all."
+ },
+ "s251:79": {
+  "src": "050f72cc97",
+  "en": "I'm sorry if I made you feel bad."
+ },
+ "s251:80": {
+  "src": "75f6aa5835",
+  "en": "No, you have nothing to apologize for, {c23.k21}."
+ },
+ "s251:81": {
+  "src": "b9e5dbc062",
+  "en": "It does not trouble me in any way... Please do not let it concern you."
+ },
+ "s251:82": {
+  "src": "a442d4a8c1",
+  "en": "(He's like him... The way that he doesn't seem to care about himself.)"
+ },
+ "s251:83": {
+  "src": "09172f0e08",
+  "en": "(Maybe it's not only how he looks. Maybe he's like him inside, too.)"
+ },
+ "s251:84": {
+  "src": "5e3500157b",
+  "en": "(He says that he isn't him, but maybe...)"
+ },
+ "s251:85": {
+  "src": "c94cdb357e",
+  "en": "{w573}... Doesn't that name remind you of anything?"
+ },
+ "s251:86": {
+  "src": "b00713649e",
+  "en": "\"{w573}\"? Is that someone of the {w265}?"
+ },
+ "s251:87": {
+  "src": "b261d56ab3",
+  "en": "Nothing comes to mind."
+ },
+ "s251:88": {
+  "src": "e0d14b01aa",
+  "en": "I see... So you can't remember."
+ },
+ "s251:89": {
+  "src": "f886e169d9",
+  "en": "(Even though it's about {c23.k32} himself...)"
+ },
+ "s251:90": {
+  "src": "1fb0c19883",
+  "en": "I am sorry. I fear that I cannot be of help to you in such matters."
+ },
+ "s251:91": {
+  "src": "9f6c06aa46",
+  "en": "I do not know much about anything other than {w528}."
+ },
+ "s251:92": {
+  "src": "b1231570c9",
+  "en": "Doesn't it even sound a little bit familiar?"
+ },
+ "s251:93": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s251:94": {
+  "src": "1a91ba5681",
+  "en": "No. Not at all."
+ },
+ "s251:95": {
+  "src": "3dbb9acc46",
+  "en": "He may be someone so great that I ought to know of him."
+ },
+ "s251:96": {
+  "src": "535ae6e414",
+  "en": "I... have lost the memories of my own past."
+ },
+ "s251:97": {
+  "src": "ef049a01db",
+  "en": "Perhaps I lost what I knew of him then, too."
+ },
+ "s251:98": {
+  "src": "3e204f08c1",
+  "en": "I do not know of him, but strangely, I--"
+ },
+ "s251:99": {
+  "src": "56bb7b3361",
+  "en": "Do you think you might remember something?"
+ },
+ "s251:100": {
+  "src": "aa4b2e1f2a",
+  "en": "You may laugh at me, {c23.k21}."
+ },
+ "s251:101": {
+  "src": "b0392b6408",
+  "en": "I feel as if I know you, {c23.k21}."
+ },
+ "s251:102": {
+  "src": "68ac66e40e",
+  "en": "Huh?! Really?"
+ },
+ "s251:103": {
+  "src": "04cc198f33",
+  "en": "...Yes. I believe that I must be mistaken, but..."
+ },
+ "s251:104": {
+  "src": "57758b2a29",
+  "en": "When I hear your voice, {c18}and close my eyes like this, at times, all of a sudden..."
+ },
+ "s251:105": {
+  "src": "4a80e72fdc",
+  "en": "You know me...? You... remember me?"
+ },
+ "s251:106": {
+  "src": "7de947fd0d",
+  "en": "{c18}I have... known you... always... since long ago..."
+ },
+ "s251:107": {
+  "src": "b86f9883db",
+  "en": "{c19}No, it must be my imagination."
+ },
+ "s251:108": {
+  "src": "cdcb36d9f7",
+  "en": "I am sorry to have said something so confusing."
+ },
+ "s251:109": {
+  "src": "bb0c138422",
+  "en": "(Oh...)"
+ },
+ "s251:110": {
+  "src": "17d427bb65",
+  "en": "Okay... Shall we get going?"
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "s185:0": {
+  "src": "d427ce9ea7",
+  "en": "Please, isn't there some way?"
+ },
+ "s185:1": {
+  "src": "66d33721c7",
+  "en": "I guess we shouldn't interrupt a prayer to calm the {w30}."
+ },
+ "s185:2": {
+  "src": "21ff2844de",
+  "en": "If they won't let us meet him, we can just sneak in."
+ },
+ "s185:3": {
+  "src": "69122b6634",
+  "en": "Hmm. How long will His Majesty's prayers go on, I wonder?"
+ },
+ "s185:4": {
+  "src": "9b1ace329c",
+  "en": "Good heavens, how many times must I come to {w68} for nothing?"
+ },
+ "s185:5": {
+  "src": "cf68370e51",
+  "en": "Um, excuse me--"
+ },
+ "s185:6": {
+  "src": "258ef4664f",
+  "en": "Oh, he fell."
+ },
+ "s185:7": {
+  "src": "01e63320a9",
+  "en": "Good heavens... My hands have gone numb, and my feet get tangled up..."
+ },
+ "s185:8": {
+  "src": "8e0479fe3a",
+  "en": "Is even {w68} cursed?"
+ },
+ "s185:9": {
+  "src": "24058d418e",
+  "en": "He's gone--"
+ },
+ "s185:10": {
+  "src": "0ad7552321",
+  "en": "...Oh, are you more people who wish to see His Majesty?"
+ },
+ "s185:11": {
+  "src": "e6de824a8e",
+  "en": "Oh, yes."
+ },
+ "s185:12": {
+  "src": "4b26558d74",
+  "en": "There's something that we have to tell His Majesty, no matter what."
+ },
+ "s185:13": {
+  "src": "7f3b843d26",
+  "en": "I am afraid that His Majesty is in the middle of a prayer for {w46}."
+ },
+ "s185:14": {
+  "src": "5a21ec3184",
+  "en": "He can see no one."
+ },
+ "s185:15": {
+  "src": "f44659eafb",
+  "en": "Hmm, {c23.k42} is in the middle of a prayer... What should we do?"
+ },
+ "s185:16": {
+  "src": "3d30a96f29",
+  "en": "I came because there's an urgent matter that I must see him about, for the safety of {w46}."
+ },
+ "s185:17": {
+  "src": "0c3ce209f4",
+  "en": "I beg you-- Please."
+ },
+ "s185:18": {
+  "src": "3721cb2b59",
+  "en": "My, you are-- the general of the {w245}, Lord Minamoto no Yoshitsune, are you not?"
+ },
+ "s185:19": {
+  "src": "7c664fa941",
+  "en": "If the general has come in person, this must indeed be a grave matter."
+ },
+ "s185:20": {
+  "src": "1a0ebc5a59",
+  "en": "His Majesty is at {w362}. Please go this way."
+ },
+ "s185:21": {
+  "src": "f16948a279",
+  "en": "But prayer alone..."
+ },
+ "s185:22": {
+  "src": "daf42a83ee",
+  "en": "No, if that could change things, I would be glad."
+ },
+ "s185:23": {
+  "src": "c3a386f283",
+  "en": "Let us go. We will get nowhere unless we speak with him directly."
+ },
+ "s185:24": {
+  "src": "8caeef8df1",
+  "en": "Aah! Wait! Do you mean to force your way in...?"
+ },
+ "s185:25": {
+  "src": "0840781ab2",
+  "en": "Heh, princess. You've got quite the positive attitude."
+ },
+ "s185:26": {
+  "src": "a13fba2158",
+  "en": "It sounds like fun, so I don't mind lending a hand."
+ },
+ "s185:27": {
+  "src": "0f1b992956",
+  "en": "Have you found some way to sneak in?"
+ },
+ "s185:28": {
+  "src": "f5728addc7",
+  "en": "You could say that. With {c23.k26}'s help, it'll be a cinch."
+ },
+ "s185:29": {
+  "src": "7ab454ea7e",
+  "en": "(What are they going to do behind {w68}...?)"
+ },
+ "s185:30": {
+  "src": "5ce60b2470",
+  "en": "This way of sneaking in... It's just climbing over the wall?"
+ },
+ "s185:31": {
+  "src": "7d4feba56e",
+  "en": "Don't talk. When your shoulders move, my footing shakes, and it's dangerous."
+ },
+ "s185:32": {
+  "src": "c25bdbe993",
+  "en": "--All right. Just hurry up..."
+ },
+ "s185:33": {
+  "src": "c51e6f173c",
+  "en": "Just a little more...{c17.i10} Got it--"
+ },
+ "s185:34": {
+  "src": "3876b9d791",
+  "en": "There! With this rope, everybody can climb over the wall."
+ },
+ "s185:35": {
+  "src": "a943a3c0b6",
+  "en": "A clever idea."
+ },
+ "s185:36": {
+  "src": "3240b43ad0",
+  "en": "--Wait, {c23.k29}..."
+ },
+ "s185:37": {
+  "src": "1bf9caa48b",
+  "en": "If you can jump over the wall without a rope, then say so."
+ },
+ "s185:38": {
+  "src": "a5a865b800",
+  "en": "I did not know that we were to go over the wall."
+ },
+ "s185:39": {
+  "src": "70914fe994",
+  "en": "Then what was I {c23.k24}'s footstool for...?"
+ },
+ "s185:40": {
+  "src": "e45f3f9ed0",
+  "en": "{c23.k26}, are you all right? Didn't it hurt?"
+ },
+ "s185:41": {
+  "src": "684e9d3c65",
+  "en": "No, not really. This much is nothing."
+ },
+ "s185:42": {
+  "src": "af2bd7afbe",
+  "en": "It'd be a waste not to use that height of yours, right?"
+ },
+ "s185:43": {
+  "src": "fd3b18e920",
+  "en": "Now, it looks like {c23.k42}'s up ahead."
+ },
+ "s185:44": {
+  "src": "4120edcd4e",
+  "en": "Who goes there?"
+ },
+ "s185:45": {
+  "src": "69438cbfdd",
+  "en": "...Oh, it is you. {c23.k23}, and his betrothed."
+ },
+ "s185:46": {
+  "src": "d33eef6062",
+  "en": "Wh...?!"
+ },
+ "s185:47": {
+  "src": "9dddc76064",
+  "en": "({c23.k42} still thinks that I'm betrothed to {c23.k23}...)"
+ },
+ "s185:48": {
+  "src": "de89db3afb",
+  "en": "You're unkind, {c23.k42}, to tease the two of them."
+ },
+ "s185:49": {
+  "src": "8005faefac",
+  "en": "So... what do the {w245} want of me?"
+ },
+ "s185:50": {
+  "src": "2bf4bf8e60",
+  "en": "Yes. There's a danger that {w46} will be attacked by {w30}..."
+ },
+ "s185:51": {
+  "src": "58a1272d78",
+  "en": "so we came to ask you about the state of {w46}."
+ },
+ "s185:52": {
+  "src": "4120edcd4e",
+  "en": "Who goes there?"
+ },
+ "s185:53": {
+  "src": "b8d7f72255",
+  "en": "...Oh, is it not {c23.k23}? How went the battle?"
+ },
+ "s185:54": {
+  "src": "2898423ca6",
+  "en": "It has been a long time, {c23.k42}."
+ },
+ "s185:55": {
+  "src": "1313b0c096",
+  "en": "There's a danger that {w46} will be attacked by {w30}..."
+ },
+ "s185:56": {
+  "src": "58a1272d78",
+  "en": "so we came to ask you about the state of {w46}."
+ },
+ "s185:57": {
+  "src": "3404cfb446",
+  "en": "That is reassuring. Spoken like the general who commands all the armies of the {w245}."
+ },
+ "s185:58": {
+  "src": "bbeb83f7ea",
+  "en": "Of late, strange things keep happening in {w46}."
+ },
+ "s185:59": {
+  "src": "a8c527398e",
+  "en": "I have been offering prayers, too, to put the people's minds at rest..."
+ },
+ "s185:60": {
+  "src": "e66b09e2d8",
+  "en": "These, too, may be the work of the {w30} that you speak of."
+ },
+ "s185:61": {
+  "src": "41a481957b",
+  "en": "What kinds of things have been happening?"
+ },
+ "s185:62": {
+  "src": "70900405e9",
+  "en": "Let me see. From what has reached my ears--"
+ },
+ "s185:63": {
+  "src": "4480a54a6e",
+  "en": "apparitions have been seen at the {w69}, {w58}, and the {w60}."
+ },
+ "s185:64": {
+  "src": "790fb5a575",
+  "en": "If you visit them, you should learn whether they are the work of {w30}."
+ },
+ "s185:65": {
+  "src": "b47c7a8776",
+  "en": "I see... Okay, we'll look into it. Thank you very much."
+ },
+ "s185:66": {
+  "src": "b8424c97da",
+  "en": "If you will save {w46} from the apparitions, I shall gladly give you my help."
+ },
+ "s185:67": {
+  "src": "8a52e20908",
+  "en": "Then... please excuse us."
+ },
+ "s185:68": {
+  "src": "6ff29e76c2",
+  "en": "There are three places with apparitions... Where should we go first?"
+ },
+ "s185:69": {
+  "src": "bca77e7155",
+  "en": "Oh..."
+ },
+ "s185:70": {
+  "src": "226db38e64",
+  "en": "What's the matter, {c23.k31}?"
+ },
+ "s185:71": {
+  "src": "d2f6d9c834",
+  "en": "Oh, that's...!"
+ },
+ "s185:72": {
+  "src": "7a06eb9205",
+  "en": "{c23.k22}!"
+ },
+ "s185:73": {
+  "src": "f841725b1f",
+  "en": "Oh, {c23.k26}, {c23.k21}. You're looking well."
+ },
+ "s185:74": {
+  "src": "5edcbeada8",
+  "en": "It is a familiar feeling... The {w486} of the {w492} was over here. It was {c23.k22}, after all."
+ },
+ "s185:75": {
+  "src": "141c46550d",
+  "en": "That's amazing, {c23.k31}..."
+ },
+ "s185:76": {
+  "src": "1e86f5e3e6",
+  "en": "Haha, I can't get up to any mischief if you find me this easily."
+ },
+ "s185:77": {
+  "src": "bb85083f94",
+  "en": "So you were in {w46}, too, {c23.k22}. I'm surprised that we'd meet by chance..."
+ },
+ "s185:78": {
+  "src": "1e02414026",
+  "en": "You can say that again. It looks like you're all doing well."
+ },
+ "s185:79": {
+  "src": "7c89a48516",
+  "en": "{c23.k22}, are you in {w46} on an errand for the people who've been looking after you?"
+ },
+ "s185:80": {
+  "src": "e3721d3ad6",
+  "en": "Yeah, something like that. This time I'm looking for somebody, though."
+ },
+ "s185:81": {
+  "src": "c670a864f0",
+  "en": "Who are you looking for?"
+ },
+ "s185:82": {
+  "src": "61f207d3c9",
+  "en": "You know of {w17}? There's a guy by that name in the {w244}."
+ },
+ "s185:83": {
+  "src": "bf08a9e1ec",
+  "en": "Well, I heard that he's going to let {w30} loose in {w46}. I can't just leave him to it, right?"
+ },
+ "s185:84": {
+  "src": "b0890c53e5",
+  "en": "Actually, there's an idiot who's letting {w30} loose in {w46}."
+ },
+ "s185:85": {
+  "src": "538ee1321a",
+  "en": "I've got to stop him."
+ },
+ "s185:86": {
+  "src": "f5cb9761b7",
+  "en": "Do you mean {w17}, by any chance?"
+ },
+ "s185:87": {
+  "src": "bb10bd00c6",
+  "en": "What, you already knew? About {c23.k39}, I mean."
+ },
+ "s185:88": {
+  "src": "74381cafdd",
+  "en": "I guess he's more famous than I thought."
+ },
+ "s185:89": {
+  "src": "7cdc6761dd",
+  "en": "We're trying to stop the {w244} from attacking the town with {w30}, too."
+ },
+ "s185:90": {
+  "src": "2f595c8bc2",
+  "en": "Then we're after the same thing. You don't mind if I come along, right?"
+ },
+ "s185:91": {
+  "src": "b9512fd90d",
+  "en": "I'll get fed, too. I'm looking forward to it, {c23.k26}."
+ },
+ "s185:92": {
+  "src": "04449e3725",
+  "en": "What...?"
+ },
+ "s185:93": {
+  "src": "af52b5212e",
+  "en": "It's going to be lively again. Just like it was in {w48}."
+ },
+ "s185:94": {
+  "src": "b3ec5c074a",
+  "en": "I'm sorry, {c23.k27}. We're always imposing on you..."
+ },
+ "s185:95": {
+  "src": "e26b31c90a",
+  "en": "({c23.k22} knows a lot about the people of the {w244}... I wonder why...)"
+ },
+ "s185:96": {
+  "src": "7095d1224b",
+  "en": "({c23.k22} came to stop {c23.k39}, as {w249}...)"
+ },
+ "s185:97": {
+  "src": "761fffa5de",
+  "en": "Now all of the {w480} are together again. Isn't that good, {c23.k21}?"
+ },
+ "s185:98": {
+  "src": "28b648d7a3",
+  "en": "Huh...? Oh, yeah. You're right."
+ },
+ "s185:99": {
+  "src": "b0543636d5",
+  "en": "It's reassuring to have {c23.k22} with us. Let's do our best together from now on."
+ },
+ "s185:100": {
+  "src": "638d30d59b",
+  "en": "Yeah. Well, within reason."
+ },
+ "s185:101": {
+  "src": "38d50acab3",
+  "en": "The places in {w46} where apparitions are appearing are-- the {w69},"
+ },
+ "s185:102": {
+  "src": "da73e0ef26",
+  "en": "{w58},"
+ },
+ "s185:103": {
+  "src": "6d2a172f2f",
+  "en": "and the {w60}. Let's look into those three."
+ }
+}

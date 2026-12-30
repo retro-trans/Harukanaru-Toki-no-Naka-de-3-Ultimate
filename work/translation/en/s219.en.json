@@ -1,0 +1,630 @@
+{
+ "s219:0": {
+  "src": "646fc8f819",
+  "en": "I can't afford to lose to you!"
+ },
+ "s219:1": {
+  "src": "c52df85b4e",
+  "en": "Can't you give us the {w263}?"
+ },
+ "s219:2": {
+  "src": "bdc28bf68f",
+  "en": "I... I've been hurting you, haven't I?"
+ },
+ "s219:3": {
+  "src": "84e1695e75",
+  "en": "No, I won't give up!! I'll fight once more."
+ },
+ "s219:4": {
+  "src": "8a514147e0",
+  "en": "It's no use, I can't fight anymore."
+ },
+ "s219:5": {
+  "src": "c236ac64a5",
+  "en": "Huh?!"
+ },
+ "s219:6": {
+  "src": "fe65d5ff81",
+  "en": "So you are {c23.k21}. I have been waiting for you."
+ },
+ "s219:7": {
+  "src": "8ca0f96e6c",
+  "en": "You sealed our clan, and tormented us. I, Kiyomori, shall make you atone for that crime myself."
+ },
+ "s219:8": {
+  "src": "3e4c631e9a",
+  "en": "You're...? You're {c23.k36}?"
+ },
+ "s219:9": {
+  "src": "f58dd42fe0",
+  "en": "{c23.k36}... So you, too, have become an {w30}..."
+ },
+ "s219:10": {
+  "src": "cf88f1578d",
+  "en": "You're the one who's led the {w244} in this war."
+ },
+ "s219:11": {
+  "src": "4baeb58c1d",
+  "en": "{c23.k21}, do you mean to stand in my way?"
+ },
+ "s219:12": {
+  "src": "f804a593ea",
+  "en": "Heh, hahahahaha! Amusing. How amusing, {c23.k21}!!"
+ },
+ "s219:13": {
+  "src": "6077a0a210",
+  "en": "{w473}, who gives the {w479} his blessing, is incomplete. And the {w480} are one short."
+ },
+ "s219:14": {
+  "src": "85fc7dd652",
+  "en": "Do you think that you can defeat me like that?!"
+ },
+ "s219:15": {
+  "src": "4d1745e3ec",
+  "en": "{c23.k36}, if you're the {w318} of the {w244}..."
+ },
+ "s219:16": {
+  "src": "c00a9cedf2",
+  "en": "Well said, {c23.k21}."
+ },
+ "s219:17": {
+  "src": "38ec1ebc00",
+  "en": "I would like the women of my clan to hear such a fine, bold speech."
+ },
+ "s219:18": {
+  "src": "dd1f508c0e",
+  "en": "But your crimes far outweigh even that!"
+ },
+ "s219:19": {
+  "src": "e30de6cd08",
+  "en": "What nonsense... Impossible!!"
+ },
+ "s219:20": {
+  "src": "56a6d42f82",
+  "en": "{c23.k36}, but it is already clear that the {w244} are doomed. To end the war--"
+ },
+ "s219:21": {
+  "src": "ca85fcafbd",
+  "en": "What are you saying, traitor?! The {w244} will not be destroyed!"
+ },
+ "s219:22": {
+  "src": "b2590b8563",
+  "en": "As long as we have the {w263}, our clan can never be destroyed!!"
+ },
+ "s219:23": {
+  "src": "a30bed1b8e",
+  "en": "Heheheh... How soft you are."
+ },
+ "s219:24": {
+  "src": "a0803a67b2",
+  "en": "You are soft, {c23.k21}. This is war."
+ },
+ "s219:25": {
+  "src": "e69964abbb",
+  "en": "It is a wonder that you have lived this long with such a heart."
+ },
+ "s219:26": {
+  "src": "5ab4a35711",
+  "en": "{c23.k21}, don't hesitate. It won't end until we defeat him!"
+ },
+ "s219:27": {
+  "src": "96eba18056",
+  "en": "{c23.k23}... {w453}'s child. So you are {w370}."
+ },
+ "s219:28": {
+  "src": "df25e87665",
+  "en": "I am. {w2}, son of {w369}! I'll be your opponent!"
+ },
+ "s219:29": {
+  "src": "d4b3c8a678",
+  "en": "Heh, hahahahaha! I am one to talk, {c23.k21}!"
+ },
+ "s219:30": {
+  "src": "6f2769d257",
+  "en": "I, too, was soft. I was foolish enough to spare the life of {w297}'s child."
+ },
+ "s219:31": {
+  "src": "ca03639142",
+  "en": "Yes, it will never end unless those who defy me are torn out by the roots!!"
+ },
+ "s219:32": {
+  "src": "581df47376",
+  "en": "{c23.k21}! You sent {c23.k38} to {w47}--"
+ },
+ "s219:33": {
+  "src": "871aac4208",
+  "en": "and you took {c23.k22}, {c23.k41} and {c23.k40} from me--"
+ },
+ "s219:34": {
+  "src": "e232be6d59",
+  "en": "I have no intention of forgiving you!"
+ },
+ "s219:35": {
+  "src": "a2826acd4e",
+  "en": "He vanished? Where did he go?!"
+ },
+ "s219:36": {
+  "src": "ad9771fa4d",
+  "en": "...{c23.k21}, he is coming! I will protect {c23.k21}!!"
+ },
+ "s219:37": {
+  "src": "19391ba1e4",
+  "en": "No... I can't have lost..."
+ },
+ "s219:38": {
+  "src": "e81bd684f5",
+  "en": "I'll run away, across time and space--"
+ },
+ "s219:39": {
+  "src": "bc5f451d9b",
+  "en": "Impossible! That I, who have become immortal, should be defeated by mere humans..."
+ },
+ "s219:40": {
+  "src": "c82f3d4c87",
+  "en": "{c23.k36}! I'm going to seal you here."
+ },
+ "s219:41": {
+  "src": "178ec80db9",
+  "en": "Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s219:42": {
+  "src": "eca861c801",
+  "en": "It is not over yet! {c18}Against the power of {w473}, the power of {w473}...{c19}"
+ },
+ "s219:43": {
+  "src": "65e81ded76",
+  "en": "--What?! I... can't seal him?"
+ },
+ "s219:44": {
+  "src": "a0037db131",
+  "en": "Hahahahaha! You are not the only one who has gained the power of {w473}."
+ },
+ "s219:45": {
+  "src": "46dc5753b9",
+  "en": "I have it in my hands, too. The power of the black dragon, in the form of this reverse scale."
+ },
+ "s219:46": {
+  "src": "6c042d1d76",
+  "en": "That's {w241}..."
+ },
+ "s219:47": {
+  "src": "0c3969ac33",
+  "en": "So it was you. You did that to him..."
+ },
+ "s219:48": {
+  "src": "4bfc2b6f48",
+  "en": "{c23.k30}... How pitiful you are."
+ },
+ "s219:49": {
+  "src": "868e2aa890",
+  "en": "Give it back! His... {w241}!!"
+ },
+ "s219:50": {
+  "src": "95cc3d60d4",
+  "en": "I will not. As long as I have this reverse scale, I can overcome even the {w479}'s seal."
+ },
+ "s219:51": {
+  "src": "f297733770",
+  "en": "An {w30} that cannot be sealed. One might truly call it immortal."
+ },
+ "s219:52": {
+  "src": "4cb729e049",
+  "en": "No... If I can't seal {c23.k36}, we can never beat him..."
+ },
+ "s219:53": {
+  "src": "94600cedf0",
+  "en": "That isn't true! {c18}I won't let {c23.k36}, of all people, use his reverse scale... his power..."
+ },
+ "s219:54": {
+  "src": "38e89ed259",
+  "en": "as he pleases! As the {w478}, I'll never forgive it."
+ },
+ "s219:55": {
+  "src": "9c46a4e2bb",
+  "en": "Oh...? You will not forgive me, you say. And what do you mean to do?"
+ },
+ "s219:56": {
+  "src": "2cd6c5804e",
+  "en": "Give him back. That reverse scale--"
+ },
+ "s219:57": {
+  "src": "c5261bc886",
+  "en": "Ngh, the reverse scale is stirring... Do you defy my curse--?"
+ },
+ "s219:58": {
+  "src": "244aaa8103",
+  "en": "{c23.k21}, now. I'm sure that {c23.k36} can't use the power of the reverse scale now."
+ },
+ "s219:59": {
+  "src": "a64056ec6a",
+  "en": "Okay, {c23.k30}. Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s219:60": {
+  "src": "d289dd227c",
+  "en": "I will not let you!! {w241}, lend me--"
+ },
+ "s219:61": {
+  "src": "c40a5a3651",
+  "en": "{c18}...{w25}. You mustn't let him use your power as he likes."
+ },
+ "s219:62": {
+  "src": "346f5b8bef",
+  "en": "The dragon's power is weakening...? Gr, Graaaah!"
+ },
+ "s219:63": {
+  "src": "d647bd9452",
+  "en": "Seal this being!!"
+ },
+ "s219:64": {
+  "src": "2116b4f838",
+  "en": "{c23.k36} is gone...?"
+ },
+ "s219:65": {
+  "src": "b8fb9f8964",
+  "en": "Yes, you sealed him."
+ },
+ "s219:66": {
+  "src": "73a4b4ce44",
+  "en": "Oh, right, {c23.k30}. What about {w241}?"
+ },
+ "s219:67": {
+  "src": "45164e0aa0",
+  "en": "It's here..."
+ },
+ "s219:68": {
+  "src": "3cca24a349",
+  "en": "With this reverse scale, {w25} can be born again. Isn't that right, {c23.k31}?"
+ },
+ "s219:69": {
+  "src": "efa9fffbff",
+  "en": "That is right. Like me, the heart of the black dragon's power is the reverse scale."
+ },
+ "s219:70": {
+  "src": "784f6a460d",
+  "en": "He is born from the reverse scale, and returns to the reverse scale."
+ },
+ "s219:71": {
+  "src": "a801f26302",
+  "en": "I see... You'll be able to meet {w25} again, {c23.k30}. Congratulations."
+ },
+ "s219:72": {
+  "src": "f68e44fe3d",
+  "en": "Thank you, {c23.k21}."
+ },
+ "s219:73": {
+  "src": "5cc13720bd",
+  "en": "To think that he could be born again, after he vanished..."
+ },
+ "s219:74": {
+  "src": "979fad5465",
+  "en": "This is thanks to you, too, {c23.k21}."
+ },
+ "s219:75": {
+  "src": "7b8ce03fbb",
+  "en": "That's not true. We both put our strength together to seal {c23.k36}."
+ },
+ "s219:76": {
+  "src": "4eb24fc12f",
+  "en": "It's thanks to everyone here."
+ },
+ "s219:77": {
+  "src": "8b407bbf18",
+  "en": "You are right. The {w479} and everyone ended this war."
+ },
+ "s219:78": {
+  "src": "8c7c0f0e77",
+  "en": "It looks like none of the {w244} army is left."
+ },
+ "s219:79": {
+  "src": "ba8624f1f3",
+  "en": "You all did well to fight through to the end."
+ },
+ "s219:80": {
+  "src": "96fe090803",
+  "en": "And for the finale, two sweet princesses seal the boss of the {w244}."
+ },
+ "s219:81": {
+  "src": "e3620304af",
+  "en": "It was a sight to see."
+ },
+ "s219:82": {
+  "src": "741617c181",
+  "en": "O-Oh, come on, {c23.k24}. Don't tease me."
+ },
+ "s219:83": {
+  "src": "256fb11ea8",
+  "en": "It was splendidly done. {w241} has left Kiyomori's hands--"
+ },
+ "s219:84": {
+  "src": "5fe1599ded",
+  "en": "and that which disturbed the {w475} is gone. You have done your duty well, {c23.k21}."
+ },
+ "s219:85": {
+  "src": "b6c0c06c2b",
+  "en": "You too, {c23.k29}...? You're embarrassing me."
+ },
+ "s219:86": {
+  "src": "e31ceabefe",
+  "en": "So, when will {w25} be born again? Can you tell?"
+ },
+ "s219:87": {
+  "src": "2e378ef51d",
+  "en": "That, I don't know."
+ },
+ "s219:88": {
+  "src": "7344ef1a88",
+  "en": "But when that time comes, we can become one dragon again... {w474}."
+ },
+ "s219:89": {
+  "src": "6b62e6da22",
+  "en": "Then I can properly send {c23.k21} home to her own world."
+ },
+ "s219:90": {
+  "src": "64c2cc41e6",
+  "en": "I see... I can go home to my own world safely."
+ },
+ "s219:91": {
+  "src": "643111f94d",
+  "en": "But is it really all right for me to go home?"
+ },
+ "s219:92": {
+  "src": "badaf3bd21",
+  "en": "{c23.k21}, do you have any regrets?"
+ },
+ "s219:93": {
+  "src": "a9f6b2888d",
+  "en": "Hmm... There are a few things we never found out, after all."
+ },
+ "s219:94": {
+  "src": "418c1201a8",
+  "en": "We still do not know... where Lord {w249} has gone, either."
+ },
+ "s219:95": {
+  "src": "9bb0363917",
+  "en": "The {w263} must be with him, too, right?"
+ },
+ "s219:96": {
+  "src": "7a17839615",
+  "en": "You're right. It's my fault that we couldn't win back the {w263}."
+ },
+ "s219:97": {
+  "src": "e2338bdae5",
+  "en": "{c23.k23}, there's nothing for it but for us to explain that to {c23.k34}."
+ },
+ "s219:98": {
+  "src": "fc2f73cf7d",
+  "en": "{c23.k21}, there's no need for you to feel uneasy."
+ },
+ "s219:99": {
+  "src": "b38e3a09d0",
+  "en": "After all, you can finally go home to your own world."
+ },
+ "s219:100": {
+  "src": "37b02c919c",
+  "en": "That's true."
+ },
+ "s219:101": {
+  "src": "5d68f243b6",
+  "en": "I'm sorry. When you go home, I want to see you off cheerfully."
+ },
+ "s219:102": {
+  "src": "477ee39788",
+  "en": "That is so, {w479}. There is nothing left in this world to bind you."
+ },
+ "s219:103": {
+  "src": "f56d573ff7",
+  "en": "When the power of {w473} is full, go home to your own world."
+ },
+ "s219:104": {
+  "src": "b7425a7c6c",
+  "en": "But we still don't know where {c23.k22} is."
+ },
+ "s219:105": {
+  "src": "d6fa3095cf",
+  "en": "We can't just go home by ourselves..."
+ },
+ "s219:106": {
+  "src": "8e4b888ffb",
+  "en": "There is no need to worry. If {c23.k22} wishes to go home, I will send {c23.k22} back to your world, too."
+ },
+ "s219:107": {
+  "src": "206ef0ca18",
+  "en": "If you say so, {c23.k31}, then I guess it'll be all right."
+ },
+ "s219:108": {
+  "src": "3e8767cd3e",
+  "en": "Then please take care of {c23.k22}, {c23.k31}."
+ },
+ "s219:109": {
+  "src": "d8640462bd",
+  "en": "Yes. If it is the {w479}'s wish, I will."
+ },
+ "s219:110": {
+  "src": "acac22f8e9",
+  "en": "(But {c23.k22}... might never come back...)"
+ },
+ "s219:111": {
+  "src": "6da4882625",
+  "en": "(He's decided to go with the people of the {w244}.)"
+ },
+ "s219:112": {
+  "src": "29607243fb",
+  "en": "So now everything is really over."
+ },
+ "s219:113": {
+  "src": "6e0237d2c7",
+  "en": "Thank you all so much for everything that you've done for us."
+ },
+ "s219:114": {
+  "src": "a23e128f3e",
+  "en": "You've always helped us in a world we weren't used to. Thank you, everyone."
+ },
+ "s219:115": {
+  "src": "547d380163",
+  "en": "Mm. You, too, did well to fight through to the end."
+ },
+ "s219:116": {
+  "src": "5f78bf8e39",
+  "en": "For the {w480}, nothing is a greater joy than to have reached this day safely."
+ },
+ "s219:117": {
+  "src": "476f30d44e",
+  "en": "{c23.k21}, we would like to thank you, too."
+ },
+ "s219:118": {
+  "src": "237012ff47",
+  "en": "When {w473} returns and the {w475} is set right, the distortions will vanish, too."
+ },
+ "s219:119": {
+  "src": "40b3b6f82a",
+  "en": "All the {w30} that remain will return to the energies of {w46}. That is their... salvation."
+ },
+ "s219:120": {
+  "src": "a44e55f263",
+  "en": "Thank you, {c23.k21}. Because of you, a great many will be saved."
+ },
+ "s219:121": {
+  "src": "ae40a44b94",
+  "en": "I guess I have to thank you, too."
+ },
+ "s219:122": {
+  "src": "dd9e24b6db",
+  "en": "Thanks for the most thrilling, fun days ever, my lovely princess."
+ },
+ "s219:123": {
+  "src": "d2892f92a3",
+  "en": "I don't think I can let that one pass, {c23.k24}."
+ },
+ "s219:124": {
+  "src": "5616f38c34",
+  "en": "She isn't your own private princess. She's the {w479} of us all."
+ },
+ "s219:125": {
+  "src": "18aaae05e6",
+  "en": "{c23.k21}, I'm sure that we'll never forget you."
+ },
+ "s219:126": {
+  "src": "8bc8885598",
+  "en": "Because we'll always have the precious things that you left behind in this world."
+ },
+ "s219:127": {
+  "src": "66e22b1d7a",
+  "en": "The victory that we fought for and won together with you will bring peace."
+ },
+ "s219:128": {
+  "src": "b8b5eeec4a",
+  "en": "Words could never be enough, but... I'm grateful."
+ },
+ "s219:129": {
+  "src": "adf77894f3",
+  "en": "I'll miss you two, but we can't very well keep you here..."
+ },
+ "s219:130": {
+  "src": "96f8d49824",
+  "en": "Take care, even when you're back in your own world."
+ },
+ "s219:131": {
+  "src": "facac135b1",
+  "en": "And last of all--{c18}"
+ },
+ "s219:132": {
+  "src": "a618651a89",
+  "en": "Whoa! What are you doing all of a sudden?"
+ },
+ "s219:133": {
+  "src": "13de914226",
+  "en": "That was a blessing from {c23.k27}. So that {c23.k21} and the others may be happy."
+ },
+ "s219:134": {
+  "src": "2dd33c2321",
+  "en": "...There, that should do it."
+ },
+ "s219:135": {
+  "src": "8ca931079d",
+  "en": "It's only a little charm... though."
+ },
+ "s219:136": {
+  "src": "25709ba5a3",
+  "en": "I will pray, too. For {c23.k21}'s happiness."
+ },
+ "s219:137": {
+  "src": "1e5c1d6bc7",
+  "en": "Even if we are in different worlds, my blessing is always upon {c23.k21}."
+ },
+ "s219:138": {
+  "src": "799781dc0b",
+  "en": "{c23.k31}, {c23.k27}... Thank you."
+ },
+ "s219:139": {
+  "src": "4c7e1f8499",
+  "en": "You really are... going home."
+ },
+ "s219:140": {
+  "src": "96d93a87a5",
+  "en": "How strange. It's only natural that you should go home..."
+ },
+ "s219:141": {
+  "src": "952c26dd67",
+  "en": "You're my counterpart. I can't imagine parting with you."
+ },
+ "s219:142": {
+  "src": "ccf9d13b40",
+  "en": "I must have come to think that we'd always be together, as a matter of course..."
+ },
+ "s219:143": {
+  "src": "9e233f4e41",
+  "en": "{c23.k30}..."
+ },
+ "s219:144": {
+  "src": "8fc632e435",
+  "en": "I'm sorry... I've said something that makes it hard for you to go."
+ },
+ "s219:145": {
+  "src": "fdebae0d18",
+  "en": "But I didn't want to hide my feelings, and regret it after we'd parted."
+ },
+ "s219:146": {
+  "src": "f4c9552a73",
+  "en": "I'll miss you and everyone too, {c23.k30}..."
+ },
+ "s219:147": {
+  "src": "5afcbb8b9e",
+  "en": "Listen, it'll still be a while before you really go home, won't it?"
+ },
+ "s219:148": {
+  "src": "a917a76cab",
+  "en": "Until that time comes, let's go to all sorts of places together."
+ },
+ "s219:149": {
+  "src": "fef6f6a1d7",
+  "en": "I want you to see this world that you saved-- and make it a memory."
+ },
+ "s219:150": {
+  "src": "a1a9be4aa3",
+  "en": "Yeah. Let's make some precious memories together. Until the very moment I go home."
+ },
+ "s219:151": {
+  "src": "390742647f",
+  "en": "Soon I'll be going home. To that dear old world that I came from."
+ },
+ "s219:152": {
+  "src": "2fdeddeb56",
+  "en": "With the precious memories of this other world in my heart."
+ },
+ "s219:153": {
+  "src": "595f8396c0",
+  "en": "I feel like there are some things that I'm a little sorry about, too, but..."
+ },
+ "s219:154": {
+  "src": "3bf483d969",
+  "en": "For now, I'll say goodbye."
+ },
+ "s219:155": {
+  "src": "9380895c9b",
+  "en": "To my dear friends, to this other world, and to the {w477} that I was."
+ },
+ "s219:156": {
+  "src": "d37089edeb",
+  "en": "Goodbye. And for all the precious memories... thank you."
+ }
+}

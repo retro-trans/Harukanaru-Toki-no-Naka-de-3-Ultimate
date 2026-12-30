@@ -1,0 +1,274 @@
+{
+ "s197:0": {
+  "src": "c816512c74",
+  "en": "Let's climb to the top of the valley and look."
+ },
+ "s197:1": {
+  "src": "d1a6ab339c",
+  "en": "Let's look at the rocks around here."
+ },
+ "s197:2": {
+  "src": "fe9cbe5a17",
+  "en": "Let's look in the river."
+ },
+ "s197:3": {
+  "src": "88621e19fc",
+  "en": "We didn't find anything last time, but I wonder how it'll go this time."
+ },
+ "s197:4": {
+  "src": "7f38429a54",
+  "en": "I didn't really want to come here again and again..."
+ },
+ "s197:5": {
+  "src": "000d9883ec",
+  "en": "{c23.k21}, let's get it over with quickly."
+ },
+ "s197:6": {
+  "src": "403a157111",
+  "en": "Oh, yes, you're right."
+ },
+ "s197:7": {
+  "src": "6926767f37",
+  "en": "It's a quiet valley. You can't hear a single bird... This is, um..."
+ },
+ "s197:8": {
+  "src": "5c78c00475",
+  "en": "{w105}."
+ },
+ "s197:9": {
+  "src": "ad26a100c9",
+  "en": "It really is... a creepy valley... Especially this river and all."
+ },
+ "s197:10": {
+  "src": "14ee848271",
+  "en": "I could never come to a place like this if I weren't with everyone."
+ },
+ "s197:11": {
+  "src": "4feaafde87",
+  "en": "(I wonder what's wrong with {c23.k27}.)"
+ },
+ "s197:12": {
+  "src": "33e4243bde",
+  "en": "(He doesn't seem like his usual self.)"
+ },
+ "s197:13": {
+  "src": "849caa1bb5",
+  "en": "Come on, {c23.k21}, let's hurry and look for that apparition."
+ },
+ "s197:14": {
+  "src": "a0fc1457eb",
+  "en": "Oh, you're right. Let's look into it."
+ },
+ "s197:15": {
+  "src": "f5e7e8de54",
+  "en": "Where should we look first?"
+ },
+ "s197:16": {
+  "src": "290732d4a7",
+  "en": "We might learn something if we look from above."
+ },
+ "s197:17": {
+  "src": "9b3860d2c5",
+  "en": "You are right. Let's go and see."
+ },
+ "s197:18": {
+  "src": "005af0ea72",
+  "en": "Hmm, in the end we couldn't see the bottom very well, so we didn't learn anything..."
+ },
+ "s197:19": {
+  "src": "4111b187e7",
+  "en": "{c23.k21}, it is the river. Something is strange about the river."
+ },
+ "s197:20": {
+  "src": "5d0183fc3a",
+  "en": "Huh? Really, {c23.k31}?"
+ },
+ "s197:21": {
+  "src": "1b735f1106",
+  "en": "Yes. I feel it-- There is something."
+ },
+ "s197:22": {
+  "src": "0dd76d229c",
+  "en": "{c23.k31} has mysterious powers, so maybe that's how you can tell."
+ },
+ "s197:23": {
+  "src": "98192d03af",
+  "en": "{c23.k21}, maybe we'd better look at the river next time?"
+ },
+ "s197:24": {
+  "src": "5640932ec5",
+  "en": "Yeah, let's."
+ },
+ "s197:25": {
+  "src": "0c7e352ce1",
+  "en": "Hmm, but we've walked quite a lot today, so everyone must be tired."
+ },
+ "s197:26": {
+  "src": "f1e10dc915",
+  "en": "Let's come back another time."
+ },
+ "s197:27": {
+  "src": "f9d680cc78",
+  "en": "Um... the rocks by the river, right? Okay, let's hurry and take a look."
+ },
+ "s197:28": {
+  "src": "f30d0e0de6",
+  "en": "There seems to be nothing."
+ },
+ "s197:29": {
+  "src": "d8f501d1ff",
+  "en": "Maybe we'd have done better to search somewhere else."
+ },
+ "s197:30": {
+  "src": "95d966ac79",
+  "en": "But hey, just knowing it isn't in the rocks is one step forward."
+ },
+ "s197:31": {
+  "src": "d39a041305",
+  "en": "Hehe, you're right."
+ },
+ "s197:32": {
+  "src": "d33d70ee90",
+  "en": "We might be able to find it next time we come."
+ },
+ "s197:33": {
+  "src": "63be5846ab",
+  "en": "So it is... the river, huh?"
+ },
+ "s197:34": {
+  "src": "36233083ea",
+  "en": "{c36}(A lot of people must have died here, in the battle of {w50}...)"
+ },
+ "s197:35": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s197:36": {
+  "src": "83be2cae78",
+  "en": "No, no, no, it's nothing."
+ },
+ "s197:37": {
+  "src": "e24be86cfd",
+  "en": "I was just thinking that it might be the river, too."
+ },
+ "s197:38": {
+  "src": "a9436264e4",
+  "en": "It doesn't look like there's anything unusual..."
+ },
+ "s197:39": {
+  "src": "a30905bab2",
+  "en": "{c23.k21}, the color of the water is strange over there. The flow is strange, too."
+ },
+ "s197:40": {
+  "src": "3ede3b1213",
+  "en": "Huh? Where?"
+ },
+ "s197:41": {
+  "src": "5105a236e1",
+  "en": "It is near that rock on the other side. {c23.k21} cannot see it?"
+ },
+ "s197:42": {
+  "src": "bccdd45779",
+  "en": "I can't see it..."
+ },
+ "s197:43": {
+  "src": "26c81d0c5e",
+  "en": "Can you tell, {c23.k29}?"
+ },
+ "s197:44": {
+  "src": "fac2f1ebcb",
+  "en": "I cannot, either."
+ },
+ "s197:45": {
+  "src": "89b32df0ce",
+  "en": "But what {w473} says can be no falsehood."
+ },
+ "s197:46": {
+  "src": "83608e00f5",
+  "en": "You're right. {c23.k31}, is it in the rocks on the other side?"
+ },
+ "s197:47": {
+  "src": "c87bb4c728",
+  "en": "So we have to cross this river..."
+ },
+ "s197:48": {
+  "src": "4ee918fe78",
+  "en": "The current's fast and dangerous, but... isn't there some good way?"
+ },
+ "s197:49": {
+  "src": "0617b5498c",
+  "en": "I will go and look."
+ },
+ "s197:50": {
+  "src": "88ddfce6c2",
+  "en": "{c23.k29}?"
+ },
+ "s197:51": {
+  "src": "bca77e7155",
+  "en": "Oh..."
+ },
+ "s197:52": {
+  "src": "dc8f557292",
+  "en": "{c23.k21}, this was behind a rock on the other side."
+ },
+ "s197:53": {
+  "src": "a005604e3b",
+  "en": "This seems to be the source of the curse."
+ },
+ "s197:54": {
+  "src": "c902bb63e8",
+  "en": "...This doll gives me a really bad feeling..."
+ },
+ "s197:55": {
+  "src": "b45107215b",
+  "en": "I think that to get rid of a curse... all I had to do was touch it."
+ },
+ "s197:56": {
+  "src": "ef9712ae38",
+  "en": "There--"
+ },
+ "s197:57": {
+  "src": "c6744614c5",
+  "en": "{c23.k21}, touch it. If {c23.k21} touches it, the curse will vanish."
+ },
+ "s197:58": {
+  "src": "e14e7fcdb1",
+  "en": "All I have to do is touch it?"
+ },
+ "s197:59": {
+  "src": "388551b1a6",
+  "en": "Yes, because my {c23.k21} is pure. Pure energy drives away a curse."
+ },
+ "s197:60": {
+  "src": "113f796a61",
+  "en": "Oh, come on... Is that really true?"
+ },
+ "s197:61": {
+  "src": "e312f3dfb9",
+  "en": "Then I'll just touch it. Like this?"
+ },
+ "s197:62": {
+  "src": "dd0509e1e9",
+  "en": "Oh, the doll's vanishing..."
+ },
+ "s197:63": {
+  "src": "2e61ccd262",
+  "en": "...It's gone... Is that the end of it?"
+ },
+ "s197:64": {
+  "src": "b39a317b3d",
+  "en": "The energies that had gathered here have begun to flow. It is all right now."
+ },
+ "s197:65": {
+  "src": "42a5e23b09",
+  "en": "I'm glad. {c23.k31}, thank you for telling us."
+ },
+ "s197:66": {
+  "src": "a858aede5c",
+  "en": "Was I of use to {c23.k21}? Then I am happy."
+ },
+ "s197:67": {
+  "src": "2ee9000413",
+  "en": "Now, we have to keep this up and look into the other places, too."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "s160:0": {
+  "src": "388ebdfeb0",
+  "en": "No, {c23.k21}. We can't get through here!"
+ },
+ "s160:1": {
+  "src": "308ba42045",
+  "en": "We'll go around by the {w64}!"
+ },
+ "s160:2": {
+  "src": "3e42a26a86",
+  "en": "Lady {w479}! Lord Kurou! You're safe!!"
+ },
+ "s160:3": {
+  "src": "0507de27fc",
+  "en": "What about the {w245} army?! What's happening?!"
+ },
+ "s160:4": {
+  "src": "b5c3301843",
+  "en": "Ngh... Everyone was driven off by the {w244}'s {w30}..."
+ },
+ "s160:5": {
+  "src": "2cd4b78861",
+  "en": "{c23.k23}, let's hurry!!"
+ },
+ "s160:6": {
+  "src": "793c623e2d",
+  "en": "Lady {w479}! You can't get through that way! The bridge is down."
+ },
+ "s160:7": {
+  "src": "15dd42785b",
+  "en": "Where can we get through?!"
+ },
+ "s160:8": {
+  "src": "3caf784b84",
+  "en": "I hear that only the {w64} is left!"
+ },
+ "s160:9": {
+  "src": "0dd144d104",
+  "en": "Ngh! {c23.k21}, we'll go around by the {w64}!"
+ }
+}

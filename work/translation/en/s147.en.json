@@ -1,0 +1,506 @@
+{
+ "s147:0": {
+  "src": "c87111a3bf",
+  "en": "I just can't... stop thinking about it. I'll go after him."
+ },
+ "s147:1": {
+  "src": "d6b8c60bb9",
+  "en": "I'm sure I'm just thinking too much."
+ },
+ "s147:2": {
+  "src": "aa4181ce75",
+  "en": "...I don't want to doubt him, but I can't stop thinking about it."
+ },
+ "s147:3": {
+  "src": "48d491e79d",
+  "en": "Don't worry, don't worry. He'll be back soon."
+ },
+ "s147:4": {
+  "src": "917d9a6acd",
+  "en": "Don't tell me that what you said before was a lie?!"
+ },
+ "s147:5": {
+  "src": "9a3925643b",
+  "en": "I could never forget! That's the one thing I mustn't do."
+ },
+ "s147:6": {
+  "src": "cad0a894b9",
+  "en": "I understand. I'll forget... all of it."
+ },
+ "s147:7": {
+  "src": "8d715d3a36",
+  "en": "...It isn't over. That's what I think."
+ },
+ "s147:8": {
+  "src": "c4ba4c5feb",
+  "en": "I misjudged you. I didn't know that you were so cruel."
+ },
+ "s147:9": {
+  "src": "3e02ef92cf",
+  "en": "I have some urgent business, so please excuse me."
+ },
+ "s147:10": {
+  "src": "ee9c7f50f4",
+  "en": "I wonder what {c23.k25}'s urgent business is."
+ },
+ "s147:11": {
+  "src": "4d7d9e7de8",
+  "en": "That look on {c23.k25}'s face... Have I seen it somewhere before...?"
+ },
+ "s147:12": {
+  "src": "7a183f55aa",
+  "en": "All we can do now is go forward and strike the enemy."
+ },
+ "s147:13": {
+  "src": "5fd3335557",
+  "en": "Do you mean... we should abandon our friends in the fire?"
+ },
+ "s147:14": {
+  "src": "d37075a29a",
+  "en": "That is what it comes to."
+ },
+ "s147:15": {
+  "src": "fe6a56ad30",
+  "en": "Oh, it was the look he had when they attacked us with fire at {w52}."
+ },
+ "s147:16": {
+  "src": "24d0369db4",
+  "en": "I don't know why, but I have a bad feeling..."
+ },
+ "s147:17": {
+  "src": "5242a8f4cf",
+  "en": "There he is. It's {c23.k25}."
+ },
+ "s147:18": {
+  "src": "bd98a61b57",
+  "en": "--{c23.k21}? Why have you come to a place like this?"
+ },
+ "s147:19": {
+  "src": "0036c61002",
+  "en": "No, more to the point, you should go back to the others at once."
+ },
+ "s147:20": {
+  "src": "45bc91615f",
+  "en": "(It's the same look as that time. {c23.k25} is... frightening right now.)"
+ },
+ "s147:21": {
+  "src": "45224d47e9",
+  "en": "Can I ask you just one thing before I go back? What's your urgent business?"
+ },
+ "s147:22": {
+  "src": "1fab767013",
+  "en": "{c18}If you came after me to ask me that..."
+ },
+ "s147:23": {
+  "src": "632e190ad2",
+  "en": "then it doesn't look like you'll go back unless I give you a proper answer."
+ },
+ "s147:24": {
+  "src": "249ae247be",
+  "en": "Very well. I have to direct the pursuit of the {w244}."
+ },
+ "s147:25": {
+  "src": "9cc5711e3d",
+  "en": "The pursuit...? What do you mean?"
+ },
+ "s147:26": {
+  "src": "00714083a4",
+  "en": "The great {w285} got away from us, but..."
+ },
+ "s147:27": {
+  "src": "53f9a82783",
+  "en": "the ships that were too slow to escape are still drifting along the coast, within reach of our arrows."
+ },
+ "s147:28": {
+  "src": "037157e45e",
+  "en": "We can't simply let them slip away."
+ },
+ "s147:29": {
+  "src": "f5f3b1d3cf",
+  "en": "You don't have to go that far... The battle's already over."
+ },
+ "s147:30": {
+  "src": "2956fc6333",
+  "en": "And you were against this battle at first, too, {c23.k25}. So why?"
+ },
+ "s147:31": {
+  "src": "2c96413d3d",
+  "en": "{c18}It's hard to answer when you ask me why. I'm a {w387}, you see."
+ },
+ "s147:32": {
+  "src": "530f5f88da",
+  "en": "Once a war begins, I only think of a way to win, and carry it out."
+ },
+ "s147:33": {
+  "src": "4b6ebfd981",
+  "en": "And there's another battle with the {w244} still to come, isn't there?"
+ },
+ "s147:34": {
+  "src": "c2e38ad656",
+  "en": "It's best to pursue them now and cut down their forces."
+ },
+ "s147:35": {
+  "src": "b149090230",
+  "en": "...I'm not a {w387}, so I don't know how to win."
+ },
+ "s147:36": {
+  "src": "d90a4c568d",
+  "en": "But once it's been decided who won, there's no need to go so far and shed more blood."
+ },
+ "s147:37": {
+  "src": "e8dd6e2d6a",
+  "en": "It hasn't been decided yet. There are people who'll be hurt if we do nothing here."
+ },
+ "s147:38": {
+  "src": "0bc86b7976",
+  "en": "...Oh, but..."
+ },
+ "s147:39": {
+  "src": "e3321ff087",
+  "en": "I don't want you to hate me, after all. I'll reconsider it a little."
+ },
+ "s147:40": {
+  "src": "14d160e7db",
+  "en": "Huh...? Oh, what do you... mean?"
+ },
+ "s147:41": {
+  "src": "5a0776a5a7",
+  "en": "...You're far too innocent and pure a woman to be on a battlefield."
+ },
+ "s147:42": {
+  "src": "73e8d634f8",
+  "en": "I'll go over the plan again, so as not to hurt you."
+ },
+ "s147:43": {
+  "src": "74b891c577",
+  "en": "Then you'll give up on the pursuit."
+ },
+ "s147:44": {
+  "src": "6ac588657b",
+  "en": "I have to tell the soldiers about the change of plan."
+ },
+ "s147:45": {
+  "src": "c621e470bb",
+  "en": "Come, {c23.k21}, please go back to the others ahead of me."
+ },
+ "s147:46": {
+  "src": "87466e5c9c",
+  "en": "I came back first, but {c23.k25} is taking so long."
+ },
+ "s147:47": {
+  "src": "dace417333",
+  "en": "I'm sorry. I've kept you waiting."
+ },
+ "s147:48": {
+  "src": "db7595a7ec",
+  "en": "Did something terrible happen?"
+ },
+ "s147:49": {
+  "src": "a7636aab88",
+  "en": "No, there was nothing that you need to worry about."
+ },
+ "s147:50": {
+  "src": "7bb9a11c0e",
+  "en": "No, no, no. I keep imagining bad things while I'm waiting."
+ },
+ "s147:51": {
+  "src": "e66287ae4b",
+  "en": "I'll go and get {c23.k25}. I'm sure that'll clear my head."
+ },
+ "s147:52": {
+  "src": "6ab9a587bc",
+  "en": "{c23.k25} isn't here. I wonder where he is..."
+ },
+ "s147:53": {
+  "src": "4c8492e7fc",
+  "en": "--Oh, is that...?"
+ },
+ "s147:54": {
+  "src": "5ff443a4ec",
+  "en": "What I saw when I turned back was ships wrapped in flames, sinking off a beach a little way away."
+ },
+ "s147:55": {
+  "src": "b3ee4e658d",
+  "en": "Fire arrows must have been shot at the {w244} ships that were too slow to escape."
+ },
+ "s147:56": {
+  "src": "75f8b80e4b",
+  "en": "The ships burned up offshore, with no way to call to land for help. ...Along with a great many lives."
+ },
+ "s147:57": {
+  "src": "6bbd3cc51d",
+  "en": "I've never known a battle as one-sided as this."
+ },
+ "s147:58": {
+  "src": "c202868391",
+  "en": "Even when the {w244} attacked {w46}, in a time and space other than this one... I don't think it was so cruel."
+ },
+ "s147:59": {
+  "src": "fea4ea6752",
+  "en": "--What have you done, {c23.k25}?!"
+ },
+ "s147:60": {
+  "src": "7f99326071",
+  "en": "So you came back. You're a naughty girl."
+ },
+ "s147:61": {
+  "src": "45fb1705d0",
+  "en": "Answer my question!"
+ },
+ "s147:62": {
+  "src": "43d0408028",
+  "en": "It's just as you see. I burned the {w244} ships."
+ },
+ "s147:63": {
+  "src": "a825196c69",
+  "en": "...You lied to me. Weren't you going to reconsider?!"
+ },
+ "s147:64": {
+  "src": "7c6f2ee300",
+  "en": "I won't make excuses."
+ },
+ "s147:65": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s147:66": {
+  "src": "8cd0a79a49",
+  "en": "But I don't regret it, either. It was necessary."
+ },
+ "s147:67": {
+  "src": "d0fa9e1110",
+  "en": "The pursuit was for the sake of victory. The lie was so as not to hurt you, when you feel things so deeply."
+ },
+ "s147:68": {
+  "src": "b0283f2256",
+  "en": "{c18}Although the lie backfired, since you came back."
+ },
+ "s147:69": {
+  "src": "3d06540f5e",
+  "en": "Don't say it so calmly!"
+ },
+ "s147:70": {
+  "src": "0c57b713b5",
+  "en": "I have to be calm."
+ },
+ "s147:71": {
+  "src": "ba63bda62e",
+  "en": "They're the enemy. If we let them escape here, they'll be on the next battlefield."
+ },
+ "s147:72": {
+  "src": "e1e5c7119c",
+  "en": "And then it won't be only you and I and the {w245} who are in danger, and hurt."
+ },
+ "s147:73": {
+  "src": "976ef1921e",
+  "en": "If the war goes on, people who have nothing to do with either the {w245} or the {w244} will be hurt, too."
+ },
+ "s147:74": {
+  "src": "2551011b37",
+  "en": "--I have no intention of allowing that."
+ },
+ "s147:75": {
+  "src": "036685fcff",
+  "en": "...But, even so... I... can't accept something like this."
+ },
+ "s147:76": {
+  "src": "3e16d9ae61",
+  "en": "...If I have any regret..."
+ },
+ "s147:77": {
+  "src": "55c6b78ed0",
+  "en": "it's only that I couldn't hide this plan from your eyes completely."
+ },
+ "s147:78": {
+  "src": "838bb217df",
+  "en": "If only I could have covered your eyes, and made you forget what you saw here..."
+ },
+ "s147:79": {
+  "src": "6c4e386fd4",
+  "en": "So you really have... no other regrets."
+ },
+ "s147:80": {
+  "src": "9331c07675",
+  "en": "If what you saw here torments you, then please forget it."
+ },
+ "s147:81": {
+  "src": "ef1d117962",
+  "en": "...It's over. All we can do is forget."
+ },
+ "s147:82": {
+  "src": "8e092ecf57",
+  "en": "It's already over...? You're telling me that all we can do is forget?"
+ },
+ "s147:83": {
+  "src": "fc9f6f6b1b",
+  "en": "...Not forgetting is nothing but sentiment, by itself."
+ },
+ "s147:84": {
+  "src": "f46700448a",
+  "en": "It doesn't atone for the crime of taking lives."
+ },
+ "s147:85": {
+  "src": "a76d481298",
+  "en": "You're calling what you did... that pursuit, a crime?"
+ },
+ "s147:86": {
+  "src": "2745245ad2",
+  "en": "Then you shouldn't have done it in the first place!!"
+ },
+ "s147:87": {
+  "src": "4f2d676164",
+  "en": "Even if it's a crime, if it's the best way, I have no choice but to do it."
+ },
+ "s147:88": {
+  "src": "dbdaccb1a2",
+  "en": "To know a way to end the war, and not to use it, is a crime, too."
+ },
+ "s147:89": {
+  "src": "59f159f666",
+  "en": "Whether you pursue them or not... it's a crime for you, {c23.k25}?"
+ },
+ "s147:90": {
+  "src": "7a918bc47c",
+  "en": "That's right. If it's a crime either way, I'll commit the crime that has a meaning."
+ },
+ "s147:91": {
+  "src": "f9bc4200a4",
+  "en": "Please do. I didn't want to make you suffer."
+ },
+ "s147:92": {
+  "src": "0c2c5f42b8",
+  "en": "If you can't forget it, then please hate me."
+ },
+ "s147:93": {
+  "src": "c27a6da913",
+  "en": "Me, who deceived you, and commanded this operation."
+ },
+ "s147:94": {
+  "src": "79dcf5014e",
+  "en": "What makes you go that far, {c23.k25}?"
+ },
+ "s147:95": {
+  "src": "f7524ce76e",
+  "en": "...You're right."
+ },
+ "s147:96": {
+  "src": "e211795472",
+  "en": "It isn't over until this war has truly been ended."
+ },
+ "s147:97": {
+  "src": "6d400ae3f4",
+  "en": "I want to end this war as soon as I possibly can."
+ },
+ "s147:98": {
+  "src": "89f0710270",
+  "en": "Helping the {w245}, and {c23.k23}, is nothing but a means to that end."
+ },
+ "s147:99": {
+  "src": "8711008b0c",
+  "en": "To tell the truth, I don't mind whether it's the {w245} or the {w244} who win."
+ },
+ "s147:100": {
+  "src": "4247ba04af",
+  "en": "But if the {w244} win, this country will go on being torn apart. So I want the {w245} to win."
+ },
+ "s147:101": {
+  "src": "b12c860094",
+  "en": "For that, I can't allow myself to waver."
+ },
+ "s147:102": {
+  "src": "5392e966fd",
+  "en": "Even if I stain with blood people who can't fight back."
+ },
+ "s147:103": {
+  "src": "64a5ef9ff3",
+  "en": "...If the war goes on, there will only be more and more people suffering the same way."
+ },
+ "s147:104": {
+  "src": "d73099eed1",
+  "en": "Even if it's a crime, I have to go on."
+ },
+ "s147:105": {
+  "src": "47ada773ab",
+  "en": "Why do you have to bear the crime, {c23.k25}?"
+ },
+ "s147:106": {
+  "src": "0bea5af0b9",
+  "en": "I suppose... it's because bearing this crime is my punishment."
+ },
+ "s147:107": {
+  "src": "8132ea57b2",
+  "en": "After that, {c23.k25} didn't say another word."
+ },
+ "s147:108": {
+  "src": "d35c7cb190",
+  "en": "By the time the withdrawal began and we left {w120}, he was back to being the usual {c23.k25}."
+ },
+ "s147:109": {
+  "src": "08b4e5993d",
+  "en": "...As if nothing had happened."
+ },
+ "s147:110": {
+  "src": "6e073f655b",
+  "en": "{c23.k25} had called the pursuit a crime, and said that bearing that crime was his punishment."
+ },
+ "s147:111": {
+  "src": "00b785ad27",
+  "en": "Then... what crime was that punishment for...?"
+ },
+ "s147:112": {
+  "src": "d596a6abf2",
+  "en": "It looks as though you've truly come to hate me."
+ },
+ "s147:113": {
+  "src": "404ae578e7",
+  "en": "...There's no helping it. I don't expect you to understand."
+ },
+ "s147:114": {
+  "src": "64a347ef96",
+  "en": "Is it too much for you even to have me by your side as one of the {w480}?"
+ },
+ "s147:115": {
+  "src": "12d8832055",
+  "en": "...What do you want me to say to that?!"
+ },
+ "s147:116": {
+  "src": "0606980848",
+  "en": "...Then let's give it a little time."
+ },
+ "s147:117": {
+  "src": "9e1ef21b51",
+  "en": "I don't mind if you hate me. But please, think it over carefully, just once."
+ },
+ "s147:118": {
+  "src": "a3eee0d695",
+  "en": "Left alone, I watched the sea for a while. The sea where the {w244} ships had sunk..."
+ },
+ "s147:119": {
+  "src": "be33c435f3",
+  "en": "{c23.k25} had said that the pursuit was necessary."
+ },
+ "s147:120": {
+  "src": "84c8884fcb",
+  "en": "I didn't want to understand that... but maybe it was the truth."
+ },
+ "s147:121": {
+  "src": "041d2c371b",
+  "en": "After all, nobody blamed {c23.k25} for the pursuit. Nobody but me..."
+ },
+ "s147:122": {
+  "src": "e3dc829936",
+  "en": "Even so, I thought that I could never come to an understanding with {c23.k25}, who could lie without a qualm..."
+ },
+ "s147:123": {
+  "src": "ab92b639da",
+  "en": "I'm a little curious... but maybe it's wrong to pry."
+ },
+ "s147:124": {
+  "src": "94ccf7b843",
+  "en": "{c23.k25} wouldn't like being asked about something personal, either."
+ },
+ "s147:125": {
+  "src": "cee1503dac",
+  "en": "I guess it's not for me to pry into."
+ }
+}

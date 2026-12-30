@@ -1,0 +1,482 @@
+{
+ "s116:0": {
+  "src": "a2ff40b0de",
+  "en": "I'm curious... Let's follow him."
+ },
+ "s116:1": {
+  "src": "6c9bc18881",
+  "en": "It's {c23.k23}, so there's no need to worry."
+ },
+ "s116:2": {
+  "src": "0c83bfbea3",
+  "en": "I'll join in your practice."
+ },
+ "s116:3": {
+  "src": "7db0fef557",
+  "en": "You really work hard."
+ },
+ "s116:4": {
+  "src": "4105e77d0b",
+  "en": "I shouldn't get in his way. Let's go back."
+ },
+ "s116:5": {
+  "src": "d92c806724",
+  "en": "Is it your sense of duty as a general?"
+ },
+ "s116:6": {
+  "src": "208f888590",
+  "en": "Do you like swords that much?"
+ },
+ "s116:7": {
+  "src": "fb1c23a193",
+  "en": "Maybe it's some kind of complex."
+ },
+ "s116:8": {
+  "src": "d92c806724",
+  "en": "Is it your sense of duty as a general?"
+ },
+ "s116:9": {
+  "src": "208f888590",
+  "en": "Do you like swords that much?"
+ },
+ "s116:10": {
+  "src": "fb1c23a193",
+  "en": "Maybe it's some kind of complex."
+ },
+ "s116:11": {
+  "src": "af1fe5b0d1",
+  "en": "I'm not good with sporty types..."
+ },
+ "s116:12": {
+  "src": "e4d0b5de02",
+  "en": "Maybe it is... a contradiction."
+ },
+ "s116:13": {
+  "src": "1804cd6954",
+  "en": "I understand that there are things you have to fight for."
+ },
+ "s116:14": {
+  "src": "3f64c15817",
+  "en": "Phew... The road's getting steep again."
+ },
+ "s116:15": {
+  "src": "7440fe30f2",
+  "en": "Yeah, it is."
+ },
+ "s116:16": {
+  "src": "d9dd3871a2",
+  "en": "...Phew..."
+ },
+ "s116:17": {
+  "src": "4bd4c1b8a1",
+  "en": "{c36}(...I guess this is as far as everyone can go.)"
+ },
+ "s116:18": {
+  "src": "e0622270b1",
+  "en": "Aah, I'm dead tired. Let's take a rest around here."
+ },
+ "s116:19": {
+  "src": "b33e65ece7",
+  "en": "What are you saying? You have to try harder."
+ },
+ "s116:20": {
+  "src": "31f715a2b6",
+  "en": "No way. I can't take another step. I want to rest."
+ },
+ "s116:21": {
+  "src": "feb992a304",
+  "en": "All right... Let's rest at this shrine for a while."
+ },
+ "s116:22": {
+  "src": "e78ef7b634",
+  "en": "As you command."
+ },
+ "s116:23": {
+  "src": "c9d56f0caf",
+  "en": "You're a warrior, {c23.k27}, but you're always so soft on yourself..."
+ },
+ "s116:24": {
+  "src": "f7737834d1",
+  "en": "What can I do? Nobody hates taking a break."
+ },
+ "s116:25": {
+  "src": "7b6761a192",
+  "en": "Honestly..."
+ },
+ "s116:26": {
+  "src": "782c9d52f2",
+  "en": "{c23.k29}, would you look after everyone for a little while?"
+ },
+ "s116:27": {
+  "src": "f61ba36983",
+  "en": "Yes, I do not mind."
+ },
+ "s116:28": {
+  "src": "29162a7b71",
+  "en": "Thank you very much."
+ },
+ "s116:29": {
+  "src": "c702202d0b",
+  "en": "I'll be right back. You all rest."
+ },
+ "s116:30": {
+  "src": "531656909c",
+  "en": "Huh? Are you going somewhere, {c23.k23}?"
+ },
+ "s116:31": {
+  "src": "bf4716a1d6",
+  "en": "...Hah!"
+ },
+ "s116:32": {
+  "src": "edfddb30e8",
+  "en": "Hmph!"
+ },
+ "s116:33": {
+  "src": "307ef2dcf4",
+  "en": "Hyah!!"
+ },
+ "s116:34": {
+  "src": "fc42a03b5e",
+  "en": "{c23.k23}... was training with his sword..."
+ },
+ "s116:35": {
+  "src": "0c460e2a7d",
+  "en": "...Hm. Oh, it's you, {c23.k21}. Did you follow me?"
+ },
+ "s116:36": {
+  "src": "f7d3f4b798",
+  "en": "Yes. I'll practice with my sword, too."
+ },
+ "s116:37": {
+  "src": "975f644d96",
+  "en": "Good. Come at me."
+ },
+ "s116:38": {
+  "src": "89d709ffbc",
+  "en": "Haah... I worked up quite a sweat."
+ },
+ "s116:39": {
+  "src": "a7555cf9d5",
+  "en": "You should rest for a bit."
+ },
+ "s116:40": {
+  "src": "cb3011bd72",
+  "en": "{c23.k21}, your swordsmanship is interesting."
+ },
+ "s116:41": {
+  "src": "15f1458359",
+  "en": "To me, it looks less like you're cutting and more like you're dancing."
+ },
+ "s116:42": {
+  "src": "736a28f05e",
+  "en": "And yet there's nothing weak about your strokes."
+ },
+ "s116:43": {
+  "src": "29f843d3fd",
+  "en": "--Do you mind if I learn from it?"
+ },
+ "s116:44": {
+  "src": "07491aa529",
+  "en": "I don't mind."
+ },
+ "s116:45": {
+  "src": "91b70ffdf0",
+  "en": "I'm obliged."
+ },
+ "s116:46": {
+  "src": "0c460e2a7d",
+  "en": "...Hm. Oh, it's you, {c23.k21}. Did you follow me?"
+ },
+ "s116:47": {
+  "src": "4157473957",
+  "en": "Yes. Can I watch from here?"
+ },
+ "s116:48": {
+  "src": "aff8a85b18",
+  "en": "Is it fun to watch? I don't mind, but don't get in my way."
+ },
+ "s116:49": {
+  "src": "b18019355b",
+  "en": "({c23.k23} is by no means weak. He's stronger than most...)"
+ },
+ "s116:50": {
+  "src": "ded03a7213",
+  "en": "(So why... does he keep working so hard?)"
+ },
+ "s116:51": {
+  "src": "119b98fc1a",
+  "en": "Hm? What are you talking about?"
+ },
+ "s116:52": {
+  "src": "b6d4c157f3",
+  "en": "Oh...!"
+ },
+ "s116:53": {
+  "src": "90058ff934",
+  "en": "Um... I was wondering why you're always working so hard, {c23.k23}..."
+ },
+ "s116:54": {
+  "src": "b7f5d547d6",
+  "en": "And you thought it was duty? ...No, that's not quite it."
+ },
+ "s116:55": {
+  "src": "477664a4be",
+  "en": "Duty is part of it, but more than that, I suppose it's a \"dream.\""
+ },
+ "s116:56": {
+  "src": "119b98fc1a",
+  "en": "Hm? What are you talking about?"
+ },
+ "s116:57": {
+  "src": "b6d4c157f3",
+  "en": "Oh...!"
+ },
+ "s116:58": {
+  "src": "90058ff934",
+  "en": "Um... I was wondering why you're always working so hard, {c23.k23}..."
+ },
+ "s116:59": {
+  "src": "e9d9dab1e5",
+  "en": "It's not that I like them. I only do it because I need to."
+ },
+ "s116:60": {
+  "src": "6a3c041c51",
+  "en": "Com... What's that?"
+ },
+ "s116:61": {
+  "src": "519ae175ce",
+  "en": "Um... I wondered if there's some reason that you have to get stronger."
+ },
+ "s116:62": {
+  "src": "e0786ec77c",
+  "en": "You look bored. If you are, go back to the others ahead of me."
+ },
+ "s116:63": {
+  "src": "30c84ca75d",
+  "en": "Oh... Okay, I will."
+ },
+ "s116:64": {
+  "src": "86d0744137",
+  "en": "To bring back an age of peace to this world, together with {c23.k34} in {w47}..."
+ },
+ "s116:65": {
+  "src": "2bc968615a",
+  "en": "That's my dream."
+ },
+ "s116:66": {
+  "src": "f1afdd932a",
+  "en": "Do you think it's strange for a general of the {w245}, at war with the {w244}, to want peace?"
+ },
+ "s116:67": {
+  "src": "e13fe4e2e1",
+  "en": "If you ask me whether you're strange, {c23.k23}..."
+ },
+ "s116:68": {
+  "src": "606be73e53",
+  "en": "Maybe so. But this world is full of contradictions."
+ },
+ "s116:69": {
+  "src": "565ceeedb9",
+  "en": "The only power that can end the fighting is force of arms. In this country as it is now."
+ },
+ "s116:70": {
+  "src": "b084afa0ff",
+  "en": "Even if {c23.k34} hadn't raised an army as {w318} of the {w245}--"
+ },
+ "s116:71": {
+  "src": "8f8a37f333",
+  "en": "someone would have risen up to bring down the {w244}."
+ },
+ "s116:72": {
+  "src": "c74a3beaba",
+  "en": "The {w244} can't go on ruling the realm forever."
+ },
+ "s116:73": {
+  "src": "3eb5c55b1f",
+  "en": "That's why so many warriors joined the {w245} when {c23.k34} raised his army."
+ },
+ "s116:74": {
+  "src": "23476eda27",
+  "en": "It isn't the nobles of {w46} who will govern this country from now on."
+ },
+ "s116:75": {
+  "src": "65e68259c9",
+  "en": "The age of the warriors, rooted in every land, is coming."
+ },
+ "s116:76": {
+  "src": "f991ac63ea",
+  "en": "And {c23.k34} is the only one who can build that new age."
+ },
+ "s116:77": {
+  "src": "89527dd646",
+  "en": "Because I have to fight, too, whether I like it or not."
+ },
+ "s116:78": {
+  "src": "081fe4b61d",
+  "en": "You were dragged into this, so it must be harder on you than on me."
+ },
+ "s116:79": {
+  "src": "16b5fa69bf",
+  "en": "In my case, it's a road I chose for myself."
+ },
+ "s116:80": {
+  "src": "c9a2db4fda",
+  "en": "For {c23.k34} to build a new age, war with the {w244} can't be avoided."
+ },
+ "s116:81": {
+  "src": "338c0a75a8",
+  "en": "To be of help to {c23.k34} as one of the {w245} is my dream, and my pride."
+ },
+ "s116:82": {
+  "src": "326d1bfa1b",
+  "en": "So it's only natural that I train myself, to be of even a little more use to {c23.k34}."
+ },
+ "s116:83": {
+  "src": "0fab72b0f9",
+  "en": "What is your dream? What do you want to do when you go back to your own world?"
+ },
+ "s116:84": {
+  "src": "d3b86a1e0b",
+  "en": "My dream...?"
+ },
+ "s116:85": {
+  "src": "e5dc217651",
+  "en": "Come to think of it, I've never asked you about your world."
+ },
+ "s116:86": {
+  "src": "c97c4401b4",
+  "en": "It must be very different from this country. Won't you tell me about it?"
+ },
+ "s116:87": {
+  "src": "24fce88e63",
+  "en": "For a while, I talked with {c23.k23} about the world I came from."
+ },
+ "s116:88": {
+  "src": "9454ca62d5",
+  "en": "How it's a far more peaceful world than this country is now."
+ },
+ "s116:89": {
+  "src": "44266f1e97",
+  "en": "How there are lots of handy inventions, and people travel far and wide and can talk even when they're far apart."
+ },
+ "s116:90": {
+  "src": "f17cb97d1c",
+  "en": "How there are no ranks like warriors and nobles, and you can choose your own future."
+ },
+ "s116:91": {
+  "src": "ce9ee8e9e2",
+  "en": "Now and then {c23.k23} was surprised, but he never once doubted what I said."
+ },
+ "s116:92": {
+  "src": "4d7f569953",
+  "en": "I was happy that he believed my stories of a world where everything is different from this country."
+ },
+ "s116:93": {
+  "src": "b57d2ea516",
+  "en": "The world you came from was a good place. Tell me more another time."
+ },
+ "s116:94": {
+  "src": "a0ef18c1e3",
+  "en": "They say a heavenly maiden once came down to this mountain, drawn by a prince's koto."
+ },
+ "s116:95": {
+  "src": "57f47ebcca",
+  "en": "Maybe you're a heavenly maiden, too, come down from the land above."
+ },
+ "s116:96": {
+  "src": "fe7ea928ba",
+  "en": "When I've ended this war, I'll help you, so that you can be sure to go home."
+ },
+ "s116:97": {
+  "src": "93e19e580c",
+  "en": "You were a long time."
+ },
+ "s116:98": {
+  "src": "0eb222ca07",
+  "en": "I'm sorry, {c23.k29}. Our sword practice ran on longer than we meant."
+ },
+ "s116:99": {
+  "src": "082735d802",
+  "en": "So you were together after all."
+ },
+ "s116:100": {
+  "src": "332beff62c",
+  "en": "There were a lot of people worried about what had become of the {w479}, you know."
+ },
+ "s116:101": {
+  "src": "fbea12502c",
+  "en": "...In {w286}, there are many mountains that women may not enter. It would be trouble if you strayed into one."
+ },
+ "s116:102": {
+  "src": "2b47dfe866",
+  "en": "And there's an unpleasant poem about {w286}, too."
+ },
+ "s116:103": {
+  "src": "5c6cab145d",
+  "en": "\"{w734}: where one trod through the white snow of the peaks, and was gone...\""
+ },
+ "s116:104": {
+  "src": "e21c57ec42",
+  "en": "It's about a terrible man, who left a woman behind and ran away by himself."
+ },
+ "s116:105": {
+  "src": "076e0ed35c",
+  "en": "Trod through the white snow...?"
+ },
+ "s116:106": {
+  "src": "9bc9c8fee3",
+  "en": "What's this, {c23.k26}? So you're good at poetry, not just the bow?"
+ },
+ "s116:107": {
+  "src": "f3cdb1bfae",
+  "en": "I'm hopeless at that sort of thing, so I envy you."
+ },
+ "s116:108": {
+  "src": "b4f4092a96",
+  "en": "What? No... Um--"
+ },
+ "s116:109": {
+  "src": "99f0ea6945",
+  "en": "I didn't write that poem..."
+ },
+ "s116:110": {
+  "src": "6fc6a35249",
+  "en": "You didn't? You need to know your poetry to deal with the nobles of {w46}."
+ },
+ "s116:111": {
+  "src": "18f9355d46",
+  "en": "If you don't mind, tell me which collection it was in."
+ },
+ "s116:112": {
+  "src": "27f5bee476",
+  "en": "--I give up."
+ },
+ "s116:113": {
+  "src": "c33f785049",
+  "en": "I didn't think you'd take it like that. I was being sarcastic, you know."
+ },
+ "s116:114": {
+  "src": "3f4778281a",
+  "en": "Were you?"
+ },
+ "s116:115": {
+  "src": "eb8116b3ca",
+  "en": "Haha, I'll tell you later, if the ones I know will do."
+ },
+ "s116:116": {
+  "src": "91b70ffdf0",
+  "en": "I'm obliged."
+ },
+ "s116:117": {
+  "src": "0b2e3a1b15",
+  "en": "Sorry to have kept you waiting."
+ },
+ "s116:118": {
+  "src": "dc61c5941c",
+  "en": "Are you done with your business?"
+ },
+ "s116:119": {
+  "src": "7a5c21ebbd",
+  "en": "Yes. Has everyone had enough rest? Then let's set out."
+ }
+}

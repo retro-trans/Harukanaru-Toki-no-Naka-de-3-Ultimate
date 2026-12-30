@@ -1,0 +1,768 @@
+{
+ "s017:0": {
+  "src": "ed1946b36b",
+  "en": "I can't just leave the {w30} be. I'll do it."
+ },
+ "s017:1": {
+  "src": "6e3af500a1",
+  "en": "If it's the only way home, I guess I have to."
+ },
+ "s017:2": {
+  "src": "466a636959",
+  "en": "But I'm scared of fighting."
+ },
+ "s017:3": {
+  "src": "ed1946b36b",
+  "en": "I can't just leave the {w30} be. I'll do it."
+ },
+ "s017:4": {
+  "src": "466a636959",
+  "en": "But I'm scared of fighting."
+ },
+ "s017:5": {
+  "src": "1f86110d55",
+  "en": "(I'll fight. To change our fate.)"
+ },
+ "s017:6": {
+  "src": "a92b61c90f",
+  "en": "There's no time to hesitate!"
+ },
+ "s017:7": {
+  "src": "d8e0ae98fa",
+  "en": "I have to protect those people."
+ },
+ "s017:8": {
+  "src": "67229389a1",
+  "en": "(I can't. I'm just too scared!)"
+ },
+ "s017:9": {
+  "src": "6c0215e0dc",
+  "en": "{w473}'s divine power is the power of the {w471} flowing through the {w475}, you see."
+ },
+ "s017:10": {
+  "src": "833df10398",
+  "en": "That power has been stolen, and for now it is trapped inside the {w30}, but..."
+ },
+ "s017:11": {
+  "src": "811d76a2de",
+  "en": "If the {w477} seals the {w30}, {w473}'s power should be set free as well."
+ },
+ "s017:12": {
+  "src": "823f8d849a",
+  "en": "You mean... fighting {w30}, like we did at the {w51}?"
+ },
+ "s017:13": {
+  "src": "1e2c81fd15",
+  "en": "That is what it would come to."
+ },
+ "s017:14": {
+  "src": "127a7a4cce",
+  "en": "That's easy to say, but... Isn't there any other way?"
+ },
+ "s017:15": {
+  "src": "fa4411bbc9",
+  "en": "...{c23.k21}, if you want to cross time and space, there is a way."
+ },
+ "s017:16": {
+  "src": "c8de45527f",
+  "en": "There is? Oh, that's a relief."
+ },
+ "s017:17": {
+  "src": "4191c9dcc5",
+  "en": "The reverse scale here, at my throat."
+ },
+ "s017:18": {
+  "src": "01d1ef5007",
+  "en": "A dragon's scale has the power to cross time and space."
+ },
+ "s017:19": {
+  "src": "c9001236fd",
+  "en": "With the reverse scale, {c23.k21} can fly through time and space."
+ },
+ "s017:20": {
+  "src": "3edeafb3dd",
+  "en": "...Take this..."
+ },
+ "s017:21": {
+  "src": "c2fd992918",
+  "en": "...Is that okay?"
+ },
+ "s017:22": {
+  "src": "aded02c52e",
+  "en": "Wait! {c23.k31}...!!"
+ },
+ "s017:23": {
+  "src": "1cf0e371c3",
+  "en": "Stop, {c23.k31}! {c23.k21}, don't let them do it!"
+ },
+ "s017:24": {
+  "src": "c9de764d01",
+  "en": "The reverse scale is the source of a dragon's power. If it's removed, the dragon will vanish."
+ },
+ "s017:25": {
+  "src": "202fa1c85c",
+  "en": "A dragon without it can't exist anymore!"
+ },
+ "s017:26": {
+  "src": "93de9951a9",
+  "en": "Vanish...?"
+ },
+ "s017:27": {
+  "src": "3b434cc837",
+  "en": "What?! You mean, die?!"
+ },
+ "s017:28": {
+  "src": "ab03924f06",
+  "en": "No, you can't do that! {w10}, you absolutely can't!"
+ },
+ "s017:29": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s017:30": {
+  "src": "12b9bdda29",
+  "en": "(There's no question that fighting the {w30} is dangerous.)"
+ },
+ "s017:31": {
+  "src": "eaa6da0cfd",
+  "en": "(But there's no other way home...)"
+ },
+ "s017:32": {
+  "src": "c8ac0615d5",
+  "en": "I guess the only way really is to fight the {w30} and win back the power of the {w471}."
+ },
+ "s017:33": {
+  "src": "7a51553b0c",
+  "en": "(I've come back through time. I should be able to fight much better than before.)"
+ },
+ "s017:34": {
+  "src": "9e22383ed5",
+  "en": "I had a feeling you were going to say that, Senpai..."
+ },
+ "s017:35": {
+  "src": "0352a9c667",
+  "en": "I don't think it's right to just leave the {w30} the way they are."
+ },
+ "s017:36": {
+  "src": "51872f666e",
+  "en": "If I have the power to seal {w30}, I want to give it a try."
+ },
+ "s017:37": {
+  "src": "a9ff9a10f8",
+  "en": "{c23.k21}. Thank you very much."
+ },
+ "s017:38": {
+  "src": "7312e6c0d7",
+  "en": "I will fight alongside you. I hope to be of some use as one of the {w480}."
+ },
+ "s017:39": {
+  "src": "7622705158",
+  "en": "All right. I'll give it a try."
+ },
+ "s017:40": {
+  "src": "f68e44fe3d",
+  "en": "Thank you, {c23.k21}."
+ },
+ "s017:41": {
+  "src": "b384384767",
+  "en": "{w473} is also the guardian of {w46}."
+ },
+ "s017:42": {
+  "src": "3c67cd6713",
+  "en": "As someone who grew up in {w46}, please let me thank you."
+ },
+ "s017:43": {
+  "src": "960a632575",
+  "en": "Of course. I'll be counting on you, too."
+ },
+ "s017:44": {
+  "src": "f68e44fe3d",
+  "en": "Thank you, {c23.k21}."
+ },
+ "s017:45": {
+  "src": "02ceaf7a81",
+  "en": "Fighting {w30}... How on earth are we supposed to do that?"
+ },
+ "s017:46": {
+  "src": "d5f6901308",
+  "en": "Do we go back to the {w51}?"
+ },
+ "s017:47": {
+  "src": "c6853c83d4",
+  "en": "These days, the {w51} isn't the only place where {w30} appear."
+ },
+ "s017:48": {
+  "src": "e27ea1fecb",
+  "en": "I don't think I could ever fight {w30}... I'm sorry."
+ },
+ "s017:49": {
+  "src": "9d4ee751fe",
+  "en": "I see..."
+ },
+ "s017:50": {
+  "src": "8edd1fbec9",
+  "en": "No, of course. I'm the one who should apologize, for asking too much of you."
+ },
+ "s017:51": {
+  "src": "1ed40f1914",
+  "en": "If I didn't fight the {w30}, we couldn't go back to our own world."
+ },
+ "s017:52": {
+  "src": "209afb51dd",
+  "en": "But the {w30} were terrifying."
+ },
+ "s017:53": {
+  "src": "ad9616b3a4",
+  "en": "Even if they told me I could seal them..."
+ },
+ "s017:54": {
+  "src": "6af588432e",
+  "en": "I was scared to fight."
+ },
+ "s017:55": {
+  "src": "48721304a4",
+  "en": "...Maybe I'm just a coward..."
+ },
+ "s017:56": {
+  "src": "60af872fd1",
+  "en": "That isn't true. I hated the thought of going into battle, too."
+ },
+ "s017:57": {
+  "src": "c9d9a63b2c",
+  "en": "If {c23.k34} hadn't brought me along, I would never have chosen to fight."
+ },
+ "s017:58": {
+  "src": "5bf3238d4c",
+  "en": "You mustn't let it trouble you."
+ },
+ "s017:59": {
+  "src": "ad1ea52e9d",
+  "en": "If we look, we might find some other way back to our own world."
+ },
+ "s017:60": {
+  "src": "3bdae58dbf",
+  "en": "I'll look into the previous {w477}, too."
+ },
+ "s017:61": {
+  "src": "245398436b",
+  "en": "It'll be all right. I have a feeling {c23.k22} will come strolling in one of these days, too."
+ },
+ "s017:62": {
+  "src": "f5ee0733b8",
+  "en": "And when that happens, we'll all go home together. Okay?"
+ },
+ "s017:63": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s017:64": {
+  "src": "412fbbd9a4",
+  "en": "What could that be...? There's some commotion in the street."
+ },
+ "s017:65": {
+  "src": "912bac8c12",
+  "en": "Waaaah! H-Help me! Please!"
+ },
+ "s017:66": {
+  "src": "f782a2577a",
+  "en": "--!!"
+ },
+ "s017:67": {
+  "src": "333283605b",
+  "en": "{c23.k21}?!"
+ },
+ "s017:68": {
+  "src": "11a19484fd",
+  "en": "No... They're even here, in the middle of town?!"
+ },
+ "s017:69": {
+  "src": "27a33f9659",
+  "en": "Fshhhhh..."
+ },
+ "s017:70": {
+  "src": "8867829bb3",
+  "en": "Somebody! Somebody help me!"
+ },
+ "s017:71": {
+  "src": "1d6723d757",
+  "en": "Ngh! Take this!"
+ },
+ "s017:72": {
+  "src": "c94b4b7cf8",
+  "en": "Shaaaah!"
+ },
+ "s017:73": {
+  "src": "44242376b5",
+  "en": "This is bad... I have to seal it!"
+ },
+ "s017:74": {
+  "src": "b328625fb8",
+  "en": "But I'm scared. How can I fight that thing?!"
+ },
+ "s017:75": {
+  "src": "cca4322151",
+  "en": "Eeeek!"
+ },
+ "s017:76": {
+  "src": "dd54b2109f",
+  "en": "Waaaaah!"
+ },
+ "s017:77": {
+  "src": "11043f3988",
+  "en": "What should I do? I'm scared to fight an {w30}. I'm scared, but..."
+ },
+ "s017:78": {
+  "src": "f128fb6de2",
+  "en": "In the end, I couldn't fight. No matter what, I was too afraid to swing a sword."
+ },
+ "s017:79": {
+  "src": "0cd041b572",
+  "en": "Even if it means I can never go back to my own world..."
+ },
+ "s017:80": {
+  "src": "555105fa6f",
+  "en": "I'm going to live an ordinary girl's life here, in this world."
+ },
+ "s017:81": {
+  "src": "b91dd6fdbf",
+  "en": "Senpai!"
+ },
+ "s017:82": {
+  "src": "86e08df695",
+  "en": "{c23.k21}!"
+ },
+ "s017:83": {
+  "src": "a9f70920ed",
+  "en": "{c23.k26}, {c23.k30}! It's dangerous here!"
+ },
+ "s017:84": {
+  "src": "8518eb1e83",
+  "en": "We can't let you fight all by yourself."
+ },
+ "s017:85": {
+  "src": "c41565181a",
+  "en": "I'm a {w479}, too. I'm the {w478}, after all."
+ },
+ "s017:86": {
+  "src": "b6a72bfc6a",
+  "en": "{c23.k21}, are you all right?!"
+ },
+ "s017:87": {
+  "src": "d0fd4c6021",
+  "en": "Yes!"
+ },
+ "s017:88": {
+  "src": "70db6efbc9",
+  "en": "Everyone, lend me your strength! I'm going to seal that {w30}!"
+ },
+ "s017:89": {
+  "src": "9b20da62d2",
+  "en": "Yes!"
+ },
+ "s017:90": {
+  "src": "aa8bb8c430",
+  "en": "Whoa... That was amazing. You saved my life. Thank you, really."
+ },
+ "s017:91": {
+  "src": "71dfb30093",
+  "en": "Miss... Thank you..."
+ },
+ "s017:92": {
+  "src": "7976d4e917",
+  "en": "Yeah. I'm glad you're okay."
+ },
+ "s017:93": {
+  "src": "212f76b728",
+  "en": "It doesn't look like anyone was hurt. All's well that ends well."
+ },
+ "s017:94": {
+  "src": "a54062d4d7",
+  "en": "But to think {w30} like that would appear right here in town..."
+ },
+ "s017:95": {
+  "src": "86e08df695",
+  "en": "{c23.k21}!"
+ },
+ "s017:96": {
+  "src": "79da300883",
+  "en": "Yeah... I can still fight. I can't afford to lose!"
+ },
+ "s017:97": {
+  "src": "bc649eaf08",
+  "en": "{c23.k21}...!"
+ },
+ "s017:98": {
+  "src": "43da7a3386",
+  "en": "{w30} have begun to appear even in the streets of {w46}."
+ },
+ "s017:99": {
+  "src": "8c229f2f8e",
+  "en": "I expect it's because the {w244} are creating more and more of them.",
+  "drop": [
+   "{w30}"
+  ]
+ },
+ "s017:100": {
+  "src": "0aecffc39c",
+  "en": "Don't {w30} arise naturally... from grief? The idea of creating them..."
+ },
+ "s017:101": {
+  "src": "bd7f66dfb6",
+  "en": "The {w244} have Lord {w249} on their side. It must be child's play for them."
+ },
+ "s017:102": {
+  "src": "6eb36c09a7",
+  "en": "\"Kaeri Naifu\"...?"
+ },
+ "s017:103": {
+  "src": "d8640dfa52",
+  "en": "\"Kaeri... Naifu\"?"
+ },
+ "s017:104": {
+  "src": "822b68eadf",
+  "en": "({w249}... {c23.k22}...)"
+ },
+ "s017:105": {
+  "src": "e38a181c41",
+  "en": "What is this \"{w249}\"?"
+ },
+ "s017:106": {
+  "src": "0ade3548f5",
+  "en": "It's the name of a {w244} general. Lord {w408}, the {w407}..."
+ },
+ "s017:107": {
+  "src": "d0277ca42a",
+  "en": "He is the son of {c23.k36}, who was the {w318} of the {w244}."
+ },
+ "s017:108": {
+  "src": "8681f0a8cb",
+  "en": "That can't be right..."
+ },
+ "s017:109": {
+  "src": "78763c2440",
+  "en": "{c23.k26}, do you know him?"
+ },
+ "s017:110": {
+  "src": "e549776f67",
+  "en": "No, things may be different here from our world."
+ },
+ "s017:111": {
+  "src": "174f68bb10",
+  "en": "If it's the way I know it, {w409} should have died a long time ago."
+ },
+ "s017:112": {
+  "src": "1ca86e390b",
+  "en": "Actually, {c23.k26} is quite right."
+ },
+ "s017:113": {
+  "src": "6917700d01",
+  "en": "Lord {w408} is a man who should already be dead."
+ },
+ "s017:114": {
+  "src": "0a0f02d326",
+  "en": "And yet the one leading the {w244} now is {w408}, the {w407}, as he was in his youth--"
+ },
+ "s017:115": {
+  "src": "1377261231",
+  "en": "They call him {w249}, the minister who came back from the {w410}."
+ },
+ "s017:116": {
+  "src": "a601848ef4",
+  "en": "Coming back to life as an {w30}... That can't be a good thing..."
+ },
+ "s017:117": {
+  "src": "34266360ca",
+  "en": "It shows how desperate they are, I suppose."
+ },
+ "s017:118": {
+  "src": "556d976872",
+  "en": "Desperate enough to use a power that turns their own kin, their generals, their children... into {w30}."
+ },
+ "s017:119": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s017:120": {
+  "src": "7d23c40d6e",
+  "en": "I'm sorry to say this after all you've done for us, but..."
+ },
+ "s017:121": {
+  "src": "bf16c2074a",
+  "en": "Fighting {w30} really is too dangerous."
+ },
+ "s017:122": {
+  "src": "88e123c8f0",
+  "en": "Senpai, I don't think you should do it."
+ },
+ "s017:123": {
+  "src": "9490e14f9f",
+  "en": "But I can't just leave the {w30} the way they are."
+ },
+ "s017:124": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s017:125": {
+  "src": "9282c33467",
+  "en": "I suppose there's no helping it."
+ },
+ "s017:126": {
+  "src": "c9bbbe9794",
+  "en": "You don't mind?"
+ },
+ "s017:127": {
+  "src": "3440b7a44c",
+  "en": "You'd fight even if I told you not to, wouldn't you? I know you that well, at least."
+ },
+ "s017:128": {
+  "src": "d6f19d3b9e",
+  "en": "I'm coming, too. I'd worry if you went alone."
+ },
+ "s017:129": {
+  "src": "d357e9e0ee",
+  "en": "Okay."
+ },
+ "s017:130": {
+  "src": "bdad8ad11b",
+  "en": "But if we don't, we can't go back to our own world."
+ },
+ "s017:131": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s017:132": {
+  "src": "b96020f832",
+  "en": "You're right. If there's no other way home, then we don't have a choice."
+ },
+ "s017:133": {
+  "src": "528730fb6f",
+  "en": "If this is the war between the Genji and the Heike, the {w245} are likely to win, too..."
+ },
+ "s017:134": {
+  "src": "4d04a32a38",
+  "en": "Maybe we were lucky to end up connected to the {w245} side."
+ },
+ "s017:135": {
+  "src": "580b07f7d3",
+  "en": "I'm sorry, {c23.k26}. I'm going to fight. This is something only I can do."
+ },
+ "s017:136": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s017:137": {
+  "src": "9282c33467",
+  "en": "I suppose there's no helping it."
+ },
+ "s017:138": {
+  "src": "c9bbbe9794",
+  "en": "You don't mind?"
+ },
+ "s017:139": {
+  "src": "3440b7a44c",
+  "en": "You'd fight even if I told you not to, wouldn't you? I know you that well, at least."
+ },
+ "s017:140": {
+  "src": "d6f19d3b9e",
+  "en": "I'm coming, too. I'd worry if you went alone."
+ },
+ "s017:141": {
+  "src": "be43856b68",
+  "en": "Okay. I'm counting on you."
+ },
+ "s017:142": {
+  "src": "b4fc207900",
+  "en": "All right, {c23.k25}. I'll give it a try."
+ },
+ "s017:143": {
+  "src": "9bed8373b9",
+  "en": "Thank you, {c23.k21}. Now we only need {c23.k23} to agree..."
+ },
+ "s017:144": {
+  "src": "d59e9d9f40",
+  "en": "Do you think {c23.k23} will be against us going with the army?"
+ },
+ "s017:145": {
+  "src": "1e11e80608",
+  "en": "Yes, most likely."
+ },
+ "s017:146": {
+  "src": "f71f6f712f",
+  "en": "But there's no doubt that the {w245} need her power."
+ },
+ "s017:147": {
+  "src": "b59421e3c4",
+  "en": "{c23.k23} should be at {w68}, where {c23.k42} resides."
+ },
+ "s017:148": {
+  "src": "238cdac61f",
+  "en": "Why don't we start by going to {w68} ourselves?"
+ },
+ "s017:149": {
+  "src": "fc8a013f66",
+  "en": "Let's go to {w68} to see Kurou."
+ },
+ "s017:150": {
+  "src": "43da7a3386",
+  "en": "{w30} have begun to appear even in the streets of {w46}."
+ },
+ "s017:151": {
+  "src": "8c229f2f8e",
+  "en": "I expect it's because the {w244} are creating more and more of them.",
+  "drop": [
+   "{w30}"
+  ]
+ },
+ "s017:152": {
+  "src": "0aecffc39c",
+  "en": "Don't {w30} arise naturally... from grief? The idea of creating them..."
+ },
+ "s017:153": {
+  "src": "bd7f66dfb6",
+  "en": "The {w244} have Lord {w249} on their side. It must be child's play for them."
+ },
+ "s017:154": {
+  "src": "6eb36c09a7",
+  "en": "\"Kaeri Naifu\"...?"
+ },
+ "s017:155": {
+  "src": "d8640dfa52",
+  "en": "\"Kaeri... Naifu\"?"
+ },
+ "s017:156": {
+  "src": "822b68eadf",
+  "en": "({w249}... {c23.k22}...)"
+ },
+ "s017:157": {
+  "src": "e38a181c41",
+  "en": "What is this \"{w249}\"?"
+ },
+ "s017:158": {
+  "src": "0ade3548f5",
+  "en": "It's the name of a {w244} general. Lord {w408}, the {w407}..."
+ },
+ "s017:159": {
+  "src": "d0277ca42a",
+  "en": "He is the son of {c23.k36}, who was the {w318} of the {w244}."
+ },
+ "s017:160": {
+  "src": "8681f0a8cb",
+  "en": "That can't be right..."
+ },
+ "s017:161": {
+  "src": "78763c2440",
+  "en": "{c23.k26}, do you know him?"
+ },
+ "s017:162": {
+  "src": "e549776f67",
+  "en": "No, things may be different here from our world."
+ },
+ "s017:163": {
+  "src": "174f68bb10",
+  "en": "If it's the way I know it, {w409} should have died a long time ago."
+ },
+ "s017:164": {
+  "src": "1ca86e390b",
+  "en": "Actually, {c23.k26} is quite right."
+ },
+ "s017:165": {
+  "src": "6917700d01",
+  "en": "Lord {w408} is a man who should already be dead."
+ },
+ "s017:166": {
+  "src": "0a0f02d326",
+  "en": "And yet the one leading the {w244} now is {w408}, the {w407}, as he was in his youth--"
+ },
+ "s017:167": {
+  "src": "1377261231",
+  "en": "They call him {w249}, the minister who came back from the {w410}."
+ },
+ "s017:168": {
+  "src": "a601848ef4",
+  "en": "Coming back to life as an {w30}... That can't be a good thing..."
+ },
+ "s017:169": {
+  "src": "34266360ca",
+  "en": "It shows how desperate they are, I suppose."
+ },
+ "s017:170": {
+  "src": "556d976872",
+  "en": "Desperate enough to use a power that turns their own kin, their generals, their children... into {w30}."
+ },
+ "s017:171": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s017:172": {
+  "src": "7d23c40d6e",
+  "en": "I'm sorry to say this after all you've done for us, but..."
+ },
+ "s017:173": {
+  "src": "bf16c2074a",
+  "en": "Fighting {w30} really is too dangerous."
+ },
+ "s017:174": {
+  "src": "88e123c8f0",
+  "en": "Senpai, I don't think you should do it."
+ },
+ "s017:175": {
+  "src": "9490e14f9f",
+  "en": "But I can't just leave the {w30} the way they are."
+ },
+ "s017:176": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s017:177": {
+  "src": "9282c33467",
+  "en": "I suppose there's no helping it."
+ },
+ "s017:178": {
+  "src": "c9bbbe9794",
+  "en": "You don't mind?"
+ },
+ "s017:179": {
+  "src": "3440b7a44c",
+  "en": "You'd fight even if I told you not to, wouldn't you? I know you that well, at least."
+ },
+ "s017:180": {
+  "src": "d6f19d3b9e",
+  "en": "I'm coming, too. I'd worry if you went alone."
+ },
+ "s017:181": {
+  "src": "d357e9e0ee",
+  "en": "Okay."
+ },
+ "s017:182": {
+  "src": "b4fc207900",
+  "en": "All right, {c23.k25}. I'll give it a try."
+ },
+ "s017:183": {
+  "src": "9bed8373b9",
+  "en": "Thank you, {c23.k21}. Now we only need {c23.k23} to agree..."
+ },
+ "s017:184": {
+  "src": "d59e9d9f40",
+  "en": "Do you think {c23.k23} will be against us going with the army?"
+ },
+ "s017:185": {
+  "src": "1e11e80608",
+  "en": "Yes, most likely."
+ },
+ "s017:186": {
+  "src": "f71f6f712f",
+  "en": "But there's no doubt that the {w245} need her power."
+ },
+ "s017:187": {
+  "src": "b59421e3c4",
+  "en": "{c23.k23} should be at {w68}, where {c23.k42} resides."
+ },
+ "s017:188": {
+  "src": "238cdac61f",
+  "en": "Why don't we start by going to {w68} ourselves?"
+ },
+ "s017:189": {
+  "src": "fc8a013f66",
+  "en": "Let's go to {w68} to see Kurou."
+ }
+}

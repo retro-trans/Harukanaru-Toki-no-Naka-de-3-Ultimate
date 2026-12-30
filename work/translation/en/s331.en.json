@@ -1,0 +1,522 @@
+{
+ "s331:0": {
+  "src": "ec4f6495f0",
+  "en": "Please! Let me see him right away."
+ },
+ "s331:1": {
+  "src": "d47bc15307",
+  "en": "Will you... show me the way?"
+ },
+ "s331:2": {
+  "src": "a188f05ec0",
+  "en": "I'm scared... to see him..."
+ },
+ "s331:3": {
+  "src": "786f10f1cc",
+  "en": "Did something... happen after you came here?"
+ },
+ "s331:4": {
+  "src": "ac762b18af",
+  "en": "Is there some special reason?"
+ },
+ "s331:5": {
+  "src": "be70f1f11b",
+  "en": "Are you saying that the {w244}... mean more to you than we do...?"
+ },
+ "s331:6": {
+  "src": "36f0294ed6",
+  "en": "If you go back to the {w244}, there's only hard fighting ahead."
+ },
+ "s331:7": {
+  "src": "156f56a9f8",
+  "en": "I won't tell you to come to the {w245}. But don't go back to the battlefield."
+ },
+ "s331:8": {
+  "src": "e88624241b",
+  "en": "{w101}... It's still... the same as when it was burned down..."
+ },
+ "s331:9": {
+  "src": "8973e02a87",
+  "en": "Why did I want to come here...?"
+ },
+ "s331:10": {
+  "src": "9d52b93a88",
+  "en": "...That's right. Before I knew that {c23.k22} was {w249}..."
+ },
+ "s331:11": {
+  "src": "b314643c26",
+  "en": "this is where we last parted..."
+ },
+ "s331:12": {
+  "src": "1f60fe3d3e",
+  "en": "Aah! Big sister!"
+ },
+ "s331:13": {
+  "src": "11621b3e14",
+  "en": "Oh, you're... You're safe..."
+ },
+ "s331:14": {
+  "src": "f35b6c08ac",
+  "en": "I'm fine! And big brother came back, too."
+ },
+ "s331:15": {
+  "src": "cd8c51c8e3",
+  "en": "If we've got you, too, big sister, there's nothing to be scared of."
+ },
+ "s331:16": {
+  "src": "5a2ce67fb6",
+  "en": "Um... who's your big brother...?"
+ },
+ "s331:17": {
+  "src": "5312ff59cc",
+  "en": "The one who beat up those bad runaway warriors with you, big sister."
+ },
+ "s331:18": {
+  "src": "65d7679b62",
+  "en": "(Don't tell me... it's really {c23.k22}...)"
+ },
+ "s331:19": {
+  "src": "d63e574ff3",
+  "en": "Big sister, did you forget? You were so close to him."
+ },
+ "s331:20": {
+  "src": "887b85ee59",
+  "en": "I didn't forget... There's no way that I could... forget."
+ },
+ "s331:21": {
+  "src": "3eecc6aac5",
+  "en": "Oh, good."
+ },
+ "s331:22": {
+  "src": "c9c4ee32f9",
+  "en": "You know, big brother's at my house now. You'll come, too, won't you, big sister?"
+ },
+ "s331:23": {
+  "src": "5b84595ad3",
+  "en": "{c23.k22} is here..."
+ },
+ "s331:24": {
+  "src": "f6b0ce8739",
+  "en": "Are you scared? Big brother isn't scary. Come on, hurry, hurry!"
+ },
+ "s331:25": {
+  "src": "0bd01e8695",
+  "en": "Huh...? Oh..."
+ },
+ "s331:26": {
+  "src": "34d3287394",
+  "en": "Okay! Leave it to me."
+ },
+ "s331:27": {
+  "src": "387d4b8ba6",
+  "en": "Well, I guess this ditch is about done--"
+ },
+ "s331:28": {
+  "src": "8eaac6b127",
+  "en": "Big brother! Big sister's here!"
+ },
+ "s331:29": {
+  "src": "612f6299e0",
+  "en": "Hm?"
+ },
+ "s331:30": {
+  "src": "497db000a0",
+  "en": "{c23.k22}..."
+ },
+ "s331:31": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s331:32": {
+  "src": "95775d14bf",
+  "en": "Big brother...? What's wrong? Aren't you happy?"
+ },
+ "s331:33": {
+  "src": "12f760709f",
+  "en": "...It's not that... Now, go and play over there."
+ },
+ "s331:34": {
+  "src": "046a7894f4",
+  "en": "Aww..."
+ },
+ "s331:35": {
+  "src": "56dc8b3a71",
+  "en": "Go and tell your dad, too... that she's here."
+ },
+ "s331:36": {
+  "src": "f1e847047f",
+  "en": "Okay!"
+ },
+ "s331:37": {
+  "src": "f66003f951",
+  "en": "...I didn't think that I'd get to see you..."
+ },
+ "s331:38": {
+  "src": "1bbadc7400",
+  "en": "Me, neither... And here I left the {w244} so that I wouldn't."
+ },
+ "s331:39": {
+  "src": "fa71e6cebb",
+  "en": "So that I wouldn't have to fight you, the {w479} of the {w245}..."
+ },
+ "s331:40": {
+  "src": "a07c183561",
+  "en": "Then... you should come to the {w245}, too, {c23.k22}."
+ },
+ "s331:41": {
+  "src": "e3836e8378",
+  "en": "If you say that you quit being {w249}, and left the {w244}, everyone will--"
+ },
+ "s331:42": {
+  "src": "6714921fab",
+  "en": "Maybe those guys would take me in. But what about {c23.k34}?"
+ },
+ "s331:43": {
+  "src": "ecd3e2a399",
+  "en": "And besides, I... can't betray the {w244}..."
+ },
+ "s331:44": {
+  "src": "e42aec9b19",
+  "en": "You can't betray them..."
+ },
+ "s331:45": {
+  "src": "59af0cfad7",
+  "en": "A lot happened. So much that the sun would go down before I was done telling you."
+ },
+ "s331:46": {
+  "src": "05a9058f9c",
+  "en": "I don't mind if it gets dark..."
+ },
+ "s331:47": {
+  "src": "2635ce2741",
+  "en": "I want to know all about you, {c23.k22}."
+ },
+ "s331:48": {
+  "src": "51300de0f0",
+  "en": "What a pain... I guess I can't say that."
+ },
+ "s331:49": {
+  "src": "1b16589e50",
+  "en": "You're asking me seriously, after all."
+ },
+ "s331:50": {
+  "src": "1eaa14ad44",
+  "en": "It's not that special. No... I guess it is. In its own... way."
+ },
+ "s331:51": {
+  "src": "0096d5e044",
+  "en": "{c18}Would you not say it like that?"
+ },
+ "s331:52": {
+  "src": "57b1349315",
+  "en": "{c19}To the {w245}... and to you, I guess the {w244} are only the enemy. But not to me."
+ },
+ "s331:53": {
+  "src": "aadb491cab",
+  "en": "When I washed up in this world, the {w244} were the ones who picked me up."
+ },
+ "s331:54": {
+  "src": "ed29dbc454",
+  "en": "At first, they almost cut me down, as an intruder who'd sneaked into their house..."
+ },
+ "s331:55": {
+  "src": "8719f6209a",
+  "en": "But {c23.k36}, back when he was alive, took a liking to me."
+ },
+ "s331:56": {
+  "src": "e514250e52",
+  "en": "{c23.k36} said that I looked like {w408}, the son who'd died, and treated me as a guest."
+ },
+ "s331:57": {
+  "src": "77f010e95e",
+  "en": "And I just stayed on, and let the {w244} look after me. I had no idea what would come after that."
+ },
+ "s331:58": {
+  "src": "05cb0f613a",
+  "en": "The {w245} happened to save me, and in the same way..."
+ },
+ "s331:59": {
+  "src": "b9d4b9d6f8",
+  "en": "{c23.k22}, you happened to end up with the {w244}, too..."
+ },
+ "s331:60": {
+  "src": "3fa97cd016",
+  "en": "Yeah. But {c23.k36} fell ill with a fever--"
+ },
+ "s331:61": {
+  "src": "5840f6114d",
+  "en": "The {w245} drove us out of the capital... and we had to run away to the {w312}."
+ },
+ "s331:62": {
+  "src": "0072661e10",
+  "en": "The flight to the {w312} was awful."
+ },
+ "s331:63": {
+  "src": "5a1b02779c",
+  "en": "Wherever we went, they treated us like a nuisance, and threw us right out--"
+ },
+ "s331:64": {
+  "src": "2222a2f762",
+  "en": "{c23.k40}, where are we going next? When can we go back to the capital?"
+ },
+ "s331:65": {
+  "src": "88978d6811",
+  "en": "...Wherever it may be, the place where the emperor is, is the capital."
+ },
+ "s331:66": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s331:67": {
+  "src": "3313ae1e78",
+  "en": "While we wandered around with nowhere to settle down, one after another-- they died."
+ },
+ "s331:68": {
+  "src": "d5987475b1",
+  "en": "Some fell ill, and some despaired, and took their own lives... So many that I was sick of it."
+ },
+ "s331:69": {
+  "src": "2163e5ea23",
+  "en": "The emperor's mother died, too. She left the little emperor in my care."
+ },
+ "s331:70": {
+  "src": "6b823b6be5",
+  "en": "I made up my mind. I'd protect these people... the {w244}, to the end."
+ },
+ "s331:71": {
+  "src": "caae4b7984",
+  "en": "If things go on like this, the {w244} will perish, just like in our world's history."
+ },
+ "s331:72": {
+  "src": "bc0937199a",
+  "en": "I won't... let that happen, whatever it takes."
+ },
+ "s331:73": {
+  "src": "3c4a7a4d16",
+  "en": "{c23.k22}, you used what you knew, and the {w244}--"
+ },
+ "s331:74": {
+  "src": "8a89cc2857",
+  "en": "Then was that how the {w244} knew about the surprise attack at {w121}, too?!"
+ },
+ "s331:75": {
+  "src": "7998c6f4ab",
+  "en": "Yeah, that was me. I knew at least that Minamoto no Yoshitsune attacks {w121}."
+ },
+ "s331:76": {
+  "src": "a4b072dc4f",
+  "en": "I'll do anything not to lose."
+ },
+ "s331:77": {
+  "src": "a7135bfc53",
+  "en": "Never mind winning or losing... Wasn't there any way other than fighting?"
+ },
+ "s331:78": {
+  "src": "e1c6d1016c",
+  "en": "I thought about it."
+ },
+ "s331:79": {
+  "src": "21889f752a",
+  "en": "But the {w259} that I proposed through {c23.k42} didn't work out, either."
+ },
+ "s331:80": {
+  "src": "b01eec309e",
+  "en": "I was working on a plan to get away to the southern seas, out of the {w245}'s reach, but..."
+ },
+ "s331:81": {
+  "src": "76ca0d351f",
+  "en": "we can't get the ships. Almost no one will lend ships to the enemies of the {w245}."
+ },
+ "s331:82": {
+  "src": "abdebfc3a2",
+  "en": "{c18}And some fools among the {w244} think that they can beat the {w245}, as long as they have {w30}..."
+ },
+ "s331:83": {
+  "src": "43366df0be",
+  "en": "It's gotten all dark."
+ },
+ "s331:84": {
+  "src": "03cdd8c84b",
+  "en": "Let's go inside. Autumn nights are cold."
+ },
+ "s331:85": {
+  "src": "1e8543b9e5",
+  "en": "...No."
+ },
+ "s331:86": {
+  "src": "c8c11fa55e",
+  "en": "Lord {w249}! We have been looking for you!"
+ },
+ "s331:87": {
+  "src": "77eceeddf7",
+  "en": "You're..."
+ },
+ "s331:88": {
+  "src": "8a47fb207c",
+  "en": "I told you to go home. I... threw away the {w244}."
+ },
+ "s331:89": {
+  "src": "cad529bb33",
+  "en": "I said that the next time you come, you should come to cut me down as a traitor."
+ },
+ "s331:90": {
+  "src": "f5c67cf251",
+  "en": "Lord {w249}, you have saved us many times. We could never cut you down."
+ },
+ "s331:91": {
+  "src": "9fbea2aeed",
+  "en": "If you really mean that... let me go."
+ },
+ "s331:92": {
+  "src": "9e5768e225",
+  "en": "We know how you feel, Lord {w249}..."
+ },
+ "s331:93": {
+  "src": "5768af76ac",
+  "en": "But... you are the only one we can rely on, Lord {w249}."
+ },
+ "s331:94": {
+  "src": "31ec677b57",
+  "en": "Did something happen?"
+ },
+ "s331:95": {
+  "src": "d6a9b41694",
+  "en": "Yoritomo has moved from {w47}. From now on, he means to command the {w245} army."
+ },
+ "s331:96": {
+  "src": "51e3d89fa4",
+  "en": "{c23.k34}...?"
+ },
+ "s331:97": {
+  "src": "3e5455d47f",
+  "en": "They say that he has gone up to the capital with a great many {w29}s from {w47}."
+ },
+ "s331:98": {
+  "src": "1bd1943687",
+  "en": "...To stand against him, {w54} is about to make even more {w30}."
+ },
+ "s331:99": {
+  "src": "a99205796f",
+  "en": "That's crazy..."
+ },
+ "s331:100": {
+  "src": "d920d9a06e",
+  "en": "{c23.k22}... What are you going to do?"
+ },
+ "s331:101": {
+  "src": "f097d5e519",
+  "en": "Even so, there are people who rely on me... There are people I promised to protect..."
+ },
+ "s331:102": {
+  "src": "94bca87f2d",
+  "en": "I can't be the only one... who runs away."
+ },
+ "s331:103": {
+  "src": "281c0bb637",
+  "en": "...Sorry. I can't abandon the {w244}. I'm going back to the {w244}... back to the war."
+ },
+ "s331:104": {
+  "src": "095040554f",
+  "en": "I guess you can't... throw away the {w245}, either."
+ },
+ "s331:105": {
+  "src": "eb6220f798",
+  "en": "I'm going. I'll go home with these guys."
+ },
+ "s331:106": {
+  "src": "4ab886f649",
+  "en": "Lord {w249}... We are in your debt."
+ },
+ "s331:107": {
+  "src": "047c2b7ac2",
+  "en": "Don't thank me. ...It makes me feel pathetic."
+ },
+ "s331:108": {
+  "src": "8b417052fe",
+  "en": "{c23.k21}... This is goodbye. I hope that we... never meet again."
+ },
+ "s331:109": {
+  "src": "15e74220b7",
+  "en": "Wait! If you're going, {c23.k22}... then I'll...!!"
+ },
+ "s331:110": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s331:111": {
+  "src": "6e83ce32bc",
+  "en": "(Am I going... to the {w244}, too...? If I do, the {w245} and I will...)"
+ },
+ "s331:112": {
+  "src": "3c6d1e4f0a",
+  "en": "(Fight...? I'd fight everyone...?)"
+ },
+ "s331:113": {
+  "src": "583c413266",
+  "en": "...See you."
+ },
+ "s331:114": {
+  "src": "497db000a0",
+  "en": "{c23.k22}..."
+ },
+ "s331:115": {
+  "src": "6e9645d8bb",
+  "en": "Big sister..."
+ },
+ "s331:116": {
+  "src": "35a37ae73b",
+  "en": "Where did big brother go? He'll come home, won't he...?"
+ },
+ "s331:117": {
+  "src": "277c4dd3ee",
+  "en": "I'm sorry... I'm so sorry... I couldn't stop {c23.k22}..."
+ },
+ "s331:118": {
+  "src": "d054f265fc",
+  "en": "Big brother... isn't coming home? I don't want that..."
+ },
+ "s331:119": {
+  "src": "0dcf5c88cd",
+  "en": "(I don't want it... either... I can't fight like this...)"
+ },
+ "s331:120": {
+  "src": "a846ca52eb",
+  "en": "(Why... couldn't I try harder to stop him...?)"
+ },
+ "s331:121": {
+  "src": "1522e47608",
+  "en": "(But... when {c23.k22} was like that...)"
+ },
+ "s331:122": {
+  "src": "6bbad9a08b",
+  "en": "(there's no way... that I could ask him to come to the {w245}.)"
+ },
+ "s331:123": {
+  "src": "66401a068b",
+  "en": "(If only... it were when I didn't know anything yet...)"
+ },
+ "s331:124": {
+  "src": "47c6afa6c4",
+  "en": "(That's right, I have... {w226}...)"
+ },
+ "s331:125": {
+  "src": "a4a02205ab",
+  "en": "(With the power of this scale, before the battle at {w53}...)"
+ },
+ "s331:126": {
+  "src": "bba2123f69",
+  "en": "Big sister... are you crying?"
+ },
+ "s331:127": {
+  "src": "8ba5333bf2",
+  "en": "...No. I can't cry... It's no good just to cry..."
+ },
+ "s331:128": {
+  "src": "52cf47b52e",
+  "en": "So that I won't have to cry... I'll go back, too."
+ },
+ "s331:129": {
+  "src": "c856eb6d67",
+  "en": "(--To before... that time...)"
+ }
+}

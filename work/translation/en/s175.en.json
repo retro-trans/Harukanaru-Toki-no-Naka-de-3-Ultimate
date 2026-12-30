@@ -1,0 +1,558 @@
+{
+ "s175:0": {
+  "src": "e22e7c49ad",
+  "en": "Maybe I'll take over his cooking duty for him."
+ },
+ "s175:1": {
+  "src": "b7f1e14239",
+  "en": "I think he's worrying a little too much."
+ },
+ "s175:2": {
+  "src": "d4508cf7f2",
+  "en": "I wonder if there's something I can do for {c23.k26}."
+ },
+ "s175:3": {
+  "src": "e22e7c49ad",
+  "en": "Maybe I'll take over his cooking duty for him."
+ },
+ "s175:4": {
+  "src": "b7f1e14239",
+  "en": "I think he's worrying a little too much."
+ },
+ "s175:5": {
+  "src": "83f5fc8b24",
+  "en": "I went to get a charm for you, {c23.k26}."
+ },
+ "s175:6": {
+  "src": "0a0e226fbc",
+  "en": "I'm sorry I went out without saying anything."
+ },
+ "s175:7": {
+  "src": "1ce755e382",
+  "en": "Okay, I'll be careful from now on."
+ },
+ "s175:8": {
+  "src": "dd0c132f99",
+  "en": "Where I go is none of your business, {c23.k26}."
+ },
+ "s175:9": {
+  "src": "ce21dabeaf",
+  "en": "You're someone dear to me."
+ },
+ "s175:10": {
+  "src": "192877dc85",
+  "en": "You're one of the {w480}, {w504}, right?"
+ },
+ "s175:11": {
+  "src": "ea708e0af0",
+  "en": "You're my childhood friend, right?"
+ },
+ "s175:12": {
+  "src": "064ff0f35e",
+  "en": "I love you too, {c23.k26}."
+ },
+ "s175:13": {
+  "src": "7d6b4872b9",
+  "en": "Don't talk about not being here anymore!"
+ },
+ "s175:14": {
+  "src": "0e5e6f7c4a",
+  "en": "I don't know what to do."
+ },
+ "s175:15": {
+  "src": "ef0291d60b",
+  "en": "I'm sorry, {c23.k26}. I can't return your feelings."
+ },
+ "s175:16": {
+  "src": "72cac97932",
+  "en": "{c23.k26} hasn't been himself lately. He says that he keeps having bad dreams..."
+ },
+ "s175:17": {
+  "src": "5e5a08a17b",
+  "en": "Maybe I could make some food from our own world! Yeah, let's try it."
+ },
+ "s175:18": {
+  "src": "c2a58c53c2",
+  "en": "I made Western food today, because I wanted to cheer you up, {c23.k26}."
+ },
+ "s175:19": {
+  "src": "6d95b769e1",
+  "en": "Will you try it?"
+ },
+ "s175:20": {
+  "src": "5504dc1e84",
+  "en": "You made it for me, Senpai? Really?"
+ },
+ "s175:21": {
+  "src": "6b13f9bdaa",
+  "en": "What's wrong?"
+ },
+ "s175:22": {
+  "src": "1cb047f924",
+  "en": "No, it's just that I can't quite believe it..."
+ },
+ "s175:23": {
+  "src": "40f7460f38",
+  "en": "I'm happy. Then I'll have some right away."
+ },
+ "s175:24": {
+  "src": "38b77e4484",
+  "en": "...! ..."
+ },
+ "s175:25": {
+  "src": "47879e1e5f",
+  "en": "(Huh? Didn't {c23.k26}'s face freeze for a second there?)"
+ },
+ "s175:26": {
+  "src": "c8257c2a99",
+  "en": "Could it be that... it's not very good?"
+ },
+ "s175:27": {
+  "src": "7d8fdefa47",
+  "en": "No! How could I ever think something that rude?"
+ },
+ "s175:28": {
+  "src": "4d9bc5117e",
+  "en": "It's good, this risotto."
+ },
+ "s175:29": {
+  "src": "64f52d6fc6",
+  "en": "It was supposed to be pilaf..."
+ },
+ "s175:30": {
+  "src": "c22f174471",
+  "en": "...I'm sorry... Excuse me."
+ },
+ "s175:31": {
+  "src": "850197a5b9",
+  "en": "Maybe it's about time we pulled ourselves together again."
+ },
+ "s175:32": {
+  "src": "c7aa0ebc0f",
+  "en": "There's still a long way to go."
+ },
+ "s175:33": {
+  "src": "b9ce8146a2",
+  "en": "Something to make him feel better..."
+ },
+ "s175:34": {
+  "src": "2c2e9c8158",
+  "en": "Come to think of it, {c23.k26}'s grandmother gave me a charm once, a long time ago."
+ },
+ "s175:35": {
+  "src": "85fa2ac880",
+  "en": "It might only be for peace of mind, but maybe he'd feel a little safer."
+ },
+ "s175:36": {
+  "src": "6607ec95c5",
+  "en": "Oh? Are you going out somewhere?"
+ },
+ "s175:37": {
+  "src": "ba735433c2",
+  "en": "I thought I'd go and get a charm."
+ },
+ "s175:38": {
+  "src": "62deb0139c",
+  "en": "And our brave princess plans to go alone?"
+ },
+ "s175:39": {
+  "src": "d377792fb8",
+  "en": "There are {w30} roaming around out there, you know."
+ },
+ "s175:40": {
+  "src": "8208493dc2",
+  "en": "Let me know at times like that. I'll go with you."
+ },
+ "s175:41": {
+  "src": "d941316cb8",
+  "en": "Thank you, {c23.k24}. Then let's go together."
+ },
+ "s175:42": {
+  "src": "12306d6f24",
+  "en": "Saku, excuse me. Have you seen {c23.k21}?"
+ },
+ "s175:43": {
+  "src": "bca6484457",
+  "en": "I'm sorry, I don't know where she is."
+ },
+ "s175:44": {
+  "src": "fcca455b0b",
+  "en": "She was in her room this morning, though."
+ },
+ "s175:45": {
+  "src": "611a4e122b",
+  "en": "I... see."
+ },
+ "s175:46": {
+  "src": "23c6f2ad0d",
+  "en": "It's no use. She really isn't anywhere."
+ },
+ "s175:47": {
+  "src": "43a5293911",
+  "en": "If something's happened to Senpai..."
+ },
+ "s175:48": {
+  "src": "b90bf5ab89",
+  "en": "I only meant to go out for a little while, but now it's completely dark."
+ },
+ "s175:49": {
+  "src": "58c6b8cd88",
+  "en": "Heh, aren't you glad I came along?"
+ },
+ "s175:50": {
+  "src": "2e6873c740",
+  "en": "I'm sorry I made you keep me company."
+ },
+ "s175:51": {
+  "src": "7da50827f0",
+  "en": "No, I'd call it one of the perks of the job. I had fun today. See you."
+ },
+ "s175:52": {
+  "src": "72edb6f292",
+  "en": "...You seem to be having a good time."
+ },
+ "s175:53": {
+  "src": "8a295bbed5",
+  "en": "Oh, {c23.k26}."
+ },
+ "s175:54": {
+  "src": "0a7c88a0e7",
+  "en": "It's the middle of the night, and you hadn't come home."
+ },
+ "s175:55": {
+  "src": "52483d3d5a",
+  "en": "Nobody knew where you'd gone."
+ },
+ "s175:56": {
+  "src": "b061a10a2b",
+  "en": "{c18}I was half dead with worry that something had happened to you."
+ },
+ "s175:57": {
+  "src": "5a69c5906a",
+  "en": "I knew it, though."
+ },
+ "s175:58": {
+  "src": "ecf446933e",
+  "en": "A promise to me doesn't mean a thing to you."
+ },
+ "s175:59": {
+  "src": "084b1a74f1",
+  "en": "So little that you can go out laughing with another man."
+ },
+ "s175:60": {
+  "src": "518a7848f2",
+  "en": "Oh, I'm sorry. That's right, I promised--"
+ },
+ "s175:61": {
+  "src": "19e86059ea",
+  "en": "It's nothing. I don't need an apology that you don't mean."
+ },
+ "s175:62": {
+  "src": "845b009e75",
+  "en": "(Is {c23.k26}... really angry...?)"
+ },
+ "s175:63": {
+  "src": "77df9f0ab6",
+  "en": "If you don't care about me, then please just leave me alone."
+ },
+ "s175:64": {
+  "src": "226dd38963",
+  "en": "But I meant to come right back."
+ },
+ "s175:65": {
+  "src": "e56085085d",
+  "en": "I should be a little more aware that I'm the {w479}."
+ },
+ "s175:66": {
+  "src": "a75b724473",
+  "en": "...!"
+ },
+ "s175:67": {
+  "src": "d125f8e809",
+  "en": "You're right. It's just as you say, Senpai."
+ },
+ "s175:68": {
+  "src": "03fa8987bd",
+  "en": "{c18}--I'm sorry."
+ },
+ "s175:69": {
+  "src": "d5cb2d065d",
+  "en": "Ah..."
+ },
+ "s175:70": {
+  "src": "2115441831",
+  "en": "(Maybe I was a little too harsh with him.)"
+ },
+ "s175:71": {
+  "src": "8b386bffe3",
+  "en": "I don't need words just to get you through the moment. Don't dodge the question."
+ },
+ "s175:72": {
+  "src": "2b61f4ecea",
+  "en": "...You're always like this. Haven't you noticed how I feel?"
+ },
+ "s175:73": {
+  "src": "4ccd3018be",
+  "en": "{c18}Or have you noticed, and you're tormenting me?"
+ },
+ "s175:74": {
+  "src": "2cd1661aa5",
+  "en": "...Did I do something bad to you, {c23.k26}?"
+ },
+ "s175:75": {
+  "src": "b78b71a8b4",
+  "en": "Do you think that I don't feel anything when you treat me as if I don't matter?"
+ },
+ "s175:76": {
+  "src": "6dc3a99ae1",
+  "en": "Huh...?"
+ },
+ "s175:77": {
+  "src": "8f666a891a",
+  "en": "You... don't understand at all."
+ },
+ "s175:78": {
+  "src": "7a41ca7df3",
+  "en": "You're the {w477}, the one the {w480} protect."
+ },
+ "s175:79": {
+  "src": "b6c84f827e",
+  "en": "Everyone adores you and loves you, so there's no helping it. That's what I thought..."
+ },
+ "s175:80": {
+  "src": "df7f538a23",
+  "en": "{c18}--No, what I tried to think."
+ },
+ "s175:81": {
+  "src": "17433c4081",
+  "en": "But words like that could never settle these feelings."
+ },
+ "s175:82": {
+  "src": "e8710ff6d2",
+  "en": "Please tell me. What do you think of me?"
+ },
+ "s175:83": {
+  "src": "78354018d8",
+  "en": "{c23.k26}, to me... you're..."
+ },
+ "s175:84": {
+  "src": "d474f9ffed",
+  "en": "Then why?!"
+ },
+ "s175:85": {
+  "src": "61925093c2",
+  "en": "If you say that I'm dear to you, then why do you smile at the others?"
+ },
+ "s175:86": {
+  "src": "99091c0482",
+  "en": "How do you think I've felt all this time, watching you?"
+ },
+ "s175:87": {
+  "src": "7c1986f88e",
+  "en": "This is nothing short of torture."
+ },
+ "s175:88": {
+  "src": "283809740c",
+  "en": "{c23.k26}..."
+ },
+ "s175:89": {
+  "src": "26d450d10b",
+  "en": "I've loved you ever since I was just a child."
+ },
+ "s175:90": {
+  "src": "5515192b24",
+  "en": "In spring, in summer, in autumn, in winter. My eyes were always following you."
+ },
+ "s175:91": {
+  "src": "0573886c11",
+  "en": "Even if all you ever thought about was {c23.k22}..."
+ },
+ "s175:92": {
+  "src": "1132137ee7",
+  "en": "I thought I wouldn't mind, as long as I could be by your side. But...!"
+ },
+ "s175:93": {
+  "src": "641a14b4ec",
+  "en": "...How pathetic I am."
+ },
+ "s175:94": {
+  "src": "55af532241",
+  "en": "I never wanted you to know this side of me."
+ },
+ "s175:95": {
+  "src": "1a919d20f7",
+  "en": "I hate being like this... I hate it... but I can't stop."
+ },
+ "s175:96": {
+  "src": "8b073f4260",
+  "en": "I meant to keep it hidden... forever."
+ },
+ "s175:97": {
+  "src": "39493bcdff",
+  "en": "I didn't want to ruin what we had."
+ },
+ "s175:98": {
+  "src": "9bac510de9",
+  "en": "{c18}But the end could come at any time, in some other form."
+ },
+ "s175:99": {
+  "src": "781e9c05ae",
+  "en": "Nobody knows how long they'll be able to go on living!"
+ },
+ "s175:100": {
+  "src": "b065bc3490",
+  "en": "Neither coming to this world nor dying frightens me that much."
+ },
+ "s175:101": {
+  "src": "7bb5fe61fb",
+  "en": "The only thing I'm afraid of is that you'll become someone else's."
+ },
+ "s175:102": {
+  "src": "a50a1c4851",
+  "en": "Who will you smile at when I'm gone, I wonder?"
+ },
+ "s175:103": {
+  "src": "c08969a5d7",
+  "en": "{c18}...It's funny, isn't it? Please, laugh."
+ },
+ "s175:104": {
+  "src": "0f0ce3b7b8",
+  "en": "{c23.k26}..."
+ },
+ "s175:105": {
+  "src": "d9e6065add",
+  "en": "So please don't look so pained."
+ },
+ "s175:106": {
+  "src": "a2a275978d",
+  "en": "{c19}Senpai, you're... kind. And that's why you make me suffer."
+ },
+ "s175:107": {
+  "src": "9ecd5b1eeb",
+  "en": "{c18}I'm a fool, so if I think there's even the slightest hope..."
+ },
+ "s175:108": {
+  "src": "8e0a222eec",
+  "en": "I get the wrong idea. Even when I know it isn't so, I cling to it."
+ },
+ "s175:109": {
+  "src": "d221446ff2",
+  "en": "Even if I could be happy by giving up on you--"
+ },
+ "s175:110": {
+  "src": "258d535340",
+  "en": "I'd rather go on loving you, and be unhappy."
+ },
+ "s175:111": {
+  "src": "13575586fd",
+  "en": "...No..."
+ },
+ "s175:112": {
+  "src": "a40d277244",
+  "en": "It won't turn out like your dream."
+ },
+ "s175:113": {
+  "src": "b304fb8226",
+  "en": "Let's think about surviving."
+ },
+ "s175:114": {
+  "src": "58153dedc9",
+  "en": "--You're right. That's right, I... made you a promise."
+ },
+ "s175:115": {
+  "src": "18612add3f",
+  "en": "I won't die. The end won't come. What a fool... I am..."
+ },
+ "s175:116": {
+  "src": "7cfaa82ccd",
+  "en": "...I'm sorry for troubling you, Senpai."
+ },
+ "s175:117": {
+  "src": "88d5b571d5",
+  "en": "Please forget about tonight. Think of it as a strange dream you had."
+ },
+ "s175:118": {
+  "src": "b4af2f8ee2",
+  "en": "I've never thought about you like that, {c23.k26}..."
+ },
+ "s175:119": {
+  "src": "e8c31bf3f9",
+  "en": "...You... haven't, have you?"
+ },
+ "s175:120": {
+  "src": "41167741b8",
+  "en": "I'm sorry for blurting out nothing but strange things."
+ },
+ "s175:121": {
+  "src": "1ec60eab47",
+  "en": "{c23.k26}!"
+ },
+ "s175:122": {
+  "src": "dbf30482fa",
+  "en": "{c19}I suppose not. It's only natural that you'd be fed up with me."
+ },
+ "s175:123": {
+  "src": "c1e166f249",
+  "en": "...I'll go and cool my head."
+ },
+ "s175:124": {
+  "src": "e63d93ef06",
+  "en": "Only, please allow me just this: to be by your side and protect you."
+ },
+ "s175:125": {
+  "src": "1ec60eab47",
+  "en": "{c23.k26}!"
+ },
+ "s175:126": {
+  "src": "62880ed31d",
+  "en": "I see... Of... course. I knew it."
+ },
+ "s175:127": {
+  "src": "6f08ac5f9d",
+  "en": "I knew it all along, too."
+ },
+ "s175:128": {
+  "src": "01ddd76e62",
+  "en": "...{c23.k26}?"
+ },
+ "s175:129": {
+  "src": "ee270c79ec",
+  "en": "Please don't look so sad."
+ },
+ "s175:130": {
+  "src": "dd068bd9d4",
+  "en": "You haven't done anything wrong."
+ },
+ "s175:131": {
+  "src": "ab2d453dd2",
+  "en": "People are free to feel as they do. {c18}--I'm sure it's better this way."
+ },
+ "s175:132": {
+  "src": "ff87611ba9",
+  "en": "...Wait, {c23.k26}!"
+ },
+ "s175:133": {
+  "src": "6af640758e",
+  "en": "I'm sorry. Could we... leave it at that for today?"
+ },
+ "s175:134": {
+  "src": "c0fd877439",
+  "en": "Tomorrow-- By tomorrow, I'll have pulled myself together."
+ },
+ "s175:135": {
+  "src": "6ec10a716b",
+  "en": "I'll do my duty properly, as one of the {w480}..."
+ },
+ "s175:136": {
+  "src": "6af640758e",
+  "en": "I'm sorry. Could we... leave it at that for today?"
+ },
+ "s175:137": {
+  "src": "c0fd877439",
+  "en": "Tomorrow-- By tomorrow, I'll have pulled myself together."
+ },
+ "s175:138": {
+  "src": "6ec10a716b",
+  "en": "I'll do my duty properly, as one of the {w480}..."
+ }
+}

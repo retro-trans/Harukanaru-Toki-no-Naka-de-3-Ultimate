@@ -1,0 +1,722 @@
+{
+ "s364:0": {
+  "src": "26b98c9a2f",
+  "en": "You're like me... {c23.k22} left you behind."
+ },
+ "s364:1": {
+  "src": "7ddf63b007",
+  "en": "It's wrong to forget {c23.k22}!"
+ },
+ "s364:2": {
+  "src": "2f482792cd",
+  "en": "He doesn't remember anything. I have to seal him."
+ },
+ "s364:3": {
+  "src": "7c87e3e5ee",
+  "en": "Huh...?"
+ },
+ "s364:4": {
+  "src": "8f71040ffb",
+  "en": "A storm, all of a sudden... Don't tell me..."
+ },
+ "s364:5": {
+  "src": "ee942f3aef",
+  "en": "{c23.k22}... {c23.k40}, {c23.k41}, where are you all going, and leaving me behind...?"
+ },
+ "s364:6": {
+  "src": "7ef5e55edb",
+  "en": "{c18}Where have you gone? I would surely lead you to {w46}, to the capital. {c19}"
+ },
+ "s364:7": {
+  "src": "0b3433521d",
+  "en": "So this storm really was your doing, {c23.k36}..."
+ },
+ "s364:8": {
+  "src": "895a7776ae",
+  "en": "You know of me? Who are you?"
+ },
+ "s364:9": {
+  "src": "a25ee70a89",
+  "en": "This child... Is he a child of the {w244}? He doesn't look like just a child..."
+ },
+ "s364:10": {
+  "src": "1ff0f5525e",
+  "en": "Who are you? Why are you on the {w285} of the {w244}?"
+ },
+ "s364:11": {
+  "src": "abf2347dfd",
+  "en": "You ask my name, warrior woman of the {w245}?"
+ },
+ "s364:12": {
+  "src": "5b4b25799a",
+  "en": "Then give your own name first."
+ },
+ "s364:13": {
+  "src": "f98805fa55",
+  "en": "I'm {c21}. {c20} {c21}... the {w477}."
+ },
+ "s364:14": {
+  "src": "d8148c2025",
+  "en": "I see... So you are the {w479} of the {w245}."
+ },
+ "s364:15": {
+  "src": "98fe639b4a",
+  "en": "I entered the Buddha's gate, and took the name Joukai, but it no longer suits me."
+ },
+ "s364:16": {
+  "src": "8138035290",
+  "en": "I am of the line of {w368}, great-grandson of {w367}, and the son of Taira no Tadamori."
+ },
+ "s364:17": {
+  "src": "7fe4f6367f",
+  "en": "I am the former Chancellor, Taira no Ason Kiyomori."
+ },
+ "s364:18": {
+  "src": "966793e091",
+  "en": "You are the one who would seal and destroy my clan, who were to be undying. The {w477}!"
+ },
+ "s364:19": {
+  "src": "a7411e12df",
+  "en": "I don't hate the {w244}. But I can't just leave this war and the {w30} alone."
+ },
+ "s364:20": {
+  "src": "f972164b24",
+  "en": "Do not grow conceited, only because you have the protection of {w473}."
+ },
+ "s364:21": {
+  "src": "1171733413",
+  "en": "My clan has the boundless power of the {w30}, drawn from the {w475}."
+ },
+ "s364:22": {
+  "src": "6649dbdf14",
+  "en": "You shall pay for your crimes against my clan with your agony!"
+ },
+ "s364:23": {
+  "src": "7e83e475d8",
+  "en": "{c23.k36}. I can't let you defeat me now."
+ },
+ "s364:24": {
+  "src": "235b8c9acb",
+  "en": "(I made a promise to {c23.k22}. There's something that I have to do when I get home.)"
+ },
+ "s364:25": {
+  "src": "3a4e92534c",
+  "en": "({c23.k22} isn't here... But that's exactly why--)"
+ },
+ "s364:26": {
+  "src": "77f29fee91",
+  "en": "I'm going to fight. For myself."
+ },
+ "s364:27": {
+  "src": "9f1be6d241",
+  "en": "Hahahahaha! Is this all the power of the {w479} of the {w245}?"
+ },
+ "s364:28": {
+  "src": "891075e2ae",
+  "en": "--Ngh! Isn't our strength enough to beat {c23.k36}?!"
+ },
+ "s364:29": {
+  "src": "312e52e842",
+  "en": "How dare you make my clan suffer so bitterly?"
+ },
+ "s364:30": {
+  "src": "ecc7df47d3",
+  "en": "I shall make you an {w30}, and torment you for all eternity."
+ },
+ "s364:31": {
+  "src": "3b619ac7a7",
+  "en": "Impossible!! Are you saying that I... that I have been beaten?!"
+ },
+ "s364:32": {
+  "src": "617f86337e",
+  "en": "{c23.k36}... I'm going to seal you."
+ },
+ "s364:33": {
+  "src": "32747d36da",
+  "en": "I will not accept it. The {w244} must not perish."
+ },
+ "s364:34": {
+  "src": "c553414a1b",
+  "en": "Until I have shown {c23.k40} and {c23.k41} the capital once more, I cannot perish!"
+ },
+ "s364:35": {
+  "src": "c9f99a6e8f",
+  "en": "{c23.k22}, {c23.k22}! Where have you gone?! You do not fight beside your father..."
+ },
+ "s364:36": {
+  "src": "63fbe30f71",
+  "en": "Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s364:37": {
+  "src": "9547a4556b",
+  "en": "Seal this being!"
+ },
+ "s364:38": {
+  "src": "98be25840f",
+  "en": "Uwaaaaaah!"
+ },
+ "s364:39": {
+  "src": "720061202e",
+  "en": "Forgive me... everyone... My power was not enough... I could not restore the clan..."
+ },
+ "s364:40": {
+  "src": "b9e71aaf87",
+  "en": "I sealed him, but that's {c23.k36}'s voice...?"
+ },
+ "s364:41": {
+  "src": "91973fb79c",
+  "en": "It's all right. {c23.k36} was sealed."
+ },
+ "s364:42": {
+  "src": "533cc03a7d",
+  "en": "I think... he was so strongly attached to this world that only his voice was left behind."
+ },
+ "s364:43": {
+  "src": "5e074e28c8",
+  "en": "Even though he was sealed... he left his voice behind."
+ },
+ "s364:44": {
+  "src": "e60469671e",
+  "en": "I don't want to destroy the {w244}. I only want to end the war."
+ },
+ "s364:45": {
+  "src": "b4e567cbbb",
+  "en": "This war won't end until you, the {w244}, give back the {w263}."
+ },
+ "s364:46": {
+  "src": "45cc6baeab",
+  "en": "So--"
+ },
+ "s364:47": {
+  "src": "4c051589b4",
+  "en": "You fool! The {w263} are not here!"
+ },
+ "s364:48": {
+  "src": "3e3145743c",
+  "en": "{c18}...They disappeared, with {c23.k40}, {c23.k41}, and {c23.k22}... From {w55}."
+ },
+ "s364:49": {
+  "src": "45c231aaa8",
+  "en": "They disappeared...? So {w249} got away."
+ },
+ "s364:50": {
+  "src": "3f5019a3c4",
+  "en": "Impossible! That {c23.k22} would never go, and leave me behind..."
+ },
+ "s364:51": {
+  "src": "00be8ac803",
+  "en": "That dutiful son, who came back even from the {w410}, and made his father so happy..."
+ },
+ "s364:52": {
+  "src": "87c8397c60",
+  "en": "{w479} of the {w245}! Did you not seal him?!"
+ },
+ "s364:53": {
+  "src": "b54dd744b3",
+  "en": "No! I didn't seal him."
+ },
+ "s364:54": {
+  "src": "6b7063c2b1",
+  "en": "Then why is {c23.k22} not here now?!"
+ },
+ "s364:55": {
+  "src": "8f4f7d92f1",
+  "en": "Why does he not help me restore the clan?!"
+ },
+ "s364:56": {
+  "src": "bc8d8caf22",
+  "en": "({c23.k36} needed {c23.k22}, too. So very much...)"
+ },
+ "s364:57": {
+  "src": "e02d1ce231",
+  "en": "(And he lived up to that, even though he wasn't the real {w409}... And then--)"
+ },
+ "s364:58": {
+  "src": "0705fc137c",
+  "en": "{c23.k36}, you're..."
+ },
+ "s364:59": {
+  "src": "16350e67f9",
+  "en": "I am... the same, you say? As you?"
+ },
+ "s364:60": {
+  "src": "51616505c2",
+  "en": "Your {w408}-- {c23.k22} was fighting to protect the {w244}."
+ },
+ "s364:61": {
+  "src": "29e0a85fa8",
+  "en": "I'm sure that at this very moment, too, he's doing all he can for the people of the {w244}..."
+ },
+ "s364:62": {
+  "src": "ea8a94ace8",
+  "en": "That's why he disappeared. And left me behind... and you."
+ },
+ "s364:63": {
+  "src": "85095daec5",
+  "en": "You say that {c23.k22} abandoned me for the sake of the clan...?"
+ },
+ "s364:64": {
+  "src": "1d9d2c89df",
+  "en": "He didn't abandon us... We couldn't go with {c23.k22}."
+ },
+ "s364:65": {
+  "src": "5f37f38b89",
+  "en": "I couldn't throw away my friends. And what you couldn't throw away was..."
+ },
+ "s364:66": {
+  "src": "a70923a740",
+  "en": "You say that my dream of restoring the {w244} tore {c23.k22} away from me?"
+ },
+ "s364:67": {
+  "src": "f7ab1ae849",
+  "en": "Maybe what I've done, and what you've done..."
+ },
+ "s364:68": {
+  "src": "c9e34b0313",
+  "en": "only got in the way of {c23.k22}'s wish."
+ },
+ "s364:69": {
+  "src": "7e15fd7232",
+  "en": "Our wishes had come to be different from {c23.k22}'s."
+ },
+ "s364:70": {
+  "src": "784f8fc830",
+  "en": "The one who's led the {w244} and fought until now isn't {w409}."
+ },
+ "s364:71": {
+  "src": "b203163c69",
+  "en": "He's {c23.k22}, my childhood friend. {w1}."
+ },
+ "s364:72": {
+  "src": "633035a386",
+  "en": "You mouthed fine words, saying that you wished to end the war..."
+ },
+ "s364:73": {
+  "src": "fc17447cc8",
+  "en": "And in the end, you only wanted to seal me, {c23.k21}!"
+ },
+ "s364:74": {
+  "src": "c9c785b2c5",
+  "en": "Do not think that you can seal my undying power so easily."
+ },
+ "s364:75": {
+  "src": "da1f321fe2",
+  "en": "(If {c23.k36} stays, I'm sure that he'll get in {c23.k22}'s way...)"
+ },
+ "s364:76": {
+  "src": "6abfe086b7",
+  "en": "({c23.k22} may not want me to, but... I'm going to stop {c23.k36}--)"
+ },
+ "s364:77": {
+  "src": "e6d70fc19b",
+  "en": "Masaomi...? Who... is that...?"
+ },
+ "s364:78": {
+  "src": "474c06bf75",
+  "en": "I know no such person. I know... no such person."
+ },
+ "s364:79": {
+  "src": "d1eb2cc676",
+  "en": "That can't be. {w249} of the {w244} is {c23.k22}."
+ },
+ "s364:80": {
+  "src": "4d4f2560c5",
+  "en": "Do I look that much like this {w408} guy?"
+ },
+ "s364:82": {
+  "src": "f32140b68b",
+  "en": "...I've told you over and over, but I'm not {w408}."
+ },
+ "s364:83": {
+  "src": "d8121eb7db",
+  "en": "...Masa...omi...?"
+ },
+ "s364:84": {
+  "src": "d7dc6e300f",
+  "en": "You say that he... was not {w408}...?"
+ },
+ "s364:85": {
+  "src": "94f9ea7fdd",
+  "en": "He's {c23.k22}..."
+ },
+ "s364:86": {
+  "src": "604be9f02c",
+  "en": "{c23.k22} knew that he'd lose if he fought the {w245}, and he fought for the {w244}."
+ },
+ "s364:87": {
+  "src": "f069c7c119",
+  "en": "Do not lie! Why would one who is not even of the clan side with the {w244}?"
+ },
+ "s364:88": {
+  "src": "247d662be0",
+  "en": "No one would fight for the {w244} when he believed that he would lose."
+ },
+ "s364:89": {
+  "src": "3410a98854",
+  "en": "I don't know the truth, either-- what {c23.k22} really felt."
+ },
+ "s364:90": {
+  "src": "7724a4f343",
+  "en": "But I think that {c23.k22} must've had something that he didn't want to lose, too."
+ },
+ "s364:91": {
+  "src": "933b3d5c2d",
+  "en": "I think that he wanted to protect everyone..."
+ },
+ "s364:92": {
+  "src": "a1d46f8738",
+  "en": "To protect everyone...? That is just what {w408} would think of..."
+ },
+ "s364:93": {
+  "src": "c0d3477633",
+  "en": "Then we can't guarantee the safety of the ones who don't fight... the emperor, and the {w41}s."
+ },
+ "s364:94": {
+  "src": "e740e6ff9c",
+  "en": "How kind you are, {c23.k22}."
+ },
+ "s364:95": {
+  "src": "9b3969be68",
+  "en": "So...? If you say that, you must have some other way, Arikawa."
+ },
+ "s364:96": {
+  "src": "00a7ba9f22",
+  "en": "Yeah, I do. Listen..."
+ },
+ "s364:97": {
+  "src": "36e5446cd1",
+  "en": "I see... So he was not {w408}."
+ },
+ "s364:98": {
+  "src": "f17e8713ac",
+  "en": "{w408} was still down in the {w410}, then..."
+ },
+ "s364:99": {
+  "src": "4a58814f54",
+  "en": "{c18}No, {w408} was not like me. He sought the Buddha's way, and did many good deeds..."
+ },
+ "s364:100": {
+  "src": "1ed31b14f6",
+  "en": "He must have gone on to the Pure Land..."
+ },
+ "s364:101": {
+  "src": "e31ce7c0a8",
+  "en": "So you remembered. Your son... and {c23.k22}."
+ },
+ "s364:102": {
+  "src": "638107a43a",
+  "en": "Yes. Why could I not remember him?"
+ },
+ "s364:103": {
+  "src": "a80bce2891",
+  "en": "I could never have mistaken him..."
+ },
+ "s364:104": {
+  "src": "ef534ce4d3",
+  "en": "...So this is what it truly is to be undying. The end of an eternal life."
+ },
+ "s364:105": {
+  "src": "f333edd334",
+  "en": "I had already lost my life long ago."
+ },
+ "s364:106": {
+  "src": "4a7428499d",
+  "en": "{c18}I am broken, and yet there is nowhere for me to vanish to."
+ },
+ "s364:107": {
+  "src": "841c40147a",
+  "en": "If you wish to be cleansed... I'll seal you."
+ },
+ "s364:108": {
+  "src": "51c1960dc5",
+  "en": "That's what the power of the {w477} is for."
+ },
+ "s364:109": {
+  "src": "bf5dc19e0c",
+  "en": "You will cleanse me...?"
+ },
+ "s364:110": {
+  "src": "597564d32c",
+  "en": "{c18}If you can... seal me, and send me to {w408}-- I beg you."
+ },
+ "s364:111": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s364:112": {
+  "src": "3f30bfb2a7",
+  "en": "({c23.k22}, this person who turned down your help... I'll do it in your place...)"
+ },
+ "s364:113": {
+  "src": "7d131e69de",
+  "en": "Come around, voice of Heaven..."
+ },
+ "s364:114": {
+  "src": "05b761f89f",
+  "en": "{c23.k21}, there is one more wish that I would have you hear."
+ },
+ "s364:115": {
+  "src": "672f4c510b",
+  "en": "When you meet Masaomi, I want you to tell him something."
+ },
+ "s364:116": {
+  "src": "0c431bf7ba",
+  "en": "Resound, voice of Earth..."
+ },
+ "s364:117": {
+  "src": "e42f252cca",
+  "en": "\"Forgive me for never having noticed your feelings until now.\""
+ },
+ "s364:118": {
+  "src": "fcf88973af",
+  "en": "Seal... this being."
+ },
+ "s364:119": {
+  "src": "4551654010",
+  "en": "\"...I cannot thank you enough for all that you did for the clan, my last son.\""
+ },
+ "s364:120": {
+  "src": "2f2939e78a",
+  "en": "{c23.k22}... {c23.k36} cared about you, too..."
+ },
+ "s364:121": {
+  "src": "f1bad62dfe",
+  "en": "But... I may not be able to tell you what he just said."
+ },
+ "s364:122": {
+  "src": "9cd882b524",
+  "en": "{c23.k22} isn't here."
+ },
+ "s364:123": {
+  "src": "204a9a79f9",
+  "en": "He's gone somewhere far away, where my voice can't reach him."
+ },
+ "s364:124": {
+  "src": "9394274291",
+  "en": "{c23.k21}? Are you crying?"
+ },
+ "s364:125": {
+  "src": "a76e9ae8f1",
+  "en": "No... It's just..."
+ },
+ "s364:126": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s364:127": {
+  "src": "3fb330cb3d",
+  "en": "I'm sorry. It's just..."
+ },
+ "s364:128": {
+  "src": "a9ab04a786",
+  "en": "I only thought that to feel something so strongly is painful... and a little scary."
+ },
+ "s364:129": {
+  "src": "926e6df6bd",
+  "en": "{c23.k21}... But your feelings are precious."
+ },
+ "s364:130": {
+  "src": "011e0fd636",
+  "en": "The {w479} has sealed the {w30}, and set the {w471} of the {w475} in order."
+ },
+ "s364:131": {
+  "src": "b5e41b72f7",
+  "en": "The world is in harmony. My power is full."
+ },
+ "s364:132": {
+  "src": "2ca0a64834",
+  "en": "Your power is full...?"
+ },
+ "s364:133": {
+  "src": "aa0ca0d1d3",
+  "en": "Yes. You sealed many {w30}, {c23.k21}, and set the energies of the {w471} in order."
+ },
+ "s364:134": {
+  "src": "bdcb16f137",
+  "en": "Now, I may be able to open the way to the gap between the ages."
+ },
+ "s364:135": {
+  "src": "914e07320f",
+  "en": "{c23.k21}, I can send you home to your own world, too."
+ },
+ "s364:136": {
+  "src": "bcfa90a8fa",
+  "en": "I see. Congratulations, {c23.k31}. But..."
+ },
+ "s364:137": {
+  "src": "15cb2346ec",
+  "en": "You mean {c23.k22}... don't you? It's true that we can't just go home by ourselves."
+ },
+ "s364:138": {
+  "src": "273b00506a",
+  "en": "But you were fighting to go home to your own world, weren't you?"
+ },
+ "s364:139": {
+  "src": "d090215627",
+  "en": "I understand that you're worried about {c23.k22}, but..."
+ },
+ "s364:140": {
+  "src": "8d728c438b",
+  "en": "Where is he now, and what is he doing...?"
+ },
+ "s364:141": {
+  "src": "31d7190b49",
+  "en": "Even if we wanted to look for him, we don't have a single clue."
+ },
+ "s364:142": {
+  "src": "adb38888f1",
+  "en": "You can't keep waiting forever, either."
+ },
+ "s364:143": {
+  "src": "ad6e1727c4",
+  "en": "You're... right. I can't keep waiting forever..."
+ },
+ "s364:144": {
+  "src": "8f16a0b873",
+  "en": "(If only I'd asked {c23.k22} where he was going, in the dream last night...)"
+ },
+ "s364:145": {
+  "src": "1d22ce748b",
+  "en": "(No, right at the start, when we were being swept through the gap between the ages--)"
+ },
+ "s364:146": {
+  "src": "42a50bff30",
+  "en": "(If I'd caught {c23.k22}'s hand, it wouldn't have turned out like this...)"
+ },
+ "s364:147": {
+  "src": "bd1e986efc",
+  "en": "(I mustn't think about that.)"
+ },
+ "s364:148": {
+  "src": "427c850558",
+  "en": "(However much I regret it, I can't do that moment over...)"
+ },
+ "s364:149": {
+  "src": "f0ec9a6f28",
+  "en": "(And {c23.k22} has already chosen. To go with the people of the {w244}.)"
+ },
+ "s364:150": {
+  "src": "c2458bbc75",
+  "en": "({c23.k22}'s resolve... will never change.)"
+ },
+ "s364:151": {
+  "src": "5f61657bc5",
+  "en": "(I'm sure that he won't come back until he's taken the people of the {w244} to a peaceful place.)"
+ },
+ "s364:152": {
+  "src": "bd1e986efc",
+  "en": "(I mustn't think about that.)"
+ },
+ "s364:153": {
+  "src": "427c850558",
+  "en": "(However much I regret it, I can't do that moment over...)"
+ },
+ "s364:154": {
+  "src": "66f6f133e3",
+  "en": "(I don't even know where he is now...)"
+ },
+ "s364:155": {
+  "src": "6cc44d26fa",
+  "en": "(And there's no promise that I'll see him in a dream again...)"
+ },
+ "s364:156": {
+  "src": "9fcaaf4f1d",
+  "en": "I may never see him again... ...{c23.k22}..."
+ },
+ "s364:157": {
+  "src": "c8d5c7bae8",
+  "en": "(...Until now, I'd never really thought about parting from {c23.k22}...)"
+ },
+ "s364:158": {
+  "src": "59c31757b3",
+  "en": "(And yet people... are parted so easily, by just a little accident...)"
+ },
+ "s364:159": {
+  "src": "d120e0fde8",
+  "en": "I'm sure that I won't forget it from now on, either. There's no way that I could."
+ },
+ "s364:160": {
+  "src": "497db000a0",
+  "en": "{c23.k22}..."
+ },
+ "s364:161": {
+  "src": "6c9e2ee088",
+  "en": "{c18}I'm sorry... I don't like to be clingy. {c19}"
+ },
+ "s364:162": {
+  "src": "8914d7be00",
+  "en": "Thanks."
+ },
+ "s364:163": {
+  "src": "d523d43479",
+  "en": "({c23.k22}, me... too. --I'll never forget, either.)"
+ },
+ "s364:164": {
+  "src": "c76f8a7d8b",
+  "en": "I'm... going home to our own world."
+ },
+ "s364:165": {
+  "src": "fd39de2a5b",
+  "en": "Are you really sure?"
+ },
+ "s364:166": {
+  "src": "e246249a56",
+  "en": "I have a feeling that {c23.k22} wouldn't be happy if I kept waiting here."
+ },
+ "s364:167": {
+  "src": "435074c8f7",
+  "en": "So let's go home first, {c23.k26}."
+ },
+ "s364:168": {
+  "src": "9a51eaeb8e",
+  "en": "...All right."
+ },
+ "s364:169": {
+  "src": "367297d89c",
+  "en": "{c23.k31}, besides going home to our own world, will you listen to one more wish?"
+ },
+ "s364:170": {
+  "src": "531a862cb1",
+  "en": "Of course."
+ },
+ "s364:171": {
+  "src": "f7c7d25b79",
+  "en": "If {c23.k22} ever wishes to go home to our own world,"
+ },
+ "s364:172": {
+  "src": "95b9bd90ff",
+  "en": "I want you to send {c23.k22} home then."
+ },
+ "s364:173": {
+  "src": "0f2c872861",
+  "en": "Is it enough to send {c23.k22} home only if he wishes for it?"
+ },
+ "s364:174": {
+  "src": "c5b8c2add7",
+  "en": "...That is your wish, {c23.k21}."
+ },
+ "s364:175": {
+  "src": "53b8255e48",
+  "en": "Are you really sure? What if {c23.k22} doesn't wish for it...?"
+ },
+ "s364:176": {
+  "src": "108aebdadd",
+  "en": "If he doesn't... I'm sure that {c23.k22} has a reason why he can't go home."
+ },
+ "s364:177": {
+  "src": "51d37e9c9c",
+  "en": "A reason why he mustn't. So it's enough to do it only if {c23.k22} wishes for it."
+ },
+ "s364:178": {
+  "src": "7d9ee6d1fd",
+  "en": "Even so, our feelings... won't change. Not {c23.k22}'s... and not mine..."
+ },
+ "s364:179": {
+  "src": "45b332ace6",
+  "en": "I understand, {c23.k21}. The bond between you two is strong."
+ },
+ "s364:180": {
+  "src": "7b4ebc5e56",
+  "en": "Yeah! So please, {c23.k31}--"
+ }
+}

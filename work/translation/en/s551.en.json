@@ -1,0 +1,374 @@
+{
+ "s551:0": {
+  "src": "c4c57ebc58",
+  "en": "You can deepen your ties with the {w501} here in {w46}."
+ },
+ "s551:1": {
+  "src": "9aedb6f3c6",
+  "en": "Really?"
+ },
+ "s551:2": {
+  "src": "9fe4546361",
+  "en": "You can see {c23.k23}'s work at {w59}."
+ },
+ "s551:3": {
+  "src": "f1267bc50d",
+  "en": "I see that it is good if your bond has deepened by then."
+ },
+ "s551:4": {
+  "src": "f702045ce9",
+  "en": "I see. Thank you, {c23.k31}."
+ },
+ "s551:5": {
+  "src": "05a9cdf621",
+  "en": "But... now, the ties between {c23.k23} and the {w479} have grown distant."
+ },
+ "s551:6": {
+  "src": "2bcbc0e30e",
+  "en": "It's true... At first, {c23.k23} was against you fighting with us, wasn't he?"
+ },
+ "s551:7": {
+  "src": "e4dc0a5d90",
+  "en": "If you do not fight together at the {w51}, you cannot deepen your ties with the {w501} in {w46}."
+ },
+ "s551:8": {
+  "src": "33a3b582a0",
+  "en": "So that's what it was. Thank you for telling me, {c23.k31}."
+ },
+ "s551:9": {
+  "src": "3a268b244e",
+  "en": "Here, your ties with the {w501} are distant... It may be... no use."
+ },
+ "s551:10": {
+  "src": "ccf98918c5",
+  "en": "In this time and space, the ties between the {w501} and the {w479} are thin. It may be too late now."
+ },
+ "s551:11": {
+  "src": "d6f31c6e7a",
+  "en": "Did she have to deepen her ties with {c23.k23} from earlier on?"
+ },
+ "s551:12": {
+  "src": "fc5c0e0360",
+  "en": "(Earlier... I may have to go back to {w46} in the spring.)"
+ },
+ "s551:13": {
+  "src": "9b18e5b84e",
+  "en": "To deepen your ties with the {w501}, the {w51} matters, too."
+ },
+ "s551:14": {
+  "src": "fa9bf17d1a",
+  "en": "If you did not fight beside {c23.k23}, your ties will not deepen."
+ },
+ "s551:15": {
+  "src": "c2af3dae97",
+  "en": "To deepen your ties with the {w501}, your choice at the {w51} matters, too."
+ },
+ "s551:16": {
+  "src": "63f55fa93e",
+  "en": "You must have fought the {w244} general together with {c23.k23}."
+ },
+ "s551:17": {
+  "src": "21159a3611",
+  "en": "I see. Thank you for telling me, {c23.k31}."
+ },
+ "s551:18": {
+  "src": "6246ca8ac5",
+  "en": "And you mustn't forget to raise your bond with him, either."
+ },
+ "s551:19": {
+  "src": "31568b7de5",
+  "en": "Yes. If you have not seen {c23.k23}'s work, you cannot deepen your ties."
+ },
+ "s551:20": {
+  "src": "f7e236dab1",
+  "en": "Yes. If you have not seen {c23.k23}'s work, you cannot deepen your ties with him."
+ },
+ "s551:21": {
+  "src": "4ddb6b1b32",
+  "en": "({c23.k23}'s work, huh...? I'll check the Notes later.)"
+ },
+ "s551:22": {
+  "src": "90f0c3cc7f",
+  "en": "...In this time and space, your ties with the {w501} are thin. It may be too late now."
+ },
+ "s551:23": {
+  "src": "8649935fc2",
+  "en": "Before you came here, at the {w49} in the autumn, there seems to be something that concerns your ties."
+ },
+ "s551:24": {
+  "src": "ae31a44888",
+  "en": "I see. I just have to go back to the {w49}, right?"
+ },
+ "s551:25": {
+  "src": "8e7f392bb1",
+  "en": "Wait, {c23.k21}. That alone may not be enough."
+ },
+ "s551:26": {
+  "src": "c08914c54c",
+  "en": "Is there something else that gets in the way?"
+ },
+ "s551:27": {
+  "src": "7dc8dfe5ec",
+  "en": "In the summer... I see a fate where you joined forces in {w48} with one who becomes the {w479}'s enemy..."
+ },
+ "s551:28": {
+  "src": "dceabd4bef",
+  "en": "(One who becomes my enemy... Does he mean {c23.k33}?)"
+ },
+ "s551:29": {
+  "src": "5599031743",
+  "en": "That may be a bad influence on the stars of the {w479} and the {w501}."
+ },
+ "s551:30": {
+  "src": "76ac9948b3",
+  "en": "(Maybe I shouldn't have beaten the {w30} together with {c23.k33}...)"
+ },
+ "s551:31": {
+  "src": "3bf777d918",
+  "en": "That helps. Thank you, {c23.k31}."
+ },
+ "s551:32": {
+  "src": "5d31b5fc1c",
+  "en": "I see. I just have to go back to the {w49}, right? Thank you, {c23.k31}."
+ },
+ "s551:33": {
+  "src": "975ac6fd17",
+  "en": "In this time and space, it seems that you cannot deepen your ties with the {w501} any more than now..."
+ },
+ "s551:34": {
+  "src": "63b7671d97",
+  "en": "That is in a fate much, much further on."
+ },
+ "s551:35": {
+  "src": "faa6e4c1e9",
+  "en": "How far is \"much further on\"?"
+ },
+ "s551:36": {
+  "src": "ebc270c68b",
+  "en": "{c18}Wait... a moment... {c19}"
+ },
+ "s551:37": {
+  "src": "893a8fc35a",
+  "en": "I saw it. It is in the autumn... at the {w49}."
+ },
+ "s551:38": {
+  "src": "e7dbba650f",
+  "en": "A fate much further on, huh...? Isn't there any hint?"
+ },
+ "s551:39": {
+  "src": "180dd32ed4",
+  "en": "I see. I'm looking forward to it."
+ },
+ "s551:40": {
+  "src": "21ed297258",
+  "en": "Hehe, you mustn't let your guard down too much."
+ },
+ "s551:41": {
+  "src": "951b656d06",
+  "en": "Yes, you must not have anything to do with one who becomes the {w479}'s enemy."
+ },
+ "s551:42": {
+  "src": "9eec3dc4da",
+  "en": "Your stars with the {w501} may turn bad."
+ },
+ "s551:43": {
+  "src": "19b2d436e2",
+  "en": "Yes, if you become deeply involved with one who becomes the {w479}'s enemy,"
+ },
+ "s551:44": {
+  "src": "3b79567f45",
+  "en": "it may have a bad influence on your fate with the {w501}."
+ },
+ "s551:45": {
+  "src": "01350bb624",
+  "en": "One who becomes your enemy... Is it someone of the {w244}?"
+ },
+ "s551:46": {
+  "src": "d5f00d36ea",
+  "en": "(Someone of the {w244}...? Does he mean {c23.k33}, I wonder?)"
+ },
+ "s551:47": {
+  "src": "557cbf5cca",
+  "en": "Thank you for warning me, {c23.k31}."
+ },
+ "s551:48": {
+  "src": "06cdc401b5",
+  "en": "In this time and space, it seems that you cannot deepen your ties any more than now."
+ },
+ "s551:49": {
+  "src": "4434fc94c8",
+  "en": "That is in a fate much, much further on."
+ },
+ "s551:50": {
+  "src": "7baa6cd910",
+  "en": "If you go on along this fate, I am sure that you will come closer to {c23.k21}'s wish."
+ },
+ "s551:51": {
+  "src": "a0527a01d4",
+  "en": "{c23.k21}... Here, your ties with the {w501}... are thin."
+ },
+ "s551:52": {
+  "src": "4a96f45a98",
+  "en": "You may not be able to deepen them any more than now."
+ },
+ "s551:53": {
+  "src": "c3da232352",
+  "en": "{c23.k21}, I want you to listen calmly."
+ },
+ "s551:54": {
+  "src": "c438803b5d",
+  "en": "In this fate, your ties with the {w501} are thin. It may be too late now."
+ },
+ "s551:55": {
+  "src": "e18b5caa45",
+  "en": "I see..."
+ },
+ "s551:56": {
+  "src": "17d4c4727b",
+  "en": "{c23.k21}, don't give up. Hey, isn't there some way?"
+ },
+ "s551:57": {
+  "src": "4127780baa",
+  "en": "Listen well. The fate where your ties with the {w501} deepen is very far away."
+ },
+ "s551:58": {
+  "src": "a5933c5e51",
+  "en": "There are two things that you have to do in {w46}, in the spring."
+ },
+ "s551:59": {
+  "src": "b2720624a5",
+  "en": "To meet the {w502}, and to cross time and space, and see the cherry blossoms."
+ },
+ "s551:60": {
+  "src": "5e12ebcfa2",
+  "en": "Both are at {w66}, in {w46}... That is what I see."
+ },
+ "s551:61": {
+  "src": "1711d9838e",
+  "en": "It lies at the end of a very tangled fate. So I want you to listen well."
+ },
+ "s551:62": {
+  "src": "430189efb5",
+  "en": "First, you have to do two things."
+ },
+ "s551:63": {
+  "src": "f980a45bcf",
+  "en": "To meet the {w502} in {w46} in the spring, and to cross time and space, and see the cherry blossoms."
+ },
+ "s551:64": {
+  "src": "c6783517ae",
+  "en": "There is a sign of both of them at {w66}."
+ },
+ "s551:65": {
+  "src": "93363d5770",
+  "en": "(I can check how to meet the {w502}... {c23.k24}, in the Notes, right?)"
+ },
+ "s551:66": {
+  "src": "c6f5978634",
+  "en": "If you do both, a new fate will open in the battle at {w52}."
+ },
+ "s551:67": {
+  "src": "50fe3288fb",
+  "en": "I see that if you meet both conditions, the fate of the battle at {w52} will change."
+ },
+ "s551:68": {
+  "src": "93d037cc1b",
+  "en": "And I just have to go on along that fate, right? Thank you, {c23.k31}."
+ },
+ "s551:69": {
+  "src": "7046982819",
+  "en": "{c23.k21}, be glad. I see that your ties with the {w501} will deepen here in {w528}."
+ },
+ "s551:70": {
+  "src": "6cd8d8d8ed",
+  "en": "Really?! I'm happy."
+ },
+ "s551:71": {
+  "src": "4510f75827",
+  "en": "Hehe, I'm glad for you."
+ },
+ "s551:72": {
+  "src": "111b6bd2eb",
+  "en": "But if you get along too well with the others..."
+ },
+ "s551:73": {
+  "src": "8b482cf980",
+  "en": "you may not be able to grow close to {c23.k23}, so be careful."
+ },
+ "s551:74": {
+  "src": "016f168bf0",
+  "en": "Ahaha, you're right. I'll be careful."
+ },
+ "s551:75": {
+  "src": "ed95b8bcd6",
+  "en": "(I'm sure that I shouldn't deepen my bonds with the others.)"
+ },
+ "s551:76": {
+  "src": "60fd55f4cd",
+  "en": "And I see the shadow of a violent fate, too."
+ },
+ "s551:77": {
+  "src": "ec60641289",
+  "en": "Do not be afraid, {c23.k21}. Then I am sure that the way will open."
+ },
+ "s551:78": {
+  "src": "f2de7f9501",
+  "en": "Okay, I understand. I'll do my best."
+ },
+ "s551:79": {
+  "src": "69c839177d",
+  "en": "In this time and space, you cannot deepen your ties with the {w501} any more than now."
+ },
+ "s551:80": {
+  "src": "975ab49227",
+  "en": "I see that it is further on... in {w528}, in the autumn."
+ },
+ "s551:81": {
+  "src": "a3f8d483cf",
+  "en": "In this time and space, it seems that you cannot deepen your ties with the {w501} any more than now."
+ },
+ "s551:82": {
+  "src": "b748b87ae9",
+  "en": "You can further on in time and space... in {w528}, in the autumn. That is what I see."
+ },
+ "s551:83": {
+  "src": "b4e555a1ca",
+  "en": "I see. Thank you, {c23.k31}."
+ },
+ "s551:84": {
+  "src": "2ec7961f2d",
+  "en": "The ties between the {w501} and {c23.k21} have deepened very much."
+ },
+ "s551:85": {
+  "src": "8d2215929b",
+  "en": "The Honey Moon is full."
+ },
+ "s551:86": {
+  "src": "1afedb76f9",
+  "en": "The ties between the {w501} and {c23.k21} have deepened enough."
+ },
+ "s551:87": {
+  "src": "76106ac99d",
+  "en": "The Honey Moon has become full."
+ },
+ "s551:88": {
+  "src": "8f815c686d",
+  "en": "O-Oh, I see..."
+ },
+ "s551:89": {
+  "src": "421e873008",
+  "en": "I'm glad for you."
+ },
+ "s551:90": {
+  "src": "eff2674516",
+  "en": "I am sure that at the end of this fate, the {w479} and the {w501} can be together."
+ },
+ "s551:91": {
+  "src": "4c3d37ce73",
+  "en": "If you go on along this fate, I am sure that you can reach a good ending."
+ },
+ "s551:92": {
+  "src": "e333c55c34",
+  "en": "Do your best, {c23.k21}."
+ }
+}

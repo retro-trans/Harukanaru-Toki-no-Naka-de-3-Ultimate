@@ -1,0 +1,602 @@
+{
+ "s643:0": {
+  "src": "caedfd2fea",
+  "en": "Even so, I want to see him one last time. I want to talk to {c23.k33}."
+ },
+ "s643:1": {
+  "src": "7a4e4142bf",
+  "en": "(There aren't any words that I can say to him.)"
+ },
+ "s643:2": {
+  "src": "577f13f3c6",
+  "en": "(I never thought that it'd hurt this much not to be remembered.)"
+ },
+ "s643:3": {
+  "src": "9d051e842d",
+  "en": "I just wanted to see you. I did, so that's enough."
+ },
+ "s643:4": {
+  "src": "c6cedb63e1",
+  "en": "I was looking for you."
+ },
+ "s643:5": {
+  "src": "b9634a9d4b",
+  "en": "So remember my sword."
+ },
+ "s643:6": {
+  "src": "1eac03119e",
+  "en": "We can only truly meet in battle-- nowhere else."
+ },
+ "s643:7": {
+  "src": "6176072a58",
+  "en": "So I'm sure that you'll forget me."
+ },
+ "s643:8": {
+  "src": "6f0ec644d9",
+  "en": "In this fate, will {c23.k33} be able to live, I wonder...?"
+ },
+ "s643:9": {
+  "src": "49777671ed",
+  "en": "He couldn't be saved until now, no matter what I did..."
+ },
+ "s643:10": {
+  "src": "0220c6ee96",
+  "en": "...Yeah, it's no good to sit here and brood. Let's go and see him."
+ },
+ "s643:11": {
+  "src": "8c3153ec0c",
+  "en": "{c23.k33}... is out? Where on earth did he go?"
+ },
+ "s643:12": {
+  "src": "e0bf8e3ac6",
+  "en": "I decided to see {c23.k33}, but where in {w46} would he go...?"
+ },
+ "s643:13": {
+  "src": "177e5e8754",
+  "en": "I have no idea at all."
+ },
+ "s643:14": {
+  "src": "a696d12981",
+  "en": "I... really didn't know anything about {c23.k33}, did I...?"
+ },
+ "s643:15": {
+  "src": "7ed10b629e",
+  "en": "Except for that summer, I only ever met him in battle..."
+ },
+ "s643:16": {
+  "src": "8f1c80a0ac",
+  "en": "Ngh... Ugh..."
+ },
+ "s643:17": {
+  "src": "51cd6c5436",
+  "en": "At a time like this, at least... don't look away. Look only... at me."
+ },
+ "s643:18": {
+  "src": "836d7c38a5",
+  "en": "...It hurts. ...My wound... hurts."
+ },
+ "s643:19": {
+  "src": "55ab212361",
+  "en": "Even if {c23.k33} doesn't know anything, I-- remember {c23.k33}."
+ },
+ "s643:20": {
+  "src": "ebebcb0a12",
+  "en": "Is it because of this wound that I can't forget him, I wonder?"
+ },
+ "s643:21": {
+  "src": "7cd60b4f81",
+  "en": "It's strange... Whatever fate I went into..."
+ },
+ "s643:22": {
+  "src": "839312088f",
+  "en": "I always ended up meeting {c23.k33}, even when I didn't want to..."
+ },
+ "s643:23": {
+  "src": "a52d49f59c",
+  "en": "Again and again... We crossed swords so many times, and yet..."
+ },
+ "s643:24": {
+  "src": "7745920be5",
+  "en": "And yet, when I want to see him... I can't."
+ },
+ "s643:25": {
+  "src": "edf2af1cfc",
+  "en": "...In this fate, {c23.k33} should be alive, and yet..."
+ },
+ "s643:26": {
+  "src": "ea746187ad",
+  "en": "Maybe... it's better if I don't see him..."
+ },
+ "s643:27": {
+  "src": "588d34f8d4",
+  "en": "Even if I see him, {c23.k33} is..."
+ },
+ "s643:28": {
+  "src": "4d82b9fb43",
+  "en": "And you are...?"
+ },
+ "s643:29": {
+  "src": "58f5395da4",
+  "en": "He isn't the {c23.k33} who knows me..."
+ },
+ "s643:30": {
+  "src": "33c07a226d",
+  "en": "...Who is it? Is someone there?"
+ },
+ "s643:31": {
+  "src": "ddd3b3100c",
+  "en": "(If... it's {c23.k33}... what will I do?)"
+ },
+ "s643:32": {
+  "src": "d243fea8f2",
+  "en": "({c23.k33}... doesn't know me. In this fate-- we haven't even met...)"
+ },
+ "s643:33": {
+  "src": "34c9a906f8",
+  "en": "Even if I meet him, what should I talk about? With someone who doesn't know me."
+ },
+ "s643:34": {
+  "src": "6acf662fa6",
+  "en": "Aah... He's leaving! Wh-What do I do...?"
+ },
+ "s643:35": {
+  "src": "a63aefc0b7",
+  "en": "A-Anyway... maybe I should... follow him?"
+ },
+ "s643:36": {
+  "src": "3085e920a3",
+  "en": "{c36}(She's still following me... huh? Strange woman.)"
+ },
+ "s643:37": {
+  "src": "1ad1a68ef4",
+  "en": "({c23.k33}... There he was-- in a place like this. He was really alive.)"
+ },
+ "s643:38": {
+  "src": "450d54ce5a",
+  "en": "Wait!"
+ },
+ "s643:39": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s643:40": {
+  "src": "59fb2ed569",
+  "en": "Please, wait, just a little!"
+ },
+ "s643:41": {
+  "src": "e302a59859",
+  "en": "What a noisy woman... Do you want... something from me?"
+ },
+ "s643:42": {
+  "src": "82e88fdffd",
+  "en": "...Something...? When you put it like that--"
+ },
+ "s643:43": {
+  "src": "72192d9dc5",
+  "en": "(What did I come here to do, I wonder?)"
+ },
+ "s643:44": {
+  "src": "7a8e5d09e0",
+  "en": "(I don't know what to talk about with a {c23.k33} who doesn't know me... but...)"
+ },
+ "s643:45": {
+  "src": "85ba8dae4a",
+  "en": "If you don't need anything, young lady... then don't stop me."
+ },
+ "s643:46": {
+  "src": "c898ed75f8",
+  "en": "Maybe I never had anything to talk about with {c23.k33} from the start."
+ },
+ "s643:47": {
+  "src": "31c384666a",
+  "en": "I'll go back... For tomorrow's sake."
+ },
+ "s643:48": {
+  "src": "d919ab0023",
+  "en": "I made sure that you're alive, after all."
+ },
+ "s643:49": {
+  "src": "7ebcd1fc75",
+  "en": "What are you talking about?"
+ },
+ "s643:50": {
+  "src": "7db47476c9",
+  "en": "It's all right... It can't be helped if you don't understand."
+ },
+ "s643:51": {
+  "src": "a6573010ed",
+  "en": "Then... any more of this is a waste of time? For both of us."
+ },
+ "s643:52": {
+  "src": "3d4a81cca6",
+  "en": "Yeah, now I know that you're alive, {c23.k33}. That's... enough for me."
+ },
+ "s643:53": {
+  "src": "ed451d3dec",
+  "en": "{c23.k33}... You probably don't care, but..."
+ },
+ "s643:54": {
+  "src": "9da2f32674",
+  "en": "when the {w259} are settled tomorrow, I'll surely go back to where I came from."
+ },
+ "s643:55": {
+  "src": "4e6863a99e",
+  "en": "Before that, I wanted to see you, no matter what."
+ },
+ "s643:56": {
+  "src": "30e5504b62",
+  "en": "Heh... And what did you mean to do when you saw me?"
+ },
+ "s643:57": {
+  "src": "082783f190",
+  "en": "...Were you planning to avenge someone?"
+ },
+ "s643:58": {
+  "src": "cc1e83be1a",
+  "en": "No. I--"
+ },
+ "s643:59": {
+  "src": "b7edb38510",
+  "en": "...Heh... You've got good eyes."
+ },
+ "s643:60": {
+  "src": "b657bc7ba3",
+  "en": "I see... So you're the {w479}... And with the {w245}. That suits me perfectly."
+ },
+ "s643:61": {
+  "src": "147c3b3d3c",
+  "en": "I'm not the one who'd take revenge."
+ },
+ "s643:62": {
+  "src": "aca6492227",
+  "en": "See you."
+ },
+ "s643:63": {
+  "src": "69c1a25b10",
+  "en": "If anyone's your enemy, it's me."
+ },
+ "s643:64": {
+  "src": "c59ec79b05",
+  "en": "(So many of your lives. So many of your deaths... I remember them.)"
+ },
+ "s643:65": {
+  "src": "bd497857b7",
+  "en": "(But that isn't you, who's alive here.)"
+ },
+ "s643:66": {
+  "src": "a3101d16e6",
+  "en": "(I killed the {c23.k33} of that time, after all.)"
+ },
+ "s643:67": {
+  "src": "6907691b67",
+  "en": "What a strange... woman you are."
+ },
+ "s643:68": {
+  "src": "219a5498a3",
+  "en": "Yeah, I think so, too."
+ },
+ "s643:69": {
+  "src": "f468026ba1",
+  "en": "If only I could forget it all, I wouldn't have had to follow you to a place like this."
+ },
+ "s643:70": {
+  "src": "11316e4f80",
+  "en": "...So, what do you want with me?"
+ },
+ "s643:71": {
+  "src": "d801df0bb8",
+  "en": "You went out of your way to look for me in the dead of night... You must have a good reason."
+ },
+ "s643:72": {
+  "src": "f4bc43608a",
+  "en": "I wanted to see you."
+ },
+ "s643:73": {
+  "src": "22b759a9c3",
+  "en": "Because I didn't want it to end without our meeting, and without you knowing me."
+ },
+ "s643:74": {
+  "src": "a5c226cecd",
+  "en": "To meet you here... and if there was even one thing..."
+ },
+ "s643:75": {
+  "src": "1fe0f06ce6",
+  "en": "I wanted you to remember about me."
+ },
+ "s643:76": {
+  "src": "e53d1d3d09",
+  "en": "You want me to remember you? Heh, that's impossible..."
+ },
+ "s643:77": {
+  "src": "30730c8fce",
+  "en": "Unfortunately, I'm not the affectionate type."
+ },
+ "s643:78": {
+  "src": "60e9144832",
+  "en": "I doubt that I'll remember you the next time we meet. Too bad."
+ },
+ "s643:79": {
+  "src": "ee8b9b6cb6",
+  "en": "You're right... You won't remember me."
+ },
+ "s643:80": {
+  "src": "91caae9e68",
+  "en": "If we only meet, and talk... and part like this, you won't remember me, either."
+ },
+ "s643:81": {
+  "src": "48e7d0bf6e",
+  "en": "Yes... However many words we exchange... they're meaningless."
+ },
+ "s643:82": {
+  "src": "b339cf8b8a",
+  "en": "Only the sword... will tell me about you."
+ },
+ "s643:83": {
+  "src": "7df9523edb",
+  "en": "You said it once, didn't you?"
+ },
+ "s643:84": {
+  "src": "9a80c61069",
+  "en": "That however many words we exchange, they're meaningless."
+ },
+ "s643:85": {
+  "src": "04c7173425",
+  "en": "Then at least my sword. I won't let you forget it--"
+ },
+ "s643:86": {
+  "src": "8c96d14179",
+  "en": "In battle, I can give you a good time."
+ },
+ "s643:87": {
+  "src": "5e91ffb84f",
+  "en": "So good that you can't forget it."
+ },
+ "s643:88": {
+  "src": "fd59df5844",
+  "en": "But it can't be helped. Even if you don't know me, I want you to live..."
+ },
+ "s643:89": {
+  "src": "46c4d83dcc",
+  "en": "I chose this fate because I thought so, after all."
+ },
+ "s643:90": {
+  "src": "8ba210aeb9",
+  "en": "As long as you're alive, that's enough."
+ },
+ "s643:91": {
+  "src": "a0d165fe1f",
+  "en": "I see... Do you know of my death...?"
+ },
+ "s643:92": {
+  "src": "85442c2329",
+  "en": "...Maybe I'll remember it. This strange tryst in the night."
+ },
+ "s643:93": {
+  "src": "3e980a9bf1",
+  "en": "I won't... forget it so easily. For how long... I don't know."
+ },
+ "s643:94": {
+  "src": "99e1253017",
+  "en": "Even so... that's enough for me."
+ },
+ "s643:95": {
+  "src": "e1cef273c4",
+  "en": "See you, then. If you're satisfied, too... we have no more words to say."
+ },
+ "s643:96": {
+  "src": "90e5d07447",
+  "en": "Someday... {c23.k33} will forget me. But even so, it's all right."
+ },
+ "s643:97": {
+  "src": "4fc3dd5ba0",
+  "en": "A young lady... swings a sword?"
+ },
+ "s643:98": {
+  "src": "ece97d15b6",
+  "en": "Yes. There was always a sword between you and me."
+ },
+ "s643:99": {
+  "src": "89eaeac0c4",
+  "en": "You don't have to know my name yet. Remember it from this night on."
+ },
+ "s643:100": {
+  "src": "7a3d8c8cdc",
+  "en": "This is what you called me."
+ },
+ "s643:101": {
+  "src": "7e2c2eefac",
+  "en": "I'm-- the \"{w479} of the {w245}.\""
+ },
+ "s643:102": {
+  "src": "1d7a5fddc4",
+  "en": "I sneaked in because I thought that {c23.k33} might be here, but... which room is he in, I wonder?"
+ },
+ "s643:103": {
+  "src": "b0ee59486e",
+  "en": "--Oh, someone's coming."
+ },
+ "s643:105": {
+  "src": "60cb9d112f",
+  "en": "Where have you been at such a late hour, brother?"
+ },
+ "s643:106": {
+  "src": "405531b282",
+  "en": "The {w259} are tomorrow, but there are {w245} soldiers in {w46}."
+ },
+ "s643:107": {
+  "src": "3e8e6a16a3",
+  "en": "If by any chance there were trouble, all our pains until now would vanish like foam."
+ },
+ "s643:108": {
+  "src": "44e0aa746e",
+  "en": "Heh, the ones who took pains were {c23.k22}... and the {w479} of the {w245}. Not me."
+ },
+ "s643:109": {
+  "src": "47d6dc2aa5",
+  "en": "And if it's the source of trouble you want... it seems to be in the garden."
+ },
+ "s643:110": {
+  "src": "125942ab0a",
+  "en": "(Oh, no-- He found me?!)"
+ },
+ "s643:111": {
+  "src": "f7f41f1150",
+  "en": "U-Um... I'm not a suspicious person or anything..."
+ },
+ "s643:112": {
+  "src": "6938eb4ea1",
+  "en": "No, I know very well that I look suspicious, but--"
+ },
+ "s643:114": {
+  "src": "881f10c28a",
+  "en": "{c18}Hehe, so a lovely lady, worthy of a moonlit sixteenth night, has come to our garden."
+ },
+ "s643:115": {
+  "src": "436d0ec7d8",
+  "en": "{c19}It is all right. I do not want to make trouble, either."
+ },
+ "s643:116": {
+  "src": "acb18c97b4",
+  "en": "O-Okay... Thank you very much."
+ },
+ "s643:118": {
+  "src": "d34d3a575c",
+  "en": "In return, will you not come up here?"
+ },
+ "s643:119": {
+  "src": "5ebf300068",
+  "en": "If you let me hear your voice, like a bell, then I shall forgive you."
+ },
+ "s643:120": {
+  "src": "2fcd0dc0ee",
+  "en": "...I don't mind you wooing women, {c23.k32}, but how about you at least ask who she is first?"
+ },
+ "s643:122": {
+  "src": "c9d9e24929",
+  "en": "What hasty things you say, {c23.k33}. You are always so easygoing."
+ },
+ "s643:123": {
+  "src": "60e0a0b0b0",
+  "en": "Now, you will tell me over here, will you not? About you."
+ },
+ "s643:124": {
+  "src": "ad491b3887",
+  "en": "Um... My name's-- {c21} {c20}."
+ },
+ "s643:125": {
+  "src": "b5c77822d0",
+  "en": "{c21} {c20}? The name of the {w479} of the {w245}, that I heard from Arikawa... isn't it?"
+ },
+ "s643:126": {
+  "src": "c378b31a49",
+  "en": "Y-Yes. I'm {c21}, the {w477}."
+ },
+ "s643:128": {
+  "src": "21f3607d4a",
+  "en": "I did not know that the {w479} of the {w245} was such a lovely young lady."
+ },
+ "s643:129": {
+  "src": "a4e67afc21",
+  "en": "I hear that you did all that you could for these {w259}."
+ },
+ "s643:130": {
+  "src": "7306a9bca5",
+  "en": "I thank you from my heart."
+ },
+ "s643:131": {
+  "src": "7b7b7dbf92",
+  "en": "Or would it be better to offer you my heart itself, rather than my thanks?"
+ },
+ "s643:132": {
+  "src": "f5762cf2ee",
+  "en": "Y-Your heart--?"
+ },
+ "s643:133": {
+  "src": "e3ac9776af",
+  "en": "I'd heard that the {w479} of the {w245} was a heroine who even threatened {c23.k35} to push the {w259} through..."
+ },
+ "s643:134": {
+  "src": "ebeaa5c575",
+  "en": "but it seems that she's only a young lady..."
+ },
+ "s643:136": {
+  "src": "9cb3fc9ed6",
+  "en": "{c23.k33}, what is the matter?"
+ },
+ "s643:137": {
+  "src": "cf24f4c402",
+  "en": "Heh, I've lost interest. I leave it to you to entertain my lady {w479}."
+ },
+ "s643:138": {
+  "src": "fd36e08b04",
+  "en": "Oh... {c23.k33}."
+ },
+ "s643:139": {
+  "src": "914205e4bc",
+  "en": "After that, I talked with {w693} about what would become of the {w244}, and about the {w259} with the {w245}."
+ },
+ "s643:140": {
+  "src": "22e6f95a7f",
+  "en": "But {c23.k33} never came back."
+ },
+ "s643:141": {
+  "src": "aa389b15fb",
+  "en": "In the meantime, the night grew late... I left the mansion that the {w244} were borrowing."
+ },
+ "s643:142": {
+  "src": "2e01a239eb",
+  "en": "--Hm? I think I hear voices from the room over there..."
+ },
+ "s643:143": {
+  "src": "ab34c31885",
+  "en": "{c23.k22}... no, should I call you the {w500} now?"
+ },
+ "s643:144": {
+  "src": "c0c14c94f5",
+  "en": "I'm me. Nothing's changed."
+ },
+ "s643:145": {
+  "src": "74ae3ba5a8",
+  "en": "Heh, and... it seems that the {w244} are still on your mind."
+ },
+ "s643:146": {
+  "src": "19e6a88dbf",
+  "en": "...I guess so. I just went to see how {c23.k39} was doing, too."
+ },
+ "s643:147": {
+  "src": "42798111d7",
+  "en": "{c23.k39} isn't the only one... who's unhappy with the {w259}."
+ },
+ "s643:148": {
+  "src": "3171c2ef96",
+  "en": "Don't you have to... stop me?"
+ },
+ "s643:149": {
+  "src": "e8d529c6b1",
+  "en": "You? Well, it's true that you might start something."
+ },
+ "s643:150": {
+  "src": "e1e3295d75",
+  "en": "But if you mean to move, it's no use to say anything now. Am I right?"
+ },
+ "s643:151": {
+  "src": "1ad517a0e0",
+  "en": "Brother {w408} knows me well."
+ },
+ "s643:152": {
+  "src": "0890f2d27b",
+  "en": "I don't like the {w259}, but it isn't worth disrupting them. ...For one thing, it's a bother."
+ },
+ "s643:153": {
+  "src": "d827aa6d32",
+  "en": "I'm glad you're that kind of guy."
+ },
+ "s643:154": {
+  "src": "091f4e7ffe",
+  "en": "{c23.k33}... is really alive in this fate."
+ },
+ "s643:155": {
+  "src": "403b4bc15c",
+  "en": "I'm glad. Now I can face tomorrow's {w259} with an easy mind."
+ }
+}

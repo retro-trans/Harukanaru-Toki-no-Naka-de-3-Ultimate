@@ -1,0 +1,689 @@
+{
+ "s605:0": {
+  "src": "b2237ef25a",
+  "en": "We fight to purify the {w30}."
+ },
+ "s605:1": {
+  "src": "371c390acd",
+  "en": "You have no right to blame {c23.k28}."
+ },
+ "s605:2": {
+  "src": "f8f539da90",
+  "en": "No more talk! I'm going to defeat you."
+ },
+ "s605:3": {
+  "src": "d9cfbdb7d3",
+  "en": "No! I don't want to hurt {c23.k28} anymore!"
+ },
+ "s605:4": {
+  "src": "fa14c351c4",
+  "en": "...I mustn't drag out {c23.k28}'s suffering."
+ },
+ "s605:5": {
+  "src": "94e541aa68",
+  "en": "Sob... Uuh..."
+ },
+ "s605:6": {
+  "src": "ed27f324f4",
+  "en": "What's that...? A child... crying?"
+ },
+ "s605:7": {
+  "src": "bc6c0498e8",
+  "en": "{c18}{c23.k40}... {c23.k41}... Where in the world have you gone?"
+ },
+ "s605:8": {
+  "src": "6df44dbaf7",
+  "en": "{c18}{c23.k22}... {c23.k33}... Will you leave your father behind?"
+ },
+ "s605:9": {
+  "src": "60ee6f6fe3",
+  "en": "{c23.k36}...?"
+ },
+ "s605:10": {
+  "src": "be766ac218",
+  "en": "{c23.k28}!"
+ },
+ "s605:11": {
+  "src": "9af07b28dc",
+  "en": "Why are you here?"
+ },
+ "s605:12": {
+  "src": "3c42ebb8d8",
+  "en": "You should have stayed in your prison forever!!"
+ },
+ "s605:13": {
+  "src": "4e5b6e6e60",
+  "en": "...I see. It was not enough for you to lay hands on your own kin, and you have come to defeat me, too."
+ },
+ "s605:14": {
+  "src": "bb8a1c42dd",
+  "en": "Hehe, hahaha. How unlucky for you!"
+ },
+ "s605:15": {
+  "src": "f7d5caefd1",
+  "en": "I shall not be destroyed by the likes of you. I will protect my clan!"
+ },
+ "s605:16": {
+  "src": "a238fccd54",
+  "en": "{c23.k36}..."
+ },
+ "s605:17": {
+  "src": "ffb470e08b",
+  "en": "We aren't here to destroy the {w244}."
+ },
+ "s605:18": {
+  "src": "06b8bfb5b8",
+  "en": "Do not tell such obvious lies! {c23.k33} is dead, and {c23.k22} has vanished."
+ },
+ "s605:19": {
+  "src": "4130ff282a",
+  "en": "{c23.k38} and {c23.k37} are gone, too. My clan is scattered to the winds."
+ },
+ "s605:20": {
+  "src": "5e1d151fd5",
+  "en": "All of it, all of it is your doing!"
+ },
+ "s605:21": {
+  "src": "02ab2db023",
+  "en": "What have you done with {c23.k40} and {c23.k41}? Where did you hide them? Give them back!"
+ },
+ "s605:22": {
+  "src": "d63d380a99",
+  "en": "It's..."
+ },
+ "s605:23": {
+  "src": "62333d320e",
+  "en": "What you did led to this. Why don't you understand that?"
+ },
+ "s605:24": {
+  "src": "7f3e1f1d6f",
+  "en": "Be silent! Little girl!! Do you tell me to bow down to that {w245} whelp?!"
+ },
+ "s605:25": {
+  "src": "a971f90605",
+  "en": "There is no such thing as right or wrong in war!"
+ },
+ "s605:26": {
+  "src": "f91908661b",
+  "en": "I only took the best way to protect my clan!"
+ },
+ "s605:27": {
+  "src": "869764c426",
+  "en": "Now that it's come to this, it's no use saying anything."
+ },
+ "s605:28": {
+  "src": "6ef1af1669",
+  "en": "Hahaha! Well said. It is almost refreshing."
+ },
+ "s605:29": {
+  "src": "70dca7c729",
+  "en": "I shall acknowledge that you have the spirit to fight, at least."
+ },
+ "s605:30": {
+  "src": "620cc0293c",
+  "en": "But that spirit ends here. You shall be an offering for the revival of my clan!"
+ },
+ "s605:31": {
+  "src": "cf96210a7e",
+  "en": "The revival of the {w244} clan..."
+ },
+ "s605:32": {
+  "src": "8f404e871b",
+  "en": "You may think that you're doing your best for your clan, but..."
+ },
+ "s605:33": {
+  "src": "051a566d61",
+  "en": "But, {c23.k36}... you were wrong after all."
+ },
+ "s605:34": {
+  "src": "1cd512ff99",
+  "en": "It was the natural course of things for the {w244} clan to decline."
+ },
+ "s605:35": {
+  "src": "7e63a8ac09",
+  "en": "You tried to hold it back by force."
+ },
+ "s605:36": {
+  "src": "4726d12ded",
+  "en": "You crossed a line that must not be crossed."
+ },
+ "s605:37": {
+  "src": "c99eaedfb4",
+  "en": "However great your power, you cannot put the setting sun back in the sky."
+ },
+ "s605:38": {
+  "src": "fddce9be37",
+  "en": "Do not say anything so foolish. I came back even from death."
+ },
+ "s605:39": {
+  "src": "b760a419e1",
+  "en": "I have gained an eternal soul! The sun that shines on the {w244} clan shall never set!"
+ },
+ "s605:40": {
+  "src": "803b8174ad",
+  "en": "Though the {w284} is broken, I can draw yin energy without end from {w241}!"
+ },
+ "s605:41": {
+  "src": "96ee8511e8",
+  "en": "Behold! As long as I have {w241}, the {w30} that I create will fill the earth."
+ },
+ "s605:42": {
+  "src": "81b0b69133",
+  "en": "The day will come when our clan, which knows no ruin, builds a capital once more!"
+ },
+ "s605:43": {
+  "src": "c318483d1d",
+  "en": "I shall stay in this world, and see the day when our clan prospers again!"
+ },
+ "s605:44": {
+  "src": "0fc9a6e987",
+  "en": "{c23.k36}... It is not that you know no ruin. You perished long ago."
+ },
+ "s605:45": {
+  "src": "052f88ca6d",
+  "en": "Neither of us belongs to this world. We cannot... stay."
+ },
+ "s605:46": {
+  "src": "c629d26abb",
+  "en": "Be silent! This is no place for the likes of you!!"
+ },
+ "s605:47": {
+  "src": "17f1eda4ed",
+  "en": "How dare you talk as if you were enlightened!"
+ },
+ "s605:48": {
+  "src": "3a35184678",
+  "en": "You, too, are nothing but a beast without that {w284}!"
+ },
+ "s605:49": {
+  "src": "199cdf1a6b",
+  "en": "Uncle...!"
+ },
+ "s605:50": {
+  "src": "b460d2258f",
+  "en": "What are you doing? Give back the {w284}!"
+ },
+ "s605:51": {
+  "src": "d5cac2c8b8",
+  "en": "Uaaah?!"
+ },
+ "s605:52": {
+  "src": "a79143dabb",
+  "en": "{c23.k28}...!"
+ },
+ "s605:53": {
+  "src": "42ddbdf111",
+  "en": "Now, {c23.k28}, you must feel the thirst for blood!"
+ },
+ "s605:54": {
+  "src": "1bcfef2f57",
+  "en": "Show your true nature! Slaughter the enemies of our clan, the {w245}!!"
+ },
+ "s605:55": {
+  "src": "f02ae2bfa9",
+  "en": "...Ngh... {c23.k21}, if I lose my sanity, do not hesitate to purify me."
+ },
+ "s605:56": {
+  "src": "4da65bc334",
+  "en": "I can't do that!"
+ },
+ "s605:57": {
+  "src": "bb0d1a3b9f",
+  "en": "I beg you. If I should ever lay hands on {c23.k21}, then... Ngh..."
+ },
+ "s605:58": {
+  "src": "fe6474728e",
+  "en": "{c18}Ugh-- I... I... Prie... stess... Gh..."
+ },
+ "s605:59": {
+  "src": "88bfe2c120",
+  "en": "Gaaaaaah!"
+ },
+ "s605:60": {
+  "src": "7a000bea37",
+  "en": "Oh... {c23.k28}! Ngh... I can't... breathe..."
+ },
+ "s605:61": {
+  "src": "f88ac1f7c6",
+  "en": "Hahaha, your voice cannot reach him anymore! {c23.k28} will never be human again!"
+ },
+ "s605:62": {
+  "src": "15892e2362",
+  "en": "He has become a beast, body and soul."
+ },
+ "s605:63": {
+  "src": "c527834d49",
+  "en": "Now, {c23.k28}. To begin with, strangle the woman whom you loved!"
+ },
+ "s605:64": {
+  "src": "2f1561ab19",
+  "en": "Gruaaaaah...!"
+ },
+ "s605:65": {
+  "src": "4045dee084",
+  "en": "...Ngh, {c23.k28}... {c23.k28}, can't you really go back to how you were?"
+ },
+ "s605:66": {
+  "src": "188edd3bfc",
+  "en": "{c23.k28} is so precious to me..."
+ },
+ "s605:67": {
+  "src": "f4f2499f2d",
+  "en": "Do I have to fight you, and seal you?"
+ },
+ "s605:68": {
+  "src": "c4971525cb",
+  "en": "...? Uh..."
+ },
+ "s605:69": {
+  "src": "432c2e11d2",
+  "en": "{c23.k28}..."
+ },
+ "s605:70": {
+  "src": "ef2cf6efb3",
+  "en": "Prie... stess... I... I... am..."
+ },
+ "s605:71": {
+  "src": "a5bb117c10",
+  "en": "I... am..."
+ },
+ "s605:72": {
+  "src": "362fa2c2b3",
+  "en": "I am... I..."
+ },
+ "s605:73": {
+  "src": "2bf6acc85c",
+  "en": "{c18}{c23.k21}... I... do not want to hurt you..."
+ },
+ "s605:74": {
+  "src": "a9b39d9303",
+  "en": "This power is the power to protect you..."
+ },
+ "s605:75": {
+  "src": "504916b4db",
+  "en": "Aaah...!"
+ },
+ "s605:76": {
+  "src": "66d1257dac",
+  "en": "{c23.k21}, forgive me... That I should try to kill you with my own hands..."
+ },
+ "s605:77": {
+  "src": "a981e635be",
+  "en": "I am nothing but a beast after all..."
+ },
+ "s605:78": {
+  "src": "466270c3d5",
+  "en": "No, you came back by yourself. Even without the {w284}."
+ },
+ "s605:79": {
+  "src": "f9c260efc7",
+  "en": "Tch. So you have come to your senses."
+ },
+ "s605:80": {
+  "src": "5563a8592e",
+  "en": "You are only a boy, but you cling to a woman like a grown man."
+ },
+ "s605:81": {
+  "src": "e4abc7aa63",
+  "en": "{c23.k36}, you don't understand. I'm the one who's clinging."
+ },
+ "s605:82": {
+  "src": "9eb0fd5947",
+  "en": "Because I've decided to protect him, no matter what."
+ },
+ "s605:83": {
+  "src": "ca37f37224",
+  "en": "I won't let you-- or anything in the world hurt him!"
+ },
+ "s605:84": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s605:85": {
+  "src": "be8a9ad951",
+  "en": "{c36}(If only I could say it, as you do.)"
+ },
+ "s605:86": {
+  "src": "9ad2aadcf8",
+  "en": "{c36}(If only I were allowed to tell you how I feel...)"
+ },
+ "s605:87": {
+  "src": "d440b60089",
+  "en": "{c36}(But I--)"
+ },
+ "s605:88": {
+  "src": "59564d9807",
+  "en": "{c23.k36}, you and I are the first {w30} of the {w244}. And we will be the last.",
+  "drop": [
+   "{w30}"
+  ]
+ },
+ "s605:89": {
+  "src": "9612cba96d",
+  "en": "I will defeat you. So that no new {w30} will be born."
+ },
+ "s605:90": {
+  "src": "21daa74659",
+  "en": "To atone here for all of the sins of our clan. I will fight, together with {c23.k21}."
+ },
+ "s605:91": {
+  "src": "f02d469c03",
+  "en": "Impudent boy. Do you think that I will let you do that?!"
+ },
+ "s605:92": {
+  "src": "765d88b55d",
+  "en": "It... cannot be..."
+ },
+ "s605:93": {
+  "src": "217d83cab2",
+  "en": "{c23.k36}, I'm going to seal you, here and now."
+ },
+ "s605:94": {
+  "src": "16c48d241c",
+  "en": "--Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s605:95": {
+  "src": "5930b70937",
+  "en": "I shall not... let it end like this. My curse is still upon {w25}."
+ },
+ "s605:96": {
+  "src": "908092f23e",
+  "en": "{c23.k36}...?"
+ },
+ "s605:97": {
+  "src": "1e60d6bd7d",
+  "en": "With the agony of my death, I shall curse you. I shall become {w441}, and vent my grudge!"
+ },
+ "s605:98": {
+  "src": "34ff2a5d6e",
+  "en": "This is--..."
+ },
+ "s605:99": {
+  "src": "610f8fa329",
+  "en": "Seal this being!!"
+ },
+ "s605:100": {
+  "src": "24a56ea680",
+  "en": "{w30}, fill this world! Gaaaaah!!"
+ },
+ "s605:101": {
+  "src": "be2c921281",
+  "en": "What's this...? What on earth...?"
+ },
+ "s605:102": {
+  "src": "7870f7e239",
+  "en": "It is {c23.k36}'s last curse."
+ },
+ "s605:103": {
+  "src": "18678cb6b3",
+  "en": "A curse...?"
+ },
+ "s605:104": {
+  "src": "6eec1abfb7",
+  "en": "But I sealed {c23.k36}!!"
+ },
+ "s605:105": {
+  "src": "bf648faa6a",
+  "en": "The {w30} are being drawn to {w241}..."
+ },
+ "s605:106": {
+  "src": "c159a54d80",
+  "en": "It is gathering the {w30}, and growing bigger and bigger, and stronger..."
+ },
+ "s605:108": {
+  "src": "20293e7198",
+  "en": "Groooooaar...!!"
+ },
+ "s605:109": {
+  "src": "66ae11e5dd",
+  "en": "No..."
+ },
+ "s605:110": {
+  "src": "be32d199d9",
+  "en": "At this rate... a terrible {w30} will be born."
+ },
+ "s605:111": {
+  "src": "f93efb8bd5",
+  "en": "The scale is on that stage, isn't it? I have to stop it..."
+ },
+ "s605:112": {
+  "src": "dde735beba",
+  "en": "Ngh, I can't-- move?!"
+ },
+ "s605:113": {
+  "src": "541f2f5507",
+  "en": "The power of the defilement is too strong. No human can do it."
+ },
+ "s605:114": {
+  "src": "37cab6d55e",
+  "en": "...I will go. I will go and break {w241}."
+ },
+ "s605:115": {
+  "src": "c8b8a84069",
+  "en": "Wait! Do you mean to go alone?! You can't!"
+ },
+ "s605:116": {
+  "src": "746458da67",
+  "en": "If you go there, even you won't come out of it safely, {c23.k28}!"
+ },
+ "s605:117": {
+  "src": "0058f4d2a4",
+  "en": "...I suppose not."
+ },
+ "s605:118": {
+  "src": "54de772220",
+  "en": "{c23.k28}!"
+ },
+ "s605:119": {
+  "src": "9345d09d80",
+  "en": "{c23.k21}, you must not come near. Only an {w30} can enter that defilement."
+ },
+ "s605:120": {
+  "src": "645a9b507e",
+  "en": "{c18}{c23.k21}, you told me that there is some meaning in it, too, that I came back as an {w30}."
+ },
+ "s605:121": {
+  "src": "bb5f47ed6b",
+  "en": "Perhaps this is what it meant."
+ },
+ "s605:122": {
+  "src": "66ae11e5dd",
+  "en": "No..."
+ },
+ "s605:123": {
+  "src": "a135793487",
+  "en": "I am the first {w30} that the {w244} gave birth to. And the last {w30}."
+ },
+ "s605:124": {
+  "src": "980152ecb7",
+  "en": "If I vanish, all of the {w30} will vanish."
+ },
+ "s605:125": {
+  "src": "d7bd208190",
+  "en": "No! Stop it!!"
+ },
+ "s605:126": {
+  "src": "097a7a3fdc",
+  "en": "There must be some other way--"
+ },
+ "s605:127": {
+  "src": "83b3f406b4",
+  "en": "No. There is no other way."
+ },
+ "s605:128": {
+  "src": "59655a7ebf",
+  "en": "Before everything in this land vanishes like dust..."
+ },
+ "s605:129": {
+  "src": "66cd542ba3",
+  "en": "I have to go."
+ },
+ "s605:130": {
+  "src": "f0bf549e11",
+  "en": "No, Atsumori..."
+ },
+ "s605:131": {
+  "src": "488d34dc74",
+  "en": "Don't go, please--"
+ },
+ "s605:132": {
+  "src": "e755f34e52",
+  "en": "...{c23.k21}..."
+ },
+ "s605:133": {
+  "src": "ffcb410b7f",
+  "en": "Thank you. I was happy to be with you."
+ },
+ "s605:134": {
+  "src": "02d6b05304",
+  "en": "No... I'd decided to protect {c23.k28}, and yet...!!"
+ },
+ "s605:135": {
+  "src": "527b3d1a9c",
+  "en": "Do it, {c23.k28}!"
+ },
+ "s605:136": {
+  "src": "f5cced7d38",
+  "en": "Gruaaaaah!"
+ },
+ "s605:137": {
+  "src": "e07bab3a22",
+  "en": "Aaaaaaah!!"
+ },
+ "s605:138": {
+  "src": "8549adfaca",
+  "en": "As my consciousness faded, I thought:"
+ },
+ "s605:139": {
+  "src": "b6b1c532f0",
+  "en": "If my bond with {c23.k28} had been stronger, maybe I could have turned {c23.k28} back into a human..."
+ },
+ "s605:140": {
+  "src": "6ff5be78f5",
+  "en": "Maybe {c23.k28} had been forcing himself after all, ever since {c23.k37} died at {w54}."
+ },
+ "s605:141": {
+  "src": "54de62fe34",
+  "en": "Before I knew it, my heart had flown to {w54}..."
+ },
+ "s605:142": {
+  "src": "7f299d64ea",
+  "en": "{c23.k28}..."
+ },
+ "s605:143": {
+  "src": "2fe3030bf5",
+  "en": "I'll grant your wish."
+ },
+ "s605:144": {
+  "src": "9a9ff99887",
+  "en": "...You have... defeated {c23.k28}...? So this is how you destroyed our clan...!"
+ },
+ "s605:145": {
+  "src": "b0ae4175ef",
+  "en": "Come around... voice of Heaven..."
+ },
+ "s605:146": {
+  "src": "bf74acee0a",
+  "en": "{c23.k21}-- you wouldn't dare! Do you mean to seal me?!"
+ },
+ "s605:147": {
+  "src": "4709653dab",
+  "en": "Resound...! Voice of Earth..."
+ },
+ "s605:148": {
+  "src": "006c0d629c",
+  "en": "I shall not be sealed by the likes of you!"
+ },
+ "s605:149": {
+  "src": "c782997093",
+  "en": "No, {c23.k36}. Let us go."
+ },
+ "s605:150": {
+  "src": "4ec28f5186",
+  "en": "{c23.k28}! You...!"
+ },
+ "s605:151": {
+  "src": "ee0acdab9d",
+  "en": "I have waited for this day all this time. The day when I could end my false life."
+ },
+ "s605:152": {
+  "src": "7f299d64ea",
+  "en": "{c23.k28}..."
+ },
+ "s605:153": {
+  "src": "3905a00e30",
+  "en": "{c23.k21}, I beg you. {c23.k36} and I..."
+ },
+ "s605:154": {
+  "src": "91b2644f99",
+  "en": "Purify the last {w30} left in this world."
+ },
+ "s605:155": {
+  "src": "2640296ed5",
+  "en": "...Atsumori..."
+ },
+ "s605:156": {
+  "src": "2627eaf78a",
+  "en": "{c23.k21}."
+ },
+ "s605:157": {
+  "src": "b0c8060372",
+  "en": "--Seal..."
+ },
+ "s605:158": {
+  "src": "5eaa443dc0",
+  "en": "...this being!"
+ },
+ "s605:159": {
+  "src": "71c498b4ed",
+  "en": "Uwaaaaaah!"
+ },
+ "s605:160": {
+  "src": "4e8e4977ec",
+  "en": "{c23.k21}, forgive me... No..."
+ },
+ "s605:161": {
+  "src": "0675e5ae9e",
+  "en": "{c18}...Thank you."
+ },
+ "s605:162": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s605:163": {
+  "src": "3a5f534a85",
+  "en": "{c23.k21}, take this."
+ },
+ "s605:164": {
+  "src": "e9332e3c54",
+  "en": "{c23.k29}... I... I..."
+ },
+ "s605:165": {
+  "src": "a7a71cbbec",
+  "en": "It is the flute that {c23.k28} had with him. --You should be the one to keep it."
+ },
+ "s605:166": {
+  "src": "630526f7ab",
+  "en": "{c23.k28}... ..."
+ },
+ "s605:167": {
+  "src": "00fff0851a",
+  "en": "Only the flute lay on the floor. {c23.k28} had vanished, and left nothing else behind."
+ },
+ "s605:168": {
+  "src": "1334fb16b6",
+  "en": "...No, when I close my eyes, I can hear it."
+ },
+ "s605:169": {
+  "src": "a94b747330",
+  "en": "When I hold the flute, and close my eyes, I hear the sound of his flute..."
+ },
+ "s605:170": {
+  "src": "082fdb0642",
+  "en": "All that I have left to remember him by is the sound of that flute."
+ },
+ "s605:171": {
+  "src": "15614abcb6",
+  "en": "I'm sorry... I can't grant {c23.k28}'s wish..."
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "s301:0": {
+  "src": "40529eece5",
+  "en": "This is just like it was in our own world."
+ },
+ "s301:1": {
+  "src": "087b358f95",
+  "en": "Maybe I'll go and see how he's doing."
+ },
+ "s301:2": {
+  "src": "b5df88c751",
+  "en": "Then I shouldn't bother him."
+ },
+ "s301:3": {
+  "src": "8cd7263d52",
+  "en": "It's fine, it's fine. Don't worry."
+ },
+ "s301:4": {
+  "src": "73e7e9cff1",
+  "en": "But you go out by yourself, too, {c23.k26}."
+ },
+ "s301:5": {
+  "src": "d5522112ae",
+  "en": "Were you... worried about me?"
+ },
+ "s301:6": {
+  "src": "44bbc69fae",
+  "en": "Oh, sorry. Did you mind?"
+ },
+ "s301:7": {
+  "src": "b362c799db",
+  "en": "(Maybe so. I'm embarrassed, too...)"
+ },
+ "s301:8": {
+  "src": "be3c01622f",
+  "en": "Yuzuru, your face is bright red."
+ },
+ "s301:9": {
+  "src": "b9e89932c9",
+  "en": "...Th-That was a surprise."
+ },
+ "s301:10": {
+  "src": "74002543ea",
+  "en": "Wouldn't you say \"boyfriend\" or something?"
+ },
+ "s301:11": {
+  "src": "c07c428e5f",
+  "en": "(...It's kind of awkward when he puts it that way.)"
+ },
+ "s301:12": {
+  "src": "5535c3a7e3",
+  "en": "Let's go out again."
+ },
+ "s301:13": {
+  "src": "028065836d",
+  "en": "And there were a lot of fun things."
+ },
+ "s301:14": {
+  "src": "2a2960679b",
+  "en": "But I guess it took longer than I thought."
+ },
+ "s301:15": {
+  "src": "2be8e68944",
+  "en": "{c23.k26}, today--"
+ },
+ "s301:16": {
+  "src": "cbbf0d4650",
+  "en": "Huh? He's not here."
+ },
+ "s301:17": {
+  "src": "46d2f54467",
+  "en": "It's such nice weather, so I thought we could go out."
+ },
+ "s301:18": {
+  "src": "f0189e2263",
+  "en": "Is something the matter?"
+ },
+ "s301:19": {
+  "src": "01cd93422b",
+  "en": "Yeah, I was wondering where {c23.k26} went."
+ },
+ "s301:20": {
+  "src": "b0d92337b0",
+  "en": "If you mean {c23.k26}, maybe he went to {w337}."
+ },
+ "s301:21": {
+  "src": "eb5d16404c",
+  "en": "{w337}?"
+ },
+ "s301:22": {
+  "src": "18379ba751",
+  "en": "It's {c23.k23}'s house. It's bigger than this one, and the other warriors gather there, too."
+ },
+ "s301:23": {
+  "src": "cc77a3519e",
+  "en": "I think he's training with his bow."
+ },
+ "s301:24": {
+  "src": "9e83982a8a",
+  "en": "I see, archery practice. He's busy, isn't he?"
+ },
+ "s301:25": {
+  "src": "1a7a02b47e",
+  "en": "Oh? Weren't you two always together in your own world?"
+ },
+ "s301:26": {
+  "src": "8633a2d2eb",
+  "en": "When we were little. But we're in different years, and {c23.k26}'s busy a lot."
+ },
+ "s301:27": {
+  "src": "fe5ac38d17",
+  "en": "Um, is Yuzuru... Is Arikawa here?"
+ },
+ "s301:29": {
+  "src": "9f7e84b196",
+  "en": "Oh, yes, he's here. --Let's see."
+ },
+ "s301:30": {
+  "src": "5736592a96",
+  "en": "...But we don't have long until the ball game tournament, so I think this is the best we can do."
+ },
+ "s301:32": {
+  "src": "df3dd07b00",
+  "en": "--Yeah, I guess so."
+ },
+ "s301:33": {
+  "src": "14e7e15c5c",
+  "en": "But won't you play in one more event? I'll play soccer, too."
+ },
+ "s301:34": {
+  "src": "dc04d2477c",
+  "en": "He looks busy. I'm sorry. Thank you."
+ },
+ "s301:36": {
+  "src": "8535e30465",
+  "en": "Huh? Are you sure?"
+ },
+ "s301:37": {
+  "src": "af4bae239e",
+  "en": "Yeah. I'll come again when he looks like he has time."
+ },
+ "s301:38": {
+  "src": "ff7552e382",
+  "en": "Ever since we came to this world, we've been together a lot."
+ },
+ "s301:39": {
+  "src": "98fe4b89a6",
+  "en": "I was thinking that it's like the old days."
+ },
+ "s301:40": {
+  "src": "183924c7ee",
+  "en": "Then why don't you go and meet him?"
+ },
+ "s301:41": {
+  "src": "ec4bf07849",
+  "en": "{w337} is right nearby, after all."
+ },
+ "s301:42": {
+  "src": "e3a118378a",
+  "en": "I see. You're right, I'll go and see how he's doing."
+ },
+ "s301:43": {
+  "src": "372fd92374",
+  "en": "{w337} is right over there, after all."
+ },
+ "s301:44": {
+  "src": "376ccfec9e",
+  "en": "Are you going by yourself? Will you be all right?"
+ },
+ "s301:45": {
+  "src": "088cc9aa5f",
+  "en": "I'm fine, I'm fine. Don't worry."
+ },
+ "s301:46": {
+  "src": "d20e698b10",
+  "en": "I've got to do my sword practice, too."
+ },
+ "s301:47": {
+  "src": "d08a87231d",
+  "en": "You're so hardworking."
+ },
+ "s301:48": {
+  "src": "bc5e4f107f",
+  "en": "I can't really concentrate, except when I have time like this."
+ },
+ "s301:49": {
+  "src": "4d4bbba646",
+  "en": "Okay, I'll do my best, too."
+ },
+ "s301:50": {
+  "src": "a56b728c06",
+  "en": "(Hehe, I wonder if {c23.k26} will be surprised.)"
+ },
+ "s301:52": {
+  "src": "d0ab7c2411",
+  "en": "Well, good work today."
+ },
+ "s301:53": {
+  "src": "509bb311b0",
+  "en": "Yes. I hope to practice with you again."
+ },
+ "s301:54": {
+  "src": "c3dca4aa47",
+  "en": "Senpai?! Why are you in a place like this?"
+ },
+ "s301:55": {
+  "src": "7bbb39d442",
+  "en": "I was wondering what you were doing, {c23.k26}."
+ },
+ "s301:56": {
+  "src": "1bceec3f7a",
+  "en": "I came to see, but you're already done. Too bad."
+ },
+ "s301:57": {
+  "src": "70a08d9445",
+  "en": "All the way here, by yourself?"
+ },
+ "s301:58": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ },
+ "s301:59": {
+  "src": "11624fa37a",
+  "en": "Senpai, what would you do if something happened to you?"
+ },
+ "s301:60": {
+  "src": "d4567d7414",
+  "en": "This world isn't all that safe, you know."
+ },
+ "s301:61": {
+  "src": "a77556a1dc",
+  "en": "Huh? Y-Yeah... You're right."
+ },
+ "s301:62": {
+  "src": "21cdcd9bf8",
+  "en": "If it comes down to it, I'll scream."
+ },
+ "s301:63": {
+  "src": "9d6bcfcb5f",
+  "en": "And then you'll come and save me, right, {c23.k26}?"
+ },
+ "s301:64": {
+  "src": "097fbbca0c",
+  "en": "Oh, honestly... What am I going to do with you?"
+ },
+ "s301:65": {
+  "src": "ddfd45b14f",
+  "en": "It's different for me, Senpai."
+ },
+ "s301:66": {
+  "src": "a0da71a06c",
+  "en": "I don't have to worry about being kidnapped, or targeted."
+ },
+ "s301:67": {
+  "src": "30b6a907a7",
+  "en": "I'm fine, too. I'm not rich enough for anyone to target me."
+ },
+ "s301:68": {
+  "src": "5b16887048",
+  "en": "...Money isn't always the reason."
+ },
+ "s301:69": {
+  "src": "b1981897e0",
+  "en": "Well, it's fine. You were safe this time, after all."
+ },
+ "s301:70": {
+  "src": "9dece13f39",
+  "en": "Well, of course... I was."
+ },
+ "s301:71": {
+  "src": "f4855dc31d",
+  "en": "The war's still going on, so there are runaway warriors and all sorts of people..."
+ },
+ "s301:72": {
+  "src": "4610963d5a",
+  "en": "It looks like it's pretty dangerous, even here in {w46}."
+ },
+ "s301:73": {
+  "src": "03c478c88b",
+  "en": "You're right... Maybe I was a little careless."
+ },
+ "s301:74": {
+  "src": "cea20311c2",
+  "en": "Okay, I'll be careful from now on."
+ },
+ "s301:75": {
+  "src": "9925b71ae5",
+  "en": "Please do."
+ },
+ "s301:76": {
+  "src": "be1bd30783",
+  "en": "But if your archery practice is over, you've got time now."
+ },
+ "s301:77": {
+  "src": "6e9224a54f",
+  "en": "Then why don't we go out somewhere?"
+ },
+ "s301:78": {
+  "src": "f5ed26714f",
+  "en": "Now?"
+ },
+ "s301:79": {
+  "src": "85f98f03ef",
+  "en": "Yeah, since it's such nice weather. Let's go out!"
+ },
+ "s301:80": {
+  "src": "57490e674f",
+  "en": "All right. But... I wonder where we should go."
+ },
+ "s301:81": {
+  "src": "8e2e524d84",
+  "en": "I still don't know much about {w46}, either."
+ },
+ "s301:82": {
+  "src": "4c6d1a8a00",
+  "en": "You're right. Somewhere interesting..."
+ },
+ "s301:83": {
+  "src": "a788784dd4",
+  "en": "Oh, that's right, today is the day of the eastern market. Let's go and see."
+ },
+ "s301:84": {
+  "src": "c708a9d264",
+  "en": "You know a lot about it."
+ },
+ "s301:85": {
+  "src": "111d209600",
+  "en": "Yeah... A little."
+ },
+ "s301:86": {
+  "src": "0ccb119e39",
+  "en": "(After all, this isn't my first time in {w46}.)"
+ },
+ "s301:87": {
+  "src": "6d2072956c",
+  "en": "It's lively, isn't it?"
+ },
+ "s301:88": {
+  "src": "d32fd043eb",
+  "en": "When I come to a place like this, I almost forget that there's a war."
+ },
+ "s301:89": {
+  "src": "6adb94cde5",
+  "en": "Yes. But please don't get lost."
+ },
+ "s301:90": {
+  "src": "ac4b360e59",
+  "en": "Okay. Oh, I wonder what that is."
+ },
+ "s301:91": {
+  "src": "2a6849a705",
+  "en": "It's something like dumplings."
+ },
+ "s301:92": {
+  "src": "c6f29c5866",
+  "en": "It looks like they use some other grain, and not rice."
+ },
+ "s301:93": {
+  "src": "eafef8f0b4",
+  "en": "Yes, they're so good that your cheeks will fall off!"
+ },
+ "s301:94": {
+  "src": "b4351343fb",
+  "en": "They've got two kinds of millet in them. Don't they smell good?"
+ },
+ "s301:95": {
+  "src": "1d780413d2",
+  "en": "Yeah... They look delicious."
+ },
+ "s301:96": {
+  "src": "febdfc1bde",
+  "en": "Do you want some?"
+ },
+ "s301:97": {
+  "src": "10b7132818",
+  "en": "Oh, but I don't have any money with me."
+ },
+ "s301:98": {
+  "src": "6ce2cee13c",
+  "en": "It's all right. I just got paid for some part-time work, too."
+ },
+ "s301:99": {
+  "src": "c2159d0384",
+  "en": "Here you go, thank you! That's two, right?"
+ },
+ "s301:100": {
+  "src": "4f77a35e0a",
+  "en": "Wow..."
+ },
+ "s301:101": {
+  "src": "8d21b903f7",
+  "en": "But are you sure?"
+ },
+ "s301:102": {
+  "src": "30072fa24b",
+  "en": "Please, while they're still warm."
+ },
+ "s301:103": {
+  "src": "f21bcfc1ea",
+  "en": "Oh, it's good. Here, Yuzuru, have some, too."
+ },
+ "s301:104": {
+  "src": "ed21b89f3e",
+  "en": "Okay... --Wait, um, Senpai...?!"
+ },
+ "s301:105": {
+  "src": "9a8363c224",
+  "en": "It'll get cold. Go on, take a bite."
+ },
+ "s301:106": {
+  "src": "b266aaa4f7",
+  "en": "No, I'll hold it myself."
+ },
+ "s301:107": {
+  "src": "b6c9fadb56",
+  "en": "You look kind of troubled."
+ },
+ "s301:108": {
+  "src": "141cd2027c",
+  "en": "N-No... Not really. I'm fine."
+ },
+ "s301:109": {
+  "src": "6972ffd946",
+  "en": "Something like this is nothing at all."
+ },
+ "s301:110": {
+  "src": "f6cfaba131",
+  "en": "?"
+ },
+ "s301:111": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s301:112": {
+  "src": "ce0f3d2c11",
+  "en": "I'll eat it. Oh, honestly..."
+ },
+ "s301:113": {
+  "src": "a5a0c9b65f",
+  "en": "Is it good?"
+ },
+ "s301:114": {
+  "src": "269dc57f69",
+  "en": "...I can't even tell... what it tastes like anymore..."
+ },
+ "s301:115": {
+  "src": "fc992896e0",
+  "en": "I-I'm sorry... I just did it out of habit, from when we were kids."
+ },
+ "s301:116": {
+  "src": "4e960ddce6",
+  "en": "No, I'm sorry. I'm the one who..."
+ },
+ "s301:117": {
+  "src": "8ca34ee69e",
+  "en": "Here. The skewer looks a little hot, too, so be careful."
+ },
+ "s301:118": {
+  "src": "4cc38fd77e",
+  "en": "Hot... Yes, it's good."
+ },
+ "s301:119": {
+  "src": "c0520dc2b7",
+  "en": "Huh...?"
+ },
+ "s301:120": {
+  "src": "7c7cb79fb4",
+  "en": "I'm kidding."
+ },
+ "s301:121": {
+  "src": "9c3a453687",
+  "en": "Come on... Please don't tease me."
+ },
+ "s301:122": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s301:123": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s301:124": {
+  "src": "60ee23a1d7",
+  "en": "...Yes, the sauce tastes good."
+ },
+ "s301:125": {
+  "src": "f091a0d1cb",
+  "en": "Y-You surprised me. That was so sudden."
+ },
+ "s301:126": {
+  "src": "fd762dbd5c",
+  "en": "I'm getting you back."
+ },
+ "s301:127": {
+  "src": "fa5d69e088",
+  "en": "It must be nice to be young. Are you newlyweds?"
+ },
+ "s301:128": {
+  "src": "bdbe01cb31",
+  "en": "What?"
+ },
+ "s301:129": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s301:130": {
+  "src": "489e35f86e",
+  "en": "Hey, ma'am. Give me some rice cakes, too."
+ },
+ "s301:131": {
+  "src": "39eec4d997",
+  "en": "Here you go!"
+ },
+ "s301:132": {
+  "src": "5935573dd2",
+  "en": "(N-Newlyweds? What does she mean?)"
+ },
+ "s301:133": {
+  "src": "e61fb11459",
+  "en": "Yes... That's right."
+ },
+ "s301:134": {
+  "src": "36362319d6",
+  "en": "I didn't think that anyone would say something like that."
+ },
+ "s301:135": {
+  "src": "fda67f787f",
+  "en": "In our own world..."
+ },
+ "s301:136": {
+  "src": "798da6e886",
+  "en": "it was always, \"Oh, what a close brother and sister.\""
+ },
+ "s301:137": {
+  "src": "892d3693ec",
+  "en": "No one would get the wrong idea when the three of us were together with {c23.k22}."
+ },
+ "s301:138": {
+  "src": "82da7319a3",
+  "en": "--Wh...!"
+ },
+ "s301:139": {
+  "src": "5aea63fd3e",
+  "en": "I mean, we're still only this old."
+ },
+ "s301:140": {
+  "src": "23ee2de7ce",
+  "en": "Even if she had the wrong idea, I thought that's what she'd say."
+ },
+ "s301:141": {
+  "src": "9e7d244336",
+  "en": "Haha, you're right. ...It's a surprise, even if she had the wrong idea."
+ },
+ "s301:142": {
+  "src": "e601baec1e",
+  "en": "Well, in this world, it looks like a lot of people get married young."
+ },
+ "s301:143": {
+  "src": "5592557f8a",
+  "en": "Your dumplings will get cold."
+ },
+ "s301:144": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s301:145": {
+  "src": "f92f30fee9",
+  "en": "I bought them with my precious pay, so please eat them before they get cold."
+ },
+ "s301:146": {
+  "src": "1fd5de3057",
+  "en": "Okay. ...Thank you. But where did you get the money?"
+ },
+ "s301:147": {
+  "src": "89250109fa",
+  "en": "Ever since the {w245} came into {w46}, there's been a lot of odd work to do."
+ },
+ "s301:148": {
+  "src": "87550d1111",
+  "en": "It looks like they don't have enough people."
+ },
+ "s301:149": {
+  "src": "21b45e1066",
+  "en": "So I've been helping out in between my archery practice."
+ },
+ "s301:150": {
+  "src": "9a98fce97a",
+  "en": "I told them that I couldn't take it, since they're looking after me."
+ },
+ "s301:151": {
+  "src": "eea1c360f9",
+  "en": "But they said that it'd set a bad example."
+ },
+ "s301:152": {
+  "src": "a8b203585d",
+  "en": "--Oh, the sun's already gone down."
+ },
+ "s301:153": {
+  "src": "961400a05f",
+  "en": "Shall we go home?"
+ },
+ "s301:154": {
+  "src": "8eadb89d67",
+  "en": "--Oh, the sun's starting to go down. Shall we go home?"
+ },
+ "s301:155": {
+  "src": "fdfe1b3fd6",
+  "en": "It was fun to see the market, too."
+ },
+ "s301:156": {
+  "src": "5bb8dbc61a",
+  "en": "You're right. And we got to buy a lot of things that we were short of."
+ },
+ "s301:157": {
+  "src": "36e655e373",
+  "en": "I didn't think that it'd be so lively."
+ },
+ "s301:158": {
+  "src": "924d2a1abe",
+  "en": "...Yes."
+ },
+ "s301:159": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s301:160": {
+  "src": "43c1bbc4a3",
+  "en": "After all, they sell all sorts of things that I've never seen before."
+ },
+ "s301:161": {
+  "src": "727e371090",
+  "en": "Oh... Oh. That's what you mean."
+ },
+ "s301:162": {
+  "src": "5640932ec5",
+  "en": "You're right."
+ },
+ "s301:163": {
+  "src": "6e9190efd8",
+  "en": "You're right. But... I had fun."
+ },
+ "s301:164": {
+  "src": "191e585887",
+  "en": "Well, see you. I'll call you around dinnertime."
+ }
+}

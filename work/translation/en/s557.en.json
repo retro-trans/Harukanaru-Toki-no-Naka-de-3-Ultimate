@@ -1,0 +1,638 @@
+{
+ "s557:0": {
+  "src": "46977a1fea",
+  "en": "Huh? Do you know the {w507}?"
+ },
+ "s557:1": {
+  "src": "432a1616f0",
+  "en": "(Oh, that's right. {c23.k30} didn't know {c23.k29} yet!)"
+ },
+ "s557:2": {
+  "src": "af8e47b210",
+  "en": "Huh...? Oh, yeah. Only his name."
+ },
+ "s557:3": {
+  "src": "7ced8117b0",
+  "en": "Huh? {w8} was one of the {w480}?"
+ },
+ "s557:4": {
+  "src": "077a00b3ae",
+  "en": "Yes, he is."
+ },
+ "s557:5": {
+  "src": "a9e5a198bd",
+  "en": "You can deepen your ties with the {w507} here in {w46}. That is what I see."
+ },
+ "s557:6": {
+  "src": "2e878b26df",
+  "en": "Really, {c23.k31}?"
+ },
+ "s557:7": {
+  "src": "0ffdb1bf82",
+  "en": "I know that you're happy, but you mustn't get too carried away."
+ },
+ "s557:8": {
+  "src": "58c127bd11",
+  "en": "Yes. If you are with {c23.k23} in {w46}, the luck that deepens your ties will slip away."
+ },
+ "s557:9": {
+  "src": "4b339adee4",
+  "en": "If you are not careful, your ties with the {w507} will not deepen."
+ },
+ "s557:10": {
+  "src": "0f861b9488",
+  "en": "I see. So it's no good if I start going around with {c23.k23}, right?"
+ },
+ "s557:11": {
+  "src": "0e7a0f699f",
+  "en": "Thank you for telling me, {c23.k31}."
+ },
+ "s557:12": {
+  "src": "7530895271",
+  "en": "Ah... But it is no good."
+ },
+ "s557:13": {
+  "src": "e8fd52d8b1",
+  "en": "Your bond with the {w507} is not properly tied now."
+ },
+ "s557:14": {
+  "src": "9503f7d2fe",
+  "en": "If you did not meet him at the {w51}, you cannot deepen your ties with {c23.k29}."
+ },
+ "s557:15": {
+  "src": "5c288f8ce9",
+  "en": "(At the {w51}? I'll check the Notes later.)"
+ },
+ "s557:16": {
+  "src": "c685408fa8",
+  "en": "The fate where you spend the spring in {w46} with {c23.k29} is hazy."
+ },
+ "s557:17": {
+  "src": "ddf0f4ec17",
+  "en": "It will soon vanish if you are with {c23.k23}."
+ },
+ "s557:18": {
+  "src": "d6a014b2b5",
+  "en": "I see. Thank you for telling me so much, {c23.k31}."
+ },
+ "s557:19": {
+  "src": "984fc84d81",
+  "en": "{w479}, here, your ties with the {w507} are distant. It may be no use now..."
+ },
+ "s557:20": {
+  "src": "58e83194c3",
+  "en": "Earlier... in {w46} in the spring, it might have gone well."
+ },
+ "s557:21": {
+  "src": "765886bc5c",
+  "en": "...In this time and space, your ties with the {w507} are thin. It may be too late now."
+ },
+ "s557:22": {
+  "src": "62c186e8f1",
+  "en": "I saw a sign of it earlier... in {w46}, in the spring."
+ },
+ "s557:23": {
+  "src": "92383cf6ed",
+  "en": "(I see... It looks like I have to go back to {w46} in the spring.)"
+ },
+ "s557:24": {
+  "src": "9ea37fdd0b",
+  "en": "The fate where you can be with {c23.k29} in {w46} in the spring is hazy."
+ },
+ "s557:25": {
+  "src": "ddf0f4ec17",
+  "en": "It will soon vanish if you are with {c23.k23}."
+ },
+ "s557:26": {
+  "src": "509927e66e",
+  "en": "The fate where you spend time with {c23.k29} in {w46} in the spring is not a sure one."
+ },
+ "s557:27": {
+  "src": "700e8d9201",
+  "en": "If you are with {c23.k23}, that fate will soon vanish."
+ },
+ "s557:28": {
+  "src": "2a9dacf631",
+  "en": "I see. Thank you for telling me so much."
+ },
+ "s557:29": {
+  "src": "0f9168400b",
+  "en": "But your bond with the {w507} is not properly tied now."
+ },
+ "s557:30": {
+  "src": "9503f7d2fe",
+  "en": "If you did not meet him at the {w51}, you cannot deepen your ties with {c23.k29}."
+ },
+ "s557:31": {
+  "src": "cc6658ab3a",
+  "en": "Do not rush, {w479}. Even if you go back to {w46} in the spring as you are, a bond is missing."
+ },
+ "s557:32": {
+  "src": "9183d2294d",
+  "en": "If you do not meet once at the {w51}, you cannot deepen your ties with {c23.k29}."
+ },
+ "s557:33": {
+  "src": "5c288f8ce9",
+  "en": "(At the {w51}? I'll check the Notes later.)"
+ },
+ "s557:34": {
+  "src": "da70a56732",
+  "en": "And the fate where you spend the spring in {w46} with the {w507} is hazy."
+ },
+ "s557:35": {
+  "src": "ddf0f4ec17",
+  "en": "It will soon vanish if you are with {c23.k23}."
+ },
+ "s557:36": {
+  "src": "509927e66e",
+  "en": "The fate where you spend time with {c23.k29} in {w46} in the spring is not a sure one."
+ },
+ "s557:37": {
+  "src": "700e8d9201",
+  "en": "If you are with {c23.k23}, that fate will soon vanish."
+ },
+ "s557:38": {
+  "src": "d6a014b2b5",
+  "en": "I see. Thank you for telling me so much, {c23.k31}."
+ },
+ "s557:39": {
+  "src": "b257c31a2f",
+  "en": "{w479}... It is not enough."
+ },
+ "s557:40": {
+  "src": "8bd34dc94d",
+  "en": "To deepen your bond with the {w507}, something important is not enough."
+ },
+ "s557:41": {
+  "src": "edeb2d00ce",
+  "en": "{w479}, you are missing something important to deepen your ties with the {w507}."
+ },
+ "s557:42": {
+  "src": "db8068d75e",
+  "en": "Something important?"
+ },
+ "s557:43": {
+  "src": "38aafa4760",
+  "en": "After the battle at {w53}, the {w507} and the {w479} will grow very close."
+ },
+ "s557:44": {
+  "src": "f9e1d27532",
+  "en": "That is very important. It concerns your bond, too."
+ },
+ "s557:45": {
+  "src": "6ff64071bd",
+  "en": "After the battle at {w53}, I see that the {w507} and the {w479} will come close."
+ },
+ "s557:46": {
+  "src": "b493ca49b6",
+  "en": "That seems to be important for deepening your ties with the {w507}."
+ },
+ "s557:47": {
+  "src": "c1e8182fc9",
+  "en": "It seems to concern your bond, too."
+ },
+ "s557:48": {
+  "src": "7f72bd7ab3",
+  "en": "Something important... that concerns our bond, too?"
+ },
+ "s557:49": {
+  "src": "12d9197fdd",
+  "en": "(I wonder what it is... I'd better check the Notes later.)"
+ },
+ "s557:50": {
+  "src": "15c015100e",
+  "en": "You can deepen your ties with the {w507} here in {w48}. That is what I see."
+ },
+ "s557:51": {
+  "src": "011d039ad0",
+  "en": "It seems that you can deepen your ties with the {w507} here in {w48}."
+ },
+ "s557:52": {
+  "src": "9aedb6f3c6",
+  "en": "Really?"
+ },
+ "s557:53": {
+  "src": "b574259b33",
+  "en": "Hehe, I'm looking forward to it. But it's important to raise your bond, too."
+ },
+ "s557:54": {
+  "src": "19b6b34b93",
+  "en": "Yes, that is right. But there is something that I want you to be careful about."
+ },
+ "s557:55": {
+  "src": "da7bf5780c",
+  "en": "Training with {c23.k29} is not good for deepening your ties."
+ },
+ "s557:56": {
+  "src": "2d24666361",
+  "en": "That is the luck that I see."
+ },
+ "s557:57": {
+  "src": "b56899028b",
+  "en": "Wait... The bond is needed, but I want you to be careful."
+ },
+ "s557:58": {
+  "src": "534b11cbb1",
+  "en": "I see that training at {w96} is not good for deepening your ties."
+ },
+ "s557:59": {
+  "src": "015d61be0a",
+  "en": "Do you mean that I'd better not train too much in {w48}?"
+ },
+ "s557:60": {
+  "src": "70744de80d",
+  "en": "You cannot deepen your ties with the {w507} here any more than now."
+ },
+ "s557:61": {
+  "src": "cdb0e55479",
+  "en": "That is in a fate further on... I see a sign of it in {w48}, in the summer."
+ },
+ "s557:62": {
+  "src": "c08df553cd",
+  "en": "I see. {w48} in the summer, right? Thank you."
+ },
+ "s557:63": {
+  "src": "73fd1c2fd8",
+  "en": "In this time and space, I see that your ties with the {w507} are thin."
+ },
+ "s557:64": {
+  "src": "d0cdc12e4a",
+  "en": "It seems that you cannot deepen your ties except in the {w48} of a different fate from this one."
+ },
+ "s557:65": {
+  "src": "5603ccd30c",
+  "en": "(The {w48} of a different fate from this one...?)"
+ },
+ "s557:66": {
+  "src": "a8d35b9eb7",
+  "en": "(Maybe it was wrong of us to attack {w53} in the battle at {w52}?)"
+ },
+ "s557:67": {
+  "src": "ec016b88ad",
+  "en": "I understand most of it. Thank you, {c23.k31}."
+ },
+ "s557:68": {
+  "src": "c3da232352",
+  "en": "{c23.k21}, I want you to listen calmly."
+ },
+ "s557:69": {
+  "src": "a5a50cf950",
+  "en": "In this fate, your ties with the {w507} are thin. It may be too late now."
+ },
+ "s557:70": {
+  "src": "cb06f7a15f",
+  "en": "Is that so...? What a pity."
+ },
+ "s557:71": {
+  "src": "68e54be69b",
+  "en": "In {w48} in the summer... In {w48}, before {w53}, there seems to be something that concerns your ties."
+ },
+ "s557:72": {
+  "src": "c379b4b2a4",
+  "en": "{w48}, before going to {w53}... I see. Thank you, {c23.k31}."
+ },
+ "s557:73": {
+  "src": "5c9f084bde",
+  "en": "Ah... {w479}, it is not enough."
+ },
+ "s557:74": {
+  "src": "903d70d87f",
+  "en": "What you need to deepen your bond with the {w507}."
+ },
+ "s557:75": {
+  "src": "fea34f03ac",
+  "en": "{w479}... It is missing."
+ },
+ "s557:76": {
+  "src": "ab30bbc303",
+  "en": "It seems that you are missing something that you need to deepen your ties with the {w507}."
+ },
+ "s557:77": {
+  "src": "edd561118c",
+  "en": "What on earth do I need?"
+ },
+ "s557:78": {
+  "src": "e9ef6d1e3b",
+  "en": "I see that the {w479} and the {w507} will come close. That is what you need..."
+ },
+ "s557:79": {
+  "src": "7fa1f6d41c",
+  "en": "It is... in {w47}, in the autumn."
+ },
+ "s557:80": {
+  "src": "ac2d403d57",
+  "en": "I see luck in the distance that brings the {w479} and the {w507} close."
+ },
+ "s557:81": {
+  "src": "35941d4c65",
+  "en": "I think that this is what you need. That time and space is... {w47}, in the autumn."
+ },
+ "s557:82": {
+  "src": "e36b1cce98",
+  "en": "I don't really know what I need, but..."
+ },
+ "s557:83": {
+  "src": "15c4dbcb9d",
+  "en": "for now, I should just go to {w47} in the autumn, right?"
+ },
+ "s557:84": {
+  "src": "fde6418ce0",
+  "en": "{c23.k21}, be glad. I see that your ties with the {w507} will deepen here in {w46}."
+ },
+ "s557:85": {
+  "src": "6cd8d8d8ed",
+  "en": "Really?! I'm happy."
+ },
+ "s557:86": {
+  "src": "4510f75827",
+  "en": "Hehe, I'm glad for you."
+ },
+ "s557:87": {
+  "src": "111b6bd2eb",
+  "en": "But if you get along too well with the others..."
+ },
+ "s557:88": {
+  "src": "13f177e904",
+  "en": "you may not be able to grow close to {c23.k29}, so be careful."
+ },
+ "s557:89": {
+  "src": "016f168bf0",
+  "en": "Ahaha, you're right. I'll be careful."
+ },
+ "s557:90": {
+  "src": "ed95b8bcd6",
+  "en": "(I'm sure that I shouldn't deepen my bonds with the others.)"
+ },
+ "s557:91": {
+  "src": "7acd36a38a",
+  "en": "There are other things that you must be careful about, too."
+ },
+ "s557:92": {
+  "src": "b1ec760002",
+  "en": "You cannot take your time to talk with {c23.k29} unless it is before the battle with {c23.k39}."
+ },
+ "s557:93": {
+  "src": "a2bf7f19d3",
+  "en": "If I solve the mystery too soon, I won't have time for that..."
+ },
+ "s557:94": {
+  "src": "9f63dfbcef",
+  "en": "I'll try talking to {c23.k29} before then."
+ },
+ "s557:95": {
+  "src": "e333c55c34",
+  "en": "Do your best, {c23.k21}."
+ },
+ "s557:96": {
+  "src": "c3da232352",
+  "en": "{c23.k21}, I want you to listen calmly."
+ },
+ "s557:97": {
+  "src": "a5a50cf950",
+  "en": "In this fate, your ties with the {w507} are thin. It may be too late now."
+ },
+ "s557:98": {
+  "src": "c6674e796d",
+  "en": "I see... Where should I go?"
+ },
+ "s557:99": {
+  "src": "45c1f24c13",
+  "en": "I see a sign that your ties will deepen... in {w46}, in the autumn."
+ },
+ "s557:100": {
+  "src": "9967990ab1",
+  "en": "I see. I should have gone to {w46}. I understand."
+ },
+ "s557:101": {
+  "src": "4f5d362b96",
+  "en": "Here, you cannot deepen your ties with the {w507} any more than now."
+ },
+ "s557:102": {
+  "src": "6dbbd06763",
+  "en": "Further on in time and space... I see a sign of it in {w46}, in the autumn."
+ },
+ "s557:103": {
+  "src": "e26353248c",
+  "en": "In this time and space, it seems that you cannot deepen your ties with the {w507} any more than now."
+ },
+ "s557:104": {
+  "src": "beca07f4fa",
+  "en": "You can further on in time and space... in {w46}, in the autumn. That is what I see."
+ },
+ "s557:105": {
+  "src": "d8eb56a59e",
+  "en": "I see. I'm looking forward to it."
+ },
+ "s557:106": {
+  "src": "082f6a3529",
+  "en": "Here in {w46}, there is an important meeting that will deepen your ties with the {w507}."
+ },
+ "s557:107": {
+  "src": "2e878b26df",
+  "en": "Really, {c23.k31}?"
+ },
+ "s557:108": {
+  "src": "729f3ffece",
+  "en": "Yes, but this fate is complicated. It is no good if you are with the {w507}."
+ },
+ "s557:109": {
+  "src": "54efd18da5",
+  "en": "...I see that it is a good omen if the {w501} has joined you."
+ },
+ "s557:110": {
+  "src": "b3bf08071b",
+  "en": "(So it's no good if I'm with {c23.k29}...)"
+ },
+ "s557:111": {
+  "src": "651d8b748c",
+  "en": "(and I have to have the {w501}... {c23.k23} join us...?)"
+ },
+ "s557:112": {
+  "src": "cd5a067256",
+  "en": "I don't really get it, but I see."
+ },
+ "s557:113": {
+  "src": "b73eda3bd9",
+  "en": "Yes. That is how I see the stars turn."
+ },
+ "s557:114": {
+  "src": "615cdaae7e",
+  "en": "{c23.k21}, the fate that you are in now is not good."
+ },
+ "s557:115": {
+  "src": "cacb04c540",
+  "en": "Like this, you cannot deepen your ties with the {w507}."
+ },
+ "s557:116": {
+  "src": "361ad88307",
+  "en": "As your fate flows now, you cannot deepen your ties with the {w507} any more than this."
+ },
+ "s557:117": {
+  "src": "81fce711d6",
+  "en": "That is what I see."
+ },
+ "s557:118": {
+  "src": "1cea071c3c",
+  "en": "Is that... so? What a pity."
+ },
+ "s557:119": {
+  "src": "f3a97b78c8",
+  "en": "Hey, {c23.k31}. What's wrong with the fate that we're in now?"
+ },
+ "s557:120": {
+  "src": "cc8f2019c8",
+  "en": "What you need is... a meeting in {w46}, in the spring."
+ },
+ "s557:121": {
+  "src": "710de692d7",
+  "en": "If you are with the {w501} in {w46}, a new fate will open."
+ },
+ "s557:122": {
+  "src": "c36b38f8bf",
+  "en": "--{w46}, in the spring. You did not have the meeting that you needed there."
+ },
+ "s557:123": {
+  "src": "b7cc6969b6",
+  "en": "If you had spent that time with the {w501}, a new fate would have opened."
+ },
+ "s557:124": {
+  "src": "edfb8ebdfb",
+  "en": "The {w501}... You mean {c23.k23}, right?"
+ },
+ "s557:125": {
+  "src": "b75b326ac0",
+  "en": "(To have {c23.k23} join us in {w46} in the spring...)"
+ },
+ "s557:126": {
+  "src": "83316ff54f",
+  "en": "(I can find the details if I look at the Notes, right?)"
+ },
+ "s557:127": {
+  "src": "d69245f8ae",
+  "en": "I think I sort of know what I should do."
+ },
+ "s557:128": {
+  "src": "a2864afe16",
+  "en": "Thank you, {c23.k31}."
+ },
+ "s557:129": {
+  "src": "97789cf3c9",
+  "en": "Your ties with the {w507} have deepened, and the Honey Moon has grown much fuller."
+ },
+ "s557:130": {
+  "src": "f5e513a551",
+  "en": "You should go on to the future like this."
+ },
+ "s557:131": {
+  "src": "a56a8d8740",
+  "en": "But... the Honey Moon isn't all the way full yet."
+ },
+ "s557:132": {
+  "src": "49f98f6ffd",
+  "en": "For now, it is a good omen to protect Kyou, and open a fate that leads on to the future."
+ },
+ "s557:133": {
+  "src": "58b0825699",
+  "en": "It is after that that you should deepen the missing ties with the {w507}."
+ },
+ "s557:134": {
+  "src": "24c60c8a5a",
+  "en": "What's missing now is, I think, in Kyou in the spring..."
+ },
+ "s557:135": {
+  "src": "69683ecbac",
+  "en": "The ties between the {w507} and {c23.k21} have deepened very much."
+ },
+ "s557:136": {
+  "src": "8d2215929b",
+  "en": "The Honey Moon is full."
+ },
+ "s557:137": {
+  "src": "59c2f66309",
+  "en": "The ties between the {w507} and {c23.k21} have deepened enough."
+ },
+ "s557:138": {
+  "src": "76106ac99d",
+  "en": "The Honey Moon has become full."
+ },
+ "s557:139": {
+  "src": "8f815c686d",
+  "en": "O-Oh, I see..."
+ },
+ "s557:140": {
+  "src": "421e873008",
+  "en": "I'm glad for you."
+ },
+ "s557:141": {
+  "src": "06d49737d8",
+  "en": "I am sure that at the end of this fate, the {w479} and the {w507} can be together."
+ },
+ "s557:142": {
+  "src": "4c3d37ce73",
+  "en": "If you go on along this fate, I am sure that you can reach a good ending."
+ },
+ "s557:143": {
+  "src": "e333c55c34",
+  "en": "Do your best, {c23.k21}."
+ },
+ "s557:144": {
+  "src": "79c600a62c",
+  "en": "But, {w479}, do not forget."
+ },
+ "s557:145": {
+  "src": "0611329877",
+  "en": "The Honey Moon that is full now is very hazy. No one knows when it will wane."
+ },
+ "s557:146": {
+  "src": "d576ed5271",
+  "en": "Before it wanes... go on along your fate."
+ },
+ "s557:147": {
+  "src": "e902307752",
+  "en": "But there is one thing that I want you to be careful about."
+ },
+ "s557:148": {
+  "src": "d0062211b4",
+  "en": "These ties are full, but they are very fragile."
+ },
+ "s557:149": {
+  "src": "9a3d6309c6",
+  "en": "I think that you should go on along your fate before they wane."
+ },
+ "s557:150": {
+  "src": "ef381a26fb",
+  "en": "They're fragile, huh? Okay, I'll be careful."
+ },
+ "s557:151": {
+  "src": "525647f7ff",
+  "en": "(Maybe I should do the battle of Yashima over, too, just in case.)"
+ },
+ "s557:152": {
+  "src": "fea34f03ac",
+  "en": "{w479}... It is missing."
+ },
+ "s557:153": {
+  "src": "ab30bbc303",
+  "en": "It seems that you are missing something that you need to deepen your ties with the {w507}."
+ },
+ "s557:154": {
+  "src": "edd561118c",
+  "en": "What on earth do I need?"
+ },
+ "s557:155": {
+  "src": "8d808bd955",
+  "en": "I see luck close by that brings the {w479} and the {w507} close."
+ },
+ "s557:156": {
+  "src": "dd39c2c4c5",
+  "en": "I think that you should catch that luck here in {w47}."
+ },
+ "s557:157": {
+  "src": "e36b1cce98",
+  "en": "I don't really know what I need, but..."
+ },
+ "s557:158": {
+  "src": "329aa7318e",
+  "en": "So there's something here in {w47} this autumn. I'll do my best to find it."
+ }
+}

@@ -1,0 +1,422 @@
+{
+ "s095:0": {
+  "src": "18a67d043a",
+  "en": "What did you make?"
+ },
+ "s095:1": {
+  "src": "3d02088d0a",
+  "en": "Yes. I'll be there for sure."
+ },
+ "s095:2": {
+  "src": "b55f878125",
+  "en": "I don't want to stay up late... I'm sorry."
+ },
+ "s095:3": {
+  "src": "3c31fca6c7",
+  "en": "Have you liked inventing since you were little?"
+ },
+ "s095:4": {
+  "src": "340a8851a7",
+  "en": "Is that gun your invention too, {c23.k27}?"
+ },
+ "s095:5": {
+  "src": "5e72f40ac1",
+  "en": "(This might be a world I can't keep up with...)"
+ },
+ "s095:6": {
+  "src": "97a64292ea",
+  "en": "Hey, hey, you two! Do you have a second?"
+ },
+ "s095:7": {
+  "src": "9f7cc34e60",
+  "en": "Oh, {c23.k27}, you're so noisy."
+ },
+ "s095:8": {
+  "src": "1a2e0a9445",
+  "en": "I made something fun, so I'm thinking of trying it out on the beach tonight."
+ },
+ "s095:9": {
+  "src": "4760e26cbf",
+  "en": "Won't you all come and watch, too, if you like?"
+ },
+ "s095:10": {
+  "src": "44d62e0de7",
+  "en": "{c23.k27} is going to show us something."
+ },
+ "s095:11": {
+  "src": "eec4009d53",
+  "en": "Well, you'll have to wait for the real thing."
+ },
+ "s095:12": {
+  "src": "61d6a9a653",
+  "en": "You should always save the best for last, right?"
+ },
+ "s095:13": {
+  "src": "2cc4e7d7b1",
+  "en": "Mm. I like that answer."
+ },
+ "s095:14": {
+  "src": "96a32e8d44",
+  "en": "You're coming too, aren't you, {c23.k30}?"
+ },
+ "s095:15": {
+  "src": "20390f49a7",
+  "en": "All right. I suppose I must."
+ },
+ "s095:16": {
+  "src": "f53324cee4",
+  "en": "O-Oh. What about you, {c23.k30}?"
+ },
+ "s095:17": {
+  "src": "fd2497826b",
+  "en": "No, thank you. I don't have so much free time that I can listen to you brag, {c23.k27}."
+ },
+ "s095:18": {
+  "src": "8a83b8c5be",
+  "en": "That's harsh."
+ },
+ "s095:19": {
+  "src": "821035f2e6",
+  "en": "Oh well, maybe I'll go and ask {c23.k23} and the others."
+ },
+ "s095:20": {
+  "src": "918e950b81",
+  "en": "I'll come and get you around sundown, so look forward to it, okay?"
+ },
+ "s095:21": {
+  "src": "79fbf4c0c4",
+  "en": "\"Look forward to it,\" huh...? {c23.k27} must be really confident."
+ },
+ "s095:22": {
+  "src": "75fbdc8de6",
+  "en": "Who knows? {c23.k27} is always like that."
+ },
+ "s095:23": {
+  "src": "022304deb1",
+  "en": "Ladies and gentlemen!"
+ },
+ "s095:24": {
+  "src": "aa47bb053b",
+  "en": "Thank you for gathering here today for yours truly, Kagetoki--"
+ },
+ "s095:25": {
+  "src": "7e1b42a7db",
+  "en": "{c23.k27}! We don't need a speech, so please hurry up."
+ },
+ "s095:26": {
+  "src": "cdcb3a83c8",
+  "en": "Aww, that's cold."
+ },
+ "s095:27": {
+  "src": "ea1cb816ee",
+  "en": "It's more exciting if you build it up first, and then, boom!"
+ },
+ "s095:28": {
+  "src": "6ff5a6b152",
+  "en": "That's what you get when someone cuts you off. Hurry up and show us."
+ },
+ "s095:29": {
+  "src": "1c27d0da8c",
+  "en": "As you command! Prepare to be amazed."
+ },
+ "s095:30": {
+  "src": "09ff05ee31",
+  "en": "...Fireworks?!"
+ },
+ "s095:31": {
+  "src": "bd3b2d1ad5",
+  "en": "Wow, {c23.k27}! I never thought I'd get to see fireworks in this world."
+ },
+ "s095:32": {
+  "src": "31a06bcfa2",
+  "en": "So these are called fireworks? Huh, they're beautiful."
+ },
+ "s095:33": {
+  "src": "d6e5348b5c",
+  "en": "So your world has things like this all the time..."
+ },
+ "s095:34": {
+  "src": "253ae58502",
+  "en": "Yes. But they're beautiful when you haven't seen them in a while."
+ },
+ "s095:35": {
+  "src": "bf10c8ef1e",
+  "en": "The fireworks are beautiful, {c23.k21}!"
+ },
+ "s095:36": {
+  "src": "e404709399",
+  "en": "They are beautiful. Do you like fireworks too, {c23.k21}?"
+ },
+ "s095:37": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ },
+ "s095:38": {
+  "src": "a63691569f",
+  "en": "I'd be delighted if his inventions were always like this."
+ },
+ "s095:39": {
+  "src": "6a31a8eab5",
+  "en": "I'm surprised you got your hands on black powder."
+ },
+ "s095:40": {
+  "src": "f4d0500250",
+  "en": "Black powder...?"
+ },
+ "s095:41": {
+  "src": "ef8b8f861d",
+  "en": "No, no. This is just another use of onmyou arts."
+ },
+ "s095:42": {
+  "src": "7afdd71102",
+  "en": "They are beautiful, but... they vanish in an instant... How fleeting."
+ },
+ "s095:43": {
+  "src": "ec528640b6",
+  "en": "It is a beauty... that belongs only to things that vanish."
+ },
+ "s095:44": {
+  "src": "03d9c3a719",
+  "en": "To think that you can even make things like this. You really do love inventing, {c23.k27}."
+ },
+ "s095:45": {
+  "src": "f86eda4c2e",
+  "en": "It almost seems a waste that only we get to see them."
+ },
+ "s095:46": {
+  "src": "f96db52b11",
+  "en": "After that, we all looked up at {c23.k27}'s fireworks without a word."
+ },
+ "s095:47": {
+  "src": "067a33ba98",
+  "en": "Without ever growing tired of them, on and on..."
+ },
+ "s095:48": {
+  "src": "25a2358af7",
+  "en": "{c23.k27}, that was amazing. Do you always invent things like that?"
+ },
+ "s095:49": {
+  "src": "866f2d35f6",
+  "en": "I can't say always."
+ },
+ "s095:50": {
+  "src": "1daf291651",
+  "en": "But when I have time, I'm usually making something new."
+ },
+ "s095:51": {
+  "src": "f22a0d88fa",
+  "en": "It's been a while since one went as well as today's, though."
+ },
+ "s095:52": {
+  "src": "fce5b1f84c",
+  "en": "(He looks really happy. {c23.k27} must love inventing.)"
+ },
+ "s095:53": {
+  "src": "4c67d26908",
+  "en": "Yep, yep. I've loved it ever since I was tiny."
+ },
+ "s095:54": {
+  "src": "9ced1bb800",
+  "en": "Taking all sorts of things apart, and putting them together."
+ },
+ "s095:55": {
+  "src": "636f73cb43",
+  "en": "When I was sent to {w46} as a kid to study onmyoudou, too..."
+ },
+ "s095:56": {
+  "src": "cf0095916d",
+  "en": "the only thing I looked forward to was seeing rare tools from other lands."
+ },
+ "s095:57": {
+  "src": "37a6db8a1c",
+  "en": "But training in onmyoudou was so hard."
+ },
+ "s095:58": {
+  "src": "e6f7d930b1",
+  "en": "Nothing but study, day and night. And however much I did, there was always more."
+ },
+ "s095:59": {
+  "src": "717e6b5d88",
+  "en": "I did my best, in my own way, but if you can't do it, you can't do it."
+ },
+ "s095:60": {
+  "src": "813e104b0a",
+  "en": "On top of that, I always choke when it really counts."
+ },
+ "s095:61": {
+  "src": "c2b88a5da8",
+  "en": "When an {w30} or something showed up in front of me, I'd panic and mess up my spells."
+ },
+ "s095:62": {
+  "src": "8f43865b58",
+  "en": "I got scolded an awful lot for that back then."
+ },
+ "s095:63": {
+  "src": "0f3eb2cd80",
+  "en": "So after I went back to {w47}, I built this gun."
+ },
+ "s095:64": {
+  "src": "fbcc900761",
+  "en": "Oh, this gun is my invention, too."
+ },
+ "s095:65": {
+  "src": "b94b374ced",
+  "en": "...To tell the truth, I'm no good at incantations or making signs with my hands."
+ },
+ "s095:66": {
+  "src": "4155e1a8fe",
+  "en": "I often mess up when I panic."
+ },
+ "s095:67": {
+  "src": "c9875d3284",
+  "en": "So I made this gun, so that I won't fail when it counts."
+ },
+ "s095:68": {
+  "src": "d05f74e318",
+  "en": "Hahaha. That face. I knew it, everyone's like that."
+ },
+ "s095:69": {
+  "src": "937a6487b3",
+  "en": "(My face?! Did it show just now?)"
+ },
+ "s095:70": {
+  "src": "875e93ed75",
+  "en": "When I talk about inventions like this, {c23.k30} often makes that face, too."
+ },
+ "s095:71": {
+  "src": "11e26e8fdd",
+  "en": "\"That sounds so complicated...\" Like that."
+ },
+ "s095:72": {
+  "src": "be3bc0cd30",
+  "en": "No... Um... I wasn't thinking anything like that."
+ },
+ "s095:73": {
+  "src": "811702c13e",
+  "en": "It's okay, don't worry about it."
+ },
+ "s095:74": {
+  "src": "0d7361fead",
+  "en": "I got a little carried away, too, since it went well today."
+ },
+ "s095:75": {
+  "src": "1e61199cb8",
+  "en": "Well, shall we go home soon?"
+ },
+ "s095:76": {
+  "src": "a26b8d7fb1",
+  "en": "With this gun I can prepare in advance, so I never panic and mess up a spell."
+ },
+ "s095:77": {
+  "src": "fe20ec1c75",
+  "en": "Really, it'd be cool if I could just make the signs, snap, snap..."
+ },
+ "s095:78": {
+  "src": "e6fba8a1ad",
+  "en": "and dash off talismans like it was nothing."
+ },
+ "s095:79": {
+  "src": "bb374dffdb",
+  "en": "But once you get used to it, it's hard to give it up."
+ },
+ "s095:80": {
+  "src": "8277cbc4e3",
+  "en": "You shot today's fireworks from that gun, too, didn't you?"
+ },
+ "s095:81": {
+  "src": "233c74b1f9",
+  "en": "I invented it only for fighting in the first place, but..."
+ },
+ "s095:82": {
+  "src": "b64649cfb0",
+  "en": "I'm glad everyone could have fun with it today."
+ },
+ "s095:83": {
+  "src": "a5c9d98d2b",
+  "en": "Oh, right. Do they shoot these fireworks from weapons like this in your world, too?"
+ },
+ "s095:84": {
+  "src": "0fb697d66b",
+  "en": "No, they don't. In my world, fireworks are fireworks. They're nothing like weapons."
+ },
+ "s095:85": {
+  "src": "d671852838",
+  "en": "Thank goodness. You and {c23.k26} and {c23.k22} all seemed to know about guns and fireworks."
+ },
+ "s095:86": {
+  "src": "5b1a3ffe3b",
+  "en": "I thought you might come from a world full of weapons like this."
+ },
+ "s095:87": {
+  "src": "2c2287066c",
+  "en": "Fireworks aren't, but guns are weapons."
+ },
+ "s095:88": {
+  "src": "59531f79d6",
+  "en": "Where I lived, I never saw a real gun, though."
+ },
+ "s095:89": {
+  "src": "e86ba36152",
+  "en": "Huh? If you've never seen one, how did you know about them?"
+ },
+ "s095:90": {
+  "src": "5b78a272ea",
+  "en": "...Well, I knew about them from TV and games, I guess..."
+ },
+ "s095:91": {
+  "src": "51518cae9b",
+  "en": "Tee vee...? Gaymes...?"
+ },
+ "s095:92": {
+  "src": "0f2132ba75",
+  "en": "Um... How do I explain it...?"
+ },
+ "s095:93": {
+  "src": "e7da5c141f",
+  "en": "Oh, right, there are fake guns-- toys."
+ },
+ "s095:94": {
+  "src": "aebfcf1c8e",
+  "en": "{c23.k22} used to be crazy about these toy guns called airsoft guns."
+ },
+ "s095:95": {
+  "src": "cef6aa8f43",
+  "en": "So he's shown me some before."
+ },
+ "s095:96": {
+  "src": "9e1e907734",
+  "en": "I see, a toy gun. If it's a toy, nobody gets hurt."
+ },
+ "s095:97": {
+  "src": "0f070b4cb2",
+  "en": "No. It does seem to hurt a lot if you get hit, though..."
+ },
+ "s095:98": {
+  "src": "76507471c4",
+  "en": "Hahaha. I don't like pain."
+ },
+ "s095:99": {
+  "src": "b5ab60b7af",
+  "en": "If it's going to hurt, I'd rather pass out first."
+ },
+ "s095:100": {
+  "src": "a4643da869",
+  "en": "...Hm? Could I use that? Yeah... If I do it right..."
+ },
+ "s095:101": {
+  "src": "b49531f615",
+  "en": "{c23.k27}? What's wrong?"
+ },
+ "s095:102": {
+  "src": "138cee3288",
+  "en": "Sorry, sorry. I just had an idea for my next invention, and I got..."
+ },
+ "s095:103": {
+  "src": "799c484f79",
+  "en": "Haha, I guess I was the only one having a ball."
+ },
+ "s095:104": {
+  "src": "b9996acda2",
+  "en": "We'd better not stay out too late. Shall we go home?"
+ }
+}

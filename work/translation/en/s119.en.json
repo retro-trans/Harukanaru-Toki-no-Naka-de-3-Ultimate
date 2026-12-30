@@ -1,0 +1,392 @@
+{
+ "s119:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s119:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s119:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s119:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s119:4": {
+  "src": "d065be317b",
+  "en": "Common A, Chapter 5"
+ },
+ "s119:5": {
+  "src": "d9a7dd4cd8",
+  "en": "Hinoe, Chapter 5"
+ },
+ "s119:6": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s119:7": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s119:8": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s119:9": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s119:10": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s119:11": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s119:12": {
+  "src": "4348a6bd2e",
+  "en": "You seem used to sneaking in, {c23.k24}."
+ },
+ "s119:13": {
+  "src": "b498911816",
+  "en": "Is {w97} a big port?"
+ },
+ "s119:14": {
+  "src": "580be8f237",
+  "en": "Is it what we'd call the port of Wakayama in our world?"
+ },
+ "s119:15": {
+  "src": "87ac4aa66e",
+  "en": "But maybe it'll work out if we do our best."
+ },
+ "s119:16": {
+  "src": "752d24c7c7",
+  "en": "Is fighting them impossible after all?"
+ },
+ "s119:17": {
+  "src": "293e552de7",
+  "en": "What makes the {w244}'s {w251} so strong?"
+ },
+ "s119:18": {
+  "src": "1cfea62f41",
+  "en": "On and on, and it's mountain after mountain--"
+ },
+ "s119:19": {
+  "src": "495e1c9acd",
+  "en": "I'm surprised that such a solid road runs through the mountains."
+ },
+ "s119:20": {
+  "src": "c8d65b0a62",
+  "en": "Is this road for people who are going to pray in {w48}, too?"
+ },
+ "s119:21": {
+  "src": "91d77e4950",
+  "en": "Yeah, this road's called the {w287}. It links {w87} and {w99}."
+ },
+ "s119:22": {
+  "src": "39e3c70d93",
+  "en": "If you follow it, it's the shortest way to the {w49}."
+ },
+ "s119:23": {
+  "src": "22941b773e",
+  "en": "Even now, I'm worried about what the {w244} are up to. Let's hurry."
+ },
+ "s119:24": {
+  "src": "51575a5367",
+  "en": "So this is {w99}."
+ },
+ "s119:25": {
+  "src": "74a60492cc",
+  "en": "--It is the same {w293}, but this area feels a little different from {w48}."
+ },
+ "s119:26": {
+  "src": "dd44fd1494",
+  "en": "You're right. We've walked a long way since then."
+ },
+ "s119:27": {
+  "src": "54c3e3ae11",
+  "en": "I think we could really use a little rest."
+ },
+ "s119:28": {
+  "src": "2d6ede04a7",
+  "en": "There are many inns around here. It is a good place to recover from the journey."
+ },
+ "s119:29": {
+  "src": "7e481329ee",
+  "en": "Phew, I feel so refreshed after a bath. Hot springs are great."
+ },
+ "s119:30": {
+  "src": "5a6aeffc4a",
+  "en": "You must be tired, princess."
+ },
+ "s119:31": {
+  "src": "af7d7a7e7f",
+  "en": "If we could've taken a ship, it would've been no time at all to the mouth of the {w49}."
+ },
+ "s119:32": {
+  "src": "01be000881",
+  "en": "But I had my reasons for not taking one out."
+ },
+ "s119:33": {
+  "src": "62306e1adb",
+  "en": "What reasons?"
+ },
+ "s119:34": {
+  "src": "93123971e6",
+  "en": "{w97} is a base of the {w244}'s {w251}. It's pretty well guarded."
+ },
+ "s119:35": {
+  "src": "b167f3e12f",
+  "en": "It's better not to set foot there carelessly. Besides--"
+ },
+ "s119:36": {
+  "src": "b0f1ad87d5",
+  "en": "if you're going to sneak in somewhere, it has no charm to go by the front door, right?"
+ },
+ "s119:37": {
+  "src": "4674a7f460",
+  "en": "But we have to go to {w97}, don't we?"
+ },
+ "s119:38": {
+  "src": "6266ea2be1",
+  "en": "Heh, are you getting your hopes up, princess?"
+ },
+ "s119:39": {
+  "src": "dc2b99dd72",
+  "en": "Yeah, it's the linchpin of trade in {w294}. It's a really busy place."
+ },
+ "s119:40": {
+  "src": "a74eb8914b",
+  "en": "Huh, so that's what you call it in your world. I'll have to remember that."
+ },
+ "s119:41": {
+  "src": "7aab8129f8",
+  "en": "To tell the truth, I've been there a few times to scout it out."
+ },
+ "s119:42": {
+  "src": "cff0740606",
+  "en": "{w97} packed with {w244} warships was quite a sight."
+ },
+ "s119:43": {
+  "src": "b6826deb09",
+  "en": "Do the {w244} have that many warships?"
+ },
+ "s119:44": {
+  "src": "00557d12e3",
+  "en": "Yes, the {w244} have a mighty {w251}."
+ },
+ "s119:45": {
+  "src": "355bfaa6fd",
+  "en": "The number of their warships alone is considerable."
+ },
+ "s119:46": {
+  "src": "b7e246d981",
+  "en": "First of all, we have to find some way to whittle down the {w244}'s {w251}."
+ },
+ "s119:47": {
+  "src": "cd50b8f028",
+  "en": "Otherwise, even if the {w382} helps us, it will only mean more needless sacrifices."
+ },
+ "s119:48": {
+  "src": "0f80f67450",
+  "en": "In other words, we can't fight the {w244}'s {w251} as things are now."
+ },
+ "s119:49": {
+  "src": "41df9b22b0",
+  "en": "As {w257}, the {w386}, I can't take a bet with bad odds."
+ },
+ "s119:50": {
+  "src": "f169c23880",
+  "en": "You're {w257}, the {w386}?! Is that true?"
+ },
+ "s119:51": {
+  "src": "8e55c03fe1",
+  "en": "Huh? Didn't anybody tell you, {c23.k23}?"
+ },
+ "s119:52": {
+  "src": "2a3fed9188",
+  "en": "It's the first I've heard of it."
+ },
+ "s119:53": {
+  "src": "756644d5b0",
+  "en": "Why did all of you keep quiet about something so important--"
+ },
+ "s119:54": {
+  "src": "3a1f5c5328",
+  "en": "The people of {w48} are cautious."
+ },
+ "s119:55": {
+  "src": "2a0c79248c",
+  "en": "Whatever the reason, the {w386} himself has gone and joined us."
+ },
+ "s119:56": {
+  "src": "e9f0e7b18a",
+  "en": "So please don't lose your temper and make the {w245} look bad, {c23.k23}."
+ },
+ "s119:57": {
+  "src": "d6e3b87a1b",
+  "en": "I know! The {w245} badly need a stronger {w251} right now."
+ },
+ "s119:58": {
+  "src": "70fda2b2ea",
+  "en": "I'll have to turn a blind eye to a thing or two."
+ },
+ "s119:59": {
+  "src": "dd6fd6048b",
+  "en": "Hmm... So the {w244}'s {w251} really is a terrible enemy for the {w245}."
+ },
+ "s119:60": {
+  "src": "0b137908f6",
+  "en": "You're so innocent. You think anything will work out if you just do your best."
+ },
+ "s119:61": {
+  "src": "f4faa6b44d",
+  "en": "I'd love to let you go on dreaming sweet dreams, but--"
+ },
+ "s119:62": {
+  "src": "e9f8fbbe9b",
+  "en": "what exactly do you mean to do, and how? I'd like to hear that part."
+ },
+ "s119:63": {
+  "src": "ca0fba188f",
+  "en": "Huh, so you give up if somebody tells you it's impossible?"
+ },
+ "s119:64": {
+  "src": "e493755d86",
+  "en": "I do not! Nothing will ever change if we give up because it's impossible."
+ },
+ "s119:65": {
+  "src": "e1e0693ecb",
+  "en": "Then try thinking about what you should do. Before you start moping."
+ },
+ "s119:66": {
+  "src": "c1e618a823",
+  "en": "Right, first of all, it's important to know that."
+ },
+ "s119:67": {
+  "src": "56f18a0cdf",
+  "en": "\"Know your enemy and know yourself, and you need not fear a hundred battles.\" It's the first rule of war."
+ },
+ "s119:68": {
+  "src": "0e1a7447d2",
+  "en": "I don't think I need to tell a clever princess, though."
+ },
+ "s119:69": {
+  "src": "df8784f7cb",
+  "en": "You don't have to praise me."
+ },
+ "s119:70": {
+  "src": "77bf17b019",
+  "en": "So, how are the {w251} of the {w244} and the {w245} different?"
+ },
+ "s119:71": {
+  "src": "bf72691da9",
+  "en": "Well, the biggest thing has to be the difference in the number of warships."
+ },
+ "s119:72": {
+  "src": "cc1ebb803f",
+  "en": "Hmm..."
+ },
+ "s119:73": {
+  "src": "4ae0c0a2be",
+  "en": "Up to now, I sort of thought that the {w245} were stronger."
+ },
+ "s119:74": {
+  "src": "fc48b5c153",
+  "en": "The {w245} win in our world, after all."
+ },
+ "s119:75": {
+  "src": "0651246545",
+  "en": "In a battle on land, the {w245} will never lose."
+ },
+ "s119:76": {
+  "src": "72ec133ee5",
+  "en": "But in a battle at sea, the {w244} are a step ahead. That's how it is."
+ },
+ "s119:77": {
+  "src": "db45cf3b26",
+  "en": "Are they? From the battles so far... the {w244} seem to be strong on land, too."
+ },
+ "s119:78": {
+  "src": "55e800db1c",
+  "en": "That's because the {w244} use {w30}."
+ },
+ "s119:79": {
+  "src": "cf65a01791",
+  "en": "Is that all? The way the {w244} fight is-- strangely modern, somehow."
+ },
+ "s119:80": {
+  "src": "7272f80eb6",
+  "en": "Modern...? What do you mean?"
+ },
+ "s119:81": {
+  "src": "d992bb6104",
+  "en": "I'm sorry. It's only an impression, so I can't explain it well."
+ },
+ "s119:82": {
+  "src": "224cf49334",
+  "en": "It's just that they're rational, or not very much like medieval warriors..."
+ },
+ "s119:83": {
+  "src": "34dd446edc",
+  "en": "{c23.k26}, you are speaking of the times when Lord {w249} is in command, are you not?"
+ },
+ "s119:84": {
+  "src": "807e3aa02a",
+  "en": "The way Lord {w249} fights is different from other warriors."
+ },
+ "s119:85": {
+  "src": "95937e1269",
+  "en": "{w249} again? I'll have to settle things with him someday."
+ },
+ "s119:86": {
+  "src": "14af4fe14b",
+  "en": "There is no use in being impatient, {c23.k23}."
+ },
+ "s119:87": {
+  "src": "c148d9c974",
+  "en": "I'm sorry, {c23.k29}."
+ },
+ "s119:88": {
+  "src": "0b6350f96d",
+  "en": "\"It is in dire straits that a general must keep a cool head\"... wasn't it?"
+ },
+ "s119:89": {
+  "src": "6f16f2d41a",
+  "en": "Whatever may be true on land, as things stand, the {w244} are stronger at sea.",
+  "drop": [
+   "{w251}"
+  ]
+ },
+ "s119:90": {
+  "src": "adcca065d1",
+  "en": "As long as that is so, the {w382} cannot help us either. ...Is that it?"
+ },
+ "s119:91": {
+  "src": "1d245b8ab2",
+  "en": "That's {c23.k29} for you. You catch on fast."
+ },
+ "s119:92": {
+  "src": "1174f47041",
+  "en": "The {w245} are at a disadvantage because their {w251} is small,"
+ },
+ "s119:93": {
+  "src": "dbe560c985",
+  "en": "and because they're at a disadvantage, the {w382} won't join us...",
+  "drop": [
+   "{w245}"
+  ]
+ },
+ "s119:94": {
+  "src": "06275e8bce",
+  "en": "We're going in circles. What should we do?"
+ },
+ "s119:95": {
+  "src": "e8f5c71bc4",
+  "en": "If there were a quick answer, somebody would've tried it long ago."
+ }
+}

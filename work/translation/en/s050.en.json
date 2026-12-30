@@ -1,0 +1,622 @@
+{
+ "s050:0": {
+  "src": "0ee9211f84",
+  "en": "It's all right, please don't worry about it."
+ },
+ "s050:1": {
+  "src": "8376d745bc",
+  "en": "I'm sure the head of your family is safe, too."
+ },
+ "s050:2": {
+  "src": "4a85d457b6",
+  "en": "That's too bad. I was hoping you could help us."
+ },
+ "s050:3": {
+  "src": "f2042a8109",
+  "en": "{c23.k26} had that {w472}, didn't he?"
+ },
+ "s050:4": {
+  "src": "2c11cb0cae",
+  "en": "She was good to me when I was little."
+ },
+ "s050:5": {
+  "src": "7b459c32a7",
+  "en": "I don't remember her very well anymore, though..."
+ },
+ "s050:6": {
+  "src": "c37c380d24",
+  "en": "So this is the house where the {w464} live."
+ },
+ "s050:7": {
+  "src": "36cff764c6",
+  "en": "They say the {w464} moved here to {w57} to escape the war."
+ },
+ "s050:8": {
+  "src": "b50c872306",
+  "en": "They used to live in Shijou, right in the middle of {w46}."
+ },
+ "s050:9": {
+  "src": "2cf976af95",
+  "en": "I'm glad for you, {c23.k21}. The {w464} are the clan that lends its strength to the {w479}."
+ },
+ "s050:10": {
+  "src": "4c7392b542",
+  "en": "They're said to know a great deal about {w473}, too. I'm sure they'll be a great help."
+ },
+ "s050:11": {
+  "src": "21eee2639d",
+  "en": "Uh... Yeah. That's true, but..."
+ },
+ "s050:12": {
+  "src": "65a7a0a94e",
+  "en": "Is something bothering you, {c23.k27}?"
+ },
+ "s050:13": {
+  "src": "85c780a4d1",
+  "en": "No, no, no, it's nothing serious."
+ },
+ "s050:14": {
+  "src": "afbf2b3392",
+  "en": "I think you'll understand once you meet them."
+ },
+ "s050:15": {
+  "src": "87033a592a",
+  "en": "Hmm, that sounds suspicious."
+ },
+ "s050:16": {
+  "src": "bbfaa39e3c",
+  "en": "Is this really the {w464}'s residence?"
+ },
+ "s050:17": {
+  "src": "6ffda911be",
+  "en": "C-Come on. You don't believe me? Of course it's the {w464}'s residence."
+ },
+ "s050:18": {
+  "src": "cfe1d82786",
+  "en": "Then don't be so jumpy. Let's go."
+ },
+ "s050:20": {
+  "src": "02664b248c",
+  "en": "Welcome, and thank you for coming, {w476}."
+ },
+ "s050:21": {
+  "src": "0569735848",
+  "en": "Hello."
+ },
+ "s050:22": {
+  "src": "f107d1b9f6",
+  "en": "Are you one of the {w464}?"
+ },
+ "s050:24": {
+  "src": "6a4c3b78e6",
+  "en": "Yes, I, too, am of the blood of the {w464}."
+ },
+ "s050:25": {
+  "src": "1eadf5305e",
+  "en": "But... I may not be able to call myself truly one of the {w464}."
+ },
+ "s050:26": {
+  "src": "b31d82b356",
+  "en": "Not... one of the {w464}?"
+ },
+ "s050:28": {
+  "src": "5b602e510e",
+  "en": "By rights, the {w464} have the power to see the energies of the present and to sense the future."
+ },
+ "s050:29": {
+  "src": "38c5d5047b",
+  "en": "With that power, we aid the {w476}. That is the duty of our clan."
+ },
+ "s050:30": {
+  "src": "c3ef9b0de3",
+  "en": "But... those who can use that power are rare now, even among our own."
+ },
+ "s050:31": {
+  "src": "9446930435",
+  "en": "And ever since the head of our family went missing three years ago..."
+ },
+ "s050:32": {
+  "src": "6943dfb9de",
+  "en": "You mean the one who has the {w472}?"
+ },
+ "s050:34": {
+  "src": "c611572afa",
+  "en": "Yes. We still do not know what became of our head, who had the {w472}."
+ },
+ "s050:35": {
+  "src": "acba46191d",
+  "en": "At present there is no one who possesses the power of the {w464}."
+ },
+ "s050:36": {
+  "src": "baa3ea2295",
+  "en": "I have no power that could be of use to the {w479}... I can only be ashamed."
+ },
+ "s050:37": {
+  "src": "52a100015e",
+  "en": "I am truly sorry."
+ },
+ "s050:38": {
+  "src": "3f999faa77",
+  "en": "And after you came all the way here, deep into the mountains... We are so powerless..."
+ },
+ "s050:39": {
+  "src": "fa6f7bd26e",
+  "en": "So there aren't any {w464} with the power..."
+ },
+ "s050:40": {
+  "src": "433b363cee",
+  "en": "We just heard there were people who knew a lot about {w473} and the {w479}, so we came to say hello."
+ },
+ "s050:41": {
+  "src": "8c54cfc588",
+  "en": "Please don't worry about it so much."
+ },
+ "s050:43": {
+  "src": "5c38232a97",
+  "en": "Thank you. The {w479} is as kind a person as I imagined."
+ },
+ "s050:44": {
+  "src": "986e6bcfda",
+  "en": "Since we're here, won't you tell us about the head of your family?"
+ },
+ "s050:46": {
+  "src": "29162a7b71",
+  "en": "Thank you."
+ },
+ "s050:47": {
+  "src": "2335f94136",
+  "en": "To be given such kind words by the {w479}..."
+ },
+ "s050:48": {
+  "src": "67684a2fea",
+  "en": "I am deeply moved."
+ },
+ "s050:49": {
+  "src": "0a884d021e",
+  "en": "Yes, it is just as {c23.k21} says. She is safe."
+ },
+ "s050:51": {
+  "src": "01d97d6563",
+  "en": "I-I am so sorry... Though we are of the blood of the clan, our power is not enough..."
+ },
+ "s050:52": {
+  "src": "4588a7c7b4",
+  "en": "I knew and didn't say anything, so I'm just as guilty."
+ },
+ "s050:53": {
+  "src": "ec66268166",
+  "en": "Please forgive them, {c23.k21}."
+ },
+ "s050:55": {
+  "src": "9b49b0fea1",
+  "en": "No, such a thing could never be forgiven!"
+ },
+ "s050:56": {
+  "src": "38b46ec632",
+  "en": "Lady Sumire always used to say it, too."
+ },
+ "s050:57": {
+  "src": "57c0fbf1dd",
+  "en": "That when the {w479} came, she would be sure to be of service to her."
+ },
+ "s050:58": {
+  "src": "6cc8033a3b",
+  "en": "And yet I can only be ashamed."
+ },
+ "s050:60": {
+  "src": "1f0b067ea1",
+  "en": "The dragon's {w472}?! You... Th-Then where is the {w472} now?"
+ },
+ "s050:61": {
+  "src": "095b0d0463",
+  "en": "Well... I certainly did have it until recently, but..."
+ },
+ "s050:62": {
+  "src": "0234b33019",
+  "en": "I'm sorry. The {w472} has divided into pieces."
+ },
+ "s050:63": {
+  "src": "c70b73eded",
+  "en": "Yes. The {w472} divided, and lives in the {w480}."
+ },
+ "s050:65": {
+  "src": "38eb58ea22",
+  "en": "The {w480}?! The {w480} have been chosen?"
+ },
+ "s050:66": {
+  "src": "1b2d0932db",
+  "en": "Where are they now...?"
+ },
+ "s050:67": {
+  "src": "608c6498cf",
+  "en": "If I could, I should like to meet them just once."
+ },
+ "s050:68": {
+  "src": "3948e3f5a6",
+  "en": "...What do you mean? You can't see the {w472} on our bodies?"
+ },
+ "s050:69": {
+  "src": "4602f431f9",
+  "en": "Um, this stone here. Can't you see it?"
+ },
+ "s050:70": {
+  "src": "c9c3df05e9",
+  "en": "It's on my neck, and on {c23.k27}'s chest, too."
+ },
+ "s050:71": {
+  "src": "ab82073a75",
+  "en": "You really can't see it? Mine's right in the middle of my forehead, you know?"
+ },
+ "s050:72": {
+  "src": "26ac8a2737",
+  "en": "What, other people can't see these stones?"
+ },
+ "s050:73": {
+  "src": "06f3fbc532",
+  "en": "No wonder. I thought it was weird that nobody ever said anything."
+ },
+ "s050:75": {
+  "src": "7be3b022bd",
+  "en": "No... I cannot see them..."
+ },
+ "s050:76": {
+  "src": "333642cecc",
+  "en": "If only Lady Sumire were here, how glad she would have been..."
+ },
+ "s050:78": {
+  "src": "f0d466d3d6",
+  "en": "The head of our family always looked forward to serving the {w479}."
+ },
+ "s050:79": {
+  "src": "15f8ac5d78",
+  "en": "Her name is Lady Sumire... She would surely have been so happy to know that the {w479} had come."
+ },
+ "s050:80": {
+  "src": "f351633f09",
+  "en": "Sumire? ...Like the violet...?"
+ },
+ "s050:81": {
+  "src": "e1705bbdf8",
+  "en": "{c23.k26}, wasn't your grandmother's name...?"
+ },
+ "s050:82": {
+  "src": "331f86c3b7",
+  "en": "Yes. Her name was Sumire Arikawa."
+ },
+ "s050:83": {
+  "src": "89ece5b52b",
+  "en": "The dragon's {w472}, and the same name... I can't believe there could be such a coincidence, but..."
+ },
+ "s050:84": {
+  "src": "353bbf6d00",
+  "en": "Yes, {c23.k26} is of the {w464}."
+ },
+ "s050:86": {
+  "src": "21bd98c1ed",
+  "en": "You are...?"
+ },
+ "s050:87": {
+  "src": "999e9a1e2f",
+  "en": "No, I don't really understand it myself yet."
+ },
+ "s050:88": {
+  "src": "03f5c1cd59",
+  "en": "But perhaps this Lady Sumire is my grandmother."
+ },
+ "s050:90": {
+  "src": "2682198b02",
+  "en": "What? Your... grandmother?"
+ },
+ "s050:91": {
+  "src": "d06039426e",
+  "en": "No... Lady Sumire is still young."
+ },
+ "s050:92": {
+  "src": "6210b26de8",
+  "en": "She is by no means old enough to be your grandmother..."
+ },
+ "s050:93": {
+  "src": "b005ad0d1b",
+  "en": "I come from another world."
+ },
+ "s050:94": {
+  "src": "8e0bf35286",
+  "en": "Lady Sumire may have crossed time and space into another world, too."
+ },
+ "s050:95": {
+  "src": "5583c692bd",
+  "en": "I don't expect you to believe me when I say \"another world,\" but..."
+ },
+ "s050:96": {
+  "src": "6489e1ad01",
+  "en": "That's our grandma's name."
+ },
+ "s050:97": {
+  "src": "52dd29917f",
+  "en": "Lady Sumire, who has the dragon's {w472}, huh? It doesn't feel real at all."
+ },
+ "s050:98": {
+  "src": "07bbaab816",
+  "en": "Were we connected to this world all along?"
+ },
+ "s050:100": {
+  "src": "011821a908",
+  "en": "Your grandma?"
+ },
+ "s050:101": {
+  "src": "a3d4690dd1",
+  "en": "Lady Sumire is still young... Hardly any older than you yourselves, but..."
+ },
+ "s050:102": {
+  "src": "a978d028ea",
+  "en": "Well, the thing is, we're not from this world in the first place."
+ },
+ "s050:103": {
+  "src": "c414a848e0",
+  "en": "Maybe something happened, and Lady Sumire came to our world, too."
+ },
+ "s050:104": {
+  "src": "bfc7dedbb9",
+  "en": "Well, I guess you might not believe me when I talk about another world."
+ },
+ "s050:106": {
+  "src": "d45457c51e",
+  "en": "No... I feel that I do understand."
+ },
+ "s050:107": {
+  "src": "596e425ae1",
+  "en": "\"The {w476} came from a different world and saved {w46}.\""
+ },
+ "s050:108": {
+  "src": "dd20afb915",
+  "en": "So it is written in a book left by our clan several generations ago."
+ },
+ "s050:109": {
+  "src": "4b29eb6aa1",
+  "en": "My lady may have gone to the {w479}'s world in search of her.",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s050:110": {
+  "src": "5f22c84a41",
+  "en": "Yes, the {w472} answered her wish to meet the {w479}."
+ },
+ "s050:111": {
+  "src": "4c85c09da7",
+  "en": "My power ran out on the way, but she did reach {c23.k21}'s world."
+ },
+ "s050:113": {
+  "src": "49cd384682",
+  "en": "{w479}, did you ever meet Lady Sumire?"
+ },
+ "s050:114": {
+  "src": "9590546a15",
+  "en": "I've met {c23.k26} and {c23.k22}'s grandmother."
+ },
+ "s050:115": {
+  "src": "26f09a5412",
+  "en": "I never imagined she was from another world, though..."
+ },
+ "s050:116": {
+  "src": "91609ae777",
+  "en": "That's true. If anything, she was rather {w361}."
+ },
+ "s050:117": {
+  "src": "13323e6073",
+  "en": "She was always so sweet to me. She really cared about me."
+ },
+ "s050:118": {
+  "src": "e4db9f9789",
+  "en": "I think she was a kind person."
+ },
+ "s050:119": {
+  "src": "0158682002",
+  "en": "My grandmother really did care a lot about you, Senpai."
+ },
+ "s050:120": {
+  "src": "c8ac3e9cce",
+  "en": "It felt like she thought of you as her own granddaughter."
+ },
+ "s050:122": {
+  "src": "fcadf39d76",
+  "en": "Was that so...? Then Lady Sumire must surely have been content."
+ },
+ "s050:123": {
+  "src": "3c325a4a87",
+  "en": "For she met the {w479}, and was able to help her when she was a child."
+ },
+ "s050:125": {
+  "src": "827c6ea499",
+  "en": "Lord Masaomi and Lord Yuzuru, was it?"
+ },
+ "s050:126": {
+  "src": "84058f147f",
+  "en": "You are both of the blood of the {w464}."
+ },
+ "s050:127": {
+  "src": "40887afb94",
+  "en": "Please, as members of our clan, help the {w479}..."
+ },
+ "s050:128": {
+  "src": "e5b04dd74b",
+  "en": "The blood of the clan, huh...? I don't know what you want me to do about it."
+ },
+ "s050:129": {
+  "src": "42c7c807b5",
+  "en": "{c23.k22}."
+ },
+ "s050:130": {
+  "src": "2d9413b81e",
+  "en": "Well, you're here to do that job, so isn't that enough?"
+ },
+ "s050:131": {
+  "src": "854b1f2142",
+  "en": "Good grief... All right. I promise."
+ },
+ "s050:133": {
+  "src": "35065454a8",
+  "en": "Lord Yuzuru, was it?"
+ },
+ "s050:134": {
+  "src": "38e6555395",
+  "en": "The {w472} was entrusted to you, and so I believe that you are the one who carries on Lady Sumire's will."
+ },
+ "s050:135": {
+  "src": "53efa0f380",
+  "en": "Please, help the {w479}."
+ },
+ "s050:136": {
+  "src": "731afb2a1a",
+  "en": "I will."
+ },
+ "s050:137": {
+  "src": "f1ed6d08aa",
+  "en": "To be honest, I'm not certain that I'm one of the {w464}."
+ },
+ "s050:138": {
+  "src": "05ec0fa01b",
+  "en": "I don't think I have any special power, but I will protect Senpai."
+ },
+ "s050:139": {
+  "src": "c52fbad98c",
+  "en": "I'm one of the {w480}, too, after all."
+ },
+ "s050:141": {
+  "src": "1b404c208b",
+  "en": "I am relieved to hear you say so."
+ },
+ "s050:142": {
+  "src": "335f15b502",
+  "en": "Please hand down the dragon's {w472} that Lady Sumire entrusted to you, from generation to generation."
+ },
+ "s050:143": {
+  "src": "436141469c",
+  "en": "No, I'll return the {w472} to you one day."
+ },
+ "s050:144": {
+  "src": "af580f0915",
+  "en": "I came from another world, and I never knew about the {w464} until now."
+ },
+ "s050:145": {
+  "src": "821ba1cc79",
+  "en": "I think the {w464} who live in this world should have the {w472}."
+ },
+ "s050:146": {
+  "src": "ae5d8dc974",
+  "en": "Is that all right with you, {c23.k22}?"
+ },
+ "s050:147": {
+  "src": "9e71c8e250",
+  "en": "It's yours, isn't it? If you're okay with it, then so am I."
+ },
+ "s050:148": {
+  "src": "9863e4aba7",
+  "en": "After that, they told us about the last {w479}... and about all the priestesses and {w480} who had protected {w46} until now.",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s050:149": {
+  "src": "d763ae6a4b",
+  "en": "They were all such admirable people that I could hardly believe I was a {w479} like them."
+ },
+ "s050:150": {
+  "src": "767b009250",
+  "en": "I hope that someday I can be a {w479} the people of {w46} are glad to have had, too.",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s050:151": {
+  "src": "5551c2f581",
+  "en": "Well, thank you so much for everything."
+ },
+ "s050:153": {
+  "src": "6816006af9",
+  "en": "No... I am truly glad to have met the {w479}."
+ },
+ "s050:154": {
+  "src": "5cb3a6bd41",
+  "en": "Lord Yuzuru, please take good care of the {w479}."
+ },
+ "s050:155": {
+  "src": "8b9236cd4b",
+  "en": "I will."
+ },
+ "s050:156": {
+  "src": "eda319c3e7",
+  "en": "I don't think you need to tell {c23.k26} that."
+ },
+ "s050:157": {
+  "src": "d4c2e94ea7",
+  "en": "What's that supposed to mean?"
+ },
+ "s050:158": {
+  "src": "84a9feed38",
+  "en": "Oh, nothing, nothing. Are you hearing things?"
+ },
+ "s050:159": {
+  "src": "d9b1eed766",
+  "en": "Well, thank you very much."
+ },
+ "s050:160": {
+  "src": "ab00947b15",
+  "en": "I'm glad I could hear about the {w464}, too."
+ },
+ "s050:161": {
+  "src": "90b852f5d5",
+  "en": "I'm terribly sorry! I'm late!"
+ },
+ "s050:163": {
+  "src": "1a976d7426",
+  "en": "Ah, you've found it?! I'm so glad you made it in time. {w479}, please take this..."
+ },
+ "s050:164": {
+  "src": "d78aa89cb9",
+  "en": "What a pretty flower... What is it?"
+ },
+ "s050:166": {
+  "src": "1c50df20fd",
+  "en": "It is an {w243}, handed down among the {w464}."
+ },
+ "s050:167": {
+  "src": "dee73b5af8",
+  "en": "They say it protects a {w479} from defilement."
+ },
+ "s050:168": {
+  "src": "543db0ed88",
+  "en": "I thought it might be of use to you...",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s050:169": {
+  "src": "e0191ff522",
+  "en": "What?! The flower... The {w243} vanished..."
+ },
+ "s050:171": {
+  "src": "f1a8c46c0c",
+  "en": "Please don't let it trouble you."
+ },
+ "s050:172": {
+  "src": "959ed17b91",
+  "en": "It is said that an {w243} vanishes when it has used up its power."
+ },
+ "s050:173": {
+  "src": "393a2b5b28",
+  "en": "It must have used its power for the {w479}."
+ },
+ "s050:174": {
+  "src": "b369561b0c",
+  "en": "I only hope that this flower was of some small use to you..."
+ },
+ "s050:175": {
+  "src": "352de7c9c2",
+  "en": "I feel like I've got more energy now. Thank you very much."
+ },
+ "s050:176": {
+  "src": "517d4b349e",
+  "en": "All right, everyone, let's go home."
+ }
+}

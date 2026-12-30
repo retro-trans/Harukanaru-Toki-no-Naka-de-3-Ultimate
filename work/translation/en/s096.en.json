@@ -1,0 +1,460 @@
+{
+ "s096:0": {
+  "src": "bb58f73856",
+  "en": "Then why don't we go out when it's night?"
+ },
+ "s096:1": {
+  "src": "636742af79",
+  "en": "I see... That's too bad, but there's no helping it."
+ },
+ "s096:2": {
+  "src": "1aad92b528",
+  "en": "There are people dear to you in the {w244}, aren't there?"
+ },
+ "s096:3": {
+  "src": "680e66ca43",
+  "en": "Don't you miss your life with the {w244}?"
+ },
+ "s096:4": {
+  "src": "a2e2a7b2e3",
+  "en": "To keep on fighting {w30}?"
+ },
+ "s096:5": {
+  "src": "6d9e197c39",
+  "en": "I'm sorry..."
+ },
+ "s096:6": {
+  "src": "21d69b8c3a",
+  "en": "Even so, I want you to lend me your strength, {c23.k28}."
+ },
+ "s096:7": {
+  "src": "b19fd31c4e",
+  "en": "...You don't have to push yourself."
+ },
+ "s096:8": {
+  "src": "32ee98659f",
+  "en": "The forests of {w48} are so big."
+ },
+ "s096:9": {
+  "src": "3d7308dd06",
+  "en": "It's like we've been bathing in the woods this whole time."
+ },
+ "s096:10": {
+  "src": "bcb9d4f592",
+  "en": "{w48} is a land rich in the blessings of the forest."
+ },
+ "s096:11": {
+  "src": "6f03f19ada",
+  "en": "The {w758} you get from camphor trees can be made into oil and medicine--"
+ },
+ "s096:12": {
+  "src": "e7269aa916",
+  "en": "and you can make candles from {w759}."
+ },
+ "s096:13": {
+  "src": "d4c82e96aa",
+  "en": "Yes. And when there's a forest, it gives you shade, so it's cool."
+ },
+ "s096:14": {
+  "src": "b63f75bae0",
+  "en": "Heh, that may indeed be the greatest blessing of the forest."
+ },
+ "s096:15": {
+  "src": "bdc0625cdf",
+  "en": "It's a pity that I have to go and gather herbs now."
+ },
+ "s096:16": {
+  "src": "11a1a9068b",
+  "en": "If I didn't have that to do, I could have asked you to go to {w93} with me to cool off."
+ },
+ "s096:17": {
+  "src": "3f1699c7ed",
+  "en": "{w93}, huh...? That sounds nice and cool."
+ },
+ "s096:18": {
+  "src": "fffc1d70f9",
+  "en": "Yes, of course. It's a truly lovely place."
+ },
+ "s096:19": {
+  "src": "7b3ad3c6b9",
+  "en": "Well, I'll go and get my business done."
+ },
+ "s096:20": {
+  "src": "55193e472f",
+  "en": "{w93}, huh? I'd like to go, but..."
+ },
+ "s096:21": {
+  "src": "c0dc0227e2",
+  "en": "I wonder if someone will go to the waterfall with me."
+ },
+ "s096:22": {
+  "src": "f5e52f4806",
+  "en": "Huh...?"
+ },
+ "s096:23": {
+  "src": "4b9960e79f",
+  "en": "Oh, {c23.k28}. Won't you go to {w93} with me?"
+ },
+ "s096:24": {
+  "src": "e27a5e3a8b",
+  "en": "{c23.k21}... I am sorry, but please leave me be."
+ },
+ "s096:25": {
+  "src": "1ac2296949",
+  "en": "(Too bad, he turned me down...)"
+ },
+ "s096:26": {
+  "src": "9c772f3904",
+  "en": "Oh, {c23.k21}, you're just in time."
+ },
+ "s096:27": {
+  "src": "14dd2a0339",
+  "en": "Come over here for a bit and help us out."
+ },
+ "s096:28": {
+  "src": "dd5a329569",
+  "en": "They say they're going to plant a tree in the grounds here."
+ },
+ "s096:29": {
+  "src": "13273d247d",
+  "en": "Okay, I'm coming."
+ },
+ "s096:30": {
+  "src": "1d3d8aa03d",
+  "en": "(I'll talk to {c23.k28} some other time.)"
+ },
+ "s096:31": {
+  "src": "d3ebdd529a",
+  "en": "Huh? Are you helping us, too, {c23.k24}?"
+ },
+ "s096:32": {
+  "src": "2e35961b1e",
+  "en": "Oh, come on, princess. I'm the one who asked."
+ },
+ "s096:33": {
+  "src": "c995fa6203",
+  "en": "Well, since we're here, I thought it sounded fun and joined in."
+ },
+ "s096:34": {
+  "src": "e8a965e887",
+  "en": "All right, then. What kind of tree should we plant?"
+ },
+ "s096:35": {
+  "src": "1e2b5dfb38",
+  "en": "If you're going to do it, make it a showy one."
+ },
+ "s096:36": {
+  "src": "c9d29110f2",
+  "en": "Then how about a camphor tree? They say you can get oil and medicine from it."
+ },
+ "s096:37": {
+  "src": "1706b7e353",
+  "en": "That sounds handy. Let's go with a camphor tree, then."
+ },
+ "s096:38": {
+  "src": "07b0ba07b1",
+  "en": "No, I will not go. I am not fit for places in the sun."
+ },
+ "s096:39": {
+  "src": "8805cb1e85",
+  "en": "{c23.k28}, don't you want to go out?"
+ },
+ "s096:40": {
+  "src": "23b1af44ae",
+  "en": "Then please excuse me."
+ },
+ "s096:41": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s096:42": {
+  "src": "d4f0ce2c0c",
+  "en": "You can't be in places in the sun, right? At night, the sun's down."
+ },
+ "s096:43": {
+  "src": "8ee2afa752",
+  "en": "No, {c23.k21}, that is not what I..."
+ },
+ "s096:44": {
+  "src": "536aae5220",
+  "en": "I'm looking forward to it!"
+ },
+ "s096:45": {
+  "src": "7c2de8d5ef",
+  "en": "...Yes... Very well."
+ },
+ "s096:46": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s096:47": {
+  "src": "f4d903539f",
+  "en": "({c23.k28} hasn't said a word this whole time...)"
+ },
+ "s096:48": {
+  "src": "dc3374863e",
+  "en": "You don't seem very cheerful. Are you all right?"
+ },
+ "s096:49": {
+  "src": "eece0fbff5",
+  "en": "You don't really talk to the others, either..."
+ },
+ "s096:50": {
+  "src": "d14f345970",
+  "en": "I am always like this."
+ },
+ "s096:51": {
+  "src": "fea767551b",
+  "en": "If that's all it is, then it's fine, but I wondered if it's hard for you to fight {w30}."
+ },
+ "s096:52": {
+  "src": "a77b9b4e10",
+  "en": "No, {w30} are beings who have remained in this world by mistake."
+ },
+ "s096:53": {
+  "src": "2a787d067b",
+  "en": "To an {w30}, existing is itself a torment."
+ },
+ "s096:54": {
+  "src": "a9c6859e98",
+  "en": "So if you purify them, {c23.k21}, it leads to their salvation.",
+  "drop": [
+   "{w30}"
+  ]
+ },
+ "s096:55": {
+  "src": "59662cb51b",
+  "en": "I say it again. There is no need to be concerned about me."
+ },
+ "s096:56": {
+  "src": "5c49d4a018",
+  "en": "But... I thought it might be hard for you, {c23.k28}."
+ },
+ "s096:57": {
+  "src": "3a1890e6c2",
+  "en": "If we fight {w30}, the day will come when we fight the {w244}."
+ },
+ "s096:58": {
+  "src": "e21613586e",
+  "en": "There are people dear to you in the {w244}, aren't there?"
+ },
+ "s096:59": {
+  "src": "d010b7ba53",
+  "en": "But... isn't it hard for you yourself, {c23.k28}?"
+ },
+ "s096:60": {
+  "src": "8933bd1e56",
+  "en": "Fighting {w30} is bound to--"
+ },
+ "s096:61": {
+  "src": "0c0772ebd8",
+  "en": "lead to fighting the {w244}."
+ },
+ "s096:62": {
+  "src": "90b1b3a730",
+  "en": "It is not for you to worry about, {c23.k21}. It is what I decided."
+ },
+ "s096:63": {
+  "src": "8eaeb3460b",
+  "en": "I do not know what my brother Tsunemasa would think of my fighting our clan, though."
+ },
+ "s096:64": {
+  "src": "00e28402bd",
+  "en": "No, when I was with the {w244}, I was always shut up in my room."
+ },
+ "s096:65": {
+  "src": "1cae5e9436",
+  "en": "Always in your room?"
+ },
+ "s096:66": {
+  "src": "ab479ce7da",
+  "en": "Yes. It was a chamber up in a tower, with bars over the window."
+ },
+ "s096:67": {
+  "src": "07abba81e6",
+  "en": "It is a cell, so if I was there..."
+ },
+ "s096:68": {
+  "src": "0080cdc080",
+  "en": "No! Why did the {w244} do something so awful to you?"
+ },
+ "s096:69": {
+  "src": "4702641c2c",
+  "en": "No, you are mistaken, {c23.k21}."
+ },
+ "s096:70": {
+  "src": "a8fde00a72",
+  "en": "I went into that room of my own accord."
+ },
+ "s096:71": {
+  "src": "f751c23b84",
+  "en": "...I do not always act according to my own will."
+ },
+ "s096:72": {
+  "src": "133831067f",
+  "en": "I... should not have much to do with people."
+ },
+ "s096:73": {
+  "src": "8cff7350d1",
+  "en": "(I see... {c23.k28}... was afraid of his form changing...)"
+ },
+ "s096:74": {
+  "src": "e577b07f04",
+  "en": "But... that's so..."
+ },
+ "s096:75": {
+  "src": "9d6f58a0d6",
+  "en": "{c23.k21}... Forgive me for speaking of this."
+ },
+ "s096:76": {
+  "src": "5a11d98324",
+  "en": "But... the moon I saw from the window was beautiful."
+ },
+ "s096:77": {
+  "src": "37d537b0d4",
+  "en": "And I could play music together with my brother Tsunemasa."
+ },
+ "s096:78": {
+  "src": "471bb2890f",
+  "en": "Please... do not let it trouble you too much."
+ },
+ "s096:79": {
+  "src": "36ce6cd941",
+  "en": "When you think about it, the {w30} are only being used, too, aren't they?"
+ },
+ "s096:80": {
+  "src": "ba3d7cf76a",
+  "en": "Most {w30} have no human mind left in them."
+ },
+ "s096:81": {
+  "src": "b9a28e19f0",
+  "en": "However they came to be, {w30} must be purified."
+ },
+ "s096:82": {
+  "src": "8867c4fabb",
+  "en": "If not... then the only choice is to bind them with chains, so that they harm no one."
+ },
+ "s096:83": {
+  "src": "b11e1e2364",
+  "en": "...Like this."
+ },
+ "s096:84": {
+  "src": "5ccc52b912",
+  "en": "Those are..."
+ },
+ "s096:85": {
+  "src": "c84f668b10",
+  "en": "Chains to hold me down."
+ },
+ "s096:86": {
+  "src": "4e404fb980",
+  "en": "They say {w30} go wild because they are in pain--"
+ },
+ "s096:87": {
+  "src": "1606dae585",
+  "en": "...I, too, cannot be controlled when a fit comes over me."
+ },
+ "s096:88": {
+  "src": "92ee0f3583",
+  "en": "({c23.k28}'s fits... He must mean... that.)"
+ },
+ "s096:89": {
+  "src": "009bacb830",
+  "en": "There was no one who would dare to come near me during a fit."
+ },
+ "s096:90": {
+  "src": "c0db7ab058",
+  "en": "Only my brother Tsunemasa... was the same as he had always been..."
+ },
+ "s096:91": {
+  "src": "a35bf06221",
+  "en": "It was his task to burn the incense that calms my fits."
+ },
+ "s096:92": {
+  "src": "e93a204ddd",
+  "en": "{c23.k28}, your brother is a general of the {w244}, isn't he...?"
+ },
+ "s096:93": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s096:94": {
+  "src": "b6423319b5",
+  "en": "You must hate the thought of fighting your brother..."
+ },
+ "s096:95": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s096:96": {
+  "src": "9555e963a2",
+  "en": "You are not mistaken in anything."
+ },
+ "s096:97": {
+  "src": "af79ab0aed",
+  "en": "As long as the {w244} use {w30}, it is only natural that the {w479} fights them.",
+  "drop": [
+   "{w244}"
+  ]
+ },
+ "s096:98": {
+  "src": "cde4f222c1",
+  "en": "That my brother is one of the {w244}... is not for you to apologize for."
+ },
+ "s096:99": {
+  "src": "d3b376d953",
+  "en": "But... you are kind, {c23.k21}..."
+ },
+ "s096:100": {
+  "src": "ed9a73cef0",
+  "en": "Too kind..."
+ },
+ "s096:101": {
+  "src": "1651500c8c",
+  "en": "My strength... Is it of any use to you, {c23.k21}?"
+ },
+ "s096:102": {
+  "src": "e79370d547",
+  "en": "Yes. We need your help, {c23.k28}."
+ },
+ "s096:103": {
+  "src": "1f08cbf2b0",
+  "en": "I... I see... Then I am glad."
+ },
+ "s096:104": {
+  "src": "61741eab50",
+  "en": "I am one of your {w480}. I want you to use my strength without holding back."
+ },
+ "s096:105": {
+  "src": "113c58b440",
+  "en": "I don't want you to suffer any more than you already have, {c23.k28}."
+ },
+ "s096:106": {
+  "src": "a47610bc98",
+  "en": "Please do not mind me."
+ },
+ "s096:107": {
+  "src": "8ee000f675",
+  "en": "{c23.k21}, you have your role as the {w479}. I do not wish to be your shackles."
+ },
+ "s096:108": {
+  "src": "66ae11e5dd",
+  "en": "You're not..."
+ },
+ "s096:109": {
+  "src": "3d4af3623d",
+  "en": "...Forgive me. I am treating your kindness as nothing."
+ },
+ "s096:110": {
+  "src": "787062315e",
+  "en": "As you say, {c23.k21}, I am one of the {w244}."
+ },
+ "s096:111": {
+  "src": "2b992b6e82",
+  "en": "But the {w244} are a warrior house. There is no need for sentiment."
+ },
+ "s096:112": {
+  "src": "16d0c5b130",
+  "en": "I must not have such weakness."
+ }
+}

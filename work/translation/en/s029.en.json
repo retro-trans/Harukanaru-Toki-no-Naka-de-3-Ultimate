@@ -1,0 +1,269 @@
+{
+ "s029:0": {
+  "src": "af6339402d",
+  "en": "I'd like to look around a little more."
+ },
+ "s029:1": {
+  "src": "6c793c3bd9",
+  "en": "There's no use thinking about it. Let's hurry along."
+ },
+ "s029:2": {
+  "src": "99bf34cd63",
+  "en": "{w66} is such a lively place."
+ },
+ "s029:3": {
+  "src": "36ded45c77",
+  "en": "It looks like it's been burned down, but everyone's so full of energy."
+ },
+ "s029:4": {
+  "src": "74bf1f617c",
+  "en": "It's a black market in the ruins now, but..."
+ },
+ "s029:5": {
+  "src": "fa22df8677",
+  "en": "Once this was a magnificent quarter where the {w244} had their residences."
+ },
+ "s029:6": {
+  "src": "e1dc6689b6",
+  "en": "The {w244} had their residences here...? I can't imagine it from the way it looks now."
+ },
+ "s029:7": {
+  "src": "8c021478d1",
+  "en": "They say it all burned when Lord Kiso entered the capital."
+ },
+ "s029:8": {
+  "src": "9f66d9ffda",
+  "en": "Lord Kiso?"
+ },
+ "s029:9": {
+  "src": "fc7097a5b3",
+  "en": "He means {w281}."
+ },
+ "s029:10": {
+  "src": "b2369b0333",
+  "en": "The man everyone was fighting when we came to the {w51}."
+ },
+ "s029:11": {
+  "src": "5db2851437",
+  "en": "By the time we met you and {c23.k26}, though, the war with Lord Kiso was nearly over."
+ },
+ "s029:12": {
+  "src": "3178c1a1a0",
+  "en": "Even if they were the residences of his enemies, the {w244}..."
+ },
+ "s029:13": {
+  "src": "66e5411e64",
+  "en": "Setting fire to them was a terrible thing to do."
+ },
+ "s029:14": {
+  "src": "87c7618023",
+  "en": "It wasn't Lord Kiso who burned {w66}."
+ },
+ "s029:15": {
+  "src": "e96c414ba1",
+  "en": "They say the {w244} set the fires themselves when they fled the capital."
+ },
+ "s029:16": {
+  "src": "57ddf7b2c7",
+  "en": "Then again, it was amid the chaos of their flight, so no one knows for certain."
+ },
+ "s029:17": {
+  "src": "f14c4b308a",
+  "en": "All sorts of people have gathered here in {w66} from around {w46}."
+ },
+ "s029:18": {
+  "src": "86af9b52e2",
+  "en": "There are plenty of rough characters among them. Don't wander off and cause trouble."
+ },
+ "s029:19": {
+  "src": "d3bea38357",
+  "en": "Okay. I understand."
+ },
+ "s029:20": {
+  "src": "fa20c1ef7b",
+  "en": "This is the quarter where the {w244} had their residences, isn't it?"
+ },
+ "s029:21": {
+  "src": "e778f87e0b",
+  "en": "How did it end up like this?"
+ },
+ "s029:22": {
+  "src": "1151c7a023",
+  "en": "It burned down when the {w244} fled the capital."
+ },
+ "s029:23": {
+  "src": "f9f889dd58",
+  "en": "Then people who'd lost their homes in the war and all that gathered in the ruins."
+ },
+ "s029:24": {
+  "src": "3baa87eb09",
+  "en": "Why did it burn?"
+ },
+ "s029:25": {
+  "src": "25b38a986a",
+  "en": "They say the {w244} set the fires themselves when Kiso drove them out of the capital."
+ },
+ "s029:26": {
+  "src": "287bcc9583",
+  "en": "They would burn the town they'd lived in themselves sooner than let it fall to the {w245}..."
+ },
+ "s029:27": {
+  "src": "fd90f86f4a",
+  "en": "The selfishness of the {w244} is unforgivable."
+ },
+ "s029:28": {
+  "src": "a5820ed5db",
+  "en": "Now, now, calm down, {c23.k23}."
+ },
+ "s029:29": {
+  "src": "50759c73f6",
+  "en": "Getting angry here won't bring the town back."
+ },
+ "s029:30": {
+  "src": "947d10da54",
+  "en": "(I once wandered into a {w244} residence here, before it burned...)"
+ },
+ "s029:31": {
+  "src": "850a165e08",
+  "en": "(I wonder if I can go there again.)"
+ },
+ "s029:32": {
+  "src": "f77b5e9880",
+  "en": "I think it was the power of {w226}, but..."
+ },
+ "s029:33": {
+  "src": "8bd6762d1c",
+  "en": "--Oh, could it be happening again...?"
+ },
+ "s029:34": {
+  "src": "1e7a8cede5",
+  "en": "It's no good. Nothing's happening. Can't I go to that time anymore?"
+ },
+ "s029:35": {
+  "src": "4ed8259493",
+  "en": "I feel like I could, if I used {w192} here in {w66}..."
+ },
+ "s029:36": {
+  "src": "e03310f23c",
+  "en": "{c23.k21}, everyone is looking for you.",
+  "drop": [
+   "{c23.k21}"
+  ]
+ },
+ "s029:37": {
+  "src": "1554d4c30a",
+  "en": "Oh, sorry, sorry. I got separated without noticing."
+ },
+ "s029:38": {
+  "src": "a95eb1feeb",
+  "en": "Sorry. Let's go right back to the others."
+ },
+ "s029:39": {
+  "src": "a91d13689b",
+  "en": "So the {w244} used to live here."
+ },
+ "s029:40": {
+  "src": "5207a47604",
+  "en": "You'd never know it from the way it looks now."
+ },
+ "s029:41": {
+  "src": "39abdeab86",
+  "en": "That's true. If we have no business here, it's probably better not to stay long."
+ },
+ "s029:42": {
+  "src": "015651ff5a",
+  "en": "I wonder if this is a cherry tree. It looks dead, though."
+ },
+ "s029:43": {
+  "src": "5ab2140556",
+  "en": "I'm sure it is. Part of the trunk has turned to charcoal."
+ },
+ "s029:44": {
+  "src": "163e8fdab7",
+  "en": "It must have burned along with the residence when {w66} went up in flames."
+ },
+ "s029:45": {
+  "src": "fcb175e8af",
+  "en": "It must have been a splendid cherry tree, planted at a {w244} residence."
+ },
+ "s029:46": {
+  "src": "01aea4b1ca",
+  "en": "It seems like such a waste. Burned and withered, all because of people."
+ },
+ "s029:47": {
+  "src": "cbf7b75a45",
+  "en": "It is cherry blossom season. If it hadn't died, it would be at its best now."
+ },
+ "s029:48": {
+  "src": "a742776e59",
+  "en": "Oh, there's a tiny bud. Maybe this part isn't dead yet."
+ },
+ "s029:49": {
+  "src": "62fa438e47",
+  "en": "I wish I could've seen this cherry tree in full bloom."
+ },
+ "s029:50": {
+  "src": "0fceb3bc5a",
+  "en": "Huh...?"
+ },
+ "s029:51": {
+  "src": "12c93c67fe",
+  "en": "Waaaaaah!"
+ },
+ "s029:52": {
+  "src": "00f024b1b9",
+  "en": "Mm... Mmm... Where... am I?"
+ },
+ "s029:53": {
+  "src": "44d4d643da",
+  "en": "Huh...?"
+ },
+ "s029:54": {
+  "src": "2a2664a3b6",
+  "en": "It's night...? What's going on?"
+ },
+ "s029:56": {
+  "src": "3c8764be6f",
+  "en": "--The moon hides herself among the drifting clouds..."
+ },
+ "s029:57": {
+  "src": "fe987fb44f",
+  "en": "A voice...? It's coming from the garden."
+ },
+ "s029:59": {
+  "src": "6cb16467e6",
+  "en": "Have you taken human form and come down to us?"
+ },
+ "s029:60": {
+  "src": "aac109ec98",
+  "en": "You who came with the light... princess of the sixteenth-night moon."
+ },
+ "s029:61": {
+  "src": "5a701c2b0a",
+  "en": "(That... voice...)"
+ },
+ "s029:62": {
+  "src": "d2cacc8ccb",
+  "en": "{w479}... of the {w245}."
+ },
+ "s029:63": {
+  "src": "51d452e74a",
+  "en": "(Is it-- him?)"
+ },
+ "s029:65": {
+  "src": "c19ed8287e",
+  "en": "\"Nothing can compare with the hazy moon of a spring night\"..."
+ },
+ "s029:66": {
+  "src": "ec6e71a27d",
+  "en": "I, too... had grown weary of the banquet."
+ },
+ "s029:67": {
+  "src": "4953c4bd1a",
+  "en": "Would you enjoy these cherry blossoms with me?"
+ },
+ "s029:68": {
+  "src": "1f94f83175",
+  "en": "{c23.k33}? Are you {c23.k33}?"
+ }
+}

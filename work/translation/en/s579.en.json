@@ -1,0 +1,1145 @@
+{
+ "s579:0": {
+  "src": "6121f33628",
+  "en": "You can't fool me! That's a lie."
+ },
+ "s579:1": {
+  "src": "1f59b01b6e",
+  "en": "He was fighting all alone. To save us..."
+ },
+ "s579:2": {
+  "src": "a22f48e05b",
+  "en": "I'm not happy to have him do that for us."
+ },
+ "s579:3": {
+  "src": "28266d778d",
+  "en": "Why didn't he tell us...?"
+ },
+ "s579:4": {
+  "src": "a0aaa39395",
+  "en": "I have to make him stop. No matter what."
+ },
+ "s579:5": {
+  "src": "9910789694",
+  "en": "I won't let him fight alone!"
+ },
+ "s579:6": {
+  "src": "c569cefeda",
+  "en": "I don't want him to fight anymore..."
+ },
+ "s579:7": {
+  "src": "e94ee6b3b5",
+  "en": "I won't let {c23.k27} fight alone any more than this."
+ },
+ "s579:8": {
+  "src": "242ac07296",
+  "en": "Don't fight for us anymore..."
+ },
+ "s579:9": {
+  "src": "a7755d2129",
+  "en": "If we're running, then together with you, {c23.k27}..."
+ },
+ "s579:10": {
+  "src": "3e51798ad5",
+  "en": "It looks like the fighting's started at the {w539}, too..."
+ },
+ "s579:11": {
+  "src": "dc8bdb4146",
+  "en": "Looks like the story about a separate {w245} force was true."
+ },
+ "s579:12": {
+  "src": "fefe2b5c65",
+  "en": "From here, I can't tell if it's {c23.k27} who's leading that force."
+ },
+ "s579:13": {
+  "src": "d17dad1dd6",
+  "en": "Let's hurry."
+ },
+ "s579:14": {
+  "src": "29e4c3fbab",
+  "en": "Oh, my. Everyone, what are you in such a hurry for?"
+ },
+ "s579:15": {
+  "src": "e5142bb4c8",
+  "en": "{c23.k35}?! Without any guards... Why are you in a place like this?"
+ },
+ "s579:16": {
+  "src": "2835ce24a3",
+  "en": "Never mind that, we have to look for {c23.k27} now."
+ },
+ "s579:17": {
+  "src": "b99fa3fd45",
+  "en": "Would you please not get in {c23.k27}'s way?"
+ },
+ "s579:18": {
+  "src": "71acacbc37",
+  "en": "He should be busy now, bringing down that {w539}."
+ },
+ "s579:19": {
+  "src": "c695691ffb",
+  "en": "{c23.k27} is--? We have to stop him, quickly."
+ },
+ "s579:20": {
+  "src": "ee73619ecf",
+  "en": "Hehehe. {c23.k27} has a hard time of it, too."
+ },
+ "s579:21": {
+  "src": "8354094ec1",
+  "en": "He is fighting so desperately for all of you, and yet you would get in his way."
+ },
+ "s579:22": {
+  "src": "4513084316",
+  "en": "For us...? What do you mean?"
+ },
+ "s579:23": {
+  "src": "f327f61f59",
+  "en": "If he subdues Hiraizumi, your lives will be spared. That is the promise."
+ },
+ "s579:24": {
+  "src": "bd66ab0828",
+  "en": "He believed those words of {c23.k34}'s, and he must be fighting {c23.k43} even now."
+ },
+ "s579:25": {
+  "src": "2ccf8336bd",
+  "en": "{c23.k27}'s fighting for us?!"
+ },
+ "s579:26": {
+  "src": "03a497aca6",
+  "en": "Even if it's {c23.k35} who says so, I can't believe something like that so easily."
+ },
+ "s579:27": {
+  "src": "48af0018fa",
+  "en": "Is it not proof enough that I am standing here before you like this?"
+ },
+ "s579:28": {
+  "src": "76ddb32244",
+  "en": "There is no reason to strike you down. {w47}'s enemies are {w395} and {w528}, and no one else."
+ },
+ "s579:29": {
+  "src": "2aa9525a7c",
+  "en": "If only {c23.k43} is defeated, this war will end in victory for {w47}."
+ },
+ "s579:30": {
+  "src": "2e0044e995",
+  "en": "Are you telling us to stay out of it?"
+ },
+ "s579:31": {
+  "src": "cdf1bc4a1d",
+  "en": "{c23.k27}'s fighting {c23.k43} for us...?"
+ },
+ "s579:32": {
+  "src": "59fc8f2175",
+  "en": "Whether you believe it or not, it will be settled soon. That will not change."
+ },
+ "s579:33": {
+  "src": "948fc9fb97",
+  "en": "...He draws us to the {w245} main force, and tries to strike down {c23.k43} alone."
+ },
+ "s579:34": {
+  "src": "6200a4b48e",
+  "en": "What {c23.k35} said would explain what {c23.k27} is doing now. It's probably true."
+ },
+ "s579:35": {
+  "src": "74bd8b28c2",
+  "en": "{c23.k27}, you fool... Taking it all on yourself..."
+ },
+ "s579:36": {
+  "src": "f4cd24db85",
+  "en": "Hehe, that is right. Men never understand a woman's heart."
+ },
+ "s579:37": {
+  "src": "d45063c4e0",
+  "en": "Would you hand over {c23.k43} to save your own lives, I wonder?"
+ },
+ "s579:38": {
+  "src": "4e5dec918c",
+  "en": "We'd never--!"
+ },
+ "s579:39": {
+  "src": "bce57e9eb1",
+  "en": "You could not, I am sure. That is the very reason that one like {c23.k27} is needed."
+ },
+ "s579:40": {
+  "src": "b9ffa6825a",
+  "en": "To think that {c23.k27} was fighting this war for us..."
+ },
+ "s579:41": {
+  "src": "45bd1fdf87",
+  "en": "It pains me that I didn't see how he felt..."
+ },
+ "s579:42": {
+  "src": "98731f79db",
+  "en": "But... even so, {c23.k27} is wrong."
+ },
+ "s579:43": {
+  "src": "c657c04b26",
+  "en": "Dragging {w528} into a war for our sake can't be allowed!"
+ },
+ "s579:44": {
+  "src": "dacad1cc21",
+  "en": "What lies ahead is that {w539}..."
+ },
+ "s579:45": {
+  "src": "0e40860fd4",
+  "en": "If {c23.k27} headed there, the fight with {c23.k43} may already have started."
+ },
+ "s579:46": {
+  "src": "13c166e02d",
+  "en": "If {c23.k27}'s fighting for us even now..."
+ },
+ "s579:47": {
+  "src": "e97844c934",
+  "en": "That's right."
+ },
+ "s579:48": {
+  "src": "3d5be4ce5b",
+  "en": "If {c23.k27} has done wrong, we have to stop him, as his friends."
+ },
+ "s579:49": {
+  "src": "366c5328a9",
+  "en": "You're right. We have to hurry."
+ },
+ "s579:50": {
+  "src": "32968ec3f4",
+  "en": "Yes, we have to go, too."
+ },
+ "s579:51": {
+  "src": "bf58cfab26",
+  "en": "But we may still make it in time."
+ },
+ "s579:52": {
+  "src": "2594cc6113",
+  "en": "Let's go and stop him. Let's stop {c23.k27}'s fight."
+ },
+ "s579:53": {
+  "src": "feb958924c",
+  "en": "Are you going?"
+ },
+ "s579:54": {
+  "src": "f278811a9a",
+  "en": "From what she said, we've got nothing to lose, whichever side wins."
+ },
+ "s579:55": {
+  "src": "276402e145",
+  "en": "We could also just sit back and watch for a while, until it's settled. How about it?"
+ },
+ "s579:56": {
+  "src": "db06387d73",
+  "en": "{c23.k24}!"
+ },
+ "s579:57": {
+  "src": "8383eaa8c9",
+  "en": "Now, now. If you say something that cold, she'll come to hate you."
+ },
+ "s579:58": {
+  "src": "3a4806610b",
+  "en": "And what would you do if {c23.k27} loses, just as this lady hopes?"
+ },
+ "s579:59": {
+  "src": "0ded510568",
+  "en": "Huh...?"
+ },
+ "s579:60": {
+  "src": "1b1afc689c",
+  "en": "The lie of the land, the number of soldiers... {c23.k27} is at an overwhelming disadvantage now."
+ },
+ "s579:61": {
+  "src": "f6f8e72a55",
+  "en": "{c23.k27} will be defeated, but even so, he'll wound {c23.k43}."
+ },
+ "s579:62": {
+  "src": "f33195163a",
+  "en": "And then you, {c23.k35}, will strike him down."
+ },
+ "s579:63": {
+  "src": "88554b8040",
+  "en": "--And then nothing will stand in the way of killing {c23.k23}."
+ },
+ "s579:64": {
+  "src": "2879125c10",
+  "en": "If Kagetoki loses, then {c23.k34} has no reason to spare our lives, either."
+ },
+ "s579:65": {
+  "src": "d989fd079a",
+  "en": "My, what an unpleasant person."
+ },
+ "s579:66": {
+  "src": "a1afafa192",
+  "en": "Like this, {c23.k27} will only be a sacrificed pawn. Let's hurry."
+ },
+ "s579:67": {
+  "src": "b100220b56",
+  "en": "To think that you would break through the guards of this {w539}, and come this far."
+ },
+ "s579:68": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s579:69": {
+  "src": "1154016b9f",
+  "en": "Should I say that I would expect no less of the {w296} of the {w245}?"
+ },
+ "s579:70": {
+  "src": "c83ed0215f",
+  "en": "Lord Yasuhira. I've got nothing against you, but..."
+ },
+ "s579:71": {
+  "src": "3f66db0d56",
+  "en": "I'm going to take your life."
+ },
+ "s579:72": {
+  "src": "0525d0ac10",
+  "en": "Is it for the {w477} and the others?"
+ },
+ "s579:73": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s579:74": {
+  "src": "d3d64b4b2f",
+  "en": "So I am right. Silence tells the truth more eloquently than anything."
+ },
+ "s579:75": {
+  "src": "d73740dd98",
+  "en": "I hear that you, too, were once one of the {w480}?"
+ },
+ "s579:76": {
+  "src": "eceb267f53",
+  "en": "Even now that you are no longer one of the {w480}, you still care about the {w479}. How admirable."
+ },
+ "s579:77": {
+  "src": "d5311c8e94",
+  "en": "And for that, you do not mind turning this {w528} to scorched earth?"
+ },
+ "s579:78": {
+  "src": "9302b30d73",
+  "en": "If that is the will of {w278}."
+ },
+ "s579:79": {
+  "src": "5781c757e3",
+  "en": "No one can defy him."
+ },
+ "s579:80": {
+  "src": "9ff1d3f7cd",
+  "en": "What is it about {c23.k34} that you fear so much?"
+ },
+ "s579:81": {
+  "src": "29e5348b00",
+  "en": "The foreign god who gives that man its blessing... Dakiniten?"
+ },
+ "s579:82": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s579:83": {
+  "src": "39e57a779b",
+  "en": "Heh... The power of a god, which no mere human can overcome?"
+ },
+ "s579:84": {
+  "src": "d21463a770",
+  "en": "But I will defeat that god. This {w539} is for that."
+ },
+ "s579:85": {
+  "src": "0cc2c2f60f",
+  "en": "If you were relying on the blessing of Dakiniten, that is too bad for you."
+ },
+ "s579:86": {
+  "src": "a38d8a7d70",
+  "en": "Be it a god or a demon, I do not intend to hand over {w528}."
+ },
+ "s579:87": {
+  "src": "4d1bd3a07f",
+  "en": "Nor would I ever hand over those people."
+ },
+ "s579:88": {
+  "src": "9d7e91c720",
+  "en": "{w278} will have to give up on his brother's head, too."
+ },
+ "s579:89": {
+  "src": "32696a10d8",
+  "en": "So you're serious, too. --I'm relieved."
+ },
+ "s579:90": {
+  "src": "2c14c66524",
+  "en": "Even if I lose, you'll protect them all for me."
+ },
+ "s579:91": {
+  "src": "92492c2f00",
+  "en": "And the reverse is also true... is it?"
+ },
+ "s579:92": {
+  "src": "55ef259410",
+  "en": "If you want to protect them, all you can do is fight {c23.k34}."
+ },
+ "s579:93": {
+  "src": "8acd8381b1",
+  "en": "I do not think that the {w296} would fail to understand that."
+ },
+ "s579:94": {
+  "src": "b79f97d6ca",
+  "en": "I guess that's the difference between you and me."
+ },
+ "s579:95": {
+  "src": "11755fa869",
+  "en": "For me, there's no path where I fight {c23.k34} and win."
+ },
+ "s579:96": {
+  "src": "608b9f5750",
+  "en": "Where is {c23.k27}...?"
+ },
+ "s579:97": {
+  "src": "4e54779ddc",
+  "en": "It's turned into a melee. It'll be hard to find {c23.k27} in this."
+ },
+ "s579:98": {
+  "src": "39e59e8b36",
+  "en": "First, let's find out where {c23.k43} is."
+ },
+ "s579:99": {
+  "src": "f6d413411a",
+  "en": "Because that's where {c23.k27} is headed."
+ },
+ "s579:100": {
+  "src": "7440fe30f2",
+  "en": "You're right."
+ },
+ "s579:101": {
+  "src": "7be1f0264a",
+  "en": "Excuse me! Do you know where {c23.k43} is now?"
+ },
+ "s579:102": {
+  "src": "8398f75081",
+  "en": "My lady {w479}, and everyone, you have come to reinforce us."
+ },
+ "s579:103": {
+  "src": "3e2a13f493",
+  "en": "Lord Yasuhira is at the top of the {w539}."
+ },
+ "s579:104": {
+  "src": "fa420aa44f",
+  "en": "But the {w296} of the {w245} has just fought his way up there alone."
+ },
+ "s579:105": {
+  "src": "f5b4f570f3",
+  "en": "We want to go and support him, but we are still fighting the {w245} at the entrance to the {w539}..."
+ },
+ "s579:106": {
+  "src": "ab1d7ff9ff",
+  "en": "The foot of the stairs is right in the middle of the melee..."
+ },
+ "s579:107": {
+  "src": "65de02cfcb",
+  "en": "It would be next to impossible to get through that, and up to the {w539}."
+ },
+ "s579:108": {
+  "src": "c535fa2efb",
+  "en": "However hard it is, we have to hurry!"
+ },
+ "s579:109": {
+  "src": "e052382e49",
+  "en": "We're wasting time talking."
+ },
+ "s579:110": {
+  "src": "bdd70dc0cd",
+  "en": "The longer we take, the more blood is shed for nothing. ...And there are people who'll grieve."
+ },
+ "s579:111": {
+  "src": "44043af2df",
+  "en": "Does that trouble you now, of all times? You and I are both already stained with blood."
+ },
+ "s579:112": {
+  "src": "42977a71ed",
+  "en": "But very well. Let us end it quickly."
+ },
+ "s579:113": {
+  "src": "da91c8fbaf",
+  "en": "{c36}(At this distance, it'll come down to spells. With the speed of mine--)"
+ },
+ "s579:114": {
+  "src": "25448caa1f",
+  "en": "My spell was... knocked back?!"
+ },
+ "s579:115": {
+  "src": "08e2ceb177",
+  "en": "{c18}Gh... {c19}"
+ },
+ "s579:116": {
+  "src": "75311fa17c",
+  "en": "Did you reckon that with that toy, you would have the advantage in the speed of your spells?"
+ },
+ "s579:117": {
+  "src": "238eb23ed4",
+  "en": "But this is a stage of my own choosing. Of course I have a barrier ready."
+ },
+ "s579:118": {
+  "src": "72d2279b38",
+  "en": "{c18}Gaaaaaah!"
+ },
+ "s579:119": {
+  "src": "125b94445a",
+  "en": "{c19}...A barrier... So that's why you were lying in wait at this shrine."
+ },
+ "s579:120": {
+  "src": "ccdd4bac18",
+  "en": "I would expect no less of the {w296}. You are still standing."
+ },
+ "s579:121": {
+  "src": "2362b9d31e",
+  "en": "But how long can you endure it?"
+ },
+ "s579:122": {
+  "src": "e511fe7659",
+  "en": "{c18}..."
+ },
+ "s579:123": {
+  "src": "fa5bec2acc",
+  "en": "{c18}...Where no foulness lingers... there is no defilement..."
+ },
+ "s579:124": {
+  "src": "3ad27f3fa3",
+  "en": "Do you still mean to go on? It was settled the moment that you came into this {w539}."
+ },
+ "s579:125": {
+  "src": "fbb5b56b25",
+  "en": "Pure is the sacred fence, within and without..."
+ },
+ "s579:126": {
+  "src": "8f4d296d7a",
+  "en": "--What...?! You broke the barrier even as my spells were striking you?!"
+ },
+ "s579:127": {
+  "src": "a4fabf3c27",
+  "en": "--Gh... Ah..."
+ },
+ "s579:128": {
+  "src": "449af24528",
+  "en": "This gun doesn't only cast {w323} fast."
+ },
+ "s579:129": {
+  "src": "65258d5ed0",
+  "en": "I can aim at vital spots for sure, too."
+ },
+ "s579:130": {
+  "src": "54bee5477b",
+  "en": "With that wound, I don't think you can use spells for a while."
+ },
+ "s579:131": {
+  "src": "4450b40fb7",
+  "en": "{c18}...It is... your win..."
+ },
+ "s579:132": {
+  "src": "b2eb7caa58",
+  "en": "{c23.k27}!"
+ },
+ "s579:133": {
+  "src": "cb1487f1b5",
+  "en": "{c23.k21}... So you came."
+ },
+ "s579:134": {
+  "src": "0e68e38c19",
+  "en": "{c23.k43} is--"
+ },
+ "s579:135": {
+  "src": "d6d85ee71c",
+  "en": "It's all right, he's still breathing. If we treat him at once..."
+ },
+ "s579:136": {
+  "src": "c826fa768e",
+  "en": "Hehehe. You came just in time for a nice scene."
+ },
+ "s579:137": {
+  "src": "7f00295219",
+  "en": "{c23.k27}, you did very well."
+ },
+ "s579:138": {
+  "src": "c6867280fc",
+  "en": "...{c23.k35}."
+ },
+ "s579:139": {
+  "src": "92f5dd6e54",
+  "en": "Now, all that is left is to strike down {c23.k23} and the others... the last obstacle to subduing this {w528}."
+ },
+ "s579:140": {
+  "src": "253eddefc8",
+  "en": "...There should be no need for that. All that {c23.k34} wants is to rule {w395}."
+ },
+ "s579:141": {
+  "src": "70b37f66a1",
+  "en": "It would do him no good to set the example of letting criminals go."
+ },
+ "s579:142": {
+  "src": "34743605ab",
+  "en": "It was to strike down these children that we marched all the way here, to Oushuu."
+ },
+ "s579:143": {
+  "src": "646c384fa6",
+  "en": "Even so, their lives have been left entirely to me."
+ },
+ "s579:144": {
+  "src": "24299e13a1",
+  "en": "How much meaning is there in a spoken promise to you?"
+ },
+ "s579:145": {
+  "src": "8a4ec880d8",
+  "en": "He surely wishes for {c23.k23} and the {w479} to be struck down."
+ },
+ "s579:146": {
+  "src": "63c38741ed",
+  "en": "{c23.k35}, that is not what {c23.k34} thinks."
+ },
+ "s579:147": {
+  "src": "2d3d162bbb",
+  "en": "{c23.k34} no longer has any interest in them. If he did--"
+ },
+ "s579:148": {
+  "src": "9a320dc766",
+  "en": "he would never have told me, \"Do as you like with the {w479} and Kurou.\""
+ },
+ "s579:149": {
+  "src": "beb7739c2a",
+  "en": "{c23.k27}... How conceited you have become... I am {c23.k34}'s {w266}."
+ },
+ "s579:150": {
+  "src": "b872a05da1",
+  "en": "It is unpleasant to hear from you what {c23.k34} thinks."
+ },
+ "s579:151": {
+  "src": "ba3b3eade8",
+  "en": "But I do not believe that I am mistaken in what I just said."
+ },
+ "s579:152": {
+  "src": "906f149068",
+  "en": "...There is no helping it. If you say that you cannot do it--"
+ },
+ "s579:153": {
+  "src": "942f2f0821",
+  "en": "then I shall dirty my hands for {c23.k34}."
+ },
+ "s579:154": {
+  "src": "71c5a3a6ff",
+  "en": "You stay there, and watch."
+ },
+ "s579:155": {
+  "src": "4aca419055",
+  "en": "{c23.k35}... If you mean to lay hands on the {w479} and the others--"
+ },
+ "s579:156": {
+  "src": "bf482ec96f",
+  "en": "I will stop you."
+ },
+ "s579:157": {
+  "src": "31113cbcc7",
+  "en": "My, how scary. Do you mean to point that thing at me, and fight me?"
+ },
+ "s579:158": {
+  "src": "a4f2bd1098",
+  "en": "Yes. If you will not change your mind, {c23.k35}."
+ },
+ "s579:159": {
+  "src": "20f15f4646",
+  "en": "Whatever your reason may be, if you hurt me, {c23.k34} will not forgive you."
+ },
+ "s579:160": {
+  "src": "283949e0d1",
+  "en": "Even though you know that?"
+ },
+ "s579:161": {
+  "src": "1448f4fd5f",
+  "en": "{c18}...Yes. {c19}Because this is what I want to protect."
+ },
+ "s579:162": {
+  "src": "16bf2f80db",
+  "en": "{c23.k27}, do you mean to fight {c23.k35}?"
+ },
+ "s579:163": {
+  "src": "a967f5483e",
+  "en": "{c23.k21}, run away with everyone."
+ },
+ "s579:164": {
+  "src": "824aba24c7",
+  "en": "This is between me and {c23.k35}. I don't want to drag you into it."
+ },
+ "s579:165": {
+  "src": "0056b615a8",
+  "en": "{c23.k27}... Do you still mean to fight alone?"
+ },
+ "s579:166": {
+  "src": "40050f1f96",
+  "en": "Never mind me. You hurry and run..."
+ },
+ "s579:167": {
+  "src": "9d65f3c126",
+  "en": "I do mind, a lot. If you're fighting, then together with me--"
+ },
+ "s579:168": {
+  "src": "3d2fe14537",
+  "en": "It's all right. I can't fight together with you anyway."
+ },
+ "s579:169": {
+  "src": "126b464a45",
+  "en": "Because I'm not... one of the {w480} anymore."
+ },
+ "s579:170": {
+  "src": "b5786032f5",
+  "en": "One of the {w480}, or not one of the {w480}... That doesn't matter!"
+ },
+ "s579:171": {
+  "src": "59e6489a36",
+  "en": "I won't leave you alone, {c23.k27}. I just want to fight together with you."
+ },
+ "s579:172": {
+  "src": "5fbe96e720",
+  "en": "...I thought that I'd never regret it."
+ },
+ "s579:173": {
+  "src": "b6d6f22b24",
+  "en": "That the {w472} vanished, and I was no longer one of the {w480}..."
+ },
+ "s579:174": {
+  "src": "e433f83530",
+  "en": "You don't have to fight, {c23.k27}..."
+ },
+ "s579:175": {
+  "src": "289df1a08c",
+  "en": "You aren't one of the {w480} or anything anymore. So you don't have to follow me."
+ },
+ "s579:176": {
+  "src": "2c4251243b",
+  "en": "You're the one who said that, {c23.k27}!"
+ },
+ "s579:177": {
+  "src": "a62b9fc74c",
+  "en": "That's right... I'm not one of the {w480} anymore."
+ },
+ "s579:178": {
+  "src": "6dfaba19c3",
+  "en": "Since the {w472} vanished... I've thought that it was for the best."
+ },
+ "s579:179": {
+  "src": "8147f0a815",
+  "en": "That someone like me, who betrayed everyone, should never be one of the {w480}..."
+ },
+ "s579:180": {
+  "src": "612e187be3",
+  "en": "I can't run away with you. {c23.k35} won't let me get away..."
+ },
+ "s579:181": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s579:182": {
+  "src": "90af4069ac",
+  "en": "This is no time to hesitate. Hurry and run."
+ },
+ "s579:183": {
+  "src": "b9ee336fd9",
+  "en": "Hehehe. {c23.k27}, you know the truth, do you not?"
+ },
+ "s579:184": {
+  "src": "73a1a39e00",
+  "en": "That you, a mere human who is not even one of the {w480}, could never be a match for me."
+ },
+ "s579:185": {
+  "src": "1ed73b8ee3",
+  "en": "...It's true, I'm not one of the {w480} anymore."
+ },
+ "s579:186": {
+  "src": "a9e2e5a5d5",
+  "en": "As I am now, alone, I'm no match for {c23.k35}."
+ },
+ "s579:187": {
+  "src": "390795b1b6",
+  "en": "But... right now, it's bitter to me-- that I'm not one of the {w480}."
+ },
+ "s579:188": {
+  "src": "cb34141440",
+  "en": "That I've lost the power to protect you... and to fight beside you."
+ },
+ "s579:189": {
+  "src": "1d605b655f",
+  "en": "But whether I'm one of the {w480}... or not, what I feel doesn't change.",
+  "drop": [
+   "{w480}"
+  ]
+ },
+ "s579:190": {
+  "src": "1431337029",
+  "en": "I'm not one of the {w480} anymore, but-- {c17.i5} I want to protect you."
+ },
+ "s579:191": {
+  "src": "0775a4df69",
+  "en": "The {w472} came back to {c23.k27}?!"
+ },
+ "s579:192": {
+  "src": "c6f8d249a0",
+  "en": "Why... does the {w472}... come to me again...?"
+ },
+ "s579:193": {
+  "src": "2412bcd882",
+  "en": "The {w472} judged that I wasn't one of the {w480}, and yet..."
+ },
+ "s579:194": {
+  "src": "a12ada1031",
+  "en": "That's not true. You are one of the {w480}, {c23.k27}."
+ },
+ "s579:195": {
+  "src": "42fc120916",
+  "en": "You really are one of my {w480}, {c23.k27}. You always were, and you always will be."
+ },
+ "s579:196": {
+  "src": "626f40a71b",
+  "en": "...You'd still say that I'm one of your {w480}?"
+ },
+ "s579:197": {
+  "src": "c2cbf12baa",
+  "en": "Of course I do!"
+ },
+ "s579:198": {
+  "src": "717bed5473",
+  "en": "Whatever happens, {c23.k27} is one of the {w480}."
+ },
+ "s579:199": {
+  "src": "ec36f1ee24",
+  "en": "{c18}{c23.k21}... Is it all right for me to be here?"
+ },
+ "s579:200": {
+  "src": "e7c8a6e627",
+  "en": "Even if I'm with everyone, is it really...?"
+ },
+ "s579:201": {
+  "src": "16cca2857e",
+  "en": "Of course it is."
+ },
+ "s579:202": {
+  "src": "26fdec3244",
+  "en": "Are you stupid...? Who asks a thing like that?"
+ },
+ "s579:203": {
+  "src": "c671c59aae",
+  "en": "Yes. We were all waiting for you, all this time."
+ },
+ "s579:204": {
+  "src": "1eacd105a0",
+  "en": "Welcome back, {c23.k27}."
+ },
+ "s579:205": {
+  "src": "d5e7f34692",
+  "en": "What a pity, {c23.k27}."
+ },
+ "s579:206": {
+  "src": "902d75944b",
+  "en": "I do not think that {w278} will ever forgive you now, either."
+ },
+ "s579:207": {
+  "src": "aada466d34",
+  "en": "You shall die, together with the {w479} and {c23.k23}."
+ },
+ "s579:208": {
+  "src": "454223fdb6",
+  "en": "So this is... {c23.k35}'s power."
+ },
+ "s579:209": {
+  "src": "124ef382b6",
+  "en": "Yeah, it's the power of Dakiniten, the god of {w77}, who dwells in {c23.k35}'s body."
+ },
+ "s579:210": {
+  "src": "7e23ca79a3",
+  "en": "This, too, is the fate of those who defy {w278}. Please give up."
+ },
+ "s579:211": {
+  "src": "3b40a37519",
+  "en": "So this is the power of the {w479} and the {w480}... I really cannot let you live."
+ },
+ "s579:212": {
+  "src": "e1ab934c1a",
+  "en": "What are you going to do?!"
+ },
+ "s579:213": {
+  "src": "1e2b84582b",
+  "en": "If only I defeat the {w476}, who binds them, the {w480} are nothing to fear."
+ },
+ "s579:214": {
+  "src": "e3b710bc38",
+  "en": "Even if it costs me the life of this body, young lady, I will defeat you--"
+ },
+ "s579:215": {
+  "src": "f782a2577a",
+  "en": "--!!"
+ },
+ "s579:216": {
+  "src": "836d73eb65",
+  "en": "A-Are you all right...? {c23.k21}..."
+ },
+ "s579:217": {
+  "src": "6d627f4e1a",
+  "en": "{c23.k27}, do you still mean to defy me? Hehe, how admirable."
+ },
+ "s579:218": {
+  "src": "69945ed15b",
+  "en": "But it is no use. How long can you endure it, I wonder?"
+ },
+ "s579:219": {
+  "src": "b485698fa5",
+  "en": "Even if I can't endure it... I have to protect her to the end."
+ },
+ "s579:220": {
+  "src": "ce9b2f699d",
+  "en": "My... {w479}, who told someone like me that I'm one of her {w480}."
+ },
+ "s579:221": {
+  "src": "0d31718647",
+  "en": "How pitiful. You are the one whose strength will give out first. Is it not so?"
+ },
+ "s579:222": {
+  "src": "fb0e623540",
+  "en": "The {w479} cannot be saved in any case. So hurry and give up, and be at ease."
+ },
+ "s579:223": {
+  "src": "e6055f2f3b",
+  "en": "{c23.k27}! Don't push yourself anymore..."
+ },
+ "s579:224": {
+  "src": "228f166ed6",
+  "en": "Won't you let me push myself... at a time like this, at least?"
+ },
+ "s579:225": {
+  "src": "9ff5fff24f",
+  "en": "I haven't been able to help you until now."
+ },
+ "s579:226": {
+  "src": "3cc7324148",
+  "en": "But... like this..."
+ },
+ "s579:227": {
+  "src": "112f600613",
+  "en": "I'm not pushing myself. I want to... protect you."
+ },
+ "s579:228": {
+  "src": "b69635a05b",
+  "en": "{c36}(But... I can't endure attacks like these forever... huh?)"
+ },
+ "s579:229": {
+  "src": "9776e39d23",
+  "en": "{c36}(Something... Isn't there something...?)"
+ },
+ "s579:230": {
+  "src": "9ff1d3f7cd",
+  "en": "What is it about {c23.k34} that you fear so much?"
+ },
+ "s579:231": {
+  "src": "29e5348b00",
+  "en": "The foreign god who gives that man its blessing... Dakiniten?"
+ },
+ "s579:232": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s579:233": {
+  "src": "d21463a770",
+  "en": "But I will defeat that god. This {w539} is for that."
+ },
+ "s579:234": {
+  "src": "0cc2c2f60f",
+  "en": "If you were relying on the blessing of Dakiniten, that is too bad for you."
+ },
+ "s579:235": {
+  "src": "061c00510c",
+  "en": "If what {c23.k43} said is true, then somewhere in this shrine..."
+ },
+ "s579:236": {
+  "src": "205198f57e",
+  "en": "there must be a power to stand against {c23.k35}-- against Dakiniten..."
+ },
+ "s579:237": {
+  "src": "68662c02dd",
+  "en": "...{w657}'s... {w619}..."
+ },
+ "s579:238": {
+  "src": "402c1da3a6",
+  "en": "{c23.k43}?"
+ },
+ "s579:239": {
+  "src": "1987a96c9f",
+  "en": "I will not... say it twice..."
+ },
+ "s579:240": {
+  "src": "59b4e1b2f0",
+  "en": "They are the words of the enemy whom you defeated... You will not believe them anyway."
+ },
+ "s579:241": {
+  "src": "73f9245be9",
+  "en": "...I believe you."
+ },
+ "s579:242": {
+  "src": "0809605499",
+  "en": "I know that you're serious enough to stake your life. I have no reason to doubt you."
+ },
+ "s579:243": {
+  "src": "ae03684d86",
+  "en": "That's right... {w651}'s power."
+ },
+ "s579:244": {
+  "src": "57c811bd7f",
+  "en": "Huh...?"
+ },
+ "s579:245": {
+  "src": "19119c2b5f",
+  "en": "{c23.k43} was saying that {w651} protects {w395}."
+ },
+ "s579:246": {
+  "src": "3952b68a56",
+  "en": "I see... What he was trying to call down to this {w539} was the great black god."
+ },
+ "s579:247": {
+  "src": "97f52809e1",
+  "en": "The god of destruction, before whom even Dakiniten bowed... Mahakala."
+ },
+ "s579:248": {
+  "src": "640c00bae5",
+  "en": "{c23.k27}...?!"
+ },
+ "s579:249": {
+  "src": "37baf806d7",
+  "en": "Naumaku sanmanda bodanan... Makakaraya sowaka."
+ },
+ "s579:250": {
+  "src": "c3c3971474",
+  "en": "Kyaaaaaah!"
+ },
+ "s579:251": {
+  "src": "e6f3485c62",
+  "en": "To use... a power like this..."
+ },
+ "s579:252": {
+  "src": "626657f41a",
+  "en": "{c23.k35}..."
+ },
+ "s579:253": {
+  "src": "65834f3898",
+  "en": "The power of Dakiniten vanished, and she fainted, I guess."
+ },
+ "s579:254": {
+  "src": "f4de535d95",
+  "en": "Then is the fighting over now?"
+ },
+ "s579:255": {
+  "src": "fe6c3a53a4",
+  "en": "{c23.k27}'s fight, and the war between {w528} and the {w245}... All of it?"
+ },
+ "s579:256": {
+  "src": "4ab9b149d2",
+  "en": "...That's right. Yep, it's over now."
+ },
+ "s579:257": {
+  "src": "6c6c223a8a",
+  "en": "Well then, I'll be going."
+ },
+ "s579:258": {
+  "src": "9e9fd1f862",
+  "en": "Going...? Where to?"
+ },
+ "s579:259": {
+  "src": "5422ef98f2",
+  "en": "Someone has to be in command while the {w245} army pulls back to {w47}."
+ },
+ "s579:260": {
+  "src": "dd2f53909c",
+  "en": "And I'm sure that's something that I have to do, as {w296}."
+ },
+ "s579:261": {
+  "src": "af517c37df",
+  "en": "You'll pull back to {w47}... and what do you mean to do after that?"
+ },
+ "s579:262": {
+  "src": "11a9dc3d6c",
+  "en": "I wonder."
+ },
+ "s579:263": {
+  "src": "1a8ac8fd66",
+  "en": "If {c23.k34} finds out that I betrayed {c23.k35}, I guess he won't forgive me."
+ },
+ "s579:264": {
+  "src": "020149c488",
+  "en": "But there's no helping it. I always thought that it'd come to this someday..."
+ },
+ "s579:265": {
+  "src": "c077c912aa",
+  "en": "It just came a little sooner."
+ },
+ "s579:266": {
+  "src": "8a2b568bd2",
+  "en": "\"Just came a little sooner\"...? Don't talk as if it were about someone else--"
+ },
+ "s579:267": {
+  "src": "9efacb851b",
+  "en": "I managed to protect everything that I wanted to protect."
+ },
+ "s579:268": {
+  "src": "34ea185ebf",
+  "en": "You, and {c23.k30}, and {c23.k23}... I'm sure that you can live in peace here."
+ },
+ "s579:269": {
+  "src": "2adbdfc653",
+  "en": "I'm sorry that I've made everyone worry to the very end, but..."
+ },
+ "s579:270": {
+  "src": "a7d061c0d9",
+  "en": "{c18}I have no regrets now--"
+ },
+ "s579:271": {
+  "src": "6130d12d97",
+  "en": "You may not have any regrets, {c23.k27}, but I do!"
+ },
+ "s579:272": {
+  "src": "5a628cac5a",
+  "en": "You decide everything by yourself, and you try to bear it all by yourself..."
+ },
+ "s579:273": {
+  "src": "780ffb2be5",
+  "en": "Isn't that why everyone ends up sad, like this time?"
+ },
+ "s579:274": {
+  "src": "66069ce032",
+  "en": "I'm sorry about that."
+ },
+ "s579:275": {
+  "src": "390a807ca0",
+  "en": "No, I guess I can't make any excuses..."
+ },
+ "s579:276": {
+  "src": "2478d3e7ef",
+  "en": "{c23.k27}, you have no regrets now, right?"
+ },
+ "s579:277": {
+  "src": "fb9346e8d9",
+  "en": "...Then grant my wish. Just one."
+ },
+ "s579:278": {
+  "src": "056832bbb0",
+  "en": "Yep-- all right."
+ },
+ "s579:279": {
+  "src": "d58f998b1b",
+  "en": "I've made things so hard for you... I'll do anything you ask."
+ },
+ "s579:280": {
+  "src": "cceb73c6ee",
+  "en": "Then promise me. After you go back to {w47}..."
+ },
+ "s579:281": {
+  "src": "4bd60e257c",
+  "en": "promise that you'll come back to me. No matter what--"
+ },
+ "s579:282": {
+  "src": "23a42732d7",
+  "en": "{c18}... {c19}"
+ },
+ "s579:283": {
+  "src": "45c8c63eac",
+  "en": "...All right. I promise."
+ },
+ "s579:284": {
+  "src": "ac28b772e4",
+  "en": "I'll come home to you, no matter what. ...You'll wait for me, right?"
+ }
+}

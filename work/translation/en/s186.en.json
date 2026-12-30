@@ -1,0 +1,458 @@
+{
+ "s186:0": {
+  "src": "8aaea9fd37",
+  "en": "Maybe there's something around the {w363}?"
+ },
+ "s186:1": {
+  "src": "db187e8ada",
+  "en": "Maybe we should look at the trees?"
+ },
+ "s186:2": {
+  "src": "1d33e19fa8",
+  "en": "Let's look in the temple garden."
+ },
+ "s186:3": {
+  "src": "ccc65e4100",
+  "en": "We didn't find anything last time, but let's do our best this time."
+ },
+ "s186:4": {
+  "src": "621b74f3ab",
+  "en": "Oh, there's that old guy from last time."
+ },
+ "s186:5": {
+  "src": "ad4ca499da",
+  "en": "Hey, old man, how's your wife doing?"
+ },
+ "s186:6": {
+  "src": "84068fcd1c",
+  "en": "Oh, it's you. I'm sorry that I made you help me the other day."
+ },
+ "s186:7": {
+  "src": "1c3eb5d84f",
+  "en": "But... my old woman still isn't well..."
+ },
+ "s186:8": {
+  "src": "e56383266f",
+  "en": "So you came to search again."
+ },
+ "s186:9": {
+  "src": "3718be7938",
+  "en": "This time we have to find out what's causing the apparition, and put her mind at rest."
+ },
+ "s186:10": {
+  "src": "067f6914cc",
+  "en": "I think last time..."
+ },
+ "s186:11": {
+  "src": "4514ebabd1",
+  "en": "I tried to listen to the voice of the {w30}, but the sound of water drowned it out."
+ },
+ "s186:12": {
+  "src": "04d1cb1d88",
+  "en": "Oh, right. That was it."
+ },
+ "s186:13": {
+  "src": "ef5ab06fee",
+  "en": "*Sigh*... It isn't here, either..."
+ },
+ "s186:14": {
+  "src": "7f9a48eafd",
+  "en": "Sir, are you looking for something?"
+ },
+ "s186:15": {
+  "src": "9dff056724",
+  "en": "I am, but... Now, what was it that I ought to be looking for...?"
+ },
+ "s186:16": {
+  "src": "168bbe0553",
+  "en": "Hey, hey, get a grip."
+ },
+ "s186:17": {
+  "src": "5e5afc3c3e",
+  "en": "If you don't know what it is you're looking for, you can't look for it."
+ },
+ "s186:18": {
+  "src": "573aa681f8",
+  "en": "{c23.k22}. You shouldn't talk that way to an elderly person..."
+ },
+ "s186:19": {
+  "src": "ce6a6b777c",
+  "en": "No... it's all right. I was just at my wits' end myself..."
+ },
+ "s186:20": {
+  "src": "ae8c18acd2",
+  "en": "Sounds like there's a story behind it. Let's hear it."
+ },
+ "s186:21": {
+  "src": "ceecb798eb",
+  "en": "...I suppose so. It's only an old man's grumbling... but will you listen?"
+ },
+ "s186:22": {
+  "src": "91899b155d",
+  "en": "You see, the other day my old woman and I came to {w58} to look at the autumn leaves."
+ },
+ "s186:23": {
+  "src": "1610ca8f8e",
+  "en": "And then she started saying that she'd heard the voice of a spirit."
+ },
+ "s186:24": {
+  "src": "c26d569839",
+  "en": "A spirit... Could it be an {w30}?"
+ },
+ "s186:25": {
+  "src": "3895277faf",
+  "en": "Ever since then, she's been unwell..."
+ },
+ "s186:26": {
+  "src": "e96e9474f3",
+  "en": "And when I say I'll call the apothecary, she insists that medicine won't cure it."
+ },
+ "s186:27": {
+  "src": "cad6095721",
+  "en": "...How would she know that medicine won't cure it?"
+ },
+ "s186:28": {
+  "src": "08ead49e4f",
+  "en": "If she's convinced that she won't be cured, no medicine I mix will work."
+ },
+ "s186:29": {
+  "src": "acf61cc463",
+  "en": "She's convinced that it's the curse of the spirit of {w58}."
+ },
+ "s186:30": {
+  "src": "3401da111f",
+  "en": "So she asked me to look for the thing that's making the spirit angry, but..."
+ },
+ "s186:31": {
+  "src": "164193c4a7",
+  "en": "Well, there's no way you'd know about a spirit you've never even seen."
+ },
+ "s186:32": {
+  "src": "e56055d7a1",
+  "en": "Could it be that seeing an apparition has become a burden on her mind?"
+ },
+ "s186:33": {
+  "src": "e1dba7979c",
+  "en": "After seeing all those {w30} and such, you still can't believe in it?"
+ },
+ "s186:34": {
+  "src": "551cde08f6",
+  "en": "You brothers are more alike than I thought."
+ },
+ "s186:35": {
+  "src": "1a4e3b3ad1",
+  "en": "--You must be joking."
+ },
+ "s186:36": {
+  "src": "9fcffc4b8b",
+  "en": "...Maybe so."
+ },
+ "s186:37": {
+  "src": "798e7c0dc3",
+  "en": "...Anyway, let's find out if that spirit is really here."
+ },
+ "s186:38": {
+  "src": "5d868a764e",
+  "en": "But how? We have nothing to go on, except that she heard its voice."
+ },
+ "s186:39": {
+  "src": "45febef6eb",
+  "en": "If the {w30}'s voice is loud enough for ordinary people to hear..."
+ },
+ "s186:40": {
+  "src": "8b9266bf51",
+  "en": "then I may be able to make it out."
+ },
+ "s186:41": {
+  "src": "ce29701667",
+  "en": "You mean, with the power of the {w478}?"
+ },
+ "s186:42": {
+  "src": "55493724b7",
+  "en": "Yes. Could you all be quiet for a moment?"
+ },
+ "s186:43": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s186:44": {
+  "src": "a1d5b8d76d",
+  "en": "{c19}It's no good... Something is in the way, and I can't make it out."
+ },
+ "s186:45": {
+  "src": "55254bd457",
+  "en": "A sound like water is drowning out the voice..."
+ },
+ "s186:46": {
+  "src": "69869283b9",
+  "en": "It looks like there really is something. What do we do? Search?"
+ },
+ "s186:47": {
+  "src": "5897dbc4e3",
+  "en": "You're right. I think we'd better look into it."
+ },
+ "s186:48": {
+  "src": "acea56ff14",
+  "en": "So where should we look?"
+ },
+ "s186:49": {
+  "src": "af1b6bb647",
+  "en": "But will they let us in so easily?"
+ },
+ "s186:50": {
+  "src": "67310c7ede",
+  "en": "{w58} is a temple of very high standing, isn't it?"
+ },
+ "s186:51": {
+  "src": "ea01aa66f6",
+  "en": "I see... They might let us into the garden, but not inside the buildings?"
+ },
+ "s186:52": {
+  "src": "06ebca4880",
+  "en": "Then I'll go and ask."
+ },
+ "s186:53": {
+  "src": "599846fd35",
+  "en": "I've taken vows as a nun, after all, so I think that they'll at least hear me out."
+ },
+ "s186:54": {
+  "src": "276ced71de",
+  "en": "Then I'll go with you and ask, too."
+ },
+ "s186:55": {
+  "src": "4ef167b8a8",
+  "en": "I'm a {w353} too, after a fashion."
+ },
+ "s186:56": {
+  "src": "873c13a967",
+  "en": "I'm sorry. They wouldn't let the rest of you in."
+ },
+ "s186:57": {
+  "src": "8999b490d8",
+  "en": "But as far as we could see, there was nothing strange there."
+ },
+ "s186:58": {
+  "src": "5bbf1507a8",
+  "en": "Then the {w363} has nothing to do with the spirit's voice?"
+ },
+ "s186:59": {
+  "src": "5136d4a5cb",
+  "en": "I'm sorry... I made you join me in a hopeless search."
+ },
+ "s186:60": {
+  "src": "d8aa4d39fd",
+  "en": "I'll be going home for today. I'm worried about my old woman, too."
+ },
+ "s186:61": {
+  "src": "b1deda9bf8",
+  "en": "In the end, we couldn't help him..."
+ },
+ "s186:62": {
+  "src": "373389e7e0",
+  "en": "I'm sorry. If only I could have heard it properly."
+ },
+ "s186:63": {
+  "src": "21c6aeb3f0",
+  "en": "I think that I could have, if that sound of water hadn't gotten in the way..."
+ },
+ "s186:64": {
+  "src": "f38c58a5e7",
+  "en": "There's no helping it. Let's come back another day, too."
+ },
+ "s186:65": {
+  "src": "5a6ec9c74b",
+  "en": "You're right. Well, let's all have a look."
+ },
+ "s186:66": {
+  "src": "117e6c92c2",
+  "en": "Phew, we searched quite a lot... but it doesn't look like there's anything."
+ },
+ "s186:67": {
+  "src": "b3d87e1ae6",
+  "en": "Nothing that looks like it. So we came up empty..."
+ },
+ "s186:68": {
+  "src": "5136d4a5cb",
+  "en": "I'm sorry... I made you join me in a hopeless search."
+ },
+ "s186:69": {
+  "src": "d8aa4d39fd",
+  "en": "I'll be going home for today. I'm worried about my old woman, too."
+ },
+ "s186:70": {
+  "src": "b1deda9bf8",
+  "en": "In the end, we couldn't help him..."
+ },
+ "s186:71": {
+  "src": "906d9d5053",
+  "en": "Well, there's no helping it. Let's come back another day, too."
+ },
+ "s186:72": {
+  "src": "e8b0928aed",
+  "en": "Maybe there's a pond or something in the garden."
+ },
+ "s186:73": {
+  "src": "108506d062",
+  "en": "It was the sound of water that got in {c23.k30}'s way, so let's look around the water."
+ },
+ "s186:74": {
+  "src": "981a5f757d",
+  "en": "You're right. I think that's a good idea."
+ },
+ "s186:75": {
+  "src": "e838ab5eda",
+  "en": "I'm sorry... *Cough*... *Cough*...!"
+ },
+ "s186:76": {
+  "src": "9132746ef2",
+  "en": "S-Sir! Are you all right?!"
+ },
+ "s186:77": {
+  "src": "7122493cd7",
+  "en": "He may be tired from coming to {w58} to search."
+ },
+ "s186:78": {
+  "src": "a5d2cfac48",
+  "en": "He'll be all right if he rests quietly for a while."
+ },
+ "s186:79": {
+  "src": "94a3967f1d",
+  "en": "B-But... we have a clue that could put my old woman's mind at rest..."
+ },
+ "s186:80": {
+  "src": "a393e451f4",
+  "en": "...Don't push yourself, old man."
+ },
+ "s186:81": {
+  "src": "5ace6c2bde",
+  "en": "I'll go and look for you, so sit tight and wait there."
+ },
+ "s186:82": {
+  "src": "f1fb0ed5ba",
+  "en": "Let's see... {c23.k31}. You look like you'd be good at finding things. Give me a hand."
+ },
+ "s186:83": {
+  "src": "1bdb4d7273",
+  "en": "Oh... Yes. All right, {c23.k22}."
+ },
+ "s186:84": {
+  "src": "3e0e840448",
+  "en": "Just like I figured, {c23.k31} found it for us."
+ },
+ "s186:85": {
+  "src": "26230faf3a",
+  "en": "Yes, it was in the pond. This is what you were looking for, is it not?"
+ },
+ "s186:86": {
+  "src": "8ba4a49890",
+  "en": "I am glad for you, {c23.k21}."
+ },
+ "s186:87": {
+  "src": "c902bb63e8",
+  "en": "...This doll gives me a really bad feeling..."
+ },
+ "s186:88": {
+  "src": "7f7527495b",
+  "en": "Was this not it?"
+ },
+ "s186:89": {
+  "src": "0f2097ee94",
+  "en": "No, I think this is probably it. It's the source of the apparition, after all."
+ },
+ "s186:90": {
+  "src": "120d10114a",
+  "en": "I think that to get rid of a curse... all I had to do was touch it."
+ },
+ "s186:91": {
+  "src": "ef9712ae38",
+  "en": "There--"
+ },
+ "s186:92": {
+  "src": "c6744614c5",
+  "en": "{c23.k21}, touch it. If {c23.k21} touches it, the curse will vanish."
+ },
+ "s186:93": {
+  "src": "e14e7fcdb1",
+  "en": "All I have to do is touch it?"
+ },
+ "s186:94": {
+  "src": "388551b1a6",
+  "en": "Yes, because my {c23.k21} is pure. Pure energy drives away a curse."
+ },
+ "s186:95": {
+  "src": "113f796a61",
+  "en": "Oh, come on... Is that really true?"
+ },
+ "s186:96": {
+  "src": "e312f3dfb9",
+  "en": "Then I'll just touch it. Like this?"
+ },
+ "s186:97": {
+  "src": "dd0509e1e9",
+  "en": "Oh, the doll's vanishing..."
+ },
+ "s186:98": {
+  "src": "2e61ccd262",
+  "en": "...It's gone... Is that the end of it?"
+ },
+ "s186:99": {
+  "src": "c1d2d48043",
+  "en": "I guess so."
+ },
+ "s186:100": {
+  "src": "ebb4b7f745",
+  "en": "{c23.k21}, that's amazing. Now the apparition here should be gone, too."
+ },
+ "s186:101": {
+  "src": "3e3919df59",
+  "en": "It's all thanks to everyone."
+ },
+ "s186:102": {
+  "src": "06009840f8",
+  "en": "Oh... That doll that just vanished must be the thing my old woman was talking about."
+ },
+ "s186:103": {
+  "src": "b060da993b",
+  "en": "Now I can put her mind at rest."
+ },
+ "s186:104": {
+  "src": "d443b1c5f5",
+  "en": "Then once she has calmed down, please give her this medicine."
+ },
+ "s186:105": {
+  "src": "24ebdefee3",
+  "en": "When her worries are gone, I think that a good rest is all she'll need to get better."
+ },
+ "s186:106": {
+  "src": "4e5fd1eba5",
+  "en": "You've done so much for us... I'm truly grateful."
+ },
+ "s186:107": {
+  "src": "d1505b62f1",
+  "en": "The curse is gone, and so are the old man's worries. Isn't that good?"
+ },
+ "s186:108": {
+  "src": "5b68b0ed28",
+  "en": "You're right. We have to keep this up and look for the other places, too."
+ },
+ "s186:109": {
+  "src": "1bf1b78b74",
+  "en": "Yeah. That's all three of the apparitions from the rumors solved."
+ },
+ "s186:110": {
+  "src": "7fb3861234",
+  "en": "I wonder if this was everything that the {w244} were after."
+ },
+ "s186:111": {
+  "src": "4ed55e09c4",
+  "en": "I doubt it."
+ },
+ "s186:112": {
+  "src": "5fe03e301d",
+  "en": "But it's no use just standing around here, right?"
+ },
+ "s186:113": {
+  "src": "f8e9439fdb",
+  "en": "You're right. Why don't we go back to town for now?"
+ }
+}

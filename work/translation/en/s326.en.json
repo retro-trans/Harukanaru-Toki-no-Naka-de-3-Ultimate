@@ -1,0 +1,354 @@
+{
+ "s326:0": {
+  "src": "d3cff2e338",
+  "en": "But...! I can't point my sword at {c23.k22}!"
+ },
+ "s326:1": {
+  "src": "1785c315f4",
+  "en": "I'm the only one who can fight. I'm the only one."
+ },
+ "s326:2": {
+  "src": "d7a0a3f0db",
+  "en": "The {w285} got away. Does the enemy still mean to fight?"
+ },
+ "s326:3": {
+  "src": "b048fe0bd3",
+  "en": "I have a report! The enemy's resistance is fierce, and we have not broken through {w121} yet!"
+ },
+ "s326:4": {
+  "src": "4571d5eeb0",
+  "en": "They move differently. The guards of {w121} are like a single beast."
+ },
+ "s326:5": {
+  "src": "203f6360a5",
+  "en": "This control... This morale... {w249} is here. There's no mistake."
+ },
+ "s326:6": {
+  "src": "e727617f9a",
+  "en": "It's turning into a melee. It doesn't look like they'll make it easy for us."
+ },
+ "s326:7": {
+  "src": "c283cbaf03",
+  "en": "Isn't it dangerous here, too?"
+ },
+ "s326:8": {
+  "src": "a69b05c5c0",
+  "en": "We have to settle this quickly. If we strike down {w249}, this war should end, too."
+ },
+ "s326:9": {
+  "src": "24fdab9cfe",
+  "en": "If we can only seal {w249}, this war will end..."
+ },
+ "s326:10": {
+  "src": "7d556167ed",
+  "en": "I have to do it, whatever it takes..."
+ },
+ "s326:11": {
+  "src": "a35b4d7a85",
+  "en": "I'll make Masaomi's wish... from that night come true."
+ },
+ "s326:12": {
+  "src": "8695545525",
+  "en": "(If this goes on, I'll end up fighting {c23.k22}... What should I do?)"
+ },
+ "s326:13": {
+  "src": "e9be490686",
+  "en": "--Let's make an opening in our own lines."
+ },
+ "s326:14": {
+  "src": "5542bad8a0",
+  "en": "Why... would you do that? Would it not only make the melee worse?"
+ },
+ "s326:15": {
+  "src": "cc66e75fd9",
+  "en": "The {w244} haven't pulled back, even now, because they're waiting for a chance."
+ },
+ "s326:16": {
+  "src": "e9d2ce223b",
+  "en": "A chance to hurt the {w245} badly enough that we can't go after them."
+ },
+ "s326:17": {
+  "src": "fa3ad482f0",
+  "en": "So we give them that chance, and lure the {w244} in."
+ },
+ "s326:18": {
+  "src": "fdbfce04a7",
+  "en": "This is {w249} we're talking about. Will he be fooled that easily?"
+ },
+ "s326:19": {
+  "src": "dfd02aea2f",
+  "en": "I'm sure that he'll see through it."
+ },
+ "s326:20": {
+  "src": "29b6fde7b0",
+  "en": "But the {w244} have no other way to retreat safely."
+ },
+ "s326:21": {
+  "src": "906858817f",
+  "en": "He'll take the bait. If he's {w249}."
+ },
+ "s326:22": {
+  "src": "193b350294",
+  "en": "And when this {w249} comes strolling out, we take aim at him... huh?"
+ },
+ "s326:23": {
+  "src": "bece30e9c3",
+  "en": "Yes. Let's have the archers ready."
+ },
+ "s326:24": {
+  "src": "c0a14208a9",
+  "en": "(And then I'll seal him. I'll seal {w249} with my own hands.)"
+ },
+ "s326:25": {
+  "src": "9c099cb711",
+  "en": "(What can I do so that I don't have to fight {c23.k22}...?)"
+ },
+ "s326:26": {
+  "src": "f9114b1097",
+  "en": "(I have to... I have to think of some way...)"
+ },
+ "s326:27": {
+  "src": "93f60ba94c",
+  "en": "{c23.k21}, are you all right? The plan's about to begin."
+ },
+ "s326:28": {
+  "src": "c34f9ca8f8",
+  "en": "--Huh? The plan?"
+ },
+ "s326:29": {
+  "src": "fd652b5253",
+  "en": "All right, we'll go with that. This will be the end of {w249}!"
+ },
+ "s326:30": {
+  "src": "94b5e3a3ab",
+  "en": "Spread out on both wings! That's it... Until they take the bait--"
+ },
+ "s326:31": {
+  "src": "0727c405d8",
+  "en": "{c23.k22}, one part of the {w245} line has crumbled, and our men are charging in."
+ },
+ "s326:32": {
+  "src": "b8a6a6ab53",
+  "en": "If we charge in now, we can give the {w245} a nasty surprise."
+ },
+ "s326:34": {
+  "src": "aa44c727e2",
+  "en": "Part of the {w245} line crumbled?"
+ },
+ "s326:35": {
+  "src": "cfb687b39a",
+  "en": "{c36}(The {w245} are crumbling now, of all times...? ...Is it a trap?)"
+ },
+ "s326:36": {
+  "src": "4d85db89aa",
+  "en": "{c36}(But... if we don't take the bait, there's no point in having stayed at {w121}--)"
+ },
+ "s326:38": {
+  "src": "20000e2bc9",
+  "en": "I guess you won't find any chance lying around that comes without a risk..."
+ },
+ "s326:39": {
+  "src": "aef48060a3",
+  "en": "...Pardon?"
+ },
+ "s326:41": {
+  "src": "68be2275f8",
+  "en": "We're attacking. Follow me!"
+ },
+ "s326:42": {
+  "src": "48b2d2f824",
+  "en": "As you command!"
+ },
+ "s326:43": {
+  "src": "9394bca1a5",
+  "en": "Gaaaaaah!!"
+ },
+ "s326:45": {
+  "src": "7d8cb17f7c",
+  "en": "Move! I'll cut down anyone who gets in my way!"
+ },
+ "s326:46": {
+  "src": "a421887ccc",
+  "en": "I-It's {w249}!"
+ },
+ "s326:47": {
+  "src": "70ed2c39b0",
+  "en": "--{w249}?! He's close... Over there!!"
+ },
+ "s326:49": {
+  "src": "0bd0f62826",
+  "en": "What's wrong?! {w249}'s right here!"
+ },
+ "s326:50": {
+  "src": "dafa383704",
+  "en": "Isn't anyone going to come and strike me down?!"
+ },
+ "s326:51": {
+  "src": "a87141a171",
+  "en": "So that's {w249}...!"
+ },
+ "s326:52": {
+  "src": "bf44c550c6",
+  "en": "Lord {w249}! The {w479} of the {w245} is...!"
+ },
+ "s326:53": {
+  "src": "4828b3daa5",
+  "en": "{w249}, prepare yourself!!"
+ },
+ "s326:55": {
+  "src": "139e8da3c1",
+  "en": "Haaah!"
+ },
+ "s326:56": {
+  "src": "c7bdef40e5",
+  "en": "--Masa...omi..."
+ },
+ "s326:57": {
+  "src": "89d8e5dca6",
+  "en": "{c23.k21}...? It... can't be..."
+ },
+ "s326:58": {
+  "src": "f4f9280f34",
+  "en": "{c23.k22} is..."
+ },
+ "s326:59": {
+  "src": "401bec091a",
+  "en": "You're..."
+ },
+ "s326:60": {
+  "src": "4021283177",
+  "en": "{w249}..."
+ },
+ "s326:61": {
+  "src": "d7bc2fcb10",
+  "en": "You were... the {w479} of the {w245}..."
+ },
+ "s326:62": {
+  "src": "f04425ee97",
+  "en": "({c23.k22}... {c23.k22}...)"
+ },
+ "s326:63": {
+  "src": "aab0228336",
+  "en": "(It doesn't feel real... that {c23.k22} and I are crossing swords like this...)"
+ },
+ "s326:64": {
+  "src": "a1606dbe76",
+  "en": "...Huh...? {w249}...?"
+ },
+ "s326:65": {
+  "src": "fc8d98ef15",
+  "en": "(He's... right there...)"
+ },
+ "s326:67": {
+  "src": "aad2516931",
+  "en": "What's wrong?! {w249}'s right here!"
+ },
+ "s326:68": {
+  "src": "eb121053a8",
+  "en": "Are the {w33}s cowards? Come and strike me down!"
+ },
+ "s326:69": {
+  "src": "751faf5e7c",
+  "en": "Uwaaah!!"
+ },
+ "s326:70": {
+  "src": "22c54c6614",
+  "en": "{w249}... {c23.k22} is strong..."
+ },
+ "s326:71": {
+  "src": "a36ed95f49",
+  "en": "At this rate, he'll break through the {w245} army..."
+ },
+ "s326:72": {
+  "src": "bf44c550c6",
+  "en": "Lord {w249}! The {w479} of the {w245} is...!"
+ },
+ "s326:73": {
+  "src": "f7e23fba0b",
+  "en": "There you are!!"
+ },
+ "s326:74": {
+  "src": "077950b02a",
+  "en": "{c23.k21}...? Why are you...?"
+ },
+ "s326:75": {
+  "src": "b990020497",
+  "en": "You're... kidding. You're... the {w479} of the {w245}...?"
+ },
+ "s326:76": {
+  "src": "b6cdb8e0cf",
+  "en": "..."
+ },
+ "s326:77": {
+  "src": "1e8543b9e5",
+  "en": "...No."
+ },
+ "s326:78": {
+  "src": "dc3acb9692",
+  "en": "Why...? This..."
+ },
+ "s326:79": {
+  "src": "cbb332db15",
+  "en": "How can this...?"
+ },
+ "s326:80": {
+  "src": "4f80c4f575",
+  "en": "Masaomi..."
+ },
+ "s326:81": {
+  "src": "cf080e8784",
+  "en": "Oh, no! An arrow! Masaomi!"
+ },
+ "s326:82": {
+  "src": "3fb79ef2ab",
+  "en": "(I... My body moved... by itself?)"
+ },
+ "s326:83": {
+  "src": "bbeced732c",
+  "en": "(Because I didn't want... {c23.k22} to get hurt?)"
+ },
+ "s326:84": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s326:85": {
+  "src": "a55f521763",
+  "en": "Please escape! Lord {w249}, now, while you can!"
+ },
+ "s326:86": {
+  "src": "4becdf3b9b",
+  "en": "Let go! I said, let go of me!!"
+ },
+ "s326:87": {
+  "src": "0910509d2d",
+  "en": "You must not! If we do not pull back now, the {w245} will only strike us down!"
+ },
+ "s326:88": {
+  "src": "cd1ec7d174",
+  "en": "Far away... I felt as if I heard {c23.k22}'s voice."
+ },
+ "s326:89": {
+  "src": "e37c73853d",
+  "en": "I didn't understand... what was happening. I didn't want to understand."
+ },
+ "s326:90": {
+  "src": "fe1b663ad0",
+  "en": "I just... kept looking at my own hand, still holding my sword."
+ },
+ "s326:91": {
+  "src": "a399da1ff3",
+  "en": "The weight of the sword that I'd felt with this hand-- that will to kill... had been {c23.k22}'s..."
+ },
+ "s326:92": {
+  "src": "e9d8649679",
+  "en": "Before I knew it, the flags of the {w245} were fluttering all around me."
+ },
+ "s326:93": {
+  "src": "3bf847ba29",
+  "en": "From what the {w33}s nearby said, I learned that the {w244} at {w121} had fled to the west."
+ },
+ "s326:94": {
+  "src": "051e39b3e7",
+  "en": "And I went back to the {w245} main camp... as the hero who had driven off {w249}."
+ }
+}

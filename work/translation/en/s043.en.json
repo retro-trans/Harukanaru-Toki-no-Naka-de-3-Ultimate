@@ -1,0 +1,394 @@
+{
+ "s043:0": {
+  "src": "662902b990",
+  "en": "Will you really be all right?"
+ },
+ "s043:1": {
+  "src": "fac698e66b",
+  "en": "I'm sure you'll be fine, but please be careful."
+ },
+ "s043:2": {
+  "src": "31c0284cde",
+  "en": "Please don't do anything that dangerous."
+ },
+ "s043:3": {
+  "src": "05b3cf9b9e",
+  "en": "He's the one who taught {c23.k23} the sword."
+ },
+ "s043:4": {
+  "src": "5902661904",
+  "en": "Yes, he taught me when I was a child, back when I was at {w336}."
+ },
+ "s043:5": {
+  "src": "fc60054fb8",
+  "en": "I trained as hard as I could, but I'm still nowhere near him."
+ },
+ "s043:6": {
+  "src": "02c6109713",
+  "en": "He's the one who has truly mastered the way of the warrior."
+ },
+ "s043:7": {
+  "src": "a61f3bc13f",
+  "en": "You mean Master {w8}, right?"
+ },
+ "s043:8": {
+  "src": "7ce3c56c9d",
+  "en": "You know him?"
+ },
+ "s043:9": {
+  "src": "691a63bb2b",
+  "en": "He helped me when I was lost at the {w51}."
+ },
+ "s043:10": {
+  "src": "4d9ce61057",
+  "en": "We never did get the chance to thank him that time."
+ },
+ "s043:11": {
+  "src": "e5c78ce66f",
+  "en": "Come to think of it, {c23.k21}, do you know that man?"
+ },
+ "s043:12": {
+  "src": "41afbb63e7",
+  "en": "{c23.k29} taught me how to use a sword, too."
+ },
+ "s043:13": {
+  "src": "6abd65515d",
+  "en": "What? When on earth did that...?"
+ },
+ "s043:14": {
+  "src": "0ec2013c59",
+  "en": "I'm not sure how to answer that."
+ },
+ "s043:15": {
+  "src": "21bcea0f4d",
+  "en": "If I had to give a date, starting tomorrow or the day after, I guess..."
+ },
+ "s043:16": {
+  "src": "afeefd90ef",
+  "en": "Huh...?"
+ },
+ "s043:17": {
+  "src": "57d4bf48e5",
+  "en": "(I knew it. That doesn't explain anything.)"
+ },
+ "s043:18": {
+  "src": "56cc28772c",
+  "en": "(But if I said \"in the future, before I went back in time,\" it'd be even more confusing.)"
+ },
+ "s043:19": {
+  "src": "f0a024860e",
+  "en": "Um... A little while ago... I guess."
+ },
+ "s043:20": {
+  "src": "7322cd9da1",
+  "en": "I learned the sword from {c23.k29}, too."
+ },
+ "s043:21": {
+  "src": "9b25e8e41b",
+  "en": "You did?"
+ },
+ "s043:22": {
+  "src": "2e59427473",
+  "en": "I see. So you were taught by {c23.k29}, too."
+ },
+ "s043:23": {
+  "src": "bd65746cc7",
+  "en": "When he's in {w46}, {c23.k29} stays at his hermitage on {w61}."
+ },
+ "s043:24": {
+  "src": "7284ace7b0",
+  "en": "He often goes off on journeys, but we might be able to see him if we go to the hermitage."
+ },
+ "s043:25": {
+  "src": "e4d1f5dc86",
+  "en": "Now that I'm in {w46}, I want to go and pay my respects, too."
+ },
+ "s043:26": {
+  "src": "690636aad9",
+  "en": "...If {c23.k29} joined us, he'd be worth more than a thousand soldiers."
+ },
+ "s043:27": {
+  "src": "688b6f285b",
+  "en": "{c23.k29} isn't one to seek glory in war... so it may be difficult."
+ },
+ "s043:28": {
+  "src": "9806954522",
+  "en": "I still think we should go and see him."
+ },
+ "s043:29": {
+  "src": "281db9efe3",
+  "en": "I want to see {c23.k29}, too."
+ },
+ "s043:30": {
+  "src": "0633fced85",
+  "en": "I see. Then it's settled."
+ },
+ "s043:31": {
+  "src": "182f710c31",
+  "en": "That sounds good. It has been quite a while since we were last in {w46}, after all."
+ },
+ "s043:32": {
+  "src": "477ab4f0ee",
+  "en": "Perhaps I'll visit some people I know, too, once I've finished my business."
+ },
+ "s043:33": {
+  "src": "c1490ee206",
+  "en": "You're not coming with us, {c23.k25}?"
+ },
+ "s043:34": {
+  "src": "f52ee792a3",
+  "en": "I'm sorry, {c23.k21}. I have a small matter to see to in the west."
+ },
+ "s043:35": {
+  "src": "457c684f06",
+  "en": "The west? You can't mean..."
+ },
+ "s043:36": {
+  "src": "16c8e22543",
+  "en": "Where? {w57}?"
+ },
+ "s043:37": {
+  "src": "6cb6fdc7e6",
+  "en": "No, a little farther west than that."
+ },
+ "s043:38": {
+  "src": "77ef787ca9",
+  "en": "Actually, I was thinking of paying a little visit to {w53}."
+ },
+ "s043:39": {
+  "src": "563c71125c",
+  "en": "Hey, are you serious? That's the {w244}'s stronghold."
+ },
+ "s043:40": {
+  "src": "0650d04560",
+  "en": "Shouldn't we go, too?"
+ },
+ "s043:41": {
+  "src": "bb0451d119",
+  "en": "That would be a problem. There'd be no point if you came."
+ },
+ "s043:42": {
+  "src": "cd37b1b32b",
+  "en": "I'm not going there to fight. I'm going to look into things, in case it comes to a fight."
+ },
+ "s043:43": {
+  "src": "543e71d5cf",
+  "en": "Besides, you and {c23.k27} stand out far too much, {c23.k23}."
+ },
+ "s043:44": {
+  "src": "338713ac92",
+  "en": "It will be all right. They say {w53} is lightly guarded just now."
+ },
+ "s043:45": {
+  "src": "ddc3326df3",
+  "en": "If I had to sneak in somewhere, {w47} would be far harder."
+ },
+ "s043:46": {
+  "src": "51c1ed6ba2",
+  "en": "{c23.k25} is going to {w53} by himself..."
+ },
+ "s043:47": {
+  "src": "1d34a8db1f",
+  "en": "Are you worried about me? I'm so glad."
+ },
+ "s043:48": {
+  "src": "5dfb7cf4e6",
+  "en": "{c23.k25}, I really am worried..."
+ },
+ "s043:49": {
+  "src": "8715a9a50a",
+  "en": "I'm sorry, that was thoughtless of me."
+ },
+ "s043:50": {
+  "src": "35673bc8c8",
+  "en": "It will be all right. I won't do anything dangerous."
+ },
+ "s043:51": {
+  "src": "f68e44fe3d",
+  "en": "Thank you, {c23.k21}."
+ },
+ "s043:52": {
+  "src": "42fc5bf2d0",
+  "en": "Yes. It is the {w244}'s stronghold, after all. I'll bear that in mind."
+ },
+ "s043:53": {
+  "src": "43fe81a68e",
+  "en": "You're right. Perhaps I was a little careless."
+ },
+ "s043:54": {
+  "src": "633b722931",
+  "en": "Thanks to you, I feel more on my guard."
+ },
+ "s043:55": {
+  "src": "f3ce5d383a",
+  "en": "It has to be done."
+ },
+ "s043:56": {
+  "src": "80a84dffd5",
+  "en": "Sooner or later, we will have to fight the {w244} at {w53}."
+ },
+ "s043:57": {
+  "src": "17b6304149",
+  "en": "When that time comes, I don't want any needless sacrifices."
+ },
+ "s043:58": {
+  "src": "15d8e09412",
+  "en": "For that, we need accurate information now, don't we?"
+ },
+ "s043:59": {
+  "src": "131e32ce20",
+  "en": "But... you don't have to be the one to go, {c23.k25}..."
+ },
+ "s043:60": {
+  "src": "8ba75989d1",
+  "en": "It's safest if I'm the one who goes."
+ },
+ "s043:61": {
+  "src": "bfa46501ee",
+  "en": "But... are you really going to be okay?"
+ },
+ "s043:62": {
+  "src": "d38bae0476",
+  "en": "Yes. I'm only going to find out how many soldiers {w53} seems to have."
+ },
+ "s043:63": {
+  "src": "1be7a5ffdd",
+  "en": "Through my connections at {w63}, I can get into the temples and shrines of {w53}."
+ },
+ "s043:64": {
+  "src": "0fa55df6e0",
+  "en": "I can move about safely."
+ },
+ "s043:65": {
+  "src": "f59db5dd24",
+  "en": "Please don't worry. I'll be back soon."
+ },
+ "s043:66": {
+  "src": "bbb6c26d50",
+  "en": "So {c23.k25} would go to {w53}, and the rest of us to {w61}."
+ },
+ "s043:67": {
+  "src": "bd1763e371",
+  "en": "We'd talked for so long that before we knew it, it was night."
+ },
+ "s043:68": {
+  "src": "ff453b4c89",
+  "en": "If we were going anywhere, it would have to be tomorrow."
+ },
+ "s043:69": {
+  "src": "2f5d3c47cf",
+  "en": "So much had happened today, and everyone seemed tired, so we decided to go to bed."
+ },
+ "s043:70": {
+  "src": "37f12cf3c2",
+  "en": "You can use this room."
+ },
+ "s043:71": {
+  "src": "37c37244d9",
+  "en": "{c23.k27}, please show the men where to go."
+ },
+ "s043:72": {
+  "src": "2a7a47c90e",
+  "en": "Yes, yes, as my lady commands."
+ },
+ "s043:73": {
+  "src": "0c6e789889",
+  "en": "This way, everyone! There are rooms in the other wing, so take one each."
+ },
+ "s043:74": {
+  "src": "e29d80118b",
+  "en": "Good night, then, {c23.k21}."
+ },
+ "s043:75": {
+  "src": "e2e2d8bbcd",
+  "en": "{c23.k27}, I'm going back to {w337} for tonight."
+ },
+ "s043:76": {
+  "src": "01d704a665",
+  "en": "I'll come here again tomorrow."
+ },
+ "s043:77": {
+  "src": "755ab30f7d",
+  "en": "{c23.k21}, it gets chilly at night, so please be careful."
+ },
+ "s043:78": {
+  "src": "3780952d53",
+  "en": "Don't let your stomach get cold."
+ },
+ "s043:79": {
+  "src": "4b19639ff0",
+  "en": "Hey! I'm not a child, you know."
+ },
+ "s043:80": {
+  "src": "efdab4d04d",
+  "en": "I know."
+ },
+ "s043:81": {
+  "src": "d6199829cc",
+  "en": "Huh? {c23.k31}?"
+ },
+ "s043:82": {
+  "src": "17cac2e7cc",
+  "en": "I am looking forward to sleeping with {c23.k21}."
+ },
+ "s043:83": {
+  "src": "4ff9b7ba9a",
+  "en": "Hey, you're over here with us. You're a boy."
+ },
+ "s043:84": {
+  "src": "08bf417b2e",
+  "en": "I don't want to be away from {c23.k21}. No."
+ },
+ "s043:85": {
+  "src": "d17c0d2a17",
+  "en": "Huh? What should I do?"
+ },
+ "s043:86": {
+  "src": "642784651f",
+  "en": "Perhaps there's no helping it."
+ },
+ "s043:87": {
+  "src": "dc3793a066",
+  "en": "You're the only one {c23.k31} can rely on."
+ },
+ "s043:88": {
+  "src": "5737ede08b",
+  "en": "Why not stay together for tonight?"
+ },
+ "s043:89": {
+  "src": "90ae1976b2",
+  "en": "All right. But only until you get used to things here, {c23.k31}."
+ },
+ "s043:90": {
+  "src": "18e0809407",
+  "en": "Yes! I love {c23.k21}."
+ },
+ "s043:91": {
+  "src": "594a532b8f",
+  "en": "Oh, you're hopeless."
+ },
+ "s043:92": {
+  "src": "13b7475910",
+  "en": "Good grief. Well, I'll be going now."
+ },
+ "s043:93": {
+  "src": "6f819e2b8a",
+  "en": "{c23.k31}, don't be too selfish, okay?"
+ },
+ "s043:94": {
+  "src": "d357e9e0ee",
+  "en": "Okay."
+ },
+ "s043:95": {
+  "src": "fdcef68ec4",
+  "en": "Then I'll go to my own room, too."
+ },
+ "s043:96": {
+  "src": "c50c1c817b",
+  "en": "I'm right next door, so call me if you need anything. ...Good night."
+ },
+ "s043:97": {
+  "src": "9c754cbcfd",
+  "en": "Let's go to Sensei's hermitage on {w61}."
+ }
+}

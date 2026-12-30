@@ -1,0 +1,570 @@
+{
+ "s631:0": {
+  "src": "e5bed66ee8",
+  "en": "If that's so, I have to meet him."
+ },
+ "s631:1": {
+  "src": "1b84bf0d24",
+  "en": "(It can't be...)"
+ },
+ "s631:2": {
+  "src": "cbf5a24bfa",
+  "en": "I felt as if I'd caught sight of you, so I just..."
+ },
+ "s631:3": {
+  "src": "94f1d5b8c4",
+  "en": "Maybe so. I wanted to see you."
+ },
+ "s631:4": {
+  "src": "1fb89d150f",
+  "en": "It isn't love or anything like that, I just--"
+ },
+ "s631:5": {
+  "src": "d475f0d4b9",
+  "en": "Please, run away."
+ },
+ "s631:6": {
+  "src": "f125798f06",
+  "en": "You mean to go back to the battlefield, don't you?"
+ },
+ "s631:7": {
+  "src": "bb4f6314ea",
+  "en": "Did something happen?"
+ },
+ "s631:8": {
+  "src": "5bc90a6eb6",
+  "en": "{c23.k27}, is it all right for you not to rest?"
+ },
+ "s631:9": {
+  "src": "b656dc69e6",
+  "en": "...I'm sorry that I followed you."
+ },
+ "s631:10": {
+  "src": "8969e3ecd1",
+  "en": "We're already in the {w269} woods, aren't we?"
+ },
+ "s631:11": {
+  "src": "c888cece68",
+  "en": "We should be."
+ },
+ "s631:12": {
+  "src": "dfe2ee0c5a",
+  "en": "It's awfully quiet. Maybe the battle's already over."
+ },
+ "s631:13": {
+  "src": "6c19a7713d",
+  "en": "Huh? Just now, that was..."
+ },
+ "s631:14": {
+  "src": "6c8c35510c",
+  "en": "(Was it my imagination? But-- I can't be sure that he isn't here.)"
+ },
+ "s631:15": {
+  "src": "b7429773c0",
+  "en": "{c23.k32}, are you here?"
+ },
+ "s631:16": {
+  "src": "333283605b",
+  "en": "{c23.k21}?!"
+ },
+ "s631:17": {
+  "src": "010fedd089",
+  "en": "I have to make sure! Everyone, head for {w119}!"
+ },
+ "s631:18": {
+  "src": "4eb4a7a455",
+  "en": "(Was that him just now? {w573}?)"
+ },
+ "s631:19": {
+  "src": "8b1552bf09",
+  "en": "(--I don't know. It was only a moment, so I may have been mistaken.)"
+ },
+ "s631:20": {
+  "src": "8d25cacc7c",
+  "en": "(But... if it is {w693}-- if it's {c23.k32}, I have to meet him, and talk to him.)"
+ },
+ "s631:21": {
+  "src": "2921e00ba1",
+  "en": "(I thought that the shadow I saw just now came this way, but...)"
+ },
+ "s631:22": {
+  "src": "1a1144967c",
+  "en": "(He isn't here. Where...? This way?)"
+ },
+ "s631:23": {
+  "src": "a2def680a8",
+  "en": "Ngh! Who's there?!"
+ },
+ "s631:25": {
+  "src": "f268221306",
+  "en": "You must not go that way."
+ },
+ "s631:26": {
+  "src": "90718ea9c7",
+  "en": "{c23.k32}!"
+ },
+ "s631:28": {
+  "src": "040668dd02",
+  "en": "{c18}...My Lady of the Sixteenth Night. I never thought that you would be in such a place."
+ },
+ "s631:30": {
+  "src": "50d71d5e26",
+  "en": "{c19}It is dangerous to go beyond here."
+ },
+ "s631:31": {
+  "src": "4b38ade78b",
+  "en": "It seems that a fire has broken out in the east of the woods."
+ },
+ "s631:32": {
+  "src": "1971cceb50",
+  "en": "Someone set a fire? Who--? It couldn't be... the {w245}?"
+ },
+ "s631:34": {
+  "src": "0a516ee14d",
+  "en": "It is a night battle, so there are torches and watch fires."
+ },
+ "s631:35": {
+  "src": "50abe53bc6",
+  "en": "...The fire must have caught the trees, and spread."
+ },
+ "s631:37": {
+  "src": "bbdba132ab",
+  "en": "--But never mind that, my Lady of the Sixteenth Night."
+ },
+ "s631:38": {
+  "src": "096ac61e5a",
+  "en": "Y-Yes..."
+ },
+ "s631:40": {
+  "src": "5cfd2f37bc",
+  "en": "{c18}Your fate and mine were not as fleeting as I had lamented, it seems."
+ },
+ "s631:41": {
+  "src": "5e14bee247",
+  "en": "Ever since that one night's tryst, I have wished to see you once more."
+ },
+ "s631:43": {
+  "src": "2dc7cbf3dd",
+  "en": "I am glad that it has come true, even in such a form as this."
+ },
+ "s631:44": {
+  "src": "cf0b9e5039",
+  "en": "Or is this not real?"
+ },
+ "s631:45": {
+  "src": "64e6700ca6",
+  "en": "Is the Buddha in his mercy showing me a vision, as I am about to meet my end...?"
+ },
+ "s631:46": {
+  "src": "31974e8e90",
+  "en": "No, I'm myself. I'm not a vision or anything."
+ },
+ "s631:47": {
+  "src": "1e393ab967",
+  "en": "And please don't talk about your end."
+ },
+ "s631:49": {
+  "src": "58b180fa8a",
+  "en": "...You are right. You are no vision that is so kind to me."
+ },
+ "s631:50": {
+  "src": "f26b339b0e",
+  "en": "Then please tell me. Why are you here?"
+ },
+ "s631:51": {
+  "src": "94b18cb5ad",
+  "en": "You cannot be one of the {w244}."
+ },
+ "s631:52": {
+  "src": "a550be894d",
+  "en": "Were you driven here by the fighting?"
+ },
+ "s631:53": {
+  "src": "16be388218",
+  "en": "Or did you come to hunt me down, with that sword?"
+ },
+ "s631:54": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s631:56": {
+  "src": "3e9aba2dbc",
+  "en": "{c18}Ah... How wrong of me. That was unkind."
+ },
+ "s631:58": {
+  "src": "fb1a94fb91",
+  "en": "I would not mind giving you my life, but I do not think that you wish for it."
+ },
+ "s631:59": {
+  "src": "588c53621a",
+  "en": "You came this far for love of me. Is it conceited of me to think so?"
+ },
+ "s631:60": {
+  "src": "c61a4a962f",
+  "en": "Yes... I came here after you, {w693}."
+ },
+ "s631:62": {
+  "src": "5fc71802ed",
+  "en": "Hehe, what a pity. How cold you are."
+ },
+ "s631:64": {
+  "src": "fc96434a9a",
+  "en": "You are the same as that moon. You will not become anyone's so easily."
+ },
+ "s631:65": {
+  "src": "c1b56935f3",
+  "en": "And you came after me, so I must be content."
+ },
+ "s631:67": {
+  "src": "4278a642b8",
+  "en": "So you, too, were looking forward to our promise of a tryst in the future."
+ },
+ "s631:69": {
+  "src": "3522e39962",
+  "en": "--Did you simply want to see me?"
+ },
+ "s631:70": {
+  "src": "afeefd90ef",
+  "en": "Huh?"
+ },
+ "s631:71": {
+  "src": "20d2a22ff8",
+  "en": "(He's the same as {c23.k32} this way... or he holds back even less.)"
+ },
+ "s631:73": {
+  "src": "17e7322f99",
+  "en": "Ah... Did I go too far? It is only what I hope for."
+ },
+ "s631:74": {
+  "src": "e4713722ee",
+  "en": "How good it would be if you had thought of me, even a little."
+ },
+ "s631:75": {
+  "src": "2755698c2f",
+  "en": "Even if we part here, if you will remember me, even a little..."
+ },
+ "s631:76": {
+  "src": "50c56bdb5c",
+  "en": "then, thinking of you, perhaps I can meet it with honor."
+ },
+ "s631:78": {
+  "src": "7c0bcae4f5",
+  "en": "I am glad that I could see you tonight."
+ },
+ "s631:79": {
+  "src": "e4218b908c",
+  "en": "It may be the way of the warrior, but it is too lonely to go with regrets."
+ },
+ "s631:80": {
+  "src": "aa35536128",
+  "en": "{w693}, where do you mean to go?"
+ },
+ "s631:82": {
+  "src": "20f7c3ef03",
+  "en": "...I wish that I could."
+ },
+ "s631:83": {
+  "src": "d9d7301b70",
+  "en": "If I could run away together with you..."
+ },
+ "s631:84": {
+  "src": "4b49200f97",
+  "en": "{w693}!"
+ },
+ "s631:86": {
+  "src": "89fcf01d7e",
+  "en": "How strange. If I am to sleep, I would like to sleep in your arms."
+ },
+ "s631:87": {
+  "src": "e2094d5ec0",
+  "en": "Though it cannot be that I wish to become a cold corpse..."
+ },
+ "s631:89": {
+  "src": "873f7b4ba6",
+  "en": "Yes. I must go back."
+ },
+ "s631:90": {
+  "src": "2727f13d1f",
+  "en": "I have been told time and again that I am not like one, but--"
+ },
+ "s631:91": {
+  "src": "98429a7e02",
+  "en": "I am a warrior of the {w244} after all."
+ },
+ "s631:93": {
+  "src": "aef36b664c",
+  "en": "You must not follow me this time. I am going back to the battlefield."
+ },
+ "s631:94": {
+  "src": "02a0ca12e1",
+  "en": "Even the retainers who were with me for many years have left me. My fortune in battle ran out long ago."
+ },
+ "s631:95": {
+  "src": "7541fbd226",
+  "en": "You are the one person whom I do not want to see me defeated, and fallen to the ground."
+ },
+ "s631:96": {
+  "src": "7c866a827d",
+  "en": "Please, think of this very moment as the last of {w693}."
+ },
+ "s631:97": {
+  "src": "ae47f9ecf1",
+  "en": "{c18}Farewell, my Lady of the Sixteenth Night."
+ },
+ "s631:98": {
+  "src": "8fa8794315",
+  "en": "{w693}..."
+ },
+ "s631:99": {
+  "src": "8925d9d9dc",
+  "en": "It's noisy over there. They may be on our side."
+ },
+ "s631:100": {
+  "src": "f0af12d364",
+  "en": "Oh, reinforcements from the {w271} are here! Tell the {w296}."
+ },
+ "s631:101": {
+  "src": "9778bfabc8",
+  "en": "It looks like {c23.k27}'s force is gathered here."
+ },
+ "s631:102": {
+  "src": "09ae407771",
+  "en": "From the look of it, they got through the {w244} camp at {w269} without much trouble."
+ },
+ "s631:103": {
+  "src": "ea06603332",
+  "en": "Thank goodness."
+ },
+ "s631:104": {
+  "src": "70a469be60",
+  "en": "But... where's {c23.k27}, I wonder?"
+ },
+ "s631:105": {
+  "src": "f82e404a8d",
+  "en": "Um, may I ask you something?"
+ },
+ "s631:106": {
+  "src": "204eb744fd",
+  "en": "Hm? What is it, miss?"
+ },
+ "s631:107": {
+  "src": "3a2061fa89",
+  "en": "Excuse me. Do you know where {c23.k27} is?"
+ },
+ "s631:108": {
+  "src": "ee61987a5b",
+  "en": "Huh, is that you there-- {c23.k21}?"
+ },
+ "s631:109": {
+  "src": "be91561b8b",
+  "en": "Did you come to reinforce us after you took the {w271}, maybe?"
+ },
+ "s631:110": {
+  "src": "9f77b0a4de",
+  "en": "Yes. But it looks like there wasn't any need to."
+ },
+ "s631:111": {
+  "src": "7b325e8bed",
+  "en": "No, no, no, I'm really glad that you came."
+ },
+ "s631:112": {
+  "src": "fc309fed24",
+  "en": "There were a lot of enemies at first, and it looked like we'd have a bit of a hard time."
+ },
+ "s631:113": {
+  "src": "1a2445f471",
+  "en": "But it was a surprise attack, and at night, too, so we got by without many losses."
+ },
+ "s631:114": {
+  "src": "f27376ecf7",
+  "en": "And the {w244} gave up their fort at {w269} sooner than we thought."
+ },
+ "s631:115": {
+  "src": "17cf3495b9",
+  "en": "That's thanks to all of you, too, for taking the {w271}."
+ },
+ "s631:116": {
+  "src": "9e7fb6ee93",
+  "en": "{c23.k27}, so this is where you were."
+ },
+ "s631:117": {
+  "src": "c8911be22b",
+  "en": "You did well to draw the enemies in front. Thanks."
+ },
+ "s631:118": {
+  "src": "772ca7aad8",
+  "en": "No, it's nothing like that."
+ },
+ "s631:119": {
+  "src": "0d120f2f24",
+  "en": "The fighting must've been fiercer over at the {w271} than here."
+ },
+ "s631:120": {
+  "src": "62177da74f",
+  "en": "It was nothing much. We drove the {w244} out of {w53} in one go."
+ },
+ "s631:121": {
+  "src": "369e456b2a",
+  "en": "I'm sure that {c23.k34} will be pleased, too."
+ },
+ "s631:122": {
+  "src": "10ace0bc64",
+  "en": "Huh... Oh... Yep, you're right."
+ },
+ "s631:123": {
+  "src": "52316c8b82",
+  "en": "What is it, {c23.k27}? Are you tired?"
+ },
+ "s631:124": {
+  "src": "4357b46aef",
+  "en": "Whaat? N-No, not at all."
+ },
+ "s631:125": {
+  "src": "0e28a67d9f",
+  "en": "Oh... But maybe I am... a little tired after all?"
+ },
+ "s631:126": {
+  "src": "7bc9e65838",
+  "en": "I see. Then leave the rest to me, and get some rest."
+ },
+ "s631:127": {
+  "src": "fd2eee63e1",
+  "en": "Just come to the {w271} tomorrow morning."
+ },
+ "s631:128": {
+  "src": "71fa12d9e3",
+  "en": "Let's talk about the soldiers that we'll post at {w53}."
+ },
+ "s631:129": {
+  "src": "24b4b1a9f6",
+  "en": "Thanks, {c23.k23}. Then I'll take you up on it."
+ },
+ "s631:130": {
+  "src": "4482b98960",
+  "en": "{c23.k27} didn't have any spirit at all. Is he that tired?"
+ },
+ "s631:131": {
+  "src": "ff0e3f6e12",
+  "en": "I wonder if that's really all it is. It's on my mind..."
+ },
+ "s631:132": {
+  "src": "8f78ab8e81",
+  "en": "I thought that {c23.k27} came this way, but..."
+ },
+ "s631:133": {
+  "src": "09129f9a06",
+  "en": "Oh, there he is!"
+ },
+ "s631:134": {
+  "src": "194daa18d6",
+  "en": "Huh, {c23.k21}. Weren't you with everyone?"
+ },
+ "s631:135": {
+  "src": "0ecfb7a4f6",
+  "en": "You didn't look well, {c23.k27}, so I just..."
+ },
+ "s631:136": {
+  "src": "2cbcd271de",
+  "en": "It's nothing. Not today, at least--"
+ },
+ "s631:137": {
+  "src": "d3d16ced91",
+  "en": "Not today...?"
+ },
+ "s631:138": {
+  "src": "3f9bfef828",
+  "en": "Yep. It was a great victory for the {w245}, after all!"
+ },
+ "s631:139": {
+  "src": "86d04010d0",
+  "en": "I just got a little too fired up, too."
+ },
+ "s631:140": {
+  "src": "254f5a23f3",
+  "en": "(I wonder if {c23.k27} was really about to say something else...)"
+ },
+ "s631:141": {
+  "src": "da776d6cc5",
+  "en": "Huh...? So you were worried about me."
+ },
+ "s631:142": {
+  "src": "15486d185f",
+  "en": "Thank you, I'm so happy."
+ },
+ "s631:143": {
+  "src": "89e3e64381",
+  "en": "I'm all right. I was fighting until just now, so I'm only a little worked up."
+ },
+ "s631:144": {
+  "src": "d4f65072c8",
+  "en": "I did as I pleased, without even thinking... I must be bothering you, {c23.k27}."
+ },
+ "s631:145": {
+  "src": "8872616a18",
+  "en": "No, no, that's not where you should apologize."
+ },
+ "s631:146": {
+  "src": "9fe03a0c08",
+  "en": "I'm the one who's to blame for making you worry."
+ },
+ "s631:147": {
+  "src": "bd08912e3c",
+  "en": "I'm sorry, {c23.k21}. ...Thank you."
+ },
+ "s631:148": {
+  "src": "5c359a57e7",
+  "en": "And maybe seeing your face blew my tiredness away."
+ },
+ "s631:149": {
+  "src": "e815ea824c",
+  "en": "I feel like I've got to put in one more push!"
+ },
+ "s631:150": {
+  "src": "8280c6caaa",
+  "en": "But you've been told that you can rest now, right?"
+ },
+ "s631:151": {
+  "src": "0c7f4c825b",
+  "en": "Shouldn't you get a proper rest?"
+ },
+ "s631:152": {
+  "src": "5f237b6312",
+  "en": "{c23.k23} took over command of my force, but there are all sorts of other things, too."
+ },
+ "s631:153": {
+  "src": "eff3056a42",
+  "en": "We captured a lot of the {w244} generals, you see."
+ },
+ "s631:154": {
+  "src": "2c0ec74787",
+  "en": "I have to arrange for them to be sent to {w47} under guard, too."
+ },
+ "s631:155": {
+  "src": "8ed522f5dc",
+  "en": "The {w244} generals..."
+ },
+ "s631:156": {
+  "src": "f925bb8e03",
+  "en": "So that's my job. You mustn't worry about it."
+ },
+ "s631:157": {
+  "src": "dcfb824d62",
+  "en": "What you need now isn't to worry about me. It's to get a proper rest yourself."
+ },
+ "s631:158": {
+  "src": "30afff3a81",
+  "en": "You shared your energy with me, so I'm in top form now."
+ },
+ "s631:159": {
+  "src": "3238c3e77e",
+  "en": "Hehe. Okay, I understand. I'll get a proper rest, too."
+ },
+ "s631:160": {
+  "src": "9fbb2c7dc2",
+  "en": "Yep, I'd like that. I'll take you back to the main camp."
+ },
+ "s631:161": {
+  "src": "f43f4c9ff5",
+  "en": "That's right. You did well today, for your first battle."
+ }
+}

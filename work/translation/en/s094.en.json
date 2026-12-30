@@ -1,0 +1,560 @@
+{
+ "s094:0": {
+  "src": "07deca66ff",
+  "en": "But maybe it's not the same as in our world."
+ },
+ "s094:1": {
+  "src": "c1c27e4a93",
+  "en": "Like... the Summer Triangle?"
+ },
+ "s094:2": {
+  "src": "e954d86e17",
+  "en": "Like Albireo in Cygnus. It's so pretty."
+ },
+ "s094:3": {
+  "src": "23137d07f9",
+  "en": "I just can't feel that way..."
+ },
+ "s094:4": {
+  "src": "3a786e9861",
+  "en": "Is that why you're learning archery?"
+ },
+ "s094:5": {
+  "src": "0d870c344d",
+  "en": "You're right. I have to do my best, too."
+ },
+ "s094:6": {
+  "src": "84038d85a6",
+  "en": "Well, let's take breaks while we do our best."
+ },
+ "s094:7": {
+  "src": "39acb3d1c5",
+  "en": "That was a nice bath, wasn't it, {c23.k30}?"
+ },
+ "s094:8": {
+  "src": "838965ca42",
+  "en": "Yes. {w82} is known as one of the three great hot springs for beauty."
+ },
+ "s094:9": {
+  "src": "d0daa627fd",
+  "en": "My skin feels so smooth. Heh, I'm glad we went."
+ },
+ "s094:10": {
+  "src": "ced9766750",
+  "en": "Yes, it felt nice."
+ },
+ "s094:11": {
+  "src": "c941a8dbff",
+  "en": "Yes, it felt good."
+ },
+ "s094:12": {
+  "src": "431ec17c13",
+  "en": "There are some interesting things even this deep in the mountains."
+ },
+ "s094:13": {
+  "src": "469f8531c8",
+  "en": "Oh... fireflies?"
+ },
+ "s094:14": {
+  "src": "b5a51c38b0",
+  "en": "Oh, there are so many of them. Wow! It's amazing!"
+ },
+ "s094:15": {
+  "src": "163248b540",
+  "en": "Oh, Senpai! You'll fall if you run like that."
+ },
+ "s094:16": {
+  "src": "70ccc0782d",
+  "en": "I'm fine, I'm fine! Look... They're so pretty!"
+ },
+ "s094:17": {
+  "src": "3234bd18e8",
+  "en": "You're right. I've never seen so many fireflies before, either."
+ },
+ "s094:18": {
+  "src": "8b4d633ee5",
+  "en": "And the sky... I never knew there were this many stars."
+ },
+ "s094:19": {
+  "src": "4cafb16da3",
+  "en": "{c23.k26}, you know the names of stars and stuff, don't you?"
+ },
+ "s094:20": {
+  "src": "b4fe16ad9b",
+  "en": "Are there any constellations you recognize here, too?"
+ },
+ "s094:21": {
+  "src": "b371620930",
+  "en": "I can't tell. There are just too many stars..."
+ },
+ "s094:22": {
+  "src": "bf3dd418b3",
+  "en": "I don't think I could ever connect them with lines."
+ },
+ "s094:23": {
+  "src": "3c3b0b3d44",
+  "en": "There are so many beautiful summer constellations, though."
+ },
+ "s094:24": {
+  "src": "38d3d69ab4",
+  "en": "Do you know any, Senpai?"
+ },
+ "s094:25": {
+  "src": "93ead5efc0",
+  "en": "Summer constellations? --That'd be..."
+ },
+ "s094:26": {
+  "src": "14ff979e70",
+  "en": "Maybe. I haven't got a clue either way, though."
+ },
+ "s094:27": {
+  "src": "834c4c8820",
+  "en": "What's that?"
+ },
+ "s094:28": {
+  "src": "bf3fdf082f",
+  "en": "It's the triangle made by connecting Deneb, Altair and Vega."
+ },
+ "s094:29": {
+  "src": "2f2924ce9a",
+  "en": "Huh... Oh, that. The Weaver Princess and the Cowherd, right?"
+ },
+ "s094:30": {
+  "src": "aaeb2d9579",
+  "en": "Oh, so you know a lot about it too, {c23.k22}."
+ },
+ "s094:31": {
+  "src": "b32bbf1c78",
+  "en": "No, I heard about that after I came here."
+ },
+ "s094:32": {
+  "src": "eb8aec73d4",
+  "en": "People liked hearing about our own world, so we got to talking about all sorts of things."
+ },
+ "s094:33": {
+  "src": "1ea43dbd41",
+  "en": "It may be another world, but it has more in common with ours than you'd think."
+ },
+ "s094:34": {
+  "src": "71720c0552",
+  "en": "The tale of two lovers separated by a river they can't cross..."
+ },
+ "s094:35": {
+  "src": "f43ad7e6f6",
+  "en": "Maybe it's a common theme."
+ },
+ "s094:36": {
+  "src": "cc5a6e4c40",
+  "en": "Al... bireo?"
+ },
+ "s094:37": {
+  "src": "b5091b48fc",
+  "en": "You know a lot about it, Senpai."
+ },
+ "s094:38": {
+  "src": "5b1b9ef6da",
+  "en": "It's the double star at the beak of Cygnus."
+ },
+ "s094:39": {
+  "src": "113473dcba",
+  "en": "Like clear {w290} and {w291}--"
+ },
+ "s094:40": {
+  "src": "8a85649d3c",
+  "en": "Oh, {w292}."
+ },
+ "s094:41": {
+  "src": "4961c87d57",
+  "en": "Don't start talking about things I can't join in on."
+ },
+ "s094:42": {
+  "src": "1c29a31c1a",
+  "en": "I've never seen the real thing, either."
+ },
+ "s094:43": {
+  "src": "d6b55b9ebe",
+  "en": "I think I've seen it in one of the encyclopedias we had at home."
+ },
+ "s094:44": {
+  "src": "24b6a590f8",
+  "en": "I'm sure this world has something like constellations, too."
+ },
+ "s094:45": {
+  "src": "241340b30a",
+  "en": "{c23.k27} said that he reads fortunes in the stars, too."
+ },
+ "s094:46": {
+  "src": "d47df11236",
+  "en": "It's a pity that I don't know them."
+ },
+ "s094:47": {
+  "src": "8b415fd625",
+  "en": "That's right... I hear it's important to watch the stars for making calendars and telling fortunes."
+ },
+ "s094:48": {
+  "src": "1998409ca3",
+  "en": "You watch the stars... and know the future?"
+ },
+ "s094:49": {
+  "src": "1998409ca3",
+  "en": "You watch the stars... and know the future?"
+ },
+ "s094:50": {
+  "src": "a0fb6db8f6",
+  "en": "I see... Maybe that's why they're called the \"{w464}.\""
+ },
+ "s094:51": {
+  "src": "1854d5e5f7",
+  "en": "What is?"
+ },
+ "s094:52": {
+  "src": "5870819588",
+  "en": "You know... when we were in {w46}, we visited the home of the {w464}."
+ },
+ "s094:53": {
+  "src": "b13bee135c",
+  "en": "The {w464} have special abilities. One of them is said to be the power to see the future."
+ },
+ "s094:54": {
+  "src": "5b05898e97",
+  "en": "I thought that might mean astrology."
+ },
+ "s094:55": {
+  "src": "4422a9d600",
+  "en": "Huh... I see."
+ },
+ "s094:56": {
+  "src": "831cbe5920",
+  "en": "Well, it's just my own guess."
+ },
+ "s094:57": {
+  "src": "a5f7a9954e",
+  "en": "Grandma Sumire... was one of the {w464}, wasn't she?"
+ },
+ "s094:58": {
+  "src": "983d342357",
+  "en": "Didn't she tell you two how to read fortunes?",
+  "drop": [
+   "{c23.k26}"
+  ]
+ },
+ "s094:59": {
+  "src": "d50d5ebfcf",
+  "en": "No, not me."
+ },
+ "s094:60": {
+  "src": "fb57499766",
+  "en": "To be honest, I don't even know if that stone was really a {w472}."
+ },
+ "s094:61": {
+  "src": "559cb2a93b",
+  "en": "My grandmother never said anything about it."
+ },
+ "s094:62": {
+  "src": "ef3288f826",
+  "en": "But just as we're here now--"
+ },
+ "s094:63": {
+  "src": "7648bdb261",
+  "en": "maybe someone from this world came to ours."
+ },
+ "s094:64": {
+  "src": "44619a7c22",
+  "en": "The power of the {w464} is tied to the {w479}'s power."
+ },
+ "s094:65": {
+  "src": "845026b185",
+  "en": "{c23.k26}, when the {w479}'s power grows, you will be able to see the flow of energies, too."
+ },
+ "s094:66": {
+  "src": "307174c83a",
+  "en": "You will even be able to see the future."
+ },
+ "s094:67": {
+  "src": "9cdbedbdc8",
+  "en": "The power of the {w464} is tied to the {w479}'s power."
+ },
+ "s094:68": {
+  "src": "845026b185",
+  "en": "{c23.k26}, when the {w479}'s power grows, you will be able to see the flow of energies, too."
+ },
+ "s094:69": {
+  "src": "307174c83a",
+  "en": "You will even be able to see the future."
+ },
+ "s094:70": {
+  "src": "0522acc8fd",
+  "en": "If I'm one of the {w464}, that is."
+ },
+ "s094:71": {
+  "src": "d5cb9f3eb4",
+  "en": "You can't see it yet?"
+ },
+ "s094:72": {
+  "src": "da60f8d8aa",
+  "en": "So you're saying it, too, {c23.k30}."
+ },
+ "s094:73": {
+  "src": "cc306d3458",
+  "en": "I don't have any power like that, unfortunately."
+ },
+ "s094:74": {
+  "src": "be7c3c6c0e",
+  "en": "I see..."
+ },
+ "s094:75": {
+  "src": "ae27fc5e05",
+  "en": "I've never tried fortune-telling, either."
+ },
+ "s094:76": {
+  "src": "4fb3ed9828",
+  "en": "If it's true that we've inherited the blood of the {w464}..."
+ },
+ "s094:77": {
+  "src": "20357b6192",
+  "en": "it's a pity that it didn't show up in a way that's of any use..."
+ },
+ "s094:78": {
+  "src": "6eca5a49df",
+  "en": "There's no helping it. It's no use lamenting what I don't have."
+ },
+ "s094:79": {
+  "src": "faa7c6b8e7",
+  "en": "I'd better work hard at what I can do."
+ },
+ "s094:80": {
+  "src": "da8deb7c1d",
+  "en": "Work hard at what you can do...?"
+ },
+ "s094:81": {
+  "src": "80e0ef410c",
+  "en": "Right? It's better if you can get it over with easily."
+ },
+ "s094:82": {
+  "src": "6027e754e2",
+  "en": "It's summer, after all. --This is like summer vacation."
+ },
+ "s094:83": {
+  "src": "315c6523da",
+  "en": "You two are always like that. That's why your summer homework isn't done until the last day."
+ },
+ "s094:84": {
+  "src": "0691312c52",
+  "en": "What's wrong with that? You just have to hand it in on time."
+ },
+ "s094:85": {
+  "src": "c5f5917d22",
+  "en": "You take things too seriously, {c23.k26}."
+ },
+ "s094:86": {
+  "src": "d4dfcc5148",
+  "en": "Well, good night, Senpai."
+ },
+ "s094:87": {
+  "src": "8560485ea1",
+  "en": "Sleep well, {c23.k21}. See you."
+ },
+ "s094:88": {
+  "src": "17cf939f76",
+  "en": "Yeah. Good night."
+ },
+ "s094:89": {
+  "src": "3499de6c4d",
+  "en": "Yes. I never thought it would come in useful like this."
+ },
+ "s094:90": {
+  "src": "40319b2833",
+  "en": "I've been lucky enough to find a good teacher here, too."
+ },
+ "s094:91": {
+  "src": "a41c2560aa",
+  "en": "I guess people who are skilled are good at teaching, too."
+ },
+ "s094:92": {
+  "src": "b571aeb2a1",
+  "en": "I can hardly believe that he's the same age as me."
+ },
+ "s094:93": {
+  "src": "dd22471b88",
+  "en": "Huh? The archery teacher you mentioned is that young?!",
+  "drop": [
+   "{c23.k26}"
+  ]
+ },
+ "s094:94": {
+  "src": "b547cf1fa5",
+  "en": "Yes. But there's no doubt about his skill with the bow."
+ },
+ "s094:95": {
+  "src": "ac9496d371",
+  "en": "At first I felt a little... frustrated, since we're the same age."
+ },
+ "s094:96": {
+  "src": "cccc54bc6a",
+  "en": "But when someone's that good, you can't even be annoyed."
+ },
+ "s094:97": {
+  "src": "9bdccf11e3",
+  "en": "You're working hard enough, Senpai."
+ },
+ "s094:98": {
+  "src": "a60ed8101b",
+  "en": "So hard that I could never do the same."
+ },
+ "s094:99": {
+  "src": "7fca0741a7",
+  "en": "What? You... You think so?"
+ },
+ "s094:100": {
+  "src": "c413d3bbcd",
+  "en": "You can work hard without even thinking about it, so I guess that's how it sticks."
+ },
+ "s094:101": {
+  "src": "77ebc9b5dc",
+  "en": "I practice archery, too, but it's still not enough."
+ },
+ "s094:102": {
+  "src": "dce8b42d45",
+  "en": "And I don't have a position in society, like {c23.k23} or {c23.k27}."
+ },
+ "s094:103": {
+  "src": "c0be600bba",
+  "en": "All I have is the power in these hands right now."
+ },
+ "s094:104": {
+  "src": "a27948ff0f",
+  "en": "But if I could make it even a little stronger..."
+ },
+ "s094:105": {
+  "src": "225a73505b",
+  "en": "Take breaks...?"
+ },
+ "s094:106": {
+  "src": "c201ef5d01",
+  "en": "Resting is important, too. You don't want to be unable to move when it counts, right?"
+ },
+ "s094:107": {
+  "src": "28f81f05dd",
+  "en": "It's important not to work too hard."
+ },
+ "s094:108": {
+  "src": "15f7758db6",
+  "en": "I see. You're... right. I hadn't really thought about it."
+ },
+ "s094:109": {
+  "src": "e0966f6e56",
+  "en": "That's okay. You can start thinking about it now."
+ },
+ "s094:110": {
+  "src": "ad97d54d95",
+  "en": "Senpai, you--"
+ },
+ "s094:111": {
+  "src": "099228cf66",
+  "en": "What?"
+ },
+ "s094:112": {
+  "src": "0ff8064e04",
+  "en": "{c18}Senpai, sometimes you're... so grown-up."
+ },
+ "s094:113": {
+  "src": "2977d75c1a",
+  "en": "You don't usually seem that way."
+ },
+ "s094:114": {
+  "src": "f428aee156",
+  "en": "What?! What did you think I was?"
+ },
+ "s094:115": {
+  "src": "e2942e4aa5",
+  "en": "I'm older than you, you know, {c23.k26}!"
+ },
+ "s094:116": {
+  "src": "ff63a4b14e",
+  "en": "Yes, I know that."
+ },
+ "s094:117": {
+  "src": "9e948640a6",
+  "en": "I'm sorry, it just slipped out."
+ },
+ "s094:118": {
+  "src": "4794c7e062",
+  "en": "Hey! You're not really sorry, are you?!"
+ },
+ "s094:119": {
+  "src": "45df7455a6",
+  "en": "I am."
+ },
+ "s094:120": {
+  "src": "5d406b0785",
+  "en": "\"Training is meaningless if it doesn't come alive when you truly need it.\""
+ },
+ "s094:121": {
+  "src": "c6ecd3f230",
+  "en": "I'll take that to heart."
+ },
+ "s094:122": {
+  "src": "cd04ae4966",
+  "en": "Even just a little is fine. If there's something I can do with this power..."
+ },
+ "s094:123": {
+  "src": "b77d0f449b",
+  "en": "I want to be one of the {w480} who can be of use to you."
+ },
+ "s094:124": {
+  "src": "d4dfcc5148",
+  "en": "Well, good night, Senpai."
+ },
+ "s094:125": {
+  "src": "1334bb478e",
+  "en": "Sleep well, {c23.k21}. See you."
+ },
+ "s094:126": {
+  "src": "17cf939f76",
+  "en": "Yeah. Good night."
+ },
+ "s094:127": {
+  "src": "ed54057282",
+  "en": "Mm... It's so bright..."
+ },
+ "s094:128": {
+  "src": "e3dcd2c900",
+  "en": "Good morning, Senpai. Breakfast is ready."
+ },
+ "s094:129": {
+  "src": "1aaa57ee23",
+  "en": "Mmh... Let me sleep... a little longer."
+ },
+ "s094:130": {
+  "src": "6280cddbfb",
+  "en": "Honestly... You're hopeless. You did go to sleep after that last night, didn't you?"
+ },
+ "s094:131": {
+  "src": "5d159cc1b6",
+  "en": "Yeah, but..."
+ },
+ "s094:132": {
+  "src": "a0d520226c",
+  "en": "We had eggs this morning, so I made scrambled eggs..."
+ },
+ "s094:133": {
+  "src": "7e20d58c58",
+  "en": "That's too bad. To think you can't get up."
+ },
+ "s094:134": {
+  "src": "d488deb161",
+  "en": "Huh, really? Then I'll get up. Wait for me!"
+ },
+ "s094:135": {
+  "src": "559ab0269c",
+  "en": "Honestly, what a hopeless {w479}."
+ },
+ "s094:136": {
+  "src": "375e977755",
+  "en": "If there were a {w464} who served you, Senpai..."
+ },
+ "s094:137": {
+  "src": "2d91fe5aa9",
+  "en": "And if it weren't me, that person would have a hard time of it."
+ }
+}

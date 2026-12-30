@@ -1,0 +1,326 @@
+{
+ "s184:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s184:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s184:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s184:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s184:4": {
+  "src": "18abead580",
+  "en": "Common B, Chapter 7"
+ },
+ "s184:5": {
+  "src": "0d749fcc93",
+  "en": "Saku, Chapter 7"
+ },
+ "s184:6": {
+  "src": "04e027ba1c",
+  "en": "Benkei, Chapter 7"
+ },
+ "s184:7": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s184:8": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s184:9": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s184:10": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s184:11": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s184:12": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s184:13": {
+  "src": "b4aaf5c94c",
+  "en": "It's all right. I'll do something about it."
+ },
+ "s184:14": {
+  "src": "eae59b7f25",
+  "en": "We have to hurry and go around sealing them."
+ },
+ "s184:15": {
+  "src": "aa54a1c94e",
+  "en": "There are that many more of them...? I wonder if it'll be all right..."
+ },
+ "s184:16": {
+  "src": "d729322d4e",
+  "en": "Could it be {w249}?"
+ },
+ "s184:17": {
+  "src": "db1a979428",
+  "en": "There's no use guessing. Let's look into it."
+ },
+ "s184:18": {
+  "src": "309aa0813f",
+  "en": "I have no idea."
+ },
+ "s184:19": {
+  "src": "d729322d4e",
+  "en": "Could it be {w249}?"
+ },
+ "s184:20": {
+  "src": "db1a979428",
+  "en": "There's no use guessing. Let's look into it."
+ },
+ "s184:21": {
+  "src": "309aa0813f",
+  "en": "I have no idea."
+ },
+ "s184:22": {
+  "src": "5866871b25",
+  "en": "Maybe... it's {w17}."
+ },
+ "s184:23": {
+  "src": "bab83946e7",
+  "en": "{w46} was going to be attacked by {w30}-- Having learned of this in {w53}, we hurried to {w46}."
+ },
+ "s184:24": {
+  "src": "c61aa0925e",
+  "en": "{w46} is a very big city in this world, too, and many people live there."
+ },
+ "s184:25": {
+  "src": "51b607bebe",
+  "en": "There are more {w30} now. I feel stronger defilement than before all over {w46}."
+ },
+ "s184:26": {
+  "src": "46fca75c69",
+  "en": "...Do you know where the defilement is?"
+ },
+ "s184:27": {
+  "src": "caa42cd168",
+  "en": "No... I do not. It is not only one. Something is blocking the flow."
+ },
+ "s184:28": {
+  "src": "5598bb6fa9",
+  "en": "They went to a lot of trouble over this. It looks like it'll be quite a pain."
+ },
+ "s184:29": {
+  "src": "0f3cb03ffe",
+  "en": "Yes. But I am sure that {c23.k21} and the {w480} will be all right."
+ },
+ "s184:30": {
+  "src": "3fb1cfe8b8",
+  "en": "I've been wondering about this... for a while."
+ },
+ "s184:31": {
+  "src": "12cd4081dd",
+  "en": "How do you sense things like defilement?"
+ },
+ "s184:32": {
+  "src": "1d7d99cada",
+  "en": "Is it like the way we hear sounds, or see with our eyes?"
+ },
+ "s184:33": {
+  "src": "907943db9e",
+  "en": "I do not see it or hear it. I know from the flow of the {w471}."
+ },
+ "s184:34": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s184:35": {
+  "src": "0f8b27dea1",
+  "en": "I was a fool to ask. There's no way I'd understand it."
+ },
+ "s184:36": {
+  "src": "535ac000a9",
+  "en": "That is not so. You can sense it, {c23.k26}. Have you not noticed?"
+ },
+ "s184:37": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s184:38": {
+  "src": "638a5fc649",
+  "en": "{c23.k21}, strong defilement is a sign that the {w30} are strong. Be careful."
+ },
+ "s184:39": {
+  "src": "3f9c2d265a",
+  "en": "So these {w30} are stronger than the ones in spring..."
+ },
+ "s184:40": {
+  "src": "03b0fd0a31",
+  "en": "I've gotten better with the sword, too. We'll win, no matter what."
+ },
+ "s184:41": {
+  "src": "c6aa8a4b02",
+  "en": "That's {c23.k21} for you! It's reassuring to hear that."
+ },
+ "s184:42": {
+  "src": "2a93cdf7f4",
+  "en": "Don't try too hard. We're here, too, so don't push yourself."
+ },
+ "s184:43": {
+  "src": "eed6d65f9b",
+  "en": "It'll be all right, Senpai. We just have to stop the {w244} general who controls the {w30}."
+ },
+ "s184:44": {
+  "src": "40aa41b6b8",
+  "en": "If it's only that one enemy, there can't be more of them than could hide in {w46}..."
+ },
+ "s184:45": {
+  "src": "1bce9744ba",
+  "en": "As long as we deal with it calmly, there's nothing to worry about."
+ },
+ "s184:46": {
+  "src": "d716cf7bdd",
+  "en": "I am sure that the people of {w46} will help {c23.k21}, too."
+ },
+ "s184:47": {
+  "src": "c10e10b150",
+  "en": "Many people in this land know of the {w479}."
+ },
+ "s184:48": {
+  "src": "9eb5c5ac6f",
+  "en": "The {w479} chosen by the dragon before me was helped by the people of {w46}, too."
+ },
+ "s184:49": {
+  "src": "7ccb060c31",
+  "en": "But we're up against someone who uses cowardly means, like going after a town on purpose."
+ },
+ "s184:50": {
+  "src": "982b5addf6",
+  "en": "Who is it? It must be someone among the {w244}, but..."
+ },
+ "s184:51": {
+  "src": "fe4d04f44d",
+  "en": "You're right... I wonder who let the {w30} loose."
+ },
+ "s184:52": {
+  "src": "a26d706b31",
+  "en": "--He would never!"
+ },
+ "s184:53": {
+  "src": "51c8fc3309",
+  "en": "No... Um... I do not think... that Lord {w249} would devise so cruel a plan."
+ },
+ "s184:54": {
+  "src": "6cb064d0f0",
+  "en": "Huh, you're awfully quick to defend him. Do you have someone else in mind?"
+ },
+ "s184:55": {
+  "src": "a5b8634b39",
+  "en": "...I do not know. I did not have dealings with everyone in the {w244}."
+ },
+ "s184:56": {
+  "src": "b35640d10a",
+  "en": "It may be someone that I do not know..."
+ },
+ "s184:57": {
+  "src": "0c2b356508",
+  "en": "Everyone has changed since the war began."
+ },
+ "s184:58": {
+  "src": "a330a37754",
+  "en": "It is easier to do a thing than to worry over it. There are paths that open only when you act."
+ },
+ "s184:59": {
+  "src": "524abf8e1c",
+  "en": "{c23.k21}, if we trace the source of the apparitions, the {w30}, we are sure to reach the one behind it."
+ },
+ "s184:60": {
+  "src": "d339e91e55",
+  "en": "You're right. But if we listen to the voices of the {w30}, we may learn something, too."
+ },
+ "s184:61": {
+  "src": "5102725125",
+  "en": "You're right. I wonder who let the {w30} loose..."
+ },
+ "s184:62": {
+  "src": "23fd65f6fb",
+  "en": "{c23.k39}? Does he have that kind of nerve?"
+ },
+ "s184:63": {
+  "src": "1995ffd39d",
+  "en": "He's the type for flowers and breezes, and the pathos of things, right?"
+ },
+ "s184:64": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s184:65": {
+  "src": "c662687db8",
+  "en": "--Hm? Did I get something wrong, {c23.k28}?"
+ },
+ "s184:66": {
+  "src": "e32c9266b5",
+  "en": "{c23.k39} may have... changed from what he once was. But... to do such a thing..."
+ },
+ "s184:67": {
+  "src": "c75c57f59b",
+  "en": "There's no need to rush to a conclusion."
+ },
+ "s184:68": {
+  "src": "dc429951f5",
+  "en": "It may be {c23.k39}, and it may not."
+ },
+ "s184:69": {
+  "src": "212d210f21",
+  "en": "Either way, we should find out who it is as we look into it."
+ },
+ "s184:70": {
+  "src": "075297e05e",
+  "en": "I guess all we can do is go around sealing every {w30} we find."
+ },
+ "s184:71": {
+  "src": "b6f52800dc",
+  "en": "You mean to search around blindly? Count me out."
+ },
+ "s184:72": {
+  "src": "10839dcf75",
+  "en": "{c23.k24}. What would you do?"
+ },
+ "s184:73": {
+  "src": "473fbf0e89",
+  "en": "I guess I'd start by gathering information."
+ },
+ "s184:74": {
+  "src": "b990821152",
+  "en": "If we could talk to some bigwig in {w46}, we might find out what the {w244} are doing."
+ },
+ "s184:75": {
+  "src": "8275493090",
+  "en": "{c23.k42}."
+ },
+ "s184:76": {
+  "src": "ba183eeb37",
+  "en": "That may be a good idea. {c23.k23} has connections as the general of the {w245}."
+ },
+ "s184:77": {
+  "src": "8392fcbc78",
+  "en": "There's no reason not to use them."
+ },
+ "s184:78": {
+  "src": "8bfc64acd5",
+  "en": "{c23.k42}..."
+ },
+ "s184:79": {
+  "src": "29fd5c707c",
+  "en": "There's no helping it. All right. Let's go to {w68} and hear what {c23.k42} has to say."
+ },
+ "s184:80": {
+  "src": "a9f0152991",
+  "en": "Let's meet the {w268}. We just have to go to {w68}."
+ }
+}

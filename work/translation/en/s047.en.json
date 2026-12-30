@@ -1,0 +1,631 @@
+{
+ "s047:0": {
+  "src": "0ffd2ac5c3",
+  "en": "Thank you, that makes me happy."
+ },
+ "s047:1": {
+  "src": "540aeea0ff",
+  "en": "Come to think of it, there were all kinds of flowers in your garden at home, too, {c23.k26}."
+ },
+ "s047:2": {
+  "src": "5f54c2fe57",
+  "en": "You really know me well, even which flowers I like."
+ },
+ "s047:3": {
+  "src": "4c6d3c82f4",
+  "en": "Please tell me about the {w480}."
+ },
+ "s047:4": {
+  "src": "c5adb48bf5",
+  "en": "What are the {w464}?"
+ },
+ "s047:5": {
+  "src": "162532f03b",
+  "en": "{c23.k31}, is there anything you want to ask?"
+ },
+ "s047:6": {
+  "src": "62ea9c2835",
+  "en": "As for other questions..."
+ },
+ "s047:7": {
+  "src": "76f421b8f8",
+  "en": "I see..."
+ },
+ "s047:8": {
+  "src": "30edbbd49c",
+  "en": "Maybe your grandmother was one of the {w464}."
+ },
+ "s047:9": {
+  "src": "f922bb194e",
+  "en": "I'm sure the {w464} could tell us."
+ },
+ "s047:10": {
+  "src": "598801daee",
+  "en": "Why did your grandmother have it, {c23.k26}...?"
+ },
+ "s047:11": {
+  "src": "4ca2fe1bbe",
+  "en": "It has nothing to do with the stone. Don't worry about it."
+ },
+ "s047:12": {
+  "src": "24989a105d",
+  "en": "I don't think it's because of the stone. I think it's because of me."
+ },
+ "s047:13": {
+  "src": "946377385f",
+  "en": "I wonder if {c23.k22} had something, too."
+ },
+ "s047:14": {
+  "src": "4ca2fe1bbe",
+  "en": "It has nothing to do with the stone. Don't worry about it."
+ },
+ "s047:15": {
+  "src": "24989a105d",
+  "en": "I don't think it's because of the stone. I think it's because of me."
+ },
+ "s047:16": {
+  "src": "a253f56fdf",
+  "en": "Maybe it really is because of that stone."
+ },
+ "s047:17": {
+  "src": "afc614d08d",
+  "en": "Huh? {c23.k26}, what are you doing?"
+ },
+ "s047:18": {
+  "src": "e216d1833c",
+  "en": "I'm taking care of the garden."
+ },
+ "s047:19": {
+  "src": "c0e79bfef9",
+  "en": "You like gardens full of flowers, don't you, Senpai?"
+ },
+ "s047:20": {
+  "src": "513e22a25e",
+  "en": "{c23.k30} gave me permission to plant some flowers here."
+ },
+ "s047:21": {
+  "src": "989666139e",
+  "en": "I tried to pick ones you like, too."
+ },
+ "s047:22": {
+  "src": "f232c4503c",
+  "en": "Oh, you're right. These flowers are so cute."
+ },
+ "s047:23": {
+  "src": "c8a29a5a85",
+  "en": "No, this is nothing. I'm doing it because I enjoy it."
+ },
+ "s047:24": {
+  "src": "1a39ac45a7",
+  "en": "If it makes you happy, then it's worth the effort."
+ },
+ "s047:25": {
+  "src": "6d67fac04c",
+  "en": "What kind of flower will those seeds grow into?"
+ },
+ "s047:26": {
+  "src": "2e07f2a0f0",
+  "en": "You'll just have to wait and see."
+ },
+ "s047:27": {
+  "src": "5941ceb2b6",
+  "en": "Then again, we may not still be in this world by autumn."
+ },
+ "s047:28": {
+  "src": "029ccefc2d",
+  "en": "They'll have pretty pale pink flowers."
+ },
+ "s047:29": {
+  "src": "78f9f319f1",
+  "en": "My grandmother loved gardening."
+ },
+ "s047:30": {
+  "src": "6c17b52b15",
+  "en": "I kept her company, and before I knew it I'd learned a lot about it, too."
+ },
+ "s047:31": {
+  "src": "a2eeaf51b7",
+  "en": "Getting things ready takes more work in this world, though."
+ },
+ "s047:32": {
+  "src": "07a21ead38",
+  "en": "The soil isn't bad, so they're taking root well."
+ },
+ "s047:33": {
+  "src": "74422b9059",
+  "en": "Well, that's... We've known each other a long time. I can usually guess."
+ },
+ "s047:34": {
+  "src": "fa7c8e5103",
+  "en": "I see. I wonder if I know what you like, {c23.k26}."
+ },
+ "s047:35": {
+  "src": "9c51202d74",
+  "en": "I don't think you do, Senpai."
+ },
+ "s047:36": {
+  "src": "20889e36d1",
+  "en": "Hmm, that kind of bugs me."
+ },
+ "s047:37": {
+  "src": "e7636052ef",
+  "en": "All right, I'm going to find out what you like, {c23.k26}."
+ },
+ "s047:38": {
+  "src": "ac0bdb0fe9",
+  "en": "Go right ahead. But I don't think... you'll figure it out, Senpai."
+ },
+ "s047:39": {
+  "src": "bcb3920f4e",
+  "en": "Do the {w464} like to tend gardens?"
+ },
+ "s047:40": {
+  "src": "5bd178c957",
+  "en": "In the time of the last dragon, there was a star princess who tended a garden for the {w479}."
+ },
+ "s047:41": {
+  "src": "798f4277ec",
+  "en": "{c23.k26} tended the garden for {c23.k21}, too, right?"
+ },
+ "s047:42": {
+  "src": "1c2312431a",
+  "en": "What? You planted all these flowers for me?"
+ },
+ "s047:43": {
+  "src": "490d4c6051",
+  "en": "Oh, no... um..."
+ },
+ "s047:44": {
+  "src": "dde9bd31dd",
+  "en": "It's just a hobby. You know that, don't you, Senpai?"
+ },
+ "s047:45": {
+  "src": "f203a0b8bb",
+  "en": "Anyway, {c23.k31}, what are these {w464}?"
+ },
+ "s047:46": {
+  "src": "6c416f7702",
+  "en": "The clan that serves the {w479}."
+ },
+ "s047:47": {
+  "src": "f2bbd0f990",
+  "en": "Is that different from the {w480}?"
+ },
+ "s047:48": {
+  "src": "0d167a56a4",
+  "en": "The {w480} protect the {w479}. The {w464} serve the {w479}."
+ },
+ "s047:49": {
+  "src": "ea9b9cee83",
+  "en": "Hmm... I don't really get it. Do you understand, {c23.k26}?"
+ },
+ "s047:50": {
+  "src": "bf99be5496",
+  "en": "No, I'm afraid not. We should bring someone who can interpret for us."
+ },
+ "s047:51": {
+  "src": "6b13f9bdaa",
+  "en": "What's the matter?"
+ },
+ "s047:52": {
+  "src": "99d250beb1",
+  "en": "Oh, {c23.k30}, {c23.k27}. Great, there's something I wanted to ask you."
+ },
+ "s047:53": {
+  "src": "b6bc3b81ff",
+  "en": "Oh? What is it?"
+ },
+ "s047:54": {
+  "src": "241eaa387b",
+  "en": "I hope it's something we know about."
+ },
+ "s047:55": {
+  "src": "d5b94a5693",
+  "en": "We were just talking about {w473} and the {w480}..."
+ },
+ "s047:56": {
+  "src": "7021d68069",
+  "en": "Um..."
+ },
+ "s047:57": {
+  "src": "72df688e34",
+  "en": "There are eight of the {w480} altogether, right?"
+ },
+ "s047:58": {
+  "src": "42ff36b017",
+  "en": "Yes. Each of the {w480} stands for one of the {w487}."
+ },
+ "s047:59": {
+  "src": "81cea6114a",
+  "en": "I'm sure they'll protect you and help you."
+ },
+ "s047:60": {
+  "src": "612caa3831",
+  "en": "What about your {w480}, {c23.k30}?"
+ },
+ "s047:61": {
+  "src": "eb3fddb6ce",
+  "en": "I don't have any {w480}."
+ },
+ "s047:62": {
+  "src": "eb76d5a587",
+  "en": "Oh... That's a little sad."
+ },
+ "s047:63": {
+  "src": "865abec35a",
+  "en": "Heh, I have you, so I'm happy."
+ },
+ "s047:64": {
+  "src": "9c83c0fa34",
+  "en": "We're a pair, after all-- the priestesses of {w10} and {w25}.",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s047:65": {
+  "src": "33d053f3bd",
+  "en": "There was a {w478} and a {w477} about a hundred years ago too, it seems..."
+ },
+ "s047:66": {
+  "src": "8ecd9adf80",
+  "en": "But it doesn't sound like they had sixteen guardians instead of eight.",
+  "drop": [
+   "{w480}"
+  ]
+ },
+ "s047:67": {
+  "src": "41c18d9f53",
+  "en": "Oh, they're a family that's lived in {w46} since long ago."
+ },
+ "s047:68": {
+  "src": "76aade18c2",
+  "en": "The people who are said to serve the {w476}, right?"
+ },
+ "s047:69": {
+  "src": "42bcb1b935",
+  "en": "We were just talking about them."
+ },
+ "s047:70": {
+  "src": "09f6356062",
+  "en": "But there's a lot we don't understand."
+ },
+ "s047:71": {
+  "src": "3dc59ad01a",
+  "en": "I see. But I don't know all that much about them, either."
+ },
+ "s047:72": {
+  "src": "d4c3e4a657",
+  "en": "I am fine."
+ },
+ "s047:73": {
+  "src": "f0683848e1",
+  "en": "I cannot put it well in the words of people, but I understand."
+ },
+ "s047:74": {
+  "src": "7949dd178c",
+  "en": "I see. Of course you do."
+ },
+ "s047:75": {
+  "src": "02693f19f7",
+  "en": "I see."
+ },
+ "s047:76": {
+  "src": "24d27bfa4c",
+  "en": "Thank you for telling us so much."
+ },
+ "s047:77": {
+  "src": "a6451c227f",
+  "en": "If it's about {w473} and the {w480}, why not ask the {w464}?"
+ },
+ "s047:78": {
+  "src": "fcfcb36884",
+  "en": "They're the clan that serves the {w476}, so I'm sure they know a lot."
+ },
+ "s047:79": {
+  "src": "b4079ba47b",
+  "en": "Do you know where they are?"
+ },
+ "s047:80": {
+  "src": "859bc1cbde",
+  "en": "Not right at the moment, no."
+ },
+ "s047:81": {
+  "src": "f7f7bfc817",
+  "en": "But they're nobles who live in {w46}, so I think we can find out."
+ },
+ "s047:82": {
+  "src": "a01a0162c9",
+  "en": "I see. That's good."
+ },
+ "s047:83": {
+  "src": "51ef2eb7f3",
+  "en": "If we had their support, things might get easier."
+ },
+ "s047:84": {
+  "src": "e7e9dbcaee",
+  "en": "They wouldn't know that you're the {w479}, Senpai, so we'd have to tell them--"
+ },
+ "s047:85": {
+  "src": "90038b2bc4",
+  "en": "Come to think of it, what do the {w464} do when there's no {w479}?"
+ },
+ "s047:86": {
+  "src": "9b42909c3a",
+  "en": "They protect the {w472}. For the time when a {w479} is chosen."
+ },
+ "s047:87": {
+  "src": "8500cca8b9",
+  "en": "You mean this stone that's stuck in our bodies?"
+ },
+ "s047:88": {
+  "src": "031cbf9ce6",
+  "en": "That's right. It's attached to our bodies now, though."
+ },
+ "s047:89": {
+  "src": "d2386a84d8",
+  "en": "Normally it's a single white {w472}, they say."
+ },
+ "s047:90": {
+  "src": "df111c5378",
+  "en": "I wonder if it goes back to being one after the {w480} finish their duty. It's strange."
+ },
+ "s047:91": {
+  "src": "3d8634c1f7",
+  "en": "It's an odd feeling, having something you've never seen before stuck in your body."
+ },
+ "s047:92": {
+  "src": "182ba9a0dd",
+  "en": "Never seen? That's not true. It belonged to {c23.k26}."
+ },
+ "s047:93": {
+  "src": "c4a28fde45",
+  "en": "To me?"
+ },
+ "s047:94": {
+  "src": "cef324afde",
+  "en": "Yes. It was in Yuzuru's clothes. The {w472}... white and round-- Don't you remember?"
+ },
+ "s047:95": {
+  "src": "4d9a6d5ad4",
+  "en": "What? White-- Oh! You don't mean that stone?"
+ },
+ "s047:96": {
+  "src": "780ebdd24c",
+  "en": "{c23.k26}, what stone...?"
+ },
+ "s047:97": {
+  "src": "f3aa3f28e2",
+  "en": "A stone my grandmother left me."
+ },
+ "s047:98": {
+  "src": "2a0a46f908",
+  "en": "After she passed away, I kept it in my desk drawer."
+ },
+ "s047:99": {
+  "src": "eb987fdba3",
+  "en": "But that morning, when I got to school, it was in the pocket of my uniform."
+ },
+ "s047:100": {
+  "src": "1ec89a8f0f",
+  "en": "I did think it was strange, but..."
+ },
+ "s047:101": {
+  "src": "c22e5eea30",
+  "en": "I just assumed it had disappeared along with my uniform and everything else."
+ },
+ "s047:102": {
+  "src": "bbc27638e1",
+  "en": "No, the {w472} divided and chose the {w480}."
+ },
+ "s047:103": {
+  "src": "bae45ce3e9",
+  "en": "I'm glad {c23.k26} had it."
+ },
+ "s047:104": {
+  "src": "59d870d59c",
+  "en": "Your grandmother's keepsake was... the dragon's {w472}...?",
+  "drop": [
+   "{c23.k26}"
+  ]
+ },
+ "s047:105": {
+  "src": "5b7500e401",
+  "en": "My grandmother?"
+ },
+ "s047:106": {
+  "src": "9b555435e3",
+  "en": "But {w473} and the {w464} are legends of this world, aren't they?"
+ },
+ "s047:107": {
+  "src": "1bc8605152",
+  "en": "If so, how could she possibly...?"
+ },
+ "s047:108": {
+  "src": "02f59cf38c",
+  "en": "They know a lot about things like that, right?"
+ },
+ "s047:109": {
+  "src": "8244072c84",
+  "en": "It'd be quicker than sitting here puzzling over it."
+ },
+ "s047:110": {
+  "src": "f420b61d36",
+  "en": "Good idea. I'll go and look them up in no time."
+ },
+ "s047:111": {
+  "src": "f7bb876ce3",
+  "en": "You're right. I wish... I'd listened to more of my grandmother's stories."
+ },
+ "s047:112": {
+  "src": "4fcd456927",
+  "en": "The {w464} are the clan that has always protected the dragon's {w472}."
+ },
+ "s047:113": {
+  "src": "27f4511290",
+  "en": "If we visit them, it will become clear."
+ },
+ "s047:114": {
+  "src": "d08ce9db52",
+  "en": "But perhaps I'll look into it a little more myself, too."
+ },
+ "s047:115": {
+  "src": "071a7a30e1",
+  "en": "{c23.k31}, will you come with me for a moment?"
+ },
+ "s047:116": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s047:117": {
+  "src": "dee9b7f2db",
+  "en": "Then I'll go and ask around a bit, too."
+ },
+ "s047:118": {
+  "src": "c27262d9b4",
+  "en": "I never even thought of it..."
+ },
+ "s047:119": {
+  "src": "cbc6bdc271",
+  "en": "Maybe it's because of that stone that we came to this world."
+ },
+ "s047:120": {
+  "src": "2e49b3f3d9",
+  "en": "If it weren't for that thing, you wouldn't have been in danger, Senpai."
+ },
+ "s047:121": {
+  "src": "86225257dc",
+  "en": "If that stone was the start of it all..."
+ },
+ "s047:122": {
+  "src": "aed0812483",
+  "en": "(Yuzuru looks like he's lost in thought.)"
+ },
+ "s047:123": {
+  "src": "aed0812483",
+  "en": "(Yuzuru looks like he's lost in thought.)"
+ },
+ "s047:124": {
+  "src": "819537ec58",
+  "en": "But, Senpai..."
+ },
+ "s047:125": {
+  "src": "08a057c616",
+  "en": "We came to this world because I became the {w479}, you know."
+ },
+ "s047:126": {
+  "src": "f01cf35421",
+  "en": "Besides, that stone was in your house all along, right?"
+ },
+ "s047:127": {
+  "src": "0834b98509",
+  "en": "If it were the stone's fault, something would've happened a long time ago."
+ },
+ "s047:128": {
+  "src": "e0e8f03f69",
+  "en": "That's certainly true, but..."
+ },
+ "s047:129": {
+  "src": "ee4c5fdb5d",
+  "en": "You always think the worst, {c23.k26}."
+ },
+ "s047:130": {
+  "src": "7498e20869",
+  "en": "Maybe I do."
+ },
+ "s047:131": {
+  "src": "25159d457a",
+  "en": "Don't worry about it anymore. Got it?"
+ },
+ "s047:132": {
+  "src": "c25ed37c7b",
+  "en": "...Yes, I understand."
+ },
+ "s047:133": {
+  "src": "413ed4a890",
+  "en": "Thank you. I feel a little better now."
+ },
+ "s047:134": {
+  "src": "35ce3ba031",
+  "en": "We came to this world because I spoke to {c23.k31}."
+ },
+ "s047:135": {
+  "src": "48ca0061a0",
+  "en": "Senpai, is that what you've been thinking?"
+ },
+ "s047:136": {
+  "src": "03a6a213b2",
+  "en": "That's nothing you should feel bad about."
+ },
+ "s047:137": {
+  "src": "00df87d34f",
+  "en": "You were only worried about a child standing in the rain, and you said something."
+ },
+ "s047:138": {
+  "src": "a942769381",
+  "en": "You didn't do anything wrong at all, did you?"
+ },
+ "s047:139": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s047:140": {
+  "src": "0b7c906e4f",
+  "en": "{c18}That kindness of yours, I...{c17.i5} I don't dislike it.{c19}"
+ },
+ "s047:141": {
+  "src": "b422d4d256",
+  "en": "Let's ask him sometime."
+ },
+ "s047:142": {
+  "src": "f1aa023b3d",
+  "en": "Good idea. He might have had something."
+ },
+ "s047:143": {
+  "src": "37e21034ee",
+  "en": "My brother isn't one to hold on to things, though, so I have a feeling he didn't."
+ },
+ "s047:144": {
+  "src": "7b29ddfc16",
+  "en": "Ahaha, true. {c23.k22} says himself that he's forgetful."
+ },
+ "s047:145": {
+  "src": "d0999da3bc",
+  "en": "I'd like to hear from the {w464} what other things there are besides the {w472}, too."
+ },
+ "s047:146": {
+  "src": "f0300f3741",
+  "en": "Maybe the strange stone and {c23.k31}'s power brought us to another world."
+ },
+ "s047:147": {
+  "src": "ad393fd4c4",
+  "en": "I suppose... that's true."
+ },
+ "s047:148": {
+  "src": "9d2c5ef9ec",
+  "en": "But there's no use saying that now."
+ },
+ "s047:149": {
+  "src": "4910d97ece",
+  "en": "If we get {w473}'s power back we can go home, so let's do our best."
+ },
+ "s047:150": {
+  "src": "8b9236cd4b",
+  "en": "Right."
+ },
+ "s047:151": {
+  "src": "642ff17d44",
+  "en": "Well, Senpai, I'm going to help {c23.k27}."
+ },
+ "s047:152": {
+  "src": "a14f01c6ab",
+  "en": "There are things I'd like to ask the {w464} when we meet them, too."
+ },
+ "s047:153": {
+  "src": "a09cff13d8",
+  "en": "I want to know what that stone means."
+ },
+ "s047:154": {
+  "src": "4869822470",
+  "en": "Okay. I'm counting on you, {c23.k26}."
+ }
+}

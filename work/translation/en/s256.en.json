@@ -1,0 +1,653 @@
+{
+ "s256:0": {
+  "src": "5ec8452f82",
+  "en": "I wonder if {c23.k29} went outside the {w704}..."
+ },
+ "s256:1": {
+  "src": "35957c0f0e",
+  "en": "I wonder what {c23.k28} is praying for, in front of the Buddha..."
+ },
+ "s256:2": {
+  "src": "9347a746f1",
+  "en": "{c23.k22}'s been looking outside for a while. Is something on his mind?"
+ },
+ "s256:3": {
+  "src": "5a33724698",
+  "en": "If it's something I can do, I want to cleanse them."
+ },
+ "s256:4": {
+  "src": "28c80c25a3",
+  "en": "What would anyone gain by laying curses like this?"
+ },
+ "s256:5": {
+  "src": "5c4a0c05bc",
+  "en": "I thought that we'd be safe once we got to {w528}..."
+ },
+ "s256:6": {
+  "src": "cf02d7908d",
+  "en": "Mmm...!"
+ },
+ "s256:7": {
+  "src": "3221f34bac",
+  "en": "I never knew that a mountain path in autumn felt this good."
+ },
+ "s256:8": {
+  "src": "65e8538479",
+  "en": "Hehe, we've been running from our pursuers all this time. It was no time for sightseeing."
+ },
+ "s256:9": {
+  "src": "dc7a3cc0fe",
+  "en": "I'm glad. It looks like it's been a good change of pace for both of you."
+ },
+ "s256:10": {
+  "src": "e6bb4b081b",
+  "en": "Yeah. I'm sorry to make you worry."
+ },
+ "s256:11": {
+  "src": "94f5e5e787",
+  "en": "I am happy if {w534} has been some comfort to you, {c23.k21}."
+ },
+ "s256:12": {
+  "src": "a9e7ecb1ba",
+  "en": "They say that {w534} was founded more than three hundred years ago, by a great {w445}."
+ },
+ "s256:13": {
+  "src": "bd03a48ec0",
+  "en": "That's the third {w637}, {w636}, isn't it?"
+ },
+ "s256:14": {
+  "src": "1bd750b4e6",
+  "en": "If he was the {w637}, was he at {w63}, too?"
+ },
+ "s256:15": {
+  "src": "547521afcd",
+  "en": "Yes. I might be punished if I called him a very senior colleague of mine."
+ },
+ "s256:16": {
+  "src": "7c1048a899",
+  "en": "He was a great {w445}, who even crossed to the continent for his training."
+ },
+ "s256:17": {
+  "src": "08cb55f91e",
+  "en": "Yes. To bring the salvation of the Buddha to this land of {w395}, too--"
+ },
+ "s256:18": {
+  "src": "107e96f41c",
+  "en": "I hear that he had many temples built."
+ },
+ "s256:19": {
+  "src": "25d2013b3b",
+  "en": "After that, there was a time when it fell into ruin through wars and the like,"
+ },
+ "s256:20": {
+  "src": "67d21f9904",
+  "en": "but {w638}, the founder of the Fujiwara of {w395}, restored {w534}."
+ },
+ "s256:21": {
+  "src": "c2731a4be4",
+  "en": "I hear that it took more than twenty years to build the {w639} and the {w763}."
+ },
+ "s256:22": {
+  "src": "afe860225a",
+  "en": "Twenty years, huh...? No wonder there are so many halls and towers."
+ },
+ "s256:23": {
+  "src": "0b96ec321b",
+  "en": "About how many years ago was that?"
+ },
+ "s256:24": {
+  "src": "10dfe0611e",
+  "en": "Did you see any of it when you were a kid?"
+ },
+ "s256:25": {
+  "src": "b0fd22a1a3",
+  "en": "I hear that the {w687} was held about sixty years ago."
+ },
+ "s256:26": {
+  "src": "f2210e9620",
+  "en": "Huh... If it was that long ago, I guess there's no way you'd know anyway."
+ },
+ "s256:27": {
+  "src": "75bc320d70",
+  "en": "Well, if there's been peace ever since, I guess the blessings work."
+ },
+ "s256:28": {
+  "src": "88029ff399",
+  "en": "I never thought that you'd be interested in temples, {c23.k22}..."
+ },
+ "s256:29": {
+  "src": "fe39b518b7",
+  "en": "Did something happen to you after you came here?"
+ },
+ "s256:30": {
+  "src": "fe687f36ca",
+  "en": "Not really. I was born in {w47}, too, you know."
+ },
+ "s256:31": {
+  "src": "b0232f317e",
+  "en": "I feel at home in a place that's crawling with temples. Don't you?"
+ },
+ "s256:32": {
+  "src": "0ab765d5f5",
+  "en": "I was sure that you had no interest in that kind of thing, {c23.k22}..."
+ },
+ "s256:33": {
+  "src": "f97f4b14c2",
+  "en": "So you were both born in {w47}."
+ },
+ "s256:34": {
+  "src": "bee1378b4b",
+  "en": "Yeah."
+ },
+ "s256:35": {
+  "src": "d1e8334521",
+  "en": "{c23.k32}... Does something about {w47} trouble you?"
+ },
+ "s256:36": {
+  "src": "32388d23d0",
+  "en": "No. It is only that I often hear rumors of {w47}."
+ },
+ "s256:37": {
+  "src": "5ea3e4f1e8",
+  "en": "{c23.k22}, {c23.k28}, you both sound like there's something you're not saying."
+ },
+ "s256:38": {
+  "src": "0c8a974a87",
+  "en": "Is there something that you want to ask {c23.k32}?"
+ },
+ "s256:39": {
+  "src": "5a72287b38",
+  "en": "No..."
+ },
+ "s256:40": {
+  "src": "ff9a53c03c",
+  "en": "You're the one who worries too much. We're just chatting."
+ },
+ "s256:41": {
+  "src": "cb5a7ddf9b",
+  "en": "--Ah, I can see the {w704}."
+ },
+ "s256:42": {
+  "src": "0f353c3f93",
+  "en": "It really is covered in gold leaf everywhere... It's amazing."
+ },
+ "s256:43": {
+  "src": "60ea7f45a0",
+  "en": "Are you surprised, {c23.k21}?"
+ },
+ "s256:44": {
+  "src": "50dcab0955",
+  "en": "Even the pillars sparkle... They look different, depending on how the light hits them."
+ },
+ "s256:45": {
+  "src": "2b3108b68f",
+  "en": "That is because they are decorated with {w642} and {w641}."
+ },
+ "s256:46": {
+  "src": "300ae3e532",
+  "en": "I hear that for the {w642}, they had {w643}s brought from the seas far to the south."
+ },
+ "s256:47": {
+  "src": "178a8a18db",
+  "en": "Wow... Everything's so amazing that all I can do is sigh..."
+ },
+ "s256:48": {
+  "src": "1bbd04fc09",
+  "en": "To think that they built such an amazing hall..."
+ },
+ "s256:49": {
+  "src": "081b8fb52c",
+  "en": "I could never presume to know what was in Lord Kiyohira's heart, but..."
+ },
+ "s256:50": {
+  "src": "b93c6ef650",
+  "en": "\"I shall make {w395}, laid waste by long years of war, into a {w688} like the Pure Land\"..."
+ },
+ "s256:51": {
+  "src": "8ee7f3656f",
+  "en": "They say that he had this {w704} built with that wish."
+ },
+ "s256:52": {
+  "src": "4e0728526e",
+  "en": "Every time I enter this {w704}, I, too, long more deeply for the Pure Land..."
+ },
+ "s256:53": {
+  "src": "3e3940ec6c",
+  "en": "(...{c23.k32}?)"
+ },
+ "s256:54": {
+  "src": "67c29b8929",
+  "en": "I am very sorry."
+ },
+ "s256:55": {
+  "src": "7bfeed6c29",
+  "en": "I am supposed to be showing you around, {c23.k21}."
+ },
+ "s256:56": {
+  "src": "f912764fd8",
+  "en": "Don't worry about it. I'll look around for a while, so you can do as you like, too, {c23.k32}."
+ },
+ "s256:57": {
+  "src": "b472e73141",
+  "en": "If you say so, {c23.k21}, then I will withdraw."
+ },
+ "s256:58": {
+  "src": "3fb18e4c9c",
+  "en": "If there is anything that you need, please call me."
+ },
+ "s256:59": {
+  "src": "f6eb6bbc8e",
+  "en": "Oh... He went out. Maybe I'll look around a little more."
+ },
+ "s256:60": {
+  "src": "10d441a4a2",
+  "en": "Mmm, I've had my fill of all the goldwork."
+ },
+ "s256:61": {
+  "src": "6b257639c8",
+  "en": "Huh? Is that...? What is he doing over there?"
+ },
+ "s256:62": {
+  "src": "a327d5f269",
+  "en": "{c23.k29}, what's wrong? You're all alone out here."
+ },
+ "s256:63": {
+  "src": "f2f09c9459",
+  "en": "{c23.k21}, how do you feel now?"
+ },
+ "s256:64": {
+  "src": "89f5c6765d",
+  "en": "Um... I don't think... it really bothers me now."
+ },
+ "s256:65": {
+  "src": "27a776ee99",
+  "en": "I'm sure it was good to come out for a change of pace, like you advised me to, {c23.k29}."
+ },
+ "s256:66": {
+  "src": "882395686e",
+  "en": "Thank you very much."
+ },
+ "s256:67": {
+  "src": "c1d8936609",
+  "en": "No, you must not be carried away."
+ },
+ "s256:68": {
+  "src": "39e4daa00d",
+  "en": "It may be that you are unwell not only because you are not used to the land."
+ },
+ "s256:69": {
+  "src": "5dc40e50e4",
+  "en": "Be careful."
+ },
+ "s256:70": {
+  "src": "d4deaff40a",
+  "en": "Y-Yes..."
+ },
+ "s256:71": {
+  "src": "6c904185be",
+  "en": "{c23.k21}... Do you need me?"
+ },
+ "s256:72": {
+  "src": "65c78cbca3",
+  "en": "Did I interrupt your prayers?"
+ },
+ "s256:73": {
+  "src": "018de761d9",
+  "en": "No... You need not mind it."
+ },
+ "s256:74": {
+  "src": "c7149f7025",
+  "en": "I was only thinking... that in this land, too, they longed for the Pure Land."
+ },
+ "s256:75": {
+  "src": "b7972ff3c5",
+  "en": "The Pure Land... {c23.k32} said something like that, too."
+ },
+ "s256:76": {
+  "src": "7309075b00",
+  "en": "What is the Pure Land? I don't really understand it..."
+ },
+ "s256:77": {
+  "src": "119c03fa64",
+  "en": "It is a pure world where the Buddha dwells, without defilement or suffering."
+ },
+ "s256:78": {
+  "src": "6428cbcbaf",
+  "en": "They say that if you cling to the mercy of {w644}, you can go to the {w689} after you die."
+ },
+ "s256:79": {
+  "src": "69d2a77095",
+  "en": "I hear that my uncle Kiyomori once offered sutras to {w56}, praying for the clan and for rebirth there."
+ },
+ "s256:80": {
+  "src": "faef9f65d1",
+  "en": "I, too... understand the wish to place one's hopes in the next life, rather than in this fleeting one."
+ },
+ "s256:81": {
+  "src": "73ddba34cf",
+  "en": "But... to think that {c23.k32} longed for the Pure Land, too... No, that alone does not..."
+ },
+ "s256:82": {
+  "src": "2a173f9596",
+  "en": "{c23.k28}?"
+ },
+ "s256:83": {
+  "src": "a174379283",
+  "en": "F-Forgive me. I was thinking about something..."
+ },
+ "s256:84": {
+  "src": "816d213a5f",
+  "en": "{c36}(But... if it is as I think, then he must be...)"
+ },
+ "s256:85": {
+  "src": "7943717763",
+  "en": "{c36}(If you only go by looks, there's no mistake... But what's inside is...)"
+ },
+ "s256:86": {
+  "src": "47eae10d2f",
+  "en": "{c36}(...)"
+ },
+ "s256:87": {
+  "src": "8b54349bbb",
+  "en": "{c36}(...Maybe it doesn't matter who he is.)"
+ },
+ "s256:88": {
+  "src": "e8a65f37e8",
+  "en": "{c36}(Even if this {c23.k32} is him...)"
+ },
+ "s256:89": {
+  "src": "f7771616d4",
+  "en": "{c36}(If he's alive, isn't that enough? And if he's not him... it doesn't matter.)"
+ },
+ "s256:90": {
+  "src": "08f513b34c",
+  "en": "Maybe there's no need to force it out of him."
+ },
+ "s256:91": {
+  "src": "115d247f91",
+  "en": "{c23.k22}, what don't you need to force out of anyone?"
+ },
+ "s256:92": {
+  "src": "d23cb426dc",
+  "en": "Hey, hey, were you eavesdropping? Nice hobby you've got there."
+ },
+ "s256:93": {
+  "src": "ebe971c3e2",
+  "en": "I wasn't eavesdropping. You're the one who was talking to himself, {c23.k22}..."
+ },
+ "s256:94": {
+  "src": "b552a22fe8",
+  "en": "You're right. That wasn't like me."
+ },
+ "s256:95": {
+  "src": "995153ce69",
+  "en": "Well, forget it."
+ },
+ "s256:96": {
+  "src": "132890eda7",
+  "en": "Hey, {c23.k31}! What's wrong?"
+ },
+ "s256:97": {
+  "src": "9d841e115e",
+  "en": "--Hm? Did something happen to {c23.k31}?"
+ },
+ "s256:98": {
+  "src": "0d1473cfdf",
+  "en": "{c23.k31}?! What's wrong? You look like you're in pain."
+ },
+ "s256:99": {
+  "src": "611a0d7b38",
+  "en": "The disturbance in the energies... is great. This place... {w528} is strange."
+ },
+ "s256:100": {
+  "src": "75afa86a1d",
+  "en": "{c23.k31}! Hang in there!"
+ },
+ "s256:101": {
+  "src": "7ebad02f32",
+  "en": "A disturbance in the energies... What's happening?"
+ },
+ "s256:102": {
+  "src": "207abce48d",
+  "en": "Could it be... because of this?"
+ },
+ "s256:103": {
+  "src": "5cb20766f8",
+  "en": "Y-Yes... That is not a good thing."
+ },
+ "s256:104": {
+  "src": "6e7466ac13",
+  "en": "It defiles the power of the {w471}, and disturbs it."
+ },
+ "s256:105": {
+  "src": "c212e58768",
+  "en": "Is something the matter? --Oh, is that...?"
+ },
+ "s256:106": {
+  "src": "ad2e200b48",
+  "en": "Is that stone making {c23.k31} suffer? What in the world is it?"
+ },
+ "s256:107": {
+  "src": "c4b6face99",
+  "en": "That is... what they call the {w591}."
+ },
+ "s256:108": {
+  "src": "6084cb589e",
+  "en": "The {w591}...?"
+ },
+ "s256:109": {
+  "src": "92a7ad0b74",
+  "en": "It's a tool for a curse that defiles the flow of the power of the {w471}... the {w475}."
+ },
+ "s256:110": {
+  "src": "f60b4a0415",
+  "en": "Its power takes root in the {w475}, and defiles the land far and wide."
+ },
+ "s256:111": {
+  "src": "4ea7d3cfe6",
+  "en": "Is someone trying to defile {w528}?"
+ },
+ "s256:112": {
+  "src": "5c5b16ffc5",
+  "en": "Wait. We have to help {c23.k31} now."
+ },
+ "s256:113": {
+  "src": "e579619847",
+  "en": "If this stone is the problem, let's try getting it away from {c23.k31} first."
+ },
+ "s256:114": {
+  "src": "8d1fbac711",
+  "en": "Wh-What?! What was that light just now?"
+ },
+ "s256:115": {
+  "src": "4ce8df8377",
+  "en": "The curse is gone. {c23.k21} cleansed the curse for me."
+ },
+ "s256:116": {
+  "src": "f68e44fe3d",
+  "en": "Thank you, {c23.k21}."
+ },
+ "s256:117": {
+  "src": "d412397c0a",
+  "en": "I cleansed the curse? Can I really do something like that?"
+ },
+ "s256:118": {
+  "src": "c74eba6149",
+  "en": "If it is my {w479}, she can. For the {w479} is pure, and beautiful, and in harmony."
+ },
+ "s256:119": {
+  "src": "19bd38cdcd",
+  "en": "Y-You're calling me pure again..."
+ },
+ "s256:120": {
+  "src": "1cd2f99ae9",
+  "en": "No... It was truly a pure cleansing."
+ },
+ "s256:121": {
+  "src": "40905c8ed9",
+  "en": "Lately, these seeds of the {w591} have been found buried all over {w528}."
+ },
+ "s256:122": {
+  "src": "a755875561",
+  "en": "They give off a terrible defilement, so we have had high priests pray to cleanse them."
+ },
+ "s256:123": {
+  "src": "18b2d76721",
+  "en": "To think that you can cleanse such a thing only by touching it..."
+ },
+ "s256:124": {
+  "src": "de56e683ae",
+  "en": "The power of your hands is wonderful, {c23.k21}."
+ },
+ "s256:125": {
+  "src": "bf04a4e9f0",
+  "en": "I told you, it's nothing like that."
+ },
+ "s256:126": {
+  "src": "3eedf335b7",
+  "en": "But there are more and more of these things?"
+ },
+ "s256:127": {
+  "src": "4319d151b6",
+  "en": "The people of {w528} have been so good to us."
+ },
+ "s256:128": {
+  "src": "211918e924",
+  "en": "You are kind, {w479}. A sincere and earnest heart is more beautiful than anything."
+ },
+ "s256:129": {
+  "src": "c2339241c6",
+  "en": "Of course, let us help, too."
+ },
+ "s256:130": {
+  "src": "1f3216e347",
+  "en": "After all, it's all of us who are in {w528}'s care."
+ },
+ "s256:131": {
+  "src": "4a61dfee98",
+  "en": "I can't say for certain unless we know who laid the curse,"
+ },
+ "s256:132": {
+  "src": "c7b406d04d",
+  "en": "but this curse that defiles the {w475} must be weakening the land of {w528}, and drying up its power."
+ },
+ "s256:133": {
+  "src": "606fa667d6",
+  "en": "Then is it the work of someone who's against {w528}?"
+ },
+ "s256:134": {
+  "src": "b8ee1cf95b",
+  "en": "Most likely, yes."
+ },
+ "s256:135": {
+  "src": "15bcb38e91",
+  "en": "I'm surprised that the way to lay this curse is known even in a land this far north."
+ },
+ "s256:136": {
+  "src": "6bb66432ee",
+  "en": "After all, it can't be done without some knowledge of onmyou arts, or of curses."
+ },
+ "s256:137": {
+  "src": "4045d178c0",
+  "en": "Someone who's against {w528}, and who knows onmyou arts..."
+ },
+ "s256:138": {
+  "src": "cf2b0ad2fa",
+  "en": "(If {c23.k30} is that worried about it...)"
+ },
+ "s256:139": {
+  "src": "fe0f171570",
+  "en": "(then there really is a chance that it's {c23.k27}...)"
+ },
+ "s256:140": {
+  "src": "354ddabd7c",
+  "en": "You two... We don't know yet whose work it is."
+ },
+ "s256:141": {
+  "src": "4fca9888a5",
+  "en": "To find that out, too, we have to get proper information."
+ },
+ "s256:142": {
+  "src": "be8b21ad52",
+  "en": "It doesn't go that easily, does it?"
+ },
+ "s256:143": {
+  "src": "2735f2e9c1",
+  "en": "Don't expect them to let you off that easy."
+ },
+ "s256:144": {
+  "src": "ea76cd0218",
+  "en": "The power of the {w475} is also the power of the {w479}."
+ },
+ "s256:145": {
+  "src": "c7b8d83dc3",
+  "en": "This curse may be the reason why you are unwell."
+ },
+ "s256:146": {
+  "src": "693c78fb7a",
+  "en": "As you cleanse the seeds, your own power should return, too.",
+  "drop": [
+   "{w591}"
+  ]
+ },
+ "s256:147": {
+  "src": "f56cba44de",
+  "en": "I see... Then I'll just have to work hard at it."
+ },
+ "s256:148": {
+  "src": "5dd43a2190",
+  "en": "{c23.k32}, do you know where any of the {w591} might be buried?"
+ },
+ "s256:149": {
+  "src": "03f0a6a7ab",
+  "en": "I am very sorry, but I have no idea."
+ },
+ "s256:150": {
+  "src": "2493ced92d",
+  "en": "Where the {w475} is disturbed, apparitions often appear."
+ },
+ "s256:151": {
+  "src": "f0958bc415",
+  "en": "Do you know of any place like that?"
+ },
+ "s256:152": {
+  "src": "421b993a60",
+  "en": "Apparitions...?"
+ },
+ "s256:153": {
+  "src": "8c540e87f7",
+  "en": "Come to think of it... there has been a rumor lately that people are being spirited away at {w537}."
+ },
+ "s256:154": {
+  "src": "60bf6344f8",
+  "en": "Spirited away...? Even if it's not an apparition, we can't overlook something like that."
+ },
+ "s256:155": {
+  "src": "e389f3305b",
+  "en": "Haven't there been any other cases like that?"
+ },
+ "s256:156": {
+  "src": "d3202e483a",
+  "en": "No... I cannot think of any others."
+ },
+ "s256:157": {
+  "src": "ec314c5848",
+  "en": "It looks like we'll just have to ask around."
+ },
+ "s256:158": {
+  "src": "b7a9398e0f",
+  "en": "Speaking of places in {w528} where people gather... would that be the {w533}?"
+ },
+ "s256:159": {
+  "src": "4f1c17a9e6",
+  "en": "If we ask there, we might hear something about apparitions."
+ },
+ "s256:160": {
+  "src": "d40d27c15f",
+  "en": "To cleanse the {w591}, let's look into {w537}, where they say that people are spirited away--"
+ },
+ "s256:161": {
+  "src": "95767c6462",
+  "en": "and go to the {w533} to gather rumors of apparitions."
+ }
+}

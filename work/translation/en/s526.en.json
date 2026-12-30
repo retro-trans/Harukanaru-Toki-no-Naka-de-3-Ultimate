@@ -1,0 +1,198 @@
+{
+ "s526:0": {
+  "src": "9b0eba53b4",
+  "en": "No, I'm sure I'll be all right. Let's fight!"
+ },
+ "s526:1": {
+  "src": "5f23e4ae1d",
+  "en": "I'm scared, but we'll just have to fight..."
+ },
+ "s526:2": {
+  "src": "a232f952e4",
+  "en": "I'm scared...! Let's run!"
+ },
+ "s526:3": {
+  "src": "813bd2f169",
+  "en": "(What an unpleasant wind...)"
+ },
+ "s526:4": {
+  "src": "e95b4904a3",
+  "en": "An {w30} is coming. What will you do, {c23.k21}? Your power... is not yet..."
+ },
+ "s526:5": {
+  "src": "4868a59666",
+  "en": "(That's right... Even if we fight, I may not be able to seal it...)"
+ },
+ "s526:6": {
+  "src": "be8a132f1f",
+  "en": "(And... I may collapse again...)"
+ },
+ "s526:7": {
+  "src": "be642dbb55",
+  "en": "You are right, {c23.k21}. Let us go."
+ },
+ "s526:8": {
+  "src": "1223b192c5",
+  "en": "My power may come back, too..."
+ },
+ "s526:9": {
+  "src": "dbf645195e",
+  "en": "I understand. But do not push yourself. The {w480} and I are here."
+ },
+ "s526:10": {
+  "src": "58a1d26d9f",
+  "en": "Well, if we're going to do it, let's do it."
+ },
+ "s526:11": {
+  "src": "fce00212b4",
+  "en": "Yes, it isn't wise to fight now, when you can't use your power. But--"
+ },
+ "s526:12": {
+  "src": "93f9ffb1cd",
+  "en": "{c23.k21}, ready yourself. The enemy is coming."
+ },
+ "s526:13": {
+  "src": "140d7a5161",
+  "en": "We have to fight...?!"
+ },
+ "s526:14": {
+  "src": "d644617cf1",
+  "en": "It's no use after all... I can't seal it. I can't... use my power..."
+ },
+ "s526:15": {
+  "src": "654b008bec",
+  "en": "{c23.k21}... There is a wound... on your arm..."
+ },
+ "s526:16": {
+  "src": "76378b8eca",
+  "en": "..."
+ },
+ "s526:17": {
+  "src": "79ecf79c44",
+  "en": "That'll heal in no time..."
+ },
+ "s526:18": {
+  "src": "5a0cd8bd99",
+  "en": "But not being able to seal... may never... get better..."
+ },
+ "s526:19": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s526:20": {
+  "src": "162e724a0f",
+  "en": "(My head...)"
+ },
+ "s526:21": {
+  "src": "be8edeb880",
+  "en": "(...hurts...!)"
+ },
+ "s526:22": {
+  "src": "eca6a86bf0",
+  "en": "Ngh..."
+ },
+ "s526:23": {
+  "src": "333283605b",
+  "en": "{c23.k21}?!"
+ },
+ "s526:24": {
+  "src": "03c6fc7b6f",
+  "en": "I'm sorry. {c23.k31}, please stand back a little."
+ },
+ "s526:25": {
+  "src": "57c811bd7f",
+  "en": "What...?"
+ },
+ "s526:26": {
+  "src": "c1a4fd6d24",
+  "en": "Please."
+ },
+ "s526:27": {
+  "src": "1f777a6222",
+  "en": "...I understand."
+ },
+ "s526:28": {
+  "src": "36ebefb57e",
+  "en": "It must be the influence of the power that flows through the {w475}. Does your head hurt?"
+ },
+ "s526:29": {
+  "src": "9a9fe9e9cf",
+  "en": "Yes... It still does... a little."
+ },
+ "s526:30": {
+  "src": "6bb9806733",
+  "en": "...The influence of the {w475}...? What do you mean?"
+ },
+ "s526:31": {
+  "src": "1a04481b2f",
+  "en": "In the {w475} runs what we call the power of the {w471}."
+ },
+ "s526:32": {
+  "src": "9160d8965a",
+  "en": "That is {w473}'s very power. It's the power that you use, as the {w477}."
+ },
+ "s526:33": {
+  "src": "120c96b7c5",
+  "en": "But by its nature, that power is too strong for a person to handle."
+ },
+ "s526:34": {
+  "src": "cd89df97e4",
+  "en": "As the {w477}, you especially are close to the flow of energy, and are easily influenced by it."
+ },
+ "s526:35": {
+  "src": "98b50ec9ef",
+  "en": "Now that {c23.k31} has raised his power, and the energy flows more strongly through the {w475}..."
+ },
+ "s526:36": {
+  "src": "ebab87b695",
+  "en": "But it's mostly gone now."
+ },
+ "s526:37": {
+  "src": "7d72aea96b",
+  "en": "I'm sorry for making you worry."
+ },
+ "s526:38": {
+  "src": "a92dfa6e81",
+  "en": "You're so pale. Please don't push yourself."
+ },
+ "s526:39": {
+  "src": "c96a884553",
+  "en": "Let's go back to {c23.k27}'s mansion."
+ },
+ "s526:40": {
+  "src": "8a6080cd65",
+  "en": "Yeah... Thank you. What about {c23.k31}...?"
+ },
+ "s526:41": {
+  "src": "64f9a49069",
+  "en": "I'll tell {c23.k31} that you've gone back to the mansion."
+ },
+ "s526:42": {
+  "src": "67cd990bf1",
+  "en": "First, you have to rest. Please take care of her, {c23.k26}."
+ },
+ "s526:43": {
+  "src": "cb97ed55a3",
+  "en": "{c36}{c18}(The flow of the {w475}... The power of the {w471}... My... power.)"
+ },
+ "s526:44": {
+  "src": "05902fb141",
+  "en": "{c36}{c18}(I always thought that {c23.k21} needed power.)"
+ },
+ "s526:45": {
+  "src": "ef407a666a",
+  "en": "{c36}{c18}(Is it the rise of my power that makes {c23.k21} suffer...?)"
+ },
+ "s526:46": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s526:47": {
+  "src": "57ec4b8761",
+  "en": "{c23.k21}, are you all right?"
+ },
+ "s526:48": {
+  "src": "7d147df684",
+  "en": "Yeah. I can't lose in a place like this. Let's fight once more!!"
+ }
+}

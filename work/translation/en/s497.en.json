@@ -1,0 +1,410 @@
+{
+ "s497:0": {
+  "src": "3935224dac",
+  "en": "It's morning..."
+ },
+ "s497:1": {
+  "src": "efe8e67211",
+  "en": "Lady Priestess, it is time. This way, please."
+ },
+ "s497:2": {
+  "src": "9df693e721",
+  "en": "... Yes."
+ },
+ "s497:4": {
+  "src": "cfa7374a52",
+  "en": "Have you heard? It seems that Lord Kurou has escaped. He must have nowhere to go."
+ },
+ "s497:6": {
+  "src": "afc7b2e0a0",
+  "en": "No, but Lord Kurou is the Onzoushi of the Genji, and won great merit in the war with the Heike."
+ },
+ "s497:7": {
+  "src": "aafc0907af",
+  "en": "If he gets away like this, there may be some who will hide him."
+ },
+ "s497:9": {
+  "src": "aaab953a87",
+  "en": "Shh... Do not say such things lightly. Do you not value your life?"
+ },
+ "s497:10": {
+  "src": "6894a67197",
+  "en": "Kurou..."
+ },
+ "s497:11": {
+  "src": "968771fe49",
+  "en": "(What a huge number of warriors and vassals...)"
+ },
+ "s497:12": {
+  "src": "989635117f",
+  "en": "(If all of these people move just as Yoritomo orders...)"
+ },
+ "s497:13": {
+  "src": "9b3c860a9a",
+  "en": "Is something the matter?"
+ },
+ "s497:14": {
+  "src": "0732eca700",
+  "en": "No..."
+ },
+ "s497:15": {
+  "src": "33807d5b6a",
+  "en": "(Even if Kurou gathered an army and attacked, he couldn't win against this.)"
+ },
+ "s497:16": {
+  "src": "c8f3c79595",
+  "en": "(All he can do is run somewhere far away... where Yoritomo can't reach him.)"
+ },
+ "s497:18": {
+  "src": "9ceaef6c69",
+  "en": "Is that the Priestess of the White Dragon, who fought alongside Lord Kurou?"
+ },
+ "s497:20": {
+  "src": "94cf63f4f5",
+  "en": "How pitiful. Lord Kurou and his retainers escaped, and yet..."
+ },
+ "s497:21": {
+  "src": "d14282091b",
+  "en": "If she does not dance as Lord Yoritomo wishes, that girl will lose her life, too."
+ },
+ "s497:22": {
+  "src": "5b140d591b",
+  "en": "Yoritomo..."
+ },
+ "s497:23": {
+  "src": "6be0059a07",
+  "en": "Do you hate me? But hatred alone cannot kill a man."
+ },
+ "s497:24": {
+  "src": "0015834953",
+  "en": "Even over life and death, only those with power can do as they please."
+ },
+ "s497:25": {
+  "src": "9756482e9b",
+  "en": "What an arrogant man you are."
+ },
+ "s497:26": {
+  "src": "8da5264dfc",
+  "en": "There's no way that everything will go as you want!"
+ },
+ "s497:27": {
+  "src": "9118451891",
+  "en": "Is that so? You will dance just as I wish."
+ },
+ "s497:28": {
+  "src": "580bc17a7a",
+  "en": "Even if you hate me, you do as I will."
+ },
+ "s497:29": {
+  "src": "3e3f791e61",
+  "en": "You can't have your way with what's inside people's hearts."
+ },
+ "s497:30": {
+  "src": "45e8bb2b36",
+  "en": "I have no need of hearts. Results are enough."
+ },
+ "s497:31": {
+  "src": "440d7aecc7",
+  "en": "(Kurou's been fighting for a man like this?)"
+ },
+ "s497:32": {
+  "src": "091b70536b",
+  "en": "(And suffering all this time...)"
+ },
+ "s497:33": {
+  "src": "b319d0d9a7",
+  "en": "I'll dance. But it isn't for you."
+ },
+ "s497:34": {
+  "src": "5fb2c9d7d2",
+  "en": "(This may be the last time that I dance.)"
+ },
+ "s497:35": {
+  "src": "3d367eb85d",
+  "en": "(If this is my last dance--)"
+ },
+ "s497:36": {
+  "src": "0fab72b0f9",
+  "en": "What is your dream? What do you want to do when you go back to your own world?"
+ },
+ "s497:37": {
+  "src": "15abadeec7",
+  "en": "(Even if I can never see {c23.k23} again...)"
+ },
+ "s497:38": {
+  "src": "5c6cab145d",
+  "en": "\"{w734}: where one trod through the white snow of the peaks, and was gone...\""
+ },
+ "s497:39": {
+  "src": "e21c57ec42",
+  "en": "It's about a terrible man, who left a woman behind and ran away by himself."
+ },
+ "s497:40": {
+  "src": "9239beb680",
+  "en": "(Kurou, running away isn't always terrible.)"
+ },
+ "s497:41": {
+  "src": "e02d04ff70",
+  "en": "(Not if there's someone who wants you to run far away, and live.)"
+ },
+ "s497:42": {
+  "src": "78fa84214b",
+  "en": "\"{w734}: where one trod through the white snow of the peaks\"..."
+ },
+ "s497:43": {
+  "src": "0bd691c65b",
+  "en": "\"and was gone... How I long for the tracks he left.\""
+ },
+ "s497:44": {
+  "src": "567606e06a",
+  "en": "(No one can change this feeling.)"
+ },
+ "s497:46": {
+  "src": "db02c5924c",
+  "en": "...!"
+ },
+ "s497:47": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s497:48": {
+  "src": "cc06fd6778",
+  "en": "\"As the spool of old turns, and turns again\"..."
+ },
+ "s497:49": {
+  "src": "0ea940ce45",
+  "en": "\"would that I could turn the past into now.\""
+ },
+ "s497:50": {
+  "src": "b15c278337",
+  "en": "(Even if we can't be together anymore, as we were in the past...)"
+ },
+ "s497:51": {
+  "src": "ecbf7a4b94",
+  "en": "(--Live!)"
+ },
+ "s497:53": {
+  "src": "0d9b30e535",
+  "en": "...That song just now..."
+ },
+ "s497:54": {
+  "src": "b7e26400e4",
+  "en": "I ordered you to dance to call down {w473}'s blessing on {w47}."
+ },
+ "s497:55": {
+  "src": "cc500cd9d8",
+  "en": "And you sing of your love for {c23.k23}, a rebel, for all to hear?"
+ },
+ "s497:56": {
+  "src": "4d8dfa8388",
+  "en": "How foolish. You cannot fail to know what will become of you."
+ },
+ "s497:57": {
+  "src": "cf550ca644",
+  "en": "Whatever you say, there's no other song that I'd dance to."
+ },
+ "s497:58": {
+  "src": "f1ea17653d",
+  "en": "Do you want to defy me that much? Then pay the price for it."
+ },
+ "s497:59": {
+  "src": "1892afcc58",
+  "en": "(Maybe I'm doing something stupid.)"
+ },
+ "s497:60": {
+  "src": "66df6c85a8",
+  "en": "(But even so, I...)"
+ },
+ "s497:61": {
+  "src": "7a974ee354",
+  "en": "Cut {c23.k21} down!"
+ },
+ "s497:62": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s497:63": {
+  "src": "9b1a473959",
+  "en": "Wait, brother!"
+ },
+ "s497:65": {
+  "src": "db02c5924c",
+  "en": "...!"
+ },
+ "s497:66": {
+  "src": "4e669dbb2f",
+  "en": "...Kurou."
+ },
+ "s497:67": {
+  "src": "66ae11e5dd",
+  "en": "No..."
+ },
+ "s497:68": {
+  "src": "922e640186",
+  "en": "I am {w2}. I have come for the {w476}."
+ },
+ "s497:70": {
+  "src": "d9403fd2d9",
+  "en": "Lord Kurou..."
+ },
+ "s497:72": {
+  "src": "f4ff4eced6",
+  "en": "Impossible... All alone--?"
+ },
+ "s497:73": {
+  "src": "2178d34357",
+  "en": "Make way!"
+ },
+ "s497:75": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s497:76": {
+  "src": "94afaa590e",
+  "en": "Brother, she is--"
+ },
+ "s497:77": {
+  "src": "f658c9b50d",
+  "en": "my betrothed."
+ },
+ "s497:78": {
+  "src": "9d7809caa1",
+  "en": "{c23.k23}, so you came after all."
+ },
+ "s497:79": {
+  "src": "5b593d87bb",
+  "en": "You are too soft. You are a useless piece in the land that I will make."
+ },
+ "s497:80": {
+  "src": "70905f09de",
+  "en": "{c18}...It's a strange thing. I was afraid of hearing you say that, brother."
+ },
+ "s497:81": {
+  "src": "f55c766f80",
+  "en": "{c19}And yet now, I can take it with such a quiet heart."
+ },
+ "s497:82": {
+  "src": "e2f851609b",
+  "en": "It must mean that I am no longer one of the {w245}."
+ },
+ "s497:83": {
+  "src": "76dbbb0275",
+  "en": "I have no intention of taking this land from you."
+ },
+ "s497:84": {
+  "src": "5056229414",
+  "en": "But I will have my betrothed back."
+ },
+ "s497:85": {
+  "src": "b60aae3ca1",
+  "en": "{c23.k23}, why did you come? You knew that it was dangerous!"
+ },
+ "s497:86": {
+  "src": "1893747a39",
+  "en": "You should've left me, and run away. Do you want to die?!"
+ },
+ "s497:87": {
+  "src": "2b664a346b",
+  "en": "Didn't you want me to come?"
+ },
+ "s497:88": {
+  "src": "9aa968cddd",
+  "en": "No... Of course I did!"
+ },
+ "s497:89": {
+  "src": "388a6d9658",
+  "en": "Then that's fine."
+ },
+ "s497:90": {
+  "src": "f789000fe6",
+  "en": "Will you trust me with your life?"
+ },
+ "s497:91": {
+  "src": "343c105131",
+  "en": "...Yes!"
+ },
+ "s497:92": {
+  "src": "fa523f88b9",
+  "en": "Huh...! {c23.k23}...?!"
+ },
+ "s497:93": {
+  "src": "cf210044fd",
+  "en": "Hold on tight."
+ },
+ "s497:94": {
+  "src": "1983dc8793",
+  "en": "Whoa...!"
+ },
+ "s497:96": {
+  "src": "63150e8ef1",
+  "en": "What...?!"
+ },
+ "s497:97": {
+  "src": "f25c169581",
+  "en": "H-He jumped over them? Over all those people?!"
+ },
+ "s497:98": {
+  "src": "943c43d39a",
+  "en": "Let's go."
+ },
+ "s497:99": {
+  "src": "a623c11453",
+  "en": "Kurou!"
+ },
+ "s497:101": {
+  "src": "38e4f53def",
+  "en": "To think that he would leap over our heads-- After them! Do not let them escape!"
+ },
+ "s497:102": {
+  "src": "9fa6abcda9",
+  "en": "{c23.k23}, was it really all right to say that you're not one of the {w245}?"
+ },
+ "s497:103": {
+  "src": "71035ee714",
+  "en": "If I was going to regret it, I wouldn't have said it in the first place."
+ },
+ "s497:104": {
+  "src": "0b1bd39d5d",
+  "en": "What matters most to me now is you."
+ },
+ "s497:105": {
+  "src": "44f3aaf909",
+  "en": "{c23.k23}..."
+ },
+ "s497:106": {
+  "src": "89249ce075",
+  "en": "Shh... Be quiet..."
+ },
+ "s497:108": {
+  "src": "3a1c2f1549",
+  "en": "Have you heard?"
+ },
+ "s497:109": {
+  "src": "1d9dfa7047",
+  "en": "It seems that someone shot arrows at us from behind Tsurugaoka Hachiman."
+ },
+ "s497:111": {
+  "src": "a80f9c2dc3",
+  "en": "It may be an uprising of warriors who admire {w370}."
+ },
+ "s497:112": {
+  "src": "78991efcd3",
+  "en": "We must send men to guard the key points, too..."
+ },
+ "s497:113": {
+  "src": "38ed0ccf67",
+  "en": "There's no time to talk. We're leaving {w47} right away."
+ },
+ "s497:114": {
+  "src": "743755acad",
+  "en": "If we can escape to the north through {w81}, we'll manage somehow."
+ },
+ "s497:115": {
+  "src": "0838fe54af",
+  "en": "Listen, head only for {w81}."
+ },
+ "s497:116": {
+  "src": "e25d994d40",
+  "en": "Let's go to {w81}. If we get out of {w47} from there, we're free."
+ }
+}

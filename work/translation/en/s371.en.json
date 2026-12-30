@@ -1,0 +1,130 @@
+{
+ "s371:0": {
+  "src": "81a57b46ae",
+  "en": "Cut-in 00, horizontal, top"
+ },
+ "s371:1": {
+  "src": "f836027dce",
+  "en": "Cut-in 00, ST_DEL"
+ },
+ "s371:2": {
+  "src": "9d36bebb39",
+  "en": "Cut-in 00, horizontal, middle"
+ },
+ "s371:3": {
+  "src": "ab2105a99f",
+  "en": "Cut-in 00, horizontal, bottom"
+ },
+ "s371:4": {
+  "src": "1861dbef48",
+  "en": "Cut-in 06, vertical, left"
+ },
+ "s371:5": {
+  "src": "71e1491705",
+  "en": "Cut-in 06, ST_DEL"
+ },
+ "s371:6": {
+  "src": "b880a2f1b4",
+  "en": "Cut-in 06, vertical, middle"
+ },
+ "s371:7": {
+  "src": "57eea87450",
+  "en": "Cut-in 06, vertical, right"
+ },
+ "s371:8": {
+  "src": "4f2588b702",
+  "en": "Cut-in 06, vertical, far left"
+ },
+ "s371:9": {
+  "src": "bd36d7c8db",
+  "en": "Cut-in 06, vertical, far right"
+ },
+ "s371:10": {
+  "src": "81a57b46ae",
+  "en": "Cut-in 00, horizontal, top"
+ },
+ "s371:11": {
+  "src": "f836027dce",
+  "en": "Cut-in 00, ST_DEL"
+ },
+ "s371:12": {
+  "src": "9d36bebb39",
+  "en": "Cut-in 00, horizontal, middle"
+ },
+ "s371:13": {
+  "src": "ab2105a99f",
+  "en": "Cut-in 00, horizontal, bottom"
+ },
+ "s371:14": {
+  "src": "1861dbef48",
+  "en": "Cut-in 06, vertical, left"
+ },
+ "s371:15": {
+  "src": "71e1491705",
+  "en": "Cut-in 06, ST_DEL"
+ },
+ "s371:16": {
+  "src": "b880a2f1b4",
+  "en": "Cut-in 06, vertical, middle"
+ },
+ "s371:17": {
+  "src": "57eea87450",
+  "en": "Cut-in 06, vertical, right"
+ },
+ "s371:18": {
+  "src": "4f2588b702",
+  "en": "Cut-in 06, vertical, far left"
+ },
+ "s371:19": {
+  "src": "bd36d7c8db",
+  "en": "Cut-in 06, vertical, far right"
+ },
+ "s371:20": {
+  "src": "beb2492530",
+  "en": "{c23.k23} was impressed just now."
+ },
+ "s371:21": {
+  "src": "1a37c72bd1",
+  "en": "He said that you say some pretty sharp things, {c23.k22}."
+ },
+ "s371:22": {
+  "src": "6f284483c5",
+  "en": "It just came to me. I didn't mean to butt in on the war council, but I couldn't help it."
+ },
+ "s371:23": {
+  "src": "4bef5ad92d",
+  "en": "It's amazing that it came to you. That's just like you, {c23.k22}."
+ },
+ "s371:24": {
+  "src": "3064ac1c3a",
+  "en": "You've always been like that. You'd just say something, and it'd be right on the mark."
+ },
+ "s371:25": {
+  "src": "7afd8fbb98",
+  "en": "I guess you get flashes of insight."
+ },
+ "s371:26": {
+  "src": "918e25f885",
+  "en": "You won't get anything out of me by flattering me."
+ },
+ "s371:27": {
+  "src": "70f1c001f3",
+  "en": "You saw through me."
+ },
+ "s371:28": {
+  "src": "faf100c250",
+  "en": "But I really do think so."
+ },
+ "s371:29": {
+  "src": "55e0c2b01d",
+  "en": "You're smart, {c23.k22}, and you make up your mind fast. You'd make a good general."
+ },
+ "s371:30": {
+  "src": "f48b32cbf3",
+  "en": "A general, huh...?"
+ },
+ "s371:31": {
+  "src": "eb594d2b26",
+  "en": "Well, I'm happy to be praised, whatever it's for. Thanks."
+ }
+}

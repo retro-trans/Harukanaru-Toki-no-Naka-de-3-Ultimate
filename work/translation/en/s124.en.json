@@ -1,0 +1,289 @@
+{
+ "s124:0": {
+  "src": "bd365046b7",
+  "en": "So this is {w97}. Wow, it's packed with ships."
+ },
+ "s124:1": {
+  "src": "88e15aaad0",
+  "en": "Suspicious characters! Who goes there?!"
+ },
+ "s124:2": {
+  "src": "fb0118f7e4",
+  "en": "Whoa!!"
+ },
+ "s124:3": {
+  "src": "85d2d6ff4a",
+  "en": "...Phew, I didn't know they kept such a close watch."
+ },
+ "s124:4": {
+  "src": "a8517857bb",
+  "en": "That's the {w244}'s naval port for you. I've never seen so many warships at once."
+ },
+ "s124:5": {
+  "src": "f48bba312a",
+  "en": "I'm about to show you princesses something even more amazing."
+ },
+ "s124:6": {
+  "src": "4f86a27ec6",
+  "en": "...Now then."
+ },
+ "s124:7": {
+  "src": "3d2133aef5",
+  "en": "{w252}, we've been waiting for you."
+ },
+ "s124:8": {
+  "src": "dd54028cd0",
+  "en": "We've brought the kusouzu from {w372}, just like you said."
+ },
+ "s124:9": {
+  "src": "529e6fd6bc",
+  "en": "...\"Kusouzu\"? {w372} is what we'd call Niigata, right?"
+ },
+ "s124:10": {
+  "src": "78289cdc70",
+  "en": "--Could that be crude oil?"
+ },
+ "s124:11": {
+  "src": "b86ae631bc",
+  "en": "You know about kusouzu? You're very learned, {c23.k26}."
+ },
+ "s124:12": {
+  "src": "de49af0906",
+  "en": "--So, you've skimmed off the clear part already, haven't you?"
+ },
+ "s124:13": {
+  "src": "b4c9a148b1",
+  "en": "'Course we have. It's all set."
+ },
+ "s124:14": {
+  "src": "b84b2434f8",
+  "en": "Good. Then do it the way we planned."
+ },
+ "s124:15": {
+  "src": "ff153411d6",
+  "en": "Be very careful how you handle it."
+ },
+ "s124:16": {
+  "src": "2bab03c2b4",
+  "en": "Don't you ever let fire near it."
+ },
+ "s124:17": {
+  "src": "956893ea05",
+  "en": "You got it!"
+ },
+ "s124:18": {
+  "src": "73808396b2",
+  "en": "All right, everybody, let's lie low for a while until night comes."
+ },
+ "s124:19": {
+  "src": "eedbf61dfa",
+  "en": "--And with that, shall we go somewhere nobody will see us, {c23.k21}?"
+ },
+ "s124:20": {
+  "src": "d8a19dfdb3",
+  "en": "What? Um..."
+ },
+ "s124:21": {
+  "src": "b5c001f3ac",
+  "en": "No, {c23.k24}. It is not good to split up."
+ },
+ "s124:22": {
+  "src": "6c3c145bfe",
+  "en": "Mm, this place is by no means safe. It would be best for us all to stay together."
+ },
+ "s124:23": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s124:24": {
+  "src": "0db8cac4e2",
+  "en": "...Well, fine."
+ },
+ "s124:25": {
+  "src": "28fb4acbc9",
+  "en": "Did you manage to slip a crow in with the {w244}?"
+ },
+ "s124:26": {
+  "src": "cf721ec484",
+  "en": "Yes, sir. There's plenty of folk here on the {w732} who are with {w48}."
+ },
+ "s124:27": {
+  "src": "511c353b8d",
+  "en": "With their help, slipping a crow in is no trouble at all."
+ },
+ "s124:28": {
+  "src": "c0b9cab835",
+  "en": "Then get in touch with them for me."
+ },
+ "s124:29": {
+  "src": "674d8b9279",
+  "en": "You got it."
+ },
+ "s124:30": {
+  "src": "f398a56bf9",
+  "en": "{w252}, word from the crows. They say a fleet loaded with {w326} leaves {w97} tonight."
+ },
+ "s124:31": {
+  "src": "3211a4eacd",
+  "en": "Huh, that's nice. Shall we help ourselves to that fleet, {w326} and all?"
+ },
+ "s124:32": {
+  "src": "73808396b2",
+  "en": "All right, everybody, let's lie low for a while until night comes."
+ },
+ "s124:34": {
+  "src": "ad5ef19dd1",
+  "en": "Loading's done, sir!"
+ },
+ "s124:35": {
+  "src": "1f2fea6fb7",
+  "en": "Good. They're running short of {w326} in {w53}, so see that you get it there."
+ },
+ "s124:37": {
+  "src": "6bf22f57dd",
+  "en": "You can't fight a war on an empty stomach, sir."
+ },
+ "s124:38": {
+  "src": "59f6e02470",
+  "en": "Well, well, you've really loaded her up, haven't you?"
+ },
+ "s124:39": {
+  "src": "b8a09e80c2",
+  "en": "Heh, if you're going to steal a ship, it's best to take one full of treasure."
+ },
+ "s124:40": {
+  "src": "7569c432bf",
+  "en": "Wh-Who are you people?!"
+ },
+ "s124:41": {
+  "src": "6c4371409b",
+  "en": "How about you hand over that ship to us, {w326} and all?"
+ },
+ "s124:42": {
+  "src": "0162e89ea0",
+  "en": "If you resist, we won't go easy on you."
+ },
+ "s124:43": {
+  "src": "03fe9253fa",
+  "en": "(I-Is this robbery, or... are we just plain pirates?)"
+ },
+ "s124:44": {
+  "src": "68fe160ffd",
+  "en": "Ngh, we can't let you take the ships...!"
+ },
+ "s124:46": {
+  "src": "f0ebc87c0c",
+  "en": "We'll handle things here, sir. Please, get away!"
+ },
+ "s124:47": {
+  "src": "60164eb5d2",
+  "en": "I'm sorry. I leave it to you!"
+ },
+ "s124:48": {
+  "src": "6515aa94d4",
+  "en": "(There are still enemies left...)"
+ },
+ "s124:49": {
+  "src": "3c5bf49940",
+  "en": "Huh, you've got the {w244} foot soldier act down pat."
+ },
+ "s124:50": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s124:52": {
+  "src": "3c8cb8f50f",
+  "en": "It's been a while, {w252}!"
+ },
+ "s124:54": {
+  "src": "89ea5e3296",
+  "en": "It's an honor to be praised by you!"
+ },
+ "s124:55": {
+  "src": "6df58ede2f",
+  "en": "These are youngsters from {w48} that we slipped in with the {w244}."
+ },
+ "s124:57": {
+  "src": "36196d7479",
+  "en": "Pleased to meet you, sis!"
+ },
+ "s124:58": {
+  "src": "258df17e09",
+  "en": "P-Pleased to meet you..."
+ },
+ "s124:60": {
+  "src": "4fb0ade8c1",
+  "en": "Hey, she's not \"sis.\" She's the Lady {w479}. Lady {w479}, got it?"
+ },
+ "s124:61": {
+  "src": "2e116f4045",
+  "en": "Well, the {w244} are out of our way now-- so let's hurry and set sail."
+ },
+ "s124:62": {
+  "src": "c6da9d3f48",
+  "en": "And so we took over the {w244} fleet, {w326} and all."
+ },
+ "s124:63": {
+  "src": "ce172ad66f",
+  "en": "We were all in high spirits, thinking that our counterattack was about to begin, but--"
+ },
+ "s124:64": {
+  "src": "615fb1efc6",
+  "en": "when we reached the port of {w399}, home of the {w382}, unexpected news was waiting for us."
+ },
+ "s124:65": {
+  "src": "2d3700b748",
+  "en": "{c23.k23}, a letter's come from {c23.k34} in {w47}."
+ },
+ "s124:66": {
+  "src": "2016b6ed21",
+  "en": "From {c23.k34}? Show me."
+ },
+ "s124:67": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s124:68": {
+  "src": "f0b3cca5b8",
+  "en": "...What a surprise."
+ },
+ "s124:69": {
+  "src": "6b13f9bdaa",
+  "en": "What's wrong?"
+ },
+ "s124:70": {
+  "src": "c0b0100391",
+  "en": "It seems that {c23.k34} means to make peace with the {w244}.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s124:71": {
+  "src": "14c7a1a2ab",
+  "en": "It says that {c23.k35} will come to the capital as {c23.k34}'s {w266}."
+ },
+ "s124:72": {
+  "src": "104d729548",
+  "en": "Huh? Then you don't need {w48}'s help, do you?"
+ },
+ "s124:73": {
+  "src": "f38338306b",
+  "en": "It's a good thing that they're holding {w259}, but..."
+ },
+ "s124:74": {
+  "src": "0ef011d068",
+  "en": "(I think these {w259} were...)"
+ },
+ "s124:75": {
+  "src": "fe203f5395",
+  "en": "You think there's something fishy about it too, don't you?"
+ },
+ "s124:76": {
+  "src": "f0075ac6d9",
+  "en": "I think it'd be better to go back to {w46} for now."
+ },
+ "s124:77": {
+  "src": "440a9009b2",
+  "en": "In the meantime, the {w382} will look after this fleet. Come on, let's hurry to {w46}."
+ }
+}

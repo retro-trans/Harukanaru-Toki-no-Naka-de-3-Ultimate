@@ -1,0 +1,314 @@
+{
+ "s023:0": {
+  "src": "b66b3f81cc",
+  "en": "Can I come with you?"
+ },
+ "s023:1": {
+  "src": "79d4d9dc2c",
+  "en": "Is it rude to pry? We'll go on ahead."
+ },
+ "s023:2": {
+  "src": "806a249296",
+  "en": "Then you might as well not do anything in the first place."
+ },
+ "s023:3": {
+  "src": "4691da3409",
+  "en": "That's not true."
+ },
+ "s023:4": {
+  "src": "88bd2cb456",
+  "en": "What if you tried to find some other way?"
+ },
+ "s023:5": {
+  "src": "d2b5d066bd",
+  "en": "Ugh, how dreadful, how dreadful. The place has gone utterly to ruin."
+ },
+ "s023:6": {
+  "src": "aade5528fb",
+  "en": "If I stayed in a place like this, I should go to ruin myself."
+ },
+ "s023:7": {
+  "src": "cbb1b14bc8",
+  "en": "This seems to be one of the rougher parts of {w46}."
+ },
+ "s023:8": {
+  "src": "14b49c7f37",
+  "en": "...Would you all go on ahead without me?"
+ },
+ "s023:9": {
+  "src": "cd2b54b605",
+  "en": "I have a small matter to see to. I'll catch up with you soon."
+ },
+ "s023:10": {
+  "src": "4b9c2e5603",
+  "en": "I wonder what he could have to do in a place like this."
+ },
+ "s023:11": {
+  "src": "12af5c1e4c",
+  "en": "I don't mind."
+ },
+ "s023:12": {
+  "src": "b2e16cae2b",
+  "en": "It may not be interesting in the least, but..."
+ },
+ "s023:13": {
+  "src": "4dd8c6a6e6",
+  "en": "If you'd like to, will you come with me?"
+ },
+ "s023:14": {
+  "src": "59996f5eaa",
+  "en": "Y-You're... Master Benkei!"
+ },
+ "s023:15": {
+  "src": "f7967dbd7b",
+  "en": "It's been a long time. Is your leg any better?"
+ },
+ "s023:16": {
+  "src": "f0792a0255",
+  "en": "Oh, yes, yes. Thanks to you, Master Benkei, it's completely healed."
+ },
+ "s023:17": {
+  "src": "26c9940f5e",
+  "en": "When did you come back to us...?"
+ },
+ "s023:18": {
+  "src": "16c923e40d",
+  "en": "I'm sorry to say I can't stay long."
+ },
+ "s023:19": {
+  "src": "6d97b9a142",
+  "en": "Since I was in {w46}, I thought I would leave some medicine with you."
+ },
+ "s023:20": {
+  "src": "2495483598",
+  "en": "Is my old hut still here?"
+ },
+ "s023:21": {
+  "src": "338576aec4",
+  "en": "Yes. We all believed you'd come back to us, so we've been keeping it in repair."
+ },
+ "s023:22": {
+  "src": "d77b56f9d3",
+  "en": "Thank you. I look forward to seeing how you've mended it."
+ },
+ "s023:23": {
+  "src": "018a093a07",
+  "en": "In a hut on the {w411}, {c23.k25} began to see the sick and injured and hand out medicine."
+ },
+ "s023:24": {
+  "src": "87109f91fd",
+  "en": "People who heard the news soon gathered, and all the medicine {c23.k25} had with him was gone in no time."
+ },
+ "s023:25": {
+  "src": "2261cad5bd",
+  "en": "Even so, the people who knew {c23.k25} stayed in the hut and talked about all sorts of things."
+ },
+ "s023:26": {
+  "src": "dd437fdfad",
+  "en": "Listening to them, I learned that {c23.k25} used to be a doctor in this hut, and that he left {w46} after the war began."
+ },
+ "s023:27": {
+  "src": "1772db3aa7",
+  "en": "Thank you for today. It was selfish of me to keep you here so long."
+ },
+ "s023:28": {
+  "src": "aa93a1eae8",
+  "en": "It wasn't selfish at all..."
+ },
+ "s023:29": {
+  "src": "75c5cb6150",
+  "en": "And I couldn't really do much to help. Wasn't I just in the way?"
+ },
+ "s023:30": {
+  "src": "6a0bb7a89b",
+  "en": "I would never think you were in the way."
+ },
+ "s023:31": {
+  "src": "e1980c0452",
+  "en": "It was a help to have you there. For me, and for everyone."
+ },
+ "s023:32": {
+  "src": "e6db8385e2",
+  "en": "A charming young lady's smile gives people the will to live."
+ },
+ "s023:33": {
+  "src": "e5f070a5b2",
+  "en": "It's a better cure than any medicine."
+ },
+ "s023:34": {
+  "src": "73bbe8b18c",
+  "en": "Y-You think so...?"
+ },
+ "s023:35": {
+  "src": "15fdf73821",
+  "en": "My medicine is no more than a single drop in the {w412}."
+ },
+ "s023:36": {
+  "src": "a71470a7f5",
+  "en": "Against all the people who need help, it's far too powerless."
+ },
+ "s023:37": {
+  "src": "4cd41541fb",
+  "en": "You think giving out medicine is powerless...?"
+ },
+ "s023:38": {
+  "src": "ac4de0c3b7",
+  "en": "Heh. Perhaps you're right."
+ },
+ "s023:39": {
+  "src": "0044d98435",
+  "en": "But it's because I tried that I was able to learn how powerless I am."
+ },
+ "s023:40": {
+  "src": "98c3386d8a",
+  "en": "Still, as things are now, it's as you say. There's no meaning in it."
+ },
+ "s023:41": {
+  "src": "77aeb018c2",
+  "en": "It would end as nothing more than my own self-satisfaction."
+ },
+ "s023:42": {
+  "src": "0f162bde4d",
+  "en": "Those people were grateful to you, {c23.k25}."
+ },
+ "s023:43": {
+  "src": "6d9ee9a94c",
+  "en": "No matter how few people you can save... it isn't a waste. It just isn't."
+ },
+ "s023:44": {
+  "src": "c4d3ed8553",
+  "en": "...Yes. You're right. That is exactly why I can't stop."
+ },
+ "s023:45": {
+  "src": "2054f99124",
+  "en": "And yet... that alone hardly changes the outcome at all."
+ },
+ "s023:46": {
+  "src": "9e3b8f813a",
+  "en": "Unless the cause is properly dealt with..."
+ },
+ "s023:47": {
+  "src": "a2856dd60a",
+  "en": "Yes. I've been thinking about that, too."
+ },
+ "s023:48": {
+  "src": "e096774a0b",
+  "en": "There certainly are people who are saved by handing out medicine."
+ },
+ "s023:49": {
+  "src": "cf29cedefd",
+  "en": "But they are only a tiny handful of those who are suffering in {w46} and in this country."
+ },
+ "s023:50": {
+  "src": "5df6746f88",
+  "en": "If this is to be more than self-satisfaction, I need another way."
+ },
+ "s023:51": {
+  "src": "769f5dab44",
+  "en": "This neighborhood has changed a great deal, too."
+ },
+ "s023:52": {
+  "src": "203c225e09",
+  "en": "It was humble in the old days, but it was full of life."
+ },
+ "s023:53": {
+  "src": "688e6f4990",
+  "en": "Full of life? Here...? I can't imagine it from the way it looks now."
+ },
+ "s023:54": {
+  "src": "ae045b0cf5",
+  "en": "I suppose this, too, is because {w46} has lost {w473}'s protection."
+ },
+ "s023:55": {
+  "src": "81331ff0e7",
+  "en": "Is {w46} falling apart because {c23.k31} lost their power?"
+ },
+ "s023:56": {
+  "src": "0241d739fc",
+  "en": "If I gather {w473}'s power, will things go back to the way they were?"
+ },
+ "s023:57": {
+  "src": "b262b11b02",
+  "en": "I would like to say yes, but it's not quite that simple."
+ },
+ "s023:58": {
+  "src": "304fea6e59",
+  "en": "The one who once protected {w46} was a god called {w474}."
+ },
+ "s023:59": {
+  "src": "7107ffaa63",
+  "en": "Not {w10} alone, but a dragon possessing both sides of {w320}."
+ },
+ "s023:60": {
+  "src": "5b8bf7e0d4",
+  "en": "The previous {w476} restored {w474}'s harmony."
+ },
+ "s023:61": {
+  "src": "87de488b8b",
+  "en": "Then she wished for the god to watch over this human realm, over {w46}-- over the world."
+ },
+ "s023:62": {
+  "src": "f4e27e6c83",
+  "en": "Motion and stillness, light and darkness."
+ },
+ "s023:63": {
+  "src": "79a1c5939b",
+  "en": "{w474} is the {w320} that shape the world, intertwined and in harmony."
+ },
+ "s023:64": {
+  "src": "a353b21406",
+  "en": "One side of {w474} is {w10}."
+ },
+ "s023:65": {
+  "src": "f4a761f4d0",
+  "en": "The opposite side is the {w473} called {w25}."
+ },
+ "s023:66": {
+  "src": "95e4a31625",
+  "en": "Now {w10} and {w25} exist apart from each other."
+ },
+ "s023:67": {
+  "src": "b050907d34",
+  "en": "That itself is proof that the harmony has been broken and {w474} has been lost."
+ },
+ "s023:68": {
+  "src": "680c61cc85",
+  "en": "Protected by {w474}-- by {w473} made whole-- {w46} flourished for centuries."
+ },
+ "s023:69": {
+  "src": "e324ad1611",
+  "en": "But now that it has lost that protection, it may slowly fall into decay."
+ },
+ "s023:70": {
+  "src": "59ad8dc9ff",
+  "en": "This capital, falling into decay..."
+ },
+ "s023:71": {
+  "src": "b891cf47a2",
+  "en": "To keep that from happening, we must do everything we can."
+ },
+ "s023:72": {
+  "src": "2e5316d96c",
+  "en": "The lost {w474} must once again be..."
+ },
+ "s023:73": {
+  "src": "0f072c9ac6",
+  "en": "Benkei..."
+ },
+ "s023:74": {
+  "src": "fdc3e51c01",
+  "en": "I'm sorry. I've taken up a great deal of your time."
+ },
+ "s023:75": {
+  "src": "64447ec361",
+  "en": "We should be on our way."
+ },
+ "s023:76": {
+  "src": "cca4eaa425",
+  "en": "Yes, I really will catch up with you soon."
+ },
+ "s023:77": {
+  "src": "339c785fc2",
+  "en": "I'm sorry for being so selfish."
+ }
+}

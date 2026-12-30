@@ -1,0 +1,38 @@
+{
+ "s211:0": {
+  "src": "b95f3fd55d",
+  "en": "It's awfully quiet."
+ },
+ "s211:1": {
+  "src": "c44be0a0ba",
+  "en": "Yes, there is no sign of anyone at all..."
+ },
+ "s211:2": {
+  "src": "5e28e14bf4",
+  "en": "It looks like they've made complete fools of us."
+ },
+ "s211:3": {
+  "src": "97d87926fe",
+  "en": "The {w244} took the emperor and ran a long time ago."
+ },
+ "s211:4": {
+  "src": "d28c47eaec",
+  "en": "No! Where did the {w244} go?"
+ },
+ "s211:5": {
+  "src": "02b4b5fe9c",
+  "en": "{w123}, I guess. The only way out of here is by ship."
+ },
+ "s211:6": {
+  "src": "cd1748b114",
+  "en": "The {w263} should be there, too."
+ },
+ "s211:7": {
+  "src": "20a58957f4",
+  "en": "Okay, {w123}. Let's hurry."
+ },
+ "s211:8": {
+  "src": "cd39d830d4",
+  "en": "Let's hurry to {w123}."
+ }
+}

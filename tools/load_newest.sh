@@ -1,0 +1,3 @@
+#!/bin/bash
+# start the project emulator and load the newest save. usage: load_newest.sh OUT.png STEP...
+cd "$(dirname "$0")/.."; py -3.11 tools/emu.py start; timeout 58 py -3.11 tools/emu.py intro menu && timeout 100 py -3.11 tools/emu.py play "$1" circle wait:6 circle right circle wait:8 circle wait:3 "${@:2}"

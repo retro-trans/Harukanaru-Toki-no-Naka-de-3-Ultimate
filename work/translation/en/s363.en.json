@@ -1,0 +1,586 @@
+{
+ "s363:0": {
+  "src": "afcf29cf77",
+  "en": "Did you want to see me, too, {c23.k22}?"
+ },
+ "s363:1": {
+  "src": "069eba94d1",
+  "en": "I'm glad. It must be thanks to the {w230}."
+ },
+ "s363:2": {
+  "src": "9ae9309d76",
+  "en": "{c23.k22}, you don't look happy. Didn't you want to see me?"
+ },
+ "s363:3": {
+  "src": "4a78b9294d",
+  "en": "I'll be waiting, always. For you, {c23.k22}."
+ },
+ "s363:4": {
+  "src": "0c8e18c411",
+  "en": "Let's make a promise. That we'll come here again."
+ },
+ "s363:5": {
+  "src": "7feb7e3db3",
+  "en": "(I can't make a promise...)"
+ },
+ "s363:6": {
+  "src": "0c8e18c411",
+  "en": "Let's make a promise. That we'll come here again."
+ },
+ "s363:7": {
+  "src": "7feb7e3db3",
+  "en": "(I can't make a promise...)"
+ },
+ "s363:8": {
+  "src": "3cce359fae",
+  "en": "But I don't even know where {c23.k22} is now."
+ },
+ "s363:9": {
+  "src": "419ba0ac93",
+  "en": "At such an important time, too..."
+ },
+ "s363:10": {
+  "src": "2e1fdf2272",
+  "en": "Maybe... I'll never see {c23.k22} again."
+ },
+ "s363:11": {
+  "src": "8cfc35944d",
+  "en": "In this world, {c23.k22} and I have ended up so far apart... That's how it feels."
+ },
+ "s363:12": {
+  "src": "4169d48a08",
+  "en": "I wonder where he is now. What is he doing?"
+ },
+ "s363:13": {
+  "src": "9f8befc995",
+  "en": "...I'm sure that he's with the people of the {w244}."
+ },
+ "s363:14": {
+  "src": "f4919e8b46",
+  "en": "{c23.k22} decided that he won't abandon the people of the {w244}, after all."
+ },
+ "s363:15": {
+  "src": "a7c409165b",
+  "en": "That's the kind of person {c23.k22} is... I'm sure he won't give up, or throw it all away."
+ },
+ "s363:16": {
+  "src": "9b6851e74e",
+  "en": "However much I think of him, right now... I can't see him."
+ },
+ "s363:17": {
+  "src": "70e12979aa",
+  "en": "...I don't know. I know that he's in this same world, and yet..."
+ },
+ "s363:18": {
+  "src": "fe45fd053c",
+  "en": "I don't know where he is, or if I'll see him again... I don't even know that."
+ },
+ "s363:19": {
+  "src": "dd3368c6d9",
+  "en": "I want to see him... But {c23.k22} isn't here."
+ },
+ "s363:20": {
+  "src": "0a206cdc97",
+  "en": "The moon's so beautiful, and I can't even see the one I want to see..."
+ },
+ "s363:21": {
+  "src": "71678569f0",
+  "en": "(The moon... A night with a full moon...?)"
+ },
+ "s363:22": {
+  "src": "20dd62aa2f",
+  "en": "That's right, maybe I can see him in a dream tonight, too."
+ },
+ "s363:23": {
+  "src": "ff744ed947",
+  "en": "When I met {c23.k22} in my dreams, the moon was always full..."
+ },
+ "s363:24": {
+  "src": "cb33369a88",
+  "en": "It couldn't be... could it?"
+ },
+ "s363:25": {
+  "src": "4c781a68ab",
+  "en": "Just because the moon's full, it doesn't mean that I can see him in a dream."
+ },
+ "s363:26": {
+  "src": "af40402d66",
+  "en": "...But no one's said that I can't see him, either."
+ },
+ "s363:27": {
+  "src": "1e410c7ac2",
+  "en": "I wonder if I can see him... Or if I can't."
+ },
+ "s363:28": {
+  "src": "995e98867c",
+  "en": "I hope that this sound will let me dream of {c23.k22}."
+ },
+ "s363:29": {
+  "src": "7dc94032d8",
+  "en": "I hope that this sound will take me to where {c23.k22} is..."
+ },
+ "s363:30": {
+  "src": "8bc0206bed",
+  "en": "If... you want to see me, too, {c23.k22}--"
+ },
+ "s363:31": {
+  "src": "0d9aef7c33",
+  "en": "{c23.k36}... ...There's no other way. I can't wait any longer."
+ },
+ "s363:32": {
+  "src": "74c8144d8b",
+  "en": "Whatever I do, it'll be close..."
+ },
+ "s363:33": {
+  "src": "641f4cef40",
+  "en": "{c23.k22}...?"
+ },
+ "s363:34": {
+  "src": "291f40218d",
+  "en": "{c23.k21}... To think that I'd meet you in a dream, on a day like this..."
+ },
+ "s363:35": {
+  "src": "6035ea9a16",
+  "en": "(I got to see him again... {c23.k22}...)"
+ },
+ "s363:36": {
+  "src": "2b791a8a2b",
+  "en": "Who knows...? Sorry, but I had no time for that just now."
+ },
+ "s363:37": {
+  "src": "78fe8da68a",
+  "en": "Did you want to see me?"
+ },
+ "s363:38": {
+  "src": "2cfa62e559",
+  "en": "Of course I did. Geez, you're so heartless."
+ },
+ "s363:39": {
+  "src": "0a468106f1",
+  "en": "I see. You're right. Sorry."
+ },
+ "s363:40": {
+  "src": "29aeaa43ff",
+  "en": "But what's this sound? Isn't it that {w230}'s?"
+ },
+ "s363:41": {
+  "src": "53ff870886",
+  "en": "The {w230}? Oh, the one from back then..."
+ },
+ "s363:42": {
+  "src": "7e4c0faf07",
+  "en": "Why are you playing it at a time like this?"
+ },
+ "s363:43": {
+  "src": "f49fa3cb32",
+  "en": "No, it's just that something kind of complicated came up..."
+ },
+ "s363:44": {
+  "src": "123ab7878b",
+  "en": "I had no time to think. Sorry."
+ },
+ "s363:45": {
+  "src": "bd42ec78cb",
+  "en": "Yeah... I wanted to see you, {c23.k22}, so I went to sleep with the music box playing."
+ },
+ "s363:46": {
+  "src": "14e51de27a",
+  "en": "Maybe this sound led me to the dream."
+ },
+ "s363:47": {
+  "src": "d2860ad3a6",
+  "en": "Seriously? If that's true, it's way too amazing."
+ },
+ "s363:48": {
+  "src": "d734881f1b",
+  "en": "...{c23.k22}, you finally smiled."
+ },
+ "s363:49": {
+  "src": "ac7d93439a",
+  "en": "Did I? ...Yeah, maybe I did."
+ },
+ "s363:50": {
+  "src": "a5f2cb87a6",
+  "en": "I'm hard pressed, believe it or not. Even in my dream, I had all sorts of things to think about."
+ },
+ "s363:51": {
+  "src": "2249bb5e48",
+  "en": "It's rare for you to be hard pressed, {c23.k22}."
+ },
+ "s363:52": {
+  "src": "4e914e9a26",
+  "en": "What do you think I am?"
+ },
+ "s363:53": {
+  "src": "81a100ff4f",
+  "en": "Well, I feel the same way. It's the first time that I've ever been this cornered."
+ },
+ "s363:54": {
+  "src": "078a15eb27",
+  "en": "You say that, but you're smiling."
+ },
+ "s363:55": {
+  "src": "3c23e49512",
+  "en": "It looks like you'll be fine without me worrying."
+ },
+ "s363:56": {
+  "src": "16131a3c0c",
+  "en": "Of course."
+ },
+ "s363:57": {
+  "src": "b720e9a457",
+  "en": "Anyway, isn't it the wrong way around, you worrying about me?"
+ },
+ "s363:58": {
+  "src": "a39245e5d4",
+  "en": "Is it...? ...I'm starting to feel like it is."
+ },
+ "s363:59": {
+  "src": "e673d04875",
+  "en": "So you did know."
+ },
+ "s363:60": {
+  "src": "9471156464",
+  "en": "Look outside. It looks like the sun's just setting."
+ },
+ "s363:61": {
+  "src": "88d01f25fc",
+  "en": "So the sun sets even in a dream. It's kind of strange."
+ },
+ "s363:62": {
+  "src": "87906dce38",
+  "en": "Until now, it was always evening when we met here, wasn't it?"
+ },
+ "s363:63": {
+  "src": "58d8dc6de9",
+  "en": "Since we've got the chance, let's go somewhere where we can see it better."
+ },
+ "s363:64": {
+  "src": "d24039fdc1",
+  "en": "Huh? Where's that?"
+ },
+ "s363:65": {
+  "src": "127fab8fb8",
+  "en": "The roof. If we don't hurry, we'll miss the sunset."
+ },
+ "s363:66": {
+  "src": "efac4b6035",
+  "en": "Huh...? {c23.k22}? Wait for me!"
+ },
+ "s363:67": {
+  "src": "3c12c9b0d0",
+  "en": "We ran up to the roof, and, out of breath, watched the sun set through the fence."
+ },
+ "s363:68": {
+  "src": "5d8ea21a0b",
+  "en": "It had always been evening here until now, and yet the sun hid behind the western hills just as fast as in our own world..."
+ },
+ "s363:69": {
+  "src": "5a4f7f2286",
+  "en": "In no time at all, it grew dark around us."
+ },
+ "s363:70": {
+  "src": "7a1c19306b",
+  "en": "So night comes in this dream, too."
+ },
+ "s363:71": {
+  "src": "34ebae1abc",
+  "en": "When the sun sets, of course it's night."
+ },
+ "s363:72": {
+  "src": "f6264b764b",
+  "en": "I guess there's nothing that never changes, even in a dream."
+ },
+ "s363:73": {
+  "src": "4ea7221170",
+  "en": "Y-Yeah... I think you're right, but..."
+ },
+ "s363:74": {
+  "src": "e37fcd321d",
+  "en": "(Time moves on in this dream, too... Things change...)"
+ },
+ "s363:75": {
+  "src": "3ba5e094de",
+  "en": "(Maybe even meeting {c23.k22} in this dream will change...)"
+ },
+ "s363:76": {
+  "src": "6602a137ae",
+  "en": "What? Don't you go making a serious face, too."
+ },
+ "s363:77": {
+  "src": "29768c2626",
+  "en": "{c23.k22}, your clothes..."
+ },
+ "s363:78": {
+  "src": "1e0ac92bff",
+  "en": "What...? My uniform? You, too?"
+ },
+ "s363:79": {
+  "src": "6cee478658",
+  "en": "It's been ages since I saw you in that, too."
+ },
+ "s363:80": {
+  "src": "d2f8dfd7e9",
+  "en": "So it really is a dream. It's nothing but strange things."
+ },
+ "s363:81": {
+  "src": "f687a6040d",
+  "en": "(Because it's a dream...? Is it, {c23.k22}...?)"
+ },
+ "s363:82": {
+  "src": "7c2213b895",
+  "en": "Haaah..."
+ },
+ "s363:83": {
+  "src": "0058d4e08c",
+  "en": "I never knew that a uniform was this light."
+ },
+ "s363:84": {
+  "src": "ea132eadac",
+  "en": "I used to think that it was stiff."
+ },
+ "s363:85": {
+  "src": "24acd84b6c",
+  "en": "Compared to armor, of course anything's light."
+ },
+ "s363:86": {
+  "src": "980ff02593",
+  "en": "Haha, yeah, I guess so. I'd... completely forgotten."
+ },
+ "s363:87": {
+  "src": "a3f9193b43",
+  "en": "About school. About our own world."
+ },
+ "s363:88": {
+  "src": "53b7d3c93e",
+  "en": "You're right..."
+ },
+ "s363:89": {
+  "src": "b75af821d2",
+  "en": "I miss it, but... it feels like something from long, long ago."
+ },
+ "s363:90": {
+  "src": "81ef991a58",
+  "en": "That's fine, isn't it? We can remember it as much as we like."
+ },
+ "s363:91": {
+  "src": "d6cab56743",
+  "en": "However much things have changed, it doesn't mean that we've lost the old days."
+ },
+ "s363:92": {
+  "src": "00c6bd9078",
+  "en": "--Right?"
+ },
+ "s363:93": {
+  "src": "21d363aba4",
+  "en": "...Yeah."
+ },
+ "s363:94": {
+  "src": "f846758f08",
+  "en": "We can still miss that world, for now."
+ },
+ "s363:95": {
+  "src": "8cb08e3f70",
+  "en": "Hey, {c23.k22}. If we can go home to our own world, and not just in a dream..."
+ },
+ "s363:96": {
+  "src": "faefa2e31f",
+  "en": "then I'd like to come up to the roof at night again, like this."
+ },
+ "s363:97": {
+  "src": "49933eaf49",
+  "en": "If we can go home... that is."
+ },
+ "s363:98": {
+  "src": "913bfa3d7d",
+  "en": "Yeah, if we can go home..."
+ },
+ "s363:99": {
+  "src": "913bfa3d7d",
+  "en": "Yeah, if we can go home..."
+ },
+ "s363:100": {
+  "src": "0fceb3bc5a",
+  "en": "Huh...?"
+ },
+ "s363:101": {
+  "src": "44a97a08bb",
+  "en": "I see... You'll wait for me? ...Thanks."
+ },
+ "s363:102": {
+  "src": "d9f503416a",
+  "en": "We don't even know if we can go home, and you want a promise?"
+ },
+ "s363:103": {
+  "src": "1261691067",
+  "en": "Well, sneaking into the school at night might not be bad."
+ },
+ "s363:104": {
+  "src": "df9ee3b46a",
+  "en": "When we get home, I'll be looking forward to it."
+ },
+ "s363:105": {
+  "src": "d61b58d422",
+  "en": "(What will become of us tomorrow...? We don't even know that.)"
+ },
+ "s363:106": {
+  "src": "213a617c46",
+  "en": "You're way too hasty."
+ },
+ "s363:107": {
+  "src": "879af1c6b0",
+  "en": "You can think about that when we know that we can go home."
+ },
+ "s363:108": {
+  "src": "856533c322",
+  "en": "The day that we go home... huh? Three years ago, I thought that it'd never come."
+ },
+ "s363:109": {
+  "src": "5edf0d8b65",
+  "en": "{c23.k22}..."
+ },
+ "s363:110": {
+  "src": "0dfd74c9d2",
+  "en": "Nothing's certain. We're in the middle of a war. I don't know what'll happen."
+ },
+ "s363:111": {
+  "src": "1ab4fa0512",
+  "en": "We don't know what will become of us... tomorrow, either?"
+ },
+ "s363:112": {
+  "src": "99621f8204",
+  "en": "Yeah, that's right. When we were at school,"
+ },
+ "s363:113": {
+  "src": "1b2e197ecf",
+  "en": "we could never have imagined that I'd get older than you by myself, in another world, right?"
+ },
+ "s363:114": {
+  "src": "81984590c6",
+  "en": "{c18}That time... The day that we were swept away to that world..."
+ },
+ "s363:115": {
+  "src": "ef6651a113",
+  "en": "{c18}my hand didn't reach you."
+ },
+ "s363:116": {
+  "src": "fb074c1011",
+  "en": "{c19}And just that one accident made it turn out like this."
+ },
+ "s363:117": {
+  "src": "0afa8ca82c",
+  "en": "(When we were swept away-- the gap between the ages that {c23.k31} talked about...)"
+ },
+ "s363:118": {
+  "src": "7ebf68f88e",
+  "en": "(If I'd caught {c23.k22}'s hand back then... would our fate have been different?)"
+ },
+ "s363:119": {
+  "src": "8abcb12632",
+  "en": "Well, some things don't change, whatever accidents happen."
+ },
+ "s363:120": {
+  "src": "4739da3fbc",
+  "en": "And some things you can't change, right?"
+ },
+ "s363:121": {
+  "src": "001ec10063",
+  "en": "I never forgot you, either, not once."
+ },
+ "s363:122": {
+  "src": "7d863488d0",
+  "en": "I'd see it in my dreams all the time-- being with you after school, and the hill on the way there."
+ },
+ "s363:123": {
+  "src": "d120e0fde8",
+  "en": "I'm sure that I won't forget it from now on, either. There's no way that I could."
+ },
+ "s363:124": {
+  "src": "497db000a0",
+  "en": "{c23.k22}..."
+ },
+ "s363:125": {
+  "src": "6c9e2ee088",
+  "en": "{c18}I'm sorry... I don't like to be clingy. {c19}"
+ },
+ "s363:126": {
+  "src": "8914d7be00",
+  "en": "Thanks."
+ },
+ "s363:127": {
+  "src": "f79df03374",
+  "en": "I'm glad that I got to see you here tonight."
+ },
+ "s363:128": {
+  "src": "956ab16c07",
+  "en": "Well, then... I guess I've got to wake up soon."
+ },
+ "s363:129": {
+  "src": "d8c3726f61",
+  "en": "When you say wake up... you mean go back, outside of the dream, right?"
+ },
+ "s363:130": {
+  "src": "278d8e9fb6",
+  "en": "Yeah, I'm a busy man, believe it or not."
+ },
+ "s363:131": {
+  "src": "b2a6789325",
+  "en": "There are people who'll be in trouble if I don't wake up before dawn."
+ },
+ "s363:132": {
+  "src": "095d7b208b",
+  "en": "Me, too... I'm sure that there are people who need me, too... waiting for me."
+ },
+ "s363:133": {
+  "src": "3b172bc514",
+  "en": "{c18}You're right. You've got the {w245}, too... {c19}No, you've got people waiting for you."
+ },
+ "s363:134": {
+  "src": "3ae4a8aabc",
+  "en": "See you. I'll go on ahead."
+ },
+ "s363:135": {
+  "src": "7e21c36d62",
+  "en": "({c23.k22}'s... leaving...)"
+ },
+ "s363:136": {
+  "src": "887ff1a19a",
+  "en": "...{c23.k22}!"
+ },
+ "s363:137": {
+  "src": "45c6caf3c9",
+  "en": "{c23.k22} didn't turn around at my voice."
+ },
+ "s363:138": {
+  "src": "ad3a13e346",
+  "en": "With his back to me, he raised his right hand, waved goodbye..."
+ },
+ "s363:139": {
+  "src": "6413673177",
+  "en": "and disappeared behind the door to the roof."
+ },
+ "s363:140": {
+  "src": "83feffa052",
+  "en": "...I can't be the only one feeling down."
+ },
+ "s363:141": {
+  "src": "73ef93d77d",
+  "en": "I got to see {c23.k22}, just as I wished."
+ },
+ "s363:142": {
+  "src": "65a747530e",
+  "en": "{c23.k22} isn't wavering. He won't turn from the path that he chose..."
+ },
+ "s363:143": {
+  "src": "1baf53f7a2",
+  "en": "So I'll-- do the same."
+ },
+ "s363:144": {
+  "src": "02cb07f8b4",
+  "en": "{c23.k22} didn't even turn around..."
+ },
+ "s363:145": {
+  "src": "0306488ac9",
+  "en": "I'm sure that he's found something more important than me."
+ }
+}

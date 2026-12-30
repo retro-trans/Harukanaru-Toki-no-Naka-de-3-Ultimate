@@ -1,0 +1,730 @@
+{
+ "s671:0": {
+  "src": "4caba0a529",
+  "en": "Okay, I'll take that bet!"
+ },
+ "s671:1": {
+  "src": "1abf766eb2",
+  "en": "(Then I guess it's all right, whichever way it goes...)"
+ },
+ "s671:2": {
+  "src": "c8e25609e3",
+  "en": "I'll pass. I don't like betting that much."
+ },
+ "s671:3": {
+  "src": "c2f9931011",
+  "en": "Heads!"
+ },
+ "s671:4": {
+  "src": "714ef565a9",
+  "en": "Tails!"
+ },
+ "s671:5": {
+  "src": "e27d02704c",
+  "en": "Not at all! It's fun, so I'm not tired."
+ },
+ "s671:6": {
+  "src": "39dddb78ac",
+  "en": "Now that you mention it, I'm suddenly getting tired..."
+ },
+ "s671:7": {
+  "src": "8d35fb93f1",
+  "en": "I'm fine. What about you, {c23.k24}?"
+ },
+ "s671:8": {
+  "src": "4fe4915800",
+  "en": "You didn't trick me, did you?"
+ },
+ "s671:9": {
+  "src": "9ab933eda6",
+  "en": "You were sure that you'd win, weren't you, {c23.k24}?"
+ },
+ "s671:10": {
+  "src": "889d3c1ead",
+  "en": "I think that there's something fishy about that coin."
+ },
+ "s671:11": {
+  "src": "928b1821cc",
+  "en": "Oh, a bush warbler. Mmm, how peaceful..."
+ },
+ "s671:12": {
+  "src": "e46710d480",
+  "en": "...Wait, this is no time to take it easy."
+ },
+ "s671:13": {
+  "src": "355707465f",
+  "en": "I should practice with my sword, even a little, while I can."
+ },
+ "s671:14": {
+  "src": "cabb96ee0b",
+  "en": "Hyah!"
+ },
+ "s671:15": {
+  "src": "6c08c951bc",
+  "en": "Yah!"
+ },
+ "s671:16": {
+  "src": "946a74c18b",
+  "en": "Tah!"
+ },
+ "s671:17": {
+  "src": "f3f66054f3",
+  "en": "There you go. You're working hard."
+ },
+ "s671:18": {
+  "src": "e86d9de113",
+  "en": "Yeah. If I don't practice properly every day, I'll get rusty."
+ },
+ "s671:19": {
+  "src": "c787166322",
+  "en": "You're uneasy if you don't keep your sword skills polished?"
+ },
+ "s671:20": {
+  "src": "4941e1d802",
+  "en": "Of course. I mean, there'll be battles from here on, right?"
+ },
+ "s671:21": {
+  "src": "0ceaede1d7",
+  "en": "I'd hate it if something happened in a battle because I'm not strong enough."
+ },
+ "s671:22": {
+  "src": "25a613a5d4",
+  "en": "Hmm... As an attitude, it isn't bad, but..."
+ },
+ "s671:23": {
+  "src": "0722f1e845",
+  "en": "then I can't very well ask you to keep the day free for me, can I?"
+ },
+ "s671:24": {
+  "src": "12bf380bce",
+  "en": "Do you have some business with me, {c23.k24}?"
+ },
+ "s671:25": {
+  "src": "8446437e96",
+  "en": "You won't spend time with me unless it's business? How cold."
+ },
+ "s671:26": {
+  "src": "57d106b7eb",
+  "en": "To me, spending time with you is important business."
+ },
+ "s671:27": {
+  "src": "3f6f6a317e",
+  "en": "How about it? Won't you have fun with me today?"
+ },
+ "s671:28": {
+  "src": "e475fcc65b",
+  "en": "Even if you ask me that... What should I do?"
+ },
+ "s671:29": {
+  "src": "d874d160cd",
+  "en": "It'd be bad to skip my sword practice, too..."
+ },
+ "s671:30": {
+  "src": "cacb94159f",
+  "en": "Then how about we ask the gods?"
+ },
+ "s671:31": {
+  "src": "74343d62f9",
+  "en": "The gods?"
+ },
+ "s671:32": {
+  "src": "0551b63cec",
+  "en": "We find out the will of the gods. In other words, we make a bet."
+ },
+ "s671:33": {
+  "src": "a68dbb7274",
+  "en": "If you win the bet, I'll join you in your practice, too."
+ },
+ "s671:34": {
+  "src": "a66479f2ea",
+  "en": "Come to think of it, I've never seen {c23.k24} practice with a sword."
+ },
+ "s671:35": {
+  "src": "a2851aee6c",
+  "en": "(I might be a little curious about how he handles a sword.)"
+ },
+ "s671:36": {
+  "src": "a8d6e45531",
+  "en": "And if I lose?"
+ },
+ "s671:37": {
+  "src": "54d6c6fbcb",
+  "en": "Then your day is mine."
+ },
+ "s671:38": {
+  "src": "ff83d71a61",
+  "en": "I'll have you spend the whole day with me."
+ },
+ "s671:39": {
+  "src": "dcabb0965e",
+  "en": "I feel like I'll be with you either way, {c23.k24}..."
+ },
+ "s671:40": {
+  "src": "f0a379c674",
+  "en": "That's a good answer. I could fall for you."
+ },
+ "s671:41": {
+  "src": "a8fc1240de",
+  "en": "Hehe. It's a deal, then?"
+ },
+ "s671:42": {
+  "src": "11847944a4",
+  "en": "It looks like that wasn't to your liking."
+ },
+ "s671:43": {
+  "src": "21db7dc460",
+  "en": "\"The falling blossom has feelings, but the flowing stream has none\"... huh? I guess it's time to back off."
+ },
+ "s671:44": {
+  "src": "166b12c27c",
+  "en": "See you, then. Practice is fine, but don't overdo it."
+ },
+ "s671:45": {
+  "src": "dcdfc60aa7",
+  "en": "Let's toss this coin, and decide by heads or tails."
+ },
+ "s671:46": {
+  "src": "bd86744ea5",
+  "en": "What's this coin?"
+ },
+ "s671:47": {
+  "src": "586911447d",
+  "en": "Koin? This is a piece of money from {w316}."
+ },
+ "s671:48": {
+  "src": "0fbdc4c623",
+  "en": "This side is heads, and this side is tails. Got it?"
+ },
+ "s671:49": {
+  "src": "e6a7e50dc6",
+  "en": "Now... which will it be?"
+ },
+ "s671:50": {
+  "src": "ca9fa51c87",
+  "en": "Heads or tails..."
+ },
+ "s671:51": {
+  "src": "a2b9cb60fa",
+  "en": "Then I'm tails."
+ },
+ "s671:52": {
+  "src": "0513fcab9e",
+  "en": "Tails, is it? --I see."
+ },
+ "s671:53": {
+  "src": "60ffe95c0b",
+  "en": "What? You look oddly sure of yourself."
+ },
+ "s671:54": {
+  "src": "f67d993364",
+  "en": "Not really."
+ },
+ "s671:55": {
+  "src": "ec1b7ead14",
+  "en": "\"Meet them by the rules, and win by surprise\"... huh? Hehe."
+ },
+ "s671:56": {
+  "src": "cd4fc7978e",
+  "en": "(Something's strange. He seems to be having way too much fun...)"
+ },
+ "s671:57": {
+  "src": "bc9515fa45",
+  "en": "Then I'm..."
+ },
+ "s671:58": {
+  "src": "88b5e86458",
+  "en": "Wait, wait! I'll take heads after all."
+ },
+ "s671:59": {
+  "src": "e93ad304bb",
+  "en": "...Heads? Isn't it a little unfair to change?"
+ },
+ "s671:60": {
+  "src": "5dd7f38a21",
+  "en": "...! You're right. Sorry, then..."
+ },
+ "s671:61": {
+  "src": "6fb47ad64c",
+  "en": "All right. If you wish it, I'll make a special exception for you."
+ },
+ "s671:62": {
+  "src": "0c873683ed",
+  "en": "Then I'm tails."
+ },
+ "s671:63": {
+  "src": "bda3c84708",
+  "en": "Now, shall we see what the will of the heavens is?"
+ },
+ "s671:64": {
+  "src": "7466c7208d",
+  "en": "Oh, is this... tails?"
+ },
+ "s671:65": {
+  "src": "b99fa3011f",
+  "en": "Yeah, it's tails. This whole day of yours is mine. Okay?"
+ },
+ "s671:66": {
+  "src": "d930b9e908",
+  "en": "A promise is a promise. I guess it can't be helped."
+ },
+ "s671:67": {
+  "src": "408d10950c",
+  "en": "Hehe, sorry. But I won't let you lose by it."
+ },
+ "s671:68": {
+  "src": "e2f33a685d",
+  "en": "You'll feel that it was worth giving me your day. Don't worry."
+ },
+ "s671:69": {
+  "src": "4eb2da1518",
+  "en": "Wow, what a nice view. You can see the whole capital at a glance."
+ },
+ "s671:70": {
+  "src": "61578b571f",
+  "en": "I'm glad they please you."
+ },
+ "s671:71": {
+  "src": "d1c0f5799e",
+  "en": "\"Look down, and point at the birds on high. Bend your ear, and hear the startling wind\"... It feels good, doesn't it?"
+ },
+ "s671:72": {
+  "src": "9f696801b2",
+  "en": "If you like, shall we see the \"Jishu cherry tree\" up ahead, too?"
+ },
+ "s671:73": {
+  "src": "65c129eb74",
+  "en": "The \"Jishu cherry tree\"?"
+ },
+ "s671:74": {
+  "src": "7162804a0e",
+  "en": "It's a tree that's famous under heaven. Both single and double blossoms bloom on the same tree."
+ },
+ "s671:75": {
+  "src": "6ff2340e5a",
+  "en": "They say that an emperor was so drawn to its beauty that he turned his carriage back three times to look at it."
+ },
+ "s671:76": {
+  "src": "9ffc5272b4",
+  "en": "But even that cherry tree can't be as beautiful as you."
+ },
+ "s671:77": {
+  "src": "9f94a63f14",
+  "en": "If you go there, I wonder if the cherry tree will envy your beauty?"
+ },
+ "s671:78": {
+  "src": "f63fe6bf40",
+  "en": "Oh, you..."
+ },
+ "s671:79": {
+  "src": "96b219689c",
+  "en": "If you praise the cherry tree like that, too, {c23.k24}, won't it be all right?"
+ },
+ "s671:80": {
+  "src": "d6124a4a96",
+  "en": "That's my princess. You know how to use a man. Then let's go."
+ },
+ "s671:81": {
+  "src": "2c1fdae882",
+  "en": "Oh, a bush warbler again."
+ },
+ "s671:82": {
+  "src": "a623af1b5a",
+  "en": "Maybe it followed you from the {w65}."
+ },
+ "s671:83": {
+  "src": "3dc21ce0c4",
+  "en": "It's quite a way from the {w65} to here, isn't it?"
+ },
+ "s671:84": {
+  "src": "869366132c",
+  "en": "When you're after a beautiful princess, even a road of a thousand ri isn't far."
+ },
+ "s671:85": {
+  "src": "db0cf6cf61",
+  "en": "I'd be in trouble if a bush warbler said things like you do, {c23.k24}."
+ },
+ "s671:86": {
+  "src": "0cc1579ecf",
+  "en": "Yeah. I'm glad that bush warblers can't do anything but chirp."
+ },
+ "s671:87": {
+  "src": "790b1d291f",
+  "en": "I alone am enough to whisper to the princess."
+ },
+ "s671:88": {
+  "src": "1ba9083d1d",
+  "en": "Wow, amazing. They're so beautiful! What beautiful cherry blossoms..."
+ },
+ "s671:89": {
+  "src": "78a6e6393b",
+  "en": "Spring in the world of humans is lovelier even than the heavens, isn't it?"
+ },
+ "s671:90": {
+  "src": "9e96a48e11",
+  "en": "Did you bring me here to show me these cherry blossoms, by any chance?"
+ },
+ "s671:91": {
+  "src": "ab57571a77",
+  "en": "Wrong. We only stopped by here."
+ },
+ "s671:92": {
+  "src": "c7ef91f3e9",
+  "en": "There's no art in doing something that anyone else could think of."
+ },
+ "s671:93": {
+  "src": "0c63d2b674",
+  "en": "(U-Um...?)"
+ },
+ "s671:94": {
+  "src": "62d0d30be7",
+  "en": "Now, let's go."
+ },
+ "s671:95": {
+  "src": "942a1ec353",
+  "en": "No, we only stopped by here."
+ },
+ "s671:96": {
+  "src": "f57e22216d",
+  "en": "But it's also true that I wanted to enjoy spring in {w46} to the full with you."
+ },
+ "s671:97": {
+  "src": "0e633c3293",
+  "en": "I wanted to see you under these cherry blossoms in full bloom. It was just as I thought."
+ },
+ "s671:98": {
+  "src": "39621b6250",
+  "en": "It's as if {w661}, the goddess from the age of the gods, had appeared before my eyes."
+ },
+ "s671:99": {
+  "src": "22773eda10",
+  "en": "{w57} is a beautiful place. It was beautiful in our world, too, though."
+ },
+ "s671:100": {
+  "src": "357186d657",
+  "en": "...It's so beautiful..."
+ },
+ "s671:101": {
+  "src": "95f7c4e4cc",
+  "en": "Aren't you tired? I've been dragging you around a lot since this morning."
+ },
+ "s671:102": {
+  "src": "813e35d7e2",
+  "en": "Let me see. I guess we've walked a lot, now that I think of it. ...Am I tired, I wonder?"
+ },
+ "s671:103": {
+  "src": "51ef1b300c",
+  "en": "Haha, how reassuring."
+ },
+ "s671:104": {
+  "src": "69dbb00175",
+  "en": "It looks like it. I'm ashamed that I made you push yourself."
+ },
+ "s671:105": {
+  "src": "aaa7dde103",
+  "en": "Are you worried about me? How kind."
+ },
+ "s671:106": {
+  "src": "19ccce6349",
+  "en": "Shall we take a little break around here? Wait here a moment."
+ },
+ "s671:107": {
+  "src": "279b50db81",
+  "en": "Where are you going?"
+ },
+ "s671:108": {
+  "src": "9cfc979d74",
+  "en": "There's good water that springs up in a bamboo grove near here. I'll go and get us some."
+ },
+ "s671:109": {
+  "src": "10a8f9cc65",
+  "en": "...Phew, that was good."
+ },
+ "s671:110": {
+  "src": "30ebb42dcc",
+  "en": "So, do you feel a little better now?"
+ },
+ "s671:111": {
+  "src": "abd5943312",
+  "en": "Yeah, I guess it's because I was thirsty from walking. It was really good."
+ },
+ "s671:112": {
+  "src": "2b129c89e4",
+  "en": "I'm glad to hear it. It was worth coming all the way to {w650} for the water."
+ },
+ "s671:113": {
+  "src": "1c71992988",
+  "en": "They say that spring days are long, but that's a lie."
+ },
+ "s671:114": {
+  "src": "aa2e53d17a",
+  "en": "I mean, look how quickly the sun goes down."
+ },
+ "s671:115": {
+  "src": "5292ab87de",
+  "en": "It can't be helped. Let's save the nighttime fun for another time... and go home for today."
+ },
+ "s671:116": {
+  "src": "c729b204d5",
+  "en": "I'm home!"
+ },
+ "s671:117": {
+  "src": "f1846c1b22",
+  "en": "Welcome back. Did you go out somewhere?"
+ },
+ "s671:118": {
+  "src": "8ac46de623",
+  "en": "{c23.k24} showed me all sorts of places in {w46}."
+ },
+ "s671:119": {
+  "src": "51967df7a9",
+  "en": "First {w67}, then the {w69}, then we stopped by {w58}, and at the end, we went all the way to {w57}."
+ },
+ "s671:120": {
+  "src": "e8230e7b68",
+  "en": "The water that he got for me at {w650} was really good."
+ },
+ "s671:121": {
+  "src": "04a14d506f",
+  "en": "You drank the sacred water of {w650}?"
+ },
+ "s671:122": {
+  "src": "4326bfb7a0",
+  "en": "So that's why. You have a better color than you did this morning."
+ },
+ "s671:123": {
+  "src": "6ca6ccd1ca",
+  "en": "Sacred water? {c23.k24} never said anything like that."
+ },
+ "s671:124": {
+  "src": "ea9e4106e1",
+  "en": "He didn't? There's sacred water at {w650}, and they say that a {w476} of old drank it, too."
+ },
+ "s671:125": {
+  "src": "63dff664a2",
+  "en": "I think that it probably has the power to keep defilement from harming you."
+ },
+ "s671:126": {
+  "src": "71e6be1942",
+  "en": "Wow, you know a lot about it, {c23.k30}."
+ },
+ "s671:127": {
+  "src": "8eab3db92b",
+  "en": "{c23.k27} heard about it when he was training as an {w247} with the {w339} family, he said."
+ },
+ "s671:128": {
+  "src": "bbdc933029",
+  "en": "I don't know if {c23.k24} knows about that, though."
+ },
+ "s671:129": {
+  "src": "1b0fada95f",
+  "en": "It's {c23.k24} that we're talking about, so... maybe he knew."
+ },
+ "s671:130": {
+  "src": "f485d2436d",
+  "en": "I guess I'll go and thank him."
+ },
+ "s671:131": {
+  "src": "800580e249",
+  "en": "Where's {c23.k24}, I wonder?"
+ },
+ "s671:132": {
+  "src": "96038454ac",
+  "en": "...Oh, there he is. {c23.k24}!"
+ },
+ "s671:133": {
+  "src": "f8707d7f4c",
+  "en": "What is it? Did you come running after me in such a hurry?"
+ },
+ "s671:134": {
+  "src": "388c9cae5a",
+  "en": "The water that you got for me at {w650}, {c23.k24}... It was sacred water, wasn't it?"
+ },
+ "s671:135": {
+  "src": "133d66d9e7",
+  "en": "{c23.k30} told me. It was really good. Thank you, {c23.k24}."
+ },
+ "s671:136": {
+  "src": "ab061b11cf",
+  "en": "...It's no big deal."
+ },
+ "s671:137": {
+  "src": "a620993494",
+  "en": "Well, I may not look it, but the truth is, I'm a priest."
+ },
+ "s671:138": {
+  "src": "a25493ef36",
+  "en": "It's only natural that I'd help a pure princess, right?"
+ },
+ "s671:139": {
+  "src": "c72cb92715",
+  "en": "Hehe, you're a really good person, {c23.k24}."
+ },
+ "s671:140": {
+  "src": "7185b1e892",
+  "en": "Well... I wonder about that."
+ },
+ "s671:141": {
+  "src": "708117075c",
+  "en": "But then you could've told me from the start."
+ },
+ "s671:142": {
+  "src": "aaf9ce0a30",
+  "en": "I mean, what were you going to do if I'd won the bet?"
+ },
+ "s671:143": {
+  "src": "fc0c61b2c9",
+  "en": "Let me see. Then I'd have been in trouble, I guess."
+ },
+ "s671:144": {
+  "src": "151b04e7bd",
+  "en": "(Hm? Something's really strange...)"
+ },
+ "s671:145": {
+  "src": "f4682adab2",
+  "en": "(I don't think that {c23.k24} would take a bet that he might lose, either...)"
+ },
+ "s671:146": {
+  "src": "2ff51b6445",
+  "en": "How mean. What makes you think that I cheated?"
+ },
+ "s671:147": {
+  "src": "d1ac7ed3fa",
+  "en": "It was only that the two of us were destined to be drawn together from the start."
+ },
+ "s671:148": {
+  "src": "f933ae7cb8",
+  "en": "You mustn't go against what the heavens arrange."
+ },
+ "s671:149": {
+  "src": "2134d06ddf",
+  "en": "Haah..."
+ },
+ "s671:150": {
+  "src": "d38677b5a0",
+  "en": "It's no good to just press him about it."
+ },
+ "s671:151": {
+  "src": "ad94a4384f",
+  "en": "{c23.k24} would never spill it..."
+ },
+ "s671:152": {
+  "src": "debf6e0482",
+  "en": "Hehe."
+ },
+ "s671:153": {
+  "src": "2659cc6293",
+  "en": "Well, winning and losing are up to luck, after all."
+ },
+ "s671:154": {
+  "src": "fdc16cf6dc",
+  "en": "Hey, {w3}, tell me what you did."
+ },
+ "s671:155": {
+  "src": "065deb26cf",
+  "en": "It might come in handy for something, you know?"
+ },
+ "s671:156": {
+  "src": "17e94eceeb",
+  "en": "You've got me there..."
+ },
+ "s671:157": {
+  "src": "815022e94c",
+  "en": "When you beg me with a cute face like that, it makes me want to tell you."
+ },
+ "s671:158": {
+  "src": "ecd4e28ca5",
+  "en": "All right. It might be fun to see what use you make of it, too."
+ },
+ "s671:159": {
+  "src": "bf75889a23",
+  "en": "This, you mean?"
+ },
+ "s671:160": {
+  "src": "8f6eaa406a",
+  "en": "Not that one. You have a coin that's just for betting, don't you?"
+ },
+ "s671:161": {
+  "src": "48a7aa0423",
+  "en": "Haha, you saw through me? What {w733}."
+ },
+ "s671:162": {
+  "src": "0819685b42",
+  "en": "Then have a look at this piece of money with your own eyes."
+ },
+ "s671:163": {
+  "src": "1d4ef0cb61",
+  "en": "This is... Oh! Both sides are the same?"
+ },
+ "s671:164": {
+  "src": "0a3e0a16d9",
+  "en": "That's right. The usual ones have heads and tails. Like this one here."
+ },
+ "s671:165": {
+  "src": "663952b1fa",
+  "en": "Then what on earth is this coin?"
+ },
+ "s671:166": {
+  "src": "7bc9a2b378",
+  "en": "This is a private coin. It was made in this country, to copy the coins of Song."
+ },
+ "s671:167": {
+  "src": "f67536ce06",
+  "en": "I-It's counterfeit money?"
+ },
+ "s671:168": {
+  "src": "cb9e92e59c",
+  "en": "Counterfeit? Anyone's free to make money, right?"
+ },
+ "s671:169": {
+  "src": "cf0e86634c",
+  "en": "Or is it different in your world?"
+ },
+ "s671:170": {
+  "src": "c33cff5c92",
+  "en": "In our world, it's a crime to make money on your own."
+ },
+ "s671:171": {
+  "src": "34a7a95054",
+  "en": "Oh, how interesting."
+ },
+ "s671:172": {
+  "src": "df641e72d0",
+  "en": "Well, it's a private coin, so it's no wonder if it's a little badly made, but..."
+ },
+ "s671:173": {
+  "src": "02a6d5278f",
+  "en": "when I found one with tails on both sides, even I was surprised."
+ },
+ "s671:174": {
+  "src": "fa2cf4735f",
+  "en": "...So you switched the two when you tossed the coin."
+ },
+ "s671:175": {
+  "src": "6576392cd8",
+  "en": "You got it."
+ },
+ "s671:176": {
+  "src": "70e3398e9b",
+  "en": "Geez... I said before that you're a good person, but I take it back."
+ },
+ "s671:177": {
+  "src": "678a2acadf",
+  "en": "Hm?"
+ },
+ "s671:178": {
+  "src": "9651ce8157",
+  "en": "You really are a bad man, {c23.k24}."
+ },
+ "s671:179": {
+  "src": "e954f952b2",
+  "en": "Yeah, I like that."
+ },
+ "s671:180": {
+  "src": "52e12eb20f",
+  "en": "It's a lot better to be called a bad man than a good person."
+ },
+ "s671:181": {
+  "src": "46b7686754",
+  "en": "I couldn't ask for higher praise from a princess."
+ }
+}

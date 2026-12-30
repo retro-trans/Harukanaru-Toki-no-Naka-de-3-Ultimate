@@ -1,0 +1,462 @@
+{
+ "s046:0": {
+  "src": "e22919ffc2",
+  "en": "You're really important, aren't you, {c23.k23}?"
+ },
+ "s046:1": {
+  "src": "90b0d63de1",
+  "en": "It must be hard, but good luck."
+ },
+ "s046:2": {
+  "src": "7d137bd640",
+  "en": "I don't think you need to be so tense about it."
+ },
+ "s046:3": {
+  "src": "aa3aee465d",
+  "en": "So we can't even go looking for {c23.k29} until the rain ritual at {w59} is over..."
+ },
+ "s046:4": {
+  "src": "770c852a4c",
+  "en": "I'm so bored."
+ },
+ "s046:5": {
+  "src": "76f283de0b",
+  "en": "I wonder if {c23.k29} really isn't there, even if we go now."
+ },
+ "s046:6": {
+  "src": "d67bde6137",
+  "en": "Sitting around here won't solve anything..."
+ },
+ "s046:7": {
+  "src": "9b581a47fc",
+  "en": "Hey, why don't we just try going to {w59}?"
+ },
+ "s046:8": {
+  "src": "a29fd70f8f",
+  "en": "Bored? Sounds great to me."
+ },
+ "s046:9": {
+  "src": "bd55ee7b19",
+  "en": "I wouldn't mind sleeping all day, every day, for a month or so."
+ },
+ "s046:10": {
+  "src": "eabaea3d7c",
+  "en": "Oh, come on. You'd get moldy, sleeping that much! You've got to move a little."
+ },
+ "s046:11": {
+  "src": "945d604ad3",
+  "en": "By the way, where did {c23.k26} go?"
+ },
+ "s046:12": {
+  "src": "e0c442d383",
+  "en": "I think {c23.k26} is probably in the garden."
+ },
+ "s046:13": {
+  "src": "397a84d2fb",
+  "en": "He sure keeps busy. Well, if we've got time to kill, that's perfect. I'm heading out for a bit."
+ },
+ "s046:14": {
+  "src": "5ebaeb8a0b",
+  "en": "To town? Isn't it dangerous?"
+ },
+ "s046:15": {
+  "src": "55a829fb6c",
+  "en": "You worry too much. I'll be fine."
+ },
+ "s046:16": {
+  "src": "8f848599f9",
+  "en": "Maybe I should do something, too."
+ },
+ "s046:17": {
+  "src": "4cf56a7b07",
+  "en": "Maybe I should go and look for {c23.k29} after all."
+ },
+ "s046:18": {
+  "src": "651ac3348c",
+  "en": "You'd be wasting your time."
+ },
+ "s046:19": {
+  "src": "005edb699e",
+  "en": "Why?"
+ },
+ "s046:20": {
+  "src": "04544640ed",
+  "en": "{c23.k29} lives so as to stay out of sight at all times."
+ },
+ "s046:21": {
+  "src": "305cbf0950",
+  "en": "That's exactly why he lives on {w61}."
+ },
+ "s046:22": {
+  "src": "8a8780e4da",
+  "en": "He'd hardly ever go anywhere with so many people."
+ },
+ "s046:23": {
+  "src": "101682221c",
+  "en": "I see... So all we can do is wait."
+ },
+ "s046:24": {
+  "src": "421d0a36cd",
+  "en": "That's right. You should all get some rest."
+ },
+ "s046:25": {
+  "src": "f2934d34ad",
+  "en": "Huh? Are you going somewhere, {c23.k23}?"
+ },
+ "s046:26": {
+  "src": "f77c1364ee",
+  "en": "I've been summoned to {c23.k42}'s ritual to pray for rain."
+ },
+ "s046:27": {
+  "src": "9b8e117572",
+  "en": "After all, I'm the {w266} of {c23.k34}-- of {w278}."
+ },
+ "s046:28": {
+  "src": "7d126a09d8",
+  "en": "For the {w245}, ties to {c23.k42} are of great importance to the whole clan."
+ },
+ "s046:29": {
+  "src": "c45a147f4f",
+  "en": "I have to conduct myself properly, as the {w245}'s representative..."
+ },
+ "s046:30": {
+  "src": "fbd6a544d2",
+  "en": "You're the {w266} of the head of the {w245}..."
+ },
+ "s046:31": {
+  "src": "3b93f0e60d",
+  "en": "What are you talking about? I'm not important!"
+ },
+ "s046:32": {
+  "src": "264cc11cec",
+  "en": "Only {c23.k34} is special. All the rest of us are {w33}s, no different from one another!!"
+ },
+ "s046:33": {
+  "src": "8050757c5f",
+  "en": "Now, now, you don't have to get so worked up."
+ },
+ "s046:34": {
+  "src": "9e604e9484",
+  "en": "{c23.k21}, they're always strict about this kind of thing in {w47}."
+ },
+ "s046:35": {
+  "src": "33eb9914bd",
+  "en": "You can even get in trouble for it. That's why."
+ },
+ "s046:36": {
+  "src": "c0285c2530",
+  "en": "Oh, I didn't know that..."
+ },
+ "s046:37": {
+  "src": "dd9f671685",
+  "en": "The question isn't whether we'd be reprimanded."
+ },
+ "s046:38": {
+  "src": "2df57d4b84",
+  "en": "What I'm saying is that it's important to know your place."
+ },
+ "s046:39": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s046:40": {
+  "src": "2cb586cd02",
+  "en": "The nobles of {w46} will want to see what the warriors of the {w276} are made of."
+ },
+ "s046:41": {
+  "src": "a3a5c3a8a5",
+  "en": "I'll do my best not to let them look down on us."
+ },
+ "s046:42": {
+  "src": "c7ef2cd86d",
+  "en": "You don't realize how much power {c23.k42} has."
+ },
+ "s046:43": {
+  "src": "ebcb14d8a3",
+  "en": "Fortunately, he's well disposed toward the {w245} for now."
+ },
+ "s046:44": {
+  "src": "38445ef374",
+  "en": "But there's no telling when... we might end up like Kiso."
+ },
+ "s046:45": {
+  "src": "d4b26ab25b",
+  "en": "That's true... In a way, he may be a very frightening person."
+ },
+ "s046:46": {
+  "src": "37f5e66fb0",
+  "en": "I'm sorry, but I won't be able to come here for a while."
+ },
+ "s046:47": {
+  "src": "d1b0679aa5",
+  "en": "There are {w30} in town, too, so be very careful."
+ },
+ "s046:48": {
+  "src": "fe67eb0cbd",
+  "en": "It looks like we'll have some time on our hands after all."
+ },
+ "s046:49": {
+  "src": "698f982e7b",
+  "en": "Since we have the chance, let's rest."
+ },
+ "s046:50": {
+  "src": "f76077a62b",
+  "en": "Are we going out somewhere?"
+ },
+ "s046:51": {
+  "src": "5acc216e6d",
+  "en": "Yeah, it's such nice weather."
+ },
+ "s046:52": {
+  "src": "08b5e8df48",
+  "en": "W-Wait a second. There are {w30} in town."
+ },
+ "s046:53": {
+  "src": "b68448ea45",
+  "en": "It's dangerous, so if you're going far, I'll come with you."
+ },
+ "s046:54": {
+  "src": "3827cb9a31",
+  "en": "Don't worry, we won't go that far."
+ },
+ "s046:55": {
+  "src": "ea7a36c833",
+  "en": "It's such nice weather, I just thought we'd go outside for a bit."
+ },
+ "s046:56": {
+  "src": "4c173c8b1a",
+  "en": "Then this is perfect."
+ },
+ "s046:57": {
+  "src": "f7898867f1",
+  "en": "Let's go and have some fun, you and me."
+ },
+ "s046:58": {
+  "src": "16a89e1cce",
+  "en": "Hmm, the weather's nice, too..."
+ },
+ "s046:59": {
+  "src": "676ed62c39",
+  "en": "Sure, maybe I'll go with you."
+ },
+ "s046:60": {
+  "src": "df20d5864c",
+  "en": "If {c23.k21} is going, I will go, too."
+ },
+ "s046:61": {
+  "src": "0731f9d7ce",
+  "en": "Hmm, there are a lot of {w30} in {w46}, though."
+ },
+ "s046:62": {
+  "src": "4bccd8798e",
+  "en": "I'd worry, so I'll come along, too."
+ },
+ "s046:63": {
+  "src": "98a263c937",
+  "en": "How am I supposed to enjoy a rendezvous with a whole crowd tagging along?"
+ },
+ "s046:64": {
+  "src": "c076163840",
+  "en": "Oh, all right... We'll save the fun for next time, princess."
+ },
+ "s046:65": {
+  "src": "b948424827",
+  "en": "Then why not go out into the garden?"
+ },
+ "s046:66": {
+  "src": "6adb70953d",
+  "en": "A bush warbler has been coming there often lately."
+ },
+ "s046:67": {
+  "src": "54fa788c54",
+  "en": "Good idea. Relaxing in the sun in the garden sounds nice."
+ },
+ "s046:68": {
+  "src": "935307dbe0",
+  "en": "You two go ahead."
+ },
+ "s046:69": {
+  "src": "66fab90a1f",
+  "en": "{c23.k21}, let's go!"
+ },
+ "s046:70": {
+  "src": "90e30eba35",
+  "en": "Yeah, let's take it easy in the garden. Come on, {c23.k31}."
+ },
+ "s046:71": {
+  "src": "4d239177bb",
+  "en": "...And so the little people lived happily ever after. The end."
+ },
+ "s046:72": {
+  "src": "9647759cfd",
+  "en": "Yes, I am so glad!"
+ },
+ "s046:73": {
+  "src": "45b58f2f56",
+  "en": "{c23.k21}, the stories of your world are lovely, too."
+ },
+ "s046:74": {
+  "src": "4bf218d417",
+  "en": "They have a different charm from {w305} or {w338}."
+ },
+ "s046:75": {
+  "src": "eef8a47452",
+  "en": "Hehe, it's only a fairy tale, though."
+ },
+ "s046:76": {
+  "src": "5c114e5ba4",
+  "en": "I never get tired of hearing stories from your world."
+ },
+ "s046:77": {
+  "src": "6dcbdbb98e",
+  "en": "Oh, really?"
+ },
+ "s046:78": {
+  "src": "a27f719bea",
+  "en": "I didn't think you'd be interested in fairy tales, {c23.k24}."
+ },
+ "s046:79": {
+  "src": "ecaa30550a",
+  "en": "It's because it's the world where you were born."
+ },
+ "s046:80": {
+  "src": "590823f6cc",
+  "en": "And on top of that, they're full of things I've never seen or heard of."
+ },
+ "s046:81": {
+  "src": "2decc40111",
+  "en": "It would be fun to visit your world someday."
+ },
+ "s046:82": {
+  "src": "b4d1fbca09",
+  "en": "I'm back."
+ },
+ "s046:83": {
+  "src": "080691ad72",
+  "en": "We're home! Here, {c23.k21}, a souvenir for you."
+ },
+ "s046:84": {
+  "src": "03b0b6f9d3",
+  "en": "What's this? A letter?"
+ },
+ "s046:85": {
+  "src": "a21a9c63d3",
+  "en": "Ta-da! Prepare to be amazed! We found out where the {w464} are."
+ },
+ "s046:86": {
+  "src": "82b0aa348d",
+  "en": "You've found them already?"
+ },
+ "s046:87": {
+  "src": "f3d0cdf083",
+  "en": "The {w339} family helped us out."
+ },
+ "s046:88": {
+  "src": "3d6f7a74a7",
+  "en": "They were good to me back when I was studying the onmyou arts."
+ },
+ "s046:89": {
+  "src": "b08194ae8f",
+  "en": "They told me the {w339} are neutral, so they won't take the side of the {w245}, though."
+ },
+ "s046:90": {
+  "src": "c098257a49",
+  "en": "Well, but they said they'd at least let us see their books."
+ },
+ "s046:91": {
+  "src": "84cdd30682",
+  "en": "It pays to have friends from the same school."
+ },
+ "s046:92": {
+  "src": "ba423ee9e3",
+  "en": "And {c23.k26} helped me look through the bamboo scrolls."
+ },
+ "s046:93": {
+  "src": "516a4dff33",
+  "en": "The {w339} are a famous family of {w247}."
+ },
+ "s046:94": {
+  "src": "8212e79b4f",
+  "en": "The storehouse where they keep their books was as splendid as you'd expect."
+ },
+ "s046:95": {
+  "src": "8a2776a8ca",
+  "en": "Even with two of us, it took quite a while."
+ },
+ "s046:96": {
+  "src": "9d872459b7",
+  "en": "It seems the {w464} used to live in Shijou."
+ },
+ "s046:97": {
+  "src": "c58e1e0cc3",
+  "en": "But they moved to {w57} to get away from the war."
+ },
+ "s046:98": {
+  "src": "b63543516d",
+  "en": "Want to go there? To {w57}?"
+ },
+ "s046:99": {
+  "src": "5640932ec5",
+  "en": "Yeah, let's."
+ },
+ "s046:100": {
+  "src": "46a8de249a",
+  "en": "We don't have anything to do until the rain ritual at {w59} is over, anyway."
+ },
+ "s046:101": {
+  "src": "7a16957853",
+  "en": "Yeah, why not? It's spring in {w46}, after all. A stroll around {w57} sounds nice."
+ },
+ "s046:102": {
+  "src": "2533b9be54",
+  "en": "Say, what is this paper {c23.k21} has?"
+ },
+ "s046:103": {
+  "src": "4da4f8ea50",
+  "en": "It's a letter that gives us permission to go and see them."
+ },
+ "s046:104": {
+  "src": "66355c99d7",
+  "en": "You only want to see someone, and you need permission?"
+ },
+ "s046:105": {
+  "src": "30550e78cd",
+  "en": "Yeah, sometimes you need things like that."
+ },
+ "s046:106": {
+  "src": "cb235d631e",
+  "en": "I see... People are complicated."
+ },
+ "s046:107": {
+  "src": "954d78f972",
+  "en": "Hey, I'm back. You guys are having fun."
+ },
+ "s046:108": {
+  "src": "b20eceafbe",
+  "en": "Oh, {c23.k22}. Welcome back."
+ },
+ "s046:109": {
+  "src": "6f2f4eb8c5",
+  "en": "I figured it was about time for dinner. {c23.k26}, what are we having?"
+ },
+ "s046:110": {
+  "src": "32d1d16e37",
+  "en": "...What? Dinner?"
+ },
+ "s046:111": {
+  "src": "4b3f1433f1",
+  "en": "Why are you asking me? I haven't even started on the food yet."
+ },
+ "s046:112": {
+  "src": "fe02074d49",
+  "en": "Seriously? If I'd known, I'd have grabbed something to eat in town."
+ },
+ "s046:113": {
+  "src": "6879a1e2d2",
+  "en": "Honestly... Is that the first thing you say? All right, I'll get it ready right away."
+ },
+ "s046:114": {
+  "src": "de003656bb",
+  "en": "The {w464}'s residence is in {w57}. Let's go there."
+ }
+}

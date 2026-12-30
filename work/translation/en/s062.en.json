@@ -1,0 +1,838 @@
+{
+ "s062:0": {
+  "src": "595a2a3006",
+  "en": "I'm the one who asked {c23.k26} to bring him."
+ },
+ "s062:1": {
+  "src": "64502e1b9d",
+  "en": "I think he might be one of the {w480}."
+ },
+ "s062:2": {
+  "src": "f0b95e2afe",
+  "en": "Come to think of it, who is he?"
+ },
+ "s062:3": {
+  "src": "595a2a3006",
+  "en": "I'm the one who asked {c23.k26} to bring him."
+ },
+ "s062:4": {
+  "src": "da08acf8dc",
+  "en": "He's one of the {w480}. The {w506}."
+ },
+ "s062:5": {
+  "src": "0b538db8e9",
+  "en": "(I can't exactly tell him it's {w7}...)"
+ },
+ "s062:6": {
+  "src": "857d123ddc",
+  "en": "He's hurt, and he's in pain."
+ },
+ "s062:7": {
+  "src": "b5581a70c4",
+  "en": "He's one of the {w480}."
+ },
+ "s062:8": {
+  "src": "5698d3c166",
+  "en": "...Maybe there's no helping it."
+ },
+ "s062:9": {
+  "src": "7554ab7ffc",
+  "en": "Saving just one person won't affect the war, will it?"
+ },
+ "s062:10": {
+  "src": "c22108f24b",
+  "en": "He's awake, but... are you going to execute him?"
+ },
+ "s062:11": {
+  "src": "b0c21058f1",
+  "en": "N-No, not yet."
+ },
+ "s062:12": {
+  "src": "b62a8e9097",
+  "en": "Can't we go back to {w46} first and take our time to think?"
+ },
+ "s062:13": {
+  "src": "c3a78c7780",
+  "en": "The {w480} are our friends. I can't abandon him."
+ },
+ "s062:14": {
+  "src": "835a2cde6a",
+  "en": "I'm only doing what I believe in."
+ },
+ "s062:15": {
+  "src": "4374cc03d3",
+  "en": "(I don't feel like I can make him understand...)"
+ },
+ "s062:16": {
+  "src": "55a0756586",
+  "en": "Whatever happens, I'm ready for it."
+ },
+ "s062:17": {
+  "src": "8c3aaeb0fe",
+  "en": "I understand what you're saying, {c23.k23}, but... still..."
+ },
+ "s062:18": {
+  "src": "ea82e153c1",
+  "en": "I won't change my mind, however much we talk."
+ },
+ "s062:19": {
+  "src": "b920365ac1",
+  "en": "Maybe I said a little too much, too..."
+ },
+ "s062:20": {
+  "src": "e73ce073f2",
+  "en": "It might be better not to see him for a while."
+ },
+ "s062:21": {
+  "src": "0f1f8d8378",
+  "en": "I don't care about someone that stubborn!"
+ },
+ "s062:22": {
+  "src": "1950c3bb49",
+  "en": "What do I do? His fever won't go down. It must be from the wound..."
+ },
+ "s062:23": {
+  "src": "fd34d78347",
+  "en": "Hey, I heard. They say you picked up a man by the side of the road."
+ },
+ "s062:24": {
+  "src": "b521bb1158",
+  "en": "Stop it. This isn't the time for that."
+ },
+ "s062:25": {
+  "src": "06b3fdfd30",
+  "en": "But it bothers me. You're nursing him tenderly with your own hands, aren't you, princess?"
+ },
+ "s062:26": {
+  "src": "322eb86a22",
+  "en": "I thought I'd better see what kind of guy he is..."
+ },
+ "s062:27": {
+  "src": "56e31bde4f",
+  "en": "Oh, he's..."
+ },
+ "s062:28": {
+  "src": "54e40151c7",
+  "en": "...His fever won't go down because of his wounds..."
+ },
+ "s062:29": {
+  "src": "5292a28f5f",
+  "en": "This might get a little troublesome."
+ },
+ "s062:30": {
+  "src": "778512d34f",
+  "en": "Oh well. I'm not keen on asking him for help, but..."
+ },
+ "s062:31": {
+  "src": "3077408716",
+  "en": "Where are you going?"
+ },
+ "s062:32": {
+  "src": "3101bb5caf",
+  "en": "I won't do anything to make it worse. Just wait here."
+ },
+ "s062:33": {
+  "src": "c553bd751d",
+  "en": "I got a painkiller from {c23.k25}."
+ },
+ "s062:34": {
+  "src": "139e35ce33",
+  "en": "I got some cloth, too, so we can make bandages with this."
+ },
+ "s062:35": {
+  "src": "d678b6dae2",
+  "en": "Thank you."
+ },
+ "s062:36": {
+  "src": "cfd016ff2d",
+  "en": "We really ought to have an expert look at him, but..."
+ },
+ "s062:37": {
+  "src": "11434126f5",
+  "en": "Hey, do you have a moment?"
+ },
+ "s062:38": {
+  "src": "fef3b5f141",
+  "en": "...? Who on earth is that?"
+ },
+ "s062:39": {
+  "src": "f35a163e61",
+  "en": "I took him in. He'd collapsed near the battlefield."
+ },
+ "s062:40": {
+  "src": "1f38fce89f",
+  "en": "I'm giving him first aid right now."
+ },
+ "s062:41": {
+  "src": "3c90967496",
+  "en": "{c23.k26}..."
+ },
+ "s062:42": {
+  "src": "447c32c56d",
+  "en": "I'm asking you who he is."
+ },
+ "s062:43": {
+  "src": "4321402f5d",
+  "en": "I don't know who he is, either, but..."
+ },
+ "s062:44": {
+  "src": "6f794e405e",
+  "en": "It's not {c23.k26}'s fault. I was the one who asked--"
+ },
+ "s062:45": {
+  "src": "cc783277ff",
+  "en": "Even so, I'm the one who carried him here."
+ },
+ "s062:46": {
+  "src": "f885fda3a4",
+  "en": "If this is against military law, then the blame is mine."
+ },
+ "s062:47": {
+  "src": "603784efca",
+  "en": "And he has a {w472} in his palm, the same as everyone else."
+ },
+ "s062:48": {
+  "src": "865831ee31",
+  "en": "I don't care about that."
+ },
+ "s062:49": {
+  "src": "2db9210858",
+  "en": "Do you mean him?"
+ },
+ "s062:50": {
+  "src": "6f794e405e",
+  "en": "It's not {c23.k26}'s fault. I was the one who asked--"
+ },
+ "s062:51": {
+  "src": "cc783277ff",
+  "en": "Even so, I'm the one who carried him here."
+ },
+ "s062:52": {
+  "src": "f885fda3a4",
+  "en": "If this is against military law, then the blame is mine."
+ },
+ "s062:53": {
+  "src": "80e203ad08",
+  "en": "The {w480}...? That's not what I'm asking."
+ },
+ "s062:54": {
+  "src": "e4e1949122",
+  "en": "He's badly wounded, and he's still unconscious."
+ },
+ "s062:55": {
+  "src": "01fbeee7c5",
+  "en": "In this state, we can't find out who he is."
+ },
+ "s062:56": {
+  "src": "5f7113df95",
+  "en": "But he can't be a villager, dressed like this."
+ },
+ "s062:57": {
+  "src": "8f7468e424",
+  "en": "Isn't he a general of the {w244}?"
+ },
+ "s062:58": {
+  "src": "34b79f27c9",
+  "en": "We need to look into it. Hand him over to us."
+ },
+ "s062:59": {
+  "src": "6f79a2e8d4",
+  "en": "What will you do if he is a general of the {w244}?"
+ },
+ "s062:60": {
+  "src": "a757270630",
+  "en": "We'll have to execute him, of course."
+ },
+ "s062:61": {
+  "src": "44e7dc7a51",
+  "en": "If he's from a warrior house, he must be prepared for what comes with defeat."
+ },
+ "s062:62": {
+  "src": "deb645920d",
+  "en": "In that case, I refuse to hand him over."
+ },
+ "s062:63": {
+  "src": "a39ecdae92",
+  "en": "What?!"
+ },
+ "s062:64": {
+  "src": "a4a5fecbae",
+  "en": "He's one of the {w480}. He has the power to protect the {w479}, doesn't he?"
+ },
+ "s062:65": {
+  "src": "dc5848942e",
+  "en": "I can't have you executing him."
+ },
+ "s062:66": {
+  "src": "b9d9398519",
+  "en": "You've got nerve. I take it you're ready for what comes of saying that?"
+ },
+ "s062:67": {
+  "src": "0d1f4f1837",
+  "en": "(What do I do...? {c23.k23} is really angry. But--)"
+ },
+ "s062:68": {
+  "src": "c62629376d",
+  "en": "Do we really have to hand him over?"
+ },
+ "s062:69": {
+  "src": "fb429b7575",
+  "en": "Even if that's true, if he's one of the {w244}, he's an enemy!"
+ },
+ "s062:70": {
+  "src": "c8ecd7256e",
+  "en": "Then I'll have him carried off."
+ },
+ "s062:71": {
+  "src": "0cabc2ae0c",
+  "en": "Um... But could you please wait just a little longer?"
+ },
+ "s062:72": {
+  "src": "72e54b6a4b",
+  "en": "Why? He might be one of the {w244}!"
+ },
+ "s062:73": {
+  "src": "095197b96e",
+  "en": "My, my, how lively it is here."
+ },
+ "s062:74": {
+  "src": "ca56425cbb",
+  "en": "{c23.k25}."
+ },
+ "s062:75": {
+  "src": "ca56425cbb",
+  "en": "{c23.k25}."
+ },
+ "s062:76": {
+  "src": "ae1e38cc77",
+  "en": "There's no use arguing about it here."
+ },
+ "s062:77": {
+  "src": "090d4229b5",
+  "en": "Why don't we wait until the wounded man wakes up?"
+ },
+ "s062:78": {
+  "src": "e012388cdc",
+  "en": "He can't go anywhere with these wounds."
+ },
+ "s062:79": {
+  "src": "37503d97b9",
+  "en": "We have enough time to cool our heads."
+ },
+ "s062:80": {
+  "src": "c522e117b2",
+  "en": "...You're as good as ever at talking people around."
+ },
+ "s062:81": {
+  "src": "43a77d4fdf",
+  "en": "How unkind. Please call it my natural virtue."
+ },
+ "s062:82": {
+  "src": "c372f882d6",
+  "en": "...I hope he'll be okay..."
+ },
+ "s062:83": {
+  "src": "f755de0f08",
+  "en": "{c23.k25}... How is he doing?"
+ },
+ "s062:84": {
+  "src": "e7fd109564",
+  "en": "Tonight may decide whether he lives."
+ },
+ "s062:85": {
+  "src": "7f693b59ca",
+  "en": "Although... with {c23.k23} the way he is..."
+ },
+ "s062:86": {
+  "src": "acd347a2c7",
+  "en": "{c36}(...At this rate, he won't escape execution.)"
+ },
+ "s062:87": {
+  "src": "b37c46bed2",
+  "en": "{c36}(Who else has as much say in this army as Kurou does...?)"
+ },
+ "s062:88": {
+  "src": "a16a2b10b2",
+  "en": "Senpai, please excuse me for a bit."
+ },
+ "s062:89": {
+  "src": "41d49d62ff",
+  "en": "Okay. Where are you going?"
+ },
+ "s062:90": {
+  "src": "e08cd2a25a",
+  "en": "Well, I don't know if it'll work..."
+ },
+ "s062:91": {
+  "src": "ddc95087b6",
+  "en": "Could you watch over him, Senpai?"
+ },
+ "s062:92": {
+  "src": "cb6072f162",
+  "en": "Then I will excuse myself for a while, too."
+ },
+ "s062:93": {
+  "src": "99c924c673",
+  "en": "I'm going to see how the other wounded are doing."
+ },
+ "s062:94": {
+  "src": "99ddd7fe29",
+  "en": "How's the patient?"
+ },
+ "s062:95": {
+  "src": "3c0869ab75",
+  "en": "Well... he still hasn't woken up..."
+ },
+ "s062:96": {
+  "src": "4782c4efa5",
+  "en": "I see. I brought something to bring him around. Give it a try if you like."
+ },
+ "s062:97": {
+  "src": "7a0e24883c",
+  "en": "Okay, thank you. I'll try it."
+ },
+ "s062:98": {
+  "src": "c43fc69592",
+  "en": "--Nn..."
+ },
+ "s062:99": {
+  "src": "0394f6d9cf",
+  "en": "Oh, are you awake?"
+ },
+ "s062:100": {
+  "src": "5872fc9516",
+  "en": "...!"
+ },
+ "s062:101": {
+  "src": "937f234674",
+  "en": "It's all right, don't worry. I want to help you."
+ },
+ "s062:102": {
+  "src": "43f29c9f30",
+  "en": "Please tell me. Who are you?"
+ },
+ "s062:103": {
+  "src": "57d8fe33dc",
+  "en": "I do not intend to give my name."
+ },
+ "s062:104": {
+  "src": "b3bc107f27",
+  "en": "I believe I am a worthy foe for you. --Strike me down, and quickly."
+ },
+ "s062:105": {
+  "src": "56e57832cb",
+  "en": "Please wait a minute! You're not my enemy."
+ },
+ "s062:106": {
+  "src": "3e5b6e0e98",
+  "en": "You're one of the {w480}."
+ },
+ "s062:107": {
+  "src": "e8969cfdf4",
+  "en": "That cannot be."
+ },
+ "s062:108": {
+  "src": "04345961f7",
+  "en": "You are mistaken. Such a thing could never be."
+ },
+ "s062:109": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s062:110": {
+  "src": "0dd1a722a5",
+  "en": "The {w480} serve the {w476}, and possess sacred energy."
+ },
+ "s062:111": {
+  "src": "5fbf62cb34",
+  "en": "They have nothing to do with me."
+ },
+ "s062:112": {
+  "src": "e790687990",
+  "en": "But you have a dragon's {w472}, just like everyone else."
+ },
+ "s062:113": {
+  "src": "88e00f023d",
+  "en": "You can see it? The stone that dwells in my... hand?"
+ },
+ "s062:114": {
+  "src": "93527a8b63",
+  "en": "Yes. Maybe because I'm the {w477}? I can see it."
+ },
+ "s062:115": {
+  "src": "f10257422c",
+  "en": "You are... the {w479}...?"
+ },
+ "s062:116": {
+  "src": "be65b71bfb",
+  "en": "I guess I'm really not much like a {w479}, am I?"
+ },
+ "s062:117": {
+  "src": "aec50cadd8",
+  "en": "No, this pure presence... So this is what is called sacred energy."
+ },
+ "s062:118": {
+  "src": "b013d15696",
+  "en": "...I feel I can understand that you are the {w479}."
+ },
+ "s062:119": {
+  "src": "994385d3c6",
+  "en": "I understand. I place myself in your hands."
+ },
+ "s062:120": {
+  "src": "848bb94fa8",
+  "en": "...Where am I?"
+ },
+ "s062:121": {
+  "src": "697e4cbdc0",
+  "en": "...Ngh, ah!"
+ },
+ "s062:122": {
+  "src": "64d66f9d16",
+  "en": "(Oh no, I'm sorry, {c23.k28}.)"
+ },
+ "s062:123": {
+  "src": "3a3d877138",
+  "en": "Are you all right?"
+ },
+ "s062:124": {
+  "src": "c557ac1a8c",
+  "en": "This is... White banners? The bamboo and {w355} crest? ...The {w245}... camp..."
+ },
+ "s062:125": {
+  "src": "4dfd385da5",
+  "en": "You're all right now. Please don't worry."
+ },
+ "s062:126": {
+  "src": "01fbefefe4",
+  "en": "You are... the one who saved me in {w46}...?"
+ },
+ "s062:127": {
+  "src": "5dbb6f654c",
+  "en": "I did not think... that I would meet you again in such a place."
+ },
+ "s062:128": {
+  "src": "e42995da71",
+  "en": "Are you on the side of the {w245}?"
+ },
+ "s062:129": {
+  "src": "b3bc107f27",
+  "en": "I believe I am a worthy foe for you. --Strike me down, and quickly."
+ },
+ "s062:130": {
+  "src": "362f2935e0",
+  "en": "Wait! I don't think of you as an enemy. You're one of the {w480}, after all--"
+ },
+ "s062:131": {
+  "src": "1419aaa0fd",
+  "en": "I'll protect you."
+ },
+ "s062:132": {
+  "src": "0247b33344",
+  "en": "Oh, right, I'll give you this."
+ },
+ "s062:133": {
+  "src": "d67246e262",
+  "en": "This is..."
+ },
+ "s062:134": {
+  "src": "cb9c8020bc",
+  "en": "{c36}(A piece... of the red {w437} that I need to keep my human form.)"
+ },
+ "s062:135": {
+  "src": "202698c4e7",
+  "en": "{c36}(Does she know that I am an {w30}?)"
+ },
+ "s062:136": {
+  "src": "b2d25e2c04",
+  "en": "May I truly keep this?"
+ },
+ "s062:137": {
+  "src": "e576a7f0a5",
+  "en": "Yes, I thought it'd be better if you had it."
+ },
+ "s062:138": {
+  "src": "bbb687a05a",
+  "en": "...I see."
+ },
+ "s062:139": {
+  "src": "d737ccf390",
+  "en": "...Forgive me."
+ },
+ "s062:140": {
+  "src": "453766821f",
+  "en": "Okay! Leave it to me."
+ },
+ "s062:141": {
+  "src": "7830cb5dd4",
+  "en": "I have to go and get some cold water."
+ },
+ "s062:142": {
+  "src": "6b561c3db5",
+  "en": "Is he awake already?"
+ },
+ "s062:143": {
+  "src": "5664c5cb6d",
+  "en": "{c23.k23}, you're not asking because you're worried, are you?"
+ },
+ "s062:144": {
+  "src": "409dba2613",
+  "en": "That's not what I'm talking about."
+ },
+ "s062:145": {
+  "src": "d425eda00a",
+  "en": "In this war, friends, acquaintances and families are fighting on opposite sides."
+ },
+ "s062:146": {
+  "src": "d5a290c5a4",
+  "en": "Everyone has someone among the enemy they'd save if they could."
+ },
+ "s062:147": {
+  "src": "a9b188158d",
+  "en": "But if we allowed that, we couldn't wage war."
+ },
+ "s062:148": {
+  "src": "c8c320b177",
+  "en": "Helping an enemy without permission is forbidden."
+ },
+ "s062:149": {
+  "src": "863ee6b1cd",
+  "en": "If we bend military law to save him, nobody will follow us anymore."
+ },
+ "s062:150": {
+  "src": "2d929e318f",
+  "en": "But even so!!"
+ },
+ "s062:151": {
+  "src": "c0f5e72dbd",
+  "en": "And what if he acts for the {w244} here inside our camp?"
+ },
+ "s062:152": {
+  "src": "fb6c89f6e1",
+  "en": "He could put all of our people in danger."
+ },
+ "s062:153": {
+  "src": "62e3966812",
+  "en": "I intend to."
+ },
+ "s062:154": {
+  "src": "46ee6c30ec",
+  "en": "(I see... What... should I do?)"
+ },
+ "s062:155": {
+  "src": "e574c84f1e",
+  "en": "You're not used to the battlefield. Of course you're shaken when you see a wounded man."
+ },
+ "s062:156": {
+  "src": "c143533998",
+  "en": "But that's war."
+ },
+ "s062:157": {
+  "src": "788350d563",
+  "en": "You're made of awfully soft stuff."
+ },
+ "s062:158": {
+  "src": "c16acdd82d",
+  "en": "But he really was terribly hurt."
+ },
+ "s062:159": {
+  "src": "d038282da8",
+  "en": "Who on earth could've done something so awful...?"
+ },
+ "s062:160": {
+  "src": "3e146e4871",
+  "en": "That's war. He's lucky just to have kept his life."
+ },
+ "s062:161": {
+  "src": "64e5403a8a",
+  "en": "His wounds were really terrible."
+ },
+ "s062:162": {
+  "src": "3d1056dda1",
+  "en": "I don't think it matters how tough he is."
+ },
+ "s062:163": {
+  "src": "34b543e957",
+  "en": "I understand that you want to stand up for a wounded man."
+ },
+ "s062:164": {
+  "src": "3bcbe95ca8",
+  "en": "But the battlefield has its own customs."
+ },
+ "s062:165": {
+  "src": "662843923d",
+  "en": "In any case, as long as you're part of this war, you'll follow my orders on the battlefield."
+ },
+ "s062:166": {
+  "src": "a2f8a33fc2",
+  "en": "Kurou says that, but..."
+ },
+ "s062:167": {
+  "src": "ced0e04d8f",
+  "en": "If he's one of the {w244}, he's an enemy, even if he's one of the {w480} as well."
+ },
+ "s062:168": {
+  "src": "02c74f01ce",
+  "en": "This is all I can do..."
+ },
+ "s062:169": {
+  "src": "6a82e6e54a",
+  "en": "Even if... {c23.k23} never forgives me for it."
+ },
+ "s062:170": {
+  "src": "6a9acf0495",
+  "en": "Even so... I..."
+ },
+ "s062:171": {
+  "src": "b38b54630e",
+  "en": "I can't just leave him, knowing that something terrible will happen to him."
+ },
+ "s062:172": {
+  "src": "cb83af5cb6",
+  "en": "You want me to give you time?"
+ },
+ "s062:173": {
+  "src": "d0cee30877",
+  "en": "Maybe I can persuade him to join us. He even accepted me as the {w479}."
+ },
+ "s062:174": {
+  "src": "10c3972128",
+  "en": "It's true that if he sides with the {w245}, we could take him in."
+ },
+ "s062:175": {
+  "src": "75e92b6730",
+  "en": "The Kajiwara and the Houjou are of {w265} blood, too."
+ },
+ "s062:176": {
+  "src": "dfaacbd4b0",
+  "en": "Even so, they do their duty admirably as part of the {w245}."
+ },
+ "s062:177": {
+  "src": "64bb3463c9",
+  "en": "Then..."
+ },
+ "s062:178": {
+  "src": "a683650549",
+  "en": "But I don't think it will go that well."
+ },
+ "s062:179": {
+  "src": "e667a180c1",
+  "en": "To a warrior, his clan is precious."
+ },
+ "s062:180": {
+  "src": "2a543a8171",
+  "en": "There's no way he'd betray his clan for you, when you've only just met."
+ },
+ "s062:181": {
+  "src": "892b9cf530",
+  "en": "You won't know that until you try."
+ },
+ "s062:182": {
+  "src": "99de2ce399",
+  "en": "You want it to turn out that way so badly that you can't see what's real!"
+ },
+ "s062:183": {
+  "src": "50459bd9ee",
+  "en": "His fate is as good as decided already."
+ },
+ "s062:184": {
+  "src": "a988bde2ba",
+  "en": "Stop looking after him."
+ },
+ "s062:185": {
+  "src": "ae97ec64a6",
+  "en": "Even if you keep on treating his wounds--"
+ },
+ "s062:186": {
+  "src": "aa6ca7c13d",
+  "en": "You'll only grow attached to him, and it'll be harder on you."
+ },
+ "s062:187": {
+  "src": "5c56308aad",
+  "en": "But I can't just leave someone who's hurt!"
+ },
+ "s062:188": {
+  "src": "b175f895f8",
+  "en": "Then do as you please!"
+ },
+ "s062:189": {
+  "src": "55d8db64f0",
+  "en": "{c23.k23} got angry and left..."
+ },
+ "s062:190": {
+  "src": "fe5a30fe76",
+  "en": "It'll be awkward if I leave it like this. I'll talk to {c23.k23} again."
+ },
+ "s062:191": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s062:192": {
+  "src": "533c175116",
+  "en": "--Then do as you please."
+ },
+ "s062:193": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s062:194": {
+  "src": "62344bc441",
+  "en": "I know Kurou has his own position to think of, but..."
+ },
+ "s062:195": {
+  "src": "9284c4e075",
+  "en": "I--"
+ },
+ "s062:196": {
+  "src": "f6fae48efa",
+  "en": "Hey, {c23.k21}. I was looking for you. I've got a message from {c23.k23}."
+ },
+ "s062:197": {
+  "src": "71152b1270",
+  "en": "\"For now, we'll put this matter aside.\""
+ },
+ "s062:198": {
+  "src": "be781b9874",
+  "en": "\"There are still {w30} around here. It's dangerous to let him distract you.\""
+ },
+ "s062:199": {
+  "src": "8d8cb0513b",
+  "en": "--That's what he said. Isn't that good news?"
+ },
+ "s062:200": {
+  "src": "7239df6e1b",
+  "en": "Huh? Oh... Yes. Thank you very much."
+ },
+ "s062:201": {
+  "src": "fbb1dd3cbe",
+  "en": "Well, then. I'd better go and tell {c23.k26}, too."
+ },
+ "s062:202": {
+  "src": "167725bbb7",
+  "en": "See you."
+ },
+ "s062:203": {
+  "src": "570f91f299",
+  "en": "(Maybe {c23.k23} was worried about me?)"
+ },
+ "s062:204": {
+  "src": "54d7a7c884",
+  "en": "{c23.k21}, the voices I heard just now--"
+ },
+ "s062:205": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s062:206": {
+  "src": "a1dd661691",
+  "en": "That {c23.k21} should be blamed... It is because you protected me."
+ },
+ "s062:207": {
+  "src": "4a33eed7da",
+  "en": "Please don't worry about it. Just think about getting better for now."
+ },
+ "s062:208": {
+  "src": "993c6c91f3",
+  "en": "--Forgive me."
+ }
+}

@@ -1,0 +1,866 @@
+{
+ "s229:0": {
+  "src": "2af6d343d8",
+  "en": "(I have to... tell everyone!)"
+ },
+ "s229:1": {
+  "src": "949bbd657a",
+  "en": "What are you doing here?!"
+ },
+ "s229:2": {
+  "src": "0ec9f93b63",
+  "en": "(...That's right... At this time, you're still alive.)"
+ },
+ "s229:3": {
+  "src": "2af6d343d8",
+  "en": "(I have to... tell everyone!)"
+ },
+ "s229:4": {
+  "src": "949bbd657a",
+  "en": "What are you doing here?!"
+ },
+ "s229:5": {
+  "src": "a25741cf30",
+  "en": "I'm the {w477}."
+ },
+ "s229:6": {
+  "src": "371a948e19",
+  "en": "(I have to keep it a secret... This man is an enemy.)"
+ },
+ "s229:7": {
+  "src": "f9336792c8",
+  "en": "Didn't you come to {w48} with {c23.k22}?"
+ },
+ "s229:8": {
+  "src": "5790101dfd",
+  "en": "{w249}... {c23.k22} is with you, isn't he?"
+ },
+ "s229:9": {
+  "src": "34be24ed1c",
+  "en": "--No, I'm sorry. It's nothing."
+ },
+ "s229:10": {
+  "src": "09b297d4f0",
+  "en": "The market in {w95} is busy whenever you come, isn't it?"
+ },
+ "s229:11": {
+  "src": "48f1c658c9",
+  "en": "Yeah, it looks like we can get anything here."
+ },
+ "s229:12": {
+  "src": "fc7e1c4017",
+  "en": "What we have to buy today is..."
+ },
+ "s229:13": {
+  "src": "3e6ec49bc2",
+  "en": "Charcoal, and oil for the lamps."
+ },
+ "s229:14": {
+  "src": "5175698a88",
+  "en": "I'm sorry to drag you along on such sudden errands."
+ },
+ "s229:15": {
+  "src": "07be99ac35",
+  "en": "It couldn't be helped. We ran out while everyone was away."
+ },
+ "s229:16": {
+  "src": "34afe1d5fc",
+  "en": "And if the two of us split up, I think it'll be over soon."
+ },
+ "s229:17": {
+  "src": "88b1a8b900",
+  "en": "You're right. Then I'll buy the charcoal, so would you get the oil?"
+ },
+ "s229:18": {
+  "src": "c865b3232b",
+  "en": "Okay. See you later, then."
+ },
+ "s229:19": {
+  "src": "d4347ba831",
+  "en": "That's what I said, but... where do they sell oil?"
+ },
+ "s229:20": {
+  "src": "1e690ef8aa",
+  "en": "It's not like there's a convenience store or a supermarket..."
+ },
+ "s229:21": {
+  "src": "3fea622b82",
+  "en": "There are all sorts of things at the market, but... could I even tell an oil shop by looking?"
+ },
+ "s229:22": {
+  "src": "3d06676d30",
+  "en": "If it's oil you want, buy it here. It's pure {w749}."
+ },
+ "s229:23": {
+  "src": "7eb28197a8",
+  "en": "I'm glad I found it. Then please fill this jar."
+ },
+ "s229:24": {
+  "src": "19ef8decba",
+  "en": "Thank you for your business!!"
+ },
+ "s229:25": {
+  "src": "da0e6e5b18",
+  "en": "Hm?"
+ },
+ "s229:26": {
+  "src": "05d03d977b",
+  "en": "Oh, there's an evening shower coming."
+ },
+ "s229:27": {
+  "src": "f89f655140",
+  "en": "You'd better hurry home, too, before you get wet."
+ },
+ "s229:28": {
+  "src": "eef30d3fcf",
+  "en": "Y-Yes."
+ },
+ "s229:29": {
+  "src": "41037dd942",
+  "en": "What should I do? The rain's getting stronger."
+ },
+ "s229:30": {
+  "src": "ae3a153b67",
+  "en": "Is there anywhere to take shelter...? Oh, under that tree!"
+ },
+ "s229:31": {
+  "src": "7fe630c36e",
+  "en": "Phew... Thank goodness. I don't think I'll get that wet... here."
+ },
+ "s229:32": {
+  "src": "d7409e2e3e",
+  "en": "It doesn't look like it'll stop for a while. I wonder if {c23.k30}'s all right..."
+ },
+ "s229:34": {
+  "src": "035013d29f",
+  "en": "The one I wait for does not come... An unexpected guest does... huh?"
+ },
+ "s229:35": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s229:36": {
+  "src": "9e01d850ca",
+  "en": "...There's no need to be so surprised..."
+ },
+ "s229:37": {
+  "src": "9d26809dc1",
+  "en": "Unless this tree belongs to you, miss... that is."
+ },
+ "s229:38": {
+  "src": "9bd8a64ea1",
+  "en": "You're... {w14}?!"
+ },
+ "s229:39": {
+  "src": "9bd8a64ea1",
+  "en": "You're... {w14}?!"
+ },
+ "s229:40": {
+  "src": "6f4d00f45e",
+  "en": "--Hm?"
+ },
+ "s229:41": {
+  "src": "67521ef110",
+  "en": "{c23.k21}, welcome back. Your hair is wet."
+ },
+ "s229:42": {
+  "src": "bb39180c18",
+  "en": "You were caught in the rain. Are you all right?"
+ },
+ "s229:43": {
+  "src": "7fcebd2ccb",
+  "en": "Ngh... Just now, over there...!"
+ },
+ "s229:44": {
+  "src": "16f30143de",
+  "en": "{w479}? Did something happen?"
+ },
+ "s229:45": {
+  "src": "254000b52b",
+  "en": "Calm yourself, {c23.k21}."
+ },
+ "s229:46": {
+  "src": "90b9dd2041",
+  "en": "Y-Yes, {c23.k29}. ...I'm sorry."
+ },
+ "s229:47": {
+  "src": "4676987f65",
+  "en": "(I have to calm down and tell them properly...)"
+ },
+ "s229:48": {
+  "src": "366b6f19cb",
+  "en": "That is good. Tell us what happened."
+ },
+ "s229:49": {
+  "src": "08b6174b26",
+  "en": "...Yes. When I was taking shelter from the rain just now, {c23.k33} was there."
+ },
+ "s229:50": {
+  "src": "4b38dd3b10",
+  "en": "Tomomori...?! You mean {w14}? Of the {w244}?"
+ },
+ "s229:51": {
+  "src": "376fc7ec2f",
+  "en": "So I thought that I had to tell everyone."
+ },
+ "s229:52": {
+  "src": "9e554930b8",
+  "en": "{c23.k21}, you knew {c23.k33}? When--"
+ },
+ "s229:53": {
+  "src": "963e46f310",
+  "en": "Leave that for now. If we are to go after him, let us go."
+ },
+ "s229:54": {
+  "src": "8b9236cd4b",
+  "en": "Yes, Sensei."
+ },
+ "s229:55": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s229:56": {
+  "src": "4fee446cb6",
+  "en": "Huh...? There's nobody here."
+ },
+ "s229:57": {
+  "src": "fa1dc679cf",
+  "en": "Was {w14} really here...?"
+ },
+ "s229:58": {
+  "src": "4984c830e1",
+  "en": "He really was. I met him here just now."
+ },
+ "s229:59": {
+  "src": "f2f7de9eeb",
+  "en": "We don't doubt your story."
+ },
+ "s229:60": {
+  "src": "1db363fbd0",
+  "en": "The rain has stopped. If he was taking shelter, he must have left already."
+ },
+ "s229:61": {
+  "src": "1aba8442d1",
+  "en": "I see... You're right."
+ },
+ "s229:62": {
+  "src": "b5788d3fd7",
+  "en": "...So you know my name... Have we met?"
+ },
+ "s229:63": {
+  "src": "e21754a847",
+  "en": "(Oh, right. In this fate, it's the first time that {c23.k33} has met me...)"
+ },
+ "s229:64": {
+  "src": "e837484289",
+  "en": "Even if we have, I don't remember it. I suppose... that's how it is."
+ },
+ "s229:65": {
+  "src": "073c95d1cf",
+  "en": "Oh, well... something like that."
+ },
+ "s229:66": {
+  "src": "d1a40334ea",
+  "en": "(He's convinced himself. I guess... I'm saved?)"
+ },
+ "s229:67": {
+  "src": "0ab07ffa58",
+  "en": "(For now-- you're still here.)"
+ },
+ "s229:68": {
+  "src": "3d484dcd28",
+  "en": "(Whatever may happen in the future ahead...)"
+ },
+ "s229:69": {
+  "src": "aca6492227",
+  "en": "See you."
+ },
+ "s229:70": {
+  "src": "ac8e23111c",
+  "en": "(For now, you're still... alive.)"
+ },
+ "s229:71": {
+  "src": "46ffd43e6b",
+  "en": "Why are you crying?"
+ },
+ "s229:72": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s229:73": {
+  "src": "0df599aeff",
+  "en": "(I'm-- crying...?)"
+ },
+ "s229:74": {
+  "src": "f1957ec60d",
+  "en": "Heh... Are you afraid of me? If you know who I am--"
+ },
+ "s229:75": {
+  "src": "53b04594e7",
+  "en": "No! I'm not afraid. It's not that..."
+ },
+ "s229:76": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s229:77": {
+  "src": "1b2cd8988e",
+  "en": "{c23.k33}, I... With you, I--"
+ },
+ "s229:78": {
+  "src": "c23c441072",
+  "en": "Will you let me... dance one dance with you?"
+ },
+ "s229:79": {
+  "src": "bf1789e3a2",
+  "en": "(What... should I say to him?)"
+ },
+ "s229:80": {
+  "src": "cf5d7ee512",
+  "en": "(The Tomomori who's here now doesn't know me.)"
+ },
+ "s229:81": {
+  "src": "12b9520dd5",
+  "en": "(There's no way that he could know about any of the times that we met.)"
+ },
+ "s229:82": {
+  "src": "4c3c6ba51d",
+  "en": "Hey... I've been looking forward to this, {c23.k21}."
+ },
+ "s229:83": {
+  "src": "f07c9901a6",
+  "en": "...You were the star of the show at {w52}, weren't you?"
+ },
+ "s229:84": {
+  "src": "961db86300",
+  "en": "You'll amuse me... too, won't you...?"
+ },
+ "s229:85": {
+  "src": "2577611447",
+  "en": "(He doesn't... remember anything. He doesn't know. It's only natural.)"
+ },
+ "s229:86": {
+  "src": "b509f81679",
+  "en": "...What a strange woman."
+ },
+ "s229:87": {
+  "src": "0e2d7a4349",
+  "en": "What did you come to {w48} for?"
+ },
+ "s229:88": {
+  "src": "6b3e8da6b2",
+  "en": "Could it be... that the {w244} are trying to meet the {w386}, too?"
+ },
+ "s229:89": {
+  "src": "d704c7c09e",
+  "en": "So you're no mere servant girl... after all."
+ },
+ "s229:90": {
+  "src": "b05a850356",
+  "en": "How much do you know?"
+ },
+ "s229:91": {
+  "src": "523b2f50df",
+  "en": "How much...? I was only guessing..."
+ },
+ "s229:92": {
+  "src": "b57f5b7a2a",
+  "en": "{c18}...If you don't mean to tell me, that's fine."
+ },
+ "s229:93": {
+  "src": "92722de12a",
+  "en": "When the rain stops... it'll vanish. It's only a tie as brief as a bubble."
+ },
+ "s229:94": {
+  "src": "d4dbe7af2b",
+  "en": "...Don't you think that I'm strange?"
+ },
+ "s229:95": {
+  "src": "334d320d5e",
+  "en": "Who do you think I am?"
+ },
+ "s229:96": {
+  "src": "96ba483b25",
+  "en": "Heh... Is that a riddle?"
+ },
+ "s229:97": {
+  "src": "18c910e6aa",
+  "en": "You must be very tired of this rain, too, miss."
+ },
+ "s229:98": {
+  "src": "c40dc9ab1d",
+  "en": "...You're not a girl of {w48}."
+ },
+ "s229:99": {
+  "src": "ca6fb96388",
+  "en": "{c18}Nor one of {c23.k42}'s {w39}s, I'd say. Nor... on a pilgrimage to {w48}."
+ },
+ "s229:100": {
+  "src": "1e8543b9e5",
+  "en": "...No."
+ },
+ "s229:101": {
+  "src": "16943ba9a5",
+  "en": "To begin with, those clothes... You can't be any ordinary town girl..."
+ },
+ "s229:102": {
+  "src": "04de4fb9f5",
+  "en": "Not from {w46}, either... No, it's as if you came from a different world."
+ },
+ "s229:103": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s229:104": {
+  "src": "854e491b30",
+  "en": "Heh... You look as if I'd struck home."
+ },
+ "s229:105": {
+  "src": "43579674c8",
+  "en": "I'm..."
+ },
+ "s229:106": {
+  "src": "48a0c0678e",
+  "en": "Saying nothing, huh...? How dull."
+ },
+ "s229:107": {
+  "src": "69c3fcb255",
+  "en": "Well, fine. It's about time."
+ },
+ "s229:108": {
+  "src": "ec7f9ce068",
+  "en": "About time...?"
+ },
+ "s229:109": {
+  "src": "566f2320cf",
+  "en": "{w48} is peaceful. ...It's full of gentle lies and pretense, isn't it?"
+ },
+ "s229:110": {
+  "src": "5a605a9383",
+  "en": "There shouldn't have been anyone here who knows me."
+ },
+ "s229:111": {
+  "src": "93960a4b5c",
+  "en": "Ngh...!"
+ },
+ "s229:112": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s229:113": {
+  "src": "772aa87bbc",
+  "en": "You're not going to... cut me down?"
+ },
+ "s229:114": {
+  "src": "8a7dc920c0",
+  "en": "...The rain has stopped."
+ },
+ "s229:115": {
+  "src": "3d864f8a8b",
+  "en": "The gods of {w48} seem to be protecting you, miss."
+ },
+ "s229:116": {
+  "src": "7563fd57c3",
+  "en": "You were \"lucky.\""
+ },
+ "s229:117": {
+  "src": "1bd8f59830",
+  "en": "There's no rain to wash away the blood that would flow here, either."
+ },
+ "s229:118": {
+  "src": "4917db4149",
+  "en": "A tryst between two people caught in the rain... It ends when the sun shines."
+ },
+ "s229:119": {
+  "src": "396d2dff9e",
+  "en": "(Was I lucky? Or...)"
+ },
+ "s229:120": {
+  "src": "280db14c09",
+  "en": "Heh... I see. The {w477}... huh? That {w476}?"
+ },
+ "s229:121": {
+  "src": "cda5040ed1",
+  "en": "You know about her?"
+ },
+ "s229:122": {
+  "src": "6e368158ac",
+  "en": "She's of the dragon god who is said to protect {w46}, isn't she?"
+ },
+ "s229:123": {
+  "src": "25d1592cef",
+  "en": "You call yourself the {w479} of a god who has perished. How amusing..."
+ },
+ "s229:124": {
+  "src": "c276918524",
+  "en": "Don't you think that it's a joke? Or that I'm lying?"
+ },
+ "s229:125": {
+  "src": "9a0281b881",
+  "en": "{c18}...{w48} is the hidden land where the living and the dead come and go."
+ },
+ "s229:126": {
+  "src": "e93dc6f4e1",
+  "en": "It's another world within this one. A fit place for a {w479} to be."
+ },
+ "s229:127": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s229:128": {
+  "src": "32bf3fef18",
+  "en": "...Would it satisfy you more if I said that I couldn't believe it?"
+ },
+ "s229:129": {
+  "src": "3f40f13436",
+  "en": "It's not that, but..."
+ },
+ "s229:130": {
+  "src": "0fa349c99b",
+  "en": "You asked if \"the {w244}, too\"..."
+ },
+ "s229:131": {
+  "src": "b27d3e7adc",
+  "en": "Are you going to meet the {w386} too, {w479}?"
+ },
+ "s229:132": {
+  "src": "270b8bbe9e",
+  "en": "That's right. I... came here with everyone from the {w245}."
+ },
+ "s229:133": {
+  "src": "b2f2873a05",
+  "en": "...Huh. The {w245}... is it?"
+ },
+ "s229:134": {
+  "src": "c820969423",
+  "en": "That's right. I'm your enemy."
+ },
+ "s229:135": {
+  "src": "668021a48c",
+  "en": "...I hear that the {w30} we let loose at the {w271} in the battle of {w53} was done away with."
+ },
+ "s229:136": {
+  "src": "9091a87abf",
+  "en": "...Then was that you, too?"
+ },
+ "s229:137": {
+  "src": "17b311d19d",
+  "en": "...That's right. I'm the one who sealed that {w30}."
+ },
+ "s229:138": {
+  "src": "7a3c6ab501",
+  "en": "You're honest to a fault. Or are you that sure of your skill?"
+ },
+ "s229:139": {
+  "src": "d8cead5160",
+  "en": "...I just don't want to keep secrets from you."
+ },
+ "s229:140": {
+  "src": "168630e4f0",
+  "en": "Oh...?"
+ },
+ "s229:141": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s229:142": {
+  "src": "b7edb38510",
+  "en": "...Heh... You've got good eyes."
+ },
+ "s229:143": {
+  "src": "b657bc7ba3",
+  "en": "I see... So you're the {w479}... And with the {w245}. That suits me perfectly."
+ },
+ "s229:144": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s229:145": {
+  "src": "e62fcb4730",
+  "en": "You have eyes like sparks. The eyes of someone who's seen the far shore."
+ },
+ "s229:146": {
+  "src": "8782944f91",
+  "en": "...On the battlefield, they must become a hotter flame."
+ },
+ "s229:147": {
+  "src": "caf3c1de57",
+  "en": "Only an enemy gets to see those eyes."
+ },
+ "s229:148": {
+  "src": "e4bea61baa",
+  "en": "--Only me."
+ },
+ "s229:149": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s229:150": {
+  "src": "38d0a7ca49",
+  "en": "I had... quite a good time."
+ },
+ "s229:151": {
+  "src": "fa053e1674",
+  "en": "Don't let anyone else... kill you before we meet again."
+ },
+ "s229:152": {
+  "src": "6093a4f32c",
+  "en": "I didn't come to {w48} by myself, you know."
+ },
+ "s229:153": {
+  "src": "a9b84eaef9",
+  "en": "It wouldn't be right to go with you guys without even asking."
+ },
+ "s229:154": {
+  "src": "c3075e1143",
+  "en": "(The one {c23.k22} said he's traveling with... It could be {c23.k33}, couldn't it?)"
+ },
+ "s229:155": {
+  "src": "1b8ec03519",
+  "en": "Wait, {c23.k33}. Could it be that..."
+ },
+ "s229:156": {
+  "src": "255298d338",
+  "en": "Are you trying... to play games with me?"
+ },
+ "s229:157": {
+  "src": "7e5bcebf9f",
+  "en": "It's not that. It's nothing, so forget it..."
+ },
+ "s229:158": {
+  "src": "66ef1223f7",
+  "en": "Heh... Fine."
+ },
+ "s229:159": {
+  "src": "ec09246b1e",
+  "en": "If you're with the {w245}... we'll meet sooner or later, like it or not."
+ },
+ "s229:160": {
+  "src": "f40c9e89ff",
+  "en": "When that time comes... I hope that it'll be on the battlefield, {w479}."
+ },
+ "s229:161": {
+  "src": "555e44c4b5",
+  "en": "You know a lot. Is it some divine power?"
+ },
+ "s229:162": {
+  "src": "8e613489c9",
+  "en": "It's nothing like that. I'm {c23.k22}'s childhood friend."
+ },
+ "s229:163": {
+  "src": "c422ea0e1b",
+  "en": "That can't be all."
+ },
+ "s229:164": {
+  "src": "b19a507a95",
+  "en": "You must know more... even things that you shouldn't."
+ },
+ "s229:165": {
+  "src": "0280f6c7b9",
+  "en": "You mean that {c23.k22} is \"{w249}\"?"
+ },
+ "s229:166": {
+  "src": "5eb7a99972",
+  "en": "Heh... Hehe... You really are an amusing woman."
+ },
+ "s229:167": {
+  "src": "424b10b31c",
+  "en": "You reveal that you're with the {w245}, and then you say a thing like that so readily."
+ },
+ "s229:168": {
+  "src": "ec6e7bb13d",
+  "en": "Arikawa doesn't know that you're with the {w245}, does he...?"
+ },
+ "s229:169": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s229:170": {
+  "src": "49d1270687",
+  "en": "You see through {c23.k22}, too... huh?"
+ },
+ "s229:171": {
+  "src": "c622ebf803",
+  "en": "...The {w479} must have very {w733}."
+ },
+ "s229:172": {
+  "src": "952fd96886",
+  "en": "I only knew because we came from the same world."
+ },
+ "s229:173": {
+  "src": "34125a0c4e",
+  "en": "I'm {c23.k22}'s childhood friend."
+ },
+ "s229:174": {
+  "src": "d4949d7299",
+  "en": "And he's one of your {w480}... is he?"
+ },
+ "s229:175": {
+  "src": "b4d8a95cc9",
+  "en": "Will you come?"
+ },
+ "s229:176": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s229:177": {
+  "src": "638b2d5e29",
+  "en": "Don't worry. I won't tell you to come over to the {w244}."
+ },
+ "s229:178": {
+  "src": "5b5da952aa",
+  "en": "I don't mean to spoil my own fun, either..."
+ },
+ "s229:179": {
+  "src": "b6a27b2f71",
+  "en": "{c23.k33}, you're late--"
+ },
+ "s229:180": {
+  "src": "333283605b",
+  "en": "{c23.k21}?!"
+ },
+ "s229:181": {
+  "src": "497db000a0",
+  "en": "{c23.k22}..."
+ },
+ "s229:182": {
+  "src": "943b4aed34",
+  "en": "...It's nothing to be that surprised about."
+ },
+ "s229:183": {
+  "src": "72950d3584",
+  "en": "I was kind enough to bring you your childhood friend."
+ },
+ "s229:184": {
+  "src": "12db56f0f2",
+  "en": "I'd say that you could thank me for it."
+ },
+ "s229:185": {
+  "src": "444139c624",
+  "en": "...You've got some nerve."
+ },
+ "s229:186": {
+  "src": "bb82f9de36",
+  "en": "Um, we met by chance when I was taking shelter from the rain..."
+ },
+ "s229:187": {
+  "src": "3836ded3f8",
+  "en": "I found out that he knew you, {c23.k22}, so I had him bring me here."
+ },
+ "s229:188": {
+  "src": "46f76097ca",
+  "en": "--Sorry. I never thought that I'd see you here."
+ },
+ "s229:189": {
+  "src": "8f7b929305",
+  "en": "Yeah, I was surprised, too."
+ },
+ "s229:190": {
+  "src": "1f6505d1d4",
+  "en": "So, what happened with that apparition on the {w88}? Does it look like you can solve it?"
+ },
+ "s229:191": {
+  "src": "31ace3573d",
+  "en": "We found the {w30} that's flooding the {w88} upstream, but..."
+ },
+ "s229:192": {
+  "src": "065500c242",
+  "en": "it got away downstream."
+ },
+ "s229:193": {
+  "src": "ead78febf4",
+  "en": "So you're in the middle of looking for that {w30} now?"
+ },
+ "s229:194": {
+  "src": "79e26cc581",
+  "en": "No, we found the {w30}. It's disguised as a {w41} now, and it's with {c23.k42}."
+ },
+ "s229:195": {
+  "src": "973b9ed138",
+  "en": "He really isn't... choosy, either. He doesn't even mind... if it's an {w30}, huh?"
+ },
+ "s229:196": {
+  "src": "ae8bfcb80a",
+  "en": "{c23.k42} hasn't noticed what the {w30} really is, either. We have to do something soon..."
+ },
+ "s229:197": {
+  "src": "3178c8b64c",
+  "en": "All right, we'll go along with you."
+ },
+ "s229:198": {
+  "src": "33634458e7",
+  "en": "I know a lot of people, you know. There must be something that we can do to help."
+ },
+ "s229:199": {
+  "src": "ad49e53b4e",
+  "en": "Oh, no, it's evening already."
+ },
+ "s229:200": {
+  "src": "5b718c3ccb",
+  "en": "I have to go back, or everyone will worry."
+ },
+ "s229:201": {
+  "src": "a4c0908d5f",
+  "en": "Yeah, you mean the other {w480}. {c23.k26}'s a worrier, too."
+ },
+ "s229:202": {
+  "src": "fcd5f1ec2d",
+  "en": "See you, {c23.k21}. Come by if anything happens."
+ },
+ "s229:203": {
+  "src": "64d239b316",
+  "en": "We'll be at the inn just ahead for a while. If you're lucky, you'll find us there."
+ },
+ "s229:204": {
+  "src": "47a543fe44",
+  "en": "Okay. See you, then."
+ },
+ "s229:205": {
+  "src": "346cdd9de0",
+  "en": "...*Sigh*..."
+ },
+ "s229:206": {
+  "src": "a15eedecb8",
+  "en": "Heh... It seems that this little surprise wasn't to my brother's taste."
+ },
+ "s229:207": {
+  "src": "365d731f61",
+  "en": "I'd have been better off leaving you behind."
+ },
+ "s229:208": {
+  "src": "11c2691b91",
+  "en": "The {w244} are on the way down. Even here in {w48}, we don't get a warm welcome anymore."
+ },
+ "s229:209": {
+  "src": "27e0b0ffe4",
+  "en": "At worst, if they find out that we're {w244}, we couldn't complain if they attacked us."
+ },
+ "s229:210": {
+  "src": "7a4ce89933",
+  "en": "It's dangerous enough that {c23.k37} told me to take you along, at least."
+ },
+ "s229:211": {
+  "src": "16589ecb46",
+  "en": "It's not like you don't get that, either."
+ },
+ "s229:212": {
+  "src": "37e5ad68a9",
+  "en": "Yes. ...It looks like I won't be bored."
+ },
+ "s229:213": {
+  "src": "f40fe8fa6d",
+  "en": "I'm telling you not to cause any trouble."
+ },
+ "s229:214": {
+  "src": "8f7f4c2b13",
+  "en": "Don't drag her into the {w244}'s affairs."
+ },
+ "s229:215": {
+  "src": "7eaf3afb3f",
+  "en": "Heh... How kind you are."
+ },
+ "s229:216": {
+  "src": "3e7e444dfa",
+  "en": "But... she's not as frail a woman as you think."
+ }
+}

@@ -1,0 +1,866 @@
+{
+ "s415:0": {
+  "src": "72ecd427f8",
+  "en": "The war of the Genji and the Heike was over, Onryou were no longer born, and Kyou was getting its peace back."
+ },
+ "s415:1": {
+  "src": "ac0f2c3b78",
+  "en": "There was less violence from the thieves and the {w554}s who had preyed on the chaos, and as calm days went by..."
+ },
+ "s415:2": {
+  "src": "d8228dfa53",
+  "en": "a rumor began to spread in the town of Kyou."
+ },
+ "s415:3": {
+  "src": "8150760db8",
+  "en": "\"In the midst of the war, a girl was carried off by an Oni, and even now, she lives in the mountains,\" it said..."
+ },
+ "s415:4": {
+  "src": "5603b8e31f",
+  "en": "I wonder what I should make for dinner today."
+ },
+ "s415:5": {
+  "src": "52c763238c",
+  "en": "It's getting cold, so something warm would be better."
+ },
+ "s415:6": {
+  "src": "974576bd5b",
+  "en": "Oh, welcome home, {c23.k29}. How was the fishing?"
+ },
+ "s415:7": {
+  "src": "d17692b35e",
+  "en": "A few {w555}, and also--"
+ },
+ "s415:8": {
+  "src": "ae935b8731",
+  "en": "Wow, what a huge eel!"
+ },
+ "s415:9": {
+  "src": "4ab3dde1f9",
+  "en": "How did you get this?!"
+ },
+ "s415:10": {
+  "src": "147319e367",
+  "en": "I set a trap last night."
+ },
+ "s415:11": {
+  "src": "98b793ef7e",
+  "en": "You can catch eels this big?"
+ },
+ "s415:12": {
+  "src": "1489a5dafa",
+  "en": "Oh, but... I've only ever eaten eel, so I don't know what to do with it."
+ },
+ "s415:13": {
+  "src": "54702f5a04",
+  "en": "There is no problem. I will prepare it."
+ },
+ "s415:14": {
+  "src": "12e2e49a31",
+  "en": "You can do anything, can't you, {c23.k29}?"
+ },
+ "s415:15": {
+  "src": "df74424536",
+  "en": "Yes. If it is for your smile, {c23.k21}, there is nothing that I cannot do."
+ },
+ "s415:16": {
+  "src": "72c565e503",
+  "en": "(I'm not the \"Priestess\" anymore...)"
+ },
+ "s415:17": {
+  "src": "0a167db6a0",
+  "en": "({c23.k29} hardly ever calls me by my name.)"
+ },
+ "s415:18": {
+  "src": "51e1de0db2",
+  "en": "What is the matter?"
+ },
+ "s415:19": {
+  "src": "c80423fbaa",
+  "en": "I-It's nothing. I'll go and get some water!"
+ },
+ "s415:20": {
+  "src": "c88111e2f5",
+  "en": "It's so hard to say, \"Please call me by my name\"..."
+ },
+ "s415:21": {
+  "src": "3268367769",
+  "en": "Well, now... I have completely lost my way. Is this, too, some sort of sorcery?"
+ },
+ "s415:22": {
+  "src": "9b4b5ade3b",
+  "en": "Huh? It's rare for someone to come to a place like this."
+ },
+ "s415:23": {
+  "src": "a072365a2d",
+  "en": "What's the matter?"
+ },
+ "s415:24": {
+  "src": "49b560905d",
+  "en": "Hm? You are-- Why is there a girl in a place so far from any village?"
+ },
+ "s415:25": {
+  "src": "54d5f7555e",
+  "en": "Do you live near here?"
+ },
+ "s415:26": {
+  "src": "0bfc8692c2",
+  "en": "Yes, there's a hermitage over there."
+ },
+ "s415:27": {
+  "src": "c25a5e3139",
+  "en": "A hermitage? How {w556}... The people of the village below did not seem to know anything of it."
+ },
+ "s415:28": {
+  "src": "56e3fc4118",
+  "en": "It cannot be--"
+ },
+ "s415:29": {
+  "src": "11a3d24c71",
+  "en": "{c23.k21}, you seem to have forgotten the ladle--"
+ },
+ "s415:30": {
+  "src": "038a6771fc",
+  "en": "Eek! A-An Oni!"
+ },
+ "s415:31": {
+  "src": "bfc0df1f04",
+  "en": "So the rumor was true!!"
+ },
+ "s415:32": {
+  "src": "5d5f759c6b",
+  "en": "A rumor?"
+ },
+ "s415:33": {
+  "src": "edc99d31a3",
+  "en": "Golden hair and blue eyes. It is just as in the old tales."
+ },
+ "s415:34": {
+  "src": "74727230d7",
+  "en": "An Oni who must be seven feet tall carried a girl off to the mountains--"
+ },
+ "s415:35": {
+  "src": "3ca38b83cb",
+  "en": "or so they say in the capital."
+ },
+ "s415:36": {
+  "src": "cc3ef9d70a",
+  "en": "I came to find out if it was true, but I never dreamed that it was."
+ },
+ "s415:37": {
+  "src": "75dd492a1f",
+  "en": "...I see. {c18}So it has already spread as far as the capital, Kyou. {c19}"
+ },
+ "s415:38": {
+  "src": "ef8e756daf",
+  "en": "Y-You can't, {c23.k29}!"
+ },
+ "s415:39": {
+  "src": "d6eccb329d",
+  "en": "When you say it like that, it's as if you were admitting it--"
+ },
+ "s415:40": {
+  "src": "878c65894e",
+  "en": "Curse you, Oni..."
+ },
+ "s415:41": {
+  "src": "68bdffbc88",
+  "en": "You may be a fiend who knows no {w557}, but to carry off an innocent girl is unforgivable."
+ },
+ "s415:42": {
+  "src": "0d4c53a1dd",
+  "en": "I shall punish you in Heaven's stead!"
+ },
+ "s415:43": {
+  "src": "1537f354df",
+  "en": "Please wait! That rumor is nonsense!"
+ },
+ "s415:44": {
+  "src": "d537da93ea",
+  "en": "You were caught by the Oni, and have lost your senses."
+ },
+ "s415:45": {
+  "src": "a0708c4a41",
+  "en": "You need not be afraid. I shall set you free at once. Taaaaah!"
+ },
+ "s415:46": {
+  "src": "dac761eb13",
+  "en": "You don't have to! Put your weapon away!"
+ },
+ "s415:47": {
+  "src": "6ca1d8d006",
+  "en": "Enough! Stay back! Do not blame me if you are hurt."
+ },
+ "s415:48": {
+  "src": "707684572b",
+  "en": "I said no!!"
+ },
+ "s415:49": {
+  "src": "f5dee9d42f",
+  "en": "Whoa... Wh-Whoa?"
+ },
+ "s415:50": {
+  "src": "092801cb15",
+  "en": "Oh!"
+ },
+ "s415:51": {
+  "src": "66d4e35917",
+  "en": "Uwawawawa... Aaah!"
+ },
+ "s415:52": {
+  "src": "79406b7ffe",
+  "en": "Oh, no... I pushed him away without thinking..."
+ },
+ "s415:53": {
+  "src": "d8ecc1f5ce",
+  "en": "Ugh... Nngh..."
+ },
+ "s415:54": {
+  "src": "f5079c5577",
+  "en": "Thank goodness... You're awake."
+ },
+ "s415:55": {
+  "src": "3f6e743441",
+  "en": "Where am I...?"
+ },
+ "s415:56": {
+  "src": "3e672faf6e",
+  "en": "This is the hermitage where {c23.k29} and I live."
+ },
+ "s415:57": {
+  "src": "98d0202d75",
+  "en": "Have you been tending to me all this time?"
+ },
+ "s415:58": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s415:59": {
+  "src": "f932d4710e",
+  "en": "(It's my fault for pushing him in the first place...)"
+ },
+ "s415:60": {
+  "src": "44a8fe9b11",
+  "en": "It is just as the rumor says..."
+ },
+ "s415:61": {
+  "src": "7b284c7399",
+  "en": "That the girl who was carried off by the Oni was a beautiful and kind maiden..."
+ },
+ "s415:62": {
+  "src": "4a4c35b753",
+  "en": "I cannot overlook such a girl being forced to do an Oni's bidding."
+ },
+ "s415:63": {
+  "src": "ed7341aeab",
+  "en": "I told you, that's some kind of misunderstanding--"
+ },
+ "s415:64": {
+  "src": "54d0eeb6f5",
+  "en": "That is right. Where is that Oni now?"
+ },
+ "s415:65": {
+  "src": "41317549c9",
+  "en": "{c23.k29}'s out for a bit."
+ },
+ "s415:66": {
+  "src": "731439017e",
+  "en": "Oh, then this is our chance! Let us leave this hermitage while we can."
+ },
+ "s415:67": {
+  "src": "4ae3ea8ebd",
+  "en": "What are you saying?! There's no way that I could do that!"
+ },
+ "s415:68": {
+  "src": "e6e9e9dc7a",
+  "en": "There is no need to be afraid. In my home, I am known as a master of the sword."
+ },
+ "s415:69": {
+  "src": "e41afce25a",
+  "en": "If I put my hand to it, a mere Oni is--"
+ },
+ "s415:70": {
+  "src": "0b5efa334e",
+  "en": "Whoa! Ow, ow, ow! Ugh, I had hit my neck. I cannot even raise my arm."
+ },
+ "s415:71": {
+  "src": "d525ebaf1a",
+  "en": "I told you that you can't..."
+ },
+ "s415:72": {
+  "src": "6370dd37de",
+  "en": "Please don't push yourself."
+ },
+ "s415:73": {
+  "src": "129fd0c7c3",
+  "en": "You can take it easy here until your wound heals."
+ },
+ "s415:74": {
+  "src": "e133e03a3e",
+  "en": "...You are a strange girl."
+ },
+ "s415:75": {
+  "src": "57afe53cc7",
+  "en": "You yourself are held captive by an Oni..."
+ },
+ "s415:76": {
+  "src": "ef5ce74895",
+  "en": "...You're pretty odd yourself, too."
+ },
+ "s415:77": {
+  "src": "a3af83dffc",
+  "en": "If there's a rumor like that, you'd think people would be too scared to come near."
+ },
+ "s415:78": {
+  "src": "0a7579138b",
+  "en": "I would be lying... if I said that I am not afraid."
+ },
+ "s415:79": {
+  "src": "304a98d8a6",
+  "en": "But if I have defeated an Oni, it may open the way for me to serve a lord."
+ },
+ "s415:80": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s415:81": {
+  "src": "48f11ac435",
+  "en": "There are even nobles who offer a great reward to one who slays an Oni."
+ },
+ "s415:82": {
+  "src": "8acfe22d26",
+  "en": "I cannot back down for a reason like being afraid."
+ },
+ "s415:83": {
+  "src": "9cd5e0eaef",
+  "en": "I must make my way in the world, and make a name for myself. For the sake of my mother at home, too."
+ },
+ "s415:84": {
+  "src": "b42bfc0959",
+  "en": "I need to slay an Oni, like {w558}, and win glory that will be known to all."
+ },
+ "s415:85": {
+  "src": "acfc917970",
+  "en": "You seem to have come to your senses. I have brought water. Drink it."
+ },
+ "s415:86": {
+  "src": "40324bc9e7",
+  "en": "...What are you scheming?"
+ },
+ "s415:87": {
+  "src": "11799f86bc",
+  "en": "As if I would put my lips to anything that an Oni gives me."
+ },
+ "s415:88": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s415:89": {
+  "src": "9418c8e887",
+  "en": "Don't be so rude. {c23.k29} is the one who carried you when you'd fainted."
+ },
+ "s415:90": {
+  "src": "99c69fe1d7",
+  "en": "Anyway, if he meant to hurt you, he'd have done it long ago."
+ },
+ "s415:91": {
+  "src": "eeb2422ea8",
+  "en": "{c23.k21}, it is nothing to be angry about. Calm yourself."
+ },
+ "s415:92": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s415:93": {
+  "src": "59927dff84",
+  "en": "You must not upset an injured man."
+ },
+ "s415:94": {
+  "src": "53e3140853",
+  "en": "Okay..."
+ },
+ "s415:95": {
+  "src": "28e016e963",
+  "en": "I'll go and cool my head for a bit."
+ },
+ "s415:96": {
+  "src": "b33f595857",
+  "en": "Do you really say that you did not carry that girl off?"
+ },
+ "s415:97": {
+  "src": "5737b29231",
+  "en": "That it is not your doing...?"
+ },
+ "s415:98": {
+  "src": "0f36d62cbd",
+  "en": "You are half right, and half wrong."
+ },
+ "s415:99": {
+  "src": "099228cf66",
+  "en": "What?"
+ },
+ "s415:100": {
+  "src": "505cd32168",
+  "en": "{c23.k21} came to this land because of {c23.k21}'s own wish."
+ },
+ "s415:101": {
+  "src": "8c416bc3d3",
+  "en": "But I, too, wished to keep {c23.k21} in this world."
+ },
+ "s415:102": {
+  "src": "940960a380",
+  "en": "I, too, wished for a future together with {c23.k21}."
+ },
+ "s415:103": {
+  "src": "835168baef",
+  "en": "{c18}I can no longer bear to lose her."
+ },
+ "s415:104": {
+  "src": "aca9c2b718",
+  "en": "{c20} {c21}... She is my happiness."
+ },
+ "s415:105": {
+  "src": "59376e95c4",
+  "en": "She is my one and only..."
+ },
+ "s415:106": {
+  "src": "9ce7bcc0f0",
+  "en": "--..."
+ },
+ "s415:107": {
+  "src": "852de26f9e",
+  "en": "(Can an Oni... smile so gently?)"
+ },
+ "s415:108": {
+  "src": "4c2bdc3827",
+  "en": "(Or have that girl and I both only fallen under an Oni's spell...)"
+ },
+ "s415:109": {
+  "src": "f02747b7b3",
+  "en": "(one that they say leads people's hearts astray...?)"
+ },
+ "s415:110": {
+  "src": "74b5297226",
+  "en": "I'm only going to town to do some shopping, so I'll be fine by myself."
+ },
+ "s415:111": {
+  "src": "aa9bec346e",
+  "en": "You should just stay in bed, and not push yourself."
+ },
+ "s415:112": {
+  "src": "cb71902238",
+  "en": "You have been looking after me all this time. I cannot just lie around and do nothing."
+ },
+ "s415:113": {
+  "src": "06eade88e0",
+  "en": "Besides--"
+ },
+ "s415:114": {
+  "src": "4785556bae",
+  "en": "(If she goes down to the town, this girl may come to her senses, too, and say that she will go home.)"
+ },
+ "s415:115": {
+  "src": "6d15f0a54a",
+  "en": "(The splendid capital of Kyou is beyond compare with a hermitage so deep in the mountains.)"
+ },
+ "s415:116": {
+  "src": "45f860ce2b",
+  "en": "Besides?"
+ },
+ "s415:117": {
+  "src": "a554d62091",
+  "en": "No, do not mind it. You will know when we get to town. Hahaha!"
+ },
+ "s415:118": {
+  "src": "2fd996b53c",
+  "en": "Still, that Oni does not come along when you go shopping."
+ },
+ "s415:119": {
+  "src": "1d68f4c33f",
+  "en": "You're... right. {c23.k29} doesn't like going to town that much."
+ },
+ "s415:120": {
+  "src": "3bb35eacc0",
+  "en": "And he said that he has something to do today."
+ },
+ "s415:121": {
+  "src": "d8d46240cc",
+  "en": "Come on, buy, buy! This much gold for a roll of silk, you won't see that anywhere else!"
+ },
+ "s415:122": {
+  "src": "f9987a5115",
+  "en": "Wow, it's been a while since I came to the eastern market."
+ },
+ "s415:123": {
+  "src": "76267a40b1",
+  "en": "It looks like they have a lot more to choose from than they used to, too."
+ },
+ "s415:124": {
+  "src": "58e0995e07",
+  "en": "W-Wait, girl, where are you going?"
+ },
+ "s415:125": {
+  "src": "c6fbd35754",
+  "en": "They sell salt and things like that at the far end of the market."
+ },
+ "s415:126": {
+  "src": "4778063eea",
+  "en": "And I have to buy some oil, too."
+ },
+ "s415:127": {
+  "src": "5bbaa29a7f",
+  "en": "Wait, do not leave me behind! I told you to walk slowly!"
+ },
+ "s415:128": {
+  "src": "a6c6bcf9a0",
+  "en": "Phew, we did some good shopping, didn't we?"
+ },
+ "s415:129": {
+  "src": "2e728afd66",
+  "en": "You are... quite used to this place. Were you born in Kyou?"
+ },
+ "s415:130": {
+  "src": "e09e37d990",
+  "en": "I wasn't born in Kyou, but I lived here for a while."
+ },
+ "s415:131": {
+  "src": "bb0d29e2d0",
+  "en": "Just over there, in that mansion."
+ },
+ "s415:132": {
+  "src": "bcf5b39e4a",
+  "en": "That mansion? But that is... the mansion of the {w296} of the Kamakura Genji."
+ },
+ "s415:133": {
+  "src": "70d7233053",
+  "en": "Did you serve at that mansion?"
+ },
+ "s415:134": {
+  "src": "dcb024b8cf",
+  "en": "Hehe, no."
+ },
+ "s415:135": {
+  "src": "5a827a4fae",
+  "en": "You may not believe it, but we were friends."
+ },
+ "s415:136": {
+  "src": "bb891b7321",
+  "en": "Friends...?"
+ },
+ "s415:137": {
+  "src": "db05607441",
+  "en": "(That Oni called this girl \"Priestess.\")"
+ },
+ "s415:138": {
+  "src": "29fab20607",
+  "en": "It cannot be. You are... the one who brought the Genji victory in that war--"
+ },
+ "s415:139": {
+  "src": "964bebd8e8",
+  "en": "the \"Priestess of the Genji\"...?"
+ },
+ "s415:140": {
+  "src": "048794924e",
+  "en": "Well... there were people who called me that, yes."
+ },
+ "s415:141": {
+  "src": "aebe65b190",
+  "en": "I guess I really have gotten pretty famous."
+ },
+ "s415:142": {
+  "src": "35ace7c024",
+  "en": "\"Pretty famous\" does not begin to describe it!"
+ },
+ "s415:143": {
+  "src": "8a1cd0e72b",
+  "en": "A girl like a heavenly maiden, with the protection of Ryuujin, and high in His Majesty's favor."
+ },
+ "s415:144": {
+  "src": "97211ff60d",
+  "en": "Any number of court nobles, and the retainers of Kamakura, must have sought your hand."
+ },
+ "s415:145": {
+  "src": "6f4cd1640a",
+  "en": "You could have had all the luxury that you wished for..."
+ },
+ "s415:146": {
+  "src": "f01b30588e",
+  "en": "Wh-Why do you live in a hermitage in mountains like these?"
+ },
+ "s415:147": {
+  "src": "d5ebc98130",
+  "en": "I'm not all that interested in things like that."
+ },
+ "s415:148": {
+  "src": "349f7ec942",
+  "en": "However much luxury I might have, I don't want to be the wife of some noble I don't know."
+ },
+ "s415:149": {
+  "src": "0e3114d040",
+  "en": "I did just as I wished, and I was pretty selfish about it, you know?"
+ },
+ "s415:150": {
+  "src": "a546cac11e",
+  "en": "What you wished for... What was it...?"
+ },
+ "s415:151": {
+  "src": "8242e0d246",
+  "en": "To live together with {c23.k29}, always."
+ },
+ "s415:152": {
+  "src": "990264b75f",
+  "en": "To make {c23.k29} happy... and to be happy, too."
+ },
+ "s415:153": {
+  "src": "a15b1d795b",
+  "en": "See? My wish came true, right?"
+ },
+ "s415:154": {
+  "src": "a8a1c2eba5",
+  "en": "In the village... the rumor was that a girl was held captive by an Oni..."
+ },
+ "s415:155": {
+  "src": "c91b62afd2",
+  "en": "I told you, that's a lie."
+ },
+ "s415:156": {
+  "src": "91f8513efa",
+  "en": "I live in that hermitage because I like it."
+ },
+ "s415:157": {
+  "src": "90ee9bf904",
+  "en": "More than... a brilliant life in the capital?"
+ },
+ "s415:158": {
+  "src": "da33bb86d7",
+  "en": "There's nothing that I want more than {c23.k29}."
+ },
+ "s415:159": {
+  "src": "971baf0064",
+  "en": "{c23.k29} told me to go home, but I couldn't do that."
+ },
+ "s415:160": {
+  "src": "86b05b77d8",
+  "en": "So I'm the one who caught {c23.k29}."
+ },
+ "s415:161": {
+  "src": "d2275cb07e",
+  "en": "Wh..."
+ },
+ "s415:162": {
+  "src": "6ea53d02c6",
+  "en": "Oh, no, if we take it too easy, it'll get dark."
+ },
+ "s415:163": {
+  "src": "9a0b619dd8",
+  "en": "Let's hurry home."
+ },
+ "s415:164": {
+  "src": "5c7cfc6abc",
+  "en": "{c23.k29}! I'm home."
+ },
+ "s415:165": {
+  "src": "66aaa709ba",
+  "en": "{c23.k21}... You are back already?"
+ },
+ "s415:166": {
+  "src": "bc563b3408",
+  "en": "You were quick."
+ },
+ "s415:167": {
+  "src": "72fb5856f5",
+  "en": "Yes, we were done sooner than I thought..."
+ },
+ "s415:168": {
+  "src": "1e6fb45039",
+  "en": "{c23.k29}? Did you just hide something behind you?"
+ },
+ "s415:169": {
+  "src": "75668299b6",
+  "en": "No, this is not yet..."
+ },
+ "s415:170": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s415:171": {
+  "src": "9237c13e4f",
+  "en": "I suppose that I cannot keep it hidden, either."
+ },
+ "s415:172": {
+  "src": "a318d07b4a",
+  "en": "I had meant to, until it was finished."
+ },
+ "s415:173": {
+  "src": "57c811bd7f",
+  "en": "Huh...?"
+ },
+ "s415:174": {
+  "src": "cd24e7730c",
+  "en": "Did you make this... {c23.k29}...?"
+ },
+ "s415:175": {
+  "src": "09c0fdbcd2",
+  "en": "So that you will never tremble from the cold."
+ },
+ "s415:176": {
+  "src": "758e777880",
+  "en": "If you wear this {w559}, even the cold of winter cannot harm you."
+ },
+ "s415:177": {
+  "src": "dfb5642d8b",
+  "en": "...But... did I make it too big?"
+ },
+ "s415:178": {
+  "src": "d3901630c7",
+  "en": "Hehe, it's so big that both of us could fit in it."
+ },
+ "s415:179": {
+  "src": "9bfa4f3015",
+  "en": "Wasn't it hard, making such a big one...?"
+ },
+ "s415:180": {
+  "src": "ed931be588",
+  "en": "It is no hardship, if I can see you happy."
+ },
+ "s415:181": {
+  "src": "cbe3eea9e7",
+  "en": "There is something that I can do for you. That is my happiness."
+ },
+ "s415:182": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s415:183": {
+  "src": "a0b3bba871",
+  "en": "Huh? Oh... that's right!"
+ },
+ "s415:184": {
+  "src": "49dccb791b",
+  "en": "D-D-Do not mind me!"
+ },
+ "s415:185": {
+  "src": "b35f7ff85e",
+  "en": "Forgive me. I meant to leave without being noticed."
+ },
+ "s415:186": {
+  "src": "6423d4ffaa",
+  "en": "Pay me no heed, and talk to your heart's content!"
+ },
+ "s415:187": {
+  "src": "5bfea73cc6",
+  "en": "...Maybe we were bad to him."
+ },
+ "s415:188": {
+  "src": "8af5b6ad77",
+  "en": "You need not let it trouble you."
+ },
+ "s415:189": {
+  "src": "ab51c9da5a",
+  "en": "After that, they say, once his wounds had healed, the warrior went down from the hermitage in the mountains."
+ },
+ "s415:190": {
+  "src": "a5115b165c",
+  "en": "You could've stayed a little longer."
+ },
+ "s415:191": {
+  "src": "f70271a75a",
+  "en": "If I stay here any longer, I am the one who will be done for."
+ },
+ "s415:192": {
+  "src": "f7c54c8e13",
+  "en": "You have looked after me for a long time. I am grateful."
+ },
+ "s415:193": {
+  "src": "c7bcf1c021",
+  "en": "Please come and visit us anytime."
+ },
+ "s415:194": {
+  "src": "e545a697b4",
+  "en": "Yes..."
+ },
+ "s415:195": {
+  "src": "64b51d1c65",
+  "en": "Take care, both of you."
+ },
+ "s415:196": {
+  "src": "49b1e06148",
+  "en": "Good grief..."
+ },
+ "s415:197": {
+  "src": "3fcbf9b3c2",
+  "en": "Oh...? Aren't you the samurai who went into the mountains to slay the Oni, quite a while ago?"
+ },
+ "s415:198": {
+  "src": "6902222fea",
+  "en": "We hadn't seen you in so long that we were saying the Oni must've eaten you."
+ },
+ "s415:199": {
+  "src": "395d878a5f",
+  "en": "Oh... no..."
+ },
+ "s415:200": {
+  "src": "acdb7d4d05",
+  "en": "Don't tell me that the Oni caught you, too."
+ },
+ "s415:201": {
+  "src": "5eb0ebbc24",
+  "en": "Don't be silly. If the Oni had caught him, he'd never have gotten away."
+ },
+ "s415:202": {
+  "src": "984b16a016",
+  "en": "But they say that he's quite the swordsman. In that case--"
+ },
+ "s415:203": {
+  "src": "fe48a02e04",
+  "en": "..."
+ },
+ "s415:204": {
+  "src": "50e37a0772",
+  "en": "...There could never be... any Oni."
+ },
+ "s415:205": {
+  "src": "100ba6682c",
+  "en": "I wandered around in the mountains, and finally reached the village. That is all."
+ },
+ "s415:206": {
+  "src": "c364a3920c",
+  "en": "Ah, what a hard time I had. I was a fool to go into those mountains."
+ },
+ "s415:207": {
+  "src": "8a8a6ad942",
+  "en": "Then the story that there's an Oni..."
+ },
+ "s415:208": {
+  "src": "67e815d0ec",
+  "en": "Of course there is not. I was taken in by nonsense, and it cost me dearly, too."
+ },
+ "s415:209": {
+  "src": "e2e3c46ba9",
+  "en": "Ahaha, see?"
+ },
+ "s415:210": {
+  "src": "d5387b0d36",
+  "en": "I thought it was a fishy story."
+ },
+ "s415:211": {
+  "src": "d9dfeaa671",
+  "en": "Is that so? But there was someone who said that they'd seen it for sure."
+ },
+ "s415:212": {
+  "src": "b3f0138130",
+  "en": "After that, the rumor that there was an Oni in those mountains who carried girls away died out for good."
+ },
+ "s415:213": {
+  "src": "effd12889c",
+  "en": "There was no longer anyone who thought of slaying the Oni... and what came of the Oni and the girl, no one knows."
+ },
+ "s415:214": {
+  "src": "f54b16e8ff",
+  "en": "All is wrapped in the stillness of the mountains, and the days flow gently by."
+ },
+ "s415:215": {
+  "src": "cdaf39dff0",
+  "en": "Kindly, and quietly."
+ }
+}

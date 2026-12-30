@@ -1,0 +1,398 @@
+{
+ "s171:0": {
+  "src": "118f8acdf2",
+  "en": "Yes, I'll go, too."
+ },
+ "s171:1": {
+  "src": "fde1ad940e",
+  "en": "...Would you mind if I didn't?"
+ },
+ "s171:2": {
+  "src": "4ef32bbeff",
+  "en": "There's no need for me to show you anything like that."
+ },
+ "s171:3": {
+  "src": "f80f90b8db",
+  "en": "Is there anything in it for me if I show you proof?"
+ },
+ "s171:4": {
+  "src": "5b59183a26",
+  "en": "What would be proof that I'm the {w479}?"
+ },
+ "s171:5": {
+  "src": "9733c97cde",
+  "en": "I can't think of any proof..."
+ },
+ "s171:6": {
+  "src": "954065a122",
+  "en": "I have to go and report to {c23.k34}."
+ },
+ "s171:7": {
+  "src": "f9c1de51a2",
+  "en": "It sounds as though it'll be a long talk. We'll go on to the {w80}."
+ },
+ "s171:8": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s171:9": {
+  "src": "4a4649bd00",
+  "en": "{c23.k21}, are you coming? {c23.k34} has sent for you, too."
+ },
+ "s171:10": {
+  "src": "405ece79b0",
+  "en": "If you don't want to, I'll tell him no for you."
+ },
+ "s171:11": {
+  "src": "2339390581",
+  "en": "He sent for me, too?"
+ },
+ "s171:12": {
+  "src": "be6880a091",
+  "en": "I don't mind. Wait at the {w80} with the others."
+ },
+ "s171:13": {
+  "src": "594608a4d5",
+  "en": "(I'm finally going to meet {c23.k34}...)"
+ },
+ "s171:14": {
+  "src": "96bbe989d5",
+  "en": "(He's {c23.k23}'s brother, and the one who suspected {c23.k23} of treason.)"
+ },
+ "s171:15": {
+  "src": "1b4b890f48",
+  "en": "Are you nervous? Well, there's no helping it."
+ },
+ "s171:16": {
+  "src": "1830c3164d",
+  "en": "He's the one who'll move the world from now on, after all."
+ },
+ "s171:17": {
+  "src": "7d9e7a4a73",
+  "en": "Behave yourself, and be careful not to be rude."
+ },
+ "s171:18": {
+  "src": "3acbac8258",
+  "en": "Yes, I understand."
+ },
+ "s171:19": {
+  "src": "e25365ff97",
+  "en": "{c23.k34}. It has been a long time."
+ },
+ "s171:20": {
+  "src": "d8f9dc598e",
+  "en": "{c23.k23}. What is your business?"
+ },
+ "s171:21": {
+  "src": "376f36b352",
+  "en": "There are matters that I wish to report to you, Brother, on the battles so far, and the state of {w46}."
+ },
+ "s171:22": {
+  "src": "0a09af858a",
+  "en": "{c23.k23} went on to explain to {c23.k34} how things had been in {w46} since the spring, and how the battles had gone."
+ },
+ "s171:23": {
+  "src": "b366ee6dbc",
+  "en": "{c23.k34} listened to {c23.k23}'s explanation without any expression at all, but..."
+ },
+ "s171:24": {
+  "src": "3656c9bdcb",
+  "en": "{c23.k23}, I hear that you led the charge splendidly in the recent battle at {w53}."
+ },
+ "s171:25": {
+  "src": "2d4a8a4e5a",
+  "en": "Word of it has reached not only {w46}, but {w47} as well."
+ },
+ "s171:26": {
+  "src": "b32bba0554",
+  "en": "You honor me."
+ },
+ "s171:27": {
+  "src": "6fe971dab1",
+  "en": "It seems that they make a great deal of you in {w46}."
+ },
+ "s171:28": {
+  "src": "9d1c6821f2",
+  "en": "There is a rumor that {c23.k42} spoke of granting you a {w389}. What of it?"
+ },
+ "s171:29": {
+  "src": "b7abf3769e",
+  "en": "I declined the offer."
+ },
+ "s171:30": {
+  "src": "57e66c9aac",
+  "en": "By the military law of the {w245}, rewards and punishments are for {c23.k34} to judge."
+ },
+ "s171:31": {
+  "src": "d27cf4860d",
+  "en": "I have the great honor of serving as {c23.k34}'s {w266}."
+ },
+ "s171:32": {
+  "src": "b89cb428d7",
+  "en": "I could never break the military law that {c23.k34} laid down."
+ },
+ "s171:33": {
+  "src": "c511486836",
+  "en": "Commendable."
+ },
+ "s171:34": {
+  "src": "27e99deaca",
+  "en": "Do not let your guard down with the nobles of {w46}."
+ },
+ "s171:35": {
+  "src": "1f406a1bbd",
+  "en": "That {c23.k42} above all is far worse than any {w30}."
+ },
+ "s171:36": {
+  "src": "8c5f2d0ec3",
+  "en": "Think of the nobles of {w46} as our father's enemies, no less than the {w244}."
+ },
+ "s171:37": {
+  "src": "6f17725fdc",
+  "en": "It was they who used us {w245}, and trapped us."
+ },
+ "s171:38": {
+  "src": "de0b9e5617",
+  "en": "Yes, my lord."
+ },
+ "s171:39": {
+  "src": "3cef539b91",
+  "en": "What of that girl? They say that you are betrothed to her, but I have heard nothing of it."
+ },
+ "s171:40": {
+  "src": "6c5f2d9114",
+  "en": "She is not some lady sent in among us by the nobles of {w46}, I trust."
+ },
+ "s171:41": {
+  "src": "bcd753f2f1",
+  "en": "No, she is nothing of the kind."
+ },
+ "s171:42": {
+  "src": "66ca3c3f08",
+  "en": "She is the {w477}, who can seal the {w30} of the {w244}."
+ },
+ "s171:43": {
+  "src": "28f0403254",
+  "en": "{c23.k42} was about to take her into his service as a {w39}--"
+ },
+ "s171:44": {
+  "src": "f3f18473ef",
+  "en": "so I claimed that she was my betrothed, and took her under my protection."
+ },
+ "s171:45": {
+  "src": "720734b342",
+  "en": "The charge at {w53}, too, was her idea to begin with."
+ },
+ "s171:46": {
+  "src": "9cb8d61fc8",
+  "en": "She has done many great deeds on the battlefield until now."
+ },
+ "s171:47": {
+  "src": "72f5109fbf",
+  "en": "This girl... is... the {w477}?"
+ },
+ "s171:48": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s171:49": {
+  "src": "805b7d96d2",
+  "en": "Then show me proof of it."
+ },
+ "s171:50": {
+  "src": "2b325a9633",
+  "en": "Proof...? Proof that I'm the {w477}..."
+ },
+ "s171:51": {
+  "src": "0d62e2ea7d",
+  "en": "You, girl! How dare you speak to {w278} like that!"
+ },
+ "s171:52": {
+  "src": "4740e87f4f",
+  "en": "I'm not a warrior who serves {c23.k34}."
+ },
+ "s171:53": {
+  "src": "100ab4a9f8",
+  "en": "There's no reason for me to be ordered to show it."
+ },
+ "s171:54": {
+  "src": "b678e836cd",
+  "en": "Besides, if you believe what {c23.k23} says, you shouldn't need any proof!"
+ },
+ "s171:55": {
+  "src": "a13a1e8660",
+  "en": "You..."
+ },
+ "s171:56": {
+  "src": "d93c7ced77",
+  "en": "H-Hey, do you mean to set conditions on what {c23.k34} says?!"
+ },
+ "s171:57": {
+  "src": "7fd373b3b5",
+  "en": "I won't do something like showing off my power when there's nothing to gain by it."
+ },
+ "s171:58": {
+  "src": "842c841a37",
+  "en": "If it's proof you want, I'll vouch for her."
+ },
+ "s171:59": {
+  "src": "d8a109e90f",
+  "en": "So you cannot prove it. And in spite of that, you call yourself the {w477}."
+ },
+ "s171:60": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s171:61": {
+  "src": "96cf4ee0e8",
+  "en": "{c23.k34}. If I may..."
+ },
+ "s171:62": {
+  "src": "2cc843a7b6",
+  "en": "...I see. An amusing girl."
+ },
+ "s171:63": {
+  "src": "20768038a8",
+  "en": "With such nerve and quick wits, it must be no lie that you did great deeds on the battlefield."
+ },
+ "s171:64": {
+  "src": "3ae8d5f73f",
+  "en": "I wonder if every {w477} was as eccentric as this."
+ },
+ "s171:65": {
+  "src": "02ed63d21b",
+  "en": "I, who have fought beside her on the battlefield, give you my word that she is the {w477}."
+ },
+ "s171:66": {
+  "src": "851eada076",
+  "en": "Is that so...? Very well. Whether she holds the true power of {w473} or not..."
+ },
+ "s171:67": {
+  "src": "5059d6c148",
+  "en": "make use of the {w479}'s name to raise the soldiers' morale. And if it is the truth..."
+ },
+ "s171:68": {
+  "src": "c8c1090cad",
+  "en": "I should like to be shown the power of the {w477} someday."
+ },
+ "s171:69": {
+  "src": "45ad9ccb47",
+  "en": "{c23.k34}...?"
+ },
+ "s171:70": {
+  "src": "207459d3ef",
+  "en": "{c23.k23}?"
+ },
+ "s171:71": {
+  "src": "4eaa8df2e5",
+  "en": "How loyal {c23.k23} is. To think that he would bring me the true {w479}."
+ },
+ "s171:72": {
+  "src": "5430230e0a",
+  "en": "Huh? What? What's going on?!"
+ },
+ "s171:73": {
+  "src": "43db644223",
+  "en": "{c23.k23}! {c23.k23}! What's happened to you?"
+ },
+ "s171:74": {
+  "src": "f3681a5e5e",
+  "en": "It is no use. You and I are about the only ones who can move in this time and space."
+ },
+ "s171:75": {
+  "src": "e05e836e94",
+  "en": "(Time and space...?)"
+ },
+ "s171:76": {
+  "src": "013ea73c64",
+  "en": "(What does that mean? This man...!)"
+ },
+ "s171:77": {
+  "src": "29a3582997",
+  "en": "Who... What are you?!"
+ },
+ "s171:78": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s171:79": {
+  "src": "4dd3e2d50b",
+  "en": "My, so {c23.k23} was back?"
+ },
+ "s171:80": {
+  "src": "167a38d1b1",
+  "en": "My dear, you might have told me."
+ },
+ "s171:81": {
+  "src": "7cbafd6d2b",
+  "en": "Forgive me."
+ },
+ "s171:82": {
+  "src": "be713e7649",
+  "en": "And this young lady, too..."
+ },
+ "s171:83": {
+  "src": "dc33ed2fc0",
+  "en": "I'm so happy to see you again."
+ },
+ "s171:84": {
+  "src": "61de1410e9",
+  "en": "Please be a good friend to {c23.k23}, won't you?"
+ },
+ "s171:85": {
+  "src": "d4deaff40a",
+  "en": "Y-Yes..."
+ },
+ "s171:86": {
+  "src": "757242368f",
+  "en": "{c23.k35}, I came to report to {c23.k34} on the battles today."
+ },
+ "s171:87": {
+  "src": "92d95d955b",
+  "en": "Oh, my, I've interrupted a difficult talk. I'm sorry, {c23.k23}."
+ },
+ "s171:88": {
+  "src": "13c34469a3",
+  "en": "No, my report is finished... Please excuse me."
+ },
+ "s171:89": {
+  "src": "ecfce43e09",
+  "en": "...Please excuse me."
+ },
+ "s171:90": {
+  "src": "e099d49255",
+  "en": "Do come just to visit next time."
+ },
+ "s171:91": {
+  "src": "488e6364c4",
+  "en": "It's rare for {c23.k34} to do something like that..."
+ },
+ "s171:92": {
+  "src": "da04cb5638",
+  "en": "(Something like that... Does {c23.k23} know about that strange power, too...?!)"
+ },
+ "s171:93": {
+  "src": "37bbd1f545",
+  "en": "He isn't one to talk as if he were testing people. It bothers me..."
+ },
+ "s171:94": {
+  "src": "f61406963e",
+  "en": "(Oh... He means about the proof that I'm the {w479}...)"
+ },
+ "s171:95": {
+  "src": "228fe25a21",
+  "en": "(That power... {c23.k34} has a power that seems to stop time.)"
+ },
+ "s171:96": {
+  "src": "4bc5f93ff9",
+  "en": "(And I'm the only one who knows about it...)"
+ },
+ "s171:97": {
+  "src": "11a2a73981",
+  "en": "I'm sorry to have put you to the trouble."
+ },
+ "s171:98": {
+  "src": "a88b0134c5",
+  "en": "But that's the end of the formalities. Let's go back to the others."
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "s745:0": {
+  "src": "640fde6b20",
+  "en": "(I can't tell what he's thinking...)"
+ },
+ "s745:1": {
+  "src": "fa90c0c81b",
+  "en": "Stop fooling around."
+ },
+ "s745:2": {
+  "src": "34cf9a25d6",
+  "en": "(I'll get him back...!)"
+ },
+ "s745:3": {
+  "src": "7cac5fb7b2",
+  "en": "I met {c23.k22} and {c23.k33} again in Kumano."
+ },
+ "s745:4": {
+  "src": "daca8acd69",
+  "en": "They said that they were staying at an inn in Katsuura, too, so I came to see them, but..."
+ },
+ "s745:5": {
+  "src": "d931299156",
+  "en": "{c23.k22} was out. The one who was there was..."
+ },
+ "s745:6": {
+  "src": "34225cf858",
+  "en": "You're lazing around again..."
+ },
+ "s745:7": {
+  "src": "c926ee8368",
+  "en": "I'm amazed that you can do nothing but nap."
+ },
+ "s745:8": {
+  "src": "d9a6ac327b",
+  "en": "{c18}\"My desk is full of books, all eaten by worms and dust. So let me be idle, and pass the burning heat...\""
+ },
+ "s745:9": {
+  "src": "de47f1c538",
+  "en": "My lady Priestess should try lying down on these boards, too."
+ },
+ "s745:10": {
+  "src": "181012f21c",
+  "en": "They're cool on the skin, and the wind blows through..."
+ },
+ "s745:11": {
+  "src": "cc7fd2bc9f",
+  "en": "You can taste the finest time there is."
+ },
+ "s745:12": {
+  "src": "c96da62540",
+  "en": "I see, this is pretty nice..."
+ },
+ "s745:13": {
+  "src": "5fa4a3a4b5",
+  "en": "Wait, I won't be fooled by words like that!"
+ },
+ "s745:14": {
+  "src": "5bb650f2dc",
+  "en": "Aren't you going to go out anywhere, Tomomori?"
+ },
+ "s745:15": {
+  "src": "ee1b196761",
+  "en": "In this heat? You must be joking. I don't know what those who walk around are thinking."
+ },
+ "s745:16": {
+  "src": "ef753bfd12",
+  "en": "I'm amazed that you've been able to live this long when you're so lazy..."
+ },
+ "s745:17": {
+  "src": "d11dadb9c1",
+  "en": "Have you always been like this? You used to serve at the {w621}, right?"
+ },
+ "s745:18": {
+  "src": "69f26ebb00",
+  "en": "You look like you want to say... that you'd never think so."
+ },
+ "s745:19": {
+  "src": "191f19b412",
+  "en": "I wouldn't say that, but I can't imagine it..."
+ },
+ "s745:20": {
+  "src": "7e88bcc962",
+  "en": "I've heard that nobles get up early, too."
+ },
+ "s745:21": {
+  "src": "d1c44227d0",
+  "en": "(Tomomori at court, huh...? If I'd met him back then...)"
+ },
+ "s745:22": {
+  "src": "0b8e6c9740",
+  "en": "Yaaawn..."
+ },
+ "s745:23": {
+  "src": "25b0c2d2e5",
+  "en": "(It's already been ten days since I started to serve the Empress...)"
+ },
+ "s745:24": {
+  "src": "a0cfd125c4",
+  "en": "(We make poems, play music, and compete over our layered robes... Over and over.)"
+ },
+ "s745:25": {
+  "src": "ac56953b3d",
+  "en": "(I'm amazed that everyone doesn't get tired of doing nothing but that, day after day...)"
+ },
+ "s745:26": {
+  "src": "4401c05574",
+  "en": "(To be honest... I'm bored.)"
+ },
+ "s745:27": {
+  "src": "3a4cce2734",
+  "en": "The {w692}, Taira no Tomomori, is here. I hope that Your Majesty is well."
+ },
+ "s745:28": {
+  "src": "ca33fb213f",
+  "en": "Oh, Lord {w256} is here. How wonderful he is..."
+ },
+ "s745:29": {
+  "src": "e4089d2b6e",
+  "en": "The flowers of the court, too, seem to bloom more beautifully than ever."
+ },
+ "s745:30": {
+  "src": "b3351b0bbd",
+  "en": "Eeeek!"
+ },
+ "s745:31": {
+  "src": "22472175b6",
+  "en": "(So this is Lord {w256}... that everyone's talking about!)"
+ },
+ "s745:32": {
+  "src": "e4d6034b33",
+  "en": "Oh, what's this...?"
+ },
+ "s745:33": {
+  "src": "d34f284f05",
+  "en": "I see that Your Majesty has taken a new lady-in-waiting into your service."
+ },
+ "s745:34": {
+  "src": "9d41bbccb9",
+  "en": "Heheh... And she seems to be quite an odd one."
+ },
+ "s745:35": {
+  "src": "a2c98bba1b",
+  "en": "...Why don't you throw off those layers of robes?"
+ },
+ "s745:36": {
+  "src": "8c6bc777c6",
+  "en": "I can tell how tired you are of this peace..."
+ },
+ "s745:37": {
+  "src": "e1c3f41a15",
+  "en": "Wha..."
+ },
+ "s745:38": {
+  "src": "56fb9167f7",
+  "en": "Come on, don't hide it. Show me, and me alone, who you really are..."
+ },
+ "s745:39": {
+  "src": "1fe0e9048d",
+  "en": "Huh, wait, what?! Stop it, {c23.k33}...!!"
+ },
+ "s745:40": {
+  "src": "1b8e57a300",
+  "en": "Lord Tomomori. The Emperor is calling for you."
+ },
+ "s745:41": {
+  "src": "42eaa2ee46",
+  "en": "Good grief... It seems that the Emperor is lonely when he governs alone..."
+ },
+ "s745:42": {
+  "src": "70c69b898d",
+  "en": "And I was only halfway through my greeting to Your Majesty..."
+ },
+ "s745:43": {
+  "src": "67d4e34b53",
+  "en": "Please forgive me for leaving so soon."
+ },
+ "s745:44": {
+  "src": "d12199de01",
+  "en": "Then we'll do the rest... tonight."
+ },
+ "s745:45": {
+  "src": "93b0f8c7d9",
+  "en": "(It's so frustrating. I could imagine it perfectly well...)"
+ },
+ "s745:46": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s745:47": {
+  "src": "78d1a802a7",
+  "en": "You seem to be lost in a dream... Is that all right?"
+ },
+ "s745:48": {
+  "src": "1540f971e9",
+  "en": "Huh?"
+ },
+ "s745:49": {
+  "src": "5fb5e9f822",
+  "en": "If you're that defenseless... you can't complain if you're eaten up, can you?"
+ },
+ "s745:50": {
+  "src": "ebfcb31ff4",
+  "en": "Ow...! What are you doing, all of a sudden?! Biting my neck..."
+ },
+ "s745:51": {
+  "src": "460c878634",
+  "en": "You're just like a baby rabbit..."
+ },
+ "s745:52": {
+  "src": "3e002e9a11",
+  "en": "(H-He kissed the bite mark?!)"
+ },
+ "s745:53": {
+  "src": "16f23f8bd7",
+  "en": "{c23.k33}!"
+ },
+ "s745:54": {
+  "src": "a60cab3369",
+  "en": "Is something not to your liking?"
+ },
+ "s745:55": {
+  "src": "a696aa201c",
+  "en": "How boring. Why don't you at least get back at me...?"
+ },
+ "s745:56": {
+  "src": "695fac2976",
+  "en": "O-Of course I can't, you idiot!!"
+ },
+ "s745:57": {
+  "src": "b7f915109f",
+  "en": "Heh, what a pity."
+ },
+ "s745:58": {
+  "src": "77b3076ca0",
+  "en": "...Just you wait..."
+ },
+ "s745:59": {
+  "src": "afd678e1f9",
+  "en": "Hehe, you won't catch me with moves like that."
+ },
+ "s745:60": {
+  "src": "dfc702ec99",
+  "en": "I take it back after all. You're better off asleep."
+ },
+ "s745:61": {
+  "src": "16fb7f3590",
+  "en": "Take your nap. Okay?"
+ },
+ "s745:62": {
+  "src": "a1896865a9",
+  "en": "I'm glad that you understand."
+ },
+ "s745:63": {
+  "src": "b121eb2209",
+  "en": "Then I'll rest, and I won't hold back."
+ }
+}

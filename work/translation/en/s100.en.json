@@ -1,0 +1,822 @@
+{
+ "s100:0": {
+  "src": "bed34ce5fa",
+  "en": "You're right. We have to find a way to get to {w254}."
+ },
+ "s100:1": {
+  "src": "452bd4363b",
+  "en": "The view from an open-air bath must be beautiful."
+ },
+ "s100:2": {
+  "src": "bc696fb87f",
+  "en": "Resting our legs is important, too."
+ },
+ "s100:3": {
+  "src": "99e816f23b",
+  "en": "{c23.k22}... I guess."
+ },
+ "s100:4": {
+  "src": "8b4e6763bd",
+  "en": "{c23.k23}... I guess."
+ },
+ "s100:5": {
+  "src": "0b5a1ee8ad",
+  "en": "Nobody in particular."
+ },
+ "s100:6": {
+  "src": "32e13053f9",
+  "en": "(It's somebody else, though...)"
+ },
+ "s100:7": {
+  "src": "f59a224f50",
+  "en": "{c23.k24}... I guess."
+ },
+ "s100:8": {
+  "src": "5f1089dac0",
+  "en": "{c23.k25}... I guess."
+ },
+ "s100:9": {
+  "src": "2b009b56c6",
+  "en": "{c23.k26}... I guess."
+ },
+ "s100:10": {
+  "src": "32e13053f9",
+  "en": "(It's somebody else, though...)"
+ },
+ "s100:11": {
+  "src": "a8fe2012fb",
+  "en": "{c23.k27}... I guess."
+ },
+ "s100:12": {
+  "src": "c785be2ca6",
+  "en": "{c23.k28}... I guess."
+ },
+ "s100:13": {
+  "src": "934b3166c1",
+  "en": "{c23.k29}... I guess."
+ },
+ "s100:14": {
+  "src": "32e13053f9",
+  "en": "(It's somebody else, though...)"
+ },
+ "s100:15": {
+  "src": "85bb66fdc1",
+  "en": "It's you, {c23.k30}."
+ },
+ "s100:16": {
+  "src": "8ffef7633e",
+  "en": "{c23.k31}... I guess."
+ },
+ "s100:17": {
+  "src": "a70b5f6221",
+  "en": "No, no, I still think I..."
+ },
+ "s100:18": {
+  "src": "9a45261b62",
+  "en": "Ugh, it's hot. The sun's so strong, too..."
+ },
+ "s100:19": {
+  "src": "e9c71ce082",
+  "en": "It is... Just walking makes me... sweat so much."
+ },
+ "s100:20": {
+  "src": "edd99a23ac",
+  "en": "({c23.k30} looks a little pale. Maybe she's tired and forcing herself...)"
+ },
+ "s100:21": {
+  "src": "3c585addb8",
+  "en": "In that case, it might be nice to rest at {w82}."
+ },
+ "s100:22": {
+  "src": "8f4c488201",
+  "en": "A hot spring is quite nice, too, after you've worked up a sweat."
+ },
+ "s100:23": {
+  "src": "f523483d9b",
+  "en": "Oh, I like that idea. Everyone, how about a break?"
+ },
+ "s100:24": {
+  "src": "21c67fe44a",
+  "en": "But... it's still daytime. We have other things to do."
+ },
+ "s100:25": {
+  "src": "46ad059875",
+  "en": "The days are long because it's summer... I guess it's about four o'clock now?"
+ },
+ "s100:26": {
+  "src": "4ca79ad7f7",
+  "en": "It's hot, and it's hard going, but we'll keep at it a little longer, until sunset."
+ },
+ "s100:27": {
+  "src": "90a969a5f6",
+  "en": "You really do work hard. I'd better follow your example."
+ },
+ "s100:28": {
+  "src": "45175e0223",
+  "en": "Yeah, let's do our best, {c23.k30}."
+ },
+ "s100:29": {
+  "src": "e3de1c1963",
+  "en": "You're right. It's still light, so we should be able to enjoy the view."
+ },
+ "s100:30": {
+  "src": "ac07ede049",
+  "en": "A beautiful view and a big bath...? What a luxury."
+ },
+ "s100:31": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s100:32": {
+  "src": "c86e0dbcff",
+  "en": "Well, maybe a day like this isn't so bad once in a while."
+ },
+ "s100:33": {
+  "src": "d79db90146",
+  "en": "That's unusual. Did you have a change of heart?"
+ },
+ "s100:34": {
+  "src": "8bf4869b14",
+  "en": "It's nothing that deep. You're all here because of my business."
+ },
+ "s100:35": {
+  "src": "9cec678765",
+  "en": "If something like this makes you happy, then I'll go along with it."
+ },
+ "s100:36": {
+  "src": "26153bc76f",
+  "en": "Mm. We still have a long way to go. It is important not to let fatigue build up, too."
+ },
+ "s100:37": {
+  "src": "804e90fd85",
+  "en": "I see... Perhaps it's as you say, Sensei."
+ },
+ "s100:38": {
+  "src": "d13b7dd26d",
+  "en": "And come to think of it, {c23.k21}, you're a woman, too."
+ },
+ "s100:39": {
+  "src": "cd879f3906",
+  "en": "Maybe it's only natural that you'd get tired on a steep road."
+ },
+ "s100:40": {
+  "src": "ef0a010b2c",
+  "en": "Hm...? What do you mean, \"come to think of it\"?"
+ },
+ "s100:41": {
+  "src": "e63f787658",
+  "en": "I seem to have forgotten lately."
+ },
+ "s100:42": {
+  "src": "46395c818a",
+  "en": "Hey, what's that supposed to mean?!"
+ },
+ "s100:43": {
+  "src": "e32b1034d6",
+  "en": "N-Now, now, {c23.k21}!"
+ },
+ "s100:44": {
+  "src": "2a92232db5",
+  "en": "You see, I'm sure that {c23.k23}..."
+ },
+ "s100:45": {
+  "src": "0ef3190cbf",
+  "en": "just wants to say that he trusts you as a friend who fights beside him."
+ },
+ "s100:46": {
+  "src": "c881b6ee8f",
+  "en": "(Hmm... I wonder if that's really what he meant.)"
+ },
+ "s100:47": {
+  "src": "e8e12343f2",
+  "en": "So it's settled that we're going to the hot spring, right? Let's hurry up and go."
+ },
+ "s100:48": {
+  "src": "a0ff5ef8fe",
+  "en": "Since we're going, I'd like to go somewhere with good water."
+ },
+ "s100:49": {
+  "src": "4364c08b5f",
+  "en": "Hot spring water has various benefits, after all."
+ },
+ "s100:50": {
+  "src": "9a6d94481e",
+  "en": "Benefits, huh? You're having fun. What are you scheming?"
+ },
+ "s100:51": {
+  "src": "b8a81f59ed",
+  "en": "Oh, please. Don't say such unkind things."
+ },
+ "s100:52": {
+  "src": "de74ef1176",
+  "en": "As an apothecary, it's my duty to look after everyone's health."
+ },
+ "s100:53": {
+  "src": "9a4fff6b15",
+  "en": "Good water is effective for keeping the body in order, too."
+ },
+ "s100:54": {
+  "src": "b57b45963a",
+  "en": "They do say that the water here is good for the skin, too."
+ },
+ "s100:55": {
+  "src": "95122be0f4",
+  "en": "When I hear that, I look forward to it even more."
+ },
+ "s100:56": {
+  "src": "f1711e9df6",
+  "en": "Let's hurry up and go."
+ },
+ "s100:57": {
+  "src": "a2f6696707",
+  "en": "It's huge! I'd expect no less of a place Benkei recommends."
+ },
+ "s100:58": {
+  "src": "9d11092834",
+  "en": "Phew... It feels good."
+ },
+ "s100:59": {
+  "src": "edb4d6c9f0",
+  "en": "It's strange that warming up takes away your fatigue, even when it's hot out."
+ },
+ "s100:60": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s100:61": {
+  "src": "8383dc9742",
+  "en": "Haah... Taking a bath with nothing but men..."
+ },
+ "s100:62": {
+  "src": "5502c6a58f",
+  "en": "Let me warn you, don't you go peeking at the women's bath."
+ },
+ "s100:63": {
+  "src": "3aad4be4f6",
+  "en": "Don't treat me like an animal. There's no point in being greedy."
+ },
+ "s100:64": {
+  "src": "6acddea7c2",
+  "en": "I'd never get in the way of a princess washing her jewel-like skin."
+ },
+ "s100:65": {
+  "src": "bf8a1b09ef",
+  "en": "Nobody trusts you because of the way you usually talk."
+ },
+ "s100:66": {
+  "src": "4e8a4b6635",
+  "en": "Whoa... You're the last person I wanted to hear that from."
+ },
+ "s100:67": {
+  "src": "60ce7e3919",
+  "en": "...It is calming. I wonder if it is all right to be so at ease."
+ },
+ "s100:68": {
+  "src": "b6d0f2b4a5",
+  "en": "Yeah. I think it's just right that we stop here for today."
+ },
+ "s100:69": {
+  "src": "b6b72ad7df",
+  "en": "She was worried about {c23.k30}, but Senpai must be tired, too."
+ },
+ "s100:70": {
+  "src": "8d4b828e9a",
+  "en": "Well, whatever we do at this hour, it wouldn't get us anywhere."
+ },
+ "s100:71": {
+  "src": "cad79b9d66",
+  "en": "I wonder what {c23.k21} is doing now."
+ },
+ "s100:72": {
+  "src": "cad79b9d66",
+  "en": "I wonder what {c23.k21} is doing now."
+ },
+ "s100:73": {
+  "src": "8c6027a650",
+  "en": "...it is."
+ },
+ "s100:74": {
+  "src": "612f6299e0",
+  "en": "Hm?"
+ },
+ "s100:75": {
+  "src": "4d0602e3eb",
+  "en": "Oh, that's the bath next door. It's only a board fence, so you can hear more than you'd think."
+ },
+ "s100:76": {
+  "src": "764223ae58",
+  "en": "...yes. ...after all."
+ },
+ "s100:77": {
+  "src": "3d37167ce5",
+  "en": "Huh. --I wonder what the little birds are chirping about."
+ },
+ "s100:78": {
+  "src": "1dd15299a0",
+  "en": "{c23.k24}... That's in poor taste."
+ },
+ "s100:79": {
+  "src": "8508d58477",
+  "en": "Aren't you curious?"
+ },
+ "s100:80": {
+  "src": "353ce2985d",
+  "en": "--So, what did you think?"
+ },
+ "s100:81": {
+  "src": "8a350fadc2",
+  "en": "Me? I love everyone."
+ },
+ "s100:82": {
+  "src": "1015d9bc83",
+  "en": "They can't all be equal. Who do you think about the most?"
+ },
+ "s100:83": {
+  "src": "da7a40dcb0",
+  "en": "What...?"
+ },
+ "s100:84": {
+  "src": "6e865b2876",
+  "en": "Heh, they're getting closer to the heart of the matter."
+ },
+ "s100:85": {
+  "src": "b84a421d05",
+  "en": "{c23.k25}, not you, too. It's bad manners to eavesdrop!"
+ },
+ "s100:86": {
+  "src": "a6b8f380db",
+  "en": "The most... Let's see... If I had to say..."
+ },
+ "s100:87": {
+  "src": "18104b71ef",
+  "en": "If you mean the most, then I guess it's..."
+ },
+ "s100:88": {
+  "src": "a6b8f380db",
+  "en": "The most... Let's see... If I had to say..."
+ },
+ "s100:89": {
+  "src": "18104b71ef",
+  "en": "If you mean the most, then I guess it's..."
+ },
+ "s100:90": {
+  "src": "f7586ed1fd",
+  "en": "Oh. I knew it."
+ },
+ "s100:91": {
+  "src": "6cce12bab7",
+  "en": "What do you mean, you knew it...?"
+ },
+ "s100:92": {
+  "src": "c72895efdc",
+  "en": "Wait a minute, it doesn't mean anything that big."
+ },
+ "s100:93": {
+  "src": "e4cdcbc10d",
+  "en": "We're childhood friends, and I worry because sometimes I can't see him!"
+ },
+ "s100:94": {
+  "src": "bcbbbc2719",
+  "en": "Heh, yes."
+ },
+ "s100:95": {
+  "src": "8f9e577a0f",
+  "en": "...In a way, that's really boring."
+ },
+ "s100:96": {
+  "src": "c5df5c52e0",
+  "en": "Sorry for being the safe bet."
+ },
+ "s100:97": {
+  "src": "ad13008416",
+  "en": "Oh well. Look smug while you can."
+ },
+ "s100:98": {
+  "src": "aa640e74f3",
+  "en": "Really?!"
+ },
+ "s100:99": {
+  "src": "5530fb693b",
+  "en": "I thought maybe he had some good points. Are you surprised?"
+ },
+ "s100:100": {
+  "src": "550873df20",
+  "en": "Well, you two are always fighting."
+ },
+ "s100:101": {
+  "src": "9e7deef11d",
+  "en": "But I see. So your being betrothed isn't such a lie after all."
+ },
+ "s100:102": {
+  "src": "b17939d731",
+  "en": "N-No. It doesn't mean that much. I only said, if I had to say."
+ },
+ "s100:103": {
+  "src": "9a374023d8",
+  "en": "...She...!"
+ },
+ "s100:104": {
+  "src": "e9a6ef819d",
+  "en": "Good for you, {c23.k23}. Any comment?"
+ },
+ "s100:105": {
+  "src": "aa8da47a61",
+  "en": "Yeah, now that we're at it, I'd like to hear one, too."
+ },
+ "s100:106": {
+  "src": "0ad95285ea",
+  "en": "...Enough. All of you, stop eavesdropping!!"
+ },
+ "s100:107": {
+  "src": "9b25e8e41b",
+  "en": "Really?"
+ },
+ "s100:108": {
+  "src": "381007760d",
+  "en": "Yeah, they're all my dear friends."
+ },
+ "s100:109": {
+  "src": "c40b92b372",
+  "en": "I see... Well, he does have a certain flair."
+ },
+ "s100:110": {
+  "src": "1fcb4d8f91",
+  "en": "Don't you like him, Saku?"
+ },
+ "s100:111": {
+  "src": "d0b355890a",
+  "en": "Never mind about me. ...{c23.k24}, hm?"
+ },
+ "s100:112": {
+  "src": "28dfebe50c",
+  "en": "I do wish he were a little more sincere..."
+ },
+ "s100:113": {
+  "src": "133e358ccb",
+  "en": "But nothing is greater than love."
+ },
+ "s100:114": {
+  "src": "c73b70db30",
+  "en": "L-Love? ...It's nothing as amazing as that."
+ },
+ "s100:115": {
+  "src": "e5848f473b",
+  "en": "We're just talking about who I think about a little, right?"
+ },
+ "s100:116": {
+  "src": "8b627955e6",
+  "en": "I'll have to keep an eye on you, too."
+ },
+ "s100:117": {
+  "src": "43d86ddf3c",
+  "en": "Well, it's only natural."
+ },
+ "s100:118": {
+  "src": "d698c55387",
+  "en": "I got to hear something cute, so I feel on top of the world today. At this rate, next I'll--"
+ },
+ "s100:119": {
+  "src": "ebbc73f430",
+  "en": "You start scheming about your next move like that..."
+ },
+ "s100:120": {
+  "src": "21ad5fbd06",
+  "en": "Is that not why people say you lack sincerity?"
+ },
+ "s100:121": {
+  "src": "d2f6155e4d",
+  "en": "Could be. Well, I'll forgive anything you say right now."
+ },
+ "s100:122": {
+  "src": "eede519442",
+  "en": "I see. He's a skilled apothecary, and you can rely on him. But..."
+ },
+ "s100:123": {
+  "src": "5724a5f00e",
+  "en": "It seems hard to get Benkei to notice me."
+ },
+ "s100:124": {
+  "src": "1ca955c296",
+  "en": "I don't think he'd ever really take me seriously."
+ },
+ "s100:125": {
+  "src": "c0973e8863",
+  "en": "Do your best, {c23.k21}! I'll support you, no matter what."
+ },
+ "s100:126": {
+  "src": "518dc66272",
+  "en": "How sad. I never imagined you thought of me that way."
+ },
+ "s100:127": {
+  "src": "dfde51aabe",
+  "en": "Look who's talking. Don't keep up the act even in here."
+ },
+ "s100:128": {
+  "src": "cca6bd8abf",
+  "en": "I see. He's young, but he's bright, and he works hard. ...I'm glad."
+ },
+ "s100:129": {
+  "src": "d619543ecb",
+  "en": "You're glad?"
+ },
+ "s100:130": {
+  "src": "3a7b8c2bbf",
+  "en": "N-No... It's nothing."
+ },
+ "s100:131": {
+  "src": "d464684efe",
+  "en": "(...I mustn't give it away on my own... But good for you.)"
+ },
+ "s100:132": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s100:133": {
+  "src": "08875db511",
+  "en": "In a way, that's boring. I want something a little more unexpected."
+ },
+ "s100:134": {
+  "src": "6b470a86fc",
+  "en": "...Is it?"
+ },
+ "s100:135": {
+  "src": "304a8bfa3e",
+  "en": "...That's silly. There's no way that something said in here is what she really feels."
+ },
+ "s100:136": {
+  "src": "87acad4938",
+  "en": "Heh, then don't look so shaken."
+ },
+ "s100:137": {
+  "src": "4240534f25",
+  "en": "--{c23.k27}?!"
+ },
+ "s100:138": {
+  "src": "2fd081b346",
+  "en": "Yeah. He's kind, he's cheerful, and he's pretty reliable."
+ },
+ "s100:139": {
+  "src": "b9e17910c4",
+  "en": "I see..."
+ },
+ "s100:140": {
+  "src": "70faa41d19",
+  "en": "Then I'll have to make {c23.k27} show a little more backbone."
+ },
+ "s100:141": {
+  "src": "2a05d07ae3",
+  "en": "You've got it rough, too."
+ },
+ "s100:142": {
+  "src": "6133bed53d",
+  "en": "H-Hahaha... I'm happy, but I'm a little scared of what's coming."
+ },
+ "s100:143": {
+  "src": "0b73c0737f",
+  "en": "(Aw. But I see... So that's how it is...)"
+ },
+ "s100:144": {
+  "src": "40d8a3f3ab",
+  "en": "{c23.k28}?"
+ },
+ "s100:145": {
+  "src": "c0e7f9915e",
+  "en": "Are you surprised?"
+ },
+ "s100:146": {
+  "src": "388c32b7cb",
+  "en": "No... It's only that you met him so recently, in the last battle."
+ },
+ "s100:147": {
+  "src": "a1d204efdd",
+  "en": "But that's right. Time has nothing to do with love."
+ },
+ "s100:148": {
+  "src": "fe886efc9b",
+  "en": "L-Love...?"
+ },
+ "s100:149": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s100:150": {
+  "src": "6c94df9c94",
+  "en": "I didn't see that coming. Maybe I went about winning the princess over the wrong way."
+ },
+ "s100:151": {
+  "src": "8bcf166321",
+  "en": "She only worries about me because I joined later."
+ },
+ "s100:152": {
+  "src": "0e3b47f431",
+  "en": "Do not read strange things into it."
+ },
+ "s100:153": {
+  "src": "b996facac2",
+  "en": "That's it. Maybe I'll try that approach next time, too."
+ },
+ "s100:154": {
+  "src": "992ee3a732",
+  "en": "You could never pull it off. You should give up."
+ },
+ "s100:155": {
+  "src": "41c278dade",
+  "en": "Is it because he has done so much for you?"
+ },
+ "s100:156": {
+  "src": "39e31d4efd",
+  "en": "That's part of it, but he's so full of mystery, too."
+ },
+ "s100:157": {
+  "src": "aed1d03d54",
+  "en": "I see. He is a bit older than you..."
+ },
+ "s100:158": {
+  "src": "fd4be7224c",
+  "en": "But that's no obstacle at all in the face of love."
+ },
+ "s100:159": {
+  "src": "afeb186c36",
+  "en": "L-Love?"
+ },
+ "s100:160": {
+  "src": "6f1eb91519",
+  "en": "Oh... And how about you, {c23.k29}?"
+ },
+ "s100:161": {
+  "src": "e1a12818bd",
+  "en": "Naturally, I am concerned for {c23.k21} as well."
+ },
+ "s100:162": {
+  "src": "5a386d1bf7",
+  "en": "That the {w480} should worry for the {w479} goes without saying."
+ },
+ "s100:163": {
+  "src": "43c6777dbc",
+  "en": "Huh. If that's all it is, fine."
+ },
+ "s100:164": {
+  "src": "e5f75a20d6",
+  "en": "Don't say strange things. {c23.k29} would never tell a lie."
+ },
+ "s100:165": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s100:166": {
+  "src": "847f462136",
+  "en": "I think about everyone, too, but it's most fun when I'm with you, Saku."
+ },
+ "s100:167": {
+  "src": "df9028ad8b",
+  "en": "Oh... Don't tease me."
+ },
+ "s100:168": {
+  "src": "21471faef5",
+  "en": "I mean, you're my best friend, and the only one I can take a bath with like this."
+ },
+ "s100:169": {
+  "src": "4830b44aff",
+  "en": "You may be right. You're the one it's most fun to be with for me, too."
+ },
+ "s100:170": {
+  "src": "d29212958c",
+  "en": "I... see."
+ },
+ "s100:171": {
+  "src": "3602228a54",
+  "en": "D-Did I say something wrong?"
+ },
+ "s100:172": {
+  "src": "117205e3e3",
+  "en": "No, not at all."
+ },
+ "s100:173": {
+  "src": "d3572498a1",
+  "en": "{c23.k21}, I'll support you no matter what happens! You must be happy, promise me."
+ },
+ "s100:174": {
+  "src": "401d422553",
+  "en": "Happy...? It's nothing that big, you know? It's just who I think about."
+ },
+ "s100:175": {
+  "src": "6910a58539",
+  "en": "Oh... Y-You're right. I'm sorry."
+ },
+ "s100:176": {
+  "src": "3f7cb4bdb4",
+  "en": "What's the matter, {c23.k24}?"
+ },
+ "s100:177": {
+  "src": "33537fe788",
+  "en": "No... It's just, I don't know if I'm surprised or if I've lost all my strength."
+ },
+ "s100:178": {
+  "src": "51b3a7e7df",
+  "en": "Oh well..."
+ },
+ "s100:179": {
+  "src": "08f1825285",
+  "en": "It is only natural that {c23.k21} thinks of me the most."
+ },
+ "s100:180": {
+  "src": "0fd7c1c10e",
+  "en": "{c23.k21} is my {w479}, after all."
+ },
+ "s100:181": {
+  "src": "0e45bc08b0",
+  "en": "Haha, now there's a rival to watch out for."
+ },
+ "s100:182": {
+  "src": "c013309ecc",
+  "en": "...So that's how it is."
+ },
+ "s100:183": {
+  "src": "bfa8ad2c25",
+  "en": "Are you surprised? {c23.k21} is my {w479}."
+ },
+ "s100:184": {
+  "src": "e833686996",
+  "en": "As I think of {c23.k21}, so I must be special to {c23.k21}, too."
+ },
+ "s100:185": {
+  "src": "22e33c22e1",
+  "en": "Haha, and you say it with a straight face."
+ },
+ "s100:186": {
+  "src": "2fc1ca93c8",
+  "en": "Oh... Everyone's out already. I'm sorry to have kept you waiting."
+ },
+ "s100:187": {
+  "src": "13b9a8080b",
+  "en": "It's fine. We went to the hot spring so that you could relax."
+ },
+ "s100:188": {
+  "src": "d044a74e4f",
+  "en": "Did you enjoy yourselves, princesses?"
+ },
+ "s100:189": {
+  "src": "aba9a8bbbf",
+  "en": "Yeah. Did you have fun too, {c23.k24}?"
+ },
+ "s100:190": {
+  "src": "580e673a0d",
+  "en": "Oh, we sure did. It was time well spent."
+ },
+ "s100:191": {
+  "src": "259d8270e5",
+  "en": "{c18}{c36}(What kind of face should I make? It's hard to look her in the eye.)"
+ },
+ "s100:192": {
+  "src": "0e29aa3c63",
+  "en": "{c36}(Everyone else heard it, too...)"
+ },
+ "s100:193": {
+  "src": "c60e881b38",
+  "en": "{c23.k23}? Is something wrong?"
+ },
+ "s100:194": {
+  "src": "52ff8bfffa",
+  "en": "Oh, no..."
+ },
+ "s100:195": {
+  "src": "52dc3713dd",
+  "en": "Did you get sleepy because you were tired and took a bath?"
+ },
+ "s100:196": {
+  "src": "40e7ba161b",
+  "en": "...Of course not. I'm not you."
+ },
+ "s100:197": {
+  "src": "4d61d6b602",
+  "en": "Hey, I was worried because you didn't look well!"
+ },
+ "s100:198": {
+  "src": "1f9b15e379",
+  "en": "That's not it. It's because you said something strange--"
+ },
+ "s100:199": {
+  "src": "da6e8d8499",
+  "en": "I did?"
+ },
+ "s100:200": {
+  "src": "8610399e39",
+  "en": "It's nothing!"
+ },
+ "s100:201": {
+  "src": "1ec20b3c3d",
+  "en": "{c36}(I'll just pretend I didn't hear it.)"
+ },
+ "s100:202": {
+  "src": "cb804400cf",
+  "en": "{c36}(Whatever it was, she's still who she is.)"
+ },
+ "s100:203": {
+  "src": "973bb710a7",
+  "en": "Come on, let's go. The sun's about to set. We have to head for the inn."
+ },
+ "s100:204": {
+  "src": "d357e9e0ee",
+  "en": "Okay."
+ }
+}

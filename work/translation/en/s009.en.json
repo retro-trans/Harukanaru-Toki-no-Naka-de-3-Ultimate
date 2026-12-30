@@ -1,0 +1,430 @@
+{
+ "s009:0": {
+  "src": "76a910e2b3",
+  "en": "I'm sorry, I'm so sorry. That must have hurt."
+ },
+ "s009:1": {
+  "src": "9e8d94c52a",
+  "en": "You saved me... Thank you."
+ },
+ "s009:2": {
+  "src": "2acb0e2baf",
+  "en": "What are you doing?! Don't be so reckless!!"
+ },
+ "s009:3": {
+  "src": "d0d31792ea",
+  "en": "It'll be okay. Let's calm down and think."
+ },
+ "s009:4": {
+  "src": "6d748e6953",
+  "en": "Come on! Pull yourself together!"
+ },
+ "s009:5": {
+  "src": "1d5e152853",
+  "en": "What do you mean, a different world?"
+ },
+ "s009:6": {
+  "src": "ce6e8cc7bb",
+  "en": "...What on earth are we going to do?"
+ },
+ "s009:7": {
+  "src": "a727696b65",
+  "en": "Ngh, we have to get to {w108}, but..."
+ },
+ "s009:8": {
+  "src": "eb18a772cc",
+  "en": "Grrraaagh...!"
+ },
+ "s009:9": {
+  "src": "54bc7f6ac7",
+  "en": "They won't let us through easily, will they?"
+ },
+ "s009:10": {
+  "src": "c0c1f0cb3f",
+  "en": "But if this is all there is... We were fine last time, too!"
+ },
+ "s009:11": {
+  "src": "48ab963e3e",
+  "en": "{c23.k21}, over there! There are more over there!"
+ },
+ "s009:12": {
+  "src": "375ca54c8c",
+  "en": "Grrrrr..."
+ },
+ "s009:13": {
+  "src": "9f701c2e4e",
+  "en": "Are we surrounded? Just how many are there?!"
+ },
+ "s009:14": {
+  "src": "81929ee029",
+  "en": "(If we stay here, we're just waiting to be killed. We've got to get away!)"
+ },
+ "s009:15": {
+  "src": "c27633b12e",
+  "en": "If we beat even one of them, we'll have an opening. Let's go!"
+ },
+ "s009:16": {
+  "src": "573f1ed8d8",
+  "en": "No, don't! {c23.k21}!!"
+ },
+ "s009:17": {
+  "src": "08eaa6a7c4",
+  "en": "Ah! My sword--!"
+ },
+ "s009:18": {
+  "src": "668a9952e5",
+  "en": "(It's no good. I'm done for!!)"
+ },
+ "s009:19": {
+  "src": "b91dd6fdbf",
+  "en": "Senpai!"
+ },
+ "s009:20": {
+  "src": "6904d8e51b",
+  "en": "{c23.k26}?"
+ },
+ "s009:21": {
+  "src": "77692789e4",
+  "en": "Please get back."
+ },
+ "s009:22": {
+  "src": "4d4df9b0ab",
+  "en": "Ngh...! It's so strong..."
+ },
+ "s009:23": {
+  "src": "d87a7260eb",
+  "en": "{c23.k26}!"
+ },
+ "s009:24": {
+  "src": "177fee6694",
+  "en": "...I'm fine. Are you all right, Senpai? You're not hurt, are you?"
+ },
+ "s009:25": {
+  "src": "5862c99b0e",
+  "en": "N-No. I'm all right... I think. I'm fine, but..."
+ },
+ "s009:26": {
+  "src": "5db657c2f9",
+  "en": "Please don't look like that. As long as you're not hurt, Senpai, that's enough."
+ },
+ "s009:27": {
+  "src": "1f9e136cf9",
+  "en": "I'm tougher than I look."
+ },
+ "s009:28": {
+  "src": "5444e06c36",
+  "en": "No, it was nothing. I did it because I wanted to."
+ },
+ "s009:29": {
+  "src": "5e4069834c",
+  "en": "I'm just relieved you're safe, Senpai."
+ },
+ "s009:30": {
+  "src": "c443d05ae2",
+  "en": "You're the one being reckless, Senpai!"
+ },
+ "s009:31": {
+  "src": "40752f97a1",
+  "en": "Charging straight at a monster like that, all on your own."
+ },
+ "s009:32": {
+  "src": "8d8e1c0b85",
+  "en": "...I thought my heart was going to stop."
+ },
+ "s009:33": {
+  "src": "2e197242fd",
+  "en": "{c18}Wait, no. This isn't the time to be talking about that."
+ },
+ "s009:34": {
+  "src": "91bc119407",
+  "en": "{c19}Senpai, I'll draw them off. Please use the chance to run."
+ },
+ "s009:35": {
+  "src": "172f04b346",
+  "en": "You're not going to use yourself as bait, are you?"
+ },
+ "s009:36": {
+  "src": "199fd82210",
+  "en": "You can't. You're the one who's hurt, {c23.k26}."
+ },
+ "s009:37": {
+  "src": "cb0567e09c",
+  "en": "{c23.k26}, take these two and run."
+ },
+ "s009:38": {
+  "src": "59e1646062",
+  "en": "I'll do something about these {w30}."
+ },
+ "s009:39": {
+  "src": "24239bffb6",
+  "en": "Are you serious?"
+ },
+ "s009:40": {
+  "src": "96cb5105cb",
+  "en": "{c23.k21}, the power of the {w480} is your sword and your shield. You should fight together."
+ },
+ "s009:41": {
+  "src": "68c74796dc",
+  "en": "Your bonds will make you and the {w480} strong."
+ },
+ "s009:42": {
+  "src": "fcbc23d8aa",
+  "en": "...Ow... What is this? My neck is burning...?"
+ },
+ "s009:43": {
+  "src": "009febec7d",
+  "en": "That stone! It's the same one I saw when we got swept here from school!"
+ },
+ "s009:44": {
+  "src": "1f12b47257",
+  "en": "That is your {w472}. The power of the {w480} dwells within it."
+ },
+ "s009:45": {
+  "src": "ec7383bf3d",
+  "en": "The power to protect {c23.k21}."
+ },
+ "s009:46": {
+  "src": "47f411fb59",
+  "en": "Grr... Rrgh... Graaah!"
+ },
+ "s009:47": {
+  "src": "67c6ac0a69",
+  "en": "The power to protect {c23.k21}... from all who would harm her."
+ },
+ "s009:48": {
+  "src": "895efa5fa9",
+  "en": "Did we beat it...? What was that just now? It was like magic."
+ },
+ "s009:49": {
+  "src": "ef7c981853",
+  "en": "{w5}, that is the power of the {w480}. You bear the {w472}."
+ },
+ "s009:50": {
+  "src": "940a21b67f",
+  "en": "Do you mean... this?"
+ },
+ "s009:51": {
+  "src": "d6f37052b9",
+  "en": "Yeah, there's a white stone on your neck. Doesn't it hurt?"
+ },
+ "s009:52": {
+  "src": "ddce28f119",
+  "en": "No, there's no pain. It does feel odd to have something stuck there, though."
+ },
+ "s009:53": {
+  "src": "22ad233e5a",
+  "en": "This hardly bothers me. There are too many other things to be shocked about."
+ },
+ "s009:54": {
+  "src": "cdab873219",
+  "en": "{c23.k26}, did you get swept through that dark place, too?"
+ },
+ "s009:55": {
+  "src": "6225cd8803",
+  "en": "Yes..."
+ },
+ "s009:56": {
+  "src": "c219df2123",
+  "en": "We can't lose in a place like this!"
+ },
+ "s009:57": {
+  "src": "bc649eaf08",
+  "en": "{c23.k21}...!"
+ },
+ "s009:58": {
+  "src": "1768422967",
+  "en": "--You're right. We can't afford to lose!"
+ },
+ "s009:59": {
+  "src": "f989ec532e",
+  "en": "Where are we, anyway?"
+ },
+ "s009:60": {
+  "src": "077f322bdd",
+  "en": "We were at school until just a moment ago."
+ },
+ "s009:61": {
+  "src": "f68aff820d",
+  "en": "Oh, I know where we are right now."
+ },
+ "s009:62": {
+  "src": "02a6e4a8fa",
+  "en": "It's the {w51}, apparently."
+ },
+ "s009:63": {
+  "src": "8db40405e1",
+  "en": "The {w51}?! The one in Kyoto?"
+ },
+ "s009:64": {
+  "src": "4d474f9ee3",
+  "en": "Kyoto? {c23.k26}, this is {w46}."
+ },
+ "s009:65": {
+  "src": "4986991580",
+  "en": "You fell into the space between the ages, and came out of it here."
+ },
+ "s009:66": {
+  "src": "d93464574d",
+  "en": "This is {w46}. Not only the time and the place, {c23.k21}. The very fabric of this world is different from yours."
+ },
+ "s009:67": {
+  "src": "d5cc108a3d",
+  "en": "W-Wait a second. What do you mean, the fabric of the world? This isn't Kyoto?"
+ },
+ "s009:68": {
+  "src": "d357e9e0ee",
+  "en": "No."
+ },
+ "s009:69": {
+  "src": "4983993ff3",
+  "en": "Are you saying this is a different world?"
+ },
+ "s009:70": {
+  "src": "c0435f26d5",
+  "en": "But this is the {w51}, isn't it?"
+ },
+ "s009:71": {
+  "src": "dc52d3e926",
+  "en": "It is the {w51} of {w46}. It is not the river in {c23.k26}'s world."
+ },
+ "s009:72": {
+  "src": "e1eb6ace99",
+  "en": "Ha... haha... What... is that supposed to mean...?"
+ },
+ "s009:73": {
+  "src": "f068dc564d",
+  "en": "A different world? That makes no sense. What kind of joke is this?"
+ },
+ "s009:74": {
+  "src": "5760981df5",
+  "en": "A whole different world... I guess it is a shock..."
+ },
+ "s009:75": {
+  "src": "926e8d1872",
+  "en": "This has turned into a real mess, but I'm sure it'll be okay."
+ },
+ "s009:76": {
+  "src": "a2978258df",
+  "en": "We got here, so there's got to be a way back, too."
+ },
+ "s009:77": {
+  "src": "dbb47b66ea",
+  "en": "Senpai..."
+ },
+ "s009:78": {
+  "src": "2e893ca144",
+  "en": "You're right. I'm sure it'll be all right."
+ },
+ "s009:79": {
+  "src": "fc99ed2e88",
+  "en": "I'm sorry. I lost my composure."
+ },
+ "s009:80": {
+  "src": "f617c536a9",
+  "en": "This is no time to be feeling down!"
+ },
+ "s009:81": {
+  "src": "d718b33bb8",
+  "en": "How do you expect me to act like nothing's wrong?!"
+ },
+ "s009:82": {
+  "src": "94c2f27c0d",
+  "en": "We're in a world crawling with monsters, and we don't understand a single thing."
+ },
+ "s009:83": {
+  "src": "225a3340f5",
+  "en": "We don't even know if we can go home!"
+ },
+ "s009:84": {
+  "src": "46cf839c8e",
+  "en": "{c23.k26}."
+ },
+ "s009:85": {
+  "src": "f651363012",
+  "en": "...I'm sorry. My head's just such a mess right now..."
+ },
+ "s009:86": {
+  "src": "de23f78034",
+  "en": "It is in a time and space different from yours, {c23.k21}."
+ },
+ "s009:87": {
+  "src": "cdf6de7aa6",
+  "en": "Even if you say that... Hmm."
+ },
+ "s009:88": {
+  "src": "9aa35ee0bf",
+  "en": "I don't get it at all."
+ },
+ "s009:89": {
+  "src": "9ac7e7c1f8",
+  "en": "You don't? But... I can find no other words for it..."
+ },
+ "s009:90": {
+  "src": "e562d4a0f2",
+  "en": "Before we came to this riverbank, we were at school, and we were suddenly dragged into the dark, right?"
+ },
+ "s009:91": {
+  "src": "cabf31f893",
+  "en": "That place certainly wasn't normal."
+ },
+ "s009:92": {
+  "src": "bb8a711c05",
+  "en": "If what this child says is true, then that was when we came to another world...?"
+ },
+ "s009:93": {
+  "src": "6039331a67",
+  "en": "First of all, we need to move somewhere at least a little safer."
+ },
+ "s009:94": {
+  "src": "6e9fd17612",
+  "en": "There's no guarantee the {w30} won't attack us again like before."
+ },
+ "s009:95": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s009:96": {
+  "src": "104485f1f4",
+  "en": "I'm sorry. I shouldn't have said something to make you worry."
+ },
+ "s009:97": {
+  "src": "c1023c37b0",
+  "en": "It's all right. No matter what kind of world this is, I'll protect you, Senpai."
+ },
+ "s009:98": {
+  "src": "703f147c70",
+  "en": "{c23.k26}... Thank you."
+ },
+ "s009:99": {
+  "src": "cb3c9aded4",
+  "en": "I had a vague feeling that this wasn't the world we came from."
+ },
+ "s009:100": {
+  "src": "f0aa2a6d35",
+  "en": "{w30} in armor, a sky without a single telephone pole, no sound of cars or trains."
+ },
+ "s009:101": {
+  "src": "eff706f4eb",
+  "en": "...And my clothes had turned into this Japanese-style outfit."
+ },
+ "s009:102": {
+  "src": "c3090d71b1",
+  "en": "I was wearing these when I came to, too."
+ },
+ "s009:103": {
+  "src": "9c941ad449",
+  "en": "I wonder where my uniform went. That's a problem."
+ },
+ "s009:104": {
+  "src": "52e531ff39",
+  "en": "That's the part you have a problem with? Honestly, Senpai, you're so carefree."
+ },
+ "s009:105": {
+  "src": "639ffffb15",
+  "en": "I suppose I should be grateful I at least have a bow."
+ },
+ "s009:106": {
+  "src": "fc3ff1c3d8",
+  "en": "This seems to be a dangerous place, after all."
+ }
+}

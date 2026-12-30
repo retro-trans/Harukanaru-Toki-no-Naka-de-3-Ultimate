@@ -1,0 +1,466 @@
+{
+ "s488:0": {
+  "src": "359f0f8ece",
+  "en": "I won't be a burden!"
+ },
+ "s488:1": {
+  "src": "6624f9ff3d",
+  "en": "(Maybe he's right...)"
+ },
+ "s488:2": {
+  "src": "2e264fdf22",
+  "en": "I can't come up with something all of a sudden."
+ },
+ "s488:3": {
+  "src": "633461e680",
+  "en": "All we can do is defeat the enemy commander."
+ },
+ "s488:4": {
+  "src": "3cae30f20e",
+  "en": "Let's call for help."
+ },
+ "s488:5": {
+  "src": "4c467c21b6",
+  "en": "Is that {w124}? They're having a hard time."
+ },
+ "s488:6": {
+  "src": "51ca42b7e3",
+  "en": "Whoa, there's a whole row of archers up on the fort."
+ },
+ "s488:7": {
+  "src": "7b27412850",
+  "en": "All we can do is go around to the back, and take them by surprise."
+ },
+ "s488:8": {
+  "src": "fa68584cde",
+  "en": "So we draw the enemy's attention away while the main force attacks. All right."
+ },
+ "s488:9": {
+  "src": "dd550b3729",
+  "en": "I'll take a few soldiers, and go."
+ },
+ "s488:10": {
+  "src": "151dbfdf8e",
+  "en": "The rest of you, keep the enemy's eyes on the front while my unit goes around."
+ },
+ "s488:11": {
+  "src": "aee009b40b",
+  "en": "Are you going to go alone, {c23.k23}?"
+ },
+ "s488:12": {
+  "src": "ec5275c26e",
+  "en": "Yeah. I'm enough by myself."
+ },
+ "s488:13": {
+  "src": "92706bd3e4",
+  "en": "(...Kurou's going to that fort, all by himself...)"
+ },
+ "s488:14": {
+  "src": "a92aa6f133",
+  "en": "I'll go, too."
+ },
+ "s488:15": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s488:16": {
+  "src": "c57101ea6f",
+  "en": "No. The way you are now, you might be a burden."
+ },
+ "s488:17": {
+  "src": "ab6cb5a668",
+  "en": "A burden?!"
+ },
+ "s488:18": {
+  "src": "1729ed460d",
+  "en": "If you were your usual self, I'd take you. But you're different today."
+ },
+ "s488:19": {
+  "src": "9d6ef504e6",
+  "en": "The enemy is serious about this, too. I may not be able to look after you."
+ },
+ "s488:20": {
+  "src": "e7a5d6df5a",
+  "en": "What am I to do with you? Both of you..."
+ },
+ "s488:21": {
+  "src": "600ad5a74e",
+  "en": "{c23.k23}, I think that it would be better to have her go with you."
+ },
+ "s488:22": {
+  "src": "b3b5530a1c",
+  "en": "A great many {w30} that the {w244} let loose have appeared here in {w54}, too."
+ },
+ "s488:23": {
+  "src": "4ae407f03e",
+  "en": "If they hold you up on the way to {w124}, this plan won't work."
+ },
+ "s488:24": {
+  "src": "09e0441fe0",
+  "en": "...{c23.k25}..."
+ },
+ "s488:25": {
+  "src": "b02a956d3b",
+  "en": "We can count on you, can't we, {c23.k21}?"
+ },
+ "s488:26": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s488:27": {
+  "src": "83905b77eb",
+  "en": "Then don't fall behind. --Let's go!"
+ },
+ "s488:28": {
+  "src": "c4fd52226e",
+  "en": "(Anyway... I have to focus on the battle now.)"
+ },
+ "s488:29": {
+  "src": "3686a45f08",
+  "en": "(I have to leave the thinking for later...)"
+ },
+ "s488:30": {
+  "src": "534633b081",
+  "en": "We're going in, {c23.k21}!"
+ },
+ "s488:31": {
+  "src": "d0fd4c6021",
+  "en": "Yes!"
+ },
+ "s488:32": {
+  "src": "c381772663",
+  "en": "Is that... Kurou Yoshitsune, and the {w479} of the {w245}?! I shall have your heads!"
+ },
+ "s488:33": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s488:34": {
+  "src": "139e8da3c1",
+  "en": "Haaah!"
+ },
+ "s488:35": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s488:36": {
+  "src": "34cb91afec",
+  "en": "Idiot! Do you want to be cut down along with the enemy?!"
+ },
+ "s488:37": {
+  "src": "fc16a9e3bc",
+  "en": "Don't scurry around so close to me!"
+ },
+ "s488:38": {
+  "src": "8704e17116",
+  "en": "You're the one who should be careful, Kurou!"
+ },
+ "s488:39": {
+  "src": "bd8ba2c695",
+  "en": "Don't mind me. Just look after yourself!"
+ },
+ "s488:40": {
+  "src": "e5c0d72624",
+  "en": "(...He really does think that I'm a burden...)"
+ },
+ "s488:41": {
+  "src": "7cdd9c8c82",
+  "en": "What, are they fighting among themselves? Do not miss this chance!"
+ },
+ "s488:42": {
+  "src": "278180b645",
+  "en": "It is the head of the {w245} commander! Shoot them!"
+ },
+ "s488:43": {
+  "src": "b8256a7cdd",
+  "en": "--!"
+ },
+ "s488:44": {
+  "src": "0ccc41b632",
+  "en": "L-Lady Priestess!"
+ },
+ "s488:45": {
+  "src": "a67502a392",
+  "en": "K-Kurou Yoshitsune is attacking from the rear!"
+ },
+ "s488:46": {
+  "src": "95279e9aad",
+  "en": "Do not panic! The enemy are few."
+ },
+ "s488:47": {
+  "src": "1d1dc18122",
+  "en": "If he was reckless enough to challenge us, all the better. Surround him, and strike him down!"
+ },
+ "s488:48": {
+  "src": "9646e07238",
+  "en": "Heike soldiers are coming out of the fort...!"
+ },
+ "s488:49": {
+  "src": "3279db55dd",
+  "en": "So they're here... {c23.k21}, you'd better fall back after all! I'll break through here!"
+ },
+ "s488:50": {
+  "src": "450d54ce5a",
+  "en": "Wait!"
+ },
+ "s488:51": {
+  "src": "77bc96d16d",
+  "en": "(Oh, no... I can't even see {c23.k23} anymore.)"
+ },
+ "s488:52": {
+  "src": "d18b004f56",
+  "en": "(If this goes on...)"
+ },
+ "s488:53": {
+  "src": "f920f0b16e",
+  "en": "Lady Priestess, let us retreat! We can still get away on horseback."
+ },
+ "s488:54": {
+  "src": "b8b1d48e52",
+  "en": "If I run away here, what will happen to {c23.k23}?!"
+ },
+ "s488:55": {
+  "src": "fb105b943b",
+  "en": "Lend me your horse. I'm going!"
+ },
+ "s488:56": {
+  "src": "408a88a7d2",
+  "en": "Lady Priestess! That is reckless!"
+ },
+ "s488:57": {
+  "src": "b0900e3735",
+  "en": "({c23.k23}-- Where's {c23.k23}...?)"
+ },
+ "s488:58": {
+  "src": "7da8484973",
+  "en": "What is that woman warrior? She is charging in, all alone..."
+ },
+ "s488:60": {
+  "src": "1eb0b33512",
+  "en": "Is that the {w245} {w479} they speak of? I shall take the credit for her!"
+ },
+ "s488:61": {
+  "src": "eca6a86bf0",
+  "en": "Ngh..."
+ },
+ "s488:62": {
+  "src": "50bb6cc231",
+  "en": "--{c23.k21}?!"
+ },
+ "s488:63": {
+  "src": "180220f4aa",
+  "en": "You idiot! Why did you come to a place like this?!"
+ },
+ "s488:64": {
+  "src": "df37ad3422",
+  "en": "Who's the idiot?!"
+ },
+ "s488:65": {
+  "src": "df1e22f6fc",
+  "en": "Who's the one who went off alone to look cool, and got surrounded by the enemy?!"
+ },
+ "s488:66": {
+  "src": "1eeb672a2a",
+  "en": "I didn't get surrounded because I like it."
+ },
+ "s488:67": {
+  "src": "a3cfa9ab23",
+  "en": "I broke the defenses of {w124}. Kagetoki and the others will take it now."
+ },
+ "s488:68": {
+  "src": "1e1088ee9b",
+  "en": "I'd have managed somehow, even if you hadn't come."
+ },
+ "s488:69": {
+  "src": "62b4b9ed0a",
+  "en": "Oh, geez... You never stop talking back!"
+ },
+ "s488:70": {
+  "src": "e6b81ece1d",
+  "en": "If you've got time for idle chatter, worry about yourself."
+ },
+ "s488:71": {
+  "src": "a59ac44587",
+  "en": "--! I know that, even without you telling me."
+ },
+ "s488:72": {
+  "src": "bf7a4e1596",
+  "en": "I'm telling you now, don't you drop dead in a place like this."
+ },
+ "s488:73": {
+  "src": "dedbf975f2",
+  "en": "Aren't you the one with all the idle chatter, {c23.k23}?"
+ },
+ "s488:74": {
+  "src": "ddfe9eb72f",
+  "en": "If you can talk back like that, you'll do just fine."
+ },
+ "s488:75": {
+  "src": "417dcac6e6",
+  "en": "...But we can't just stay surrounded forever."
+ },
+ "s488:76": {
+  "src": "940d99b107",
+  "en": "Do you have a plan?"
+ },
+ "s488:77": {
+  "src": "742b74cec9",
+  "en": "That's something for the one who comes running to the rescue to think of."
+ },
+ "s488:78": {
+  "src": "9c80455f21",
+  "en": "(Some way... to break through them...)"
+ },
+ "s488:79": {
+  "src": "e73eef6207",
+  "en": "And you came here without thinking about it."
+ },
+ "s488:80": {
+  "src": "dc018ae3ca",
+  "en": "You were being so reckless, {c23.k23}, that I didn't have time to think!"
+ },
+ "s488:81": {
+  "src": "1b7adf8626",
+  "en": "Hahaha. That's true."
+ },
+ "s488:82": {
+  "src": "66ab26383e",
+  "en": "I did promise that I wouldn't rely on you... I'll manage this somehow-- All right!"
+ },
+ "s488:83": {
+  "src": "0ebd3e7d44",
+  "en": "If we could do that, I'd have done it from the start."
+ },
+ "s488:84": {
+  "src": "5aa946da3e",
+  "en": "Would anyone go out of their way to come out in front of an enemy they've surrounded?"
+ },
+ "s488:85": {
+  "src": "993ca79f4c",
+  "en": "But if they know that you and the {w477} are here, {c23.k23}, they might come to win glory."
+ },
+ "s488:86": {
+  "src": "bcbb06af14",
+  "en": "...All right. Let's take the chance."
+ },
+ "s488:87": {
+  "src": "ab6a7e8d16",
+  "en": "Are you an idiot?! Try calling for help in the midst of the enemy like this."
+ },
+ "s488:88": {
+  "src": "f65f6f6939",
+  "en": "You'd only be calling the enemy to us."
+ },
+ "s488:89": {
+  "src": "ee920be266",
+  "en": "But there are too many of them for us to do anything alone."
+ },
+ "s488:90": {
+  "src": "2431f75274",
+  "en": "..."
+ },
+ "s488:91": {
+  "src": "1999a65fa3",
+  "en": "You're right. There's nothing for it but to defeat only their general."
+ },
+ "s488:92": {
+  "src": "9dae5cc171",
+  "en": "...We'll settle it with the enemy general before we use up our strength."
+ },
+ "s488:93": {
+  "src": "555189814d",
+  "en": "And if we can't settle it?"
+ },
+ "s488:94": {
+  "src": "62bf7724d9",
+  "en": "Think about that when it happens."
+ },
+ "s488:95": {
+  "src": "80cf33770c",
+  "en": "The {w245} supreme commander, {w2}, is right here!"
+ },
+ "s488:96": {
+  "src": "a7baa46919",
+  "en": "If you trust in your skill, come and win your glory."
+ },
+ "s488:97": {
+  "src": "6596d8b08f",
+  "en": "I'll take on anyone who has the courage to stake his life!"
+ },
+ "s488:99": {
+  "src": "330f028ed5",
+  "en": "{w370}?! The one they say made a surprise attack at {w53}, all alone?"
+ },
+ "s488:101": {
+  "src": "67f7054164",
+  "en": "There's no way we can beat a guy like that..."
+ },
+ "s488:102": {
+  "src": "76bda9d8ee",
+  "en": "{c36}(If only this lures out the enemy general...)"
+ },
+ "s488:103": {
+  "src": "be62bc3c63",
+  "en": "The {w477} who seals the {w30} is here, too!"
+ },
+ "s488:104": {
+  "src": "d91b387ff5",
+  "en": "Why don't you come and strike me down?!"
+ },
+ "s488:105": {
+  "src": "6c14744468",
+  "en": "Idiot! It's enough for them to come after me alone."
+ },
+ "s488:106": {
+  "src": "bf7042dbcb",
+  "en": "Do you think that you can fight alone, the way things are?"
+ },
+ "s488:107": {
+  "src": "5573cc804b",
+  "en": "We're fighting together."
+ },
+ "s488:108": {
+  "src": "2d3c3c2660",
+  "en": "...That's true."
+ },
+ "s488:110": {
+  "src": "c51de3e17a",
+  "en": "The {w245} {w479} is with him, too? The {w30} won't work, either. Eek!"
+ },
+ "s488:111": {
+  "src": "51e9497197",
+  "en": "Enough, you pathetic lot!"
+ },
+ "s488:112": {
+  "src": "c63ea01644",
+  "en": "To think that the {w245} supreme commander had come to the rear like this... It is a perfect chance to make my name."
+ },
+ "s488:113": {
+  "src": "52788cfede",
+  "en": "I shall have your head, and win my glory!"
+ },
+ "s488:114": {
+  "src": "0edb0f59db",
+  "en": "He's here... If we just defeat him, the way will open-- Let's go!"
+ },
+ "s488:116": {
+  "src": "980cb86d24",
+  "en": "Eeeeek... The {w245} commander is more of a monster than they say."
+ },
+ "s488:117": {
+  "src": "e9b33e880f",
+  "en": "We're no match for him!"
+ },
+ "s488:118": {
+  "src": "31f26d6bce",
+  "en": "The enemy are wavering. We'll join up with the others while we can!"
+ },
+ "s488:119": {
+  "src": "2cde6ad7bb",
+  "en": "Okay!"
+ },
+ "s488:120": {
+  "src": "5162108b6d",
+  "en": "Damn it... Is this the end...?"
+ }
+}

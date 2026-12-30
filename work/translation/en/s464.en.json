@@ -1,0 +1,934 @@
+{
+ "s464:0": {
+  "src": "f7984cc17c",
+  "en": "I want to see her, and talk. {c23.k30}'s my best friend."
+ },
+ "s464:1": {
+  "src": "7dbf6e6092",
+  "en": "I'm sorry. Right now... I'm not brave enough."
+ },
+ "s464:2": {
+  "src": "f6d3615e11",
+  "en": "All right. I'll go and see her."
+ },
+ "s464:3": {
+  "src": "852abc55d1",
+  "en": "Are you really all right with that?"
+ },
+ "s464:4": {
+  "src": "d143e14d29",
+  "en": "If you think it's for the best, {c23.k30}... there's nothing that I can say."
+ },
+ "s464:5": {
+  "src": "b1fec3620b",
+  "en": "Not giving up. That's something people can do."
+ },
+ "s464:6": {
+  "src": "7af7de4f81",
+  "en": "I don't know... But you're pushing yourself now, {c23.k30}."
+ },
+ "s464:7": {
+  "src": "069617db82",
+  "en": "Let's go and look for {w25} together."
+ },
+ "s464:8": {
+  "src": "5d5bc11fd7",
+  "en": "Winter came to {w46}, and we still didn't know where {c23.k30} was."
+ },
+ "s464:9": {
+  "src": "b208e5edf0",
+  "en": "The {w245} army was busy preparing to attack {w54}, which the {w244} had made their new base."
+ },
+ "s464:10": {
+  "src": "fe0a02ed15",
+  "en": "It was then that a letter came from {c23.k30}."
+ },
+ "s464:11": {
+  "src": "1bb808f6ce",
+  "en": "... A nunnery in {w62}, huh?"
+ },
+ "s464:12": {
+  "src": "e451ba6c49",
+  "en": "Well, at least we know where she is now. We've got to be glad for that."
+ },
+ "s464:13": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s464:14": {
+  "src": "c2a337e584",
+  "en": "It's painful to see how many times she apologizes..."
+ },
+ "s464:15": {
+  "src": "0a8f70024e",
+  "en": "She must be worried about you, and the rest of us, too."
+ },
+ "s464:16": {
+  "src": "4fe04567ce",
+  "en": "Even so, her wish to pray for {w25}'s {w446} is stronger... I suppose."
+ },
+ "s464:17": {
+  "src": "b93d92de62",
+  "en": "It says, \"Because I would only be a burden as I am now.\""
+ },
+ "s464:18": {
+  "src": "96db9a4c69",
+  "en": "{c23.k30} is... a burden?"
+ },
+ "s464:19": {
+  "src": "3da4a6d421",
+  "en": "No... {c23.k30} has the power to speak with the {w30}, and calm them."
+ },
+ "s464:20": {
+  "src": "02285f39f6",
+  "en": "It is a power that sometimes does more than a sword."
+ },
+ "s464:21": {
+  "src": "cac7148a3f",
+  "en": "She must have been... more shaken than she had ever let anyone see."
+ },
+ "s464:22": {
+  "src": "e39b0f7420",
+  "en": "Everyone has times when they do not want others to step in."
+ },
+ "s464:23": {
+  "src": "d1f917aa7b",
+  "en": "Is it not best to leave her alone for now?"
+ },
+ "s464:24": {
+  "src": "9e05fc056c",
+  "en": "You're right. Let's wait until she feels better, and comes to see us."
+ },
+ "s464:25": {
+  "src": "8ded14273c",
+  "en": "Is that really... all we can do?"
+ },
+ "s464:26": {
+  "src": "1ca1c4d113",
+  "en": "Then what'll you do? Go and get {c23.k30}?"
+ },
+ "s464:27": {
+  "src": "29522e9424",
+  "en": "We're about to attack {w54}. We don't have time to take it easy, you know."
+ },
+ "s464:28": {
+  "src": "094f2a1db1",
+  "en": "...I'm worried about {c23.k30}, too. But we've come this far in preparing for battle. We can't drop it now."
+ },
+ "s464:29": {
+  "src": "3a424d20ff",
+  "en": "...We attack {w54}."
+ },
+ "s464:30": {
+  "src": "47805b4a08",
+  "en": "Everyone was going to fight the {w244}... but I couldn't make up my mind until the last moment."
+ },
+ "s464:31": {
+  "src": "d3557383f5",
+  "en": "Should I go to {w54} with everyone, or stay in {w46}...?"
+ },
+ "s464:32": {
+  "src": "2594eb8d5b",
+  "en": "But right before we set out..."
+ },
+ "s464:33": {
+  "src": "e903f31694",
+  "en": "{c23.k21}... Could I ask you for a little something?"
+ },
+ "s464:34": {
+  "src": "2e0a4f9459",
+  "en": "Sure. What is it?"
+ },
+ "s464:35": {
+  "src": "9ca452d9b7",
+  "en": "Umm, well... You know... I-It's about... {c23.k30}."
+ },
+ "s464:36": {
+  "src": "0a6b92ad60",
+  "en": "If you don't mind... could you go and see her?"
+ },
+ "s464:37": {
+  "src": "d1b84fba71",
+  "en": "O-Of course, if you don't feel up to it, just say so."
+ },
+ "s464:38": {
+  "src": "3e786b8208",
+  "en": "I think it must be hard for you, too..."
+ },
+ "s464:39": {
+  "src": "2a335ebb08",
+  "en": "But, you know... if it's a misunderstanding or something, maybe you'd better see her again, and talk."
+ },
+ "s464:40": {
+  "src": "18dd53ea59",
+  "en": "If I can talk with {c23.k30} once more..."
+ },
+ "s464:41": {
+  "src": "a578a6e16a",
+  "en": "If I go and see her... I might hurt {c23.k30} again..."
+ },
+ "s464:42": {
+  "src": "967401a173",
+  "en": "Oh, don't apologize to me."
+ },
+ "s464:43": {
+  "src": "a43ec5f54c",
+  "en": "The truth is... I'm her brother, and I'm the one who should go..."
+ },
+ "s464:44": {
+  "src": "43fc8978ea",
+  "en": "So it's not your fault. Really."
+ },
+ "s464:45": {
+  "src": "ef98d6e042",
+  "en": "Time went by..."
+ },
+ "s464:46": {
+  "src": "1aab83b427",
+  "en": "It was in spring, after the {w244} were gone and the {w245} had won, that I visited {c23.k30}."
+ },
+ "s464:47": {
+  "src": "30f5666e58",
+  "en": "{w62}, so deep in snow in the winter, was all in spring colors, too."
+ },
+ "s464:48": {
+  "src": "418b36f732",
+  "en": "But around {c23.k30} alone, the air was cold, as if she were shut in by a winter that would never end."
+ },
+ "s464:49": {
+  "src": "967151aae5",
+  "en": "{c23.k21}...?"
+ },
+ "s464:50": {
+  "src": "9e233f4e41",
+  "en": "{c23.k30}..."
+ },
+ "s464:51": {
+  "src": "3347077dca",
+  "en": "I made you... worry, didn't I? I'm sorry."
+ },
+ "s464:52": {
+  "src": "7f0e42ea0b",
+  "en": "But... I can't leave this place."
+ },
+ "s464:53": {
+  "src": "c73f64c9fb",
+  "en": "You can't leave? Is there some kind of problem?"
+ },
+ "s464:54": {
+  "src": "460eb420e2",
+  "en": "No, it's not that. It's something... that I decided myself."
+ },
+ "s464:55": {
+  "src": "879d78ea3d",
+  "en": "When you spoke to me at {w59}, I finally understood."
+ },
+ "s464:56": {
+  "src": "034604ee67",
+  "en": "There's no feeling in me that's stronger than my love for him-- for {w25}."
+ },
+ "s464:57": {
+  "src": "c6a26033d2",
+  "en": "And yet... all I ever did was try to forget {w25}."
+ },
+ "s464:58": {
+  "src": "907f9670a9",
+  "en": "That's a betrayal... of him."
+ },
+ "s464:59": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s464:60": {
+  "src": "73446aeb75",
+  "en": "So... I've decided that from now on, I'll live thinking only of him."
+ },
+ "s464:61": {
+  "src": "a325c6b312",
+  "en": "He's gone, and all that I can do for him is pray for his {w446}."
+ },
+ "s464:62": {
+  "src": "18c8d713d9",
+  "en": "I'm glad that I became a nun. To read the sutras, and serve the Buddha..."
+ },
+ "s464:63": {
+  "src": "8caaa678cb",
+  "en": "There's something that I can do while I think of him, after all."
+ },
+ "s464:64": {
+  "src": "f03778b7e6",
+  "en": "I'll go on thinking of him, here at this nunnery."
+ },
+ "s464:65": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s464:66": {
+  "src": "a6b86550bf",
+  "en": "Hey, {c23.k21}. Don't look like that."
+ },
+ "s464:67": {
+  "src": "4c13c63eb8",
+  "en": "I can't leave this place, but I'm happy when you come."
+ },
+ "s464:68": {
+  "src": "bbf429f40c",
+  "en": "If you'd like to... will you come again?"
+ },
+ "s464:69": {
+  "src": "08d0a9f316",
+  "en": "I can't leave {c23.k30} alone, without even knowing the reason."
+ },
+ "s464:70": {
+  "src": "5fbb818b47",
+  "en": "Th-Thank you, {c23.k21}!"
+ },
+ "s464:71": {
+  "src": "0b25a39aa1",
+  "en": "Am I maybe... pushing you into it?"
+ },
+ "s464:72": {
+  "src": "29bfd53a18",
+  "en": "Not at all. I don't want to never see {c23.k30} again, either."
+ },
+ "s464:73": {
+  "src": "5a7dd34c9e",
+  "en": "I owe you one. Take care of... {c23.k30} for me."
+ },
+ "s464:74": {
+  "src": "089aa35612",
+  "en": "I decided to stay in {w46}, and not go to the battle at {w54}."
+ },
+ "s464:75": {
+  "src": "8b791b8d43",
+  "en": "{c23.k23} is always strict about army rules, but he let me, and didn't say a word."
+ },
+ "s464:76": {
+  "src": "910eb65d1e",
+  "en": "{c23.k26} and {c23.k31} stayed in {w46}, too, because they said that they couldn't leave me behind."
+ },
+ "s464:77": {
+  "src": "c8e803ac54",
+  "en": "--But I decided to go and see {c23.k30} by myself."
+ },
+ "s464:78": {
+  "src": "2f28a4559d",
+  "en": "Because I think that I was the one who drove her into a corner."
+ },
+ "s464:79": {
+  "src": "72b7cd0823",
+  "en": "{c23.k21}... You came all the way here."
+ },
+ "s464:80": {
+  "src": "dd87551457",
+  "en": "Yeah. I wanted to see you, {c23.k30}."
+ },
+ "s464:81": {
+  "src": "864684ed86",
+  "en": "...I'm sorry that I made you worry."
+ },
+ "s464:82": {
+  "src": "8191beea6b",
+  "en": "But I've already decided. I've given up the world."
+ },
+ "s464:83": {
+  "src": "7cdb761c87",
+  "en": "You've given up the world?"
+ },
+ "s464:84": {
+  "src": "d9a8a84b28",
+  "en": "Yes. I'm a nun."
+ },
+ "s464:85": {
+  "src": "efcf56afc1",
+  "en": "I'm sure that this is right. To learn the Buddha's teachings at a nunnery, and pray."
+ },
+ "s464:86": {
+  "src": "7bb8c91227",
+  "en": "It's right...? What's it like to live at a nunnery?"
+ },
+ "s464:87": {
+  "src": "d67879e5b6",
+  "en": "Let me see... My heart is quiet."
+ },
+ "s464:88": {
+  "src": "a92e737032",
+  "en": "Every day, I read the sutras... and pray that he sleeps in peace."
+ },
+ "s464:89": {
+  "src": "71e7ca5dde",
+  "en": "When I do that, I can feel him... I can feel {w25} everywhere."
+ },
+ "s464:90": {
+  "src": "9fcc1f02d7",
+  "en": "The little birds that visit the garden sing a song that I heard with him..."
+ },
+ "s464:91": {
+  "src": "58b6470835",
+  "en": "If I go into the mountains, there are the trees and the grass that he said he loved... and the snow."
+ },
+ "s464:92": {
+  "src": "751899502d",
+  "en": "If he's dead, then..."
+ },
+ "s464:93": {
+  "src": "d0e3e176e1",
+  "en": "everything in this world may be him, born again."
+ },
+ "s464:94": {
+  "src": "34894a4a19",
+  "en": "Because I can think that... my duties at the nunnery fulfill me."
+ },
+ "s464:95": {
+  "src": "ed29d41a51",
+  "en": "So you're happy with... your life here, {c23.k30}."
+ },
+ "s464:96": {
+  "src": "e230efeeec",
+  "en": "...Why do you ask me that?"
+ },
+ "s464:97": {
+  "src": "1a2a580d1f",
+  "en": "I mean... it looks like it still hurts you, {c23.k30}."
+ },
+ "s464:98": {
+  "src": "65d5f7ea7a",
+  "en": "I know it."
+ },
+ "s464:99": {
+  "src": "fe9f7b93b9",
+  "en": "You loved {w25} so much that you were beside yourself, {c23.k30}."
+ },
+ "s464:100": {
+  "src": "09a343b8ef",
+  "en": "There's no way that you can give up so easily."
+ },
+ "s464:101": {
+  "src": "1afff07cbe",
+  "en": "Then... then what are you telling me to do...?"
+ },
+ "s464:102": {
+  "src": "e7e1c75af2",
+  "en": "What I can... do for {c23.k30}..."
+ },
+ "s464:103": {
+  "src": "da3c17abd2",
+  "en": "I'm relieved to know that you're safe."
+ },
+ "s464:104": {
+  "src": "601573bd18",
+  "en": "There was nothing more that I could say."
+ },
+ "s464:105": {
+  "src": "42d769a69d",
+  "en": "I left {w62}. I left {c23.k30} behind, all alone."
+ },
+ "s464:106": {
+  "src": "a57ba8d172",
+  "en": "It was the last time that I ever saw {c23.k30}."
+ },
+ "s464:107": {
+  "src": "6d0ecca5b0",
+  "en": "{c23.k30} had made up her mind to live as a nun, and I didn't have the courage to see her again."
+ },
+ "s464:108": {
+  "src": "c6add2bc26",
+  "en": "We can't do anything. Not me... and not {c23.k30}."
+ },
+ "s464:109": {
+  "src": "6f515a28f4",
+  "en": "Did I only say those things to {c23.k30}, and hurt her...?"
+ },
+ "s464:110": {
+  "src": "a0e5196fb0",
+  "en": "But really... was there really nothing that I could do?"
+ },
+ "s464:111": {
+  "src": "1ee90d6d0c",
+  "en": "Whatever happens, the one thing that you can do is not give up."
+ },
+ "s464:112": {
+  "src": "dc064c5caa",
+  "en": "That... means to go on suffering, too."
+ },
+ "s464:113": {
+  "src": "01f734c4a1",
+  "en": "Maybe it does. But maybe it doesn't."
+ },
+ "s464:114": {
+  "src": "b3b1db6974",
+  "en": "I can only tell you one thing. Only people who don't give up can grasp what they wish for."
+ },
+ "s464:115": {
+  "src": "af844a5baa",
+  "en": "You're strong, aren't you...?"
+ },
+ "s464:116": {
+  "src": "b6e79a4370",
+  "en": "That you can say it with so much confidence."
+ },
+ "s464:117": {
+  "src": "8abca11ecb",
+  "en": "I'm not strong at all. But I'm sure about this one thing."
+ },
+ "s464:118": {
+  "src": "0e363495f8",
+  "en": "I'm here now because I'm bad at giving up."
+ },
+ "s464:119": {
+  "src": "549e4ebb49",
+  "en": "Being bad at giving up brought me all the way here."
+ },
+ "s464:120": {
+  "src": "fc18c459b0",
+  "en": "So I'm sure that from now on, too... if you don't give up, the path goes on."
+ },
+ "s464:121": {
+  "src": "3f74299825",
+  "en": "I wonder why. My heart was made up..."
+ },
+ "s464:122": {
+  "src": "acdfb88897",
+  "en": "I'd decided that I would forget."
+ },
+ "s464:123": {
+  "src": "c6cb00c921",
+  "en": "I thought... that it was the only way..."
+ },
+ "s464:124": {
+  "src": "ba3f02981e",
+  "en": "When I'm with you, I feel that maybe I'm wrong..."
+ },
+ "s464:125": {
+  "src": "78bb0b5112",
+  "en": "I can't help feeling like that..."
+ },
+ "s464:126": {
+  "src": "71f136988e",
+  "en": "It's not about being wrong, or being right."
+ },
+ "s464:127": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s464:128": {
+  "src": "9c57c5229f",
+  "en": "I wonder if it's because you're the {w477}, and I'm the {w478}."
+ },
+ "s464:129": {
+  "src": "1151a0d79b",
+  "en": "It seems that I... can't hide my heart from you..."
+ },
+ "s464:130": {
+  "src": "6cea835b52",
+  "en": "It's just as you say."
+ },
+ "s464:131": {
+  "src": "ce054e61a8",
+  "en": "In the end... I may never be able to have real faith."
+ },
+ "s464:132": {
+  "src": "c9848ec4e5",
+  "en": "Then when you said that your life here fulfills you..."
+ },
+ "s464:133": {
+  "src": "a56be76ad1",
+  "en": "It's not a lie. But it's not the truth, either."
+ },
+ "s464:134": {
+  "src": "2791261057",
+  "en": "It's only a fancy of mine, because I wished that it were so."
+ },
+ "s464:135": {
+  "src": "24fa771a83",
+  "en": "My heart is quiet... But when some little thing reminds me of {w25}..."
+ },
+ "s464:136": {
+  "src": "47c357bfc9",
+  "en": "I can't think of anything but him."
+ },
+ "s464:137": {
+  "src": "a6e087f4ec",
+  "en": "When I'm with you... I remember him..."
+ },
+ "s464:138": {
+  "src": "0895a8c3ec",
+  "en": "And the days when I was happy. I wonder why."
+ },
+ "s464:139": {
+  "src": "5ca14893ff",
+  "en": "I'm sure it's because you don't really want to give up, {c23.k30}."
+ },
+ "s464:140": {
+  "src": "10e8a99121",
+  "en": "...Even if I give up--"
+ },
+ "s464:141": {
+  "src": "381e5271ad",
+  "en": "or if you don't give up..."
+ },
+ "s464:142": {
+  "src": "ee1ab719a2",
+  "en": "the pain is the same. It doesn't change."
+ },
+ "s464:143": {
+  "src": "fc75c385d7",
+  "en": "I don't know why {w25}... disappeared from before you, {c23.k30}."
+ },
+ "s464:144": {
+  "src": "860c44f119",
+  "en": "But I'm sure that {w25} would be sad if he saw you now, {c23.k30}."
+ },
+ "s464:145": {
+  "src": "d4b3301740",
+  "en": "Maybe it's just something that I made up myself, but..."
+ },
+ "s464:146": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s464:147": {
+  "src": "0bcdbf5b04",
+  "en": "You're right... He was bad at giving up, too."
+ },
+ "s464:148": {
+  "src": "0e7e8e7174",
+  "en": "The {w475} was cut off, and when he could only disappear--"
+ },
+ "s464:149": {
+  "src": "db2572960b",
+  "en": "he went and chose the {w479}... he chose me."
+ },
+ "s464:150": {
+  "src": "fa14103ec5",
+  "en": "And then... he left me behind..."
+ },
+ "s464:151": {
+  "src": "585f111524",
+  "en": "It isn't fair unless he listens to me complain, for a word or two at least."
+ },
+ "s464:152": {
+  "src": "9333eb0d9a",
+  "en": "What should I do, and what can I do?"
+ },
+ "s464:153": {
+  "src": "00fe18dec6",
+  "en": "I don't know, but I think that I'll leave this place."
+ },
+ "s464:154": {
+  "src": "f7974e5221",
+  "en": "Will everyone... forgive me for being so selfish?"
+ },
+ "s464:155": {
+  "src": "798fcca2e0",
+  "en": "Of course they will."
+ },
+ "s464:156": {
+  "src": "e9e8b36302",
+  "en": "Are you serious? {w25} isn't there. ...Not anywhere."
+ },
+ "s464:157": {
+  "src": "f7004e6529",
+  "en": "Where on earth would you look for him?"
+ },
+ "s464:158": {
+  "src": "ad89394abc",
+  "en": "At least I know that {w25} isn't here."
+ },
+ "s464:159": {
+  "src": "5c89d156da",
+  "en": "Then let's go until we've searched this whole world."
+ },
+ "s464:160": {
+  "src": "8f7732211c",
+  "en": "Maybe we won't find anything."
+ },
+ "s464:161": {
+  "src": "cbc5fc0b75",
+  "en": "But you can accept that after we've done everything."
+ },
+ "s464:162": {
+  "src": "a141f3733b",
+  "en": "No... Even if I leave here, I'm sure that we won't find anything."
+ },
+ "s464:163": {
+  "src": "33c8f32a1c",
+  "en": "That's not true. Only {c23.k30} can change {c23.k30}'s fate."
+ },
+ "s464:164": {
+  "src": "4a43f225e0",
+  "en": "{c23.k30} has the power to change {c23.k30}'s own fate."
+ },
+ "s464:165": {
+  "src": "e17be36c55",
+  "en": "I don't have the power to change it."
+ },
+ "s464:166": {
+  "src": "28b5d4a244",
+  "en": "You do."
+ },
+ "s464:167": {
+  "src": "73fd11b463",
+  "en": "--Ngh..."
+ },
+ "s464:168": {
+  "src": "81d2b39151",
+  "en": "...You really are..."
+ },
+ "s464:169": {
+  "src": "4e447092c9",
+  "en": "Let's go, Saku. Come with me."
+ },
+ "s464:170": {
+  "src": "84e7009745",
+  "en": "We left {w62}, and went back to the {w65}."
+ },
+ "s464:171": {
+  "src": "f6c49d74ba",
+  "en": "Our friends came back from the battle at {w54}, and they were happy that {c23.k30} was back, too."
+ },
+ "s464:172": {
+  "src": "7939a7ec06",
+  "en": "They say that the battle at {w54} was a hard one."
+ },
+ "s464:173": {
+  "src": "e11c016c23",
+  "en": "They did take {w54}. But {w13} was on board the {w244} ships that came to meet them offshore."
+ },
+ "s464:174": {
+  "src": "0210a36ce8",
+  "en": "They say that {c23.k36} had strange powers, that could turn heaven and earth upside down."
+ },
+ "s464:175": {
+  "src": "099b03034a",
+  "en": "I thought {c23.k36} was dead of a fever..."
+ },
+ "s464:176": {
+  "src": "14af05de10",
+  "en": "But he was really there. It's no use complaining about it, is it?"
+ },
+ "s464:177": {
+  "src": "23ba121309",
+  "en": "{c23.k36}-- I think that Lord Kiyomori... has become an {w30}."
+ },
+ "s464:178": {
+  "src": "38d77f89a0",
+  "en": "Just as {c23.k39} did."
+ },
+ "s464:179": {
+  "src": "812816d345",
+  "en": "There are more than a few {w244} generals who have become {w30}."
+ },
+ "s464:180": {
+  "src": "078648f7a3",
+  "en": "But being an {w30} doesn't explain {c23.k36}'s power."
+ },
+ "s464:181": {
+  "src": "3df1da9356",
+  "en": "You mean that there's a limit to strange powers, even for an {w30}?"
+ },
+ "s464:182": {
+  "src": "adb422feda",
+  "en": "Well, there sure was nothing ordinary about it..."
+ },
+ "s464:183": {
+  "src": "155a25b6a4",
+  "en": "...If there were, he could never have done something like that."
+ },
+ "s464:184": {
+  "src": "b56c850d14",
+  "en": "For you to say that... What on earth did he do?"
+ },
+ "s464:185": {
+  "src": "80e092d222",
+  "en": "{c23.k36} called up wind and clouds, and threw the sea into a storm."
+ },
+ "s464:186": {
+  "src": "b9aaad050d",
+  "en": "Our side fell apart. They said there's no way that they could match {c23.k36} with a power like that."
+ },
+ "s464:187": {
+  "src": "ab8e2765c4",
+  "en": "And then the {w244} hit back at us, you see. It was awful."
+ },
+ "s464:188": {
+  "src": "2eeb00af7b",
+  "en": "He called up wind and clouds? Couldn't it be that a storm came by chance?"
+ },
+ "s464:189": {
+  "src": "79493533e7",
+  "en": "I'd like to think that it was only chance, too, but..."
+ },
+ "s464:190": {
+  "src": "c8151813c1",
+  "en": "{c23.k36} also showed a power that chance can't explain."
+ },
+ "s464:191": {
+  "src": "2d53e30f68",
+  "en": "When the sun was about to go down, and the battle was ending, too..."
+ },
+ "s464:192": {
+  "src": "fdcbc57504",
+  "en": "{c23.k36} waved his fan, and the setting sun showed its face again."
+ },
+ "s464:193": {
+  "src": "f199095777",
+  "en": "He made the setting sun rise."
+ },
+ "s464:194": {
+  "src": "96ed0ab780",
+  "en": "What?!"
+ },
+ "s464:195": {
+  "src": "ff84449559",
+  "en": "It only went back a little while, though."
+ },
+ "s464:196": {
+  "src": "b00a4896c3",
+  "en": "The battle dragged on for it, and the {w245} had more losses..."
+ },
+ "s464:197": {
+  "src": "dd95389061",
+  "en": "To make the evening sun rise... Isn't that some kind of mistake?"
+ },
+ "s464:198": {
+  "src": "423527e6d3",
+  "en": "It is no mistake. Time was twisted... by {c23.k36}'s power."
+ },
+ "s464:199": {
+  "src": "56d857dea9",
+  "en": "...Time and space are twisted. The twist is still there, to the west of this land."
+ },
+ "s464:200": {
+  "src": "a27f847ac1",
+  "en": "{c18}The power to stop, and the power to hold. That power, which meddles with time and space... is my counterpart's--"
+ },
+ "s464:201": {
+  "src": "c1862c21c7",
+  "en": "It is a dragon's... power. A dragon's power was used."
+ },
+ "s464:202": {
+  "src": "ae6405e5f2",
+  "en": "The power to hold, the yin of {w320}. Is it his... is it {w25}'s power?"
+ },
+ "s464:203": {
+  "src": "6d4a17e3ec",
+  "en": "{c23.k36} has {w25}'s power? Is that even possible?"
+ },
+ "s464:204": {
+  "src": "17659aba6c",
+  "en": "...I do not know. {c23.k36} never spoke of it openly."
+ },
+ "s464:205": {
+  "src": "cafe860591",
+  "en": "Only... he knew a great deal about {w473}. And about the {w480}, and the {w479}, too."
+ },
+ "s464:206": {
+  "src": "efd051a1dc",
+  "en": "...Now that I think of it, the one who told me the legends of the {w480}, too..."
+ },
+ "s464:207": {
+  "src": "3968ab3044",
+  "en": "...was {c23.k36}, when he was alive."
+ },
+ "s464:208": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s464:209": {
+  "src": "37e76a13f5",
+  "en": "{c23.k21}, {c23.k36} has it. {w25}'s power, and its source."
+ },
+ "s464:210": {
+  "src": "bdbecc2c77",
+  "en": "...I want to see {c23.k36}!"
+ },
+ "s464:211": {
+  "src": "bf9e557c60",
+  "en": "I want to see {c23.k36}, and find out what it means... I want to know the truth."
+ },
+ "s464:212": {
+  "src": "61d8b66ed6",
+  "en": "Please calm down. It was a hard battle, but we finally took {w54}."
+ },
+ "s464:213": {
+  "src": "b65fa67440",
+  "en": "The {w245} have to attack {w55}, and end the war."
+ },
+ "s464:214": {
+  "src": "6562abb34f",
+  "en": "I'm sorry, {c23.k30}... but we have neither the time nor the people to look into {c23.k36}."
+ },
+ "s464:215": {
+  "src": "9b662decde",
+  "en": "Now, now, don't just say no like that."
+ },
+ "s464:216": {
+  "src": "3d3b5e1e63",
+  "en": "Couldn't you give it a little thought?"
+ },
+ "s464:217": {
+  "src": "869aee3f3d",
+  "en": "Kagetoki."
+ },
+ "s464:218": {
+  "src": "0d5dd52910",
+  "en": "I know that I'm letting my feelings get into it. But..."
+ },
+ "s464:219": {
+  "src": "3a73833fb6",
+  "en": "{c23.k30}'s hardly ever said what she wants like this."
+ },
+ "s464:220": {
+  "src": "9c0802904d",
+  "en": "I want to grant her wish. As much as I can."
+ },
+ "s464:221": {
+  "src": "3fd0fa3e60",
+  "en": "Please, I'm asking you, too, {c23.k23}."
+ },
+ "s464:222": {
+  "src": "73cb671340",
+  "en": "{c23.k27}... {c23.k21}..."
+ },
+ "s464:223": {
+  "src": "f8ccd54bbc",
+  "en": "And besides, even if I think about it as a {w296}..."
+ },
+ "s464:224": {
+  "src": "d58100e97a",
+  "en": "if we fight the {w244}, we can't win if we leave {c23.k36} alone."
+ },
+ "s464:225": {
+  "src": "39592fb81d",
+  "en": "The soldiers are all scared stiff, too. It might not end with only as many losses as at {w54}."
+ },
+ "s464:226": {
+  "src": "80635289fe",
+  "en": "I suppose not. I don't think that it would be a waste to look into {c23.k36} now."
+ },
+ "s464:227": {
+  "src": "812ac73eb9",
+  "en": "Please. If you say that the {w245} army won't move..."
+ },
+ "s464:228": {
+  "src": "6391000d36",
+  "en": "I'll go and see {c23.k36}, even if I'm alone."
+ },
+ "s464:229": {
+  "src": "3073b07b58",
+  "en": "...All right. You all mean to help {c23.k30}, don't you?"
+ },
+ "s464:230": {
+  "src": "790ecf4c17",
+  "en": "The whole army will look into {c23.k36}."
+ },
+ "s464:231": {
+  "src": "3b230908aa",
+  "en": "{c23.k23}..."
+ },
+ "s464:232": {
+  "src": "df18589859",
+  "en": "I can't fight the {w244} by myself, after all."
+ }
+}

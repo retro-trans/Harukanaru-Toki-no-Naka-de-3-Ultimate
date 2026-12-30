@@ -1,0 +1,446 @@
+{
+ "s653:0": {
+  "src": "0f2e201737",
+  "en": "No, that's not true. {c23.k24} will come."
+ },
+ "s653:1": {
+  "src": "ddeffd3c45",
+  "en": "Maybe we should go back to {w117}?"
+ },
+ "s653:2": {
+  "src": "98b4b6e319",
+  "en": "Maybe we should attack after all?"
+ },
+ "s653:3": {
+  "src": "6e7f0630ec",
+  "en": "Even so, I believe in {c23.k24}."
+ },
+ "s653:4": {
+  "src": "fa9f963512",
+  "en": "Maybe it's more dangerous to get impatient, and attack."
+ },
+ "s653:5": {
+  "src": "910e16f186",
+  "en": "I guess we have no choice but to go out and fight after all..."
+ },
+ "s653:6": {
+  "src": "924c924add",
+  "en": "Say that after you've beaten us!"
+ },
+ "s653:7": {
+  "src": "e043b5e77c",
+  "en": "A battle isn't something that you do for fun."
+ },
+ "s653:8": {
+  "src": "5bb4a7d203",
+  "en": "Have you never thought of peace?"
+ },
+ "s653:9": {
+  "src": "1e3f777aa8",
+  "en": "I thought that you'd surely do it, {c23.k24}."
+ },
+ "s653:10": {
+  "src": "cc22128d09",
+  "en": "The straits were sealed off, so how did you do it?"
+ },
+ "s653:11": {
+  "src": "acc5bf5677",
+  "en": "Now that I'm relieved, my strength's suddenly left me."
+ },
+ "s653:12": {
+  "src": "4020bad41f",
+  "en": "And so, the promised half a month went by."
+ },
+ "s653:13": {
+  "src": "b0d88f4242",
+  "en": "In that time, the {w244} moved their army up close to {w117}--"
+ },
+ "s653:14": {
+  "src": "6077222807",
+  "en": "and we were cut off from the rear, and left alone in enemy land."
+ },
+ "s653:15": {
+  "src": "f8058b3bda",
+  "en": "To think that {w30} would get all the way into our camp."
+ },
+ "s653:16": {
+  "src": "6e0ce6f1f4",
+  "en": "There are more and more {w30}."
+ },
+ "s653:17": {
+  "src": "2a76987db4",
+  "en": "Someone is making more. They hold back the energies, and bring them into being."
+ },
+ "s653:18": {
+  "src": "71fed54eef",
+  "en": "...{c23.k24} may not make it in time."
+ },
+ "s653:19": {
+  "src": "8241d574a1",
+  "en": "It seems that the time has come to think about going out to fight."
+ },
+ "s653:20": {
+  "src": "3a7abef2da",
+  "en": "Please wait!"
+ },
+ "s653:21": {
+  "src": "dd952dc1df",
+  "en": "We promised to wait until {c23.k24} comes back, didn't we?"
+ },
+ "s653:22": {
+  "src": "9e521b7ab2",
+  "en": "But the promised half a month has already passed."
+ },
+ "s653:23": {
+  "src": "c245363de0",
+  "en": "Something may have happened to {c23.k24}."
+ },
+ "s653:24": {
+  "src": "3ad51cd6bf",
+  "en": "If... if {c23.k24} really can't come..."
+ },
+ "s653:25": {
+  "src": "2b72c93c64",
+  "en": "But we cannot wait forever."
+ },
+ "s653:26": {
+  "src": "d2464e0938",
+  "en": "If we think of our safety, would it not be better to attack now?"
+ },
+ "s653:27": {
+  "src": "dd65085cd4",
+  "en": "The soldiers look weary, too. If we are to attack, it must be now."
+ },
+ "s653:28": {
+  "src": "af40f14259",
+  "en": "You're right. The problem is how we can pull back safely, but..."
+ },
+ "s653:29": {
+  "src": "0a74f5614c",
+  "en": "We're surrounded like this, so if we just run away, they'll come after us..."
+ },
+ "s653:30": {
+  "src": "800bf05c8e",
+  "en": "I think that we have no choice but to attack {w269} once, and be prepared for some losses."
+ },
+ "s653:31": {
+  "src": "d0dcb641da",
+  "en": "--You're right. If we pull back like this, they'll only come after us, too."
+ },
+ "s653:32": {
+  "src": "800bf05c8e",
+  "en": "I think that we have no choice but to attack {w269} once, and be prepared for some losses."
+ },
+ "s653:33": {
+  "src": "6cc930e843",
+  "en": "But the fort at {w269} is solid. It won't be easy to break through..."
+ },
+ "s653:34": {
+  "src": "57b3fd25ca",
+  "en": "Hmm, you're right... I'll go out first."
+ },
+ "s653:35": {
+  "src": "bc1c311319",
+  "en": "If we can just clear away the {w298}, you can make one of those cavalry charges that you're so good at, {c23.k23}."
+ },
+ "s653:36": {
+  "src": "90be96d683",
+  "en": "{c23.k27}, but that's... too dangerous for you."
+ },
+ "s653:37": {
+  "src": "4c8c722d35",
+  "en": "It's all right, it's all right, I'll manage."
+ },
+ "s653:38": {
+  "src": "02e4eb1131",
+  "en": "I'm sorry... I leave the vanguard to you."
+ },
+ "s653:39": {
+  "src": "0e6589e6ba",
+  "en": "At this rate, it looks like they'll settle on going out to fight, but..."
+ },
+ "s653:40": {
+  "src": "2269db46ff",
+  "en": "Let's believe in {c23.k24}, and wait."
+ },
+ "s653:41": {
+  "src": "877921ed69",
+  "en": "I know how you feel. You want to believe in him. But..."
+ },
+ "s653:42": {
+  "src": "da1f51eab8",
+  "en": "We should be able to hold out here for a few more days."
+ },
+ "s653:43": {
+  "src": "b022fd2a7d",
+  "en": "The longer we wait, the worse things get. Do you understand that?"
+ },
+ "s653:44": {
+  "src": "114c6d89c9",
+  "en": "...I think that's true. But even so--"
+ },
+ "s653:45": {
+  "src": "b17dd3a640",
+  "en": "We left our camp, and attacked the {w269} woods."
+ },
+ "s653:46": {
+  "src": "1f06fbb444",
+  "en": "But-- it really was a mistake to go out and fight."
+ },
+ "s653:47": {
+  "src": "1254087359",
+  "en": "Before the overwhelming forces of the {w244}, our side fell one after another... and before I knew it, I was all alone."
+ },
+ "s653:48": {
+  "src": "89b0835bbf",
+  "en": "Why couldn't I believe in {c23.k24}, and wait, I wonder?"
+ },
+ "s653:50": {
+  "src": "6b40226f16",
+  "en": "Oh, what is that?"
+ },
+ "s653:52": {
+  "src": "9423d8dff3",
+  "en": "Ships! I can see ships!"
+ },
+ "s653:53": {
+  "src": "35aeced2ca",
+  "en": "Ships? ...Oh!"
+ },
+ "s653:54": {
+  "src": "9b9618c120",
+  "en": "My lord, I have a report! The {w382} has appeared off {w120}!"
+ },
+ "s653:55": {
+  "src": "bce94b82dd",
+  "en": "The {w382}, you say...? --And the color of their banners?"
+ },
+ "s653:56": {
+  "src": "826e2dc67c",
+  "en": "White! Every ship is flying the banner of the {w245}!"
+ },
+ "s653:57": {
+  "src": "f5cf82a4cf",
+  "en": "Sorry to keep you waiting. {w48} has taken this sea."
+ },
+ "s653:58": {
+  "src": "8dfbdc4bcb",
+  "en": "The great battle between the {w245} and the {w244} starts for real now!"
+ },
+ "s653:59": {
+  "src": "8543ea3b0e",
+  "en": "{c23.k24}! You came after all."
+ },
+ "s653:60": {
+  "src": "139cf5bc98",
+  "en": "The straits should've been sealed off..."
+ },
+ "s653:61": {
+  "src": "de636b784a",
+  "en": "It seems that the {w382} crossed {w405}, and carried their ships over land!"
+ },
+ "s653:62": {
+  "src": "bdd651dab2",
+  "en": "Carried their ships over land... huh? Heh... This is why war's so interesting."
+ },
+ "s653:63": {
+  "src": "33117c26cf",
+  "en": "The chance to win is ours!"
+ },
+ "s653:64": {
+  "src": "fe42d98bb0",
+  "en": "Together with the {w382} off the coast, we'll catch the {w244} camp between sea and land."
+ },
+ "s653:65": {
+  "src": "43d3318e97",
+  "en": "To battle!"
+ },
+ "s653:66": {
+  "src": "48f7ed0298",
+  "en": "The enemy camp is ahead. Please be careful!"
+ },
+ "s653:67": {
+  "src": "d678b6dae2",
+  "en": "Thank you."
+ },
+ "s653:68": {
+  "src": "06d29e473b",
+  "en": "If I remember right, the {w244} general who's defending {w269} is..."
+ },
+ "s653:69": {
+  "src": "0f46f8ef5c",
+  "en": "Did you call me?"
+ },
+ "s653:70": {
+  "src": "f235d60fc6",
+  "en": "{c23.k33}."
+ },
+ "s653:71": {
+  "src": "ca17f162ae",
+  "en": "You were holed up like turtles, but you've come out at last?"
+ },
+ "s653:72": {
+  "src": "ee144ac5b5",
+  "en": "You made me wait this long, so you'll give me at least a little fun, won't you?"
+ },
+ "s653:73": {
+  "src": "31a3b92ee4",
+  "en": "Fun... out of a battle?"
+ },
+ "s653:74": {
+  "src": "df9c319faf",
+  "en": "Hehe, you're a lively one... What's your name?"
+ },
+ "s653:75": {
+  "src": "e35519364d",
+  "en": "I'm {c21} {c20}, the {w477}."
+ },
+ "s653:76": {
+  "src": "758ad9f7fd",
+  "en": "I see, so you're {c23.k21}..."
+ },
+ "s653:77": {
+  "src": "74371a2905",
+  "en": "...I've heard the rumors. They say that you wield your sword as if you were dancing."
+ },
+ "s653:78": {
+  "src": "d5c8ccc379",
+  "en": "It'd be amusing to fight you."
+ },
+ "s653:79": {
+  "src": "79f1035f6c",
+  "en": "Can you dodge my sword, I wonder...?"
+ },
+ "s653:80": {
+  "src": "46aadb45dd",
+  "en": "But it looks to me like you're happy to fight."
+ },
+ "s653:81": {
+  "src": "82c886d557",
+  "en": "We only fight because the {w244} uses {w30}, and we have to."
+ },
+ "s653:82": {
+  "src": "db3bb85aba",
+  "en": "Well, well... What a pretty excuse. Just what I'd expect from my lady {w479}."
+ },
+ "s653:83": {
+  "src": "9d9e01c9d9",
+  "en": "Shall we see... how long you can go on saying that?"
+ },
+ "s653:84": {
+  "src": "82ad68f16b",
+  "en": "A foolish question. Hurry up and draw your sword."
+ },
+ "s653:85": {
+  "src": "30fcc1564e",
+  "en": "Whoa, hold it! Don't get it wrong. Your enemy is me, {c23.k24}."
+ },
+ "s653:86": {
+  "src": "db06387d73",
+  "en": "{c23.k24}!"
+ },
+ "s653:87": {
+  "src": "f300e21dea",
+  "en": "Of course I'll come running when you're in danger."
+ },
+ "s653:88": {
+  "src": "cd865adb21",
+  "en": "You won't get away with drawing your sword on my princess, {c23.k33}."
+ },
+ "s653:89": {
+  "src": "99291aebba",
+  "en": "...That didn't even help me kill time."
+ },
+ "s653:90": {
+  "src": "b843a13428",
+  "en": "To lose in a place like this..."
+ },
+ "s653:91": {
+  "src": "22f41bbdf2",
+  "en": "...That was fun, {c23.k21}."
+ },
+ "s653:92": {
+  "src": "2c85a0c95c",
+  "en": "I hope that we'll meet again, where no one gets in our way..."
+ },
+ "s653:93": {
+  "src": "6eaea681df",
+  "en": "Attacked from both land and sea, the {w244} couldn't defend {w269} any longer, so they pulled out of {w53}, and headed for {w54}."
+ },
+ "s653:94": {
+  "src": "042ef7b957",
+  "en": "Thanks to {c23.k24}, we were able to win the day at the last moment."
+ },
+ "s653:95": {
+  "src": "4c967d22e9",
+  "en": "Maybe I teased you a little too long this time? You did well to wait for me."
+ },
+ "s653:96": {
+  "src": "c666e94f74",
+  "en": "I believed in you, {c23.k24}, and waited."
+ },
+ "s653:97": {
+  "src": "ea151a4756",
+  "en": "Yeah, for you, I'd work a hundred miracles, or two hundred."
+ },
+ "s653:98": {
+  "src": "12b6b182da",
+  "en": "We hauled the whole fleet of warships up onto {w405}, and carried them across."
+ },
+ "s653:99": {
+  "src": "d91352ec03",
+  "en": "Now that I'm here, you don't have to worry about a thing."
+ },
+ "s653:100": {
+  "src": "bc82b90ad8",
+  "en": "...I'm sorry that I made you uneasy. It's all right now."
+ },
+ "s653:101": {
+  "src": "207cfd434f",
+  "en": "I thank the {w382} for its help from the bottom of my heart."
+ },
+ "s653:102": {
+  "src": "f67d01af7d",
+  "en": "Thanks to you, we could sweep the {w244} out of {w53}."
+ },
+ "s653:103": {
+  "src": "93b835a525",
+  "en": "Well, it just turned out that way. The {w382} will work with you from now on."
+ },
+ "s653:104": {
+  "src": "dad93c8108",
+  "en": "Then you'll be on our side from now on, won't you?"
+ },
+ "s653:105": {
+  "src": "90ffecf589",
+  "en": "Yeah, we'll ride this momentum, and push them all the way back."
+ },
+ "s653:106": {
+  "src": "7883c2b991",
+  "en": "Next, we head for {w54}, the {w244}'s base in Shikoku."
+ },
+ "s653:107": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s653:109": {
+  "src": "2679ccea50",
+  "en": "What's up? You couldn't win, but you look like you're having fun."
+ },
+ "s653:110": {
+  "src": "799a2241f8",
+  "en": "...You can tell?"
+ },
+ "s653:112": {
+  "src": "ed34621f0c",
+  "en": "Looks like something really good happened to you, huh?"
+ },
+ "s653:113": {
+  "src": "c2840439d2",
+  "en": "I guess so... --I found a good woman."
+ },
+ "s653:114": {
+  "src": "9261197445",
+  "en": "...That's one more thing for me to enjoy in war."
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "s767:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s767:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s767:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s767:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s767:4": {
+  "src": "47de496f67",
+  "en": "Yuzuru, Chapter 6"
+ },
+ "s767:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s767:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s767:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s767:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s767:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s767:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ }
+}

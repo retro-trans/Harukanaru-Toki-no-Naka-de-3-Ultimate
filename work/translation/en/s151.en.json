@@ -1,0 +1,370 @@
+{
+ "s151:0": {
+  "src": "b50abdc88f",
+  "en": "Hmm, how did that story go again?"
+ },
+ "s151:1": {
+  "src": "f5441fd860",
+  "en": "Yeah, I know it."
+ },
+ "s151:2": {
+  "src": "84201d4a78",
+  "en": "No way, that could never happen!"
+ },
+ "s151:3": {
+  "src": "efb02d98fc",
+  "en": "If that's the future, let's change it. Together."
+ },
+ "s151:4": {
+  "src": "1f799be05e",
+  "en": "If you were suffering, why didn't you tell me?"
+ },
+ "s151:5": {
+  "src": "c749d3476f",
+  "en": "Then promise me. Promise me that you'll survive, no matter what."
+ },
+ "s151:6": {
+  "src": "94840b5ab6",
+  "en": "Maybe you'd better not go to the battlefield?"
+ },
+ "s151:7": {
+  "src": "168eac0ed4",
+  "en": "It's okay. I'm sure you're just tired."
+ },
+ "s151:8": {
+  "src": "6f45915612",
+  "en": "Then promise me that you'll survive, no matter what."
+ },
+ "s151:9": {
+  "src": "ae6ec4b1f1",
+  "en": "You don't have to push yourself."
+ },
+ "s151:10": {
+  "src": "d065b224c7",
+  "en": "Now that we've decided where to go, we have to hurry and get ready."
+ },
+ "s151:11": {
+  "src": "ae88021e81",
+  "en": "Right, {c23.k26}?"
+ },
+ "s151:12": {
+  "src": "65e10331a6",
+  "en": "...Huh? He's not here?"
+ },
+ "s151:13": {
+  "src": "581dc9e192",
+  "en": "Come to think of it, {c23.k26} didn't seem well when we were talking just now, either."
+ },
+ "s151:14": {
+  "src": "be6fb95f52",
+  "en": "--I wonder if something happened. I'll go and look for him."
+ },
+ "s151:15": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s151:16": {
+  "src": "ec314832dd",
+  "en": "Oh, there he is. {c23.k26}."
+ },
+ "s151:17": {
+  "src": "9fa09d6c4d",
+  "en": "What's the matter? You're so pale."
+ },
+ "s151:18": {
+  "src": "717cd9f46f",
+  "en": "Oh... Senpai. I'm sorry, I didn't mean to make you worry."
+ },
+ "s151:19": {
+  "src": "e5d5d31813",
+  "en": "What are you saying? ...What on earth happened?"
+ },
+ "s151:20": {
+  "src": "732e2435cc",
+  "en": "...My teacher... {w422} was badly wounded in the battle."
+ },
+ "s151:21": {
+  "src": "0f11d6fe9e",
+  "en": "They told me they'd do all they could for him... but that I should be prepared."
+ },
+ "s151:22": {
+  "src": "66ae11e5dd",
+  "en": "No..."
+ },
+ "s151:23": {
+  "src": "8c929dce1c",
+  "en": "People really do die so easily. It's over so quickly, especially in a war."
+ },
+ "s151:24": {
+  "src": "fa88071036",
+  "en": "{c18}I guess it'll be the same for me."
+ },
+ "s151:25": {
+  "src": "cd8ad650a1",
+  "en": "You're thinking too much. Today's battle is already over."
+ },
+ "s151:26": {
+  "src": "d9ad805128",
+  "en": "Even if I survived today, it's still the same."
+ },
+ "s151:27": {
+  "src": "a6889b817b",
+  "en": "...Senpai, do you know the myth of \"Pandora's box\"?"
+ },
+ "s151:28": {
+  "src": "60e52b6547",
+  "en": "The myth of \"Pandora's box\"?"
+ },
+ "s151:29": {
+  "src": "6e0e061c9e",
+  "en": "{c18}In the age of myth, there was a box that held every kind of disaster in the world."
+ },
+ "s151:30": {
+  "src": "7ef991bf13",
+  "en": "But one day, a woman named Pandora carelessly opened that box."
+ },
+ "s151:31": {
+  "src": "06b270a962",
+  "en": "The disasters that were locked inside flew out into the world, and filled it."
+ },
+ "s151:32": {
+  "src": "44b52834a5",
+  "en": "But at the bottom of the box, there was still hope..."
+ },
+ "s151:33": {
+  "src": "733787e87e",
+  "en": "That's how the story usually goes. But--"
+ },
+ "s151:34": {
+  "src": "7cef76224b",
+  "en": "there's another version of this tale."
+ },
+ "s151:35": {
+  "src": "f0bc641df4",
+  "en": "In that one, what was left at the bottom of the box wasn't hope--"
+ },
+ "s151:36": {
+  "src": "10971c5f49",
+  "en": "it was the power to see the future."
+ },
+ "s151:37": {
+  "src": "172bac7acd",
+  "en": "The power to see the future?"
+ },
+ "s151:38": {
+  "src": "39ec843c55",
+  "en": "The power to see the future was more terrible than any other disaster in the world."
+ },
+ "s151:39": {
+  "src": "e5f726ff68",
+  "en": "And that's why it was the only one that was never released."
+ },
+ "s151:40": {
+  "src": "66274047d7",
+  "en": "Yeah... I think I can understand that."
+ },
+ "s151:41": {
+  "src": "c5cabfdc92",
+  "en": "To know that something terrible is waiting in your own future..."
+ },
+ "s151:42": {
+  "src": "b0d97f4ead",
+  "en": "That's a frightening thing."
+ },
+ "s151:43": {
+  "src": "2ed75c8629",
+  "en": "Yes. If you could change the future by your own efforts, then you could still bear it."
+ },
+ "s151:44": {
+  "src": "11c536e8bd",
+  "en": "{c18}But... if you learned that whatever you tried, and however hard you tried--"
+ },
+ "s151:45": {
+  "src": "db0b4ca184",
+  "en": "the terrible future would never change, all you could do is despair..."
+ },
+ "s151:46": {
+  "src": "b833091740",
+  "en": "Why? Wouldn't it be amazing to see the future?"
+ },
+ "s151:47": {
+  "src": "eda4f00484",
+  "en": "No. If you knew about the misfortune that was going to befall you..."
+ },
+ "s151:48": {
+  "src": "4c9c18d228",
+  "en": "how would you be able to go on living?"
+ },
+ "s151:49": {
+  "src": "6904d8e51b",
+  "en": "{c23.k26}?"
+ },
+ "s151:50": {
+  "src": "4b00dde0aa",
+  "en": "As you know, Senpai, I have the blood of the {w464} in me."
+ },
+ "s151:51": {
+  "src": "4528309bbc",
+  "en": "{c18}Ever since I came to this world, I've had the same dream, over and over..."
+ },
+ "s151:52": {
+  "src": "81151d86ce",
+  "en": "--A dream where I die."
+ },
+ "s151:53": {
+  "src": "3846e61d24",
+  "en": "What?!"
+ },
+ "s151:54": {
+  "src": "973a9d29b7",
+  "en": "I've been fooling myself until now. Telling myself that a dream is only a dream."
+ },
+ "s151:55": {
+  "src": "90764fb7f8",
+  "en": "But I have that dream more and more often."
+ },
+ "s151:56": {
+  "src": "0aee00d704",
+  "en": "...Lately it's become so clear that I can't tell which one is the dream."
+ },
+ "s151:57": {
+  "src": "c30b28f3f9",
+  "en": "I just can't believe that it's only a dream."
+ },
+ "s151:58": {
+  "src": "33f25de273",
+  "en": "I'm afraid to go to sleep. They say that the {w464} have the power to see the future."
+ },
+ "s151:59": {
+  "src": "90b5166c28",
+  "en": "{c18}This dream may come true someday..."
+ },
+ "s151:60": {
+  "src": "ff0f9bfd8b",
+  "en": "Yuzuru's nightmare will come true--?"
+ },
+ "s151:61": {
+  "src": "9a1c3a2975",
+  "en": "Yes, that's what anyone would normally think. Normally--"
+ },
+ "s151:62": {
+  "src": "e233a941c5",
+  "en": "...You're kind. I thought that you'd say that."
+ },
+ "s151:63": {
+  "src": "8f64d0e6b5",
+  "en": "But this is... a problem that I have to bear alone."
+ },
+ "s151:64": {
+  "src": "1212c0416a",
+  "en": "...I wonder why I told you. I shouldn't drag you into this, Senpai."
+ },
+ "s151:65": {
+  "src": "7a3231a9fe",
+  "en": "What good would it do to tell you?"
+ },
+ "s151:66": {
+  "src": "322e051724",
+  "en": "I don't want your pity. Yours least of all, Senpai."
+ },
+ "s151:67": {
+  "src": "ddf3b7eec8",
+  "en": "...I'm the worst. Someone close to me is hovering between life and death..."
+ },
+ "s151:68": {
+  "src": "c49b8546fe",
+  "en": "and I'm afraid of dying myself."
+ },
+ "s151:69": {
+  "src": "b7e0d79f13",
+  "en": "I don't want to die. I don't want to die and leave you alone in this world, Senpai."
+ },
+ "s151:70": {
+  "src": "2487c9ddbd",
+  "en": "Even if this is an everyday thing on the battlefield..."
+ },
+ "s151:71": {
+  "src": "08a0fd4cbc",
+  "en": "I don't want him to die, and I want to live, too. I want to go on living!"
+ },
+ "s151:72": {
+  "src": "3eed9c7444",
+  "en": "I want you to live, too, {c23.k26}. So--"
+ },
+ "s151:73": {
+  "src": "8fbdd1f1c0",
+  "en": "tell me that you'll never die."
+ },
+ "s151:74": {
+  "src": "7f15edcf0f",
+  "en": "Senpai..."
+ },
+ "s151:75": {
+  "src": "afa43e1027",
+  "en": "I understand. I won't give up until the very end, either."
+ },
+ "s151:76": {
+  "src": "d0cec32667",
+  "en": "I'll protect you, Senpai, and I'll... survive, too."
+ },
+ "s151:77": {
+  "src": "59cd99ac72",
+  "en": "I promise that I'll keep looking for a way to do that."
+ },
+ "s151:78": {
+  "src": "890722dc80",
+  "en": "No! I can't do that! If I didn't protect you, Senpai, you'd...!"
+ },
+ "s151:79": {
+  "src": "da6e8d8499",
+  "en": "I'd what?"
+ },
+ "s151:80": {
+  "src": "23c431a024",
+  "en": "No, it's... nothing."
+ },
+ "s151:81": {
+  "src": "1877af1e62",
+  "en": "I'm sorry for complaining. Please forget about it."
+ },
+ "s151:82": {
+  "src": "ae46933924",
+  "en": "I'm all right. It's only a dream, after all."
+ },
+ "s151:83": {
+  "src": "76acab9bd1",
+  "en": "(I wonder what {c23.k26} was about to say. I want to know, but...)"
+ },
+ "s151:84": {
+  "src": "1199145309",
+  "en": "Are you really set on going to the battlefield?"
+ },
+ "s151:85": {
+  "src": "ef44181005",
+  "en": "Yes, I promise."
+ },
+ "s151:86": {
+  "src": "d82c531487",
+  "en": "...No, I'm not pushing myself."
+ },
+ "s151:87": {
+  "src": "ba74cfa474",
+  "en": "You'll stop having dreams like that once you're rested."
+ },
+ "s151:88": {
+  "src": "6c9c799c43",
+  "en": "I suppose... you're right. A dream is only a flashback of memories."
+ },
+ "s151:89": {
+  "src": "3ac2a1031a",
+  "en": "It's just the brain, putting memories in order. Nobody can see the future."
+ },
+ "s151:90": {
+  "src": "b0c46c25bc",
+  "en": "Maybe I was a little worked up, too."
+ },
+ "s151:91": {
+  "src": "7772c09995",
+  "en": "...Shall we go back soon? Before they get worried and come looking for us."
+ }
+}

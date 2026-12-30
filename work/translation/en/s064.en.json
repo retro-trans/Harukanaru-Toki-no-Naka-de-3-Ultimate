@@ -1,0 +1,386 @@
+{
+ "s064:0": {
+  "src": "2c4f701d57",
+  "en": "If I could, I'd want to see {c23.k22}, but..."
+ },
+ "s064:1": {
+  "src": "d333b933f6",
+  "en": "No, I'm absolutely not going to sleep!"
+ },
+ "s064:2": {
+  "src": "a49eef2db0",
+  "en": "I'm still scared to see him now."
+ },
+ "s064:3": {
+  "src": "5d6d312021",
+  "en": "Even so, I want to see him!"
+ },
+ "s064:4": {
+  "src": "2239a36f6b",
+  "en": "I want to forget it all and go back to when I knew nothing..."
+ },
+ "s064:5": {
+  "src": "66e82cd65f",
+  "en": "{c23.k22}, as he is now... I wonder if he's safe."
+ },
+ "s064:6": {
+  "src": "8129f61ab7",
+  "en": "Things were good back in our own world..."
+ },
+ "s064:7": {
+  "src": "8450eedefa",
+  "en": "Actually, I feel confident, too."
+ },
+ "s064:8": {
+  "src": "6b0ec28d18",
+  "en": "You're embarrassing me..."
+ },
+ "s064:9": {
+  "src": "88787427e2",
+  "en": "...I hadn't noticed it myself."
+ },
+ "s064:10": {
+  "src": "6e7f93c0b0",
+  "en": "Where did you get it?"
+ },
+ "s064:11": {
+  "src": "6ea6f26739",
+  "en": "You're not doing anything dangerous, are you...?"
+ },
+ "s064:12": {
+  "src": "06a69f3f1b",
+  "en": "That's amazing, {c23.k22}."
+ },
+ "s064:13": {
+  "src": "d1c0567655",
+  "en": "Oh... It's a full moon tonight."
+ },
+ "s064:14": {
+  "src": "39172d279f",
+  "en": "It was a full moon like this... when I dreamed of {c23.k22} before, too..."
+ },
+ "s064:15": {
+  "src": "96a7fc2e21",
+  "en": "--Oh, this is no time to look at the moon. Come on, focus."
+ },
+ "s064:16": {
+  "src": "7d61f4c938",
+  "en": "But after fighting, and treating his wounds..."
+ },
+ "s064:17": {
+  "src": "16017282a9",
+  "en": "Maybe I'd relaxed while I was sitting there. Before I knew it, I was dozing off."
+ },
+ "s064:18": {
+  "src": "e98d1e70d3",
+  "en": "I knew I shouldn't, but I couldn't stop myself... from slipping away."
+ },
+ "s064:19": {
+  "src": "7fbbc9e2e9",
+  "en": "--Oh, this is no time to look at the moon."
+ },
+ "s064:20": {
+  "src": "77986c843b",
+  "en": "I have to take care of {c23.k28} now..."
+ },
+ "s064:21": {
+  "src": "d1871bf841",
+  "en": "I kept nodding off, but I went on taking care of {c23.k28}."
+ },
+ "s064:22": {
+  "src": "b7dae61c57",
+  "en": "When {c23.k28} was finally out of danger, I was so relieved that everything went dark-- but I didn't dream."
+ },
+ "s064:23": {
+  "src": "98bd9e71dc",
+  "en": "It's... school again. This is a dream, too, isn't it?"
+ },
+ "s064:24": {
+  "src": "21af25d137",
+  "en": "{c23.k22} is {w249}... He's the enemy we were fighting until just now."
+ },
+ "s064:25": {
+  "src": "9f8c2a7a26",
+  "en": "I ran away from the dream."
+ },
+ "s064:26": {
+  "src": "5a3298c256",
+  "en": "No matter how far I ran, or which way I went... I couldn't get out of the school in that dream."
+ },
+ "s064:27": {
+  "src": "cc21027264",
+  "en": "But I never met {c23.k22}."
+ },
+ "s064:28": {
+  "src": "f55580d86f",
+  "en": "Maybe {c23.k22} didn't sleep... Or maybe..."
+ },
+ "s064:29": {
+  "src": "906c2be32d",
+  "en": "I searched desperately for {c23.k22}."
+ },
+ "s064:30": {
+  "src": "61d90eb1d3",
+  "en": "Every classroom, every hallway--"
+ },
+ "s064:31": {
+  "src": "8febde6201",
+  "en": "Only after I'd searched the whole school did I realize it."
+ },
+ "s064:32": {
+  "src": "47290af21f",
+  "en": "In this dream, I couldn't leave the school."
+ },
+ "s064:33": {
+  "src": "7aa731a8af",
+  "en": "But... in the end, I didn't find {c23.k22}."
+ },
+ "s064:34": {
+  "src": "b43f4397f6",
+  "en": "Maybe {c23.k22} didn't sleep."
+ },
+ "s064:35": {
+  "src": "0bcae9ef07",
+  "en": "I didn't know why. But it felt as if our hearts had drifted apart-- and I couldn't hide how uneasy it made me."
+ },
+ "s064:36": {
+  "src": "9c8003faef",
+  "en": "{c23.k22}, I want to see you... Even if you're with the {w244}-- even if you're the enemy."
+ },
+ "s064:37": {
+  "src": "02a95fadcc",
+  "en": "If, just if, I could see {c23.k22}... Right now, the one I want to see is..."
+ },
+ "s064:38": {
+  "src": "c04879be59",
+  "en": "So... we meet again. You sure turn up in my dreams a lot."
+ },
+ "s064:39": {
+  "src": "491bbf972d",
+  "en": "So do you, {c23.k22}."
+ },
+ "s064:40": {
+  "src": "14c8453a36",
+  "en": "You've changed."
+ },
+ "s064:41": {
+  "src": "1b58f37841",
+  "en": "H... Have I?"
+ },
+ "s064:42": {
+  "src": "6acc41018d",
+  "en": "You look better than when we met in this dream before."
+ },
+ "s064:43": {
+  "src": "606b7da9b8",
+  "en": "Like you're living life to the full, or you've got more confidence... Something like that."
+ },
+ "s064:44": {
+  "src": "bceaeeceb6",
+  "en": "So that's how I look to you, {c23.k22}..."
+ },
+ "s064:45": {
+  "src": "ce3349bf9b",
+  "en": "That's good to hear."
+ },
+ "s064:46": {
+  "src": "c69ad1dc6e",
+  "en": "I was a little worried about you, you know. Believe it or not."
+ },
+ "s064:47": {
+  "src": "e49051b344",
+  "en": "What are you blushing for? Hadn't you noticed it yourself?"
+ },
+ "s064:48": {
+  "src": "de6cc17af5",
+  "en": "If you can say that, it proves you're not all tensed up."
+ },
+ "s064:49": {
+  "src": "8e66a093f0",
+  "en": "I guess it means you're nice and relaxed."
+ },
+ "s064:50": {
+  "src": "0f446616c3",
+  "en": "Anyway, it's a relief. To see your face."
+ },
+ "s064:51": {
+  "src": "87029e1473",
+  "en": "There's a battle going on right now. Fainthearted people are a danger to themselves."
+ },
+ "s064:52": {
+  "src": "a7c10f790c",
+  "en": "You were worried about me."
+ },
+ "s064:53": {
+  "src": "db67d350a0",
+  "en": "What about you, {c23.k22}? You haven't been in any danger?"
+ },
+ "s064:54": {
+  "src": "edfa5482f9",
+  "en": "Well, it's the same everywhere. You can't avoid a little danger."
+ },
+ "s064:55": {
+  "src": "59f2d1573c",
+  "en": "Yeah, you're right... What's going to happen to us?"
+ },
+ "s064:56": {
+  "src": "c21ce7d1da",
+  "en": "Don't take it so seriously. This war might be over sooner than you think."
+ },
+ "s064:57": {
+  "src": "c81b0421d4",
+  "en": "What do you mean, over soon?"
+ },
+ "s064:58": {
+  "src": "8f6bc66657",
+  "en": "I got hold of some secret information about the {w244}."
+ },
+ "s064:59": {
+  "src": "8a157d4a9d",
+  "en": "There are people in the {w244} who don't want to go on with the war, too."
+ },
+ "s064:60": {
+  "src": "575df7509c",
+  "en": "Some want to hold {w259}, some are getting ready to run south..."
+ },
+ "s064:61": {
+  "src": "20bd3d5c60",
+  "en": "They're plotting all sorts of things, it seems."
+ },
+ "s064:62": {
+  "src": "b93db8c5d4",
+  "en": "That's amazing, {c23.k22}. Where did you get information like that?"
+ },
+ "s064:63": {
+  "src": "d398b2f07d",
+  "en": "I'm a well-informed guy."
+ },
+ "s064:64": {
+  "src": "6418e9adc8",
+  "en": "What? Are you waking up already?"
+ },
+ "s064:65": {
+  "src": "dcb7edfa9e",
+  "en": "It's not the end of the world."
+ },
+ "s064:66": {
+  "src": "415dbf1b30",
+  "en": "We got to meet again. There'll be a next time, too."
+ },
+ "s064:67": {
+  "src": "5734685324",
+  "en": "... Is this {w52}?! ...Oh, right... It was a dream..."
+ },
+ "s064:68": {
+  "src": "2c6d0db6a8",
+  "en": "--I have to pull myself together. This is no time to sleep."
+ },
+ "s064:69": {
+  "src": "6799b43d42",
+  "en": "Turning up in my dream at a time like this. You're a strange one."
+ },
+ "s064:70": {
+  "src": "a02f634474",
+  "en": "{c23.k22}! Are you... hurt?"
+ },
+ "s064:71": {
+  "src": "669b1f7945",
+  "en": "Hurt? Oh. A stray arrow just grazed me. It's not even worth calling a wound."
+ },
+ "s064:72": {
+  "src": "4680a72353",
+  "en": "Did you get caught up in a battle?"
+ },
+ "s064:73": {
+  "src": "5695a32327",
+  "en": "There was a skirmish nearby."
+ },
+ "s064:74": {
+  "src": "b32471fd30",
+  "en": "In this world, there's fighting wherever you go. It's nothing to make a fuss about."
+ },
+ "s064:75": {
+  "src": "458bd8281d",
+  "en": "You can't stay out of the war, either, can you?"
+ },
+ "s064:76": {
+  "src": "65cc51ff75",
+  "en": "You seem to be doing all right so far, though."
+ },
+ "s064:77": {
+  "src": "fd7ada6360",
+  "en": "Yeah... So far, at least."
+ },
+ "s064:78": {
+  "src": "a7846323c5",
+  "en": "Don't worry. If things go well, this war shouldn't drag on."
+ },
+ "s064:79": {
+  "src": "d8c3fb9cbd",
+  "en": "Ever since the {w244} were driven out of {w46}, they've been losing ground."
+ },
+ "s064:80": {
+  "src": "909388a528",
+  "en": "\"We can win this war if we use {w30}.\""
+ },
+ "s064:81": {
+  "src": "7dc6d7f1a1",
+  "en": "It seems plenty of people in the {w244} have convinced themselves of that, though."
+ },
+ "s064:82": {
+  "src": "c6468a69d9",
+  "en": "The {w244} might win?"
+ },
+ "s064:83": {
+  "src": "490853e975",
+  "en": "I'd say it's next to impossible. {w30} aren't invincible, either."
+ },
+ "s064:84": {
+  "src": "4cf296bf4b",
+  "en": "Rumor has it the {w245} have a way to fight {w30}, too."
+ },
+ "s064:85": {
+  "src": "b7262cb5c3",
+  "en": "Turning a losing war around with a new weapon is nothing but a fantasy."
+ },
+ "s064:86": {
+  "src": "bae7792a4e",
+  "en": "But there are too many people who don't get that."
+ },
+ "s064:87": {
+  "src": "9a694f3696",
+  "en": "Wow... You can even get information like that about the {w244}."
+ },
+ "s064:88": {
+  "src": "a372e9e001",
+  "en": "Well, the place I'm in now is kind of special."
+ },
+ "s064:89": {
+  "src": "447215f9ee",
+  "en": "All sorts of stories come flying in, even if I do nothing."
+ },
+ "s064:90": {
+  "src": "8d8497c50d",
+  "en": "Don't worry. I'm not doing anything all that dangerous."
+ },
+ "s064:91": {
+  "src": "7e36ae807c",
+  "en": "I guess. I don't dislike this sort of thing. You could say it's my specialty."
+ },
+ "s064:92": {
+  "src": "d398b2f07d",
+  "en": "I'm a well-informed guy."
+ },
+ "s064:93": {
+  "src": "992f648506",
+  "en": "Again... Is it over already? This dream--"
+ },
+ "s064:94": {
+  "src": "dcb7edfa9e",
+  "en": "It's not the end of the world."
+ },
+ "s064:95": {
+  "src": "4d3d3b5f9d",
+  "en": "We got to meet again. There'll be a next time, too."
+ }
+}

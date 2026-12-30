@@ -1,0 +1,498 @@
+{
+ "s121:0": {
+  "src": "df7c9ac944",
+  "en": "Yeah, leave it to me."
+ },
+ "s121:1": {
+  "src": "d2ff265eb5",
+  "en": "I wonder if we can..."
+ },
+ "s121:2": {
+  "src": "efc563aae3",
+  "en": "I can't forgive anyone who attacks the weak!"
+ },
+ "s121:3": {
+  "src": "bb57ac5f3f",
+  "en": "It's because the war has thrown the world into chaos."
+ },
+ "s121:4": {
+  "src": "3718a6d917",
+  "en": "I can't leave those runaway warriors alone after all!"
+ },
+ "s121:5": {
+  "src": "4579bacabf",
+  "en": "I think ending the war has to come first right now."
+ },
+ "s121:6": {
+  "src": "9b2cbebd42",
+  "en": "{c23.k21}, look. What beautiful autumn leaves."
+ },
+ "s121:7": {
+  "src": "f2030407ce",
+  "en": "That's {w286} for you."
+ },
+ "s121:8": {
+  "src": "43c965f369",
+  "en": "You hardly ever get to see autumn leaves like these in our world."
+ },
+ "s121:9": {
+  "src": "0e6ce792de",
+  "en": "Hehe, maybe you're right."
+ },
+ "s121:10": {
+  "src": "6691962cb6",
+  "en": "I guess taking a detour paid off."
+ },
+ "s121:11": {
+  "src": "fb4a3108cb",
+  "en": "You're so carefree."
+ },
+ "s121:12": {
+  "src": "b5ed9047bb",
+  "en": "I'd like to say goodbye to a ravaged village like this as soon as I can."
+ },
+ "s121:13": {
+  "src": "ff72efd318",
+  "en": "Ravaged...? What do you mean?"
+ },
+ "s121:14": {
+  "src": "53bf26eccd",
+  "en": "Haven't you noticed? The villagers are giving us hard looks."
+ },
+ "s121:15": {
+  "src": "bfd6f76e9b",
+  "en": "...I hardly see any villagers at all."
+ },
+ "s121:16": {
+  "src": "842b3e6661",
+  "en": "Could it be that they're avoiding us?"
+ },
+ "s121:17": {
+  "src": "e1e414401c",
+  "en": "It would seem so. It may be best not to stay too long."
+ },
+ "s121:18": {
+  "src": "a258c4710f",
+  "en": "It's a little hard to see from here, but there are signs of an attack."
+ },
+ "s121:19": {
+  "src": "38c806c220",
+  "en": "An attack...? Was there a battle even in a village like this?"
+ },
+ "s121:20": {
+  "src": "c6d08d0eb2",
+  "en": "I don't think it was a battle. They must have been attacked by bandits or runaway warriors."
+ },
+ "s121:21": {
+  "src": "df158dbfae",
+  "en": "Attacking innocent people is unforgivable."
+ },
+ "s121:22": {
+  "src": "cb6d7d5362",
+  "en": "That's no thing to say for a general who starts wars and makes runaway warriors."
+ },
+ "s121:23": {
+  "src": "8f9e7ded82",
+  "en": "What did you say--?"
+ },
+ "s121:24": {
+  "src": "2c61bf62b0",
+  "en": "{c23.k23}, control yourself. It is not entirely a false charge."
+ },
+ "s121:25": {
+  "src": "a990f49302",
+  "en": "Yes... I'm sorry, {c23.k29}."
+ },
+ "s121:26": {
+  "src": "f79a738c10",
+  "en": "As long as the war goes on, there will be no end of villages caught up in it like this."
+ },
+ "s121:27": {
+  "src": "b94314ad07",
+  "en": "It looks like peaceful scenery... but no one can stay out of the war."
+ },
+ "s121:28": {
+  "src": "f708d0300a",
+  "en": "Is there nothing we can do...?"
+ },
+ "s121:29": {
+  "src": "cfc0a97bb5",
+  "en": "Um... I don't think that there's nothing we can do."
+ },
+ "s121:30": {
+  "src": "27b6f6fab0",
+  "en": "The war may end sooner because we're fighting {w30}, after all."
+ },
+ "s121:31": {
+  "src": "a5c7707456",
+  "en": "I see... You're right. There must be lots of things that we can do, too."
+ },
+ "s121:32": {
+  "src": "d18cab31ab",
+  "en": "...Are you gonna save our village?"
+ },
+ "s121:33": {
+  "src": "ceffc78633",
+  "en": "Is this one of the village children...?"
+ },
+ "s121:34": {
+  "src": "90e66acba1",
+  "en": "--Oh, but never mind."
+ },
+ "s121:35": {
+  "src": "2e369aa0bb",
+  "en": "Our village hasn't got anything left to give you to say thanks."
+ },
+ "s121:36": {
+  "src": "3846e61d24",
+  "en": "What?!"
+ },
+ "s121:37": {
+  "src": "32b245e51c",
+  "en": "I-It's okay. You don't have to think about thanking us."
+ },
+ "s121:38": {
+  "src": "16ffb778f1",
+  "en": "Helping people when you don't get anything? That's weird."
+ },
+ "s121:39": {
+  "src": "cf6077b4f6",
+  "en": "Some things are worth doing even if you get nothing in return."
+ },
+ "s121:40": {
+  "src": "c45333e184",
+  "en": "Huh. You're strange people."
+ },
+ "s121:41": {
+  "src": "6aa7ef803c",
+  "en": "It's fine, I'm not expecting much. Bye."
+ },
+ "s121:42": {
+  "src": "f6056bda96",
+  "en": "--To think that such a small child can't trust people."
+ },
+ "s121:43": {
+  "src": "69ebb7cf02",
+  "en": "It's because the village was ravaged by runaway warriors..."
+ },
+ "s121:44": {
+  "src": "5dd0cdf372",
+  "en": "...I guess you're right."
+ },
+ "s121:45": {
+  "src": "966632eec6",
+  "en": "Nobody'd ever help us for nothing. It's too good to be true."
+ },
+ "s121:46": {
+  "src": "908c290e89",
+  "en": "Bye!"
+ },
+ "s121:47": {
+  "src": "2a260f9268",
+  "en": "Oh, wait!"
+ },
+ "s121:48": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s121:49": {
+  "src": "e9d08ac2f3",
+  "en": "--That child isn't to blame."
+ },
+ "s121:50": {
+  "src": "411d135423",
+  "en": "To think that such a small child can't trust people."
+ },
+ "s121:51": {
+  "src": "69ebb7cf02",
+  "en": "It's because the village was ravaged by runaway warriors..."
+ },
+ "s121:52": {
+  "src": "6138842bce",
+  "en": "I think that kid's got more sense than you do."
+ },
+ "s121:53": {
+  "src": "a8cf946a21",
+  "en": "Isn't your way of looking at things naive?"
+ },
+ "s121:54": {
+  "src": "cbdf81e8d4",
+  "en": "No, yours is the way of looking at things of people who know nothing but war."
+ },
+ "s121:55": {
+  "src": "1644c3ecb4",
+  "en": "If a quiet life comes back, people's hearts will settle down, too."
+ },
+ "s121:56": {
+  "src": "d5659f49ef",
+  "en": "This village would be different, too, if only it weren't for the runaway warriors."
+ },
+ "s121:57": {
+  "src": "2d7bcf2700",
+  "en": "I think there are many ways to look at it."
+ },
+ "s121:58": {
+  "src": "49cc54591d",
+  "en": "But at the least, it's certain that this village is suffering because of the runaway warriors."
+ },
+ "s121:59": {
+  "src": "10f23d91b7",
+  "en": "This village is suffering terribly because of the runaway warriors..."
+ },
+ "s121:60": {
+  "src": "e9384f9dbd",
+  "en": "Even if we beat them here--"
+ },
+ "s121:61": {
+  "src": "9a61db22f8",
+  "en": "unless we end the war, the problem won't really be over."
+ },
+ "s121:62": {
+  "src": "562f689af5",
+  "en": "But... I can't just leave people who are in trouble right in front of me!"
+ },
+ "s121:63": {
+  "src": "3857226050",
+  "en": "What do you want to do, {c23.k21}?"
+ },
+ "s121:64": {
+  "src": "b3169f40d0",
+  "en": "To keep this village from being attacked..."
+ },
+ "s121:65": {
+  "src": "e69999b989",
+  "en": "If only the war ends, there should be no more runaway warriors before long."
+ },
+ "s121:66": {
+  "src": "8a4e74ac85",
+  "en": "I understand. Then let us hurry on."
+ },
+ "s121:67": {
+  "src": "5923eaee5d",
+  "en": "Let's drive off the runaway warriors with our own hands!"
+ },
+ "s121:68": {
+  "src": "5b70cf4b41",
+  "en": "Yes, men who attack innocent people are a disgrace to all warriors."
+ },
+ "s121:69": {
+  "src": "022551d55c",
+  "en": "I'll help, too. Let's do what has to be done."
+ },
+ "s121:70": {
+  "src": "bd3aa3f199",
+  "en": "That's just like you two. Very well, I'll keep you company."
+ },
+ "s121:71": {
+  "src": "4e633a9337",
+  "en": "They say that the runaway warriors always attack after nightfall."
+ },
+ "s121:72": {
+  "src": "2a221656ad",
+  "en": "Let's wait for a while."
+ },
+ "s121:73": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s121:74": {
+  "src": "6e86d1d6f6",
+  "en": "--Well, I can't let you fight all by yourselves."
+ },
+ "s121:75": {
+  "src": "b67a960ca4",
+  "en": "I'm in this time, too. But only this once."
+ },
+ "s121:76": {
+  "src": "f2b79b2f6a",
+  "en": "They are here... I feel the presence of many people..."
+ },
+ "s121:77": {
+  "src": "e401e93de9",
+  "en": "They may be runaways, but don't take them lightly."
+ },
+ "s121:78": {
+  "src": "c85c0bcf72",
+  "en": "They're desperate, too, you know."
+ },
+ "s121:79": {
+  "src": "5a2dd317e5",
+  "en": "Please, do be careful."
+ },
+ "s121:80": {
+  "src": "694fffdd57",
+  "en": "You're reckless sometimes."
+ },
+ "s121:81": {
+  "src": "9c06c4b7e3",
+  "en": "I'm fine, I know."
+ },
+ "s121:82": {
+  "src": "c16488bb31",
+  "en": "Huh? Where's {c23.k24}?"
+ },
+ "s121:83": {
+  "src": "bb826c8e75",
+  "en": "It's all right. Well, just watch."
+ },
+ "s121:85": {
+  "src": "78ce23a477",
+  "en": "That's it, keep going straight ahead."
+ },
+ "s121:86": {
+  "src": "c4e685a233",
+  "en": "The village's hidden storehouse is just over there!"
+ },
+ "s121:88": {
+  "src": "61f9f885c9",
+  "en": "Hm? Who're you? ...Whoa!!"
+ },
+ "s121:90": {
+  "src": "82b1599504",
+  "en": "Why, you! You tricked us!"
+ },
+ "s121:91": {
+  "src": "b926e1a88c",
+  "en": "A hidden storehouse is too good to be true. You're a fool if you don't suspect it."
+ },
+ "s121:92": {
+  "src": "a8dc54c5d0",
+  "en": "Even I didn't expect every last one of you to come trotting along after me."
+ },
+ "s121:94": {
+  "src": "4659ac139c",
+  "en": "What?!"
+ },
+ "s121:96": {
+  "src": "b6d239c015",
+  "en": "W-Wait. I feel like I've seen this guy before."
+ },
+ "s121:97": {
+  "src": "b1d62da0d2",
+  "en": "Just a brat, but so full of himself, and the way he talks..."
+ },
+ "s121:98": {
+  "src": "75bf2f7a3c",
+  "en": "Don't tell me this is... the boss of the {w48} pirates?!"
+ },
+ "s121:99": {
+  "src": "0242eb4aa8",
+  "en": "Heheh, you think there are two men as fine as me in this world?"
+ },
+ "s121:100": {
+  "src": "6c4909df17",
+  "en": "You guys are out of luck."
+ },
+ "s121:102": {
+  "src": "deab3fd17a",
+  "en": "Gah?!"
+ },
+ "s121:103": {
+  "src": "ae55c6b03c",
+  "en": "Tch, of all the boring guys to know my face."
+ },
+ "s121:104": {
+  "src": "1cc2b94263",
+  "en": "It is because you always stand out in the worst way."
+ },
+ "s121:105": {
+  "src": "4af03933a5",
+  "en": "But we managed to drive the runaway warriors away from this village, right?"
+ },
+ "s121:106": {
+  "src": "fcbef3c5a4",
+  "en": "Yes. The village should be safe for the time being."
+ },
+ "s121:107": {
+  "src": "ea06603332",
+  "en": "Thank goodness."
+ },
+ "s121:108": {
+  "src": "6b98e89c37",
+  "en": "Good work, princess."
+ },
+ "s121:109": {
+  "src": "feb5584256",
+  "en": "You were the star of the show, {c23.k24}."
+ },
+ "s121:110": {
+  "src": "32601b3d4c",
+  "en": "Well, if you call it pointless, it was a pointless fight, but--"
+ },
+ "s121:111": {
+  "src": "230d23e69a",
+  "en": "I got to see my princess smile. I guess it was worth a battle."
+ },
+ "s121:112": {
+  "src": "e04e21892c",
+  "en": "That way of fighting was just like you, {c23.k24}. It had some bite to it."
+ },
+ "s121:113": {
+  "src": "5ffed73c1e",
+  "en": "I'll tell you now, princess. This scheme to catch them all in one net..."
+ },
+ "s121:114": {
+  "src": "a507452f75",
+  "en": "I'm not the one who came up with it."
+ },
+ "s121:115": {
+  "src": "8352648549",
+  "en": "Huh? Then who did?"
+ },
+ "s121:116": {
+  "src": "d8b8a7f231",
+  "en": "This guy."
+ },
+ "s121:117": {
+  "src": "43ea0f90c3",
+  "en": "{c23.k24}."
+ },
+ "s121:118": {
+  "src": "7ae252e785",
+  "en": "It was you, {c23.k26}?!"
+ },
+ "s121:119": {
+  "src": "74c4cb371a",
+  "en": "...I thought that if we were going to do it, it'd be no good to do it by halves."
+ },
+ "s121:120": {
+  "src": "2ae1263262",
+  "en": "His way of looking at things is sweet, but what he does has a real bite to it."
+ },
+ "s121:121": {
+  "src": "c6966bb95b",
+  "en": "Oh?! You... You really drove those guys away?!"
+ },
+ "s121:122": {
+  "src": "27a46e4bfe",
+  "en": "Yeah, so it's all right now."
+ },
+ "s121:123": {
+  "src": "4fa3444382",
+  "en": "--Why? Why'd you help us?"
+ },
+ "s121:124": {
+  "src": "b7a79acbf9",
+  "en": "You don't have to understand it now."
+ },
+ "s121:125": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s121:126": {
+  "src": "9cdfff4a53",
+  "en": "...Thank you, miss."
+ },
+ "s121:127": {
+  "src": "74eff162f6",
+  "en": "Huh? Oh, you're welcome."
+ },
+ "s121:128": {
+  "src": "15cdf3df93",
+  "en": "Phew... There's a lot that I have to think about, but..."
+ },
+ "s121:129": {
+  "src": "4e48b06d01",
+  "en": "I guess I did a good thing, for now."
+ }
+}

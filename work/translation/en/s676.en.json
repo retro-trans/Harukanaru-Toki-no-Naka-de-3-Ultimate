@@ -1,0 +1,734 @@
+{
+ "s676:0": {
+  "src": "985cbaa707",
+  "en": "I'm not scared. I believe that you'll win, {c23.k24}."
+ },
+ "s676:1": {
+  "src": "9ef884c9be",
+  "en": "Even if I'm scared, we can't afford to lose."
+ },
+ "s676:2": {
+  "src": "1c5cc9c544",
+  "en": "This is no time to say things like that!"
+ },
+ "s676:3": {
+  "src": "4951f8384e",
+  "en": "Just a little... But I don't mind it."
+ },
+ "s676:4": {
+  "src": "d45e068a45",
+  "en": "I'm not scared. It'd never sink, after all."
+ },
+ "s676:5": {
+  "src": "3c7d151bc3",
+  "en": "(I can't help being conscious of it when he asks me that...)"
+ },
+ "s676:6": {
+  "src": "7c87e3e5ee",
+  "en": "Huh...?"
+ },
+ "s676:7": {
+  "src": "2f8e931673",
+  "en": "What is this storm...? It was clear until just now."
+ },
+ "s676:8": {
+  "src": "9852b324a6",
+  "en": "Goddesses of the sea are fickle, everyone knows that, but..."
+ },
+ "s676:9": {
+  "src": "eee8ec0052",
+  "en": "this is a bit different, I guess. We'd better be careful."
+ },
+ "s676:10": {
+  "src": "ee942f3aef",
+  "en": "{c23.k22}... {c23.k40}, {c23.k41}, where are you all going, and leaving me behind...?"
+ },
+ "s676:11": {
+  "src": "77622c6cf7",
+  "en": "{c18}Where have you gone?"
+ },
+ "s676:12": {
+  "src": "19afe02b74",
+  "en": "{c18}I, your {w318}, will surely lead you to {w46}, to the capital, and yet... {c19}"
+ },
+ "s676:13": {
+  "src": "83abd7cb2a",
+  "en": "That child..."
+ },
+ "s676:14": {
+  "src": "4dc5546fbf",
+  "en": "Whoa. He may look like a child, but you'd better not go near him."
+ },
+ "s676:15": {
+  "src": "d909582465",
+  "en": "He said \"{w318}\" just now, right?"
+ },
+ "s676:16": {
+  "src": "a1f3a092ee",
+  "en": "If that's true, then he's the {w318} of the {w244}, {w13}."
+ },
+ "s676:17": {
+  "src": "1a4ef2c2d4",
+  "en": "Yeah... That child is {c23.k36}."
+ },
+ "s676:18": {
+  "src": "678174f707",
+  "en": "So you can tell, too. That's my princess. That venomous, evil energy..."
+ },
+ "s676:19": {
+  "src": "367aa2a8e5",
+  "en": "Huh?! A child like that? There must be some mistake..."
+ },
+ "s676:20": {
+  "src": "6146631d3d",
+  "en": "He must be one of the {w30}, too."
+ },
+ "s676:21": {
+  "src": "05be763366",
+  "en": "It'd be nothing for him to fake what he looks like."
+ },
+ "s676:22": {
+  "src": "190d04d6f9",
+  "en": "Indeed, I am Kiyomori. And you... are the {w386}?"
+ },
+ "s676:23": {
+  "src": "22239fdced",
+  "en": "If I am, do you have something to say to me?"
+ },
+ "s676:24": {
+  "src": "80f6fea45e",
+  "en": "Do you forget all that {w48} owes to the {w244}, and defy me yet again?"
+ },
+ "s676:25": {
+  "src": "5d8d35ea83",
+  "en": "You ingrates, both father and son!"
+ },
+ "s676:26": {
+  "src": "639e3c4af5",
+  "en": "I will teach you how foolish it is to turn on me."
+ },
+ "s676:27": {
+  "src": "8574bcd663",
+  "en": "{c36}(...Hm? What was that light just now...?)"
+ },
+ "s676:28": {
+  "src": "f2cdab2571",
+  "en": "Nobody wants to lose if they can help it, right?"
+ },
+ "s676:29": {
+  "src": "f2c9980791",
+  "en": "We of {w48} just side with the winners."
+ },
+ "s676:30": {
+  "src": "acd7535b2d",
+  "en": "Heh, hahahahaha! You talk back well."
+ },
+ "s676:31": {
+  "src": "ad63441105",
+  "en": "But have you forgotten that your father was defeated by me?"
+ },
+ "s676:32": {
+  "src": "d843634514",
+  "en": "It was because your father showed that he submitted, by stepping down as {w253},"
+ },
+ "s676:33": {
+  "src": "38c848186f",
+  "en": "that I let {w48} go."
+ },
+ "s676:34": {
+  "src": "8010f30e5b",
+  "en": "If you repeat your father's mistake once more... there will be no next time."
+ },
+ "s676:35": {
+  "src": "ef80db083b",
+  "en": "I don't need a next time."
+ },
+ "s676:36": {
+  "src": "74133bc03a",
+  "en": "You'd better not lump me together with my old man."
+ },
+ "s676:37": {
+  "src": "8a8c4dfd63",
+  "en": "You're the one who should act your age, old man."
+ },
+ "s676:38": {
+  "src": "6d9c0e60a8",
+  "en": "...He's strong. {c23.k21}, are you scared?"
+ },
+ "s676:39": {
+  "src": "80344f91d3",
+  "en": "Am I scared of {c23.k36}...?"
+ },
+ "s676:40": {
+  "src": "04e326ea9b",
+  "en": "That's the best answer there is."
+ },
+ "s676:41": {
+  "src": "2f8241715c",
+  "en": "You're always right. Shall I prove it?"
+ },
+ "s676:42": {
+  "src": "8d9178e26b",
+  "en": "Really, what a nice face. I'm falling for you all over again."
+ },
+ "s676:43": {
+  "src": "eff1977c62",
+  "en": "Wh-What are you saying at a time like this?!"
+ },
+ "s676:44": {
+  "src": "e4c5135659",
+  "en": "It's because it's a time like this."
+ },
+ "s676:45": {
+  "src": "c9ed2a089b",
+  "en": "I'll show you that I'm not so weak that I can't protect the woman I love."
+ },
+ "s676:46": {
+  "src": "fc15fa84af",
+  "en": "Haha, you're right."
+ },
+ "s676:47": {
+  "src": "c8cabe7346",
+  "en": "Let's finish this quickly, before I spoil the princess's mood any more."
+ },
+ "s676:48": {
+  "src": "98f5ac5b3f",
+  "en": "Fuhahahaha! After all your big talk, is this all that you can do, {w386}?"
+ },
+ "s676:49": {
+  "src": "135f7334a3",
+  "en": "Tch... I didn't expect him to be this strong..."
+ },
+ "s676:50": {
+  "src": "5632bb58b4",
+  "en": "But I won't let him touch you. Leave it to me, and run away--"
+ },
+ "s676:51": {
+  "src": "95d807c5b0",
+  "en": "No... You can't, {c23.k24}--"
+ },
+ "s676:52": {
+  "src": "9a88677bca",
+  "en": "C-Curse you!! Do not think that you have beaten me with this."
+ },
+ "s676:53": {
+  "src": "268a868a77",
+  "en": "I still... still have..."
+ },
+ "s676:54": {
+  "src": "1c3eca0634",
+  "en": "It is gone! My... scale is--"
+ },
+ "s676:55": {
+  "src": "e347af50c0",
+  "en": "You mean this?"
+ },
+ "s676:56": {
+  "src": "d6cafc6d0a",
+  "en": "You, when did you take it from me...?!"
+ },
+ "s676:57": {
+  "src": "2efc696aa5",
+  "en": "You're too caught up in the fight. Did you mean to save it as your last trump card?"
+ },
+ "s676:58": {
+  "src": "1c40c613bd",
+  "en": "You get careless at the end because you act so sure of yourself."
+ },
+ "s676:59": {
+  "src": "620c87d2ba",
+  "en": "Now then, let's finish this here."
+ },
+ "s676:60": {
+  "src": "1ac844e364",
+  "en": "--Yeah."
+ },
+ "s676:61": {
+  "src": "178ec80db9",
+  "en": "Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s676:62": {
+  "src": "8da1d8c504",
+  "en": "I-Impossible... That I, who became immortal, in a place like this..."
+ },
+ "s676:63": {
+  "src": "9547a4556b",
+  "en": "Seal this being!"
+ },
+ "s676:64": {
+  "src": "98be25840f",
+  "en": "Uwaaaaaah!"
+ },
+ "s676:65": {
+  "src": "39f126ab11",
+  "en": "{c23.k36}, this time, go down the {w748}, and don't lose your way."
+ },
+ "s676:66": {
+  "src": "a19a56acd3",
+  "en": "How about it, princess? We won, just as I said, right?"
+ },
+ "s676:67": {
+  "src": "3c6dee3dc9",
+  "en": "Yeah, you're amazing, {c23.k24}."
+ },
+ "s676:68": {
+  "src": "16131a3c0c",
+  "en": "Of course."
+ },
+ "s676:69": {
+  "src": "cf4f17775f",
+  "en": "{c23.k21}, so this is where you were. I have something important to tell you."
+ },
+ "s676:70": {
+  "src": "712d402f98",
+  "en": "What is it?"
+ },
+ "s676:71": {
+  "src": "c930129ded",
+  "en": "{c23.k21} sealed many {w30}, and set the power of the {w471} in order for me."
+ },
+ "s676:72": {
+  "src": "62de4cdb75",
+  "en": "Now, I may be able to open the way to the gap between the ages."
+ },
+ "s676:73": {
+  "src": "c9b5dbbea8",
+  "en": "{c23.k21} said that you wanted to go home. Now I can grant that wish."
+ },
+ "s676:74": {
+  "src": "830b863600",
+  "en": "So I can go home... to my own world..."
+ },
+ "s676:75": {
+  "src": "3910afc012",
+  "en": "Yes. Or is there another wish that you want to have granted?"
+ },
+ "s676:76": {
+  "src": "51c6be68fd",
+  "en": "Wh-What should I do...? To be told so suddenly that I can go home..."
+ },
+ "s676:77": {
+  "src": "e362d12c56",
+  "en": "And I can't think of anything else that I want {c23.k31} to grant me right away, either..."
+ },
+ "s676:78": {
+  "src": "25e4a6e066",
+  "en": "Hold on a second. Won't you give her some time before she says her wish?"
+ },
+ "s676:79": {
+  "src": "e32f9affa3",
+  "en": "It isn't as if you won't grant it unless she says it this instant, right?"
+ },
+ "s676:80": {
+  "src": "a59295f700",
+  "en": "Yes. If {c23.k21} needs time to think, I will wait."
+ },
+ "s676:81": {
+  "src": "42f763d56f",
+  "en": "I do not want to rush {c23.k21}'s feelings, either."
+ },
+ "s676:82": {
+  "src": "9ef8d07859",
+  "en": "You heard {c23.k31}. Just a little longer--"
+ },
+ "s676:83": {
+  "src": "635b94fde3",
+  "en": "Let me see. Would you leave your time in my hands until tomorrow morning?"
+ },
+ "s676:84": {
+  "src": "c985c6a522",
+  "en": "Um... Sure, I don't mind."
+ },
+ "s676:85": {
+  "src": "70b2a76d74",
+  "en": "Then it's settled."
+ },
+ "s676:86": {
+  "src": "5805008d22",
+  "en": "Come with me. Let's talk the night away in a paradise among the waves."
+ },
+ "s676:87": {
+  "src": "d0f7d2b2e8",
+  "en": "You know, it's been quite a while since we met."
+ },
+ "s676:88": {
+  "src": "b73d4ad3b8",
+  "en": "But it's the first time that just the two of us are on a ship like this."
+ },
+ "s676:89": {
+  "src": "f305d8fe5f",
+  "en": "You're right. Does it mean something special?"
+ },
+ "s676:90": {
+  "src": "8e39d9862d",
+  "en": "I'd never do this with any other woman."
+ },
+ "s676:91": {
+  "src": "4cb89bd7bd",
+  "en": "Isn't that alone enough to make it special?"
+ },
+ "s676:92": {
+  "src": "4a14fcb6f2",
+  "en": "...I guess this is far enough. Look up."
+ },
+ "s676:93": {
+  "src": "3c23dabed9",
+  "en": "Wow, what a beautiful moon..."
+ },
+ "s676:94": {
+  "src": "579ea689cb",
+  "en": "...Is it just a little bit less than full?"
+ },
+ "s676:95": {
+  "src": "17d4f9a482",
+  "en": "It's beautiful because it isn't full. It's the moon of the sixteenth night, which everyone yearns for."
+ },
+ "s676:96": {
+  "src": "697bcd977f",
+  "en": "On land, even that moon won't do as I like. But at sea, there's nothing to block it."
+ },
+ "s676:97": {
+  "src": "4fc6e838de",
+  "en": "Out here, everything goes the way I want it to."
+ },
+ "s676:98": {
+  "src": "336b0c202a",
+  "en": "Ahaha, even for you, {c23.k24}, that's going too far."
+ },
+ "s676:99": {
+  "src": "4947fa073a",
+  "en": "You think so? There's nobody on this ship but you and me."
+ },
+ "s676:100": {
+  "src": "a4ef104e82",
+  "en": "No one on land can lay a hand on us, whatever they do."
+ },
+ "s676:101": {
+  "src": "1cd070e5fb",
+  "en": "A ship keeps people out better than the strongest fort or prison."
+ },
+ "s676:102": {
+  "src": "69d6e8971c",
+  "en": "Now you're on a ship that I'm steering. Everything goes just as I like."
+ },
+ "s676:103": {
+  "src": "8cd800e3f1",
+  "en": "{c23.k24}..."
+ },
+ "s676:104": {
+  "src": "3fc3c21706",
+  "en": "Are you scared?"
+ },
+ "s676:105": {
+  "src": "e5b2514400",
+  "en": "Scared... of you, {c23.k24}?"
+ },
+ "s676:106": {
+  "src": "6233619ba8",
+  "en": "I'm glad. If you weren't scared of me even a bit..."
+ },
+ "s676:107": {
+  "src": "3081a79f33",
+  "en": "even I might lose my confidence."
+ },
+ "s676:108": {
+  "src": "56cf845953",
+  "en": "Are you playing dumb? You do nothing but dodge my questions."
+ },
+ "s676:109": {
+  "src": "224b848945",
+  "en": "Though maybe that's why I ended up so crazy about you before I knew it."
+ },
+ "s676:110": {
+  "src": "a757e770b2",
+  "en": "Good grief... You're so cute."
+ },
+ "s676:111": {
+  "src": "44550ec78e",
+  "en": "Even though you're the gallant princess general who sealed {c23.k36}, and ended the war..."
+ },
+ "s676:112": {
+  "src": "653e8dac95",
+  "en": "you get shy like this. Who could imagine it?"
+ },
+ "s676:113": {
+  "src": "dc79babf40",
+  "en": "I'm the only one who knows... right?"
+ },
+ "s676:114": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s676:115": {
+  "src": "f3b689316d",
+  "en": "{c18}\"The pines on the hill, lit by the evening moon, know no season. And neither does this love of mine.\""
+ },
+ "s676:116": {
+  "src": "a2d3f450d0",
+  "en": "{c18}...So they say, but {c19}it hurts, doesn't it?"
+ },
+ "s676:117": {
+  "src": "257ff8807e",
+  "en": "...Huh?"
+ },
+ "s676:118": {
+  "src": "eafefa2bca",
+  "en": "What I mean is that I was under your spell before I knew it."
+ },
+ "s676:119": {
+  "src": "45ca5aef8f",
+  "en": "And I wanted to make you crazy about me. What sort of spell did you use?"
+ },
+ "s676:120": {
+  "src": "433b4ddf8b",
+  "en": "I yearn for you. I can't take my eyes off you, even when you move just a fingertip."
+ },
+ "s676:121": {
+  "src": "dac1f21b0f",
+  "en": "It hurts so much that I can't breathe."
+ },
+ "s676:122": {
+  "src": "4c0158dd71",
+  "en": "No one but you could do this to me."
+ },
+ "s676:123": {
+  "src": "dc0cb145b1",
+  "en": "{c23.k24}..."
+ },
+ "s676:124": {
+  "src": "2b77d65893",
+  "en": "Your time is in my hands until the day breaks. That was the promise, right?"
+ },
+ "s676:125": {
+  "src": "4d0d5f294e",
+  "en": "{c18}It's a pity that this isn't {w48}, but..."
+ },
+ "s676:126": {
+  "src": "3d42b922be",
+  "en": "{c19}I'll show you a night at sea that you've never known."
+ },
+ "s676:127": {
+  "src": "18962a848c",
+  "en": "...Don't you go getting tired partway, and fall asleep, okay?"
+ },
+ "s676:128": {
+  "src": "7e297046ef",
+  "en": "Because I'll make it a night that you can't forget."
+ },
+ "s676:129": {
+  "src": "d357e9e0ee",
+  "en": "Okay."
+ },
+ "s676:130": {
+  "src": "ee449a283c",
+  "en": "Oh, the sun's all the way up already."
+ },
+ "s676:131": {
+  "src": "2b247fd141",
+  "en": "You left your time in my hands only until morning."
+ },
+ "s676:132": {
+  "src": "04f5a59d39",
+  "en": "I'm sorry to see it end, but this is as far as we go."
+ },
+ "s676:133": {
+  "src": "8a6f12137c",
+  "en": "Thank you. I had so much fun."
+ },
+ "s676:134": {
+  "src": "8794e0b0f9",
+  "en": "I'll treasure the memory of it."
+ },
+ "s676:135": {
+  "src": "cde01037ff",
+  "en": "So, what do you mean to wish for from {c23.k31}?"
+ },
+ "s676:136": {
+  "src": "4ca31f9a94",
+  "en": "I... I want--"
+ },
+ "s676:137": {
+  "src": "de4408bca2",
+  "en": "You know, you should go back to your own world."
+ },
+ "s676:138": {
+  "src": "962cf3f4ae",
+  "en": "Huh? Just now... did you say, \"You should go back\"?"
+ },
+ "s676:139": {
+  "src": "b80e8b96f5",
+  "en": "Is that really all right? Even if I go back to my own world?"
+ },
+ "s676:140": {
+  "src": "ce62773f8a",
+  "en": "You're the one who decides if you go home, right? Not me."
+ },
+ "s676:141": {
+  "src": "da8d316253",
+  "en": "(If I go home, we'll never... see each other again, and yet he says it so easily?)"
+ },
+ "s676:142": {
+  "src": "457a6670e9",
+  "en": "If you say something like that, I really... will go home, you know?"
+ },
+ "s676:143": {
+  "src": "bee1378b4b",
+  "en": "Yeah."
+ },
+ "s676:144": {
+  "src": "c406fb7ea4",
+  "en": "Can I say, \"I want to go home\"?"
+ },
+ "s676:145": {
+  "src": "d1a74e641a",
+  "en": "Now, {c23.k31}, did you hear that? This is the {w479}'s wish. Grant it for her."
+ },
+ "s676:146": {
+  "src": "3ec1b6990e",
+  "en": "Wait! I--"
+ },
+ "s676:147": {
+  "src": "f8378a2594",
+  "en": "This is for the best. If things go on like this, you'll end up crying."
+ },
+ "s676:148": {
+  "src": "668ae93e67",
+  "en": "There are people who are precious to you, right?"
+ },
+ "s676:149": {
+  "src": "6ca7927d35",
+  "en": "Even if there are, you're precious to me, too, {c23.k24}, and yet..."
+ },
+ "s676:150": {
+  "src": "01a003c8ed",
+  "en": "Even if I go home, it'll hurt too much--"
+ },
+ "s676:151": {
+  "src": "ea3be9c385",
+  "en": "It'll be all right, {c23.k21}. Over there..."
+ },
+ "s676:152": {
+  "src": "25a46dd6b3",
+  "en": "be a good girl, and wait--"
+ },
+ "s676:153": {
+  "src": "b7294bd3e8",
+  "en": "Huh? {c23.k24}?"
+ },
+ "s676:154": {
+  "src": "2e56cc2f01",
+  "en": "This is... school? I came back... Is it real?"
+ },
+ "s676:155": {
+  "src": "fa1d7ea3a8",
+  "en": "I left {c23.k24} behind..."
+ },
+ "s676:156": {
+  "src": "2826aa819e",
+  "en": "I had come back. To the walkway in the rain, before I went to that other world."
+ },
+ "s676:157": {
+  "src": "e4b33abe01",
+  "en": "My time would start to flow again from here. As if nothing had happened..."
+ },
+ "s676:159": {
+  "src": "18b8885941",
+  "en": "{c21}, do you have any plans for spring break?"
+ },
+ "s676:160": {
+  "src": "3afbebffbb",
+  "en": "It's okay."
+ },
+ "s676:162": {
+  "src": "83229d8011",
+  "en": "We have entrance exams next year, you know. I want to go and have fun somewhere this spring."
+ },
+ "s676:163": {
+  "src": "745fbc94aa",
+  "en": "You're right. Where should we go?"
+ },
+ "s676:164": {
+  "src": "691ba5c62b",
+  "en": "The seasons came round, and it's already spring."
+ },
+ "s676:165": {
+  "src": "28380ba97c",
+  "en": "There were times when I wanted to go back to that world, but... I couldn't."
+ },
+ "s676:166": {
+  "src": "5273d27197",
+  "en": "Because {w226}, which gave me the power to cross time and space, was gone before I knew it."
+ },
+ "s676:167": {
+  "src": "32f2ebb7f1",
+  "en": "Did it vanish because my role as the {w477} was over, I wonder?"
+ },
+ "s676:168": {
+  "src": "43ef318054",
+  "en": "Even now, there are times when I regret it."
+ },
+ "s676:169": {
+  "src": "bd4038438a",
+  "en": "Where... and why did I lose {w226}, I wonder?"
+ },
+ "s676:170": {
+  "src": "e1f421f524",
+  "en": "Why did I leave {c23.k24} behind, and come back all alone, I wonder?"
+ },
+ "s676:171": {
+  "src": "7d15cf18ee",
+  "en": "Maybe I shouldn't have been so stubborn that time, and said that I'd go home."
+ },
+ "s676:172": {
+  "src": "8a1e304754",
+  "en": "I'm not down as often as I used to be, but... {c23.k24} is the one thing that I can't forget."
+ },
+ "s676:173": {
+  "src": "cf99953734",
+  "en": "And I've picked up one new habit."
+ },
+ "s676:174": {
+  "src": "a05da3a969",
+  "en": "Sometimes, my eyes follow someone who looks like {c23.k24}."
+ },
+ "s676:175": {
+  "src": "db97a7e95e",
+  "en": "...Oh, that person just now looked a little like him from behind..."
+ },
+ "s676:176": {
+  "src": "e8a8db4b7f",
+  "en": "Like who?"
+ },
+ "s676:177": {
+  "src": "9fc76de78e",
+  "en": "No, it can't be..."
+ },
+ "s676:178": {
+  "src": "311dadd42d",
+  "en": "Hello, miss. Who are you looking for?"
+ },
+ "s676:179": {
+  "src": "fb70a5d450",
+  "en": "Won't you tell me, if you like?"
+ },
+ "s676:180": {
+  "src": "98469b4a68",
+  "en": "{c23.k24}..."
+ },
+ "s676:181": {
+  "src": "72ee564fd9",
+  "en": "You couldn't mistake me for anyone else."
+ },
+ "s676:182": {
+  "src": "b75da7ccf1",
+  "en": "There's no way that there's another man as good as me."
+ },
+ "s676:183": {
+  "src": "aff6657143",
+  "en": "I came to see you. Did I keep you waiting?"
+ },
+ "s676:184": {
+  "src": "a801a671bb",
+  "en": "Keep me waiting? Why? How did you...?!"
+ }
+}

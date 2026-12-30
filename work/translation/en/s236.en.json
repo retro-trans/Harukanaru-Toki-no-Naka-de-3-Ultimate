@@ -1,0 +1,775 @@
+{
+ "s236:0": {
+  "src": "551e7c21e5",
+  "en": "That woman is the {w30}. She really is."
+ },
+ "s236:1": {
+  "src": "a613f2e7ef",
+  "en": "It's that woman over there, but..."
+ },
+ "s236:2": {
+  "src": "88e8680e49",
+  "en": "(I'm losing confidence. Maybe she just looks like it...)"
+ },
+ "s236:3": {
+  "src": "fc7654275f",
+  "en": "Let's come back another time. I want to think about it a little, too."
+ },
+ "s236:4": {
+  "src": "54b6931556",
+  "en": "We can't just leave alone an {w30} that's causing all this."
+ },
+ "s236:5": {
+  "src": "77d6692416",
+  "en": "No, I'll fight once more!"
+ },
+ "s236:6": {
+  "src": "8157d0f58f",
+  "en": "...It's no use. I can't win!"
+ },
+ "s236:7": {
+  "src": "3e29eb04a7",
+  "en": "You're crazy, too, {c23.k33}, drawing your sword all of a sudden."
+ },
+ "s236:8": {
+  "src": "b61ef648a2",
+  "en": "Now we'll be able to cross the {w88}."
+ },
+ "s236:9": {
+  "src": "64aff48756",
+  "en": "What should we do now?"
+ },
+ "s236:10": {
+  "src": "8834bae15d",
+  "en": "\"I stop in the shade of the pine, and while I scoop the water that seeps from the rock,"
+ },
+ "s236:11": {
+  "src": "b76bba1cc7",
+  "en": "I forget even the breeze of my fan, and think this a year without a summer.\""
+ },
+ "s236:12": {
+  "src": "911bc889b3",
+  "en": "What a cool and refreshing song. That is Your Majesty for you.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s236:13": {
+  "src": "8dc3a82063",
+  "en": "Oh, it is only one that I learned from a {w39} the other day. Why not try one yourself?"
+ },
+ "s236:14": {
+  "src": "35b178f99f",
+  "en": "No... I fear that I know very little of {w737}s."
+ },
+ "s236:15": {
+  "src": "376ab091b9",
+  "en": "If it were a waka poem, I would understand, but..."
+ },
+ "s236:16": {
+  "src": "da1694590f",
+  "en": "\"On the cool shore of the pond, there is not a shadow of summer to be seen,"
+ },
+ "s236:17": {
+  "src": "e702bd041b",
+  "en": "and the voice of the wind that blows through the tall pines sounds already of autumn.\""
+ },
+ "s236:18": {
+  "src": "30ca80d589",
+  "en": "Oho. After my own song, another cool one."
+ },
+ "s236:19": {
+  "src": "219bd25e28",
+  "en": "Still, what a lovely voice you have. It is like that of the {w652}."
+ },
+ "s236:20": {
+  "src": "b3f17ce478",
+  "en": "Your Majesty. You embarrass me.",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s236:21": {
+  "src": "028740d709",
+  "en": "H-Hmm... Must I study {w737}s as well...?"
+ },
+ "s236:22": {
+  "src": "f74c491bec",
+  "en": "{c23.k42}'s here at {w89}, just like they told us at {w94}."
+ },
+ "s236:23": {
+  "src": "6a9d8d9047",
+  "en": "He's taking it easy, isn't he? Even his attendants are completely relaxed."
+ },
+ "s236:24": {
+  "src": "22aa730cae",
+  "en": "Heh, that's the kind of creature those who live above the clouds are."
+ },
+ "s236:25": {
+  "src": "6e839eb399",
+  "en": "As long as the sparks don't fall on them..."
+ },
+ "s236:26": {
+  "src": "1a124d47de",
+  "en": "{w53} or {w54}, I doubt that they'd care where the battles are."
+ },
+ "s236:27": {
+  "src": "6212f71077",
+  "en": "You're right... It's like they don't even think there's a war on."
+ },
+ "s236:28": {
+  "src": "349a09c61a",
+  "en": "--Now, didn't the {w479} say something... about an {w30}?"
+ },
+ "s236:29": {
+  "src": "81c4a0c307",
+  "en": "...Would you kindly tell me where it is?"
+ },
+ "s236:30": {
+  "src": "30bf0bfe7b",
+  "en": "(I wonder if {c23.k33} doesn't believe me about the {w30}.)"
+ },
+ "s236:31": {
+  "src": "7062cd4554",
+  "en": "She looks human now, but I've seen her as an {w30}, you know."
+ },
+ "s236:32": {
+  "src": "1477129d98",
+  "en": "Heh... Don't get so worked up."
+ },
+ "s236:33": {
+  "src": "50af346578",
+  "en": "I'm not worked up. I'm only telling the truth."
+ },
+ "s236:34": {
+  "src": "b5ea093aae",
+  "en": "All right, all right."
+ },
+ "s236:35": {
+  "src": "b1d18b36aa",
+  "en": "It's no use for us to squabble here."
+ },
+ "s236:36": {
+  "src": "3f3354e4d4",
+  "en": "Is it that {w41}? The one next to {c23.k42}."
+ },
+ "s236:37": {
+  "src": "7ab1591f89",
+  "en": "That's right. She's..."
+ },
+ "s236:38": {
+  "src": "f8ff83c294",
+  "en": "She hardly looks like... an {w30} to me."
+ },
+ "s236:39": {
+  "src": "1c08da995d",
+  "en": "It's true. You might not believe me, but..."
+ },
+ "s236:40": {
+  "src": "0e2681588d",
+  "en": "Have some confidence. I'm not saying that you're lying."
+ },
+ "s236:41": {
+  "src": "58f90a4148",
+  "en": "Heh, my brother is so kind to the {w479}."
+ },
+ "s236:42": {
+  "src": "be949afc99",
+  "en": "Your brother...?"
+ },
+ "s236:43": {
+  "src": "5e1990a030",
+  "en": "Don't mind him. It's one of his usual bad jokes."
+ },
+ "s236:44": {
+  "src": "8b6cd13c49",
+  "en": "You should be used to it by now."
+ },
+ "s236:45": {
+  "src": "bea65764ea",
+  "en": "Come on, just say it. Otherwise we came all this way for nothing."
+ },
+ "s236:46": {
+  "src": "8f04724fbb",
+  "en": "I wouldn't mind if we just took in the sights... and went home."
+ },
+ "s236:47": {
+  "src": "7eae55610e",
+  "en": "What should I do? Maybe another time..."
+ },
+ "s236:48": {
+  "src": "a81cdc96b9",
+  "en": "I guess it can't be helped..."
+ },
+ "s236:49": {
+  "src": "fed5add983",
+  "en": "Since we're here, do you want to have some fun around here? It's a famous spot, isn't it?"
+ },
+ "s236:50": {
+  "src": "aabd991ef5",
+  "en": "If you want to have fun, go ahead, just the two of you."
+ },
+ "s236:51": {
+  "src": "e2f5ee6b04",
+  "en": "Hey, hey, you're the one who said that you wouldn't mind taking in the sights."
+ },
+ "s236:52": {
+  "src": "a2844f13f6",
+  "en": "I'll have myself a rest. ...There's a good breeze here."
+ },
+ "s236:53": {
+  "src": "7baa10158f",
+  "en": "Come to think of it, you said that it was disguised as a {w41}."
+ },
+ "s236:54": {
+  "src": "aedbb75f54",
+  "en": "Is it that woman next to {c23.k42}?"
+ },
+ "s236:55": {
+  "src": "ee2a6b3a8c",
+  "en": "Curse you... {w476}!!"
+ },
+ "s236:56": {
+  "src": "31f479e7c7",
+  "en": "Yeah, there's no mistake. I think that's her."
+ },
+ "s236:57": {
+  "src": "aa1aad76cc",
+  "en": "You might not believe me, but..."
+ },
+ "s236:58": {
+  "src": "01bd76a760",
+  "en": "I never said that I didn't believe you. You worry too much."
+ },
+ "s236:59": {
+  "src": "359a728a50",
+  "en": "But man, this is a problem..."
+ },
+ "s236:60": {
+  "src": "d2c8098797",
+  "en": "With her clinging to {c23.k42} like that, it's hard even to get close."
+ },
+ "s236:61": {
+  "src": "aa084044d4",
+  "en": "How do we expose what she really is...?"
+ },
+ "s236:62": {
+  "src": "31df92a257",
+  "en": "I hadn't heard that {c23.k42} was making an {w635} to {w48}..."
+ },
+ "s236:63": {
+  "src": "ed2e1cd167",
+  "en": "...If {c23.k37} knew that when he picked me to come along, he's quite a schemer... too."
+ },
+ "s236:64": {
+  "src": "07a4b74aab",
+  "en": "Hm? Do you have a plan?"
+ },
+ "s236:65": {
+  "src": "c7e27bf783",
+  "en": "...I suppose I'll go and pay my respects to the {w268}, after so long."
+ },
+ "s236:66": {
+  "src": "20b67dad67",
+  "en": "Hey, are you going alone?"
+ },
+ "s236:67": {
+  "src": "5b83eddea1",
+  "en": "{c23.k33}?! {c23.k22}, let's go, too."
+ },
+ "s236:68": {
+  "src": "3afacbd7bb",
+  "en": "You are..."
+ },
+ "s236:69": {
+  "src": "5f1ada1c03",
+  "en": "It has been a long time, Your Majesty."
+ },
+ "s236:70": {
+  "src": "e25325d9f8",
+  "en": "Y-You there. You no longer even hold {w389}, you trai--"
+ },
+ "s236:71": {
+  "src": "cef9e892a0",
+  "en": "Well, well, the {w692}. Nothing could please me more than to meet you on my travels."
+ },
+ "s236:72": {
+  "src": "04627c2b68",
+  "en": "To come across you like this in the wide land of {w48}... What a coincidence."
+ },
+ "s236:73": {
+  "src": "b01dcfb0bc",
+  "en": "{w249} visited {w46} in the spring, but how long has it been since I met you?"
+ },
+ "s236:74": {
+  "src": "4ce54dcb83",
+  "en": "About a year, I believe. It feels longer."
+ },
+ "s236:75": {
+  "src": "9d8bc5a397",
+  "en": "I spent so long with your clan, and now that you are gone, I am lonely."
+ },
+ "s236:76": {
+  "src": "91b650f781",
+  "en": "There is no one in the capital now to grace it like a flower."
+ },
+ "s236:77": {
+  "src": "e3151af230",
+  "en": "How I miss those days, when we called you the flowers of the court."
+ },
+ "s236:78": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s236:79": {
+  "src": "b3291b1eca",
+  "en": "{c18}I, too, thought that I would never be able to see Your Majesty again.{c19}"
+ },
+ "s236:80": {
+  "src": "4cf3d87b07",
+  "en": "I am deeply moved to think that this, too, is the blessing of the {w694}s of {w48}."
+ },
+ "s236:81": {
+  "src": "ad010a1cc0",
+  "en": "{c23.k33}...?"
+ },
+ "s236:82": {
+  "src": "aed42b08fd",
+  "en": "(He's kind of... completely different from usual...)"
+ },
+ "s236:83": {
+  "src": "2cdc20d834",
+  "en": "Shh... It looks like we'd better keep out of it."
+ },
+ "s236:84": {
+  "src": "d92e16b6a0",
+  "en": "But this truly takes me back. Will you not let me see your face close by?"
+ },
+ "s236:85": {
+  "src": "f1fdb6a0e5",
+  "en": "Mm. How reliable the {w694}s of {w48} are."
+ },
+ "s236:86": {
+  "src": "298a1d0d75",
+  "en": "I never thought that I would meet you like this."
+ },
+ "s236:87": {
+  "src": "935948dc5f",
+  "en": "Our clan were all raised under Your Majesty's reign."
+ },
+ "s236:88": {
+  "src": "2b11c8c4c6",
+  "en": "All of us long to be in Your Majesty's presence again."
+ },
+ "s236:89": {
+  "src": "188854438d",
+  "en": "For our deep loyalty has not wavered in the least."
+ },
+ "s236:90": {
+  "src": "d1a68266e9",
+  "en": "I have never doubted your loyalty for a moment."
+ },
+ "s236:91": {
+  "src": "a193d97be3",
+  "en": "Is that so?"
+ },
+ "s236:92": {
+  "src": "4110c4a12c",
+  "en": "Your Majesty, who is this {w378}...?",
+  "drop": [
+   "{w268}"
+  ]
+ },
+ "s236:93": {
+  "src": "00b8ab394e",
+  "en": "He may be away from {w46} now, but he is none other than the {w692}, Lord {w14}."
+ },
+ "s236:94": {
+  "src": "eba818e976",
+  "en": "Even here in {w48}, you must have heard a rumor or two of him."
+ },
+ "s236:95": {
+  "src": "a1d0fcf2a7",
+  "en": "Oh... You are a court noble. I am delighted to meet you."
+ },
+ "s236:96": {
+  "src": "421c8abe72",
+  "en": "That is the {w692} for you. You charm the women not only at court, but in {w48}, too."
+ },
+ "s236:97": {
+  "src": "afb990f853",
+  "en": "...Well, this should be close enough to reach."
+ },
+ "s236:98": {
+  "src": "5590ff8011",
+  "en": "What?"
+ },
+ "s236:99": {
+  "src": "4e973b21d3",
+  "en": "Kyaaaaaah!"
+ },
+ "s236:100": {
+  "src": "4f97002559",
+  "en": "E-Eeeek! Wh-What are you doing in His Majesty's presence?!"
+ },
+ "s236:101": {
+  "src": "0454f28322",
+  "en": "{c23.k33}?!"
+ },
+ "s236:102": {
+  "src": "c431b05fd6",
+  "en": "Geez... I figured it'd be something like this."
+ },
+ "s236:103": {
+  "src": "5c54389e3c",
+  "en": "Aren't you glad that I lived up to it?"
+ },
+ "s236:104": {
+  "src": "75be8de29f",
+  "en": "T-To think... that a human... would commit such violence... before His Majesty..."
+ },
+ "s236:105": {
+  "src": "c3a7745e14",
+  "en": "Do you call yourself a human...? And a noble of the court?!"
+ },
+ "s236:106": {
+  "src": "3189e16e21",
+  "en": "Do you not care what becomes of you and your clan?"
+ },
+ "s236:107": {
+  "src": "023841647f",
+  "en": "Heh... To think that I'd be lectured by an {w30} on how a court noble should be..."
+ },
+ "s236:108": {
+  "src": "4169f21be9",
+  "en": "Unfortunately, it's been a long time since the {w244} left the court."
+ },
+ "s236:109": {
+  "src": "cdc8515893",
+  "en": "There's no use keeping up appearances now."
+ },
+ "s236:110": {
+  "src": "64d5e197aa",
+  "en": "What is this...?"
+ },
+ "s236:111": {
+  "src": "4c20d96cd1",
+  "en": "{c23.k42}! Please stay back."
+ },
+ "s236:112": {
+  "src": "c24c824a2b",
+  "en": "That woman was an {w30} in disguise."
+ },
+ "s236:113": {
+  "src": "f6a4690f52",
+  "en": "{w477}...? Very well, I leave it to you."
+ },
+ "s236:114": {
+  "src": "4c99b6bc93",
+  "en": "Now, what will you do... {w479}?"
+ },
+ "s236:115": {
+  "src": "339cdb7370",
+  "en": "If you'd like me to help you seal it... I'll swing this sword for you."
+ },
+ "s236:116": {
+  "src": "8727220002",
+  "en": "Yeah, lend me a hand!"
+ },
+ "s236:117": {
+  "src": "5145ba3e25",
+  "en": "Curse you! I shall devour you all, to wipe away this humiliation!"
+ },
+ "s236:118": {
+  "src": "d00120930e",
+  "en": "What's the matter...? Are you giving up here?"
+ },
+ "s236:119": {
+  "src": "830d6a9f38",
+  "en": "What do we do...?"
+ },
+ "s236:120": {
+  "src": "d92ff729a2",
+  "en": "Heh... You've got spirit..."
+ },
+ "s236:121": {
+  "src": "be93905ef5",
+  "en": "Show me a little of your talent this time, will you?"
+ },
+ "s236:122": {
+  "src": "55f2369270",
+  "en": "You run, at least! We'll take care of things here--"
+ },
+ "s236:123": {
+  "src": "3b40a3443b",
+  "en": "Gyaaaaah!"
+ },
+ "s236:124": {
+  "src": "57dfcbbde8",
+  "en": "I'm going to seal you. Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s236:125": {
+  "src": "9547a4556b",
+  "en": "Seal this being!"
+ },
+ "s236:126": {
+  "src": "8d0e8face0",
+  "en": "A... Aah, aah..."
+ },
+ "s236:127": {
+  "src": "cdcaaee36e",
+  "en": "...Oh. So that was the {w476}'s..."
+ },
+ "s236:128": {
+  "src": "a142f81a69",
+  "en": "Forgive my rudeness... before Your Majesty."
+ },
+ "s236:129": {
+  "src": "7253e75b0c",
+  "en": "I do not mind. You did it because you were concerned for me."
+ },
+ "s236:130": {
+  "src": "78cb114630",
+  "en": "You have saved me, Tomomori, {w249}. And you, {w477}."
+ },
+ "s236:131": {
+  "src": "379e9ae75a",
+  "en": "Hm? But... You are... At {w59}..."
+ },
+ "s236:132": {
+  "src": "dbc4e68af0",
+  "en": "She is my betrothed. We have promised our futures to each other."
+ },
+ "s236:133": {
+  "src": "0b59cd3d41",
+  "en": "(That's right! {c23.k42} thinks that I'm {c23.k23}'s fiancee...)"
+ },
+ "s236:134": {
+  "src": "08d4a4b810",
+  "en": "Is something the matter with the {w479}?"
+ },
+ "s236:135": {
+  "src": "e074b5d57f",
+  "en": "(Please! Don't say it...)"
+ },
+ "s236:136": {
+  "src": "2a1ce85074",
+  "en": "...No, it seems that I was mistaken."
+ },
+ "s236:137": {
+  "src": "a6f8bd878e",
+  "en": "I suppose that the {w476} is not a prisoner of the ties of the human world."
+ },
+ "s236:138": {
+  "src": "c25f65ee86",
+  "en": "(I don't really understand what he's saying, but... I guess I'm saved?)"
+ },
+ "s236:139": {
+  "src": "2eeebadeaf",
+  "en": "You are as light on your feet as a heavenly maiden."
+ },
+ "s236:140": {
+  "src": "1b61c60bed",
+  "en": "I envy you two, who are with her."
+ },
+ "s236:141": {
+  "src": "20913e183d",
+  "en": "Uh, well, thanks for that."
+ },
+ "s236:142": {
+  "src": "3024f91950",
+  "en": "We're in a hurry, so if you'll excuse us."
+ },
+ "s236:143": {
+  "src": "caedb40ffa",
+  "en": "But it was the first time that I saw it, and what a dazzling thing this sealing is."
+ },
+ "s236:144": {
+  "src": "3c5c560843",
+  "en": "It was truly beautiful. And so was the way you handle your sword."
+ },
+ "s236:145": {
+  "src": "aba9006d34",
+  "en": "O-Okay..."
+ },
+ "s236:146": {
+  "src": "66a595fee8",
+  "en": "He's just flattering you. Don't get embarrassed every time."
+ },
+ "s236:147": {
+  "src": "700eceada6",
+  "en": "Come on, let's go. We're in a hurry, so if you'll excuse us."
+ },
+ "s236:148": {
+  "src": "b210fb6367",
+  "en": "Huh, we're leaving already?"
+ },
+ "s236:149": {
+  "src": "b5a80c4829",
+  "en": "Well then, we'll be going."
+ },
+ "s236:150": {
+  "src": "18d504f10b",
+  "en": "Please excuse us, Your Majesty."
+ },
+ "s236:151": {
+  "src": "04565d7854",
+  "en": "Wait, {c23.k22}. What are you in such a hurry for?"
+ },
+ "s236:152": {
+  "src": "a842746b4b",
+  "en": "It'd be a pain if that sly old fox kept us there."
+ },
+ "s236:153": {
+  "src": "1d86dff1bc",
+  "en": "My brother must really hate it when His Majesty takes an interest in the {w479}."
+ },
+ "s236:154": {
+  "src": "c701f0f7b2",
+  "en": "The woman he was so fond of turned out to be an {w30}."
+ },
+ "s236:155": {
+  "src": "6b95e55329",
+  "en": "She was sealed right in front of him, and he didn't bat an eye. You can't let your guard down around him..."
+ },
+ "s236:156": {
+  "src": "e9c1d08fed",
+  "en": "You're right... You'd think that he'd be more upset."
+ },
+ "s236:157": {
+  "src": "d8335834a4",
+  "en": "Well, never mind {c23.k42}..."
+ },
+ "s236:158": {
+  "src": "1db5e8741a",
+  "en": "Weren't you pleased...? You got to seal the {w30} that you were after."
+ },
+ "s236:159": {
+  "src": "7ed58c7404",
+  "en": "But if we'd been wrong, it would have been terrible, wouldn't it?"
+ },
+ "s236:160": {
+  "src": "0f089ebc7e",
+  "en": "Heh... If the {w479} had been trying to trap me..."
+ },
+ "s236:161": {
+  "src": "8ca05ed00b",
+  "en": "if you'd lied to me that she was an {w30}, and had me cut her down... I suppose it would have been."
+ },
+ "s236:162": {
+  "src": "88a25ea210",
+  "en": "Trap you...? I'd never do that. Give me a proper answer."
+ },
+ "s236:163": {
+  "src": "7beef29169",
+  "en": "I suppose not. You said so for certain. So... I cut her down."
+ },
+ "s236:164": {
+  "src": "46ae2d9d3f",
+  "en": "...I don't know about anyone else, but I thought that you wouldn't deceive me. That's all."
+ },
+ "s236:165": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s236:166": {
+  "src": "68ef927040",
+  "en": "Not that I'd have minded if it had caused a problem."
+ },
+ "s236:167": {
+  "src": "207187ab02",
+  "en": "Hey, hey, mind it a little. That's not funny."
+ },
+ "s236:168": {
+  "src": "65987975c1",
+  "en": "Heh, then you could have stopped me."
+ },
+ "s236:169": {
+  "src": "f51b08e594",
+  "en": "And when was I supposed to stop you?"
+ },
+ "s236:170": {
+  "src": "9c74c947a7",
+  "en": "(I wonder if {c23.k33}'s always like this. {c23.k22} has it hard, too.)"
+ },
+ "s236:171": {
+  "src": "e45fb6090d",
+  "en": "Anyway, that takes care of the {w30} you were after, doesn't it?"
+ },
+ "s236:172": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ },
+ "s236:173": {
+  "src": "86af30d865",
+  "en": "Then shall we go back to {w95} for now?"
+ },
+ "s236:174": {
+  "src": "2897216fef",
+  "en": "Good work. You did great."
+ },
+ "s236:175": {
+  "src": "49fd0646b3",
+  "en": "Yeah. It's thanks to you two."
+ },
+ "s236:176": {
+  "src": "e4372a59a5",
+  "en": "Heh, to think that I'd be thanked by the {w479}."
+ },
+ "s236:177": {
+  "src": "50c9f9379a",
+  "en": "Huh...? Did I say something strange?"
+ },
+ "s236:178": {
+  "src": "eaf362cd66",
+  "en": "It should be the {w244} clan's fault... that that thing came to be in the first place."
+ },
+ "s236:179": {
+  "src": "2431f75274",
+  "en": "..."
+ },
+ "s236:180": {
+  "src": "eda3888d4e",
+  "en": "Well... maybe that's true."
+ },
+ "s236:181": {
+  "src": "7303cb90da",
+  "en": "But it's also true that you fought beside me just now. So, thank you."
+ },
+ "s236:182": {
+  "src": "56dd8b387c",
+  "en": "It's fine. We were stuck here because of the river flooding, too."
+ },
+ "s236:183": {
+  "src": "40b0aba50a",
+  "en": "{c23.k33}, you could just accept her thanks, too."
+ },
+ "s236:184": {
+  "src": "1dfc871c23",
+  "en": "You mean... don't say anything I shouldn't?"
+ },
+ "s236:185": {
+  "src": "2002df8e96",
+  "en": "That's right. Anyway, let's go back to {w95} for now."
+ },
+ "s236:186": {
+  "src": "f028c89682",
+  "en": "If it's that {w30}'s fault that the {w88} was flooding, like you said..."
+ },
+ "s236:187": {
+  "src": "3049dfad90",
+  "en": "then it might have gone down already."
+ },
+ "s236:188": {
+  "src": "65aa279eaf",
+  "en": "I want to check on the river, too, so shall we go back to {w95} for now?"
+ },
+ "s236:189": {
+  "src": "758905bb98",
+  "en": "You're right."
+ },
+ "s236:190": {
+  "src": "ea48329b1c",
+  "en": "We've beaten the {w30}, so let's go back to {w95}."
+ }
+}

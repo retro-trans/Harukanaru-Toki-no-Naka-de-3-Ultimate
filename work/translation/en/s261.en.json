@@ -1,0 +1,926 @@
+{
+ "s261:0": {
+  "src": "51f4b8af8c",
+  "en": "Won't you tell us how to get into the north side of the temple?"
+ },
+ "s261:1": {
+  "src": "9186055571",
+  "en": "But I guess it'd be bad to sneak in, too."
+ },
+ "s261:2": {
+  "src": "f4cc5717b5",
+  "en": "Even so, you didn't have to cut him down!!"
+ },
+ "s261:3": {
+  "src": "6dc7c379e4",
+  "en": "How did you know something like that?"
+ },
+ "s261:4": {
+  "src": "5949835257",
+  "en": "That's amazing! Thank you, {c23.k43}."
+ },
+ "s261:5": {
+  "src": "bf864ce512",
+  "en": "This is {w537}."
+ },
+ "s261:6": {
+  "src": "39d6117c45",
+  "en": "Wow, what a beautiful garden."
+ },
+ "s261:7": {
+  "src": "237140b2b7",
+  "en": "Yes. The vermilion halls and bridge stand out against the autumn leaves. It is very beautiful."
+ },
+ "s261:8": {
+  "src": "1fd707912e",
+  "en": "I could ask for nothing more than that it pleases you, {c23.k21}."
+ },
+ "s261:9": {
+  "src": "e888438564",
+  "en": "{w537} was restored by Lord {w655}, who came before {c23.k44}."
+ },
+ "s261:10": {
+  "src": "be7853d45a",
+  "en": "It was originally founded by {w636}, together with {w534}--"
+ },
+ "s261:11": {
+  "src": "37a3770270",
+  "en": "so this temple also has deep ties with {w63}, where {c23.k25} used to be."
+ },
+ "s261:12": {
+  "src": "8e0fab4794",
+  "en": "Yes. And because of that, I know many people at this temple."
+ },
+ "s261:13": {
+  "src": "5184753df0",
+  "en": "Then we have to solve this quickly, all the more..."
+ },
+ "s261:14": {
+  "src": "4cff9170c4",
+  "en": "Hmm, but where should we start looking?"
+ },
+ "s261:15": {
+  "src": "990bbf4871",
+  "en": "Why don't we ask someone where on the grounds the apparition appeared first?"
+ },
+ "s261:16": {
+  "src": "a9ac19099e",
+  "en": "With grounds this big, we won't find it easily if we just search at random."
+ },
+ "s261:17": {
+  "src": "b6cd07eecc",
+  "en": "Yes. First, let us look for someone--"
+ },
+ "s261:18": {
+  "src": "ce73c5a30e",
+  "en": "It is noisy over there."
+ },
+ "s261:19": {
+  "src": "4dc7a13b85",
+  "en": "I wonder if they're the monks of this temple. A lot of them are gathering."
+ },
+ "s261:20": {
+  "src": "516e3ddbb2",
+  "en": "Just in time. We might be able to hear something from them."
+ },
+ "s261:21": {
+  "src": "6e6449e21d",
+  "en": "You're right. Let's go and see."
+ },
+ "s261:22": {
+  "src": "eb7796a65b",
+  "en": "Oh, hello. Where are you all going?"
+ },
+ "s261:23": {
+  "src": "82f8f48211",
+  "en": "Entry is forbidden beyond this point today."
+ },
+ "s261:24": {
+  "src": "3ce0c89628",
+  "en": "I am very sorry, but would you please turn back?"
+ },
+ "s261:25": {
+  "src": "7119ad59ed",
+  "en": "It's forbidden? Why?"
+ },
+ "s261:26": {
+  "src": "83ac3097e8",
+  "en": "The truth is, we have invited Lord {w571} to this temple today."
+ },
+ "s261:27": {
+  "src": "d6d30dfe23",
+  "en": "The abbot is speaking with Lord Yasuhira farther in right now..."
+ },
+ "s261:28": {
+  "src": "143169eccb",
+  "en": "{c23.k43}? Maybe he's here for the same reason we are."
+ },
+ "s261:29": {
+  "src": "00e8c56521",
+  "en": "There have already been two apparitions at this temple, in which people disappeared."
+ },
+ "s261:30": {
+  "src": "a9c9818088",
+  "en": "It is more than we can deal with..."
+ },
+ "s261:31": {
+  "src": "3b7c8b9983",
+  "en": "So we asked Lord Yasuhira to come, as he is well versed in the arts of curses."
+ },
+ "s261:32": {
+  "src": "2e3eb1faae",
+  "en": "I see... So the rumors that people were disappearing were true."
+ },
+ "s261:33": {
+  "src": "586ddb6089",
+  "en": "Where on the grounds did the apparitions appear?"
+ },
+ "s261:34": {
+  "src": "55881a57b1",
+  "en": "They say that it was in a corner on the north side of the temple, farther in."
+ },
+ "s261:35": {
+  "src": "737c8815d5",
+  "en": "Since the apparitions, we have been praying every day to purify that place, but..."
+ },
+ "s261:36": {
+  "src": "215dfddae3",
+  "en": "the energies there only stagnate, and we see no sign of an end to it."
+ },
+ "s261:37": {
+  "src": "179d9bd2ed",
+  "en": "I wonder if there's a curse there, after all."
+ },
+ "s261:38": {
+  "src": "244ae15c6d",
+  "en": "It looks like we need to look into that place."
+ },
+ "s261:39": {
+  "src": "5640932ec5",
+  "en": "Yeah, let's."
+ },
+ "s261:40": {
+  "src": "3c3566850a",
+  "en": "I am very sorry, but I cannot let you through here."
+ },
+ "s261:41": {
+  "src": "c29030ce60",
+  "en": "This is by order of Lord Yasuhira himself..."
+ },
+ "s261:42": {
+  "src": "50bd9078ca",
+  "en": "Can't you do something?"
+ },
+ "s261:43": {
+  "src": "9714dee45a",
+  "en": "No, there is nothing that I can do..."
+ },
+ "s261:44": {
+  "src": "180a40467c",
+  "en": "There's no helping it. Should we come back later?"
+ },
+ "s261:45": {
+  "src": "a29d5053e0",
+  "en": "Hmm, I guess we'd better turn back for now."
+ },
+ "s261:46": {
+  "src": "91b998eaf0",
+  "en": "We couldn't find the curse the other day, but let's do our best this time."
+ },
+ "s261:47": {
+  "src": "63b0974da5",
+  "en": "Oh, you have all come here again."
+ },
+ "s261:48": {
+  "src": "30d15be961",
+  "en": "Has there been any progress since then?"
+ },
+ "s261:49": {
+  "src": "c79cd39d9b",
+  "en": "No, we still have not found any clue to solving it..."
+ },
+ "s261:50": {
+  "src": "a34656ca14",
+  "en": "So... it's still forbidden to go in there?"
+ },
+ "s261:51": {
+  "src": "504b6c7bd1",
+  "en": "Yes... I am sorry to ask this of you all, but please turn back."
+ },
+ "s261:52": {
+  "src": "dca0e50bcd",
+  "en": "...It seems that it will be difficult to get through here this time as well."
+ },
+ "s261:53": {
+  "src": "b479739788",
+  "en": "But these apparitions are serious, too. I'd like to solve this as soon as we can."
+ },
+ "s261:54": {
+  "src": "a69e86bf24",
+  "en": "If only we could find some way to get to where the apparitions appeared..."
+ },
+ "s261:55": {
+  "src": "1de2462c6d",
+  "en": "Is there no other way that we could take?"
+ },
+ "s261:56": {
+  "src": "324fcd1498",
+  "en": "...{c23.k32}. Do you have any idea?"
+ },
+ "s261:57": {
+  "src": "9d0a3a26af",
+  "en": "No... I am very sorry, but..."
+ },
+ "s261:58": {
+  "src": "a6916d12e2",
+  "en": "I do not know the inside well, either."
+ },
+ "s261:59": {
+  "src": "6c0bee0799",
+  "en": "Then should we ask {c23.k43} to let us through?"
+ },
+ "s261:60": {
+  "src": "978561bc49",
+  "en": "You're right. It'll take time, but that's the only way--"
+ },
+ "s261:61": {
+  "src": "e689c44fe1",
+  "en": "...Ngh?!"
+ },
+ "s261:62": {
+  "src": "a8382a6ac0",
+  "en": "Wh-Who are you?!"
+ },
+ "s261:63": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s261:64": {
+  "src": "e0d7fb077b",
+  "en": "Wait! Why did you come out of those bushes?"
+ },
+ "s261:65": {
+  "src": "516ecb8fd1",
+  "en": "...Ngh! What're you doing? D-Don't pull on me."
+ },
+ "s261:66": {
+  "src": "cf60d99e5c",
+  "en": "I just... um, I just got a little lost, that's all."
+ },
+ "s261:67": {
+  "src": "70e6086c79",
+  "en": "Is that so? Where were you on your way to?"
+ },
+ "s261:68": {
+  "src": "a510465494",
+  "en": "If you like, I could tell you the way."
+ },
+ "s261:69": {
+  "src": "0005d79095",
+  "en": "...Um... Haha, uh, what was it again...?"
+ },
+ "s261:70": {
+  "src": "d9cd7a439b",
+  "en": "Oh? Have you forgotten where you were going?"
+ },
+ "s261:71": {
+  "src": "8d61aa9a42",
+  "en": "Did you not come from inside the temple?"
+ },
+ "s261:72": {
+  "src": "2350aba34f",
+  "en": "(An {w379}? No, it couldn't be... Who the heck are these people?!)"
+ },
+ "s261:73": {
+  "src": "e7ef139a7d",
+  "en": "Y-Yeah, I was in the temple. I was a little curious about the famous {w537}."
+ },
+ "s261:74": {
+  "src": "e843fc23b9",
+  "en": "Can you get into the temple through these bushes?"
+ },
+ "s261:75": {
+  "src": "3990aa2e9e",
+  "en": "It looks like he knows how to get into the temple."
+ },
+ "s261:76": {
+  "src": "98a4bac5d7",
+  "en": "You're right... Even if the apparitions do have something to do with a curse..."
+ },
+ "s261:77": {
+  "src": "1de1a6ca19",
+  "en": "if we snuck in without permission, and they found us..."
+ },
+ "s261:78": {
+  "src": "b0886f0e41",
+  "en": "it might cause trouble for the Mitachi, too."
+ },
+ "s261:79": {
+  "src": "e5a373b162",
+  "en": "Let's give up for today, and come back another time."
+ },
+ "s261:80": {
+  "src": "354c555775",
+  "en": "There's something that we have to do in there, no matter what."
+ },
+ "s261:81": {
+  "src": "4ce4e240aa",
+  "en": "E-Even if you say so..."
+ },
+ "s261:82": {
+  "src": "529fccfba7",
+  "en": "J-Just go through the bushes anywhere, and you'll get there. Well, I'll be going..."
+ },
+ "s261:83": {
+  "src": "d9a2f17af7",
+  "en": "If we merely went through these trees, we would only come out in the garden."
+ },
+ "s261:84": {
+  "src": "a975e05dd6",
+  "en": "Unless one knows the way, one cannot reach the inner part of the temple."
+ },
+ "s261:85": {
+  "src": "6ad7bcad2f",
+  "en": "(Uuugh... Just my luck, to have an {w379} get his eye on me...)"
+ },
+ "s261:86": {
+  "src": "09ec88d392",
+  "en": "I'll show you the way, but I'm going home as soon as we get there!"
+ },
+ "s261:87": {
+  "src": "045ff42590",
+  "en": "...Mm."
+ },
+ "s261:88": {
+  "src": "0d60978b7d",
+  "en": "We really did come out in the inner part of {w537}."
+ },
+ "s261:89": {
+  "src": "f795f5d787",
+  "en": "To think that there was a secret way like this..."
+ },
+ "s261:90": {
+  "src": "11b4292dd1",
+  "en": "There are talismans pasted up here for prayers."
+ },
+ "s261:91": {
+  "src": "eab77396b8",
+  "en": "This must be where the apparitions appeared."
+ },
+ "s261:92": {
+  "src": "338e10dd93",
+  "en": "I'm so glad... Thank you very much for showing us the way."
+ },
+ "s261:93": {
+  "src": "35a0f4717b",
+  "en": "Uh, yeah. Um, I'd better get going..."
+ },
+ "s261:94": {
+  "src": "29592db059",
+  "en": "{c23.k43}."
+ },
+ "s261:96": {
+  "src": "9016e5390a",
+  "en": "You people! How did you get in here?!"
+ },
+ "s261:97": {
+  "src": "285e12431b",
+  "en": "I thought that a rat had been caught... To think that it was all of you, {w479}."
+ },
+ "s261:98": {
+  "src": "7d9f8d31a2",
+  "en": "What are you doing in a place like this?"
+ },
+ "s261:99": {
+  "src": "e9b4a08240",
+  "en": "We heard that there have been apparitions here, so we came to look into it."
+ },
+ "s261:100": {
+  "src": "00a76410b6",
+  "en": "You're looking into the apparitions, too, aren't you, {c23.k43}?"
+ },
+ "s261:101": {
+  "src": "dc28a41245",
+  "en": "If you've found out whether it's because of the {w591}, won't you tell us?"
+ },
+ "s261:102": {
+  "src": "0401445802",
+  "en": "If you know that it is because of a curse, you must also know that it is dangerous."
+ },
+ "s261:103": {
+  "src": "883613c4aa",
+  "en": "{c23.k23}, there is no need for you to stick your nose into this."
+ },
+ "s261:104": {
+  "src": "7dbc4b7b7a",
+  "en": "You are a nuisance. If you are a guest, stay quietly at {w530}."
+ },
+ "s261:105": {
+  "src": "9e0f0ae701",
+  "en": "...It's true that we may not be people of {w528}."
+ },
+ "s261:106": {
+  "src": "311e92c1e8",
+  "en": "But {w528} saved us. It's only natural that we'd want to be of use to it."
+ },
+ "s261:107": {
+  "src": "3ecab7adcd",
+  "en": "...For the sake of {w528}, hm...?"
+ },
+ "s261:108": {
+  "src": "0a4266be63",
+  "en": "Never mind. More importantly, I thought that I had forbidden anyone to enter here."
+ },
+ "s261:109": {
+  "src": "4b07c15707",
+  "en": "How did you get in?"
+ },
+ "s261:110": {
+  "src": "56ead03f4d",
+  "en": "This man showed us the way here."
+ },
+ "s261:111": {
+  "src": "25770a6dad",
+  "en": "N-No... I..."
+ },
+ "s261:112": {
+  "src": "bb0f96a3d2",
+  "en": "I see. So the kitten has hunted down a rat."
+ },
+ "s261:113": {
+  "src": "a1f1e5db79",
+  "en": "If you had done it knowing that, you would be better than I thought, but..."
+ },
+ "s261:114": {
+  "src": "0c9f9acea5",
+  "en": "...?"
+ },
+ "s261:115": {
+  "src": "f0b765e1ab",
+  "en": "It seems that you did not."
+ },
+ "s261:116": {
+  "src": "5d81ee432d",
+  "en": "Eek... I-I'll just be going..."
+ },
+ "s261:117": {
+  "src": "70bd84fceb",
+  "en": "{c23.k32}, cut him down."
+ },
+ "s261:118": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s261:119": {
+  "src": "5fc4d99312",
+  "en": "What?! {c23.k32}?!"
+ },
+ "s261:120": {
+  "src": "15152a91fe",
+  "en": "Gyaaaaaah!!"
+ },
+ "s261:121": {
+  "src": "63150e8ef1",
+  "en": "Wha...!"
+ },
+ "s261:122": {
+  "src": "3501fc050d",
+  "en": "It's all right, it missed his vitals. But why...?"
+ },
+ "s261:123": {
+  "src": "94481541ae",
+  "en": "That's right! Why would you do something like this?!"
+ },
+ "s261:124": {
+  "src": "7aff29511e",
+  "en": "Ow... It hurts..."
+ },
+ "s261:125": {
+  "src": "5d967b2b86",
+  "en": "Search that man's robes."
+ },
+ "s261:127": {
+  "src": "4abd11a6e2",
+  "en": "Yes, my lord!"
+ },
+ "s261:128": {
+  "src": "66ca1b3cad",
+  "en": "This is--!"
+ },
+ "s261:129": {
+  "src": "6642889c01",
+  "en": "...!"
+ },
+ "s261:130": {
+  "src": "c7a88df3d5",
+  "en": "Curse... seeds?!"
+ },
+ "s261:131": {
+  "src": "62ddcbb051",
+  "en": "There are still more of them."
+ },
+ "s261:132": {
+  "src": "2f195c5041",
+  "en": "Hey, hey, how many of the {w591} has he got?"
+ },
+ "s261:133": {
+  "src": "ebe56d18f6",
+  "en": "You there, what were you doing at this temple?"
+ },
+ "s261:134": {
+  "src": "b9eff34206",
+  "en": "Ugh... Th-The curse at this temple got weaker, because the monks were praying, so..."
+ },
+ "s261:135": {
+  "src": "186fd1b64e",
+  "en": "I was going to... make the curse stronger..."
+ },
+ "s261:136": {
+  "src": "ae63b4e2d9",
+  "en": "Were there only two curses that you buried here?"
+ },
+ "s261:137": {
+  "src": "780af2b6e7",
+  "en": "Eek! Th-That's right. Um... at the foot of that tree..."
+ },
+ "s261:138": {
+  "src": "fd20fea9f0",
+  "en": "I see. {c23.k32}, search the foot of that tree."
+ },
+ "s261:139": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s261:140": {
+  "src": "80acac7ce8",
+  "en": "It is as he says. I have found two stone tablets that seem to be the {w591}."
+ },
+ "s261:141": {
+  "src": "95a8e3a2ee",
+  "en": "...So it was not a lie. This must be all that he knows."
+ },
+ "s261:142": {
+  "src": "f1ba056b0b",
+  "en": "You men, seize him, and take him away."
+ },
+ "s261:144": {
+  "src": "d6f63de5f5",
+  "en": "Yes, my lord."
+ },
+ "s261:145": {
+  "src": "6ca546e74a",
+  "en": "So he came from {w47} to plant the {w591}..."
+ },
+ "s261:146": {
+  "src": "082b8c2c41",
+  "en": "...{c23.k21}, I am very sorry."
+ },
+ "s261:147": {
+  "src": "266bbe0be8",
+  "en": "Heh... I suppose that I should not have had blood shed in front of the pure {c23.k21}."
+ },
+ "s261:148": {
+  "src": "769839af5d",
+  "en": "If I have put you in a bad mood, I am sorry."
+ },
+ "s261:149": {
+  "src": "bf96b0e79c",
+  "en": "I would be glad if you could forgive me."
+ },
+ "s261:150": {
+  "src": "9a81999e46",
+  "en": "(He's making fun of me...!)"
+ },
+ "s261:151": {
+  "src": "ffaffd3f05",
+  "en": "{c23.k43}, what are you going to do with that man?"
+ },
+ "s261:152": {
+  "src": "ca36307ca9",
+  "en": "{c23.k23}. Did you not understand when I told you not to stick your nose in?"
+ },
+ "s261:153": {
+  "src": "ae216f071e",
+  "en": "This is a matter for {w528}. It has nothing to do with you, the Onzoushi of the {w245}."
+ },
+ "s261:154": {
+  "src": "bb5de7c1a4",
+  "en": "Yasuhira, you--!"
+ },
+ "s261:155": {
+  "src": "b97272d90d",
+  "en": "Heh... You are as quick to lose your temper as ever."
+ },
+ "s261:156": {
+  "src": "a777e4ae1f",
+  "en": "If you want to do something, you can cleanse the {w591} lying there."
+ },
+ "s261:157": {
+  "src": "6a57828a80",
+  "en": "Be satisfied with that."
+ },
+ "s261:158": {
+  "src": "01c77a09c3",
+  "en": "{c23.k32}. I did not assign you to them for fun."
+ },
+ "s261:159": {
+  "src": "f558bdf039",
+  "en": "...Yes, my lord."
+ },
+ "s261:160": {
+  "src": "9acd920ab0",
+  "en": "What's with him?! He didn't have to say it like that."
+ },
+ "s261:161": {
+  "src": "fe99ee9af9",
+  "en": "Now, now, {c23.k21}. It's no use letting it bother you too much."
+ },
+ "s261:162": {
+  "src": "5118d4d492",
+  "en": "...So you did not even notice."
+ },
+ "s261:163": {
+  "src": "4f96816cc0",
+  "en": "I can hardly believe that you are the famous {w476}."
+ },
+ "s261:164": {
+  "src": "57c811bd7f",
+  "en": "Huh...?"
+ },
+ "s261:165": {
+  "src": "c979ffefa8",
+  "en": "{c23.k43}, the {w479} does have the power to cleanse curses, but..."
+ },
+ "s261:166": {
+  "src": "fc56e8620a",
+  "en": "she isn't a hound that sniffs them out. Please don't mix up the two."
+ },
+ "s261:167": {
+  "src": "38a758fa2c",
+  "en": "...Pardon me. Perhaps that was not something to say in front of the {w480}."
+ },
+ "s261:168": {
+  "src": "242f473cc8",
+  "en": "You did well to notice it, {c23.k43}."
+ },
+ "s261:169": {
+  "src": "0b545482e6",
+  "en": "Is it because you know so much about onmyoudou?"
+ },
+ "s261:170": {
+  "src": "79513f2c7f",
+  "en": "If you want to let the {w479} in on the trick, why not use your own mouth?"
+ },
+ "s261:171": {
+  "src": "8deee12077",
+  "en": "{c23.k43}, {c23.k25}..."
+ },
+ "s261:172": {
+  "src": "41a795ed69",
+  "en": "(They look like they really don't get along...)"
+ },
+ "s261:173": {
+  "src": "8a37c89319",
+  "en": "Don't worry about it. It was probably the fingers of the man that he had cut down."
+ },
+ "s261:174": {
+  "src": "53d02f75c7",
+  "en": "I only noticed after {c23.k32} cut him, though. There was mud on his fingers."
+ },
+ "s261:175": {
+  "src": "0c36e165f0",
+  "en": "He had been digging in the soil, and burying the {w591}."
+ },
+ "s261:176": {
+  "src": "8e4ca34a03",
+  "en": "...But he might have been digging in the soil for some other reason."
+ },
+ "s261:177": {
+  "src": "a9df2cf3bc",
+  "en": "You couldn't have known for sure when he was cut down..."
+ },
+ "s261:179": {
+  "src": "a5e72e7955",
+  "en": "Lord Yasuhira, it is almost time..."
+ },
+ "s261:180": {
+  "src": "805a98ad7b",
+  "en": "Yes, I will be right there."
+ },
+ "s261:181": {
+  "src": "c25a3d31ec",
+  "en": "...Then, {w479}, let us meet again if we have the chance."
+ },
+ "s261:182": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s261:183": {
+  "src": "ac33019e1f",
+  "en": "We would never have noticed. You were a big help."
+ },
+ "s261:184": {
+  "src": "f53ae1f5eb",
+  "en": "...{c23.k32}, this will settle the curse in this place."
+ },
+ "s261:185": {
+  "src": "255519a56b",
+  "en": "Tell the abbot so later."
+ },
+ "s261:186": {
+  "src": "d6f63de5f5",
+  "en": "Yes, my lord."
+ },
+ "s261:187": {
+  "src": "a1c8667a8c",
+  "en": "(I'm thanking him, and he's completely ignoring me?)"
+ },
+ "s261:188": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s261:189": {
+  "src": "c19cc86fa5",
+  "en": "{c23.k28}, is something the matter?"
+ },
+ "s261:190": {
+  "src": "1f29160f58",
+  "en": "You're angry, too, aren't you, {c23.k28}?!"
+ },
+ "s261:191": {
+  "src": "5b2a45ac1e",
+  "en": "No... I was only thinking... how easily he cut him down..."
+ },
+ "s261:192": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s261:193": {
+  "src": "ef4300e90b",
+  "en": "What would have happened if that man had not been guilty?"
+ },
+ "s261:194": {
+  "src": "338cea398f",
+  "en": "You're right. He might have had nothing to do with the {w591}..."
+ },
+ "s261:196": {
+  "src": "a5e72e7955",
+  "en": "Lord Yasuhira, it is almost time..."
+ },
+ "s261:197": {
+  "src": "44224c716a",
+  "en": "Yes, you are right."
+ },
+ "s261:198": {
+  "src": "b62dfaa46e",
+  "en": "{w479}, may I ask you to cleanse that {w591}?"
+ },
+ "s261:199": {
+  "src": "9fa254dfe7",
+  "en": "Huh? Yes, of course."
+ },
+ "s261:200": {
+  "src": "d84b75483e",
+  "en": "I see. It is I who should thank you."
+ },
+ "s261:201": {
+  "src": "30852f36b2",
+  "en": "Then, excuse me, {c23.k21}."
+ },
+ "s261:202": {
+  "src": "92c81fa1c6",
+  "en": "({c23.k43} is kind of... a hard person to figure out.)"
+ },
+ "s261:203": {
+  "src": "29e334b397",
+  "en": "A lot happened, but... I'm glad that we found the {w591}."
+ },
+ "s261:204": {
+  "src": "110f8368d4",
+  "en": "Yeah. But we found so many."
+ },
+ "s261:205": {
+  "src": "40260019ed",
+  "en": "I'd better touch all of these, right?"
+ },
+ "s261:206": {
+  "src": "a2cd7921b5",
+  "en": "Yes. So that they do not take root in the {w475}."
+ },
+ "s261:207": {
+  "src": "83292bad86",
+  "en": "All right. I'll try it."
+ },
+ "s261:208": {
+  "src": "93f0345e05",
+  "en": "Ugh... It feels awful."
+ },
+ "s261:209": {
+  "src": "fc5284e856",
+  "en": "I just have to touch the curse, right?"
+ },
+ "s261:210": {
+  "src": "a6d7e371bd",
+  "en": "Hyah--!"
+ },
+ "s261:211": {
+  "src": "9374e63615",
+  "en": "Hyah! And this one!"
+ },
+ "s261:212": {
+  "src": "4a4cb8b496",
+  "en": "The awful feeling's going away..."
+ },
+ "s261:213": {
+  "src": "883817423c",
+  "en": "I wonder if that's all of them."
+ },
+ "s261:214": {
+  "src": "99d4dff499",
+  "en": "Yes, the {w475} of this land flows freely again. It is all right now."
+ },
+ "s261:215": {
+  "src": "58af79d943",
+  "en": "{c23.k21}, is that...?"
+ },
+ "s261:217": {
+  "src": "e79bfa7cf8",
+  "en": "Where am I...?"
+ },
+ "s261:218": {
+  "src": "9f13c5198b",
+  "en": "You're...?"
+ },
+ "s261:220": {
+  "src": "c660bc3e22",
+  "en": "Oh, this is...! Could it be {w537}?"
+ },
+ "s261:221": {
+  "src": "b080a2888d",
+  "en": "Is he one of those who were missing? The curse is gone, and it seems that he was able to come back."
+ },
+ "s261:222": {
+  "src": "123bd8d710",
+  "en": "Are you feeling all right? What in the world happened?"
+ },
+ "s261:224": {
+  "src": "9d93afb262",
+  "en": "Ah, I am quite all right."
+ },
+ "s261:225": {
+  "src": "2c27a39e75",
+  "en": "How long ago was it, I wonder...?"
+ },
+ "s261:226": {
+  "src": "1ae2d0ff07",
+  "en": "When I set foot in here, all of a sudden, I was swallowed up by the darkness..."
+ },
+ "s261:227": {
+  "src": "f797b4c2b7",
+  "en": "Ah, but I am so glad. You saved me, did you not?"
+ },
+ "s261:228": {
+  "src": "d8e059600b",
+  "en": "Thank you... Thank you."
+ },
+ "s261:229": {
+  "src": "3b2290351a",
+  "en": "No..."
+ },
+ "s261:231": {
+  "src": "675309ec29",
+  "en": "Aah! This is--!"
+ },
+ "s261:232": {
+  "src": "1f896e9932",
+  "en": "The other one has come back, too."
+ },
+ "s261:233": {
+  "src": "871c2c1727",
+  "en": "Is it because {c23.k21} cleansed the curse? You truly are amazing."
+ },
+ "s261:234": {
+  "src": "42f424bb49",
+  "en": "Mm. {c23.k21}, you did well."
+ },
+ "s261:235": {
+  "src": "83b78c3214",
+  "en": "Oh, no... I didn't do anything."
+ },
+ "s261:236": {
+  "src": "7e461fdc42",
+  "en": "No, you chose not to give up, and to reach this place. It is the result of your earnestness."
+ },
+ "s261:237": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s261:238": {
+  "src": "758002150d",
+  "en": "Let us do our best next time, too, {c23.k21}."
+ },
+ "s261:239": {
+  "src": "1ab73f3f8a",
+  "en": "Yeah, let's keep it up!"
+ }
+}

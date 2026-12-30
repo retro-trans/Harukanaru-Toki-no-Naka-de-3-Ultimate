@@ -1,0 +1,298 @@
+{
+ "s146:0": {
+  "src": "f7a6b59336",
+  "en": "Thank goodness!"
+ },
+ "s146:1": {
+  "src": "e5feecf754",
+  "en": "You mustn't let your guard down with your brother from now on, either."
+ },
+ "s146:2": {
+  "src": "03529e7e7a",
+  "en": "...Um, aren't you going to ask about the letter?"
+ },
+ "s146:3": {
+  "src": "82e569e19b",
+  "en": "--? What's no good?"
+ },
+ "s146:4": {
+  "src": "3da41bba1a",
+  "en": "If you accept a {w389}, your brother... {c23.k34} will kill you!"
+ },
+ "s146:5": {
+  "src": "47deaad46d",
+  "en": "{c23.k34}?! Why should I be killed by {c23.k34}?"
+ },
+ "s146:6": {
+  "src": "89624c1648",
+  "en": "Even from you, I can't overlook such a rude remark about {c23.k34}."
+ },
+ "s146:7": {
+  "src": "5f6e9405f0",
+  "en": "All right? What are you worried about?"
+ },
+ "s146:8": {
+  "src": "f244fca41d",
+  "en": "Won't your brother-- {c23.k34} suspect you?"
+ },
+ "s146:9": {
+  "src": "389043cf73",
+  "en": "There's nothing for {c23.k34} to suspect me of."
+ },
+ "s146:10": {
+  "src": "0da46d9449",
+  "en": "No, {c23.k23}. What Senpai is saying is true."
+ },
+ "s146:11": {
+  "src": "e0a0e7af15",
+  "en": "If you accept the {w389}, {c23.k23}, you'll be giving him an excuse to punish you."
+ },
+ "s146:12": {
+  "src": "33a42195a8",
+  "en": "You two--"
+ },
+ "s146:13": {
+  "src": "e9f1388ef9",
+  "en": "...You're... right. By the military law of the {w245}--"
+ },
+ "s146:14": {
+  "src": "8d6aa010d1",
+  "en": "it's a crime to accept a reward without Lord Yoritomo's leave."
+ },
+ "s146:15": {
+  "src": "65d7eaf909",
+  "en": "It's a crime for me to accept a {w389}?"
+ },
+ "s146:16": {
+  "src": "0886350df4",
+  "en": "I need it to protect {w46}, and to prepare to strike down the {w244}."
+ },
+ "s146:17": {
+  "src": "f7b2a255a6",
+  "en": "{c23.k34} will understand."
+ },
+ "s146:18": {
+  "src": "3c90d89e4d",
+  "en": "No, no, Kurou. I don't think that's right."
+ },
+ "s146:19": {
+  "src": "e14cbbad60",
+  "en": "I think it's just as everyone says."
+ },
+ "s146:20": {
+  "src": "2086914bd5",
+  "en": "{c23.k34} is strict about discipline."
+ },
+ "s146:21": {
+  "src": "424bcbacf7",
+  "en": "I don't think you'd get off without a reprimand."
+ },
+ "s146:22": {
+  "src": "e2dc64e642",
+  "en": "Is that all you thought of the bond between {c23.k34} and me?!"
+ },
+ "s146:23": {
+  "src": "5703655a89",
+  "en": "I've given everything I have until now to bring about {c23.k34}'s reign."
+ },
+ "s146:24": {
+  "src": "a4905894f7",
+  "en": "{c23.k34} isn't one who would fail to understand that!"
+ },
+ "s146:25": {
+  "src": "ecbe10a6f0",
+  "en": "\"When the swift hare is dead, the hunting dog is boiled.\""
+ },
+ "s146:26": {
+  "src": "34be02cb81",
+  "en": "The more splendid your work has been, the more those above you will fear you."
+ },
+ "s146:27": {
+  "src": "3cd936d9fa",
+  "en": "It's sad, but that's the way of the world."
+ },
+ "s146:28": {
+  "src": "e70aad53a1",
+  "en": "Even you, {c23.k29}..."
+ },
+ "s146:29": {
+  "src": "2ceeb8fff2",
+  "en": "But I won't bend my beliefs. The oath that I swore with {c23.k34}--"
+ },
+ "s146:30": {
+  "src": "486f35211f",
+  "en": "to avenge our father together, and bring about an age of the {w245}. I believe in that oath."
+ },
+ "s146:31": {
+  "src": "9681983423",
+  "en": "Whether you believe or not is one thing."
+ },
+ "s146:32": {
+  "src": "8782157498",
+  "en": "You just have to get his leave first to accept the {w389}, right?"
+ },
+ "s146:33": {
+  "src": "d0a038eeab",
+  "en": "I don't want to do anything to test {c23.k34}!"
+ },
+ "s146:34": {
+  "src": "b727bbd99e",
+  "en": "(It's no good... For me and everyone to doubt the brother he trusts--)"
+ },
+ "s146:35": {
+  "src": "c10f6b5988",
+  "en": "(is the same to {c23.k23} as being doubted himself... But if we do nothing...)"
+ },
+ "s146:36": {
+  "src": "0a501f3736",
+  "en": "(Oh! That letter. The letter that {c23.k23} wrote to his brother to explain himself.)"
+ },
+ "s146:37": {
+  "src": "d6b4b59494",
+  "en": "({c23.k23}'s own words are written in it. If he reads that letter...)"
+ },
+ "s146:38": {
+  "src": "86abd64ab1",
+  "en": "{c23.k23}... Would you read this letter...?"
+ },
+ "s146:39": {
+  "src": "6b53d653e8",
+  "en": "It's a letter to {c23.k34}. ...Is this my handwriting?"
+ },
+ "s146:40": {
+  "src": "170e7be988",
+  "en": "\"I, Minamoto no Yoshitsune, {w394}, humbly venture to state my case...\""
+ },
+ "s146:41": {
+  "src": "b27ff7a223",
+  "en": "What is this letter? Did I write this after being granted a {w389}...?"
+ },
+ "s146:42": {
+  "src": "95db775937",
+  "en": "...Impossible..."
+ },
+ "s146:43": {
+  "src": "ed92de6505",
+  "en": "A letter that I sent to {c23.k34} to explain myself after accepting a {w389}...? What a nasty joke."
+ },
+ "s146:44": {
+  "src": "35874439f8",
+  "en": "...That's what I ought to think, I suppose."
+ },
+ "s146:45": {
+  "src": "d5d6e97701",
+  "en": "If it weren't you who gave it to me, I'd have torn it up..."
+ },
+ "s146:46": {
+  "src": "dd09976594",
+  "en": "I can't believe that you'd play such an elaborate prank. What are you after?"
+ },
+ "s146:47": {
+  "src": "3b46d0d4d6",
+  "en": "Where did you get something like this?"
+ },
+ "s146:48": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s146:49": {
+  "src": "d0fb93a241",
+  "en": "{c23.k23}... Won't you please just not accept the {w389} now?"
+ },
+ "s146:50": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s146:51": {
+  "src": "6b6b4c5ef1",
+  "en": "Very well."
+ },
+ "s146:52": {
+  "src": "ef96050e62",
+  "en": "It may be rash to accept a {w389} from {c23.k42} now, without my brother's leave."
+ },
+ "s146:53": {
+  "src": "f9a2804f44",
+  "en": "I'll send a messenger to {c23.k42} to decline."
+ },
+ "s146:54": {
+  "src": "0c5bbcc37d",
+  "en": "Then you're not accepting the {w389}!"
+ },
+ "s146:55": {
+  "src": "0da919ef74",
+  "en": "Why are you so happy about it?"
+ },
+ "s146:56": {
+  "src": "0b80e527f7",
+  "en": "You're strange, getting in the way of your betrothed's promotion and being happy about it."
+ },
+ "s146:57": {
+  "src": "4c93c107f3",
+  "en": "M-M-My betrothed...? That was just a lie!"
+ },
+ "s146:58": {
+  "src": "43a72b655e",
+  "en": "Even if it was a lie, everybody knows about it now."
+ },
+ "s146:59": {
+  "src": "931c75518a",
+  "en": "Don't worry, I'll take it back properly before you go home to your own world."
+ },
+ "s146:60": {
+  "src": "c46e30f4f2",
+  "en": "...So you doubt {c23.k34} that much."
+ },
+ "s146:61": {
+  "src": "a148ecf90b",
+  "en": "It's true that I declined the {w389} this time."
+ },
+ "s146:62": {
+  "src": "3547910aca",
+  "en": "But that was only out of respect for the military law that {c23.k34} laid down."
+ },
+ "s146:63": {
+  "src": "247f6d979c",
+  "en": "It must be a secret anyway. You're too far removed from my common sense."
+ },
+ "s146:64": {
+  "src": "0cdfcc0664",
+  "en": "However strange the things you say, I can't worry about every one of them."
+ },
+ "s146:65": {
+  "src": "7390911b08",
+  "en": "(I guess I'm lucky that he's accepted it so easily...)"
+ },
+ "s146:66": {
+  "src": "f590e72ddf",
+  "en": "Wouldn't it be better to go back to {w47} once and report?"
+ },
+ "s146:67": {
+  "src": "a541a2cf00",
+  "en": "About how {c23.k42} offered you a {w389}."
+ },
+ "s146:68": {
+  "src": "5640932ec5",
+  "en": "You're right."
+ },
+ "s146:69": {
+  "src": "f7b1b827bb",
+  "en": "I've also heard rumors from {w244} prisoners that there's a plan to strike at {w46} and {w47}."
+ },
+ "s146:70": {
+  "src": "88f91aff3e",
+  "en": "You mean the one to attack the towns with {w30}."
+ },
+ "s146:71": {
+  "src": "94a2798568",
+  "en": "We have to stop it, no matter what."
+ },
+ "s146:72": {
+  "src": "32596bc056",
+  "en": "...I'll leave {w46} to the soldiers and {c23.k42}."
+ },
+ "s146:73": {
+  "src": "aff554ecbb",
+  "en": "Let's go to {w47}."
+ }
+}

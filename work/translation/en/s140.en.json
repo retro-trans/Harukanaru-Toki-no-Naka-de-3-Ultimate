@@ -1,0 +1,714 @@
+{
+ "s140:0": {
+  "src": "6bf28bd208",
+  "en": "Oh... {c23.k29}?! What happened to {c23.k29}?"
+ },
+ "s140:1": {
+  "src": "3766449582",
+  "en": "Is {c23.k27} safe?"
+ },
+ "s140:2": {
+  "src": "d28b0be119",
+  "en": "What's going to happen... to the {w245} now?"
+ },
+ "s140:3": {
+  "src": "4989217506",
+  "en": "No! That's not it... It's my fault!!"
+ },
+ "s140:4": {
+  "src": "fad7abf2f6",
+  "en": "Whoever we blame, {c23.k29} won't come back..."
+ },
+ "s140:5": {
+  "src": "c343e938b6",
+  "en": "{c23.k23} isn't the one I hate. --It's the {w244}."
+ },
+ "s140:6": {
+  "src": "1c512af69e",
+  "en": "You idiot!! Don't... say things like that."
+ },
+ "s140:7": {
+  "src": "e000b89e5e",
+  "en": "Senpai, are you all right? It's only a little farther to the camp at {w117}."
+ },
+ "s140:8": {
+  "src": "ab33b43b33",
+  "en": "Just a little farther."
+ },
+ "s140:9": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s140:10": {
+  "src": "a4cbc7f1a3",
+  "en": "Oh... We made... it..."
+ },
+ "s140:11": {
+  "src": "01161a0c6e",
+  "en": "{c23.k21}?!"
+ },
+ "s140:12": {
+  "src": "c78e842959",
+  "en": "{c23.k21}, {c23.k21}!"
+ },
+ "s140:13": {
+  "src": "c847b6e0d2",
+  "en": "Please, you have to save Senpai!"
+ },
+ "s140:14": {
+  "src": "5d2ee75f35",
+  "en": "Calm down. Her life isn't in danger."
+ },
+ "s140:15": {
+  "src": "4fe23e0db2",
+  "en": "I'll take a look at the wound. Please carry her inside."
+ },
+ "s140:16": {
+  "src": "43ef1d99bb",
+  "en": "Mm... Mm..."
+ },
+ "s140:17": {
+  "src": "7e81948ac5",
+  "en": "--{c23.k21}, are you awake?"
+ },
+ "s140:18": {
+  "src": "2d34cce192",
+  "en": "...{c23.k31}? Where...? Why am I...?"
+ },
+ "s140:19": {
+  "src": "fec70c4373",
+  "en": "{c23.k21}, you must not talk. Your wound--"
+ },
+ "s140:20": {
+  "src": "f2606c3048",
+  "en": "...I'm okay. It seems I can talk just fine."
+ },
+ "s140:21": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s140:22": {
+  "src": "a91ad93ffb",
+  "en": "{c23.k31}... were you looking after me this whole time?"
+ },
+ "s140:23": {
+  "src": "bcb7b511b3",
+  "en": "That is all I can do... I..."
+ },
+ "s140:24": {
+  "src": "700f19ae99",
+  "en": "If my power were not lacking, I would not have let {c23.k21} get hurt."
+ },
+ "s140:25": {
+  "src": "6113e37757",
+  "en": "And the {w480}... none of them would have been hurt like that."
+ },
+ "s140:26": {
+  "src": "827374c66e",
+  "en": "{c23.k31}, it's not your fault..."
+ },
+ "s140:27": {
+  "src": "944eb178b4",
+  "en": "{c18}I thought that I could protect you, but I was wrong."
+ },
+ "s140:28": {
+  "src": "33a91343d7",
+  "en": "A dragon lacking in power-- should never have wished for a {w479}."
+ },
+ "s140:29": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s140:30": {
+  "src": "5876de866a",
+  "en": "I'm sorry... {c23.k21}..."
+ },
+ "s140:31": {
+  "src": "5749cb9ee7",
+  "en": "{c23.k31}? Hey, {c23.k31}!"
+ },
+ "s140:32": {
+  "src": "2cddab9500",
+  "en": "Did something happen to {c23.k31}? I just saw a white blur run out of the camp."
+ },
+ "s140:33": {
+  "src": "b30da009d1",
+  "en": "I wonder what's wrong... It seemed to be about not having enough power..."
+ },
+ "s140:34": {
+  "src": "d9cf4f4ad5",
+  "en": "I see... You were being looked after until just now..."
+ },
+ "s140:35": {
+  "src": "75e07f7809",
+  "en": "and must have felt responsible for your wound."
+ },
+ "s140:36": {
+  "src": "e12fa4cd3d",
+  "en": "But it's not {c23.k31}'s fault at all..."
+ },
+ "s140:37": {
+  "src": "76130f7e45",
+  "en": "{c23.k21}. You mustn't worry about others right now."
+ },
+ "s140:38": {
+  "src": "a4b21e37cb",
+  "en": "You have to put all your strength into healing your own wound."
+ },
+ "s140:39": {
+  "src": "c369c86116",
+  "en": "You say that, but... there are so many things on my mind..."
+ },
+ "s140:40": {
+  "src": "ffc5a0c8ae",
+  "en": "Yes... He got away from {w269} and came back safely."
+ },
+ "s140:41": {
+  "src": "562de75594",
+  "en": "{c23.k27} is safe... But..."
+ },
+ "s140:42": {
+  "src": "b3f122f9a8",
+  "en": "But...? You don't mean... {c23.k29}?"
+ },
+ "s140:43": {
+  "src": "4c789694a9",
+  "en": "The {w245}... lost this battle. Tomorrow we'll be fleeing to {w46}."
+ },
+ "s140:44": {
+  "src": "e3b68ed788",
+  "en": "The {w244} aren't pursuing us, so there's time to wait for the soldiers who were scattered."
+ },
+ "s140:45": {
+  "src": "d66d519626",
+  "en": "The soldiers who were scattered... There are a lot of people who haven't come back, aren't there...?"
+ },
+ "s140:46": {
+  "src": "fb4b69eea6",
+  "en": "People who haven't come back..."
+ },
+ "s140:47": {
+  "src": "0bf2671658",
+  "en": "Oh! {c23.k29}?! Has {c23.k29} come back?"
+ },
+ "s140:48": {
+  "src": "7aaeaa92f6",
+  "en": "{c23.k29}... hasn't returned yet."
+ },
+ "s140:49": {
+  "src": "ba032612a6",
+  "en": "I have to go and look for him."
+ },
+ "s140:50": {
+  "src": "73d4fb65c8",
+  "en": "You can't! You're in no state to do something so reckless."
+ },
+ "s140:51": {
+  "src": "b09483b6ce",
+  "en": "{c23.k27}... and everyone else are searching the area."
+ },
+ "s140:52": {
+  "src": "7c2ddb61e2",
+  "en": "Leave it to them. You have to rest now."
+ },
+ "s140:53": {
+  "src": "5bb8518e51",
+  "en": "...But!! I can't just rest here all by myself!"
+ },
+ "s140:54": {
+  "src": "a0bde32644",
+  "en": "I come back from searching, and it's awfully noisy in here."
+ },
+ "s140:55": {
+  "src": "cf87d87606",
+  "en": "If you're that worried, do you want to wait for him at the entrance to the camp?"
+ },
+ "s140:56": {
+  "src": "e382b20121",
+  "en": "{c23.k24}, what are you saying? She's in no--"
+ },
+ "s140:57": {
+  "src": "5d19a7c7fa",
+  "en": "--no condition for that, right?"
+ },
+ "s140:58": {
+  "src": "6b4af1a12e",
+  "en": "Even so, she doesn't seem like a princess who'll lie here quietly."
+ },
+ "s140:59": {
+  "src": "9e77cd8b29",
+  "en": "Yeah. I can't just lie here."
+ },
+ "s140:60": {
+  "src": "07e3f1168f",
+  "en": "...See? Leave her alone, and she'll slip out on her own and go looking."
+ },
+ "s140:61": {
+  "src": "7f3c268bac",
+  "en": "Why not let her wait outside, at least?"
+ },
+ "s140:62": {
+  "src": "d4a319346b",
+  "en": "...All right. But you'll only wait at the entrance to the camp, promise me."
+ },
+ "s140:63": {
+  "src": "43a589986f",
+  "en": "Thank you... {c23.k30}, {c23.k24}..."
+ },
+ "s140:64": {
+  "src": "710d0e6e3d",
+  "en": "...{c23.k21}, is this the first time you've lost a battle?"
+ },
+ "s140:65": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s140:66": {
+  "src": "fff5763602",
+  "en": "...Well, it's fine."
+ },
+ "s140:67": {
+  "src": "ac32798b08",
+  "en": "If you don't wait until you've had enough, you'll never be able to accept it."
+ },
+ "s140:68": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s140:69": {
+  "src": "887d5c340b",
+  "en": "I think you know this, but you really should still be in bed."
+ },
+ "s140:70": {
+  "src": "d99f05812b",
+  "en": "If it hurts even a little, go back into the camp and rest."
+ },
+ "s140:71": {
+  "src": "56bb780d2d",
+  "en": "I know... But I want to wait for {c23.k29} here right now."
+ },
+ "s140:72": {
+  "src": "d79d45fb8a",
+  "en": "Because I'm sure that {c23.k29} will come back."
+ },
+ "s140:73": {
+  "src": "11fef7595c",
+  "en": "({c23.k29}... is so late...)"
+ },
+ "s140:74": {
+  "src": "1b53747043",
+  "en": "(Huh...? Someone put a robe on my shoulders... Who? Could it be...?)"
+ },
+ "s140:75": {
+  "src": "82eb382dbc",
+  "en": "{c23.k21}, the sun will set soon."
+ },
+ "s140:76": {
+  "src": "7f299d64ea",
+  "en": "{c23.k28}..."
+ },
+ "s140:77": {
+  "src": "96e4eb9347",
+  "en": "It can turn cold all at once on an autumn evening..."
+ },
+ "s140:78": {
+  "src": "c906339695",
+  "en": "If you are waiting for {c23.k29}, you must keep warm."
+ },
+ "s140:79": {
+  "src": "e1c88fbaf6",
+  "en": "...You're right."
+ },
+ "s140:80": {
+  "src": "95e25da581",
+  "en": "...{c23.k21}, forgive me. I, too, went out to search, but I could not find him..."
+ },
+ "s140:81": {
+  "src": "826538ebfe",
+  "en": "...It was a fierce battle, and he was all alone in the enemy camp."
+ },
+ "s140:82": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s140:83": {
+  "src": "6d6ce59f7d",
+  "en": "--You had best be prepared for the worst."
+ },
+ "s140:84": {
+  "src": "eb45bef68f",
+  "en": "--! I don't want to be prepared for anything like that!"
+ },
+ "s140:85": {
+  "src": "53a6ceb8d0",
+  "en": "...Um... Forgive me."
+ },
+ "s140:86": {
+  "src": "229cbb0200",
+  "en": "I don't... need to be prepared. Because I'm sure that {c23.k29} will come back to us..."
+ },
+ "s140:87": {
+  "src": "7c345f3bfb",
+  "en": "{c23.k21}, I've brought you some medicinal tea. It'll warm you up."
+ },
+ "s140:88": {
+  "src": "864a5a4ad5",
+  "en": "It's kind of you... but not now. I don't want anything."
+ },
+ "s140:89": {
+  "src": "894566428d",
+  "en": "I... see."
+ },
+ "s140:90": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s140:91": {
+  "src": "88ff50cc2e",
+  "en": "It must be getting cold now that the sun's gone down. Won't you come back inside?"
+ },
+ "s140:92": {
+  "src": "5ec296eb11",
+  "en": "At least let's go back and wait somewhere warm."
+ },
+ "s140:93": {
+  "src": "dfc80bb968",
+  "en": "No... This is nothing, I'm fine. I'll wait here..."
+ },
+ "s140:94": {
+  "src": "7c7159b623",
+  "en": "Fine...? You can't be--"
+ },
+ "s140:95": {
+  "src": "23065b32ec",
+  "en": "All right... Then I'll wait here, too."
+ },
+ "s140:96": {
+  "src": "2606922a93",
+  "en": "I hope he comes back soon."
+ },
+ "s140:97": {
+  "src": "57ea9aa319",
+  "en": "...Yeah... So... do I..."
+ },
+ "s140:98": {
+  "src": "7680b29c27",
+  "en": "Senpai? Senpai?! Are you all right?"
+ },
+ "s140:99": {
+  "src": "5f3294cbd3",
+  "en": "...Yeah. I'm... all right..."
+ },
+ "s140:100": {
+  "src": "1eea4b3a05",
+  "en": "You're as white as a sheet!"
+ },
+ "s140:101": {
+  "src": "2a90c3060f",
+  "en": "(It's no good... Everything's... fading...)"
+ },
+ "s140:102": {
+  "src": "d0cc9718b8",
+  "en": "{c23.k21}--!!"
+ },
+ "s140:103": {
+  "src": "cf917dca0e",
+  "en": "What a pity about today, {c23.k23}."
+ },
+ "s140:104": {
+  "src": "c2b7e0f6cb",
+  "en": "I believed that you would fight a little better than that, {c23.k23}."
+ },
+ "s140:105": {
+  "src": "f60f6783f0",
+  "en": "Forgive me for failing to live up to your expectations..."
+ },
+ "s140:106": {
+  "src": "81f58bb90f",
+  "en": "Isn't it cruel to lay the blame for today's battle on {c23.k23} alone?"
+ },
+ "s140:107": {
+  "src": "8f75c41a7b",
+  "en": "He wasn't told of the plan, or given time to prepare for the fighting."
+ },
+ "s140:108": {
+  "src": "3563a5483d",
+  "en": "Don't you think that {c23.k23} fought well, after being jerked around like that?"
+ },
+ "s140:109": {
+  "src": "ce7e66525f",
+  "en": "Don't try to comfort me, {c23.k25}."
+ },
+ "s140:110": {
+  "src": "25b5558073",
+  "en": "I betrayed {c23.k34}'s expectations because I wasn't strong enough. That's all there is to it..."
+ },
+ "s140:111": {
+  "src": "36ab2cbb8c",
+  "en": "Hehehe, you really are admirable, {c23.k23}."
+ },
+ "s140:112": {
+  "src": "8eb6d2ff25",
+  "en": "I'll be going back to {w47}, to report how this battle went."
+ },
+ "s140:113": {
+  "src": "a5d0bb6880",
+  "en": "Would you also tell {c23.k34} of {c23.k23}'s efforts?"
+ },
+ "s140:114": {
+  "src": "0234a5e0a0",
+  "en": "Yes, I do want {c23.k23} to do his best, too."
+ },
+ "s140:115": {
+  "src": "429f004b78",
+  "en": "But to {c23.k34}, results are everything."
+ },
+ "s140:116": {
+  "src": "b17b146052",
+  "en": "As for what happens now, please wait for {c23.k34}'s decision."
+ },
+ "s140:117": {
+  "src": "ec24874abb",
+  "en": "It all depends on {c23.k34}'s decision. There's no move we can make right now."
+ },
+ "s140:118": {
+  "src": "41ef63d86e",
+  "en": "There's no need to make a move against {c23.k34} or {c23.k35}."
+ },
+ "s140:119": {
+  "src": "1101d8636c",
+  "en": "I will only follow {c23.k34}'s orders."
+ },
+ "s140:120": {
+  "src": "cda575f87b",
+  "en": "If they're orders that do no harm to follow, I won't say anything, either."
+ },
+ "s140:121": {
+  "src": "afde0fdc45",
+  "en": "{c23.k34}, of all people, would never give an order like that."
+ },
+ "s140:122": {
+  "src": "9ea9e5eb53",
+  "en": "--{c23.k29}! ...I... I..."
+ },
+ "s140:123": {
+  "src": "631bdaa496",
+  "en": "... Where am I...? The {w245} camp?"
+ },
+ "s140:124": {
+  "src": "b92ff01a8b",
+  "en": "I thought... I was waiting for Sensei..."
+ },
+ "s140:125": {
+  "src": "7a22d9833e",
+  "en": "I see... I was waiting for {c23.k29}, and I collapsed..."
+ },
+ "s140:126": {
+  "src": "03462dcb13",
+  "en": "{c23.k29}... Where are you now?"
+ },
+ "s140:127": {
+  "src": "48076b26cc",
+  "en": "Please... Please come back soon..."
+ },
+ "s140:128": {
+  "src": "1ab5051a6c",
+  "en": "Without you, {c23.k29}, I... don't know anything..."
+ },
+ "s140:129": {
+  "src": "4d4173587b",
+  "en": "... That's right... I have to go... and meet {c23.k29}..."
+ },
+ "s140:130": {
+  "src": "0f8c5370e9",
+  "en": "{c23.k29}... Hurry... and let me see you."
+ },
+ "s140:131": {
+  "src": "4704189137",
+  "en": "I'm looking so hard for you... I'm waiting for you... {c23.k29}..."
+ },
+ "s140:132": {
+  "src": "ef8484b7bc",
+  "en": "--!! {c23.k29}?!"
+ },
+ "s140:133": {
+  "src": "967151aae5",
+  "en": "{c23.k21}...?"
+ },
+ "s140:134": {
+  "src": "38bca04ed0",
+  "en": "Kurou...?"
+ },
+ "s140:135": {
+  "src": "8b7feb56dc",
+  "en": "So you were waiting for {c23.k29}, too..."
+ },
+ "s140:136": {
+  "src": "8ee859ae34",
+  "en": "\"Too\"...? Then you were, {c23.k23}..."
+ },
+ "s140:137": {
+  "src": "b3898c67c4",
+  "en": "Yes... I know I should be resting, to be ready for the return to {w46}..."
+ },
+ "s140:138": {
+  "src": "cd5d9f5d6c",
+  "en": "I just can't bring myself to..."
+ },
+ "s140:139": {
+  "src": "f253780465",
+  "en": "I was waiting outside the camp for {c23.k29} to come back."
+ },
+ "s140:140": {
+  "src": "a7e09681a7",
+  "en": "I'm looking for {c23.k29}--"
+ },
+ "s140:141": {
+  "src": "f55e9280d3",
+  "en": "Where do you mean to look?"
+ },
+ "s140:142": {
+  "src": "7f30be29d0",
+  "en": "If he were anywhere that we could go and look... {c23.k29} would come back by himself..."
+ },
+ "s140:143": {
+  "src": "8cee50c64c",
+  "en": "{c18}All that we can do is wait for {c23.k29} to come back... That's all..."
+ },
+ "s140:144": {
+  "src": "1119a290b8",
+  "en": "... ...Maybe... you're right."
+ },
+ "s140:145": {
+  "src": "d012f61795",
+  "en": "I suppose I really should... take you back to the camp, with that wound."
+ },
+ "s140:146": {
+  "src": "6d6c8d5938",
+  "en": "--I'm not going back..."
+ },
+ "s140:147": {
+  "src": "a435300729",
+  "en": "I know you're not."
+ },
+ "s140:148": {
+  "src": "85a0dc8b5c",
+  "en": "There's no way you could stand to just wait inside the camp..."
+ },
+ "s140:149": {
+  "src": "008a85f60a",
+  "en": "But... you're badly wounded."
+ },
+ "s140:150": {
+  "src": "550b7201c9",
+  "en": "If anything happens, I'll take you back. So stay close to me..."
+ },
+ "s140:151": {
+  "src": "a6825cfb6a",
+  "en": "... ...Okay."
+ },
+ "s140:152": {
+  "src": "d2b5ee6dbb",
+  "en": "..."
+ },
+ "s140:153": {
+  "src": "d2b5ee6dbb",
+  "en": "..."
+ },
+ "s140:154": {
+  "src": "a0d479c107",
+  "en": "If..."
+ },
+ "s140:155": {
+  "src": "4afc8ad73f",
+  "en": "If?"
+ },
+ "s140:156": {
+  "src": "b050e21c88",
+  "en": "If... {c23.k29} doesn't come back... blame me."
+ },
+ "s140:157": {
+  "src": "d620bd9e04",
+  "en": "Blame me... for losing {c23.k29}... for losing this battle... Blame me--"
+ },
+ "s140:158": {
+  "src": "acc2422421",
+  "en": "{c23.k23}... You think that {c23.k29}... is your responsibility...?"
+ },
+ "s140:159": {
+  "src": "e5c466b4f3",
+  "en": "If I... If only I'd... done things right..."
+ },
+ "s140:160": {
+  "src": "30379f4acf",
+  "en": "{c23.k29} wouldn't have had to put himself in danger all alone..."
+ },
+ "s140:161": {
+  "src": "cabd09eee1",
+  "en": "He wouldn't have had to be... sacrificed..."
+ },
+ "s140:162": {
+  "src": "13ee8856a3",
+  "en": "--I'm sorry. You're right..."
+ },
+ "s140:163": {
+  "src": "240b2352f4",
+  "en": "If only we weren't at war with the {w244}..."
+ },
+ "s140:164": {
+  "src": "37b7bbe7e8",
+  "en": "I would never have lost {c23.k29}..."
+ },
+ "s140:165": {
+  "src": "8458f40352",
+  "en": "You can't just... You can't just decide that {c23.k29} isn't coming back!"
+ },
+ "s140:166": {
+  "src": "2702b2a563",
+  "en": "...I'm sorry."
+ },
+ "s140:167": {
+  "src": "8c6429b6bc",
+  "en": "Because I don't want to admit that {c23.k29} isn't coming back, either!!"
+ },
+ "s140:168": {
+  "src": "e07befab03",
+  "en": "(--! Just now... I...)"
+ },
+ "s140:169": {
+  "src": "77efd339f0",
+  "en": "(That {c23.k29} is... never... coming back...)"
+ },
+ "s140:170": {
+  "src": "d08b23025e",
+  "en": "...I'm sorry. It's better if we don't say anything more... either of us."
+ },
+ "s140:171": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s140:172": {
+  "src": "d27604fa9c",
+  "en": "It'll be dawn... soon."
+ },
+ "s140:173": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s140:174": {
+  "src": "127961079d",
+  "en": "The night ended... and even when morning came, {c23.k29} didn't come back."
+ },
+ "s140:175": {
+  "src": "1bcad66662",
+  "en": "Unlike the history of our world, the battle of {w53} ended in defeat for the {w245}."
+ },
+ "s140:176": {
+  "src": "5561ba50e4",
+  "en": "I'd left something behind in {w53} that I never should have lost..."
+ },
+ "s140:177": {
+  "src": "af383356ed",
+  "en": "With that feeling of loss in our hearts, we went back to {w46} with the {w245} army."
+ }
+}

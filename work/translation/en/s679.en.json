@@ -1,0 +1,518 @@
+{
+ "s679:0": {
+  "src": "311dadd42d",
+  "en": "Hello, miss. Who are you looking for?"
+ },
+ "s679:1": {
+  "src": "fb70a5d450",
+  "en": "Won't you tell me, if you like?"
+ },
+ "s679:2": {
+  "src": "98469b4a68",
+  "en": "{c23.k24}..."
+ },
+ "s679:3": {
+  "src": "72ee564fd9",
+  "en": "You couldn't mistake me for anyone else."
+ },
+ "s679:4": {
+  "src": "b75da7ccf1",
+  "en": "There's no way that there's another man as good as me."
+ },
+ "s679:5": {
+  "src": "aff6657143",
+  "en": "I came to see you. Did I keep you waiting?"
+ },
+ "s679:6": {
+  "src": "4186de670d",
+  "en": "Since I found a way to come to her world, I've visited it a number of times."
+ },
+ "s679:7": {
+  "src": "a23aa97f7d",
+  "en": "However often I come, it's a strange place that stirs my interest."
+ },
+ "s679:8": {
+  "src": "285bcda5d7",
+  "en": "I can see why she was always so surprised by things when she was in my world."
+ },
+ "s679:9": {
+  "src": "d5d28d1b06",
+  "en": "There are a lot of handy things, too, and I can see why it'd be hard to leave."
+ },
+ "s679:10": {
+  "src": "c31c4acd83",
+  "en": "But I can't afford to give up that easily, either."
+ },
+ "s679:11": {
+  "src": "5239b7030f",
+  "en": "Until my beloved tells me that she'll come to Kumano..."
+ },
+ "s679:12": {
+  "src": "27c4d2bf7d",
+  "en": "it's important to come and see her face like this when I have time, too, right?"
+ },
+ "s679:13": {
+  "src": "7042801e48",
+  "en": "Now, what's she up to today, I wonder?"
+ },
+ "s679:14": {
+  "src": "7748f113c3",
+  "en": "{c36}(This chime thing's handy, too. You don't need a guard at the gate.)"
+ },
+ "s679:15": {
+  "src": "a6b419c258",
+  "en": "{c36}(Maybe we should have one in {w254}, too.)"
+ },
+ "s679:16": {
+  "src": "6fdb0d7a3f",
+  "en": "...Coming. Who is it?"
+ },
+ "s679:17": {
+  "src": "90d855e7a0",
+  "en": "Hey, good morning, my princess. I came to see how you are."
+ },
+ "s679:18": {
+  "src": "d03aa09a6b",
+  "en": "Will you open the door for me?"
+ },
+ "s679:19": {
+  "src": "011129eee6",
+  "en": "H-Hinoe? Sorry, I've got my hands full right now."
+ },
+ "s679:20": {
+  "src": "543548f631",
+  "en": "Hm? I see... What a pity. I came at a bad time."
+ },
+ "s679:21": {
+  "src": "6affeef1ea",
+  "en": "...What should I do? I know. I'll unlock the door, so come in."
+ },
+ "s679:22": {
+  "src": "4d1ef43e38",
+  "en": "Really? Then I won't hold back."
+ },
+ "s679:23": {
+  "src": "735b4e0d54",
+  "en": "You were in the kitchen? Something smells awfully sweet."
+ },
+ "s679:24": {
+  "src": "323c9c3ba4",
+  "en": "I'm sorry. I'm busy, so I can't really look after you..."
+ },
+ "s679:25": {
+  "src": "0c5e71954e",
+  "en": "It's all right. I'll just make myself at home."
+ },
+ "s679:26": {
+  "src": "6e91166467",
+  "en": "But I came to ask you to go out and have fun. Is that impossible, from the look of it?"
+ },
+ "s679:27": {
+  "src": "50206faf06",
+  "en": "Yeah, right now's a bit--"
+ },
+ "s679:28": {
+  "src": "cccfe4bb78",
+  "en": "Oh, I have to take the butter out before it gets hard."
+ },
+ "s679:29": {
+  "src": "52825587d9",
+  "en": "{c36}(Hmm... It might really be impossible to go out today.)"
+ },
+ "s679:30": {
+  "src": "dae280e161",
+  "en": "Well, never mind. I'll just watch you standing in the kitchen."
+ },
+ "s679:31": {
+  "src": "73bcb4c6e9",
+  "en": "{c36}(That's what I said, but... to be honest, it's boring just to watch.)"
+ },
+ "s679:32": {
+  "src": "b9a103dfc7",
+  "en": "Is there anything that I can help you with?"
+ },
+ "s679:33": {
+  "src": "1186727956",
+  "en": "Huh? No, it's fine."
+ },
+ "s679:34": {
+  "src": "9ac5ca3c3e",
+  "en": "Don't hold back. I'll do anything, if it's for my princess."
+ },
+ "s679:35": {
+  "src": "38a1d8f1aa",
+  "en": "You just have to whip what's in that bowl, right?"
+ },
+ "s679:36": {
+  "src": "1af5269838",
+  "en": "Let me have it, and in no time--"
+ },
+ "s679:37": {
+  "src": "56f469217c",
+  "en": "Whoa! It's really all right."
+ },
+ "s679:38": {
+  "src": "e9d330f1f8",
+  "en": "You mustn't help me, {c23.k24}."
+ },
+ "s679:39": {
+  "src": "612f6299e0",
+  "en": "Hm?"
+ },
+ "s679:40": {
+  "src": "48ec71c991",
+  "en": "It's nothing! Go and relax in the living room."
+ },
+ "s679:41": {
+  "src": "098a9e843f",
+  "en": "...Got it. It looks like I'm in the way. I'll come back later."
+ },
+ "s679:42": {
+  "src": "4003c39f90",
+  "en": "It can't be helped. I'm the one who came all of a sudden, so I'll back off quietly."
+ },
+ "s679:43": {
+  "src": "3dc68239fd",
+  "en": "But she's really putting her heart into it."
+ },
+ "s679:44": {
+  "src": "697d59fbda",
+  "en": "It bothers me that she doesn't want me to help, though..."
+ },
+ "s679:45": {
+  "src": "80e91d1a00",
+  "en": "Shall I take her up on it, and have a nap in the hall?"
+ },
+ "s679:46": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s679:47": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s679:48": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s679:49": {
+  "src": "06827c73cb",
+  "en": "Hm? What's that? Something smells good..."
+ },
+ "s679:50": {
+  "src": "ccc232587a",
+  "en": "Oh, are you awake?"
+ },
+ "s679:51": {
+  "src": "1afe42d322",
+  "en": "I can't sleep when something smells this good."
+ },
+ "s679:52": {
+  "src": "15f377fe8d",
+  "en": "Hehe, it'll be done in a little while."
+ },
+ "s679:53": {
+  "src": "56148c38ff",
+  "en": "It seems to be going well."
+ },
+ "s679:54": {
+  "src": "7f38f0490e",
+  "en": "This time, I looked everything up, and got it all ready."
+ },
+ "s679:55": {
+  "src": "71fc5a8978",
+  "en": "It's an orange peel chiffon cake. It'll definitely be good."
+ },
+ "s679:56": {
+  "src": "5cfdf30b4d",
+  "en": "Huh..."
+ },
+ "s679:57": {
+  "src": "3f6e6980ed",
+  "en": "Now, while the cake's baking, I melt the chocolate."
+ },
+ "s679:58": {
+  "src": "4f6fda7bb1",
+  "en": "I put it in heatproof glass, and put it in the microwave..."
+ },
+ "s679:59": {
+  "src": "0c4be668e5",
+  "en": "There--"
+ },
+ "s679:60": {
+  "src": "ed73a67dee",
+  "en": "Aah!"
+ },
+ "s679:61": {
+  "src": "a987bff4f7",
+  "en": "...? What's wrong?"
+ },
+ "s679:62": {
+  "src": "43a3a0cc2d",
+  "en": "It got so dark all of a sudden. What kind of trick is this?"
+ },
+ "s679:63": {
+  "src": "252adbc34c",
+  "en": "The breaker tripped!"
+ },
+ "s679:64": {
+  "src": "57c90a2c25",
+  "en": "{c23.k24}, push up that lever! Right above the door!"
+ },
+ "s679:65": {
+  "src": "21d79559b2",
+  "en": "Right above the door... Oh, this?"
+ },
+ "s679:66": {
+  "src": "9c11a5154c",
+  "en": "Yeah, the light's back on. That's a relief."
+ },
+ "s679:67": {
+  "src": "44ff507d95",
+  "en": "Yeah..."
+ },
+ "s679:68": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s679:69": {
+  "src": "ddd2804710",
+  "en": "...It'll be all right, won't it? The oven's still hot inside, too..."
+ },
+ "s679:70": {
+  "src": "e208fc93fe",
+  "en": "It wouldn't go wrong that quickly..."
+ },
+ "s679:71": {
+  "src": "14d1c90f9d",
+  "en": "Aah... It didn't rise all the way after all... It's gone hard."
+ },
+ "s679:72": {
+  "src": "7c810a0b12",
+  "en": "Don't look so down. Even if it's a little hard, it looks good enough to eat."
+ },
+ "s679:73": {
+  "src": "4bb7f8b604",
+  "en": "Thank you... for comforting me."
+ },
+ "s679:74": {
+  "src": "05183bd57a",
+  "en": "But... I really wanted to make something good today."
+ },
+ "s679:75": {
+  "src": "fc56a603ee",
+  "en": "It wasn't just the microwave and the oven..."
+ },
+ "s679:76": {
+  "src": "2c88d78cfa",
+  "en": "I used all sorts of other electric things at the same time, too, so it's my fault, but..."
+ },
+ "s679:77": {
+  "src": "aaf73c49bf",
+  "en": "Don't be so down. If you don't like it, you can just make another, right?"
+ },
+ "s679:78": {
+  "src": "462cedcb7d",
+  "en": "You mean, make one more?"
+ },
+ "s679:79": {
+  "src": "946c8f1da1",
+  "en": "You aren't satisfied with how this came out, are you?"
+ },
+ "s679:80": {
+  "src": "18b560ff93",
+  "en": "You won't feel right as long as you regret it."
+ },
+ "s679:81": {
+  "src": "01885b3c26",
+  "en": "Even if that \"chiffon cake\" thing's impossible..."
+ },
+ "s679:82": {
+  "src": "f74ae22bb8",
+  "en": "how about you make something now that you're satisfied with?"
+ },
+ "s679:83": {
+  "src": "2d27ab589a",
+  "en": "Now...?"
+ },
+ "s679:84": {
+  "src": "0fd5a1b953",
+  "en": "That's right. It isn't as if the whole kitchen were ruined."
+ },
+ "s679:85": {
+  "src": "fb94dfc285",
+  "en": "You can do it over as many times as you like."
+ },
+ "s679:86": {
+  "src": "fc059bc1ae",
+  "en": "You've got me with you. Let's keep trying until it works."
+ },
+ "s679:87": {
+  "src": "dbf018590e",
+  "en": "I see..."
+ },
+ "s679:88": {
+  "src": "4b19a0ba1d",
+  "en": "Yeah, you're right. {c23.k24}, thank you!"
+ },
+ "s679:89": {
+  "src": "5f9b6feea7",
+  "en": "I'll try making it again."
+ },
+ "s679:90": {
+  "src": "415209fca6",
+  "en": "Yeah, that smile suits you much better."
+ },
+ "s679:91": {
+  "src": "2208e9a610",
+  "en": "Now, what do we start with?"
+ },
+ "s679:92": {
+  "src": "54aca1ad0e",
+  "en": "At this rate, we really might spend the whole day making sweets, but..."
+ },
+ "s679:93": {
+  "src": "fe1342fefe",
+  "en": "it isn't bad to see her cheer up again, either."
+ },
+ "s679:94": {
+  "src": "4faab8ce93",
+  "en": "And this time, she didn't tell me \"no\" when I tried to help."
+ },
+ "s679:95": {
+  "src": "57473d65b3",
+  "en": "This time, for sure..."
+ },
+ "s679:96": {
+  "src": "bad11a1e39",
+  "en": "I did it! It worked!"
+ },
+ "s679:97": {
+  "src": "506fb70757",
+  "en": "Oh, what cute sweets."
+ },
+ "s679:98": {
+  "src": "e67bf4b6fc",
+  "en": "I didn't have what I need for a chiffon cake anymore, so..."
+ },
+ "s679:99": {
+  "src": "db8d9929f9",
+  "en": "I made muffins with the egg yolks that were left over from the cake."
+ },
+ "s679:100": {
+  "src": "6b17cc731f",
+  "en": "They may be a bit plain compared to the cake, but..."
+ },
+ "s679:101": {
+  "src": "a33a2aef4a",
+  "en": "No, they look plenty good. Now, I'll have one..."
+ },
+ "s679:102": {
+  "src": "450d54ce5a",
+  "en": "Wait!"
+ },
+ "s679:103": {
+  "src": "099228cf66",
+  "en": "What is it?"
+ },
+ "s679:104": {
+  "src": "0fb6830368",
+  "en": "{c36}(I never thought that she'd make me wait, now of all times.)"
+ },
+ "s679:105": {
+  "src": "300cb03a66",
+  "en": "{c36}(I was sure that she'd made them for me, but...)"
+ },
+ "s679:106": {
+  "src": "bf64a5fa8c",
+  "en": "...Wait just a little, until I've put the chocolate on."
+ },
+ "s679:107": {
+  "src": "f5e1e2f9a1",
+  "en": "Here you go. Happy birthday, and happy Valentine's Day, too."
+ },
+ "s679:108": {
+  "src": "e55bc8182b",
+  "en": "Valentine's Day?"
+ },
+ "s679:109": {
+  "src": "732ab725e5",
+  "en": "Yeah. It's a festival in my world..."
+ },
+ "s679:110": {
+  "src": "a579901df5",
+  "en": "It's the day when you give chocolate to a man that you love."
+ },
+ "s679:111": {
+  "src": "f161e3e1d7",
+  "en": "It's really in February, so it's long over, but..."
+ },
+ "s679:112": {
+  "src": "d92a57a909",
+  "en": "around Valentine's Day, I thought that I might never see you again."
+ },
+ "s679:113": {
+  "src": "8fa9fc67d0",
+  "en": "{c23.k21}... So that's why you worked so hard to make it?"
+ },
+ "s679:114": {
+  "src": "1e8543b9e5",
+  "en": "...No."
+ },
+ "s679:115": {
+  "src": "11e026ef61",
+  "en": "You didn't want to fail?"
+ },
+ "s679:116": {
+  "src": "fe5a122007",
+  "en": "Is it strange, I wonder...? That I got so worked up about it."
+ },
+ "s679:117": {
+  "src": "32907aea4b",
+  "en": "No way. I couldn't be happier, as a man."
+ },
+ "s679:118": {
+  "src": "0d9bf1ddc5",
+  "en": "But if that's so, I want one more finishing touch."
+ },
+ "s679:119": {
+  "src": "45cba3409a",
+  "en": "A finishing touch?"
+ },
+ "s679:120": {
+  "src": "7e4c702f01",
+  "en": "To make these sweets taste extra sweet."
+ },
+ "s679:121": {
+  "src": "7eda9b89ea",
+  "en": "Since I have the chance, feed me with your own hands."
+ },
+ "s679:122": {
+  "src": "14c6e57b7d",
+  "en": "Whaaat?!"
+ },
+ "s679:123": {
+  "src": "5c976591bc",
+  "en": "Why not? It's my \"birthday,\" right?"
+ },
+ "s679:124": {
+  "src": "b3dfa658ea",
+  "en": "And I think that I've been awfully good all day today, too."
+ },
+ "s679:125": {
+  "src": "63092655ad",
+  "en": "What am I to do with you...? It's special, just for today."
+ },
+ "s679:126": {
+  "src": "132b6a2c23",
+  "en": "Hehe, you're kind. It'd be the best if it were my birthday every day."
+ },
+ "s679:127": {
+  "src": "e8504ae76a",
+  "en": "{c21}, until you say that you'll come to me, I'll be coming here, time and time again."
+ },
+ "s679:128": {
+  "src": "ce8b97d5ec",
+  "en": "But if it feels like this... then maybe that isn't bad, either."
+ }
+}

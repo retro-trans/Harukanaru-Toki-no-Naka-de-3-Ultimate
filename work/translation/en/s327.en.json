@@ -1,0 +1,238 @@
+{
+ "s327:0": {
+  "src": "53ff828746",
+  "en": "Can't we get by without fighting the {w244}?"
+ },
+ "s327:1": {
+  "src": "8aa3b75829",
+  "en": "Can't we call {c23.k22} over to the {w245}?"
+ },
+ "s327:2": {
+  "src": "e96cdcebf3",
+  "en": "I can't believe that {c23.k22} was with the {w244}..."
+ },
+ "s327:3": {
+  "src": "d3c2a3f873",
+  "en": "You're his brother, aren't you?! Didn't he tell you?"
+ },
+ "s327:4": {
+  "src": "0f9c9e68fe",
+  "en": "He never told me anything. Of course he didn't."
+ },
+ "s327:5": {
+  "src": "c6fd501e5f",
+  "en": "{c23.k22} always decides things by himself, and never talks to us about it."
+ },
+ "s327:6": {
+  "src": "30864e1613",
+  "en": "But-- something as important as this... Why...?!"
+ },
+ "s327:7": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s327:8": {
+  "src": "9729b458cb",
+  "en": "{c23.k22}... Did {w249} know that we were with the {w245}?"
+ },
+ "s327:9": {
+  "src": "35ec3438a3",
+  "en": "Did he know, and--"
+ },
+ "s327:10": {
+  "src": "2561b64417",
+  "en": "Are you trying to say that he tricked us? He'd never do that."
+ },
+ "s327:11": {
+  "src": "fbdb0c04d0",
+  "en": "That's right, {c23.k23}. If he'd known, he couldn't have... traveled with us."
+ },
+ "s327:12": {
+  "src": "5a04bb6eed",
+  "en": "{c23.k22} was surprised, too."
+ },
+ "s327:13": {
+  "src": "a3b4e5567a",
+  "en": "I guess he only just found out, too."
+ },
+ "s327:14": {
+  "src": "8913b548f8",
+  "en": "{c23.k31}... If the {w480}-- are split between two enemies... what will happen?"
+ },
+ "s327:15": {
+  "src": "c543ddc219",
+  "en": "I do not know. The {w480} are the ones who protect {c23.k21}."
+ },
+ "s327:16": {
+  "src": "3bfb47c6d5",
+  "en": "I always thought that it was so."
+ },
+ "s327:17": {
+  "src": "70fedc48f0",
+  "en": "{c18}But the {w480} are people, too. People follow their own will."
+ },
+ "s327:18": {
+  "src": "ce191f90a0",
+  "en": "{c19}If {c23.k22} is resolved, and wishes for it, the {w480} will be-- lacking."
+ },
+ "s327:19": {
+  "src": "312fe3190d",
+  "en": "Wait, everyone. Please don't talk about that now. I mean..."
+ },
+ "s327:20": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s327:21": {
+  "src": "879630b683",
+  "en": "...{c23.k21}..."
+ },
+ "s327:22": {
+  "src": "282fbfa029",
+  "en": "We swore together... that we'd end the war..."
+ },
+ "s327:23": {
+  "src": "db9ad0d280",
+  "en": "If we beat the {w244}... if we strike down {w249}... the war will end..."
+ },
+ "s327:24": {
+  "src": "dbeadedd46",
+  "en": "I said that we'd strike down {w249}... What a stupid thing to say..."
+ },
+ "s327:25": {
+  "src": "2e1ec8525a",
+  "en": "{c23.k21}. Excuse me for coming so late at night."
+ },
+ "s327:26": {
+  "src": "a54ba47641",
+  "en": "{c23.k25}..."
+ },
+ "s327:27": {
+  "src": "9851e6c11b",
+  "en": "I thought that there might be something you want to ask me by now."
+ },
+ "s327:28": {
+  "src": "59a481b52c",
+  "en": "If I'm in the way, please send me off."
+ },
+ "s327:29": {
+  "src": "f7f2688cf7",
+  "en": "I... What I want to ask is..."
+ },
+ "s327:30": {
+  "src": "551e0a31a8",
+  "en": "They say that there are no two suns in the heavens. Two emperors can't stand side by side in one land."
+ },
+ "s327:31": {
+  "src": "742ae56bb7",
+  "en": "It's the same with the {w245} and the {w244}. War breaks out, so that they'll surely become one."
+ },
+ "s327:32": {
+  "src": "dc8fcd24ec",
+  "en": "That's the way of this land. I'm afraid that it's hard to stop."
+ },
+ "s327:33": {
+  "src": "9aef41d642",
+  "en": "Then... can't we call {c23.k22} over to the {w245}?"
+ },
+ "s327:34": {
+  "src": "daa1c9b0b6",
+  "en": "It might have been possible, if only he weren't {w249}."
+ },
+ "s327:35": {
+  "src": "5b1ed9c819",
+  "en": "{w249} is the bitter enemy of the {w245}. Anyone else, perhaps, but {w249} alone--"
+ },
+ "s327:36": {
+  "src": "14ceec523b",
+  "en": "Whether he surrenders, or changes sides, {c23.k34} will never forgive him."
+ },
+ "s327:37": {
+  "src": "daa1c9b0b6",
+  "en": "It might have been possible, if only he weren't {w249}."
+ },
+ "s327:38": {
+  "src": "5b1ed9c819",
+  "en": "{w249} is the bitter enemy of the {w245}. Anyone else, perhaps, but {w249} alone--"
+ },
+ "s327:39": {
+  "src": "14ceec523b",
+  "en": "Whether he surrenders, or changes sides, {c23.k34} will never forgive him."
+ },
+ "s327:40": {
+  "src": "1b4c03613c",
+  "en": "Then... Can't we get by without fighting the {w244}?"
+ },
+ "s327:41": {
+  "src": "551e0a31a8",
+  "en": "They say that there are no two suns in the heavens. Two emperors can't stand side by side in one land."
+ },
+ "s327:42": {
+  "src": "742ae56bb7",
+  "en": "It's the same with the {w245} and the {w244}. War breaks out, so that they'll surely become one."
+ },
+ "s327:43": {
+  "src": "95f6fcaccc",
+  "en": "That's the way of this land. I'm afraid that it's... hard to stop."
+ },
+ "s327:44": {
+  "src": "921b545b6a",
+  "en": "There's... no way at all... to avoid fighting {c23.k22}...?"
+ },
+ "s327:45": {
+  "src": "354fd9a910",
+  "en": "That can't be! I can't fight for a reason like that. I don't want to fight!"
+ },
+ "s327:46": {
+  "src": "a57e7b28df",
+  "en": "...I wish that I could make it turn out as you want, but..."
+ },
+ "s327:47": {
+  "src": "9f52634f56",
+  "en": "this is reality. You can't turn your eyes away from it, and go forward."
+ },
+ "s327:48": {
+  "src": "b39dd96076",
+  "en": "You aren't someone who'd stop in a place like this. I believe that."
+ },
+ "s327:49": {
+  "src": "5edf0d8b65",
+  "en": "{c23.k22}..."
+ },
+ "s327:50": {
+  "src": "75ecce7eb9",
+  "en": "Why are you with the {w244}? Why didn't you say anything until now?"
+ },
+ "s327:51": {
+  "src": "9fa65358ad",
+  "en": "Why...? {c23.k22}, what are you... fighting for...?"
+ },
+ "s327:52": {
+  "src": "98165919da",
+  "en": "I want to know how {c23.k22} feels... I want to see him, and ask him..."
+ },
+ "s327:53": {
+  "src": "29a4d627f7",
+  "en": "I can't... be his enemy-- when I don't know anything."
+ },
+ "s327:54": {
+  "src": "5eee1fc450",
+  "en": "I... want to see him."
+ },
+ "s327:55": {
+  "src": "bf2c8a6d9c",
+  "en": "I can't leave it like this--"
+ },
+ "s327:56": {
+  "src": "a3b8a05508",
+  "en": "I don't know where to go, or where the {w244} camp is, but..."
+ },
+ "s327:57": {
+  "src": "278ca6f68d",
+  "en": "--I want to see him."
+ },
+ "s327:58": {
+  "src": "66d10ad42c",
+  "en": "...I want to go... to that place..."
+ }
+}

@@ -1,0 +1,1370 @@
+{
+ "s633:0": {
+  "src": "ab59740170",
+  "en": "{c23.k32}, do you believe the story about Dakiniten?"
+ },
+ "s633:1": {
+  "src": "642cc4082e",
+  "en": "Can we really win, as long as we have this {w539}?"
+ },
+ "s633:2": {
+  "src": "90c466bc75",
+  "en": "But I don't think that we can win so easily..."
+ },
+ "s633:3": {
+  "src": "b21bdf077f",
+  "en": "I'm sorry. I can't give you the scale."
+ },
+ "s633:4": {
+  "src": "4905f6f40a",
+  "en": "What will you use it for?"
+ },
+ "s633:5": {
+  "src": "cb2bbcf0e2",
+  "en": "I believed in you, and yet...! I don't need your help."
+ },
+ "s633:6": {
+  "src": "9229d76800",
+  "en": "Why do you treat me... just the same as before?"
+ },
+ "s633:7": {
+  "src": "def480142a",
+  "en": "You haven't... really betrayed me, have you?"
+ },
+ "s633:8": {
+  "src": "cc95164d9a",
+  "en": "Please, stop it... I'll give you the scale."
+ },
+ "s633:9": {
+  "src": "9d3f59af21",
+  "en": "You were everyone's comrade, too, weren't you?!"
+ },
+ "s633:10": {
+  "src": "e04a5bc3c6",
+  "en": "I'm sure that everyone's all right."
+ },
+ "s633:11": {
+  "src": "6249dd7d95",
+  "en": "This is no time to be doing things like that, is it?"
+ },
+ "s633:12": {
+  "src": "a693c81b34",
+  "en": "If only I had the power to fight..."
+ },
+ "s633:13": {
+  "src": "4f0317125c",
+  "en": "I believed in you, {c23.k32}, and yet..."
+ },
+ "s633:14": {
+  "src": "f6482b41b2",
+  "en": "I'm sure that everyone's worried, too."
+ },
+ "s633:15": {
+  "src": "083c212102",
+  "en": "You don't even understand why I'm sad..."
+ },
+ "s633:16": {
+  "src": "4202acc4ed",
+  "en": "Why don't you understand?"
+ },
+ "s633:17": {
+  "src": "52c1cfa160",
+  "en": "Let me go back to everyone..."
+ },
+ "s633:18": {
+  "src": "997bb82004",
+  "en": "I thought that it was a big building even while they were putting it up, but..."
+ },
+ "s633:19": {
+  "src": "1fe5a9d657",
+  "en": "now that it's finished, it's even bigger. How many stories does it have, I wonder?"
+ },
+ "s633:20": {
+  "src": "2a409e4652",
+  "en": "If it is to your liking, I could ask for nothing more."
+ },
+ "s633:21": {
+  "src": "69f034694d",
+  "en": "Would you like to go up?"
+ },
+ "s633:22": {
+  "src": "79f21b1bc2",
+  "en": "Huh? Is that all right?"
+ },
+ "s633:23": {
+  "src": "973774e060",
+  "en": "It is finished now, so there is no more danger of accidents."
+ },
+ "s633:24": {
+  "src": "4cc546b1ac",
+  "en": "Then let's go up."
+ },
+ "s633:25": {
+  "src": "997d65706a",
+  "en": "I-It's high... I'm too scared to go near the railing..."
+ },
+ "s633:26": {
+  "src": "a003a5b3b6",
+  "en": "It must have been hard to build such a tall building."
+ },
+ "s633:27": {
+  "src": "a5872395fd",
+  "en": "And in such a short time, too... I can't believe it."
+ },
+ "s633:28": {
+  "src": "23552729cf",
+  "en": "They say that this {w539} is needed for the war with {w47}."
+ },
+ "s633:29": {
+  "src": "d9601aed17",
+  "en": "That is why the work was hurried, and brought to completion."
+ },
+ "s633:30": {
+  "src": "810b06b4bc",
+  "en": "Come to think of it, {c23.k43} said something like that before."
+ },
+ "s633:31": {
+  "src": "43ea700547",
+  "en": "But how would you use this {w539} in a war, I wonder?"
+ },
+ "s633:32": {
+  "src": "c4c0e5d74f",
+  "en": "It doesn't look like a watchtower..."
+ },
+ "s633:33": {
+  "src": "2f2b4a7df8",
+  "en": "They say that it has the power to seal the power of Dakiniten, who protects {w47}."
+ },
+ "s633:34": {
+  "src": "93cd67472e",
+  "en": "Dakiniten..."
+ },
+ "s633:35": {
+  "src": "c5645b3e58",
+  "en": "Yes. Dakiniten is the name of the god who protects {c23.k34}."
+ },
+ "s633:36": {
+  "src": "c2e766ce1c",
+  "en": "When {c23.k34} was defeated at {w398}, and yet escaped to {w703}, it was by that protection, too."
+ },
+ "s633:37": {
+  "src": "3f4c000aaf",
+  "en": "{c23.k43} believes that Dakiniten itself is the threat."
+ },
+ "s633:38": {
+  "src": "ea7669c333",
+  "en": "That it was Dakiniten who helped {c23.k34}, from the shadows, to gain the rank and power that he has now."
+ },
+ "s633:39": {
+  "src": "0f1d6c8a74",
+  "en": "So {c23.k43} has been getting ready to stand against Dakiniten."
+ },
+ "s633:40": {
+  "src": "8446b49517",
+  "en": "Yes. {c23.k21}, can you not believe it?"
+ },
+ "s633:41": {
+  "src": "fd48a7c2d6",
+  "en": "For me... it isn't about believing it. I know it."
+ },
+ "s633:42": {
+  "src": "f97f9784d7",
+  "en": "But that {c23.k34} is protected by a god from another world is a pretty wild story, isn't it?"
+ },
+ "s633:43": {
+  "src": "3d4f92acf9",
+  "en": "Can you believe it so easily, when you've only heard about it?"
+ },
+ "s633:44": {
+  "src": "ae470a2d44",
+  "en": "--That is..."
+ },
+ "s633:46": {
+  "src": "138e7c3954",
+  "en": "It is painful, is it not? Do forget... all of it..."
+ },
+ "s633:47": {
+  "src": "982acca6f0",
+  "en": "Dakiniten... I have..."
+ },
+ "s633:48": {
+  "src": "285a77f59d",
+  "en": "{c18}...No... ...You are wrong. I do not know anything."
+ },
+ "s633:49": {
+  "src": "7bfc7a57e9",
+  "en": "{c23.k43} is the one who said it."
+ },
+ "s633:50": {
+  "src": "c4668c09e3",
+  "en": "Yes. I believe it to be so."
+ },
+ "s633:51": {
+  "src": "5bcad65c14",
+  "en": "Because {c23.k43} says so."
+ },
+ "s633:52": {
+  "src": "783a780fc0",
+  "en": "I believe that {c23.k21} cannot help but be uneasy."
+ },
+ "s633:53": {
+  "src": "54b6286a29",
+  "en": "But will you not believe in what {c23.k43} does?"
+ },
+ "s633:54": {
+  "src": "203c523333",
+  "en": "{c23.k43} has been devising the means to win."
+ },
+ "s633:55": {
+  "src": "f209c2ab1a",
+  "en": "You trust {c23.k43}, don't you?"
+ },
+ "s633:56": {
+  "src": "07bdef7ded",
+  "en": "{c23.k43} is my master."
+ },
+ "s633:57": {
+  "src": "2a48d21eb3",
+  "en": "Haah... Your master... huh?"
+ },
+ "s633:58": {
+  "src": "b15d22fd5f",
+  "en": "It may be impossible for you to trust all the words of a servant who speaks of his master, but"
+ },
+ "s633:59": {
+  "src": "6948e088bd",
+  "en": "{c23.k43} spent a long time looking into things to prepare for this war."
+ },
+ "s633:60": {
+  "src": "6ad613a715",
+  "en": "Into a way to protect {w395} from {w47}."
+ },
+ "s633:61": {
+  "src": "8ffc9ccb3b",
+  "en": "The Fujiwara of {w395} did not join the war between the Genji and the Heike, and only looked on..."
+ },
+ "s633:62": {
+  "src": "fa01e74144",
+  "en": "not only to build up the strength of the land, but also to look into {w47}."
+ },
+ "s633:63": {
+  "src": "393cabd55c",
+  "en": "So he was looking into {w47} during the war with the {w244}."
+ },
+ "s633:64": {
+  "src": "16fc49685b",
+  "en": "Long ago, the {w245} took a hand in a civil war that broke out here in {w395}."
+ },
+ "s633:65": {
+  "src": "2553cbeba5",
+  "en": "They say that the {w245} had a god's protection then, too."
+ },
+ "s633:66": {
+  "src": "6b1dee22e4",
+  "en": "And {w395} was defeated by a power beyond human understanding."
+ },
+ "s633:67": {
+  "src": "b93ccc6bc5",
+  "en": "If we are to make war with the {w245}, there is no other way but to seal Dakiniten."
+ },
+ "s633:68": {
+  "src": "f4f532999e",
+  "en": "That is what {c23.k43} thought, and so he ordered the {w539} to be built."
+ },
+ "s633:69": {
+  "src": "305c902d72",
+  "en": "I see... So he looked into all sorts of things, and thought of a way, and built this {w539}."
+ },
+ "s633:70": {
+  "src": "855f76f69c",
+  "en": "When I hear you talk about it, {c23.k32}, I start to feel like we could win this war."
+ },
+ "s633:71": {
+  "src": "b32bba0554",
+  "en": "You are too kind."
+ },
+ "s633:72": {
+  "src": "b37aa4d3b8",
+  "en": "Then, so that we may win the war, there is one request that I would like you to hear."
+ },
+ "s633:73": {
+  "src": "b0ddef45e1",
+  "en": "The mass of yang energy that {c23.k21} has. Will you not give it to {c23.k43}?"
+ },
+ "s633:74": {
+  "src": "801629ddd1",
+  "en": "Yang energy...? Oh, you mean {w226}?"
+ },
+ "s633:75": {
+  "src": "a78d128f79",
+  "en": "This is... something important, that someone precious to me left in my hands."
+ },
+ "s633:76": {
+  "src": "298e4abd4f",
+  "en": "...I... see..."
+ },
+ "s633:77": {
+  "src": "fe950d270d",
+  "en": "They say that he will use its yang energy to burn away the army of the {w245}."
+ },
+ "s633:78": {
+  "src": "3c0df248a3",
+  "en": "That with so strong a mass of yang energy, it is easy to burn the {w245} army to ashes."
+ },
+ "s633:79": {
+  "src": "b518f1f08b",
+  "en": "I-It's a thing that can do that?!"
+ },
+ "s633:80": {
+  "src": "7aed975db8",
+  "en": "I don't know if that story's true or not, but"
+ },
+ "s633:81": {
+  "src": "94038e6288",
+  "en": "if that's the reason, I can't give it to you."
+ },
+ "s633:82": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s633:83": {
+  "src": "31755e0848",
+  "en": "{c23.k32}, you could not persuade her after all."
+ },
+ "s633:84": {
+  "src": "2e4016436b",
+  "en": "She is a {w479} with the protection of a god. She may grant her mercy, but..."
+ },
+ "s633:85": {
+  "src": "a113a7493a",
+  "en": "she would never give up her own power because one of the common herd asked her to."
+ },
+ "s633:86": {
+  "src": "cc46dc4fa4",
+  "en": "{c23.k43}, were you listening?"
+ },
+ "s633:87": {
+  "src": "e18d745ea9",
+  "en": "I didn't mean it like that--"
+ },
+ "s633:88": {
+  "src": "96fd47e504",
+  "en": "{c23.k32}, take that mass of yang energy from {c23.k21}."
+ },
+ "s633:89": {
+  "src": "37359c15c8",
+  "en": "Yes, my lord--"
+ },
+ "s633:90": {
+  "src": "603c4342c3",
+  "en": "{c23.k21}, excuse me. Would you please stay still?"
+ },
+ "s633:91": {
+  "src": "0a5fdcfe02",
+  "en": "{c23.k32}?! Are you serious?"
+ },
+ "s633:92": {
+  "src": "a3dc040979",
+  "en": "Please do not do anything reckless. I, too, would like to do no more than hold your arms."
+ },
+ "s633:93": {
+  "src": "bac5adc45a",
+  "en": "Let go of me! If you don't let go, I'll be angry!!"
+ },
+ "s633:94": {
+  "src": "69ee508fa4",
+  "en": "Heh... It is no use, whatever you say."
+ },
+ "s633:95": {
+  "src": "1ab33fd43d",
+  "en": "{c23.k32} is a puppet that moves just as I order."
+ },
+ "s633:96": {
+  "src": "ba9679e16f",
+  "en": "Whatever my lady {w479} may say, it will not reach a thing that has no heart."
+ },
+ "s633:97": {
+  "src": "cb455623c1",
+  "en": "We were not!"
+ },
+ "s633:98": {
+  "src": "7efb23211e",
+  "en": "{c23.k32}, listen. Do you think that taking the scale from me will really protect {w528}?"
+ },
+ "s633:99": {
+  "src": "4dc5f08c85",
+  "en": "It is {c23.k43}'s order. What I think has no meaning."
+ },
+ "s633:100": {
+  "src": "6314038069",
+  "en": "Orders, orders... {c23.k44} would never allow an order like this!"
+ },
+ "s633:101": {
+  "src": "74c33cb391",
+  "en": "{c23.k44} would not allow it... Heh... Hahaha!"
+ },
+ "s633:102": {
+  "src": "402c1da3a6",
+  "en": "{c23.k43}?"
+ },
+ "s633:103": {
+  "src": "f7be83a2aa",
+  "en": "I beg your pardon. So my lady {w479} did not know it."
+ },
+ "s633:104": {
+  "src": "fa08474f01",
+  "en": "That it was {c23.k32} here who wounded {c23.k44}."
+ },
+ "s633:105": {
+  "src": "b08406109e",
+  "en": "I ordered it to kill him, and it failed. It is less useful than one would think."
+ },
+ "s633:106": {
+  "src": "f721e46dc2",
+  "en": "That it was {c23.k32} here who killed {c23.k44}."
+ },
+ "s633:107": {
+  "src": "586a97bef8",
+  "en": "...Huh? {c23.k32}--?"
+ },
+ "s633:108": {
+  "src": "5136e684d2",
+  "en": "It can't be... {c23.k32}... Is it true?"
+ },
+ "s633:109": {
+  "src": "d85cb56c5b",
+  "en": "Yes. It was {c23.k43}'s order."
+ },
+ "s633:110": {
+  "src": "bbbe2a8769",
+  "en": "No... You must know that a thing like that can't be forgiven!"
+ },
+ "s633:111": {
+  "src": "8cded7ab1b",
+  "en": "Just because it's an order... {c23.k44} is {c23.k43}'s father!!"
+ },
+ "s633:112": {
+  "src": "0d4885bcd9",
+  "en": "My master is {c23.k43}. It is not {c23.k44}."
+ },
+ "s633:113": {
+  "src": "61c2bf7eee",
+  "en": "...And because of that, you... {c23.k44}... No..."
+ },
+ "s633:114": {
+  "src": "96165815f7",
+  "en": "Lady {w479}, excuse me. I will have you hand this over."
+ },
+ "s633:115": {
+  "src": "f70448f224",
+  "en": "You made me go to such pointless trouble, saying that you would persuade her."
+ },
+ "s633:116": {
+  "src": "ba0306979f",
+  "en": "No matter. We may still have a use for {c23.k21}."
+ },
+ "s633:117": {
+  "src": "b8465bd738",
+  "en": "Take her away."
+ },
+ "s633:118": {
+  "src": "de0b9e5617",
+  "en": "Yes, my lord."
+ },
+ "s633:119": {
+  "src": "48c4f6c75c",
+  "en": "--No! Let go!! Let go of me!"
+ },
+ "s633:120": {
+  "src": "b984526523",
+  "en": "{c23.k21}, please stop. I do not want to hurt you."
+ },
+ "s633:121": {
+  "src": "327b90da61",
+  "en": "A-Again... My body, all of a sudden--"
+ },
+ "s633:122": {
+  "src": "b38f22e792",
+  "en": "(Why...? At a time like this... why don't I have any strength...?)"
+ },
+ "s633:123": {
+  "src": "d513d9e085",
+  "en": "{c23.k21}, are you all right? If it is painful, please hold on to my shoulder."
+ },
+ "s633:124": {
+  "src": "c2b218eba1",
+  "en": "{c23.k32}... You do a thing like this, and then you worry about me..."
+ },
+ "s633:125": {
+  "src": "46ce628afc",
+  "en": "Let go! I can't believe in you anymore!"
+ },
+ "s633:126": {
+  "src": "44382866b9",
+  "en": "...{c23.k21}. I cannot do that."
+ },
+ "s633:127": {
+  "src": "941e8959a6",
+  "en": "You were deceiving me, weren't you?"
+ },
+ "s633:128": {
+  "src": "83998eaeed",
+  "en": "You were only kind to me until now because {c23.k43} ordered you to!"
+ },
+ "s633:129": {
+  "src": "8e722c27ca",
+  "en": "Then... you don't have to be kind to me anymore."
+ },
+ "s633:130": {
+  "src": "d637de5dd9",
+  "en": "{c23.k21}..."
+ },
+ "s633:131": {
+  "src": "bf880b82f7",
+  "en": "The order to see that {c23.k21} wants for nothing has not been taken back yet."
+ },
+ "s633:132": {
+  "src": "7827237119",
+  "en": "Is that... the reason?"
+ },
+ "s633:133": {
+  "src": "8c58ad0e5b",
+  "en": "This is all... a lie... It's a joke, right?"
+ },
+ "s633:134": {
+  "src": "772e910810",
+  "en": "No, it is neither a lie nor a joke."
+ },
+ "s633:135": {
+  "src": "2350efd719",
+  "en": "{c23.k32}..."
+ },
+ "s633:136": {
+  "src": "e7619992cb",
+  "en": "Heh... Did you look for jokes from {c23.k32}?"
+ },
+ "s633:137": {
+  "src": "c63eb80901",
+  "en": "My lady {w479}, you expect things of the wrong man."
+ },
+ "s633:138": {
+  "src": "47ad9656f7",
+  "en": "{c23.k32}, shut {c23.k21} up in the {w531}. --With all courtesy."
+ },
+ "s633:139": {
+  "src": "d6f63de5f5",
+  "en": "Yes, my lord."
+ },
+ "s633:140": {
+  "src": "e21733e4ee",
+  "en": "I was caught at the top of the {w539}, and taken to the {w658} of the {w531}."
+ },
+ "s633:141": {
+  "src": "37cdef4ed1",
+  "en": "They had taken {c27.k349} from me, so I couldn't cross time and space."
+ },
+ "s633:142": {
+  "src": "7e569affa5",
+  "en": "They took my sword, too... but even with a sword, I didn't see any way to escape in this state."
+ },
+ "s633:143": {
+  "src": "15ebb761d9",
+  "en": "Excuse me."
+ },
+ "s633:144": {
+  "src": "0abd6e2f7c",
+  "en": "What did you come for...?"
+ },
+ "s633:145": {
+  "src": "655d3a70e7",
+  "en": "You do not look well."
+ },
+ "s633:146": {
+  "src": "a4e6063e78",
+  "en": "Is there anything that I can do for you, {c23.k21}?"
+ },
+ "s633:147": {
+  "src": "f93bccbf63",
+  "en": "There are only two things that I want you to do for me."
+ },
+ "s633:148": {
+  "src": "d12123f045",
+  "en": "Give me back {c27.k349}. And let me out of here."
+ },
+ "s633:149": {
+  "src": "e5c6b6b642",
+  "en": "Even if it is {c23.k21}'s wish, those are two things that I cannot grant."
+ },
+ "s633:150": {
+  "src": "67f562407b",
+  "en": "...Because it'd be against {c23.k43}'s orders?"
+ },
+ "s633:151": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s633:152": {
+  "src": "400d9052b0",
+  "en": "Then what is that {c23.k43} doing now?"
+ },
+ "s633:153": {
+  "src": "73692ed06f",
+  "en": "He has gone out. He said that the {w480} must be captured--"
+ },
+ "s633:154": {
+  "src": "60b9954025",
+  "en": "Everyone?! Do you mean to hurt all of them, too?!"
+ },
+ "s633:155": {
+  "src": "de6fa72f33",
+  "en": "I am very sorry, but I cannot stop {c23.k43}."
+ },
+ "s633:156": {
+  "src": "30480fd38a",
+  "en": "I do not want to make you suffer, Lady {w479}, but... Please give up."
+ },
+ "s633:157": {
+  "src": "2679595b73",
+  "en": "Yes, I think of all of them as comrades with whom I fought."
+ },
+ "s633:158": {
+  "src": "d2e8b23ea5",
+  "en": "But I am a servant. I cannot go against my master's orders."
+ },
+ "s633:159": {
+  "src": "614f1c7b4d",
+  "en": "They won't be caught so easily. Don't take us lightly."
+ },
+ "s633:160": {
+  "src": "07b0f16c98",
+  "en": "(I have to believe that everyone's safe for now.)"
+ },
+ "s633:161": {
+  "src": "e8b5763419",
+  "en": "Have you given up?"
+ },
+ "s633:162": {
+  "src": "db94d3c731",
+  "en": "I believe that it is better so."
+ },
+ "s633:163": {
+  "src": "2c3d6ed622",
+  "en": "The war with {w47} is about to begin, and yet..."
+ },
+ "s633:164": {
+  "src": "bd287990de",
+  "en": "Yes, just as {c23.k21} says, we could not win the war unless {w395} were united."
+ },
+ "s633:165": {
+  "src": "9001445dda",
+  "en": "And that is why something must be done, so that the {w480} will not get in the way."
+ },
+ "s633:166": {
+  "src": "61e6a3d87f",
+  "en": "So {c23.k43} said."
+ },
+ "s633:167": {
+  "src": "749b4da124",
+  "en": "...That's enough."
+ },
+ "s633:168": {
+  "src": "0a5ff61a04",
+  "en": "I see now that it's no use to say anything to you."
+ },
+ "s633:169": {
+  "src": "91d79fc633",
+  "en": "Is that so? Then I shall take my leave."
+ },
+ "s633:170": {
+  "src": "032c6b9ec1",
+  "en": "If you want for anything, please call me at any time."
+ },
+ "s633:171": {
+  "src": "a4b7f1cda8",
+  "en": "(Everyone... must be worried...)"
+ },
+ "s633:172": {
+  "src": "e3a63e0d4a",
+  "en": "(Please, everyone... be safe...)"
+ },
+ "s633:173": {
+  "src": "882ea66ce4",
+  "en": "It's no good. She really isn't anywhere."
+ },
+ "s633:174": {
+  "src": "1e9402b67a",
+  "en": "However you look at it, she wouldn't be gone for this long."
+ },
+ "s633:175": {
+  "src": "eec3adad68",
+  "en": "We haven't seen her since yesterday... That really is bad."
+ },
+ "s633:176": {
+  "src": "43a5293911",
+  "en": "If something's happened to Senpai..."
+ },
+ "s633:177": {
+  "src": "e987825452",
+  "en": "Ngh, what... was I doing?!"
+ },
+ "s633:178": {
+  "src": "b6d8df1ec9",
+  "en": "{c23.k26}, something happened to {c23.k21}."
+ },
+ "s633:179": {
+  "src": "284d9b21d7",
+  "en": "The energy is disturbed... It feels very bad."
+ },
+ "s633:180": {
+  "src": "54b530ee63",
+  "en": "Can you tell what happened to Senpai?"
+ },
+ "s633:181": {
+  "src": "8ca07a6b22",
+  "en": "I do not know... the details..."
+ },
+ "s633:182": {
+  "src": "8e781812b1",
+  "en": "The {w475} is disturbed, too... and I have no power."
+ },
+ "s633:183": {
+  "src": "f1d3e75f60",
+  "en": "But I know. {c23.k21} is suffering now."
+ },
+ "s633:184": {
+  "src": "d781bf3a7b",
+  "en": "It looks like we'd better go and look for her. Aren't there any clues?"
+ },
+ "s633:185": {
+  "src": "d8247fcde9",
+  "en": "She was gone yesterday, while everyone was out..."
+ },
+ "s633:186": {
+  "src": "ea7de3afa7",
+  "en": "{c23.k21} went out with {c23.k32}."
+ },
+ "s633:187": {
+  "src": "d9b6dd79dc",
+  "en": "When I was in bed yesterday, I heard the voices of {c23.k21} and {c23.k32} going outside."
+ },
+ "s633:188": {
+  "src": "46f87b711d",
+  "en": "{c23.k32} has not come this morning, either. Could something have happened to the two of them--?"
+ },
+ "s633:189": {
+  "src": "958d807c8c",
+  "en": "I don't think there's anyone who could attack those two and walk away, though."
+ },
+ "s633:190": {
+  "src": "474c407ec2",
+  "en": "Either way, it doesn't look like {c23.k32} has nothing to do with it."
+ },
+ "s633:191": {
+  "src": "8b338ab8ea",
+  "en": "{c23.k24}, you do not mean... Do you suspect {c23.k32}...?"
+ },
+ "s633:192": {
+  "src": "edede05e6c",
+  "en": "It's one possibility. I mean, it's strange, right?"
+ },
+ "s633:193": {
+  "src": "177d6d6248",
+  "en": "He came to see her almost every day, and today, of all days, he doesn't come."
+ },
+ "s633:194": {
+  "src": "f760a4f709",
+  "en": "--Argue about it later. The first thing to do is to go and ask {c23.k32}."
+ },
+ "s633:195": {
+  "src": "2a3e0c104f",
+  "en": "A few can go and ask him."
+ },
+ "s633:196": {
+  "src": "deb0f30c0a",
+  "en": "Let us split into those who go to {c23.k32}, and those who search the places where {c23.k21} may go."
+ },
+ "s633:197": {
+  "src": "6096229302",
+  "en": "I understand, {c23.k29}. I'll go to the {w633}, and--"
+ },
+ "s633:198": {
+  "src": "ad4b5aee25",
+  "en": "You are very lively."
+ },
+ "s633:199": {
+  "src": "5ff7bc5038",
+  "en": "Where do you mean to go to look for the {w479}, {c23.k23}?"
+ },
+ "s633:200": {
+  "src": "0526fa1990",
+  "en": "Don't make light of it. We haven't seen her since yesterday."
+ },
+ "s633:201": {
+  "src": "6c72f37c94",
+  "en": "Something may have happened to her."
+ },
+ "s633:202": {
+  "src": "ee014fb000",
+  "en": "{c23.k32} may have been the last one to see her."
+ },
+ "s633:203": {
+  "src": "0d024db6d7",
+  "en": "{c23.k43}, haven't you heard anything from {c23.k32}?"
+ },
+ "s633:204": {
+  "src": "22b6691efc",
+  "en": "Heh. Naturally, {c23.k32} has reported to me."
+ },
+ "s633:205": {
+  "src": "589dea5984",
+  "en": "Really? Where did they part? We have to go and look for her--"
+ },
+ "s633:206": {
+  "src": "ca33bbe4fb",
+  "en": "There is no need for a search."
+ },
+ "s633:207": {
+  "src": "526f77e01b",
+  "en": "I have {c23.k21} in my keeping, after all."
+ },
+ "s633:208": {
+  "src": "38bc83cf40",
+  "en": "You do...?"
+ },
+ "s633:209": {
+  "src": "95f743e4be",
+  "en": "What do you mean?"
+ },
+ "s633:210": {
+  "src": "97060b992c",
+  "en": "Just what I said. {c23.k21} is under my watch."
+ },
+ "s633:211": {
+  "src": "be9eaee783",
+  "en": "To prepare for the war with {w47}, it seems that I will need the power of the {w476}."
+ },
+ "s633:212": {
+  "src": "454f4d4666",
+  "en": "Is any other reason needed?"
+ },
+ "s633:213": {
+  "src": "4e1891f833",
+  "en": "Yasuhira! Do you know what you're doing?"
+ },
+ "s633:214": {
+  "src": "4fda59199e",
+  "en": "No..."
+ },
+ "s633:215": {
+  "src": "8b1c556aa6",
+  "en": "Onzoushi, everyone. Please do not move."
+ },
+ "s633:216": {
+  "src": "eb723950c3",
+  "en": "If you make even one suspicious move, they have orders to shoot."
+ },
+ "s633:217": {
+  "src": "15df5ba176",
+  "en": "I do not suppose that all of you would come out unhurt."
+ },
+ "s633:218": {
+  "src": "da56712d72",
+  "en": "You brought this many men with you... Yasuhira... what did you come here to do?"
+ },
+ "s633:219": {
+  "src": "aeae9e41bc",
+  "en": "Heh... It is because you all fly into a rage like that."
+ },
+ "s633:220": {
+  "src": "74a13c49cd",
+  "en": "The matter of {c23.k21} is not one that I could hide forever."
+ },
+ "s633:221": {
+  "src": "573830ec2c",
+  "en": "If you learned of it, the {w480} who protect the {w479} would move, no? Then I only act first."
+ },
+ "s633:222": {
+  "src": "6718f994e3",
+  "en": "I don't understand... If you were to capture {c23.k23}, and hand him over, maybe..."
+ },
+ "s633:223": {
+  "src": "300e48d693",
+  "en": "but capturing the {w479} means nothing for the war with {w47}."
+ },
+ "s633:224": {
+  "src": "3a36a80851",
+  "en": "Is there anything that you can gain by making enemies of us here and now?"
+ },
+ "s633:225": {
+  "src": "8784139e1b",
+  "en": "Do you want soldiers to send where the fighting's fiercest, with the {w479} as your hostage?"
+ },
+ "s633:226": {
+  "src": "0e1760ddd6",
+  "en": "The threat of {w47} is not its soldiers."
+ },
+ "s633:227": {
+  "src": "98aec41aff",
+  "en": "The lot of you may take a nap in {w530}, for all I care."
+ },
+ "s633:228": {
+  "src": "33427cee2e",
+  "en": "Hah, you're making fools of us. If you've got no business with me, then I'll say goodbye--"
+ },
+ "s633:229": {
+  "src": "b6996a161e",
+  "en": "--...!"
+ },
+ "s633:230": {
+  "src": "5ca533b7b4",
+  "en": "{c23.k31}!"
+ },
+ "s633:231": {
+  "src": "d585a4e9b4",
+  "en": "That was a warning."
+ },
+ "s633:232": {
+  "src": "d4604aaac6",
+  "en": "If anything happens, from now on they have orders to shoot the weakest one first."
+ },
+ "s633:233": {
+  "src": "ed17f1d9ea",
+  "en": "You may run away alone if you like, but the ones left behind will be hurt."
+ },
+ "s633:234": {
+  "src": "395851055b",
+  "en": "...You make a pretty convincing villain."
+ },
+ "s633:235": {
+  "src": "50540c80f1",
+  "en": "Let me tell you. Do not think that you can save the {w479} by defeating me or the soldiers here."
+ },
+ "s633:236": {
+  "src": "c88062c2ac",
+  "en": "To me, {c23.k21}'s life does not matter."
+ },
+ "s633:237": {
+  "src": "84e54b7c5e",
+  "en": "If I can use the power that {c23.k21} has, well and good. If not, then that is that."
+ },
+ "s633:238": {
+  "src": "f3584246c0",
+  "en": "If anything happens, I will kill her at once."
+ },
+ "s633:239": {
+  "src": "a121d89dd3",
+  "en": "Are you keeping her alive to make us behave?"
+ },
+ "s633:240": {
+  "src": "4eb19c1111",
+  "en": "It helps that you are so quick, my lord {w387}."
+ },
+ "s633:241": {
+  "src": "0b75a8d433",
+  "en": "Yasuhira! You...!"
+ },
+ "s633:242": {
+  "src": "f7f02f707a",
+  "en": "Heh..."
+ },
+ "s633:243": {
+  "src": "19b518ba01",
+  "en": "...If anything happens to her, then... I'll never forgive you."
+ },
+ "s633:244": {
+  "src": "4536a67956",
+  "en": "...It is well that you are so honest."
+ },
+ "s633:245": {
+  "src": "48b8895e03",
+  "en": "I cannot imagine what it is in that woman that has such value, though."
+ },
+ "s633:246": {
+  "src": "a312c88fe4",
+  "en": "I wonder about that."
+ },
+ "s633:247": {
+  "src": "20ff37a024",
+  "en": "...What are you trying to say?"
+ },
+ "s633:248": {
+  "src": "0a9df2faa9",
+  "en": "I don't think a guy who couldn't understand it would come up with a plan like this."
+ },
+ "s633:249": {
+  "src": "8d46ee95ae",
+  "en": "...Shut them all up in {w530}. Never neglect the watch."
+ },
+ "s633:250": {
+  "src": "57d9a2f3d4",
+  "en": "Yes, sir. Understood."
+ },
+ "s633:251": {
+  "src": "bb8af3dd6a",
+  "en": "Yasuhira, can you fight {w47} by yourself?"
+ },
+ "s633:252": {
+  "src": "d4de4c5a3f",
+  "en": "Heh, there is no need to worry. I will annihilate the {w245}."
+ },
+ "s633:253": {
+  "src": "936d596538",
+  "en": "{c23.k23}, your brother, too, in time."
+ },
+ "s633:254": {
+  "src": "2b223fda08",
+  "en": "--Why, he...!"
+ },
+ "s633:255": {
+  "src": "d9c0f9d73b",
+  "en": "Everyone, please go back to the mansion."
+ },
+ "s633:256": {
+  "src": "6296c07c83",
+  "en": "...We cannot move now. {c23.k23}, endure it."
+ },
+ "s633:257": {
+  "src": "be2a4fbcc6",
+  "en": "Yes... {c23.k29}."
+ },
+ "s633:258": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s633:259": {
+  "src": "10c6a8a270",
+  "en": "It's been a few days since they shut me up in here."
+ },
+ "s633:260": {
+  "src": "32509a82a9",
+  "en": "I'm still not well, and sometimes my strength suddenly leaves me."
+ },
+ "s633:261": {
+  "src": "a19031926a",
+  "en": "I tried to slip out a number of times, but I failed."
+ },
+ "s633:262": {
+  "src": "de60a699e1",
+  "en": "The walls and the floor are solidly built, and running away was the one thing that {w570} wouldn't let me do."
+ },
+ "s633:263": {
+  "src": "0dbb543c98",
+  "en": "I wonder how everyone is... I hope that they aren't hurt..."
+ },
+ "s633:264": {
+  "src": "565cbde087",
+  "en": "{c23.k31} most of all... Ever since he became small,"
+ },
+ "s633:265": {
+  "src": "03c0351945",
+  "en": "he's often been unwell, so I'm worried..."
+ },
+ "s633:266": {
+  "src": "f8e8b34b32",
+  "en": "What's going to become of us now, I wonder?"
+ },
+ "s633:267": {
+  "src": "7c97d32496",
+  "en": "If I could get back to my usual self, maybe I could do something about it, and yet..."
+ },
+ "s633:268": {
+  "src": "0b0006b64b",
+  "en": "The most important person to {c23.k32}... His master is {c23.k43}."
+ },
+ "s633:269": {
+  "src": "057abdcbc3",
+  "en": "It isn't me."
+ },
+ "s633:270": {
+  "src": "e5bb6c1b48",
+  "en": "I wonder if they've already been caught by {c23.k43}."
+ },
+ "s633:271": {
+  "src": "57818b2e4d",
+  "en": "I don't... even know that much."
+ },
+ "s633:272": {
+  "src": "15ebb761d9",
+  "en": "Excuse me."
+ },
+ "s633:273": {
+  "src": "bd437497ed",
+  "en": "Is there anything that you wish for?"
+ },
+ "s633:274": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s633:275": {
+  "src": "50f674ca3f",
+  "en": "I have brought you a fur robe. It is cold tonight, with the snow."
+ },
+ "s633:276": {
+  "src": "13ded5cdde",
+  "en": "I must add charcoal to the brazier, too."
+ },
+ "s633:277": {
+  "src": "03d7dcb368",
+  "en": "...What about everyone?"
+ },
+ "s633:278": {
+  "src": "fd4bf70fb7",
+  "en": "I hear that all of them have been captured."
+ },
+ "s633:279": {
+  "src": "8d09546534",
+  "en": "That they are confined to {w530}, under guard."
+ },
+ "s633:280": {
+  "src": "fcf7dd3042",
+  "en": "Is everyone safe?"
+ },
+ "s633:281": {
+  "src": "ff41458fc8",
+  "en": "Yes. They say that it did not come to blades."
+ },
+ "s633:282": {
+  "src": "20fe1dbce6",
+  "en": "No one is hurt, I hear."
+ },
+ "s633:283": {
+  "src": "97210112e8",
+  "en": "I see..."
+ },
+ "s633:284": {
+  "src": "c0adfdbe9a",
+  "en": "If there is anything that you lack, I will bring it to you."
+ },
+ "s633:285": {
+  "src": "c31bc90e37",
+  "en": "It's not like that."
+ },
+ "s633:286": {
+  "src": "84baf21b6f",
+  "en": "You don't understand people's hearts!"
+ },
+ "s633:287": {
+  "src": "5428d4f4dd",
+  "en": "I wonder..."
+ },
+ "s633:288": {
+  "src": "6121a4613d",
+  "en": "But I am making {c23.k21} angry like this, so it must be so."
+ },
+ "s633:289": {
+  "src": "ce84dbac55",
+  "en": "Did you lose your human heart, too, and not just your past?"
+ },
+ "s633:290": {
+  "src": "e8dbcf962a",
+  "en": "Don't you have a heart? Just like {c23.k43} was saying..."
+ },
+ "s633:291": {
+  "src": "19df0e92a8",
+  "en": "I do not know..."
+ },
+ "s633:292": {
+  "src": "9d7d57414d",
+  "en": "But I am making {c23.k21} sad like this, so it must be so."
+ },
+ "s633:293": {
+  "src": "2cb660bdd2",
+  "en": "I cannot answer that wish."
+ },
+ "s633:294": {
+  "src": "e6b672a16f",
+  "en": "If it were anything else, I would grant it for you, but that alone..."
+ },
+ "s633:295": {
+  "src": "f6a321c1c9",
+  "en": "...I am very sorry."
+ },
+ "s633:296": {
+  "src": "a08ad23354",
+  "en": "Why...? Why are you like that?"
+ },
+ "s633:297": {
+  "src": "b821663c73",
+  "en": "You follow {c23.k43}'s words as if it were nothing, and yet you apologize so honestly..."
+ },
+ "s633:298": {
+  "src": "baf5ca5c8e",
+  "en": "I don't understand you..."
+ },
+ "s633:299": {
+  "src": "03789e261a",
+  "en": "Lady... {w479}..."
+ },
+ "s633:300": {
+  "src": "1d70ec9b86",
+  "en": "You're so close to me, and yet... I've never... felt so far away from you."
+ },
+ "s633:301": {
+  "src": "3680de38bd",
+  "en": "{c23.k21}, will you please not cry?"
+ },
+ "s633:302": {
+  "src": "2320aae3f1",
+  "en": "I know that it is not allowed for a servant to wish for such a thing, but..."
+ },
+ "s633:303": {
+  "src": "41280629a9",
+  "en": "my breast aches when I see your tears."
+ },
+ "s633:304": {
+  "src": "7f5a4f4ee6",
+  "en": "It stabs at my breast... and something that I do not know is about to overflow."
+ },
+ "s633:305": {
+  "src": "d9232d1d59",
+  "en": "Something that I should not have... comes spilling out..."
+ },
+ "s633:306": {
+  "src": "22d78bf78b",
+  "en": "Are you starting... to remember?"
+ },
+ "s633:307": {
+  "src": "0553c004ae",
+  "en": "Do you remember me?"
+ },
+ "s633:308": {
+  "src": "296070b1e7",
+  "en": "I do not know..."
+ },
+ "s633:309": {
+  "src": "d0651c0b6a",
+  "en": "You asked me once before if I remember..."
+ },
+ "s633:310": {
+  "src": "669d4ce0b4",
+  "en": "In my mind, I see the moon of the sixteenth night..."
+ },
+ "s633:311": {
+  "src": "acc15f7d4d",
+  "en": "No, it cannot be that I know you."
+ },
+ "s633:312": {
+  "src": "93471ee6ca",
+  "en": "It cannot be that I have ever met you..."
+ },
+ "s633:313": {
+  "src": "c141d22bff",
+  "en": "I am very sorry. I was rude..."
+ },
+ "s633:314": {
+  "src": "97b6d9e433",
+  "en": "I will go... and get charcoal for the brazier."
+ },
+ "s633:315": {
+  "src": "507663c9ce",
+  "en": "Wait, {c23.k32}!"
+ },
+ "s633:316": {
+  "src": "51d7fa8239",
+  "en": "What was {c23.k32} about to remember just now, I wonder?"
+ },
+ "s633:317": {
+  "src": "4ec3c09ffe",
+  "en": "Me...? Or--"
+ },
+ "s633:318": {
+  "src": "8a82e0f80f",
+  "en": "I can't know just by thinking about it. Haah..."
+ },
+ "s633:319": {
+  "src": "9c060dc25f",
+  "en": "Oh... My breath is white."
+ },
+ "s633:320": {
+  "src": "5d19a4c47f",
+  "en": "He said that it was snowing..."
+ },
+ "s633:321": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s633:322": {
+  "src": "8a64f4d96c",
+  "en": "...{c23.k32}, how is {c23.k21}?"
+ },
+ "s633:323": {
+  "src": "706ee5d796",
+  "en": "...She has sunk into gloom."
+ },
+ "s633:324": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s633:325": {
+  "src": "3458b699c4",
+  "en": "{c18}I suppose that I should think it convenient... if she is quiet... {c19}"
+ },
+ "s633:326": {
+  "src": "c390b3c30f",
+  "en": "{c23.k43}...? Is something the matter?"
+ },
+ "s633:327": {
+  "src": "a60796d24c",
+  "en": "I hear that the {w47} army is on the move..."
+ },
+ "s633:328": {
+  "src": "45e3e9f2e5",
+  "en": "So at last, {w528} is to become a battlefield."
+ },
+ "s633:329": {
+  "src": "5b44f1e72e",
+  "en": "Yes. There is no turning back now."
+ },
+ "s633:330": {
+  "src": "705cc5d2fe",
+  "en": "{c18}I am not wrong. {c19}...I cannot afford to be wrong."
+ },
+ "s633:331": {
+  "src": "60ab5179df",
+  "en": "{c36}(Yes, this sound... Somewhere, I have heard this sound--)"
+ },
+ "s633:332": {
+  "src": "ed368513dd",
+  "en": "This {w226} has a strong yang energy."
+ },
+ "s633:333": {
+  "src": "374da56d58",
+  "en": "With this, we could make up for the weakened {w475} of {w528}, too."
+ },
+ "s633:334": {
+  "src": "57ad15dd0b",
+  "en": "So it is still defiled, though {c23.k21} purified the {w591}s."
+ },
+ "s633:335": {
+  "src": "2cc1fc4a21",
+  "en": "...If anything, the defilement seems to be growing stronger."
+ },
+ "s633:336": {
+  "src": "a629609d02",
+  "en": "Is there still a {w591}, cleverly hidden...?"
+ },
+ "s633:337": {
+  "src": "3f64422720",
+  "en": "I do not mind, even so. With {w226}, I can stand against Dakiniten, too."
+ },
+ "s633:338": {
+  "src": "8e32533e82",
+  "en": "Though it does not seem to please you."
+ },
+ "s633:339": {
+  "src": "0b33a554f7",
+  "en": "...No. It is something that must be done."
+ },
+ "s633:340": {
+  "src": "4335518e95",
+  "en": "To win, it must be done."
+ },
+ "s633:341": {
+  "src": "c83c1bd582",
+  "en": "{c23.k34} has the protection of a god from another world, and {c23.k23} has that of {c23.k21}."
+ },
+ "s633:342": {
+  "src": "569a135bcc",
+  "en": "But we have no god. To gain protection, we have no choice but to take it."
+ }
+}

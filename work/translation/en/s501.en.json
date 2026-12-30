@@ -1,0 +1,206 @@
+{
+ "s501:0": {
+  "src": "890c5632b3",
+  "en": "Someone is coming."
+ },
+ "s501:1": {
+  "src": "9e1bfeac4a",
+  "en": "Really, {c23.k31}?"
+ },
+ "s501:2": {
+  "src": "97847d435b",
+  "en": "Are they pursuers?"
+ },
+ "s501:3": {
+  "src": "7de1d651ab",
+  "en": "We'd better be careful, and hide."
+ },
+ "s501:4": {
+  "src": "113b92d8a9",
+  "en": "Heeey!"
+ },
+ "s501:5": {
+  "src": "ee3ba0a2c7",
+  "en": "({c23.k27}...!!)"
+ },
+ "s501:6": {
+  "src": "b7d332e386",
+  "en": "Oh, it's just {c23.k27}."
+ },
+ "s501:7": {
+  "src": "9a98cd3c8c",
+  "en": "Huh...? Um... Isn't {c23.k27} one of the pursuers?"
+ },
+ "s501:8": {
+  "src": "67e37de987",
+  "en": "Oh, right, I haven't told you about how we escaped."
+ },
+ "s501:9": {
+  "src": "d28482ef38",
+  "en": "After we got to {w47}, we were held in {w72}, but..."
+ },
+ "s501:10": {
+  "src": "2431f75274",
+  "en": "..."
+ },
+ "s501:11": {
+  "src": "d6bc4b9331",
+  "en": "I wonder how {c23.k21} is doing now."
+ },
+ "s501:12": {
+  "src": "bfd7aecd22",
+  "en": "D-Don't ask me."
+ },
+ "s501:13": {
+  "src": "290444bb11",
+  "en": "Haven't you heard anything, as one of {c23.k34}'s close aides?"
+ },
+ "s501:14": {
+  "src": "a98ac76145",
+  "en": "...If anything's happened to Senpai, I'll never forgive you."
+ },
+ "s501:15": {
+  "src": "d9a09cb324",
+  "en": "{c23.k27}. Do you know nothing?"
+ },
+ "s501:16": {
+  "src": "2ccd7e3993",
+  "en": "I really don't know a thing."
+ },
+ "s501:17": {
+  "src": "19ece9063b",
+  "en": "I heard that {c23.k34} sent for her."
+ },
+ "s501:18": {
+  "src": "8e05da1ccf",
+  "en": "But they didn't tell me what for, either."
+ },
+ "s501:19": {
+  "src": "dc6394760a",
+  "en": "...{c23.k34} did?"
+ },
+ "s501:20": {
+  "src": "943c43d39a",
+  "en": "I'm going."
+ },
+ "s501:21": {
+  "src": "52496fb2e1",
+  "en": "G-Going where?"
+ },
+ "s501:22": {
+  "src": "469ee3651f",
+  "en": "Come on, please. Try to understand my position, too."
+ },
+ "s501:23": {
+  "src": "1800ca92b4",
+  "en": "If it's your job to stop me, I don't mind. Stop me, even if you have to shoot."
+ },
+ "s501:24": {
+  "src": "689bbe01c0",
+  "en": "W-Wait a minute, {c23.k23}. You're joking, right?"
+ },
+ "s501:25": {
+  "src": "216877c5ba",
+  "en": "Even if you try to get out of here, they'll only seize you right away..."
+ },
+ "s501:26": {
+  "src": "2a541ec1f4",
+  "en": "What's wrong? Aren't you going to shoot?"
+ },
+ "s501:27": {
+  "src": "2bf61f8564",
+  "en": "--All right, all right."
+ },
+ "s501:28": {
+  "src": "32f723dd7c",
+  "en": "If you're going to run away, at least use your head a little more."
+ },
+ "s501:29": {
+  "src": "34a0e8d474",
+  "en": "So... how did you escape?"
+ },
+ "s501:30": {
+  "src": "57d3518dbd",
+  "en": "Listen to this, {c23.k21}. They're all so mean."
+ },
+ "s501:31": {
+  "src": "66bb66776c",
+  "en": "They hit me over the head, and put on an act that they'd knocked me out."
+ },
+ "s501:32": {
+  "src": "c9d1eb4f36",
+  "en": "You wouldn't believe how much it hurt... Ow, ow, ow..."
+ },
+ "s501:33": {
+  "src": "6f143d9b11",
+  "en": "I've still even got the bump."
+ },
+ "s501:34": {
+  "src": "b76cca2d91",
+  "en": "You did betray everyone once, {c23.k27}."
+ },
+ "s501:35": {
+  "src": "bfdb9e3f53",
+  "en": "It's only right that you take a punishment like that."
+ },
+ "s501:36": {
+  "src": "fc25eaae7b",
+  "en": "I told you, I'm sorry about that."
+ },
+ "s501:37": {
+  "src": "d29a98665a",
+  "en": "I even helped you escape, so let it go already."
+ },
+ "s501:38": {
+  "src": "2a39e63d08",
+  "en": "See, {c23.k21}? Aren't they all cold?"
+ },
+ "s501:39": {
+  "src": "52a5005457",
+  "en": "It was a plan that you offered yourself. Give it up."
+ },
+ "s501:40": {
+  "src": "452a865a8b",
+  "en": "{c23.k29}!"
+ },
+ "s501:41": {
+  "src": "9a1657eb31",
+  "en": "I made the {w29}s think that we fled to the west."
+ },
+ "s501:42": {
+  "src": "9eb7e89488",
+  "en": "It will buy us time until we leave {w47}."
+ },
+ "s501:43": {
+  "src": "05b03c59a5",
+  "en": "Oh! You're all here. Did we keep you waiting?"
+ },
+ "s501:44": {
+  "src": "a598705acb",
+  "en": "It looks like we're the last ones."
+ },
+ "s501:45": {
+  "src": "c939aa1747",
+  "en": "{c23.k24}! And {c23.k25}, too!"
+ },
+ "s501:46": {
+  "src": "4d5838fecf",
+  "en": "We've been making a few arrangements for our escape."
+ },
+ "s501:47": {
+  "src": "c55e41daf5",
+  "en": "The warhorses of {w47} won't be any use to them."
+ },
+ "s501:48": {
+  "src": "6dbad6b28e",
+  "en": "The medicine this guy mixes works so well that it's scary."
+ },
+ "s501:49": {
+  "src": "6c4d2c5cdb",
+  "en": "They'll only have upset stomachs for the rest of the day."
+ },
+ "s501:50": {
+  "src": "e7c8023bfb",
+  "en": "That's everyone. {w81} is just ahead. Let's hurry."
+ }
+}

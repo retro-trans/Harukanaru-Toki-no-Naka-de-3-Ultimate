@@ -1,0 +1,406 @@
+{
+ "s041:0": {
+  "src": "a959be0a3e",
+  "en": "He might just be out."
+ },
+ "s041:1": {
+  "src": "810bce6155",
+  "en": "You think so? Maybe he doesn't want to see us..."
+ },
+ "s041:2": {
+  "src": "9e772095c4",
+  "en": "Should we give up and try again some other time?"
+ },
+ "s041:3": {
+  "src": "a959be0a3e",
+  "en": "He might just be out."
+ },
+ "s041:4": {
+  "src": "810bce6155",
+  "en": "You think so? Maybe he doesn't want to see us..."
+ },
+ "s041:5": {
+  "src": "9e772095c4",
+  "en": "Should we give up and try again some other time?"
+ },
+ "s041:6": {
+  "src": "436971251a",
+  "en": "That's not true. I'm sure he'll meet us."
+ },
+ "s041:7": {
+  "src": "938fa03305",
+  "en": "Should you really trust me so easily?"
+ },
+ "s041:8": {
+  "src": "21ae91918b",
+  "en": "That's right. First I have to believe in myself."
+ },
+ "s041:9": {
+  "src": "318101c817",
+  "en": "Just as I wish...? That's kind of scary."
+ },
+ "s041:10": {
+  "src": "a178ae72f8",
+  "en": "So this is {w61}... It doesn't look like anyone's here."
+ },
+ "s041:11": {
+  "src": "91629c4c3f",
+  "en": "I don't sense anyone around, either."
+ },
+ "s041:12": {
+  "src": "15bdc47585",
+  "en": "A lot of us climbed up here together."
+ },
+ "s041:13": {
+  "src": "0d528ae6ad",
+  "en": "If he were here, I'd expect him to have noticed us long ago..."
+ },
+ "s041:14": {
+  "src": "e360cc2296",
+  "en": "I thought we could meet him if we came here... Isn't he here?"
+ },
+ "s041:15": {
+  "src": "b29d0965b1",
+  "en": "Does that mean {w8} isn't here?"
+ },
+ "s041:16": {
+  "src": "818a546365",
+  "en": "He's here. I know he's here."
+ },
+ "s041:17": {
+  "src": "dcf59ad7da",
+  "en": "You sound as if you know him."
+ },
+ "s041:18": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s041:19": {
+  "src": "95a85fe01e",
+  "en": "(I do know him, actually.)"
+ },
+ "s041:20": {
+  "src": "fcd3dd3b24",
+  "en": "Well, he does live out here, far away from everybody."
+ },
+ "s041:21": {
+  "src": "b46f36468d",
+  "en": "Even if he's here, he might not want to see us. Maybe he doesn't like people."
+ },
+ "s041:22": {
+  "src": "cc99334dce",
+  "en": "I guess that's possible, too..."
+ },
+ "s041:23": {
+  "src": "e064c578c1",
+  "en": "Maybe so. I just hope he comes back soon."
+ },
+ "s041:24": {
+  "src": "2f98044e83",
+  "en": "It's too early to decide that. Let's look a little longer."
+ },
+ "s041:25": {
+  "src": "9f9144e0a8",
+  "en": "It's too soon to say we've come for nothing. Why don't we look around a little more?"
+ },
+ "s041:26": {
+  "src": "1ab903c7b2",
+  "en": "Yes. If the {w479} wants to meet him, she will."
+ },
+ "s041:27": {
+  "src": "8ce98dfd75",
+  "en": "{c23.k29}'s fate is joined to {c23.k21}'s."
+ },
+ "s041:28": {
+  "src": "7f4a2c1fa7",
+  "en": "If we're going to search nearby, I think we should be careful."
+ },
+ "s041:29": {
+  "src": "3bc5f8a613",
+  "en": "We don't know much about him, and people do call him a {w332}."
+ },
+ "s041:30": {
+  "src": "38c061ed78",
+  "en": "There's no need to worry. He taught {c23.k23} the sword."
+ },
+ "s041:31": {
+  "src": "171c7e1094",
+  "en": "I'd like to believe that, but..."
+ },
+ "s041:32": {
+  "src": "e70415da34",
+  "en": "It does feel a little scary. I mean, he's a {w332}."
+ },
+ "s041:33": {
+  "src": "afc264d9d4",
+  "en": "(Nobody's sure if we can trust {c23.k29}.)"
+ },
+ "s041:34": {
+  "src": "26b5fbb599",
+  "en": "(I'm not sure, either. I couldn't bring myself to trust {c23.k29} at {w59}...)"
+ },
+ "s041:35": {
+  "src": "174e6a060e",
+  "en": "(Even though he taught me {c29.k436}.)"
+ },
+ "s041:36": {
+  "src": "3ccd4567cf",
+  "en": "{c23.k21}? Don't you want to see {w8}?"
+ },
+ "s041:37": {
+  "src": "eb2a89c11f",
+  "en": "{c23.k31}...?! N-No, that's not it."
+ },
+ "s041:38": {
+  "src": "35da5fa7e2",
+  "en": "I have to meet him. That's why we came all this way."
+ },
+ "s041:39": {
+  "src": "6e64454e12",
+  "en": "Doubt will never guide you."
+ },
+ "s041:40": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s041:41": {
+  "src": "cfc1304054",
+  "en": "You cannot cut the blossoms while you doubt. Do not let your sword be clouded."
+ },
+ "s041:42": {
+  "src": "36638aa9da",
+  "en": "Is my sword clouded?"
+ },
+ "s041:43": {
+  "src": "f662e38afe",
+  "en": "(...Feeling like this, I'll never be able to use {c29.k436}.)"
+ },
+ "s041:44": {
+  "src": "b81912bf00",
+  "en": "(Maybe I do need {c23.k29}'s help.)"
+ },
+ "s041:45": {
+  "src": "e1cb744716",
+  "en": "Have you cut away your doubt? What did you come here to find?"
+ },
+ "s041:46": {
+  "src": "337e965854",
+  "en": "We've come this far. I want to meet him."
+ },
+ "s041:47": {
+  "src": "629cf76ffa",
+  "en": "All right. There's no helping it. I'll help you look, too."
+ },
+ "s041:48": {
+  "src": "80867676d7",
+  "en": "It's what you need to do to master {c29.k436}, after all."
+ },
+ "s041:49": {
+  "src": "bbe44eee30",
+  "en": "If we all look together, maybe he'll turn up just like that."
+ },
+ "s041:50": {
+  "src": "29162a7b71",
+  "en": "Thank you, everyone."
+ },
+ "s041:51": {
+  "src": "2bdfedf2fb",
+  "en": "I'm going to learn {c29.k436}, no matter what."
+ },
+ "s041:52": {
+  "src": "0f567de292",
+  "en": "There is no need for you to be taught."
+ },
+ "s041:53": {
+  "src": "5e292d0112",
+  "en": "Oh...! Um, I... I want to-- {c29.k436}..."
+ },
+ "s041:54": {
+  "src": "e4e603293d",
+  "en": "You wish to learn {c29.k436}, do you not?"
+ },
+ "s041:55": {
+  "src": "022154cac2",
+  "en": "Yes. I have to learn {c29.k436}, no matter what."
+ },
+ "s041:56": {
+  "src": "57f44b9b35",
+  "en": "So please train me with the sword!"
+ },
+ "s041:57": {
+  "src": "31aef91696",
+  "en": "You already know the voice of the wind."
+ },
+ "s041:58": {
+  "src": "cee395735a",
+  "en": "You only lack the readiness of heart to wield it."
+ },
+ "s041:59": {
+  "src": "a478589818",
+  "en": "The readiness of heart?"
+ },
+ "s041:60": {
+  "src": "2ed8144d67",
+  "en": "To cut the blossom... The resolve to cut yourself."
+ },
+ "s041:61": {
+  "src": "3e146e8f56",
+  "en": "You are the blossom. That is why you can cut yourself, and cut the blossom."
+ },
+ "s041:62": {
+  "src": "06cc15c8a0",
+  "en": "What do you mean?"
+ },
+ "s041:63": {
+  "src": "6cebf9cd5c",
+  "en": "You have already cut the blossom. Remember."
+ },
+ "s041:64": {
+  "src": "ee95688f70",
+  "en": "(I've already cut it... Does he mean when I fought at {w71}--?)"
+ },
+ "s041:65": {
+  "src": "3f372d3485",
+  "en": "Yes. As you are now, you can cut the blossom."
+ },
+ "s041:66": {
+  "src": "123d868d7c",
+  "en": "I can... cut the blossom."
+ },
+ "s041:67": {
+  "src": "1c3da5c006",
+  "en": "That is well. Keep training, and it will become yours."
+ },
+ "s041:68": {
+  "src": "655dcb2ae0",
+  "en": "Thank you very much! I think I understand {c29.k436} a little better now."
+ },
+ "s041:69": {
+  "src": "615ab5b760",
+  "en": "Do not forget that heart. If you let your sword be clouded, you will lose your way."
+ },
+ "s041:70": {
+  "src": "a2ea883ed0",
+  "en": "What do you mean by that?"
+ },
+ "s041:71": {
+  "src": "7bb2a71a85",
+  "en": "{c29.k436} cuts away your own doubts, and guides you."
+ },
+ "s041:72": {
+  "src": "8bae3d6ada",
+  "en": "A keen technique lives together with the heart. Just as the {w480} are with the {w479}."
+ },
+ "s041:73": {
+  "src": "af3f7db095",
+  "en": "Just as the {w480} are with the {w479}...?"
+ },
+ "s041:74": {
+  "src": "a3e950cec0",
+  "en": "(That's right, he's one of the {w480}, too...)"
+ },
+ "s041:75": {
+  "src": "b34c508761",
+  "en": "If there is something you want, tell me."
+ },
+ "s041:76": {
+  "src": "70e80f8477",
+  "en": "Besides, I already know."
+ },
+ "s041:77": {
+  "src": "2b80bc9039",
+  "en": "\"The wind is within me, the stars are above me, and the earth is below me\"..."
+ },
+ "s041:78": {
+  "src": "d2bbab6387",
+  "en": "{c23.k21}? What does that mean?"
+ },
+ "s041:79": {
+  "src": "61f4e77fd0",
+  "en": "--Do you want me with you?"
+ },
+ "s041:80": {
+  "src": "6511b2492a",
+  "en": "Yes! Please!"
+ },
+ "s041:81": {
+  "src": "31f71ab2e0",
+  "en": "Please lend me your strength."
+ },
+ "s041:82": {
+  "src": "72ca106836",
+  "en": "As you wish, {c23.k21}. That is what the {w480} are for."
+ },
+ "s041:83": {
+  "src": "0f744aa9b3",
+  "en": "As I wish..."
+ },
+ "s041:84": {
+  "src": "f4da842ac7",
+  "en": "Yes. As you wish."
+ },
+ "s041:85": {
+  "src": "9ee535bbe9",
+  "en": "You need not be afraid. You are always right."
+ },
+ "s041:86": {
+  "src": "e6544d6c11",
+  "en": "It is the duty of the {w480} to follow the {w476}. My strength is yours."
+ },
+ "s041:87": {
+  "src": "22834aa626",
+  "en": "Thank you very much, {c23.k29}!"
+ },
+ "s041:88": {
+  "src": "c9eb597174",
+  "en": "...\"Sensei\"?"
+ },
+ "s041:89": {
+  "src": "0eeef3938c",
+  "en": "Yeah. He's the one who taught me {c29.k436}, after all."
+ },
+ "s041:90": {
+  "src": "a4995d4838",
+  "en": "That's... true. I suppose that does make him your teacher."
+ },
+ "s041:91": {
+  "src": "fff4f20a9c",
+  "en": "If that is what {c23.k21} wishes to call me, I do not mind."
+ },
+ "s041:92": {
+  "src": "af7ab8992f",
+  "en": "I see! He's a teacher to both of you, after all."
+ },
+ "s041:93": {
+  "src": "1b986e2d94",
+  "en": "Maybe I'll call him {c23.k29}, too."
+ },
+ "s041:94": {
+  "src": "9ec5700faa",
+  "en": "Then allow me to call you that as well."
+ },
+ "s041:95": {
+  "src": "65b19305be",
+  "en": "I'm glad for you, {c23.k21}."
+ },
+ "s041:96": {
+  "src": "417cc9994c",
+  "en": "With such a powerful teacher, you'll be fine now."
+ },
+ "s041:97": {
+  "src": "d25525d9be",
+  "en": "Yes. First I'll learn {c29.k436} properly..."
+ },
+ "s041:98": {
+  "src": "5a7eec3f3a",
+  "en": "And then I can go to {w59} and show {c23.k23}."
+ },
+ "s041:99": {
+  "src": "408a3d7eb6",
+  "en": "Then shall we go back to the {w65} for today?"
+ },
+ "s041:100": {
+  "src": "69036b4c0a",
+  "en": "Once I've learned {c29.k436}, the next place to go is {w59}."
+ }
+}

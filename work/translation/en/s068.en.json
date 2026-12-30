@@ -1,0 +1,921 @@
+{
+ "s068:0": {
+  "src": "6b136a5213",
+  "en": "I might want to know more about {c23.k27}."
+ },
+ "s068:1": {
+  "src": "f48a370888",
+  "en": "I guess it has nothing to do with me."
+ },
+ "s068:2": {
+  "src": "2318f2962d",
+  "en": "(All I can do is lie my way out of it.)"
+ },
+ "s068:3": {
+  "src": "0db2700f1e",
+  "en": "Um... that {w278} trusts you..."
+ },
+ "s068:4": {
+  "src": "17ad75fc42",
+  "en": "So you used to be a {w265}, {c23.k27}."
+ },
+ "s068:5": {
+  "src": "188f6257eb",
+  "en": "Um... if it's something I shouldn't ask..."
+ },
+ "s068:6": {
+  "src": "f5a533ebcf",
+  "en": "You can talk to me, if you like."
+ },
+ "s068:7": {
+  "src": "c9a1cb62cf",
+  "en": "Let's go. So that we can win."
+ },
+ "s068:8": {
+  "src": "ac4be510cc",
+  "en": "Yeah. I'm sure you can win, Kurou."
+ },
+ "s068:9": {
+  "src": "34e7eee4ee",
+  "en": "Will it really be all right...?"
+ },
+ "s068:10": {
+  "src": "8739dcee3a",
+  "en": "I think it's too dangerous. Let's not."
+ },
+ "s068:11": {
+  "src": "f857f5ef10",
+  "en": "Then let's go. I trust you, {c23.k23}."
+ },
+ "s068:12": {
+  "src": "ceff41782f",
+  "en": "But I'm against it."
+ },
+ "s068:13": {
+  "src": "a5c74ceda4",
+  "en": "You're back? So, how was the enemy camp?"
+ },
+ "s068:14": {
+  "src": "42e67491c7",
+  "en": "Well, you see... {w114} was completely empty."
+ },
+ "s068:15": {
+  "src": "6a1784b6d8",
+  "en": "If we'd charged in there, we'd have been in real trouble."
+ },
+ "s068:16": {
+  "src": "1901dc3531",
+  "en": "I see... So we were fed false information."
+ },
+ "s068:17": {
+  "src": "d8851c7fa3",
+  "en": "They may have been spreading false information from the start."
+ },
+ "s068:18": {
+  "src": "a47cf42c0a",
+  "en": "But don't worry. We found the enemy's main camp, too."
+ },
+ "s068:19": {
+  "src": "1ee14f5504",
+  "en": "Well done, {c23.k27}! Now we can outwit the {w244}."
+ },
+ "s068:20": {
+  "src": "f1552e3cb9",
+  "en": "It seems the enemy has made camp at a place called {w116}, beyond {w52}."
+ },
+ "s068:21": {
+  "src": "42386ab01c",
+  "en": "Let's discuss how to attack."
+ },
+ "s068:22": {
+  "src": "9dd399aa6e",
+  "en": "All right. Everyone, wait here for a while."
+ },
+ "s068:23": {
+  "src": "8bd9a2b8e4",
+  "en": "Man, that's Lord Kajiwara for you."
+ },
+ "s068:24": {
+  "src": "563c95d60c",
+  "en": "No ordinary commander could outwit the {w244} at their own game."
+ },
+ "s068:26": {
+  "src": "758905bb98",
+  "en": "That's true."
+ },
+ "s068:27": {
+  "src": "d0b1692a43",
+  "en": "It's a comfort to have a man versed in both strategy and the art of yin and yang."
+ },
+ "s068:28": {
+  "src": "5171dcf0ad",
+  "en": "They're talking about what {c23.k27} did..."
+ },
+ "s068:29": {
+  "src": "9c9d5c709d",
+  "en": "I'll join in, too."
+ },
+ "s068:30": {
+  "src": "3c3b419e57",
+  "en": "He knows all about what goes on in {w46} and among the {w244}, too."
+ },
+ "s068:31": {
+  "src": "8f30c9240b",
+  "en": "Lord Kajiwara is just the man the {w245} need right now. Yep."
+ },
+ "s068:32": {
+  "src": "e5f90ae0f7",
+  "en": "I didn't know {c23.k27} was that amazing."
+ },
+ "s068:33": {
+  "src": "c2ede9b055",
+  "en": "Of course he is. Who knows where the {w245} would be without Lord Kajiwara?"
+ },
+ "s068:34": {
+  "src": "38240c9ed0",
+  "en": "I'm really glad Lord Kajiwara, a {w265}, came over to the {w245}."
+ },
+ "s068:35": {
+  "src": "9369c81424",
+  "en": "{c23.k27} used to be a {w265}?"
+ },
+ "s068:37": {
+  "src": "784f60f0ca",
+  "en": "You didn't know that, miss?"
+ },
+ "s068:38": {
+  "src": "43bfcfa590",
+  "en": "Long ago, {w278}... He was just Lord Yoritomo then."
+ },
+ "s068:39": {
+  "src": "b9bf496456",
+  "en": "Well, that Lord Yoritomo was defeated by the {w244}, and was wandering on {w398}."
+ },
+ "s068:40": {
+  "src": "0cbe26fd3e",
+  "en": "It was Lord Kagetoki who saved {w278}, though he was on the side of the {w244}."
+ },
+ "s068:41": {
+  "src": "cc2e4be372",
+  "en": "So the {w245} owe Lord Kajiwara a great deal, too."
+ },
+ "s068:42": {
+  "src": "57bb6e58ff",
+  "en": "That's why {w278} trusts him so much."
+ },
+ "s068:44": {
+  "src": "ef7ffc0573",
+  "en": "In this war, too, he's been given the great post of {w296}."
+ },
+ "s068:46": {
+  "src": "1e938b918f",
+  "en": "But, you know... I just can't bring myself to like him."
+ },
+ "s068:47": {
+  "src": "f6fcb93d02",
+  "en": "What is it about Lord Kajiwara you don't like, sir?"
+ },
+ "s068:49": {
+  "src": "8ddbb92611",
+  "en": "He may be a help to the {w245}, but he's a traitor all the same."
+ },
+ "s068:50": {
+  "src": "7bde7f6155",
+  "en": "I can't trust a man who'd betray his old lord."
+ },
+ "s068:52": {
+  "src": "77ea6a310b",
+  "en": "You... had better watch what you say. Lord Kagetoki is... you know..."
+ },
+ "s068:53": {
+  "src": "6c5cc8fd3c",
+  "en": "True. It'd be terrible if you lost your life, sir, like the {w427} did."
+ },
+ "s068:54": {
+  "src": "36f7619efc",
+  "en": "...? Who's... the {w427}?"
+ },
+ "s068:55": {
+  "src": "48fecb8960",
+  "en": "No... Um..."
+ },
+ "s068:56": {
+  "src": "caed49d03a",
+  "en": "What on earth does he have to do with Kagetoki?"
+ },
+ "s068:57": {
+  "src": "d15ffed96f",
+  "en": "N-Nothing! I don't know a thing!"
+ },
+ "s068:59": {
+  "src": "de1968aa75",
+  "en": "Well... it means {w278} has a special trust in Lord Kagetoki."
+ },
+ "s068:60": {
+  "src": "313f546fcf",
+  "en": "(Something's strange... It feels like they're hiding something.)"
+ },
+ "s068:61": {
+  "src": "dee7fc1cd9",
+  "en": "Hey. Sorry to say it, everyone, but break time's over."
+ },
+ "s068:62": {
+  "src": "ab22ddf0ac",
+  "en": "The attack starts soon, so go and get ready, please."
+ },
+ "s068:64": {
+  "src": "818d81e003",
+  "en": "Yes, sir. Please excuse us."
+ },
+ "s068:65": {
+  "src": "6912d81eb2",
+  "en": "They all rushed off..."
+ },
+ "s068:66": {
+  "src": "f5ad0ee331",
+  "en": "Aha. Were you maybe gossiping about me?"
+ },
+ "s068:67": {
+  "src": "adf8dece86",
+  "en": "Um... Yes, we were."
+ },
+ "s068:68": {
+  "src": "8f503169d8",
+  "en": "Oh? Now I'm curious what you were saying."
+ },
+ "s068:69": {
+  "src": "3b77fc9993",
+  "en": "Won't you tell me, just between us?"
+ },
+ "s068:70": {
+  "src": "fb24785156",
+  "en": "(...Ugh, what do I say?)"
+ },
+ "s068:71": {
+  "src": "8f2f377bbf",
+  "en": "W-We were saying how amazing you are, {c23.k27}."
+ },
+ "s068:72": {
+  "src": "7c81cc0a42",
+  "en": "Really?"
+ },
+ "s068:73": {
+  "src": "3af1e8dc5c",
+  "en": "Wow, everyone was praising me that much? I'm embarrassed."
+ },
+ "s068:74": {
+  "src": "e8ff0fe744",
+  "en": "Ah... Yeah, I think I can guess what you were talking about."
+ },
+ "s068:75": {
+  "src": "90a5283b80",
+  "en": "Huh? Hadn't I told you that yet?"
+ },
+ "s068:76": {
+  "src": "54aa53d44c",
+  "en": "Sorry, sorry. It's a famous story in the {w245}."
+ },
+ "s068:77": {
+  "src": "63601ecf35",
+  "en": "I just assumed you knew it."
+ },
+ "s068:78": {
+  "src": "f2908ff63d",
+  "en": "{c23.k21}, you heard it too, didn't you?"
+ },
+ "s068:79": {
+  "src": "39f186c73b",
+  "en": "The story of how I saved {c23.k34} on {w398}."
+ },
+ "s068:80": {
+  "src": "97264821e9",
+  "en": "To tell the truth, it was more like a coincidence."
+ },
+ "s068:81": {
+  "src": "1e648a144a",
+  "en": "But the story's grown all sorts of embellishments..."
+ },
+ "s068:82": {
+  "src": "fc3d964095",
+  "en": "But... it's true that you saved {c23.k34}, isn't it?"
+ },
+ "s068:83": {
+  "src": "051dfb6485",
+  "en": "You saved the most important person there is. Isn't that a great achievement?"
+ },
+ "s068:84": {
+  "src": "97ffcb973c",
+  "en": "I didn't achieve anything."
+ },
+ "s068:85": {
+  "src": "369ba63b28",
+  "en": "I was given an achievement, and I'm bound by it."
+ },
+ "s068:86": {
+  "src": "d2d0df71ca",
+  "en": "(Bound by an achievement? It sounds really serious...)"
+ },
+ "s068:87": {
+  "src": "2521146997",
+  "en": "Thank you, {c23.k21}."
+ },
+ "s068:88": {
+  "src": "96fbf8fd8f",
+  "en": "...It wasn't {c23.k34} whose life was saved. It was mine."
+ },
+ "s068:89": {
+  "src": "80d9059751",
+  "en": "On {w398}, I spotted {c23.k34} as he was fleeing, and I caught up with him."
+ },
+ "s068:90": {
+  "src": "57cabae91c",
+  "en": "...But that was all. When he turned around--"
+ },
+ "s068:91": {
+  "src": "0ad8a4e7af",
+  "en": "{c18}What happened at that moment... I can't explain it well, even now."
+ },
+ "s068:92": {
+  "src": "9ccf64cd71",
+  "en": "But when I came to my senses, my friends were lying dead all around me."
+ },
+ "s068:93": {
+  "src": "e96e46b2d5",
+  "en": "All I could do was watch as the last of them fell."
+ },
+ "s068:94": {
+  "src": "d724a0505f",
+  "en": "I thought I was done for, too. That I was going to die there."
+ },
+ "s068:95": {
+  "src": "a5d89d50cb",
+  "en": "But when I opened my eyes... I wasn't dead."
+ },
+ "s068:96": {
+  "src": "1d841a0982",
+  "en": "...Haah... haah..."
+ },
+ "s068:97": {
+  "src": "d26c4e40bd",
+  "en": "It appears that is settled."
+ },
+ "s068:98": {
+  "src": "2011938a36",
+  "en": "--Kagetoki, we go."
+ },
+ "s068:99": {
+  "src": "755d353860",
+  "en": "...Ngh..."
+ },
+ "s068:100": {
+  "src": "ccbe7f389a",
+  "en": "It wasn't a deal or a threat. It wasn't even an order."
+ },
+ "s068:101": {
+  "src": "0d6d1f2f6a",
+  "en": "There was no question of ever defying {c23.k34}."
+ },
+ "s068:102": {
+  "src": "c293f5f68d",
+  "en": "...{c23.k34} had long since become my lord."
+ },
+ "s068:103": {
+  "src": "c646ec2bc7",
+  "en": "And that's how you... came to the {w245}, {c23.k27}."
+ },
+ "s068:104": {
+  "src": "d85ba64f2b",
+  "en": "Haha... I wonder why I told you that."
+ },
+ "s068:105": {
+  "src": "380f5b182f",
+  "en": "I'd never told anyone until now."
+ },
+ "s068:106": {
+  "src": "f4564e6e5a",
+  "en": "I didn't even want to remember it..."
+ },
+ "s068:107": {
+  "src": "4e4b968bc2",
+  "en": "I haven't told anyone about this."
+ },
+ "s068:108": {
+  "src": "b3927343af",
+  "en": "Could you... keep it a secret?"
+ },
+ "s068:109": {
+  "src": "06e2748689",
+  "en": "Yes, I promise."
+ },
+ "s068:110": {
+  "src": "5d2d7349ac",
+  "en": "Thank you..."
+ },
+ "s068:111": {
+  "src": "ec20f6ba61",
+  "en": "Oh, right, {c23.k23} was calling for us. Will you come?"
+ },
+ "s068:112": {
+  "src": "0402fa0fd9",
+  "en": "R-Right. Sorry, sorry. I guess that got kind of gloomy."
+ },
+ "s068:113": {
+  "src": "8674e87356",
+  "en": "--Oh, {c23.k23} was calling for you. Will you come?"
+ },
+ "s068:114": {
+  "src": "009a7632fb",
+  "en": "(They're talking about what {c23.k27} did.)"
+ },
+ "s068:115": {
+  "src": "42686f1b45",
+  "en": "(But I'm not that close to {c23.k27}, so it's hard to go and ask.)"
+ },
+ "s068:116": {
+  "src": "0fb38e969c",
+  "en": "{c23.k21}. It was just as you said. The {w244} camp was empty."
+ },
+ "s068:117": {
+  "src": "c3ccd29758",
+  "en": "If we'd stormed in, we'd have played right into their hands. I thank you."
+ },
+ "s068:118": {
+  "src": "9e7584b2c1",
+  "en": "The real {w244} camp is at {w116}."
+ },
+ "s068:119": {
+  "src": "75feafc4f2",
+  "en": "I think we can get there unnoticed if we cross over {w52}."
+ },
+ "s068:120": {
+  "src": "f973018dab",
+  "en": "While we're crossing the mountain, they might... set it on fire."
+ },
+ "s068:121": {
+  "src": "9b5464c0c8",
+  "en": "(Will they believe me if I say something like this?)"
+ },
+ "s068:122": {
+  "src": "b87e8490d6",
+  "en": "{w52} is close to the {w244} stronghold."
+ },
+ "s068:123": {
+  "src": "2bfee1c37f",
+  "en": "I can't imagine the {w244} setting fires in a place like that."
+ },
+ "s068:124": {
+  "src": "a9c34c53cf",
+  "en": "But just in case, let's prepare to put out a fire."
+ },
+ "s068:125": {
+  "src": "2333157f06",
+  "en": "No, it's quite possible."
+ },
+ "s068:126": {
+  "src": "e8214ed242",
+  "en": "Let's make thorough preparations to put out a fire."
+ },
+ "s068:127": {
+  "src": "b5c3fcff91",
+  "en": "You're right. Let's head for the real {w244} camp, at {w116}."
+ },
+ "s068:128": {
+  "src": "ef7027e8a1",
+  "en": "Let's go to the real {w244} camp at {w116}."
+ },
+ "s068:129": {
+  "src": "95ce9594f9",
+  "en": "Outwit them, huh? The {w244} came all the way to {w52} to trap the {w245}."
+ },
+ "s068:130": {
+  "src": "0c333fc97b",
+  "en": "If we're going to outwit them, why not slip right past the {w244} army here at {w52}--"
+ },
+ "s068:131": {
+  "src": "3f32190313",
+  "en": "and take {w53} in one go?"
+ },
+ "s068:132": {
+  "src": "d6a5f02c53",
+  "en": "W-Wait a minute."
+ },
+ "s068:133": {
+  "src": "41b942a926",
+  "en": "The {w245} marched out for the just cause of protecting {w46}."
+ },
+ "s068:134": {
+  "src": "e806985ea8",
+  "en": "...As the {w296}, I have to object."
+ },
+ "s068:135": {
+  "src": "dcb8e46099",
+  "en": "We can't avoid fighting the {w244} army here at {w52}."
+ },
+ "s068:136": {
+  "src": "3776888c31",
+  "en": "Can you really see the big picture?"
+ },
+ "s068:137": {
+  "src": "2c42ef32a4",
+  "en": "It seems to me it matters more that the {w245} win in the end."
+ },
+ "s068:138": {
+  "src": "a5f68da970",
+  "en": "The {w244} have gone and split their forces between {w52} and {w53} for us."
+ },
+ "s068:139": {
+  "src": "e34c40fc32",
+  "en": "You won't often get a better chance than this to strike a blow at the {w244}."
+ },
+ "s068:140": {
+  "src": "b53aef19d8",
+  "en": "{c23.k24} has a point."
+ },
+ "s068:141": {
+  "src": "5610bf2407",
+  "en": "But either way, we can't reach {w53} without getting through {w52}."
+ },
+ "s068:142": {
+  "src": "9e9b0dcb42",
+  "en": "We'll have no choice but to fight the {w244} army that's here."
+ },
+ "s068:143": {
+  "src": "e1f9f2e700",
+  "en": "{c23.k23} seems eager to attack {w53}, too."
+ },
+ "s068:144": {
+  "src": "12d32809e5",
+  "en": "If only there were a road besides the highway the {w244} hold, {c23.k24}'s plan could work."
+ },
+ "s068:145": {
+  "src": "71e3b75e06",
+  "en": "Are you saying there is such a road?"
+ },
+ "s068:146": {
+  "src": "b85922cfb5",
+  "en": "Yes, there's a mountain path that only the locals know."
+ },
+ "s068:147": {
+  "src": "e432897d3b",
+  "en": "When I came here to scout in spring, I brought a local man over to the {w245}."
+ },
+ "s068:148": {
+  "src": "37dd57a427",
+  "en": "Shall I have him guide us?"
+ },
+ "s068:149": {
+  "src": "d2f2f07076",
+  "en": "No need to jump to conclusions."
+ },
+ "s068:150": {
+  "src": "c5a832b240",
+  "en": "In mountains like these, isn't there usually a path that only the local hunters know?"
+ },
+ "s068:151": {
+  "src": "07f44c57ec",
+  "en": "Among the men who volunteered for the {w245}, there should be one from this region."
+ },
+ "s068:152": {
+  "src": "f8fcc5179d",
+  "en": "It wouldn't be a waste of time just to hear what he has to say."
+ },
+ "s068:153": {
+  "src": "ae4fe4eede",
+  "en": "The one {c23.k25} brought was a boy about my own age."
+ },
+ "s068:154": {
+  "src": "b7b38d4805",
+  "en": "He'd been a hunter near here, and he knew a way to {w53} that didn't pass through {w116}, where the {w244} were camped."
+ },
+ "s068:155": {
+  "src": "60e3624755",
+  "en": "If he guides us, we can make for {w53} without fighting the {w244} at {w52}."
+ },
+ "s068:156": {
+  "src": "38c0638f79",
+  "en": "If we can take {w53} now, we can bring the end of the war with the {w244} closer."
+ },
+ "s068:157": {
+  "src": "ee5f729e00",
+  "en": "That's all very well, but if we leave the {w244} army here alone--"
+ },
+ "s068:158": {
+  "src": "4ebf228b21",
+  "en": "We'll be putting {w46} in danger, too."
+ },
+ "s068:159": {
+  "src": "ccf3232b92",
+  "en": "As long as {w53} is in {w244} hands, it's as if a dagger were pressed to {w46}'s throat."
+ },
+ "s068:160": {
+  "src": "ca818a2308",
+  "en": "Even if we strike the {w244} army at {w52} tonight, the {w244} will threaten {w46} again."
+ },
+ "s068:161": {
+  "src": "369e3892f3",
+  "en": "--All right. We'll attack {w53}."
+ },
+ "s068:162": {
+  "src": "ae22c11b99",
+  "en": "Not only have we seen through the enemy's plan, we have someone who knows a back road."
+ },
+ "s068:163": {
+  "src": "c837e9461e",
+  "en": "We can't let a chance like this slip away."
+ },
+ "s068:164": {
+  "src": "de6017f1f4",
+  "en": "Attack {w53}... It's true, we might be able to win now."
+ },
+ "s068:165": {
+  "src": "ec4a8bc292",
+  "en": "(We absolutely can't lose... Because I know the fate where we lost.)"
+ },
+ "s068:166": {
+  "src": "7fe0225529",
+  "en": "You have no doubts, {c23.k21}. I will follow that decision."
+ },
+ "s068:167": {
+  "src": "4357c6b01c",
+  "en": "All right, let's go. We have to offer up a victory to our princess."
+ },
+ "s068:168": {
+  "src": "0faec5e8cc",
+  "en": "Wh-Why is it for me...?"
+ },
+ "s068:169": {
+  "src": "1e9d83eeaf",
+  "en": "But the reason doesn't matter."
+ },
+ "s068:170": {
+  "src": "2c83d1163c",
+  "en": "We have to win."
+ },
+ "s068:171": {
+  "src": "39a52829a1",
+  "en": "Heh, when you say that, I don't feel that we can lose."
+ },
+ "s068:172": {
+  "src": "65cd8d3e28",
+  "en": "How strange."
+ },
+ "s068:173": {
+  "src": "5d5738a801",
+  "en": "Yes, I can win."
+ },
+ "s068:174": {
+  "src": "2bb0b7e18f",
+  "en": "...Thanks, {c23.k21}."
+ },
+ "s068:175": {
+  "src": "d607480667",
+  "en": "Is something bothering you, {c23.k21}?"
+ },
+ "s068:176": {
+  "src": "89794a58bd",
+  "en": "Yeah, I'm wondering what the {w244} army at {w52} will do."
+ },
+ "s068:177": {
+  "src": "b723ddfc7a",
+  "en": "Is it really all right to just leave them?"
+ },
+ "s068:178": {
+  "src": "7440fe30f2",
+  "en": "You're right."
+ },
+ "s068:179": {
+  "src": "247e99aba3",
+  "en": "If the {w244}'s main force turns back to {w53}, we'll be caught between them."
+ },
+ "s068:180": {
+  "src": "b3477ae1ef",
+  "en": "There is that danger. We'll certainly have to be quick."
+ },
+ "s068:181": {
+  "src": "c5611c8422",
+  "en": "But if we let this go, we may never get a better chance to attack {w53}."
+ },
+ "s068:182": {
+  "src": "baceb4c285",
+  "en": "So in the end... we'll have to face the danger sooner or later?"
+ },
+ "s068:183": {
+  "src": "62a8746c2c",
+  "en": "So you've made up your mind, too."
+ },
+ "s068:184": {
+  "src": "4d8c4faa5b",
+  "en": "Everyone's up for it, huh?"
+ },
+ "s068:185": {
+  "src": "cc2b70d5ba",
+  "en": "...All right. I'm ready, too."
+ },
+ "s068:186": {
+  "src": "8c1e45ee07",
+  "en": "Then let's work out how to attack {w53} right away."
+ },
+ "s068:187": {
+  "src": "0e0255ac6e",
+  "en": "This plan is a race against time. It'll be a busy night."
+ },
+ "s068:188": {
+  "src": "a37192de4d",
+  "en": "And so they began to discuss the plan, but..."
+ },
+ "s068:189": {
+  "src": "cd5cd79c14",
+  "en": "While I was struggling with words and place names I didn't know, the plan was settled in no time."
+ },
+ "s068:190": {
+  "src": "75b6e91a74",
+  "en": "First, {c23.k27} would lead the main force along another highway, as a decoy, to attack the camp at {w269}, before {w53}."
+ },
+ "s068:191": {
+  "src": "7f1d860aee",
+  "en": "While the {w244} left in {w53} were busy with {w269}, a unit would come by the mountain path and storm {w271}.",
+  "drop": [
+   "{w52}"
+  ]
+ },
+ "s068:192": {
+  "src": "f629a70396",
+  "en": "{w271} was where the leaders of the {w244} were. If it fell, they said, the {w244} would flee {w53}."
+ },
+ "s068:193": {
+  "src": "724b894453",
+  "en": "{c23.k27}, I'm leaving {w269} and the front to you."
+ },
+ "s068:194": {
+  "src": "7ad8db8a26",
+  "en": "We'll take {w271} as quickly as we can and bring the battle to a close."
+ },
+ "s068:195": {
+  "src": "9c16a65b8c",
+  "en": "So hold out until then."
+ },
+ "s068:196": {
+  "src": "fff77c2dfb",
+  "en": "Yeah, I'm counting on you."
+ },
+ "s068:197": {
+  "src": "d313bb56d0",
+  "en": "Well, I have to hurry, so I'll be going now."
+ },
+ "s068:198": {
+  "src": "d3442e15b7",
+  "en": "They settled the plan in no time, and they're quick to move out, too."
+ },
+ "s068:199": {
+  "src": "459c8ad7dc",
+  "en": "\"Then be as swift as a running hare, and the enemy will be too late to oppose you.\""
+ },
+ "s068:200": {
+  "src": "cf186288b7",
+  "en": "It means that once the battle starts, whoever moves faster wins."
+ },
+ "s068:201": {
+  "src": "563c47518a",
+  "en": "There's no time to be impressed."
+ },
+ "s068:202": {
+  "src": "663b40fead",
+  "en": "This whole plan depends on how swiftly we can attack."
+ },
+ "s068:203": {
+  "src": "962148c79a",
+  "en": "We'll go through the mountain path and close in on the heart of {w53} in one push."
+ },
+ "s068:204": {
+  "src": "8b9236cd4b",
+  "en": "Right."
+ },
+ "s068:205": {
+  "src": "2a4129d1fc",
+  "en": "...I see... You think we can't win even like this."
+ },
+ "s068:206": {
+  "src": "3e1abfa7d2",
+  "en": "Now, now, now. I think the same."
+ },
+ "s068:207": {
+  "src": "781596a519",
+  "en": "The soldiers haven't heard anything about attacking {w53}. If we push it, they'll be confused."
+ },
+ "s068:208": {
+  "src": "e11f74ee18",
+  "en": "...It's not enough just to win."
+ },
+ "s068:209": {
+  "src": "8e5fa60b64",
+  "en": "{c23.k27}? We're fighting in order to win, aren't we?"
+ },
+ "s068:210": {
+  "src": "5a9444f73a",
+  "en": "Oh, yeah... You're right."
+ },
+ "s068:211": {
+  "src": "7ca73c0595",
+  "en": "...If we're this divided, it'll be difficult to attack {w53}."
+ },
+ "s068:212": {
+  "src": "3d21e62905",
+  "en": "It seems better to face {w249} with all our strength tonight."
+ },
+ "s068:213": {
+  "src": "1f777a6222",
+  "en": "...Understood."
+ },
+ "s068:214": {
+  "src": "c5b696194b",
+  "en": "Right? What a relief."
+ },
+ "s068:215": {
+  "src": "f95fca3840",
+  "en": "I didn't know what I'd do if you said you were going, too."
+ },
+ "s068:216": {
+  "src": "139d531aa6",
+  "en": "To defend {w46}, we can't just leave the {w244} army at {w52} alone."
+ },
+ "s068:217": {
+  "src": "e208fbbe01",
+  "en": "We might take {w53}, only to have {w46} stolen from us."
+ },
+ "s068:218": {
+  "src": "dbdb57fb37",
+  "en": "If we're going to attack {w53}, we should consult {c23.k34} first."
+ },
+ "s068:219": {
+  "src": "6124052f92",
+  "en": "The war's being fought here. How can you sit and wait for {w278}'s orders?"
+ },
+ "s068:220": {
+  "src": "13d8f0f990",
+  "en": "I guess it's easy if all you do is obey."
+ },
+ "s068:221": {
+  "src": "77455809d7",
+  "en": "{c23.k24}, please don't pick on {c23.k27} too much."
+ },
+ "s068:222": {
+  "src": "019ea27a49",
+  "en": "Things aren't as simple as you think."
+ },
+ "s068:223": {
+  "src": "dc1a6cafa9",
+  "en": "Well, excuse me."
+ },
+ "s068:224": {
+  "src": "a762565e1b",
+  "en": "If {c23.k27} says we should consult {c23.k34}, then I'm sure we should."
+ },
+ "s068:225": {
+  "src": "d279091272",
+  "en": "There's something more important to {c23.k34} than taking {w53}. Am I wrong?"
+ },
+ "s068:226": {
+  "src": "2431f75274",
+  "en": "..."
+ },
+ "s068:227": {
+  "src": "277fd922fd",
+  "en": "Stop it! We're in the middle of a war camp. Don't fight among yourselves."
+ },
+ "s068:228": {
+  "src": "1e81dfa5ed",
+  "en": "Kagetoki is right, too. It's dangerous to leave the {w244} here and attack {w53}."
+ },
+ "s068:229": {
+  "src": "51d31b4987",
+  "en": "First, we face {w249}. All right?"
+ },
+ "s068:230": {
+  "src": "3a7adb9c7a",
+  "en": "Fortunately, we know what the enemy is up to."
+ },
+ "s068:231": {
+  "src": "42386ab01c",
+  "en": "Let's discuss how to attack."
+ },
+ "s068:232": {
+  "src": "9dd399aa6e",
+  "en": "All right. Everyone, wait here for a while."
+ },
+ "s068:233": {
+  "src": "05ec6d303f",
+  "en": "I wonder if it's true what they say, that Lord Kajiwara saw through {w249}'s trap."
+ },
+ "s068:235": {
+  "src": "66cfbf1e0a",
+  "en": "Yes, it's true. He's versed in strategy and the art of yin and yang, and careful in all things."
+ },
+ "s068:236": {
+  "src": "f0f343640b",
+  "en": "It must be no trouble at all for him to outwit the {w244}."
+ },
+ "s068:237": {
+  "src": "a34a57decd",
+  "en": "It's reassuring to have someone like that as {w296}."
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "s168:0": {
+  "src": "14e81ccf7b",
+  "en": "This energy is..."
+ },
+ "s168:1": {
+  "src": "226db38e64",
+  "en": "What's the matter, {c23.k31}?"
+ },
+ "s168:2": {
+  "src": "d2f6d9c834",
+  "en": "Oh, that's...!"
+ },
+ "s168:3": {
+  "src": "8058a04bb7",
+  "en": "{c23.k22}?!"
+ },
+ "s168:4": {
+  "src": "a460150d2d",
+  "en": "Oh, {c23.k21}. What a coincidence."
+ },
+ "s168:5": {
+  "src": "84ffbd842b",
+  "en": "I am glad for you, {c23.k21}. The {w486} of the {w492} was over here."
+ },
+ "s168:6": {
+  "src": "c5e773edd7",
+  "en": "It was {c23.k22}, after all. All eight are together again."
+ },
+ "s168:7": {
+  "src": "4cd1b07ba2",
+  "en": "You can tell from that? You're like a radar."
+ },
+ "s168:8": {
+  "src": "0e92c0bc99",
+  "en": "Ray-dar... Is that a word that people use, too?"
+ },
+ "s168:9": {
+  "src": "27c8e3a6db",
+  "en": "Haha, you never change, do you?"
+ },
+ "s168:10": {
+  "src": "6f846dcbcf",
+  "en": "{c23.k22}, it's been a while."
+ },
+ "s168:11": {
+  "src": "84aa3a6594",
+  "en": "Yeah, I'm glad to see that you're all doing well, too."
+ },
+ "s168:12": {
+  "src": "2deac3a29a",
+  "en": "{c23.k22}, what on earth have you been doing all this time?"
+ },
+ "s168:13": {
+  "src": "e6940201be",
+  "en": "This and that. Right now I'm on a bit of a bothersome errand..."
+ },
+ "s168:14": {
+  "src": "3327082500",
+  "en": "I came all the way to {w47} to look for somebody."
+ },
+ "s168:15": {
+  "src": "c670a864f0",
+  "en": "Who are you looking for?"
+ },
+ "s168:16": {
+  "src": "dd53139928",
+  "en": "You know of {w17}? There's a guy by that name in the {w244}."
+ },
+ "s168:17": {
+  "src": "7a74ef9923",
+  "en": "Well, I heard that he's going to let {w30} loose in {w47}. I can't just leave him to it, right?"
+ },
+ "s168:18": {
+  "src": "929f675b22",
+  "en": "So he's the one who was trying to attack the town with {w30}."
+ },
+ "s168:19": {
+  "src": "2959274c76",
+  "en": "Actually, there's an idiot who's letting {w30} loose in {w47}."
+ },
+ "s168:20": {
+  "src": "538ee1321a",
+  "en": "I've got to stop him."
+ },
+ "s168:21": {
+  "src": "f5cb9761b7",
+  "en": "Do you mean {w17}, by any chance?"
+ },
+ "s168:22": {
+  "src": "bb10bd00c6",
+  "en": "What, you already knew? About {c23.k39}, I mean."
+ },
+ "s168:23": {
+  "src": "74381cafdd",
+  "en": "I guess he's more famous than I thought."
+ },
+ "s168:24": {
+  "src": "76ae6ed42a",
+  "en": "From the look of it, you're here to get rid of the {w30} that {c23.k39} let loose, too?"
+ },
+ "s168:25": {
+  "src": "05a3ef154c",
+  "en": "Let's go together. It wouldn't be bad to get the {w480} back together after so long, right?"
+ },
+ "s168:26": {
+  "src": "090bc3a894",
+  "en": "I'm grateful. It's reassuring to have you with us."
+ },
+ "s168:27": {
+  "src": "f084bec90c",
+  "en": "As one of the {w480} with the same blessing of {w496}-- as {w501}, I'm counting on you."
+ },
+ "s168:28": {
+  "src": "4b566d8d43",
+  "en": "You haven't changed either, {c23.k23}."
+ },
+ "s168:29": {
+  "src": "f7a8b35d68",
+  "en": "When I hear that kind of thing, I really feel like I'm back to being one of the {w480}."
+ },
+ "s168:30": {
+  "src": "2f19210c18",
+  "en": "{c23.k22} is not back. You were one of the {w480} all along."
+ },
+ "s168:31": {
+  "src": "e5266e03e9",
+  "en": "Well, yeah, I guess so. One who skips out a lot, though.",
+  "drop": [
+   "{w480}"
+  ]
+ },
+ "s168:32": {
+  "src": "e6b6196198",
+  "en": "(Does {c23.k22} know a lot about the people of the {w244}? I wonder why...)"
+ },
+ "s168:33": {
+  "src": "5d3f8a8eef",
+  "en": "({c23.k22}, you came to stop {c23.k39}, as {w249}...)"
+ },
+ "s168:34": {
+  "src": "761fffa5de",
+  "en": "Now all of the {w480} are together again. Isn't that good, {c23.k21}?"
+ },
+ "s168:35": {
+  "src": "28b648d7a3",
+  "en": "Huh...? Oh, yeah. You're right."
+ },
+ "s168:36": {
+  "src": "b0543636d5",
+  "en": "It's reassuring to have {c23.k22} with us. Let's do our best together from now on."
+ },
+ "s168:37": {
+  "src": "638d30d59b",
+  "en": "Yeah. Well, within reason."
+ }
+}

@@ -1,0 +1,466 @@
+{
+ "s440:0": {
+  "src": "8e976202c4",
+  "en": "I'll deal with {c23.k36}."
+ },
+ "s440:1": {
+  "src": "f5f1249c2d",
+  "en": "I'm sorry, but please keep quiet as much as you can."
+ },
+ "s440:2": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s440:3": {
+  "src": "c1cff38d36",
+  "en": "You are late, {c23.k25}. The sun is already going down."
+ },
+ "s440:4": {
+  "src": "e70dafcfe7",
+  "en": "I'm sorry, {c23.k36}."
+ },
+ "s440:5": {
+  "src": "2b4e59ef7b",
+  "en": "(That child... is {c23.k36}...)"
+ },
+ "s440:6": {
+  "src": "238c1c7407",
+  "en": "It hasn't been long since I came here, so I got a little lost."
+ },
+ "s440:7": {
+  "src": "bd6be22056",
+  "en": "How brazen of you."
+ },
+ "s440:8": {
+  "src": "fa884f324a",
+  "en": "You said the same thing long ago, when you were late to come to my mansion in {w46}."
+ },
+ "s440:9": {
+  "src": "81e3a5c5d4",
+  "en": "Hehe. You remember it well."
+ },
+ "s440:10": {
+  "src": "d504901be5",
+  "en": "Did you think that I had grown senile, now that I am an {w30}?"
+ },
+ "s440:11": {
+  "src": "a8ef11af61",
+  "en": "Not at all."
+ },
+ "s440:12": {
+  "src": "af9e6dd057",
+  "en": "I betrayed the {w245} because I'm certain of your power, after all."
+ },
+ "s440:13": {
+  "src": "88be474522",
+  "en": "You did well to come back to us."
+ },
+ "s440:14": {
+  "src": "edb059e01a",
+  "en": "Since you left, I have had no one to play sugoroku with."
+ },
+ "s440:15": {
+  "src": "1f18b44bd5",
+  "en": "You were the only one who could match me, {c23.k25}."
+ },
+ "s440:16": {
+  "src": "6edd0139c9",
+  "en": "I'm honored that you would say so, {c23.k36}."
+ },
+ "s440:17": {
+  "src": "a252238b4a",
+  "en": "I miss the days when I used to come and go at {w66}."
+ },
+ "s440:18": {
+  "src": "084898eb91",
+  "en": "{c18}They were bright days, as if in a dream."
+ },
+ "s440:19": {
+  "src": "12a434ca84",
+  "en": "{c19}For you, too, who came to {w66} as an apothecary, it must have been a time of peace."
+ },
+ "s440:20": {
+  "src": "7ef96fee30",
+  "en": "...Why did you break it yourself?"
+ },
+ "s440:21": {
+  "src": "c52fdfb4ba",
+  "en": "You must know, and yet you ask. How cruel of you. I couldn't forgive it."
+ },
+ "s440:22": {
+  "src": "5477aa9f98",
+  "en": "You planted a {w591} in the {w475} of {w46}, to control {w473}."
+ },
+ "s440:23": {
+  "src": "db14d7c78e",
+  "en": "You cursed {w473}, the guardian of {w46}-- {w474}, so that only your own clan would prosper."
+ },
+ "s440:24": {
+  "src": "d3a3f76a8e",
+  "en": "It's a terrible curse, that could bring disaster on {w46}."
+ },
+ "s440:25": {
+  "src": "4e4fa93a93",
+  "en": "Perhaps it is. That was a spell of the {w379}."
+ },
+ "s440:26": {
+  "src": "a38d95b9ef",
+  "en": "A curse devised by those who are not human, to take {w46}."
+ },
+ "s440:27": {
+  "src": "2ac9cb8a1a",
+  "en": "It is a forbidden art, with no thought for the people who live in {w46}."
+ },
+ "s440:28": {
+  "src": "f43b59be48",
+  "en": "But that capital was rotten in any case."
+ },
+ "s440:29": {
+  "src": "dad1793614",
+  "en": "It was the decay that the nobles brought on, who see nothing but the inside of the capital."
+ },
+ "s440:30": {
+  "src": "96639f2cc5",
+  "en": "That is exactly why a new capital was needed."
+ },
+ "s440:31": {
+  "src": "04f45d8128",
+  "en": "If you had not destroyed {w474}, my great wish would have come true."
+ },
+ "s440:32": {
+  "src": "3cc5614738",
+  "en": "(Huh--? {c23.k25} destroyed {w474}?! No...)"
+ },
+ "s440:33": {
+  "src": "c598275fc6",
+  "en": "A new capital would have been born at {w53}."
+ },
+ "s440:34": {
+  "src": "e8eda576e9",
+  "en": "Hehe. Back then, I hated the {w244}."
+ },
+ "s440:35": {
+  "src": "b2eacfd637",
+  "en": "Besides, I wanted to try using what I'd learned on {w63}."
+ },
+ "s440:36": {
+  "src": "a1870c21f6",
+  "en": "I wanted to challenge you, and win. I was young, too."
+ },
+ "s440:37": {
+  "src": "9a2291a3b5",
+  "en": "I used a curse that defiled the {w475} of {w46}, and cut off the power of {w473}--"
+ },
+ "s440:38": {
+  "src": "0e3f21392e",
+  "en": "--It was a splendid curse."
+ },
+ "s440:39": {
+  "src": "66d95b25db",
+  "en": "With that one art of yours, {w474} perished, and a thousand curses burned my body."
+ },
+ "s440:40": {
+  "src": "1bc2f673ca",
+  "en": "Hehe, but didn't you come right back to life?"
+ },
+ "s440:41": {
+  "src": "4d67c8d473",
+  "en": "You can talk. When you learned that I was back, you and your brother came and attacked me."
+ },
+ "s440:42": {
+  "src": "0b4c75e949",
+  "en": "...How many years ago was it?"
+ },
+ "s440:43": {
+  "src": "bc97556187",
+  "en": "It hasn't even been two years."
+ },
+ "s440:44": {
+  "src": "6232262f2f",
+  "en": "Has it been only so long? I am still not used to it..."
+ },
+ "s440:45": {
+  "src": "835a218f87",
+  "en": "It seems that time passes differently for the body of an {w30} than for a person."
+ },
+ "s440:46": {
+  "src": "c9db89fe80",
+  "en": "That time... I lost to you, now that you were an {w30}, and I understood."
+ },
+ "s440:47": {
+  "src": "f5f48dfa19",
+  "en": "That I was no match for you, with {w241}."
+ },
+ "s440:48": {
+  "src": "34893596b5",
+  "en": "Kukuku. That does not sound like you."
+ },
+ "s440:49": {
+  "src": "8ee15681f2",
+  "en": "Did you not hate the {w244}?"
+ },
+ "s440:50": {
+  "src": "b4bfb00cce",
+  "en": "I was inexperienced back then."
+ },
+ "s440:51": {
+  "src": "65d5c98608",
+  "en": "It's been five years since I joined the {w245}, but..."
+ },
+ "s440:52": {
+  "src": "8a6956f44a",
+  "en": "I learned that the {w245} are no different from the {w244} of old."
+ },
+ "s440:53": {
+  "src": "d45bc92f7f",
+  "en": "In that case, the best plan is to be on the side that wins."
+ },
+ "s440:54": {
+  "src": "a9a36c1978",
+  "en": "Hahaha!! How amusing."
+ },
+ "s440:55": {
+  "src": "6d8f63cb4f",
+  "en": "You tried to take my life twice, and now you brazenly cozy up to me."
+ },
+ "s440:56": {
+  "src": "5bf4fa16e9",
+  "en": "The more amusing someone is, the better you like them, don't you?"
+ },
+ "s440:57": {
+  "src": "4c464c4490",
+  "en": "It's only because it's you, {c23.k36}, that I felt like doing something so reckless."
+ },
+ "s440:58": {
+  "src": "dce93ea430",
+  "en": "Besides, I've brought you a gift."
+ },
+ "s440:59": {
+  "src": "97255f98cd",
+  "en": "The power and the sacred energy of the {w477}. You must have any number of uses for her."
+ },
+ "s440:60": {
+  "src": "cc2c711c3f",
+  "en": "(...All I can do now is believe in {c23.k25}...)"
+ },
+ "s440:61": {
+  "src": "c38b4254ae",
+  "en": "Is that girl the {w477}?"
+ },
+ "s440:62": {
+  "src": "83d21090a3",
+  "en": "I hear that she has sealed the {w30} of our army, and fought like a demon god, but..."
+ },
+ "s440:63": {
+  "src": "cebc6c11ca",
+  "en": "she is very quiet. What are you scheming?"
+ },
+ "s440:64": {
+  "src": "b6c1082853",
+  "en": "(...! Kiyomori suspects me. If this goes on...)"
+ },
+ "s440:65": {
+  "src": "dd280513cb",
+  "en": "There's no need to worry. Please look at this."
+ },
+ "s440:66": {
+  "src": "15f67d2eeb",
+  "en": "Is that... {w226}?"
+ },
+ "s440:67": {
+  "src": "05553a9e8f",
+  "en": "It's the power that the {w479} relied on..."
+ },
+ "s440:68": {
+  "src": "a988212bef",
+  "en": "She's lost {w226}, and with it the will to resist."
+ },
+ "s440:69": {
+  "src": "2982f12e84",
+  "en": "(This is an act. I have to play along, too!)"
+ },
+ "s440:70": {
+  "src": "ad33d6857c",
+  "en": "(...If I don't, then this time, we really won't have a future.)"
+ },
+ "s440:71": {
+  "src": "a1261e2dba",
+  "en": "Give it back! That's mine!!"
+ },
+ "s440:72": {
+  "src": "a93e8d0337",
+  "en": "Whoops..."
+ },
+ "s440:73": {
+  "src": "06c60e8f4f",
+  "en": "I can't give it back to you now."
+ },
+ "s440:74": {
+  "src": "d16bc1cfa3",
+  "en": "It'd be a problem if you crossed time and space to escape."
+ },
+ "s440:75": {
+  "src": "2ad50ee2bb",
+  "en": "Traitor! Give it back!"
+ },
+ "s440:76": {
+  "src": "ed46ccf4a7",
+  "en": "Silence!! You are too loud!"
+ },
+ "s440:77": {
+  "src": "6642889c01",
+  "en": "...Ngh!"
+ },
+ "s440:78": {
+  "src": "0f745474ae",
+  "en": "Hehe... {c23.k25}, she truly hates you."
+ },
+ "s440:79": {
+  "src": "d37c803826",
+  "en": "Did you still doubt me, even now? You're not very kind."
+ },
+ "s440:80": {
+  "src": "40f4e16ffc",
+  "en": "Heh, your schemes have made me suffer many times, after all."
+ },
+ "s440:81": {
+  "src": "3073956c9d",
+  "en": "So that is {w226}. Once more, I could do as I please with the power of the two dragons, yin and yang."
+ },
+ "s440:82": {
+  "src": "8a0cc32bb8",
+  "en": "Yes, please try it."
+ },
+ "s440:83": {
+  "src": "6a9525946c",
+  "en": "(Benkei?! He's giving the reverse scale to {c23.k36}--?)"
+ },
+ "s440:84": {
+  "src": "95d32d4ff7",
+  "en": "(No. I decided to believe in him.)"
+ },
+ "s440:85": {
+  "src": "b3cc012ecd",
+  "en": "Let me see--"
+ },
+ "s440:86": {
+  "src": "eb985270af",
+  "en": "...Ngh! You... reject me?"
+ },
+ "s440:87": {
+  "src": "b45e6be066",
+  "en": "Oh... Could it be that the yang energy of {w10} is bad for your body, {c23.k36}?"
+ },
+ "s440:88": {
+  "src": "249a35b3b8",
+  "en": "What do you say? Why not make this {w479} your vessel, {c23.k36}?"
+ },
+ "s440:89": {
+  "src": "836f5f433a",
+  "en": "You could wield the power of {w10} as you please, too."
+ },
+ "s440:90": {
+  "src": "5c0b84aea5",
+  "en": "This girl will die, you know."
+ },
+ "s440:91": {
+  "src": "82de8ac2c7",
+  "en": "Yes, I know. I brought her here as an offering in the first place."
+ },
+ "s440:92": {
+  "src": "a902d62d94",
+  "en": "You've got to be... kidding. Who'd be an offering?!"
+ },
+ "s440:93": {
+  "src": "813698033e",
+  "en": "It would do no good to the {w244}, or to me."
+ },
+ "s440:94": {
+  "src": "dd69884b4a",
+  "en": "Stop it! Let me go!"
+ },
+ "s440:95": {
+  "src": "71c4d3f063",
+  "en": "How pitiful. That young {w245} pup will be surprised, too."
+ },
+ "s440:96": {
+  "src": "b14c7d1bdb",
+  "en": "The {w479} that he held up as his banner will now bring harm to the {w245}..."
+ },
+ "s440:97": {
+  "src": "2faf87473c",
+  "en": "--!"
+ },
+ "s440:98": {
+  "src": "63f414272c",
+  "en": "({c23.k36} has left his body...)"
+ },
+ "s440:99": {
+  "src": "2f739cf11c",
+  "en": "{w477}, offer up your body to me."
+ },
+ "s440:100": {
+  "src": "73b815e6c5",
+  "en": "(Not yet? If this goes on, I'll-- {c23.k36} will take me over.)"
+ },
+ "s440:101": {
+  "src": "521cc23a8e",
+  "en": "(But I have to believe... I decided that I'd believe in him to the end.)"
+ },
+ "s440:102": {
+  "src": "f2995c6816",
+  "en": "{c18}{c23.k21}--"
+ },
+ "s440:103": {
+  "src": "d15fc6da5e",
+  "en": "Now, a new age begins."
+ },
+ "s440:104": {
+  "src": "822a973374",
+  "en": "{c19}Now!"
+ },
+ "s440:105": {
+  "src": "17c3395827",
+  "en": "--Yes!"
+ },
+ "s440:106": {
+  "src": "8db0d76df9",
+  "en": "What?"
+ },
+ "s440:107": {
+  "src": "1ed5060b78",
+  "en": "The Yata no Kagami...?! Where on earth did you get that--?"
+ },
+ "s440:108": {
+  "src": "1982919662",
+  "en": "Ngh... Ugh... Graaaah! ...Benkei... Curse you!"
+ },
+ "s440:109": {
+  "src": "db294df492",
+  "en": "Kiyomori, I'll seal you!"
+ },
+ "s440:110": {
+  "src": "0843de78a8",
+  "en": "Come around, voice of Heaven!"
+ },
+ "s440:111": {
+  "src": "24958fefaf",
+  "en": "Impudent girl...! Do you think that I will let you seal me quietly?!"
+ },
+ "s440:112": {
+  "src": "a4ad97fb2b",
+  "en": "Resound, voice of Earth!"
+ },
+ "s440:113": {
+  "src": "6fbf269ea2",
+  "en": "Curses, fill this place! Scatter defilement forever, and let Heaven and Earth be unclean!!"
+ },
+ "s440:114": {
+  "src": "e5ef23f20f",
+  "en": "Seal this being!"
+ },
+ "s440:115": {
+  "src": "98be25840f",
+  "en": "Uwaaaaaah!"
+ }
+}

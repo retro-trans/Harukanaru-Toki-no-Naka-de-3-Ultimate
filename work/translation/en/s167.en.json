@@ -1,0 +1,358 @@
+{
+ "s167:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s167:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s167:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s167:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s167:4": {
+  "src": "18abead580",
+  "en": "Common B, Chapter 7"
+ },
+ "s167:5": {
+  "src": "184172afcb",
+  "en": "Kurou, Chapter 7"
+ },
+ "s167:6": {
+  "src": "9f2f6cd1ad",
+  "en": "Yuzuru, Chapter 7"
+ },
+ "s167:7": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s167:8": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s167:9": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s167:10": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s167:11": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s167:12": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s167:13": {
+  "src": "cc6f9da5d9",
+  "en": "I can't forgive them for attacking {w47}!"
+ },
+ "s167:14": {
+  "src": "eae59b7f25",
+  "en": "We have to hurry and go around sealing them."
+ },
+ "s167:15": {
+  "src": "9a49dcd49a",
+  "en": "Was this the first that {w47} had heard of {w30}?"
+ },
+ "s167:16": {
+  "src": "ead7b8035d",
+  "en": "Could it be... {w249}?"
+ },
+ "s167:17": {
+  "src": "db1a979428",
+  "en": "There's no use guessing. Let's look into it."
+ },
+ "s167:18": {
+  "src": "ad91061959",
+  "en": "I have no idea."
+ },
+ "s167:19": {
+  "src": "ead7b8035d",
+  "en": "Could it be... {w249}?"
+ },
+ "s167:20": {
+  "src": "db1a979428",
+  "en": "There's no use guessing. Let's look into it."
+ },
+ "s167:21": {
+  "src": "ad91061959",
+  "en": "I have no idea."
+ },
+ "s167:22": {
+  "src": "5866871b25",
+  "en": "Maybe... it's {w17}."
+ },
+ "s167:23": {
+  "src": "825d633a77",
+  "en": "That would help. Thank you, {c23.k30}, {c23.k27}."
+ },
+ "s167:24": {
+  "src": "20bb480b93",
+  "en": "But I'd feel bad. We'll manage somehow on our own."
+ },
+ "s167:25": {
+  "src": "03a4f51786",
+  "en": "You have a home in {w47}, too, and not just in {w46}?"
+ },
+ "s167:26": {
+  "src": "c309211349",
+  "en": "{w47} was going to be attacked by {w30}-- Having learned of this in {w53}, we headed straight for the east."
+ },
+ "s167:27": {
+  "src": "048b8a7489",
+  "en": "{w47} in this world is a new city, the capital of the warriors."
+ },
+ "s167:28": {
+  "src": "a90784cd63",
+  "en": "{c23.k23}'s brother, {c23.k34}, is here, too."
+ },
+ "s167:29": {
+  "src": "6ad22ae023",
+  "en": "There are more {w30} now."
+ },
+ "s167:30": {
+  "src": "c8d064cd96",
+  "en": "I see. Then the report that they would attack {w47} was indeed true."
+ },
+ "s167:31": {
+  "src": "54b71a7679",
+  "en": "The \"crows of {w48}\" are amazing."
+ },
+ "s167:32": {
+  "src": "43f5a86bc2",
+  "en": "I could not see it, even when I followed the {w475} in {w53}."
+ },
+ "s167:33": {
+  "src": "9d33149d97",
+  "en": "Humans are pretty impressive too, don't you think?"
+ },
+ "s167:34": {
+  "src": "759df7fdff",
+  "en": "Yes, you always surprise me. You are amazing!"
+ },
+ "s167:35": {
+  "src": "df5cac9a87",
+  "en": "Haha, you really are so honest it's startling."
+ },
+ "s167:36": {
+  "src": "5424e943e4",
+  "en": "It seems that people in the town have begun to talk of {w30} appearing, too."
+ },
+ "s167:37": {
+  "src": "8bead446cc",
+  "en": "I see... So there are enough of them for people to talk about."
+ },
+ "s167:38": {
+  "src": "4e33ad66a4",
+  "en": "Yes. It may be a different world, but I can't think of it as someone else's problem."
+ },
+ "s167:39": {
+  "src": "bb5c7c1c3c",
+  "en": "Yes... When people fall victim to them, they too become {w30}."
+ },
+ "s167:40": {
+  "src": "e000bb4e4a",
+  "en": "I bet they never thought that they'd be the ones attacked."
+ },
+ "s167:41": {
+  "src": "4a151e9f0e",
+  "en": "To think that they'd do something so cowardly."
+ },
+ "s167:42": {
+  "src": "efc734e78e",
+  "en": "Who's behind this? It must be someone among the {w244}, but..."
+ },
+ "s167:43": {
+  "src": "5102725125",
+  "en": "You're right. I wonder who let the {w30} loose..."
+ },
+ "s167:44": {
+  "src": "ef061cd3cf",
+  "en": "Heh, if {w249} was the type to do something this petty, we'd have it easy."
+ },
+ "s167:45": {
+  "src": "282d45bf9e",
+  "en": "If I were {w249}, I'd just strike at {w79} and be done with it."
+ },
+ "s167:46": {
+  "src": "7f5ee7160b",
+  "en": "What?! You'd go after {c23.k34}?!"
+ },
+ "s167:47": {
+  "src": "8cc0d77c06",
+  "en": "I said, if I were {w249}."
+ },
+ "s167:48": {
+  "src": "a34a327f81",
+  "en": "Spreading rumors for nothing doesn't get them anything. Not if they're out to win, anyway."
+ },
+ "s167:49": {
+  "src": "8ffde7102d",
+  "en": "But..."
+ },
+ "s167:50": {
+  "src": "06336983ad",
+  "en": "if it is not {c23.k34}'s life that they are after, then it is another matter."
+ },
+ "s167:51": {
+  "src": "a330a37754",
+  "en": "It is easier to do a thing than to worry over it. There are paths that open only when you act."
+ },
+ "s167:52": {
+  "src": "22851586f4",
+  "en": "{c23.k29}, should we not trace where the {w30} are coming from?"
+ },
+ "s167:53": {
+  "src": "758905bb98",
+  "en": "We should."
+ },
+ "s167:54": {
+  "src": "03726015a0",
+  "en": "We will know if we follow the energies that gather. It will be all right, {c23.k21}."
+ },
+ "s167:55": {
+  "src": "5102725125",
+  "en": "You're right. I wonder who let the {w30} loose..."
+ },
+ "s167:56": {
+  "src": "23fd65f6fb",
+  "en": "{c23.k39}? Does he have that kind of nerve?"
+ },
+ "s167:57": {
+  "src": "1995ffd39d",
+  "en": "He's the type for flowers and breezes, and the pathos of things, right?"
+ },
+ "s167:58": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s167:59": {
+  "src": "c662687db8",
+  "en": "--Hm? Did I get something wrong, {c23.k28}?"
+ },
+ "s167:60": {
+  "src": "e32c9266b5",
+  "en": "{c23.k39} may have... changed from what he once was. But... to do such a thing..."
+ },
+ "s167:61": {
+  "src": "c75c57f59b",
+  "en": "There's no need to rush to a conclusion."
+ },
+ "s167:62": {
+  "src": "dc429951f5",
+  "en": "It may be {c23.k39}, and it may not."
+ },
+ "s167:63": {
+  "src": "212d210f21",
+  "en": "Either way, we should find out who it is as we look into it."
+ },
+ "s167:64": {
+  "src": "e2f81312cf",
+  "en": "For now, let's settle down somewhere."
+ },
+ "s167:65": {
+  "src": "52a9721bec",
+  "en": "It would be best to take our time over this."
+ },
+ "s167:66": {
+  "src": "5c85e9a71b",
+  "en": "In that case, why don't you all come to our home?"
+ },
+ "s167:67": {
+  "src": "670f4ae457",
+  "en": "Huh? Whaaat?"
+ },
+ "s167:68": {
+  "src": "99fe6de471",
+  "en": "{c23.k27}, is there some problem?"
+ },
+ "s167:69": {
+  "src": "56f50af222",
+  "en": "N-No, it's not that, but..."
+ },
+ "s167:70": {
+  "src": "08258094e7",
+  "en": "M-Maybe you'd better not. It's just a shack, really."
+ },
+ "s167:71": {
+  "src": "f0675ffe53",
+  "en": "{c23.k30} says we can come to your home, but {c23.k27} is..."
+ },
+ "s167:72": {
+  "src": "6477f09d2f",
+  "en": "Y... Yep."
+ },
+ "s167:73": {
+  "src": "7845580ff0",
+  "en": "Oh, no... {c23.k21}, don't say such a sad thing."
+ },
+ "s167:74": {
+  "src": "2abf6a58e1",
+  "en": "I'm sure that our mother would be happy if you came."
+ },
+ "s167:75": {
+  "src": "7f4d4fa6f0",
+  "en": "Yes. The Kajiwara were a band of warriors from {w47} to begin with."
+ },
+ "s167:76": {
+  "src": "a53f292a25",
+  "en": "Our ancestor is enshrined at the Goryou Shrine in {w47}, you know."
+ },
+ "s167:77": {
+  "src": "b1e89cd856",
+  "en": "...But would it not be a burden to have so many of us stay?"
+ },
+ "s167:78": {
+  "src": "1bb4d9c898",
+  "en": "Yes, maybe it would be better to look for an inn, as we did in {w48}."
+ },
+ "s167:79": {
+  "src": "292012fcdb",
+  "en": "{c23.k27}, do you know of an inn nearby where this many people could stay?"
+ },
+ "s167:80": {
+  "src": "ee5ee1d7f5",
+  "en": "Oh, no, no, no, it's fine, sorry. Don't hold back."
+ },
+ "s167:81": {
+  "src": "3d84627a40",
+  "en": "I'm happy to have everyone come. It's just that our home's so small, you know?"
+ },
+ "s167:82": {
+  "src": "11f8171a2c",
+  "en": "I just felt a little awkward about it..."
+ },
+ "s167:83": {
+  "src": "5c6e2fef0e",
+  "en": "What are you talking about? It's a splendid house."
+ },
+ "s167:84": {
+  "src": "505590bfbf",
+  "en": "Ha... Hahaha. You think so? Yep, I guess it is..."
+ },
+ "s167:85": {
+  "src": "c94a9717e0",
+  "en": "...I guess so... If it's {w47}, it's the same wherever we are..."
+ },
+ "s167:86": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s167:87": {
+  "src": "276dfd2bb9",
+  "en": "Hm? No, nothing. Well then, you're all invited to our home!"
+ },
+ "s167:88": {
+  "src": "9b5220d952",
+  "en": "Then let's go to Kagetoki's home-- the {w80}."
+ }
+}

@@ -1,0 +1,438 @@
+{
+ "s302:0": {
+  "src": "166da6f123",
+  "en": "But if you sleep in the daytime, maybe you won't be able to sleep at night again."
+ },
+ "s302:1": {
+  "src": "ca80fb4838",
+  "en": "You should sleep a little."
+ },
+ "s302:2": {
+  "src": "990b844c63",
+  "en": "Really? Naps feel good."
+ },
+ "s302:3": {
+  "src": "f5017f40af",
+  "en": "(I wonder if he's all right. It looks like he's having a bad dream...)"
+ },
+ "s302:4": {
+  "src": "08dd3b17e5",
+  "en": "(I'm sure he's all right.)"
+ },
+ "s302:5": {
+  "src": "bcddd05204",
+  "en": "It's all right, {c23.k26}. Sleep well for now."
+ },
+ "s302:6": {
+  "src": "e2103a355c",
+  "en": "(Maybe he'll feel safe and sleep if I hold his hand.)"
+ },
+ "s302:7": {
+  "src": "1b07471c7b",
+  "en": "(I'll wake him up. That'd be better.)"
+ },
+ "s302:8": {
+  "src": "4f524f59e3",
+  "en": "Geez, when it's this hot every day, I don't feel like going out."
+ },
+ "s302:9": {
+  "src": "fb0dec2463",
+  "en": "But don't you think it's cooler than in our own world?"
+ },
+ "s302:10": {
+  "src": "69b96e439d",
+  "en": "You think so? Isn't it the same everywhere? Hot is hot."
+ },
+ "s302:11": {
+  "src": "459a97626b",
+  "en": "Really? What do you think, {c23.k26}?"
+ },
+ "s302:12": {
+  "src": "b5b0618891",
+  "en": "Huh? Oh, right... Yes, you're right."
+ },
+ "s302:13": {
+  "src": "810b3e25dd",
+  "en": "Hm...? {c23.k26}, were you listening just now?"
+ },
+ "s302:14": {
+  "src": "488ea1552d",
+  "en": "No... Um, I'm sorry. I was a little dazed from the heat..."
+ },
+ "s302:15": {
+  "src": "87e643cad2",
+  "en": "...{c23.k26}, aren't you short on sleep?"
+ },
+ "s302:16": {
+  "src": "a7445ceb2c",
+  "en": "You're right... You look a little pale."
+ },
+ "s302:17": {
+  "src": "e752723828",
+  "en": "I know that it's hard to sleep when it's hot. But you've hardly slept lately, right?"
+ },
+ "s302:18": {
+  "src": "131f9cefcc",
+  "en": "Why don't you take a nap or something?"
+ },
+ "s302:19": {
+  "src": "8d9094e0ff",
+  "en": "I can't sleep in the middle of the day. I'm not you, {c23.k22}."
+ },
+ "s302:20": {
+  "src": "8726d27288",
+  "en": "I don't think it's good to push yourself, though..."
+ },
+ "s302:21": {
+  "src": "27fbfd04a5",
+  "en": "Yes, it'd throw off the rhythm of my day."
+ },
+ "s302:22": {
+  "src": "e5884cfd0c",
+  "en": "If I can, I'd like to sleep well at night..."
+ },
+ "s302:23": {
+  "src": "00f72d6b25",
+  "en": "At night, in the summer, you've got mosquitoes and who knows what flying around, so you can't sleep."
+ },
+ "s302:24": {
+  "src": "e09ac14a52",
+  "en": "What are you talking about? You always sleep just fine, {c23.k22}."
+ },
+ "s302:25": {
+  "src": "7c09d0c5a2",
+  "en": "Huh? Is it starting to rain?"
+ },
+ "s302:26": {
+  "src": "8bfafa1d27",
+  "en": "It's an evening shower. I wonder if it'll get a little cooler."
+ },
+ "s302:27": {
+  "src": "727562de3c",
+  "en": "If it does, maybe I'll be able to sleep well tonight."
+ },
+ "s302:28": {
+  "src": "989a4b2161",
+  "en": "I'm going to do my sword practice in the garden, too..."
+ },
+ "s302:29": {
+  "src": "5bb929daf2",
+  "en": "If we end up going out, I'll be sure to wake you up."
+ },
+ "s302:30": {
+  "src": "092aad6fc0",
+  "en": "You should go and get some good sleep."
+ },
+ "s302:31": {
+  "src": "c252fa47c1",
+  "en": "You, too, Senpai...?"
+ },
+ "s302:32": {
+  "src": "429ceb5553",
+  "en": "If you're hot, I think it'd feel even better to pour some water over yourself before you sleep."
+ },
+ "s302:33": {
+  "src": "d818558b6b",
+  "en": "Yeah, it's like after the pool."
+ },
+ "s302:34": {
+  "src": "0c44231af5",
+  "en": "You're worn out, but you can't get enough of it, right?"
+ },
+ "s302:35": {
+  "src": "c5d67a98a3",
+  "en": "...All right. It's true that I can't concentrate..."
+ },
+ "s302:36": {
+  "src": "6b6786f6f4",
+  "en": "If we aren't going out for a while, I'll go and rest."
+ },
+ "s302:37": {
+  "src": "36db7f7b65",
+  "en": "--One, two!"
+ },
+ "s302:38": {
+  "src": "5b424b8bdf",
+  "en": "One, two, three!"
+ },
+ "s302:39": {
+  "src": "780ca2d0f6",
+  "en": "{c23.k21}, won't you rest a little, if you like?"
+ },
+ "s302:40": {
+  "src": "780e610ccc",
+  "en": "We were given some melons, so I cooled them."
+ },
+ "s302:41": {
+  "src": "9340c613f9",
+  "en": "Okay, thank you, {c23.k30}. I'm coming."
+ },
+ "s302:42": {
+  "src": "234b71cee0",
+  "en": "Let's eat! {c17.i5}"
+ },
+ "s302:43": {
+  "src": "7c10370dff",
+  "en": "...Yeah! It's delicious!"
+ },
+ "s302:44": {
+  "src": "ead0ebbaed",
+  "en": "There's nothing like something cold after you exercise."
+ },
+ "s302:45": {
+  "src": "f9bf0b81a9",
+  "en": "Hehe, you were concentrating so hard."
+ },
+ "s302:46": {
+  "src": "369d9631d1",
+  "en": "I almost didn't dare to call you."
+ },
+ "s302:47": {
+  "src": "a05a852b99",
+  "en": "You're right. Has it been a pretty long time?"
+ },
+ "s302:48": {
+  "src": "5d2ddf0e8f",
+  "en": "By the way, who gave you these?"
+ },
+ "s302:49": {
+  "src": "59b232ab23",
+  "en": "They say that {c23.k25} got them from his older brother, who lives in {w48}."
+ },
+ "s302:50": {
+  "src": "a9fdb2e23a",
+  "en": "He gave us so many that we can't cool them all at once."
+ },
+ "s302:51": {
+  "src": "c079e715d2",
+  "en": "Oh, you've got something good there."
+ },
+ "s302:52": {
+  "src": "76eaa2bf4c",
+  "en": "Do you two want some? They say that {c23.k25} got them."
+ },
+ "s302:53": {
+  "src": "9bd818d684",
+  "en": "...I see. I will have some."
+ },
+ "s302:54": {
+  "src": "a5c6d443d4",
+  "en": "I'll go and call everyone else, too."
+ },
+ "s302:55": {
+  "src": "376cdf9e0e",
+  "en": "But how many in the world did you get, {c23.k25}?"
+ },
+ "s302:56": {
+  "src": "4e45dd0dc2",
+  "en": "He even sent people along to make me take them, when I couldn't carry them all."
+ },
+ "s302:57": {
+  "src": "3378c686a1",
+  "en": "It seems that my brother has more than he knows what to do with, too."
+ },
+ "s302:58": {
+  "src": "d4bd298237",
+  "en": "When you grow these, you get a ridiculous lot of them."
+ },
+ "s302:59": {
+  "src": "ae19b97360",
+  "en": "Looks like we could play watermelon splitting."
+ },
+ "s302:60": {
+  "src": "8b7338463b",
+  "en": "Watermelon splitting?"
+ },
+ "s302:61": {
+  "src": "8b7338463b",
+  "en": "Watermelon splitting?"
+ },
+ "s302:62": {
+  "src": "d7b286740a",
+  "en": "A watermelon... These are melons, but you put one on the beach."
+ },
+ "s302:63": {
+  "src": "147fea9d39",
+  "en": "You put on a blindfold, and hit it with a stick, and split it with a bang."
+ },
+ "s302:64": {
+  "src": "4ab06135c4",
+  "en": "An art of cutting through with a single stroke."
+ },
+ "s302:65": {
+  "src": "5fbfc8d1eb",
+  "en": "Hmm, if anything, it's mostly about finding out where it is."
+ },
+ "s302:66": {
+  "src": "4d4d14c1b3",
+  "en": "Well, either way, I think {c23.k29} could do it in one go."
+ },
+ "s302:67": {
+  "src": "bee1378b4b",
+  "en": "Yeah."
+ },
+ "s302:68": {
+  "src": "131dbcd9ee",
+  "en": "Wow, that sounds fun!"
+ },
+ "s302:69": {
+  "src": "0ed6c37bc2",
+  "en": "Since we have them, why don't we do it tonight? The watermelon splitting."
+ },
+ "s302:70": {
+  "src": "68bb863470",
+  "en": "(I wonder if {c23.k26} was able to sleep well.)"
+ },
+ "s302:71": {
+  "src": "f37e858011",
+  "en": "Oh... Is something the matter?"
+ },
+ "s302:72": {
+  "src": "1d93fce2fe",
+  "en": "Oh, no, it's nothing."
+ },
+ "s302:73": {
+  "src": "c27087f250",
+  "en": "Maybe I'll go and see how he's doing."
+ },
+ "s302:74": {
+  "src": "ef408cfb8c",
+  "en": "{c23.k30}, thank you. It was delicious. I'll go and clean up."
+ },
+ "s302:75": {
+  "src": "998dfa5244",
+  "en": "(If he's asleep... I mustn't wake him up.)"
+ },
+ "s302:76": {
+  "src": "4a864958f5",
+  "en": "{c23.k26}...?"
+ },
+ "s302:77": {
+  "src": "3629d57c21",
+  "en": "(He's asleep... Maybe I was worrying too much.)"
+ },
+ "s302:78": {
+  "src": "26a42426c7",
+  "en": "(...It's kind of rare to see Yuzuru so defenseless...)"
+ },
+ "s302:79": {
+  "src": "6cc967152e",
+  "en": "Mm... Mmm..."
+ },
+ "s302:80": {
+  "src": "a4ce9a7ab9",
+  "en": "(But he's having a nightmare, after all. I wonder if it's a bad dream.)"
+ },
+ "s302:81": {
+  "src": "3abd6315ee",
+  "en": "{c23.k26}, wake up."
+ },
+ "s302:82": {
+  "src": "45b92990fc",
+  "en": "...{c23.k21}...?"
+ },
+ "s302:83": {
+  "src": "077a00b3ae",
+  "en": "Yeah, it's me."
+ },
+ "s302:84": {
+  "src": "18ed6b94cc",
+  "en": "Why...? Senpai, just now you were..."
+ },
+ "s302:85": {
+  "src": "8f96fcd878",
+  "en": "...I see... That was a dream..."
+ },
+ "s302:86": {
+  "src": "5301499ab2",
+  "en": "I'm sorry that you had to come and wake me up. Did you need me for something?"
+ },
+ "s302:87": {
+  "src": "8343020e0d",
+  "en": "Huh? Um, well..."
+ },
+ "s302:88": {
+  "src": "b578f28d8a",
+  "en": "Oh, that's right, {c23.k25} got some delicious melons just now."
+ },
+ "s302:89": {
+  "src": "4c8a53e3fa",
+  "en": "{c23.k30} cooled them for us, so I thought you might like some, too, {c23.k26}."
+ },
+ "s302:90": {
+  "src": "0ff8505e7c",
+  "en": "All right. I'll be right there."
+ },
+ "s302:91": {
+  "src": "aa07cb86c5",
+  "en": "Ngh..."
+ },
+ "s302:92": {
+  "src": "703c29aff3",
+  "en": "{c23.k26}, it's a dream. You're all right, {c23.k26}, and so am I. There's nothing to worry about."
+ },
+ "s302:93": {
+  "src": "aea168b200",
+  "en": "...Mm..."
+ },
+ "s302:94": {
+  "src": "d7e164f870",
+  "en": "It's all right... Okay? See, there's nothing to be scared of."
+ },
+ "s302:95": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s302:96": {
+  "src": "a5ede7e6cf",
+  "en": "(He doesn't look like he's in pain anymore. I wonder if he can sleep now.)"
+ },
+ "s302:97": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s302:98": {
+  "src": "a9cd66df96",
+  "en": "(C-Come to think of it, it's not nice to stare at someone's sleeping face, is it?)"
+ },
+ "s302:99": {
+  "src": "a5d9758d54",
+  "en": "Sleep well..."
+ },
+ "s302:100": {
+  "src": "1cb176b696",
+  "en": "Oh, {c23.k26}, you're up."
+ },
+ "s302:101": {
+  "src": "fc28aa9a42",
+  "en": "{c18}Yes. I feel like I slept well for the first time in a long while."
+ },
+ "s302:102": {
+  "src": "9be38de703",
+  "en": "It's thanks to you, Senpai. Thank you very much."
+ },
+ "s302:103": {
+  "src": "cb265eeb6b",
+  "en": "Huh? Don't tell me you were awake then?"
+ },
+ "s302:104": {
+  "src": "904235d2cc",
+  "en": "Then?"
+ },
+ "s302:105": {
+  "src": "1e897fe917",
+  "en": "You advised me to take a nap, didn't you?"
+ },
+ "s302:106": {
+  "src": "e4d3ae66cf",
+  "en": "Oh, that's what you meant... Thank goodness."
+ },
+ "s302:107": {
+  "src": "e98e66d7e7",
+  "en": "Wasn't that what you meant?"
+ },
+ "s302:108": {
+  "src": "930c064247",
+  "en": "Never mind, never mind. It's nothing."
+ }
+}

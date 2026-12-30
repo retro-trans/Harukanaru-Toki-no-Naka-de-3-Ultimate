@@ -1,0 +1,690 @@
+{
+ "s172:0": {
+  "src": "1f2e2eca12",
+  "en": "I'm looking forward to it."
+ },
+ "s172:1": {
+  "src": "b2aff8f3f6",
+  "en": "Since you're offering, yes, please."
+ },
+ "s172:2": {
+  "src": "669dd5e9d7",
+  "en": "I know {w47} well, so there's no need."
+ },
+ "s172:3": {
+  "src": "f7a7ea8015",
+  "en": "(It bothers me... Am I jealous of her...?)"
+ },
+ "s172:4": {
+  "src": "e33900abf9",
+  "en": "(I can't forgive him! He doesn't know how I feel!)"
+ },
+ "s172:5": {
+  "src": "0c9a1a4af9",
+  "en": "But I guess it's nothing to do with me."
+ },
+ "s172:6": {
+  "src": "62c9001e6a",
+  "en": "(Does it bother me this much... because I love him?)"
+ },
+ "s172:7": {
+  "src": "418ffe10d3",
+  "en": "(We're only friends, after all.)"
+ },
+ "s172:8": {
+  "src": "1b2f670ae0",
+  "en": "Whose fault do you think it is that I couldn't come to supper?!"
+ },
+ "s172:9": {
+  "src": "2fc2d87561",
+  "en": "So I really am nothing more than a friend to {c23.k23}."
+ },
+ "s172:10": {
+  "src": "775461002e",
+  "en": "I guess {c23.k23} is just being {c23.k23}..."
+ },
+ "s172:11": {
+  "src": "8a2ac506fe",
+  "en": "Hm? Did someone come?"
+ },
+ "s172:12": {
+  "src": "0ff6cadb16",
+  "en": "I'll go and look."
+ },
+ "s172:13": {
+  "src": "a21588c8b4",
+  "en": "What a noise to make at this time of night. I wonder who it is."
+ },
+ "s172:14": {
+  "src": "4e7b15d4d0",
+  "en": "Got a minute? {c23.k34}'s sent for me tomorrow."
+ },
+ "s172:15": {
+  "src": "9662caec5d",
+  "en": "Sorry, but it looks like I can't go with you tomorrow. Really sorry."
+ },
+ "s172:16": {
+  "src": "d282b48d44",
+  "en": "I've got something to do, too. Count me out."
+ },
+ "s172:17": {
+  "src": "063f6ed17b",
+  "en": "It feels unsettling, somehow, with two of us gone."
+ },
+ "s172:18": {
+  "src": "1cb31057cc",
+  "en": "{c23.k23}, why not make tomorrow a day off?"
+ },
+ "s172:19": {
+  "src": "4252c9953b",
+  "en": "You're right. There's no telling what enemy we might meet, so let's play it safe and rest."
+ },
+ "s172:20": {
+  "src": "624733e08b",
+  "en": "Oh, right, {c23.k21}."
+ },
+ "s172:21": {
+  "src": "e269425c22",
+  "en": "You've come all the way to {w47}, and I haven't been able to show you around yet."
+ },
+ "s172:22": {
+  "src": "d8a1097bbe",
+  "en": "How about tomorrow, if you like? It'll come in handy to know the town of {w47}."
+ },
+ "s172:23": {
+  "src": "b48503bc0e",
+  "en": "{c23.k23}, showing me around {w47}..."
+ },
+ "s172:24": {
+  "src": "4a0a0c3543",
+  "en": "Hey, don't get your hopes up that high."
+ },
+ "s172:25": {
+  "src": "1f406cfe08",
+  "en": "{c23.k23} was born in {w46} and raised in {w395}."
+ },
+ "s172:26": {
+  "src": "0e61705fd6",
+  "en": "It was only a few years ago that you came to {w47}, wasn't it?"
+ },
+ "s172:27": {
+  "src": "1db76de31f",
+  "en": "That's right. So don't expect too much."
+ },
+ "s172:28": {
+  "src": "fa5d965836",
+  "en": "All right, then it's settled."
+ },
+ "s172:29": {
+  "src": "a3e8254a86",
+  "en": "That's right. {c23.k23}, we used to live in {w47}."
+ },
+ "s172:30": {
+  "src": "8b11e150ef",
+  "en": "The names of the places and so on are pretty similar, so we get by just fine."
+ },
+ "s172:31": {
+  "src": "e6ff22a223",
+  "en": "Is that so? Then there's no need to show you around."
+ },
+ "s172:32": {
+  "src": "3652274716",
+  "en": "I may know less about {w47} than you do."
+ },
+ "s172:33": {
+  "src": "888663b19f",
+  "en": "I have somewhere to go in the morning, so let's meet on {w76} at noon."
+ },
+ "s172:34": {
+  "src": "8d7079a759",
+  "en": "Okay. Then let's meet around {w684}."
+ },
+ "s172:35": {
+  "src": "d39269cd3e",
+  "en": "So you'll be with {c23.k23} tomorrow."
+ },
+ "s172:36": {
+  "src": "a048153feb",
+  "en": "Yeah. Do you want to come too, {c23.k30}?"
+ },
+ "s172:37": {
+  "src": "0f43393664",
+  "en": "I grew up in {w47}. I hardly need to be shown around it now."
+ },
+ "s172:38": {
+  "src": "9196ffe0c9",
+  "en": "I guess that's true."
+ },
+ "s172:39": {
+  "src": "726408a6c7",
+  "en": "Besides, I'm not so insensitive as to get in the way of a tryst."
+ },
+ "s172:40": {
+  "src": "d048da56f7",
+  "en": "(A t-tryst...? She means a date?!)"
+ },
+ "s172:41": {
+  "src": "8de9c07d2a",
+  "en": "No, no. It's nothing like that!!"
+ },
+ "s172:42": {
+  "src": "a8ccd6c14a",
+  "en": "But the rumor that you're betrothed had reached {c23.k34}, too, hadn't it?"
+ },
+ "s172:43": {
+  "src": "45310b67a3",
+  "en": "That's just a rumor. You know that it's only a lie, too, {c23.k30}..."
+ },
+ "s172:44": {
+  "src": "79bbab44b6",
+  "en": "It looks like I'll be there a little early. Maybe I'll buy something she'd like at the market..."
+ },
+ "s172:45": {
+  "src": "1a1b5728d2",
+  "en": "What are you looking for, young man?"
+ },
+ "s172:46": {
+  "src": "6e72bf731d",
+  "en": "Hm... Let me see. Can I have a basket of those persimmons?"
+ },
+ "s172:47": {
+  "src": "3da596cec3",
+  "en": "Oh, you don't have to wrap them. I'm meeting someone, and we'll eat them right away."
+ },
+ "s172:48": {
+  "src": "fed37a38cc",
+  "en": "Meeting someone...? Is it your sweetheart?"
+ },
+ "s172:49": {
+  "src": "4d52db63f4",
+  "en": "N... No... It's nothing like that... Please don't pry."
+ },
+ "s172:50": {
+  "src": "2b4169a225",
+  "en": "Yes, yes, yes. Ah, to be young."
+ },
+ "s172:52": {
+  "src": "f3494327d7",
+  "en": "My, my, {c23.k23}. Are you shopping in a place like this?"
+ },
+ "s172:53": {
+  "src": "c2eeee50eb",
+  "en": "Oh--"
+ },
+ "s172:55": {
+  "src": "745ebd4fd8",
+  "en": "Oh, yes, I read your letter."
+ },
+ "s172:56": {
+  "src": "b32bba0554",
+  "en": "You honor me."
+ },
+ "s172:58": {
+  "src": "87788bd712",
+  "en": "You said that you had something important to discuss. I've been looking forward to hearing all about it."
+ },
+ "s172:59": {
+  "src": "9b45cbe1e1",
+  "en": "I believe that we could find the time now..."
+ },
+ "s172:60": {
+  "src": "c6fa26c130",
+  "en": "Now...? ...Please."
+ },
+ "s172:61": {
+  "src": "1af1813e67",
+  "en": "Excuse me, ma'am. I'm sorry, but would you pass on a message for me?"
+ },
+ "s172:62": {
+  "src": "1e041b8829",
+  "en": "...Who, me?"
+ },
+ "s172:63": {
+  "src": "333fc9f69b",
+  "en": "Yes. A girl with long hair will come to {w76} at noon."
+ },
+ "s172:64": {
+  "src": "506ffd0d9b",
+  "en": "Tell her that I'll be late."
+ },
+ "s172:65": {
+  "src": "3853e74366",
+  "en": "And that if I'm too late, she should go home without me."
+ },
+ "s172:67": {
+  "src": "9fc3f8e556",
+  "en": "Are you finished with your message?"
+ },
+ "s172:68": {
+  "src": "54cd5f6efd",
+  "en": "Let me see... Shall we talk at the mansion?"
+ },
+ "s172:69": {
+  "src": "25dff07919",
+  "en": "Yes, please."
+ },
+ "s172:70": {
+  "src": "23f3b15b9d",
+  "en": "What was that...? He looked so innocent, and all the while he was two-timing her."
+ },
+ "s172:71": {
+  "src": "87b437297e",
+  "en": "What a terrible man!"
+ },
+ "s172:72": {
+  "src": "ea8099dd9a",
+  "en": "I wonder when {c23.k23} will come..."
+ },
+ "s172:73": {
+  "src": "e11a501be6",
+  "en": "({c23.k30} said that strange thing yesterday, so now I can't help thinking about it...)"
+ },
+ "s172:74": {
+  "src": "f3b0807934",
+  "en": "Ah, it must be you... Do you have a moment, young lady?"
+ },
+ "s172:75": {
+  "src": "9d63f1c0c7",
+  "en": "Huh? Do you want something from me?"
+ },
+ "s172:76": {
+  "src": "f20b40a034",
+  "en": "You see, I was asked to give you a message."
+ },
+ "s172:77": {
+  "src": "1208e44f3b",
+  "en": "From a young warrior called Kurou. You know him, don't you?"
+ },
+ "s172:78": {
+  "src": "dff3cb9ecf",
+  "en": "Oh, yes. I was waiting for him--"
+ },
+ "s172:79": {
+  "src": "97d2ab6bf6",
+  "en": "I knew it. This is what he said."
+ },
+ "s172:80": {
+  "src": "aedf0dfb51",
+  "en": "\"I'll be late. If I'm too late, please go home without me.\""
+ },
+ "s172:81": {
+  "src": "2ed1802ad6",
+  "en": "I see..."
+ },
+ "s172:82": {
+  "src": "033824b174",
+  "en": "(I wonder what {c23.k23} had to do...)"
+ },
+ "s172:83": {
+  "src": "136b478031",
+  "en": "...Listen, dear. Stay away from that man. He must be toying with you."
+ },
+ "s172:84": {
+  "src": "41e0833b16",
+  "en": "Toying with me...? What do you mean?"
+ },
+ "s172:85": {
+  "src": "938850cd67",
+  "en": "I don't like to go telling tales, you know."
+ },
+ "s172:86": {
+  "src": "920d52a3af",
+  "en": "But I just can't stand by and watch a girl like you get her heart broken."
+ },
+ "s172:87": {
+  "src": "569eea420b",
+  "en": "That Kurou went off with another woman."
+ },
+ "s172:88": {
+  "src": "aa10294b44",
+  "en": "She must be the one he's serious about."
+ },
+ "s172:89": {
+  "src": "27e242e634",
+  "en": "She was well dressed, and looked every bit the lady of a good family."
+ },
+ "s172:90": {
+  "src": "c053c02c51",
+  "en": "Still, I don't think you should decide that he's toying with me..."
+ },
+ "s172:91": {
+  "src": "ae8fdd6f98",
+  "en": "You're too good-natured. Doesn't it upset you that he put another woman first?"
+ },
+ "s172:92": {
+  "src": "724d67d63d",
+  "en": "Take my advice, and forget about that man before you get in too deep."
+ },
+ "s172:93": {
+  "src": "8bad761e1c",
+  "en": "Oh, there's no need to thank me. I was mad at him, too."
+ },
+ "s172:94": {
+  "src": "b8660e7c47",
+  "en": "({c23.k23} will be late... because he's meeting another woman...)"
+ },
+ "s172:95": {
+  "src": "368ef8802c",
+  "en": "(I wonder what she's like.)"
+ },
+ "s172:96": {
+  "src": "fcfc8ed57f",
+  "en": "(Jealous...? I see... I'm in love with {c23.k23}...)"
+ },
+ "s172:97": {
+  "src": "4fda51e0a7",
+  "en": "(Just because he did great things in battle, and everybody makes a fuss over him--)"
+ },
+ "s172:98": {
+  "src": "1a127ad743",
+  "en": "(I can't believe he'd put someone else ahead of his promise to me!)"
+ },
+ "s172:99": {
+  "src": "49abfd3bd7",
+  "en": "(How does he think I'm going to feel, waiting for him?!)"
+ },
+ "s172:100": {
+  "src": "d61c6e0cb7",
+  "en": "(Feel...? What I feel for {c23.k23} is...)"
+ },
+ "s172:101": {
+  "src": "84640ecd82",
+  "en": "I just don't like that he broke his promise."
+ },
+ "s172:102": {
+  "src": "261ebeb9f7",
+  "en": "{c23.k23} is a young lord of the {w245}, and the general who won at {w53}. He's famous."
+ },
+ "s172:103": {
+  "src": "3030ab796b",
+  "en": "It wouldn't be strange if he had some lady from a good family he's promised his future to."
+ },
+ "s172:104": {
+  "src": "188f61ee5f",
+  "en": "(So that's it... I was in love with {c23.k23}...)"
+ },
+ "s172:105": {
+  "src": "1d5452e619",
+  "en": "(But {c23.k23} is with someone else...)"
+ },
+ "s172:106": {
+  "src": "04f74a5f3b",
+  "en": "I can't... If I meet him feeling like this... How am I supposed to face him?"
+ },
+ "s172:107": {
+  "src": "66347fa235",
+  "en": "...I'm scared to see {c23.k23} right now..."
+ },
+ "s172:108": {
+  "src": "a861051157",
+  "en": "I've never felt like this before..."
+ },
+ "s172:109": {
+  "src": "dbc4e68af0",
+  "en": "She is my betrothed. We have promised our futures to each other."
+ },
+ "s172:110": {
+  "src": "4ee9b0f689",
+  "en": "It was only an act, to get us out of it."
+ },
+ "s172:111": {
+  "src": "b000e9d36c",
+  "en": "(That's right... {c23.k23} was only kind to me because it was an act...)"
+ },
+ "s172:112": {
+  "src": "28f0403254",
+  "en": "{c23.k42} was about to take her into his service as a {w39}--"
+ },
+ "s172:113": {
+  "src": "f3f18473ef",
+  "en": "so I claimed that she was my betrothed, and took her under my protection."
+ },
+ "s172:114": {
+  "src": "e14b456213",
+  "en": "(Being betrothed was a lie to protect me...)"
+ },
+ "s172:115": {
+  "src": "726408a6c7",
+  "en": "Besides, I'm not so insensitive as to get in the way of a tryst."
+ },
+ "s172:116": {
+  "src": "8de9c07d2a",
+  "en": "No, no. It's nothing like that!!"
+ },
+ "s172:117": {
+  "src": "a8ccd6c14a",
+  "en": "But the rumor that you're betrothed had reached {c23.k34}, too, hadn't it?"
+ },
+ "s172:118": {
+  "src": "45310b67a3",
+  "en": "That's just a rumor. You know that it's only a lie, too, {c23.k30}..."
+ },
+ "s172:119": {
+  "src": "36f88ffb77",
+  "en": "(I should have known that, too...)"
+ },
+ "s172:120": {
+  "src": "a833a1cec6",
+  "en": "(I only ever thought of {c23.k23} as a friend until now, too...)"
+ },
+ "s172:121": {
+  "src": "abbb9f0698",
+  "en": "(I'm sure it's the same for {c23.k23}. I'm nothing special.)"
+ },
+ "s172:122": {
+  "src": "20891ee307",
+  "en": "Haah... Haah... ...She's not here..."
+ },
+ "s172:123": {
+  "src": "54a63b4b66",
+  "en": "...She must have gone home by now..."
+ },
+ "s172:124": {
+  "src": "364dfa311a",
+  "en": "I did a bad thing to her..."
+ },
+ "s172:125": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s172:126": {
+  "src": "536ea18eb6",
+  "en": "That's right. {c23.k23} and I are only friends."
+ },
+ "s172:127": {
+  "src": "845321c6a2",
+  "en": "Whoever {c23.k23} meets in private, it's nothing to do with me..."
+ },
+ "s172:128": {
+  "src": "df56984fc7",
+  "en": "Aaah! Come on!!"
+ },
+ "s172:129": {
+  "src": "8300c06f81",
+  "en": "Get a grip on yourself. I can't worry over it like this!"
+ },
+ "s172:130": {
+  "src": "9bea890954",
+  "en": "Whatever I feel, it doesn't change the fact that {c23.k23} is my friend."
+ },
+ "s172:131": {
+  "src": "314ad07c9d",
+  "en": "I have to make sure that we can at least go on being friends, the way we were."
+ },
+ "s172:132": {
+  "src": "c2ca0b99e4",
+  "en": "The sun's already setting... I have to go home..."
+ },
+ "s172:133": {
+  "src": "d4fa28aeb8",
+  "en": "Don't you think that's your fault, {c23.k23}?"
+ },
+ "s172:134": {
+  "src": "96dbdfb57a",
+  "en": "You think so?"
+ },
+ "s172:135": {
+  "src": "232e37fdf5",
+  "en": "{c23.k23}, you're too formal about it."
+ },
+ "s172:136": {
+  "src": "c01be363b0",
+  "en": "You don't have to hold back with each other, so you could stand to lean on her a little more."
+ },
+ "s172:137": {
+  "src": "022447865a",
+  "en": "...Maybe you're right."
+ },
+ "s172:138": {
+  "src": "e18dc51108",
+  "en": "I'm home..."
+ },
+ "s172:139": {
+  "src": "6a078637e5",
+  "en": "{c23.k21}...? Um, I thought that you'd have come home before me."
+ },
+ "s172:140": {
+  "src": "c106a5141c",
+  "en": "Could it be that you didn't get my message?"
+ },
+ "s172:141": {
+  "src": "46c1500695",
+  "en": "N-No. I got it."
+ },
+ "s172:142": {
+  "src": "fd1e19acd0",
+  "en": "Um... What were you all talking about?"
+ },
+ "s172:143": {
+  "src": "e685a9f643",
+  "en": "Well..."
+ },
+ "s172:144": {
+  "src": "625daa16ef",
+  "en": "No, um... It's nothing much, really."
+ },
+ "s172:145": {
+  "src": "58ecb8bb98",
+  "en": "Um... It has nothing to do with you. That's right, nothing at all!"
+ },
+ "s172:146": {
+  "src": "49b1e06148",
+  "en": "Dear me..."
+ },
+ "s172:147": {
+  "src": "176a0a4540",
+  "en": "Well, that's how it is, so please don't press him about it too much."
+ },
+ "s172:148": {
+  "src": "0d6b4c150f",
+  "en": "(They're definitely trying to hide it from me... I wonder what it is.)"
+ },
+ "s172:149": {
+  "src": "64bd556878",
+  "en": "(I see... It's about the woman he met today.)"
+ },
+ "s172:150": {
+  "src": "db0fbd3d25",
+  "en": "It looks like it's hard for you to talk while I'm here. I'll be in the back room."
+ },
+ "s172:151": {
+  "src": "bca77e7155",
+  "en": "Oh..."
+ },
+ "s172:152": {
+  "src": "8df8817ba8",
+  "en": "I meant to go on just as we were, but... it's hard."
+ },
+ "s172:153": {
+  "src": "24e93794b9",
+  "en": "Because now I know how I feel..."
+ },
+ "s172:154": {
+  "src": "0c151c16be",
+  "en": "Even the smallest things bother me."
+ },
+ "s172:155": {
+  "src": "1840a09590",
+  "en": "Maybe I can't just act natural with him, the way I used to..."
+ },
+ "s172:156": {
+  "src": "889b8affd2",
+  "en": "(Hm...? Did someone come?)"
+ },
+ "s172:157": {
+  "src": "9148e31623",
+  "en": "Huh...? Did they go away?"
+ },
+ "s172:158": {
+  "src": "ac22531281",
+  "en": "Someone turned back in the hallway... It makes me wonder what they wanted."
+ },
+ "s172:159": {
+  "src": "466941d54c",
+  "en": "There are persimmons and a letter here... The letter's for me, isn't it?"
+ },
+ "s172:160": {
+  "src": "4d51c55b00",
+  "en": "Let's see... \"I'm sorry that I broke our promise today.\""
+ },
+ "s172:161": {
+  "src": "58ca91d0ea",
+  "en": "\"You didn't come to supper, either. I think it's bad for you to skip meals.\""
+ },
+ "s172:162": {
+  "src": "072c50e30b",
+  "en": "\"If you're hungry, eat these for now.\""
+ },
+ "s172:163": {
+  "src": "a295a76463",
+  "en": "...This letter's... from {c23.k23}, isn't it?"
+ },
+ "s172:164": {
+  "src": "16051227dd",
+  "en": "Of course I felt awkward, after what happened with our promise today."
+ },
+ "s172:165": {
+  "src": "4e20c65188",
+  "en": "Couldn't he worry about something else for once?"
+ },
+ "s172:166": {
+  "src": "9fb3c18402",
+  "en": "...Does he really not notice?"
+ },
+ "s172:167": {
+  "src": "3a773587a2",
+  "en": "*Sigh*... Being mad made me hungry..."
+ },
+ "s172:168": {
+  "src": "32adc5a62d",
+  "en": "The persimmons... I'll eat them. They'll only go bad if I leave them..."
+ },
+ "s172:169": {
+  "src": "06e519c3b3",
+  "en": "Nobody but {c23.k23} would worry about my health at a time like this."
+ },
+ "s172:170": {
+  "src": "26f874c527",
+  "en": "I guess there's no helping it. To {c23.k23}, I'm a \"friend\" in battle."
+ },
+ "s172:171": {
+  "src": "885b7e0079",
+  "en": "Yeah. I'll stop worrying about it. It's best to forget this kind of thing quickly."
+ },
+ "s172:172": {
+  "src": "43b344eee7",
+  "en": "I've waited a long time, but it looks like {c23.k23} still isn't coming."
+ },
+ "s172:173": {
+  "src": "9aca31b6a5",
+  "en": "Maybe he's busy. I think I'd better go home first."
+ },
+ "s172:174": {
+  "src": "40e9acf047",
+  "en": "I'll go to bed early tonight."
+ },
+ "s172:175": {
+  "src": "d624e82ac2",
+  "en": "I have to be my usual self again tomorrow."
+ }
+}

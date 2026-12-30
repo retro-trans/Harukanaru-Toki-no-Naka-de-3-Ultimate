@@ -1,0 +1,441 @@
+{
+ "s112:0": {
+  "src": "6a3de91cfc",
+  "en": "Let's go to the harbor."
+ },
+ "s112:1": {
+  "src": "cdef3d8998",
+  "en": "Let's go to the beach."
+ },
+ "s112:2": {
+  "src": "4cc828b4f8",
+  "en": "Let's go to the market."
+ },
+ "s112:3": {
+  "src": "8be7fdd1b2",
+  "en": "You have a duty to protect {w48}, {c23.k24}."
+ },
+ "s112:4": {
+  "src": "2d4bd5b547",
+  "en": "But even now, the {w30} keep on multiplying."
+ },
+ "s112:5": {
+  "src": "43cbc43e83",
+  "en": "But I wish you'd trusted us more."
+ },
+ "s112:6": {
+  "src": "1e53101340",
+  "en": "What will it take for {w48} to be on our side?"
+ },
+ "s112:7": {
+  "src": "867b9b3689",
+  "en": "If we don't fight the {w244}'s {w30}, everyone will be in terrible trouble."
+ },
+ "s112:8": {
+  "src": "e18e31a510",
+  "en": "If we're not strong enough, then we just have to work together."
+ },
+ "s112:9": {
+  "src": "d1580dcd08",
+  "en": "Okay, then I look forward to seeing you in action."
+ },
+ "s112:10": {
+  "src": "06b041e61c",
+  "en": "You'll come with us? Really?"
+ },
+ "s112:11": {
+  "src": "9e4e6238c5",
+  "en": "Thank you, I'm so happy."
+ },
+ "s112:12": {
+  "src": "ed44656853",
+  "en": "You're not pushing yourself, are you? Are you okay?"
+ },
+ "s112:13": {
+  "src": "7780aacf7c",
+  "en": "{c23.k24} is not coming back."
+ },
+ "s112:14": {
+  "src": "78ef407da4",
+  "en": "You're right. He should have reached {w95} before us, though."
+ },
+ "s112:15": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s112:16": {
+  "src": "079f8be910",
+  "en": "{c23.k21}, I'm sorry, but I have a little favor to ask."
+ },
+ "s112:17": {
+  "src": "7fa2e92e17",
+  "en": "Would you go around the town and look for {w3}?"
+ },
+ "s112:18": {
+  "src": "1d55180aad",
+  "en": "--I don't mind, but..."
+ },
+ "s112:19": {
+  "src": "c30675e8e0",
+  "en": "Please have a look at the town, too, while you're at it."
+ },
+ "s112:20": {
+  "src": "f9d82037ea",
+  "en": "Well then, I'm counting on you."
+ },
+ "s112:21": {
+  "src": "f33bb02a36",
+  "en": "I'd feel bad turning down a favor for {c23.k25}."
+ },
+ "s112:22": {
+  "src": "0a536f4816",
+  "en": "This really is a busy town. It's so lively, too."
+ },
+ "s112:23": {
+  "src": "19faf54612",
+  "en": "Which way should I go?"
+ },
+ "s112:24": {
+  "src": "c19105c7d1",
+  "en": "...It doesn't look like {c23.k24} is here."
+ },
+ "s112:25": {
+  "src": "523d6b0e2a",
+  "en": "I'll try the harbor next."
+ },
+ "s112:26": {
+  "src": "c19105c7d1",
+  "en": "...It doesn't look like {c23.k24} is here."
+ },
+ "s112:27": {
+  "src": "a6442166f2",
+  "en": "I'll try the beach next."
+ },
+ "s112:28": {
+  "src": "c19105c7d1",
+  "en": "...It doesn't look like {c23.k24} is here."
+ },
+ "s112:29": {
+  "src": "84a71197c7",
+  "en": "I'll try the market next."
+ },
+ "s112:31": {
+  "src": "c2ada732a0",
+  "en": "A pilgrimage is all very well, but {w48} is a bit far, I must say."
+ },
+ "s112:33": {
+  "src": "03913ff26d",
+  "en": "But it's well worth the visit."
+ },
+ "s112:34": {
+  "src": "94d84d74c8",
+  "en": "The blessings of {w48} are quite something, after all."
+ },
+ "s112:36": {
+  "src": "ca11648887",
+  "en": "Come to think of it, which side will {w48}'s {w251} take, the {w245} or the {w244}?"
+ },
+ "s112:38": {
+  "src": "54cfe8bfd9",
+  "en": "The {w244}, surely. {w48} has deep ties with the {w244}, after all."
+ },
+ "s112:39": {
+  "src": "d6716e5df8",
+  "en": "I believe the last {w252}'s younger sister married into the {w244}."
+ },
+ "s112:41": {
+  "src": "508f03355b",
+  "en": "But the present {w252}'s mother is a princess of the {w245}. So he's kin to the {w245}.",
+  "drop": [
+   "{w252}"
+  ]
+ },
+ "s112:42": {
+  "src": "14c6e57b7d",
+  "en": "Whaaat?!"
+ },
+ "s112:44": {
+  "src": "5031fd3d18",
+  "en": "--My, how you shout. Didn't you know?"
+ },
+ "s112:46": {
+  "src": "48fb77872c",
+  "en": "I never thought that there'd be someone who didn't know. Girls these days..."
+ },
+ "s112:48": {
+  "src": "4e5c3cc21f",
+  "en": "Now, now, dear. We're on a pilgrimage, so let's hurry on."
+ },
+ "s112:49": {
+  "src": "c6c674ce4e",
+  "en": "I see... {c23.k24} is related to both the {w245} and the {w244}."
+ },
+ "s112:50": {
+  "src": "a87cb9f18b",
+  "en": "{w48} has ties to both the {w245} and the {w244}..."
+ },
+ "s112:51": {
+  "src": "31a7179f28",
+  "en": "Did you come from the capital, young lady?"
+ },
+ "s112:52": {
+  "src": "a5ff66a5d6",
+  "en": "I'd like to go and pray at {w119}, just once."
+ },
+ "s112:53": {
+  "src": "072466d3a8",
+  "en": "Take me along, if you would."
+ },
+ "s112:54": {
+  "src": "8e6b138adb",
+  "en": "What? But there's a war going on right now..."
+ },
+ "s112:55": {
+  "src": "d4c1e581d9",
+  "en": "I think it's dangerous to go out."
+ },
+ "s112:56": {
+  "src": "d7e49520b1",
+  "en": "What does a war have to do with the likes of us?"
+ },
+ "s112:57": {
+  "src": "695d9a575a",
+  "en": "{w245} or {w244}, I don't know which is which, but they must be crazy to fight."
+ },
+ "s112:58": {
+  "src": "95d945a953",
+  "en": "That's so carefree."
+ },
+ "s112:59": {
+  "src": "60234ef0e5",
+  "en": "I guess the war feels like something from another world."
+ },
+ "s112:60": {
+  "src": "3b6101f5a6",
+  "en": "Well, maybe you'd get like that if you'd always lived here."
+ },
+ "s112:61": {
+  "src": "e6a6948305",
+  "en": "Oh, this white hair ornament is pretty. I wonder what it's made of."
+ },
+ "s112:62": {
+  "src": "c9e14725bb",
+  "en": "That's made of whale teeth."
+ },
+ "s112:63": {
+  "src": "d472c70b46",
+  "en": "When I grow up, I'm gonna build a ship and catch whales, too."
+ },
+ "s112:64": {
+  "src": "43f402d12e",
+  "en": "And then I'm gonna build a great big house."
+ },
+ "s112:65": {
+  "src": "748d10f7e5",
+  "en": "You're going to build a ship and a house yourself?"
+ },
+ "s112:66": {
+  "src": "816be4f24a",
+  "en": "There's lots and lots of trees in the mountains. You can make all the ships and houses you want."
+ },
+ "s112:67": {
+  "src": "d835e0697e",
+  "en": "I see. Good luck!"
+ },
+ "s112:68": {
+  "src": "04d1bd4699",
+  "en": "{w48} really is a rich place."
+ },
+ "s112:69": {
+  "src": "0503d1dc9d",
+  "en": "It's peaceful, and blessed with gifts from the sea and the mountains..."
+ },
+ "s112:70": {
+  "src": "9c9a20c81f",
+  "en": "--I see."
+ },
+ "s112:71": {
+  "src": "363395c9f4",
+  "en": "What {c23.k24} cared about was... {w48}."
+ },
+ "s112:72": {
+  "src": "7a6b673dfb",
+  "en": "Even if I'd known he was the {w386}, I never would have used him--"
+ },
+ "s112:73": {
+  "src": "6a781bd68c",
+  "en": "I understand {c23.k24}'s position, but..."
+ },
+ "s112:74": {
+  "src": "bba629713e",
+  "en": "we need {w48}'s help."
+ },
+ "s112:75": {
+  "src": "7d87b81ff1",
+  "en": "What on earth should I do?"
+ },
+ "s112:76": {
+  "src": "215329de40",
+  "en": "Hey, {c23.k21}. ...Um, I thought maybe I was wrong about a few things."
+ },
+ "s112:77": {
+  "src": "a2b228423f",
+  "en": "No, it's okay now. I understand a lot of things, too."
+ },
+ "s112:78": {
+  "src": "d7e9edc669",
+  "en": "A lot of things?"
+ },
+ "s112:79": {
+  "src": "b47cc9f800",
+  "en": "Yeah, from walking around {w95} like {c23.k25} asked me to."
+ },
+ "s112:80": {
+  "src": "86637fa779",
+  "en": "--I see."
+ },
+ "s112:81": {
+  "src": "121662daee",
+  "en": "You know, {c23.k24}, we came to ask {w48} for help."
+ },
+ "s112:82": {
+  "src": "e182685b86",
+  "en": "What exactly are your conditions?"
+ },
+ "s112:83": {
+  "src": "5eb5bdd603",
+  "en": "The {w30} don't care whether someone's on the {w244}'s side or not."
+ },
+ "s112:84": {
+  "src": "46fa1b7a43",
+  "en": "They'll attack more and more people who have nothing to do with it."
+ },
+ "s112:85": {
+  "src": "bd649467b1",
+  "en": "I think that if we all join forces, we can beat even a strong enemy."
+ },
+ "s112:86": {
+  "src": "9d2e55a1df",
+  "en": "You're right... I make it a rule never to fight a losing war."
+ },
+ "s112:87": {
+  "src": "3b27a61c63",
+  "en": "So if I know that the {w245} can win, I don't mind lending you {w48}'s strength."
+ },
+ "s112:88": {
+  "src": "bd3561a1bc",
+  "en": "Yeah, but... right now, things don't look good for the {w245}, do they?"
+ },
+ "s112:89": {
+  "src": "4976ad2606",
+  "en": "Then we'll turn it around. --With our own hands."
+ },
+ "s112:90": {
+  "src": "20e2594295",
+  "en": "\"Our\"?"
+ },
+ "s112:91": {
+  "src": "b59e4d04ef",
+  "en": "I'll help you. Not {w386} {w300}, but me... {w3}."
+ },
+ "s112:92": {
+  "src": "6a7a71baf3",
+  "en": "I'll tell you now, I'm strong. Once I step in, it's as good as won."
+ },
+ "s112:93": {
+  "src": "5d7f47c9c1",
+  "en": "{c23.k24}, does that mean you'll join us?"
+ },
+ "s112:94": {
+  "src": "564428af7d",
+  "en": "Heh, I'd never do anything to disappoint a princess."
+ },
+ "s112:95": {
+  "src": "e71e9b6584",
+  "en": "Well, forgive me if it's only my own personal help for now."
+ },
+ "s112:96": {
+  "src": "894155d1fc",
+  "en": "No, it's more than enough that you're coming with us."
+ },
+ "s112:97": {
+  "src": "304874dc25",
+  "en": "If you're happy, why not show it with your whole body?"
+ },
+ "s112:98": {
+  "src": "73149636ef",
+  "en": "You can throw your arms around me and squeeze."
+ },
+ "s112:99": {
+  "src": "d28a6ac6b2",
+  "en": "Oh, you idiot!"
+ },
+ "s112:100": {
+  "src": "bcda5809ed",
+  "en": "Heh, thanks for worrying."
+ },
+ "s112:101": {
+  "src": "fe46c9c7e2",
+  "en": "But something like this won't get me down."
+ },
+ "s112:102": {
+  "src": "607a589416",
+  "en": "You don't have to worry. I can clean up after myself."
+ },
+ "s112:103": {
+  "src": "889138d8c1",
+  "en": "If the {w245} start to have a chance of winning, {w48} will back you with all its strength."
+ },
+ "s112:104": {
+  "src": "91ded8628e",
+  "en": "I promise you that as the {w252} of {w48}."
+ },
+ "s112:105": {
+  "src": "171bc1f568",
+  "en": "Okay. Let's do our best together!"
+ },
+ "s112:106": {
+  "src": "f2a3773529",
+  "en": "Then let's start by whittling down the {w244}'s {w251}."
+ },
+ "s112:107": {
+  "src": "e63d79a9fd",
+  "en": "Let's go to the mouth of the {w49}. The {w244} have a harbor there."
+ },
+ "s112:108": {
+  "src": "0bd6971d13",
+  "en": "Hey, {c23.k21}. I'm... sorry about all of that."
+ },
+ "s112:109": {
+  "src": "f8ad50826b",
+  "en": "It's okay now, {c23.k24}. I know you did it to protect {w48}."
+ },
+ "s112:110": {
+  "src": "63ffc9c5bb",
+  "en": "Now you've got me. When you put it like that, it only makes me feel worse."
+ },
+ "s112:111": {
+  "src": "0819549ac2",
+  "en": "Well, it's not really to make up for keeping quiet--"
+ },
+ "s112:112": {
+  "src": "80f0abc252",
+  "en": "but can I go with you all for a while, too?"
+ },
+ "s112:113": {
+  "src": "4e354802ae",
+  "en": "I want to see for myself if you're really someone {w48} can lend its strength to."
+ },
+ "s112:114": {
+  "src": "e498eedef3",
+  "en": "Really? Thank you, {c23.k24}. You're more than welcome!"
+ },
+ "s112:115": {
+  "src": "0bd15ad4d2",
+  "en": "I see. Then I'm looking forward to it."
+ },
+ "s112:116": {
+  "src": "f37f8c1b8f",
+  "en": "Then let's go to the {w49} together. {c23.k22} is waiting for us there."
+ }
+}

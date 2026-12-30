@@ -1,0 +1,402 @@
+{
+ "s661:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s661:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s661:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s661:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s661:4": {
+  "src": "6facfcb779",
+  "en": "Hinoe, Final Chapter"
+ },
+ "s661:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s661:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s661:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s661:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s661:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s661:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s661:11": {
+  "src": "b7b66c7db0",
+  "en": "{c23.k25}, you're dodging the question again."
+ },
+ "s661:12": {
+  "src": "2cf7ff52e6",
+  "en": "So you did know, after all."
+ },
+ "s661:13": {
+  "src": "9b00f70aad",
+  "en": "Well, never mind. The details don't matter."
+ },
+ "s661:14": {
+  "src": "2e1fd889f8",
+  "en": "If too many of us go, they'll notice us."
+ },
+ "s661:15": {
+  "src": "7e15377b46",
+  "en": "You're a schemer, {c23.k24}."
+ },
+ "s661:16": {
+  "src": "cec6117ad9",
+  "en": "You know a lot about {w56}, don't you?"
+ },
+ "s661:17": {
+  "src": "e87c5b2166",
+  "en": "{c23.k36}, who had come back as one of the {w30}, was at the shrine of {w56}--"
+ },
+ "s661:18": {
+  "src": "096995d1ac",
+  "en": "When we learned of this, we headed straight for {w56} in {w306}."
+ },
+ "s661:19": {
+  "src": "9230588e8c",
+  "en": "If we defeat {c23.k36}, who leads the {w30}, the war should end, too. The decisive battle was drawing near."
+ },
+ "s661:20": {
+  "src": "9053744ee8",
+  "en": "{c23.k36}-- is at {w56} now, is he?"
+ },
+ "s661:21": {
+  "src": "f8cbd49e1e",
+  "en": "{c23.k25}... did you know that {c23.k36} had come back to life?"
+ },
+ "s661:22": {
+  "src": "4c48555158",
+  "en": "Who knows?"
+ },
+ "s661:23": {
+  "src": "e6db9fb233",
+  "en": "The way you say that, {c23.k25}..."
+ },
+ "s661:24": {
+  "src": "f4956c169c",
+  "en": "...Hey, isn't there something that you still haven't told me?"
+ },
+ "s661:25": {
+  "src": "1225f526bf",
+  "en": "Hehe, how mean. What would I hide from my cute nephew?"
+ },
+ "s661:26": {
+  "src": "e087447703",
+  "en": "Geez... Well, never mind. You'd never spill it anyway."
+ },
+ "s661:27": {
+  "src": "33d104ffe2",
+  "en": "That's just the part of you that I can't trust."
+ },
+ "s661:28": {
+  "src": "3208b8f5ae",
+  "en": "Good grief, what rough language. Who on earth do you take after, I wonder?"
+ },
+ "s661:29": {
+  "src": "bf7b976762",
+  "en": "You, that's who."
+ },
+ "s661:30": {
+  "src": "22bf9ad04b",
+  "en": "Did you know? The way you laugh--"
+ },
+ "s661:31": {
+  "src": "7d7244fef7",
+  "en": "They say that it's just like mine when I'm tricking someone."
+ },
+ "s661:32": {
+  "src": "c8ccd22e1a",
+  "en": "We have to fight {c23.k36} either way, after all."
+ },
+ "s661:33": {
+  "src": "3cf52ee9f1",
+  "en": "For one thing, it's wrong for the dead to be wandering around up here in the first place."
+ },
+ "s661:34": {
+  "src": "2f81c007b9",
+  "en": "I like how easy your way of thinking is to understand, {c23.k24}."
+ },
+ "s661:35": {
+  "src": "98d20bc514",
+  "en": "I'm glad that you've grown up to be so honest."
+ },
+ "s661:36": {
+  "src": "a882810236",
+  "en": "You said it. I did well to grow up this straight in a family of such oddballs."
+ },
+ "s661:37": {
+  "src": "440728df1c",
+  "en": "I'm impressed with myself."
+ },
+ "s661:38": {
+  "src": "fc80078991",
+  "en": "Never mind that, what do you think {c23.k36} is doing at {w56}?"
+ },
+ "s661:39": {
+  "src": "6f812c5d8d",
+  "en": "He's most likely making the {w30} that the {w244} use-- That's how I see it."
+ },
+ "s661:40": {
+  "src": "8e19aa5e22",
+  "en": "Does {c23.k36} have the power to do that?"
+ },
+ "s661:41": {
+  "src": "87379a3307",
+  "en": "Rather than {c23.k36}'s power, it's the power of {w241}, which he has in his hands, though."
+ },
+ "s661:42": {
+  "src": "d8068a2f3e",
+  "en": "Then they'll have strong defenses set up, too, won't they?"
+ },
+ "s661:43": {
+  "src": "f79278dfca",
+  "en": "Are you uneasy?"
+ },
+ "s661:44": {
+  "src": "559d2ca00e",
+  "en": "No, it's not."
+ },
+ "s661:45": {
+  "src": "346e433fa7",
+  "en": "{w252}! There's a big {w244} army packed onto {w136}."
+ },
+ "s661:46": {
+  "src": "3f8e15f2b1",
+  "en": "And the enemy general?"
+ },
+ "s661:47": {
+  "src": "2b9f11f8a8",
+  "en": "{w14}. He's a tough one."
+ },
+ "s661:48": {
+  "src": "24ed1da43f",
+  "en": "Him, huh? There's no art in going at him head-on, either."
+ },
+ "s661:49": {
+  "src": "e7cef3fee3",
+  "en": "...I know. Who's guarding the shrine itself?"
+ },
+ "s661:50": {
+  "src": "b955cca761",
+  "en": "{w17}, a young lord of the clan."
+ },
+ "s661:51": {
+  "src": "ec388f23cc",
+  "en": "I see. Then it's settled."
+ },
+ "s661:52": {
+  "src": "0f44071665",
+  "en": "What are you going to do?"
+ },
+ "s661:53": {
+  "src": "d55a078456",
+  "en": "{c23.k21}, what do you usually do when the front door's blocked?"
+ },
+ "s661:54": {
+  "src": "32ad1c73e4",
+  "en": "I look for a back door."
+ },
+ "s661:55": {
+  "src": "9fa9464ef8",
+  "en": "Right. There are a few caves in {w56}, and--"
+ },
+ "s661:56": {
+  "src": "c9c290fb0e",
+  "en": "one of them leads to the corridors of the shrine."
+ },
+ "s661:57": {
+  "src": "ff2a22f518",
+  "en": "Is that the back door, by any chance?"
+ },
+ "s661:58": {
+  "src": "8f98a67b28",
+  "en": "Yeah, take a look at this map."
+ },
+ "s661:59": {
+  "src": "ad6011ccc3",
+  "en": "The cave runs underground like this."
+ },
+ "s661:60": {
+  "src": "83837fa8d2",
+  "en": "We go through this cave, and get around to the corridors before they notice."
+ },
+ "s661:61": {
+  "src": "92cc87e301",
+  "en": "Then we charge in at once, and finish it quickly-- That's the idea."
+ },
+ "s661:62": {
+  "src": "95ddd66b96",
+  "en": "How about it? I hope that it's to your liking."
+ },
+ "s661:63": {
+  "src": "25eeeab1fb",
+  "en": "{c23.k24} asked me what I think of the plan, but..."
+ },
+ "s661:64": {
+  "src": "f36e6b3218",
+  "en": "That's right, you're sharp. You're perfect to be my {w387}."
+ },
+ "s661:65": {
+  "src": "ae44e3900c",
+  "en": "There's no point to a plan like this unless you do it with a chosen few."
+ },
+ "s661:66": {
+  "src": "4330c9facb",
+  "en": "So let's go, just us, okay?"
+ },
+ "s661:67": {
+  "src": "675be6486c",
+  "en": "Yeah, and you love that schemer in me, don't you?"
+ },
+ "s661:68": {
+  "src": "71c9b69a59",
+  "en": "My old man brought me here once, a long time ago."
+ },
+ "s661:69": {
+  "src": "368f14a415",
+  "en": "It was back when the {w244} and {w48} were still on friendly terms, but--"
+ },
+ "s661:70": {
+  "src": "a519af4d6a",
+  "en": "I never thought that I'd come back like this."
+ },
+ "s661:71": {
+  "src": "239082a875",
+  "en": "So, I'm off for a bit."
+ },
+ "s661:72": {
+  "src": "e340557e26",
+  "en": "You guys keep the enemy's eyes pinned on {w136} in the meantime, okay?"
+ },
+ "s661:73": {
+  "src": "951820085a",
+  "en": "So we're the diversion? You got it!"
+ },
+ "s661:74": {
+  "src": "c823b8165a",
+  "en": "Now, princess, please give me your hand."
+ },
+ "s661:75": {
+  "src": "eb323b9bee",
+  "en": "Shall I take you through the cave, all the way to the shrine of {w56}?"
+ },
+ "s661:76": {
+  "src": "629eb7f7ef",
+  "en": "This cave's really long, isn't it?"
+ },
+ "s661:77": {
+  "src": "e789dbd871",
+  "en": "A cave such as this is called a dragon's hole."
+ },
+ "s661:78": {
+  "src": "518754a824",
+  "en": "What's a dragon's hole?"
+ },
+ "s661:79": {
+  "src": "38eb9d0225",
+  "en": "There are caves like this running every which way under the ground."
+ },
+ "s661:80": {
+  "src": "c59423f2b6",
+  "en": "They say that caves all over the land are joined deep in the earth, and that dragons use them as their roads."
+ },
+ "s661:81": {
+  "src": "c2e14916a2",
+  "en": "Dragons do not go through places like this."
+ },
+ "s661:82": {
+  "src": "258b43f222",
+  "en": "What a pity."
+ },
+ "s661:83": {
+  "src": "7845e6eebc",
+  "en": "They say that this cave goes all the way to faraway {w286}."
+ },
+ "s661:84": {
+  "src": "ccdd1412ed",
+  "en": "I did not know that there was a place like this in {w56}..."
+ },
+ "s661:85": {
+  "src": "5adee6cd34",
+  "en": "If it were a hole that everyone in the {w244} knew about, there'd be no point in using it to sneak in, right?"
+ },
+ "s661:86": {
+  "src": "805bb257c5",
+  "en": "Gishaaah!"
+ },
+ "s661:87": {
+  "src": "98d705b249",
+  "en": "It looks like they won't let us use the back way for free."
+ },
+ "s661:88": {
+  "src": "120035d107",
+  "en": "Trying to squeeze a toll out of a pirate? They've got the wrong idea."
+ },
+ "s661:89": {
+  "src": "68b8e9e9b7",
+  "en": "Let's go!"
+ },
+ "s661:90": {
+  "src": "2ab4b864fe",
+  "en": "Good grief, just how many {w30} are there, I wonder?"
+ },
+ "s661:91": {
+  "src": "9ce0f06746",
+  "en": "To be used like this after they've died... I feel sorry for them."
+ },
+ "s661:92": {
+  "src": "474bfd2492",
+  "en": "That's why you're going to seal them, right?"
+ },
+ "s661:93": {
+  "src": "9e8f72b321",
+  "en": "Yeah, you're right."
+ },
+ "s661:94": {
+  "src": "0b2d8383f6",
+  "en": "Where are we now, I wonder?"
+ },
+ "s661:95": {
+  "src": "0d82d38b6e",
+  "en": "Around here, we're right under {w133}."
+ },
+ "s661:96": {
+  "src": "512bcc9250",
+  "en": "It's a nice place to see the sights. It's a shame that we can't see the view."
+ },
+ "s661:97": {
+  "src": "e43a3ea4bb",
+  "en": "Well, once we're through this cave, we'll come out right by the corridors."
+ },
+ "s661:98": {
+  "src": "1cf283b488",
+  "en": "Let's finish this quickly, and take a nice tour of the island together on the way home, okay?"
+ },
+ "s661:99": {
+  "src": "8a1741884f",
+  "en": "Let's go to the {w135}. Kiyomori's there."
+ }
+}

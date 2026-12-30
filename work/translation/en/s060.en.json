@@ -1,0 +1,444 @@
+{
+ "s060:0": {
+  "src": "bb0b33545a",
+  "en": "Let's seal the {w30}! Everyone, stand back!"
+ },
+ "s060:1": {
+  "src": "f8e83a35b4",
+  "en": "It's okay, everyone. Leave this to us!"
+ },
+ "s060:2": {
+  "src": "2fe0f98ba6",
+  "en": "Can we really win...?"
+ },
+ "s060:3": {
+  "src": "79bb50a8ab",
+  "en": "(Right now... we have no choice but to fight.)"
+ },
+ "s060:4": {
+  "src": "7e0c2ba58d",
+  "en": "But... what should we do?"
+ },
+ "s060:5": {
+  "src": "4c889366d2",
+  "en": "Everyone, don't fight it!"
+ },
+ "s060:6": {
+  "src": "83a562b5e0",
+  "en": "Um... Because it's a trap!"
+ },
+ "s060:7": {
+  "src": "b9d5291f60",
+  "en": "I think it'd be better to let it pass..."
+ },
+ "s060:8": {
+  "src": "4af18d8c3d",
+  "en": "This {w30} isn't a bad one.",
+  "drop": [
+   "{w30}"
+  ]
+ },
+ "s060:9": {
+  "src": "e76cf52457",
+  "en": "It looks like there are still more {w30}, though."
+ },
+ "s060:10": {
+  "src": "5bbfaa3a64",
+  "en": "Did we lose...?"
+ },
+ "s060:11": {
+  "src": "ce3f62c666",
+  "en": "I'm just... so tired..."
+ },
+ "s060:12": {
+  "src": "0715349dad",
+  "en": "Is everyone all right?!"
+ },
+ "s060:13": {
+  "src": "9ba5f43af6",
+  "en": "Ngh, Lord Kurou! Please help us!"
+ },
+ "s060:15": {
+  "src": "43b8a98118",
+  "en": "Aaah! It's a monster!"
+ },
+ "s060:17": {
+  "src": "252891ac38",
+  "en": "Somebody help meee!"
+ },
+ "s060:18": {
+  "src": "6c556c7b07",
+  "en": "Graaaaaah!"
+ },
+ "s060:19": {
+  "src": "c2fe6c9978",
+  "en": "Whoa... Th-That's an incredible {w30}."
+ },
+ "s060:20": {
+  "src": "9f6341c409",
+  "en": "Wow, you're so cool. You give me goosebumps, {c23.k21}!"
+ },
+ "s060:21": {
+  "src": "c51c330746",
+  "en": "That's the spirit, {c23.k21}. Let's go!"
+ },
+ "s060:22": {
+  "src": "66909c3e1c",
+  "en": "Yes, the soldiers are no match for an {w30} like that."
+ },
+ "s060:23": {
+  "src": "d6e59d4b9a",
+  "en": "We will fight, and cut a way out!"
+ },
+ "s060:24": {
+  "src": "c8cb65a1cd",
+  "en": "Senpai, get behind us. ...I'll protect you, no matter what."
+ },
+ "s060:25": {
+  "src": "d556cbd960",
+  "en": "{c23.k21}, it's all right. Don't be scared."
+ },
+ "s060:26": {
+  "src": "31c98f4df2",
+  "en": "Ngh... It's strong. Is this the power of the {w30}...?"
+ },
+ "s060:27": {
+  "src": "ced84745fb",
+  "en": "Are we going to lose here, just like this?"
+ },
+ "s060:28": {
+  "src": "9eb0bba5ae",
+  "en": "No, it can't end here!"
+ },
+ "s060:29": {
+  "src": "747aa508f6",
+  "en": "That is right, {c23.k21}. You must cut open the way to the future."
+ },
+ "s060:30": {
+  "src": "c98ee14e35",
+  "en": "...!"
+ },
+ "s060:31": {
+  "src": "ecec096990",
+  "en": "Grr... Graaaah!!"
+ },
+ "s060:32": {
+  "src": "6f8fa0dde6",
+  "en": "Protect Lord Kurou and the {w479} from the {w30}! They fought in our place!"
+ },
+ "s060:33": {
+  "src": "2acf5677ef",
+  "en": "Th-That's right! If we ran now, we'd shame the {w245}..."
+ },
+ "s060:34": {
+  "src": "9a741a5239",
+  "en": "You men..."
+ },
+ "s060:35": {
+  "src": "f985a23a4d",
+  "en": "Don't push yourselves. Just hold it off with your arrows!"
+ },
+ "s060:36": {
+  "src": "a4ce69fe2b",
+  "en": "Gyah!! --!"
+ },
+ "s060:37": {
+  "src": "709f11d8cc",
+  "en": "Grrrr..."
+ },
+ "s060:38": {
+  "src": "01809dde00",
+  "en": "It's running away-- After it!"
+ },
+ "s060:39": {
+  "src": "2ed6739923",
+  "en": "You must not chase it too far. Look well at your own army."
+ },
+ "s060:40": {
+  "src": "69b286dbf5",
+  "en": "Ngh...! You're right."
+ },
+ "s060:41": {
+  "src": "c03e669de9",
+  "en": "I'm sorry, I let my temper get the better of me."
+ },
+ "s060:42": {
+  "src": "aa1fd95139",
+  "en": "So there are {w30} that powerful, too..."
+ },
+ "s060:43": {
+  "src": "fb20264a55",
+  "en": "To think a single one of them... could take on this many people..."
+ },
+ "s060:44": {
+  "src": "29a2fd7cc1",
+  "en": "That was really close. The whole army nearly collapsed."
+ },
+ "s060:45": {
+  "src": "50fbf1225f",
+  "en": "Fortunately, it seems the {w244} aren't going to attack any further."
+ },
+ "s060:46": {
+  "src": "4203c924f9",
+  "en": "Perhaps the {w244} mean to pull back their troops, too."
+ },
+ "s060:47": {
+  "src": "76488623dd",
+  "en": "If the {w244} have pulled back too, does that mean the battle is over?"
+ },
+ "s060:48": {
+  "src": "89fe71eae5",
+  "en": "Yes. Since they aren't pursuing us, {w249} must have withdrawn."
+ },
+ "s060:49": {
+  "src": "ed6e88efc0",
+  "en": "It seems this battle went exactly as {w249} had pictured it."
+ },
+ "s060:50": {
+  "src": "99ebb097fb",
+  "en": "With losses like these, we have no choice but to go back to {w46}, either..."
+ },
+ "s060:51": {
+  "src": "759210bb89",
+  "en": "We'll return to the main camp, put our ranks in order, and then go back to {w46}."
+ },
+ "s060:52": {
+  "src": "9741ccb448",
+  "en": "So the battle is over..."
+ },
+ "s060:53": {
+  "src": "56f1b12e3e",
+  "en": "Yes... There are still bad energies lingering around here."
+ },
+ "s060:54": {
+  "src": "e328b16e1a",
+  "en": "It's sad, but we can't seal all of the {w30} here."
+ },
+ "s060:55": {
+  "src": "4f64cb1e8d",
+  "en": "That's right. What matters now is getting back to {w46} safely."
+ },
+ "s060:56": {
+  "src": "a00194fb46",
+  "en": "We'll have to be careful on the way home, too."
+ },
+ "s060:57": {
+  "src": "e43553704e",
+  "en": "You're right... We lost many men, and we couldn't even bring down that {w30}..."
+ },
+ "s060:58": {
+  "src": "58b2393679",
+  "en": "We lost this battle."
+ },
+ "s060:59": {
+  "src": "3393709a4c",
+  "en": "There's no need for you both to be so downcast."
+ },
+ "s060:60": {
+  "src": "d0de68cebd",
+  "en": "At the very least, the {w244}-- {w249}-- have pulled back from {w52}."
+ },
+ "s060:61": {
+  "src": "37f1d9f3b6",
+  "en": "We achieved what we fought for. It isn't a defeat. It's a draw."
+ },
+ "s060:62": {
+  "src": "494c6f5436",
+  "en": "...I hope you're right. Whatever the case, we should hurry back to {w46}."
+ },
+ "s060:63": {
+  "src": "8dd6eebb58",
+  "en": "I'm sure you are. It's no wonder."
+ },
+ "s060:64": {
+  "src": "f8db772eca",
+  "en": "You've been tense from all the fighting. So was I."
+ },
+ "s060:65": {
+  "src": "156fe3de2c",
+  "en": "Don't push yourself on the way back."
+ },
+ "s060:66": {
+  "src": "9e915d04b1",
+  "en": "Thank you... {c23.k30}, {c23.k26}. Sorry to make you worry."
+ },
+ "s060:67": {
+  "src": "b96e318188",
+  "en": "You can walk. Then we go back."
+ },
+ "s060:68": {
+  "src": "48b48ef992",
+  "en": "We now return to {w46} by way of the {w111}. All troops, begin the retreat!"
+ },
+ "s060:69": {
+  "src": "985f2b5187",
+  "en": "Let's go to the {w111}. We can go back to {w46}."
+ },
+ "s060:70": {
+  "src": "16329a4e89",
+  "en": "Oh! That's..."
+ },
+ "s060:71": {
+  "src": "730075e745",
+  "en": "(That {w30} is {c23.k28}?!)"
+ },
+ "s060:72": {
+  "src": "bcd9a11a71",
+  "en": "There's no time to hesitate. Let's go, {c23.k21}."
+ },
+ "s060:73": {
+  "src": "07079c59cc",
+  "en": "What do you mean, Senpai?"
+ },
+ "s060:74": {
+  "src": "7e258da357",
+  "en": "Idiot! What are you talking about? If we don't fight it, who will?!"
+ },
+ "s060:75": {
+  "src": "70567c5b5a",
+  "en": "B-But..."
+ },
+ "s060:76": {
+  "src": "022705c305",
+  "en": "Look how many of our men have been cut down! How could there be any trap worse than this?!"
+ },
+ "s060:77": {
+  "src": "467db8191f",
+  "en": "Yeah. Ambushing us like this is the enemy's plan."
+ },
+ "s060:78": {
+  "src": "81ba10928e",
+  "en": "Even so..."
+ },
+ "s060:79": {
+  "src": "09155d459e",
+  "en": "Oh, right-- There's something strange about this {w30}. It stands out too much."
+ },
+ "s060:80": {
+  "src": "1f91268b7d",
+  "en": "That has nothing to do with a trap!!"
+ },
+ "s060:81": {
+  "src": "ff2374c43b",
+  "en": "It is unnatural, just as she says."
+ },
+ "s060:82": {
+  "src": "9c80ce824d",
+  "en": "They managed to take us by surprise, yet it's rampaging all alone. That's inefficient."
+ },
+ "s060:83": {
+  "src": "637e0cce9d",
+  "en": "Right? So it is a trap after all--"
+ },
+ "s060:84": {
+  "src": "52bfa988ab",
+  "en": "But, {c23.k21}, even if it is a trap, we have no choice but to fight."
+ },
+ "s060:85": {
+  "src": "ee1d997189",
+  "en": "Unless we drive that {w30} back, we can't return to the main camp."
+ },
+ "s060:86": {
+  "src": "3b2290351a",
+  "en": "No..."
+ },
+ "s060:87": {
+  "src": "4c9d3b755c",
+  "en": "Grrrrr!!"
+ },
+ "s060:88": {
+  "src": "c5c2a0e90c",
+  "en": "Yes, there's no need to go looking for danger."
+ },
+ "s060:89": {
+  "src": "172b7de680",
+  "en": "If that is {c23.k21}'s choice."
+ },
+ "s060:90": {
+  "src": "08b758cf0f",
+  "en": "--What?! Even you, {c23.k29}...?"
+ },
+ "s060:91": {
+  "src": "331bfb02b1",
+  "en": "It is the {w479} who seals the {w30}. The {w480} are there to fulfill her choices.",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s060:92": {
+  "src": "92bc141d4f",
+  "en": "If only it could understand that as it is now..."
+ },
+ "s060:93": {
+  "src": "90771abf77",
+  "en": "It's no good. It's coming this way."
+ },
+ "s060:94": {
+  "src": "4c9d3b755c",
+  "en": "Grrrrr!!"
+ },
+ "s060:95": {
+  "src": "cea3003ab9",
+  "en": "What do you mean? Do you know that {w30}?"
+ },
+ "s060:96": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s060:97": {
+  "src": "e8a6aad388",
+  "en": "(How do I explain this...? Even if I told them it's {c23.k28}...)"
+ },
+ "s060:98": {
+  "src": "552e17ab2a",
+  "en": "{c23.k21}... It's true that {w30} are sad beings, held captive by grief."
+ },
+ "s060:99": {
+  "src": "9119c07063",
+  "en": "But only your power to seal them can set them free."
+ },
+ "s060:100": {
+  "src": "701b700aac",
+  "en": "All we can do is fight it and seal it."
+ },
+ "s060:101": {
+  "src": "c70c8f8e1c",
+  "en": "But if we could just bring this {w30} back to its senses..."
+ },
+ "s060:102": {
+  "src": "1257f2dece",
+  "en": "No, please stand back, Senpai!"
+ },
+ "s060:103": {
+  "src": "3ce33e3886",
+  "en": "It's coming at us--"
+ },
+ "s060:104": {
+  "src": "4c9d3b755c",
+  "en": "Grrrrr!!"
+ },
+ "s060:105": {
+  "src": "0e518861dd",
+  "en": "(Oh! That's-- {c23.k28}?!)"
+ },
+ "s060:106": {
+  "src": "ef04626c8a",
+  "en": "(That's right, if I have this {w437}...)"
+ },
+ "s060:107": {
+  "src": "706e9e5c4b",
+  "en": "(Maybe I can bring {c23.k28} back to his senses!)"
+ },
+ "s060:108": {
+  "src": "d52679a574",
+  "en": "({c23.k28}... Please, hear me.)"
+ },
+ "s060:109": {
+  "src": "efd5028009",
+  "en": "...!!"
+ },
+ "s060:110": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ }
+}

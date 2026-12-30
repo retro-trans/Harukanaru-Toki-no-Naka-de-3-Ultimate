@@ -1,0 +1,284 @@
+{
+ "s322:0": {
+  "src": "40833d7e10",
+  "en": "Why would you trick them?! We can just make peace, can't we?"
+ },
+ "s322:1": {
+  "src": "fd6f4ebec0",
+  "en": "If we're going to fight... we can't lose."
+ },
+ "s322:2": {
+  "src": "9fa7345b42",
+  "en": "...I don't want to fight. But I don't have the power to stop it..."
+ },
+ "s322:3": {
+  "src": "ce84b9f823",
+  "en": "When we came back to {w46}, orders from {c23.k34} were waiting for us."
+ },
+ "s322:4": {
+  "src": "5218126782",
+  "en": "The {w245} army was ordered to make camp at {w117}, near {w53}, the {w244} stronghold."
+ },
+ "s322:5": {
+  "src": "e83dc46e0f",
+  "en": "Through {c23.k42}'s mediation, the {w245} and the {w244} would make peace at {w53}.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s322:6": {
+  "src": "249cb339f1",
+  "en": "The {w245} army's duty was to watch over the {w259} from {w117}."
+ },
+ "s322:7": {
+  "src": "f26905648e",
+  "en": "...At least, that's what they said."
+ },
+ "s322:8": {
+  "src": "85e0f643ad",
+  "en": "If they make peace, the war will end, won't it?",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s322:9": {
+  "src": "cd2452c0e8",
+  "en": "Yeah. We won't have to fight anymore. Once this is over--"
+ },
+ "s322:10": {
+  "src": "71bfcb2abd",
+  "en": "But can peace really be made that easily?",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s322:11": {
+  "src": "c5b48bc320",
+  "en": "I guess it'll be hard."
+ },
+ "s322:12": {
+  "src": "cc6b743548",
+  "en": "Even if we force a peace here, another war will only start right away.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s322:13": {
+  "src": "0e9eb7818f",
+  "en": "That is the history of people. But the peace between wars is surely not in vain."
+ },
+ "s322:14": {
+  "src": "8b97ed5ecf",
+  "en": "Yep, yep, that's {c23.k29} for you. That's a good way to put it!"
+ },
+ "s322:15": {
+  "src": "0bb7930897",
+  "en": "But it doesn't look like the break between these wars will last even as long as the blink of an eye."
+ },
+ "s322:16": {
+  "src": "767303b85e",
+  "en": "I hope that the peace lasts at least until {c23.k31} gets his power back..."
+ },
+ "s322:17": {
+  "src": "1f652bd6ed",
+  "en": "and you can go home to your own world."
+ },
+ "s322:18": {
+  "src": "ed145883a9",
+  "en": "I am sure... that it is the wish of all who are part of this war..."
+ },
+ "s322:19": {
+  "src": "732d098d2b",
+  "en": "(Everyone... has their own feelings about these {w259}.)"
+ },
+ "s322:20": {
+  "src": "20bdb31702",
+  "en": "({c23.k22} believed in these {w259}...)"
+ },
+ "s322:21": {
+  "src": "989eaa27b8",
+  "en": "The way to end the war that {c23.k22} talked about..."
+ },
+ "s322:22": {
+  "src": "2039b6b0d9",
+  "en": "Maybe he meant these {w259}?"
+ },
+ "s322:23": {
+  "src": "f209c66ef2",
+  "en": "Everyone, this is no time to be talking in a place like this."
+ },
+ "s322:24": {
+  "src": "be784ccfee",
+  "en": "When now is our chance to take {w53}."
+ },
+ "s322:25": {
+  "src": "3f05bdcc95",
+  "en": "What do you mean?! --Don't tell me that these {w259} were, from the start..."
+ },
+ "s322:26": {
+  "src": "5d6b00a9f0",
+  "en": "My, my. How innocent you are, {c23.k23}."
+ },
+ "s322:27": {
+  "src": "66dfe0ef0b",
+  "en": "Do you not know, too, that it is pointless to make peace now?",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s322:28": {
+  "src": "34da047ac1",
+  "en": "It is only an excuse to put the {w244} off their guard, of course."
+ },
+ "s322:29": {
+  "src": "c5180d7137",
+  "en": "(I knew it... These {w259} are {c23.k35}'s plot. Fate hasn't changed.)"
+ },
+ "s322:30": {
+  "src": "839fc8bac0",
+  "en": "Heeheehee... This young lady is quite pure, too."
+ },
+ "s322:31": {
+  "src": "3e3afbb364",
+  "en": "It may be hard for you to understand, but this is what is best for the {w245}."
+ },
+ "s322:32": {
+  "src": "a506fbabab",
+  "en": "Of course it is. I don't want to go off to fight a losing battle, either."
+ },
+ "s322:33": {
+  "src": "bc6e016a2d",
+  "en": "If we lose... we don't know what'll happen. We can't lose."
+ },
+ "s322:34": {
+  "src": "714f393108",
+  "en": "There's no honor... in this battle. If you don't want to, you don't have to follow the {w245} and fight."
+ },
+ "s322:35": {
+  "src": "b831614f2b",
+  "en": "No! I can't be the only one who stays behind."
+ },
+ "s322:36": {
+  "src": "98d856ff29",
+  "en": "Then the {w477} will fight for the {w245}, too."
+ },
+ "s322:37": {
+  "src": "5dc26f7c4a",
+  "en": "I hear that you did wonders at {w52}. How very reassuring."
+ },
+ "s322:38": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s322:39": {
+  "src": "c40085d6d7",
+  "en": "{c23.k34}'s orders-- I humbly accept them."
+ },
+ "s322:40": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s322:41": {
+  "src": "393b5f462d",
+  "en": "Oh, yes, I almost forgot to tell you one thing that {c23.k34} said."
+ },
+ "s322:42": {
+  "src": "2e4bc6b294",
+  "en": "You are to destroy all of the {w244} who failed to die. I expect much of you, everyone."
+ },
+ "s322:43": {
+  "src": "acae2c7107",
+  "en": "Who failed to die...? What's that supposed to mean?"
+ },
+ "s322:44": {
+  "src": "38a0dee776",
+  "en": "...Those who have come back from the dead. I think that he means Lord {w249}."
+ },
+ "s322:45": {
+  "src": "3bc19b0003",
+  "en": "Not only Lord {w249}, but all of the leading {w244} should be gathered at {w53}..."
+ },
+ "s322:46": {
+  "src": "afa7f24ecb",
+  "en": "(The fighting's going to start again. And with {c23.k22} again...)"
+ },
+ "s322:47": {
+  "src": "3ed8ea6608",
+  "en": "(But I can't be the only one who stays somewhere safe, either...)"
+ },
+ "s322:48": {
+  "src": "ef5a8b580b",
+  "en": "{c23.k21}... Did everyone not wish for peace?",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s322:49": {
+  "src": "62e0d7f966",
+  "en": "And you-- is this really all right?"
+ },
+ "s322:50": {
+  "src": "ad6f167e06",
+  "en": "...I'm... going."
+ },
+ "s322:51": {
+  "src": "e3c6c332f3",
+  "en": "I see... All right..."
+ },
+ "s322:52": {
+  "src": "02c8faa56b",
+  "en": "If we can't avoid the battle, no matter what..."
+ },
+ "s322:53": {
+  "src": "425cdcd151",
+  "en": "I want to make this battle the last one."
+ },
+ "s322:54": {
+  "src": "f89dcaa901",
+  "en": "As long as there are {w245} and {w244}, that's impossible."
+ },
+ "s322:55": {
+  "src": "6304e6a010",
+  "en": "{w409} became an {w30}, and he's leading the {w244}."
+ },
+ "s322:56": {
+  "src": "144456d3f9",
+  "en": "Until we strike down {w249} of the {w244}, this war won't end."
+ },
+ "s322:57": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s322:58": {
+  "src": "7650ece847",
+  "en": "If we can only seal that {w30}... {w249}, will this war end?"
+ },
+ "s322:59": {
+  "src": "d6b07286fd",
+  "en": "Yeah. We might be able to end it."
+ },
+ "s322:60": {
+  "src": "72771f46f6",
+  "en": "If this battle will be the last..."
+ },
+ "s322:61": {
+  "src": "24ba83703f",
+  "en": "...It's the signal from {c23.k35}..."
+ },
+ "s322:62": {
+  "src": "ae03b58a17",
+  "en": "First, the whole army will break through the {w244} fort at {w119}, in the {w269} woods. All right?"
+ },
+ "s322:63": {
+  "src": "14f9f48a66",
+  "en": "We're all set."
+ },
+ "s322:64": {
+  "src": "8e3ddf6018",
+  "en": "We're moving out!"
+ },
+ "s322:65": {
+  "src": "d2db4511df",
+  "en": "Let's go. To {w119}--"
+ }
+}

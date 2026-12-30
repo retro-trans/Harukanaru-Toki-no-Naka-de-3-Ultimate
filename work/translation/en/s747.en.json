@@ -1,0 +1,486 @@
+{
+ "s747:0": {
+  "src": "692c1a6347",
+  "en": "Who was that again?"
+ },
+ "s747:1": {
+  "src": "00370ecb11",
+  "en": "(I think he's Yasuhira's older brother.)"
+ },
+ "s747:2": {
+  "src": "6c11ee82ff",
+  "en": "Then I'll help you."
+ },
+ "s747:3": {
+  "src": "5d5611c5a4",
+  "en": "But I'd feel bad... Maybe some other time."
+ },
+ "s747:4": {
+  "src": "79da527bbc",
+  "en": "Shall we take some to Yasuhira, too?"
+ },
+ "s747:5": {
+  "src": "bef183cf7f",
+  "en": "Let's hurry home."
+ },
+ "s747:6": {
+  "src": "1954c7c5bf",
+  "en": "I'll go and try, even so."
+ },
+ "s747:7": {
+  "src": "d925d81bc3",
+  "en": "Maybe you're right."
+ },
+ "s747:8": {
+  "src": "332ef392ab",
+  "en": "Then why don't we give them to Hidehira?"
+ },
+ "s747:9": {
+  "src": "1954c7c5bf",
+  "en": "I'll go and try, even so."
+ },
+ "s747:10": {
+  "src": "d925d81bc3",
+  "en": "Maybe you're right."
+ },
+ "s747:11": {
+  "src": "332ef392ab",
+  "en": "Then why don't we give them to Hidehira?"
+ },
+ "s747:12": {
+  "src": "787d1d7fdb",
+  "en": "Yasuhira... cares about Hiraizumi."
+ },
+ "s747:13": {
+  "src": "18f45541e3",
+  "en": "Yasuhira, have you ever eaten these?"
+ },
+ "s747:14": {
+  "src": "98724a0049",
+  "en": "And I went and made them, too!"
+ },
+ "s747:15": {
+  "src": "13f3524273",
+  "en": "(I'm starting to feel embarrassed, now that he's said it.)"
+ },
+ "s747:16": {
+  "src": "a3751e77fa",
+  "en": "Whoa, whoa...!"
+ },
+ "s747:17": {
+  "src": "3a3d877138",
+  "en": "Are you all right?"
+ },
+ "s747:18": {
+  "src": "01522b66c3",
+  "en": "I'm so sorry. I got greedy, and put too many in the bag..."
+ },
+ "s747:19": {
+  "src": "9575b59e8d",
+  "en": "What are these? They look like chestnuts, but..."
+ },
+ "s747:20": {
+  "src": "f022dee0f2",
+  "en": "So you don't know them, young lady? These are horse chestnuts."
+ },
+ "s747:21": {
+  "src": "c37a35a8c8",
+  "en": "I've just soaked them in water to take the bitterness out."
+ },
+ "s747:22": {
+  "src": "5bc06b2935",
+  "en": "You pound them together with the rice cakes. Lord Kunihira loves them."
+ },
+ "s747:23": {
+  "src": "c20b25eb08",
+  "en": "Lord Kunihira?"
+ },
+ "s747:24": {
+  "src": "30cba976f3",
+  "en": "Is that...?"
+ },
+ "s747:25": {
+  "src": "700d9c5e7c",
+  "en": "He's Lord Yasuhira's older brother."
+ },
+ "s747:26": {
+  "src": "d9e41af685",
+  "en": "Oh, so Yasuhira has an older brother."
+ },
+ "s747:27": {
+  "src": "db3adf4a42",
+  "en": "I was just about to pound some. If you like, won't you take some with you?"
+ },
+ "s747:28": {
+  "src": "67d6364cc9",
+  "en": "She says that she'll give us horse chestnut mochi, but..."
+ },
+ "s747:29": {
+  "src": "975ed46828",
+  "en": "Is that so? Well, I'll be off, then."
+ },
+ "s747:30": {
+  "src": "499cfb4051",
+  "en": "Steam them, and cook them... Heave-ho, heave-ho."
+ },
+ "s747:31": {
+  "src": "a750602f3c",
+  "en": "It's starting to smell nice."
+ },
+ "s747:32": {
+  "src": "c76d62c7c4",
+  "en": "Wow, they look so good..."
+ },
+ "s747:33": {
+  "src": "75c879a64f",
+  "en": "Yeah! They're sweet and tasty."
+ },
+ "s747:34": {
+  "src": "a7e98c9cb7",
+  "en": "Isn't this quite a masterpiece?"
+ },
+ "s747:35": {
+  "src": "a801722cf9",
+  "en": "You're right. They came out pretty well. Here, take them with you."
+ },
+ "s747:36": {
+  "src": "6b70a7d8c4",
+  "en": "Wow, this many...? Is it really all right?"
+ },
+ "s747:37": {
+  "src": "10188be4d1",
+  "en": "Of course. Take as many as you can carry."
+ },
+ "s747:38": {
+  "src": "1698755b5c",
+  "en": "Thank you very much. Shall we have them with everyone at {w530}?"
+ },
+ "s747:39": {
+  "src": "925ef421a9",
+  "en": "Yeah, she gave us so many, after all..."
+ },
+ "s747:40": {
+  "src": "b7af69f784",
+  "en": "You're right. I'm sure that everyone will be happy."
+ },
+ "s747:41": {
+  "src": "5cb573616e",
+  "en": "Huh, to Lord Yasuhira? Oh... He doesn't eat country sweets like these."
+ },
+ "s747:42": {
+  "src": "0fceb3bc5a",
+  "en": "Huh...?"
+ },
+ "s747:43": {
+  "src": "06af73cceb",
+  "en": "The Mitachi and Lord Kunihira would be glad, and say that they're good, though..."
+ },
+ "s747:44": {
+  "src": "b3f402e9a9",
+  "en": "Lord Yasuhira's mother is from {w46}, too, you know? He's different from us."
+ },
+ "s747:45": {
+  "src": "8cb681bdea",
+  "en": "He acts like one of the {w352}, and he doesn't seem to like {w528}, either."
+ },
+ "s747:46": {
+  "src": "811f1cd1b9",
+  "en": "I think that it's no use to take them to him."
+ },
+ "s747:47": {
+  "src": "a918eb6ea0",
+  "en": "No use...?"
+ },
+ "s747:48": {
+  "src": "a918eb6ea0",
+  "en": "No use...?"
+ },
+ "s747:49": {
+  "src": "439714fe84",
+  "en": "I can't imagine Yasuhira being happy to eat these rice cakes."
+ },
+ "s747:50": {
+  "src": "5948a78777",
+  "en": "We'll take them with us, then. Thank you very much."
+ },
+ "s747:51": {
+  "src": "58fcd6a87a",
+  "en": "You're right. He might be happy to have them."
+ },
+ "s747:52": {
+  "src": "a1d9330ba5",
+  "en": "Excuse us!"
+ },
+ "s747:53": {
+  "src": "037b470c94",
+  "en": "Oh, if it isn't the Priestess. What brings you here?"
+ },
+ "s747:54": {
+  "src": "184789e83b",
+  "en": "The truth is, we made some horse chestnut mochi, so we brought you some."
+ },
+ "s747:55": {
+  "src": "f2ebe7cde7",
+  "en": "I hope that you'll like them..."
+ },
+ "s747:56": {
+  "src": "285773c582",
+  "en": "Oh, horse chestnut mochi? They are my favorite. I am grateful."
+ },
+ "s747:57": {
+  "src": "62bcc40a0d",
+  "en": "Mm, this is--"
+ },
+ "s747:58": {
+  "src": "7495d39fc2",
+  "en": "Delicious! My mouth is overflowing with sweetness and fragrance."
+ },
+ "s747:59": {
+  "src": "089347f9eb",
+  "en": "Never have I tasted such splendid horse chestnut mochi. I am moved!"
+ },
+ "s747:60": {
+  "src": "9f455845fc",
+  "en": "I-I'm almost embarrassed when you praise them that much."
+ },
+ "s747:61": {
+  "src": "b9c45649c3",
+  "en": "Hehe, I'm glad that he likes them."
+ },
+ "s747:62": {
+  "src": "57c8457e1a",
+  "en": "It's hard to tell what he's thinking, but..."
+ },
+ "s747:63": {
+  "src": "d012b475be",
+  "en": "he does care about {w528}..."
+ },
+ "s747:64": {
+  "src": "bb433420ca",
+  "en": "{c23.k21}...?"
+ },
+ "s747:65": {
+  "src": "aad35c9713",
+  "en": "Well, if you'll go that far, it can't be helped. Do as you like."
+ },
+ "s747:66": {
+  "src": "d19ebf7caa",
+  "en": "Then I'll go and stop by for a bit."
+ },
+ "s747:67": {
+  "src": "e369d269da",
+  "en": "Yes, I'll get the tea ready at {w530}, and wait for you."
+ },
+ "s747:68": {
+  "src": "aba5f6a7a3",
+  "en": "Excuse me! ...Is this the right place?"
+ },
+ "s747:69": {
+  "src": "0448a399fc",
+  "en": "Lady Priestess?"
+ },
+ "s747:70": {
+  "src": "abe60ebac0",
+  "en": "Oh, Shirogane. That's perfect."
+ },
+ "s747:71": {
+  "src": "7f016f20a1",
+  "en": "To think that you would come to the {w633}... Do you have business with Lord Yasuhira?"
+ },
+ "s747:72": {
+  "src": "c706a94abc",
+  "en": "I made some horse chestnut mochi. They came out really good."
+ },
+ "s747:73": {
+  "src": "9e50bd15be",
+  "en": "So I thought that I'd have Yasuhira eat some, too."
+ },
+ "s747:74": {
+  "src": "ddcc31ef0f",
+  "en": "He's done so much for us, and I've never thanked him properly."
+ },
+ "s747:75": {
+  "src": "44d4262f49",
+  "en": "Is that so? Then let me show you the way."
+ },
+ "s747:76": {
+  "src": "4d6d64a3b2",
+  "en": "So this is the {w633}..."
+ },
+ "s747:77": {
+  "src": "e4d50a7bbb",
+  "en": "It's built a lot like the {w531}, but it's kind of quiet."
+ },
+ "s747:78": {
+  "src": "d90513b341",
+  "en": "It is this way."
+ },
+ "s747:79": {
+  "src": "185742d30c",
+  "en": "Lord Yasuhira, excuse me. The Priestess of the White Dragon is here."
+ },
+ "s747:80": {
+  "src": "4175346147",
+  "en": "Excuse me, Yasuhira."
+ },
+ "s747:81": {
+  "src": "a3e5c9fd9e",
+  "en": "{c18}My lady Priestess, do you have some urgent business?"
+ },
+ "s747:82": {
+  "src": "f620737ae6",
+  "en": "The truth is, I made some horse chestnut mochi, so I brought you some."
+ },
+ "s747:83": {
+  "src": "d9a9b14d5a",
+  "en": "They came out pretty good, so I thought that I'd share them."
+ },
+ "s747:84": {
+  "src": "87a730abd8",
+  "en": "{c18}Shirogane, have our guest go home."
+ },
+ "s747:85": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s747:86": {
+  "src": "9396b61860",
+  "en": "Huh, w-wait, please... Why?"
+ },
+ "s747:87": {
+  "src": "0fb0d40cc8",
+  "en": "{c19}I am not so short of food that my lady Priestess must come all this way for me."
+ },
+ "s747:88": {
+  "src": "b3a8ea8bc4",
+  "en": "If you want to play the hostess, why not have Shirogane keep you company to your heart's content?"
+ },
+ "s747:89": {
+  "src": "8f46744bab",
+  "en": "He didn't have to say it like that!"
+ },
+ "s747:90": {
+  "src": "e673729261",
+  "en": "I am very sorry. It is because I showed you the way..."
+ },
+ "s747:91": {
+  "src": "9a89605e0a",
+  "en": "It isn't your fault, Shirogane."
+ },
+ "s747:92": {
+  "src": "1d928473e6",
+  "en": "They told me that it'd be no use from the start..."
+ },
+ "s747:93": {
+  "src": "902e6cb1f9",
+  "en": "Let's go back to {w530}. If you like, will you come, too, Shirogane?"
+ },
+ "s747:94": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s747:95": {
+  "src": "8cfd5e429f",
+  "en": "That is the food of a poor village that cannot even harvest enough rice."
+ },
+ "s747:96": {
+  "src": "8132a9cecd",
+  "en": "I do not remember letting you live so poorly at {w530}."
+ },
+ "s747:97": {
+  "src": "41f84b3139",
+  "en": "...Poorly... huh?"
+ },
+ "s747:98": {
+  "src": "e21fad033d",
+  "en": "...Does it matter if I have not?"
+ },
+ "s747:99": {
+  "src": "fe81c82707",
+  "en": "(I knew it...)"
+ },
+ "s747:100": {
+  "src": "5cb573616e",
+  "en": "Huh, to Lord Yasuhira? Oh... He doesn't eat country sweets like these."
+ },
+ "s747:101": {
+  "src": "b3f402e9a9",
+  "en": "Lord Yasuhira's mother is from {w46}, too, you know? He's different from us."
+ },
+ "s747:102": {
+  "src": "8cb681bdea",
+  "en": "He acts like one of the {w352}, and he doesn't seem to like {w528}, either."
+ },
+ "s747:103": {
+  "src": "b490121cf6",
+  "en": "...I think that you should try them."
+ },
+ "s747:104": {
+  "src": "a54df9e600",
+  "en": "They really came out good."
+ },
+ "s747:105": {
+  "src": "1495a1f1d1",
+  "en": "My lady Priestess."
+ },
+ "s747:106": {
+  "src": "b0b505b440",
+  "en": "I'll leave them here, okay?! Please have them as a snack. See you."
+ },
+ "s747:107": {
+  "src": "2784916764",
+  "en": "{c18}..."
+ },
+ "s747:108": {
+  "src": "23e2cc67b1",
+  "en": "{c19}Shirogane, take the Priestess to {w530}. I would be in trouble if she got lost in the palace."
+ },
+ "s747:109": {
+  "src": "658ef5f359",
+  "en": "Yes. Excuse me."
+ },
+ "s747:110": {
+  "src": "2f39574daa",
+  "en": "What is it with that girl...?"
+ },
+ "s747:111": {
+  "src": "70efb50335",
+  "en": "{c18}...It is sweet."
+ },
+ "s747:112": {
+  "src": "4431cbfde4",
+  "en": "Lord Yasuhira, about the pillars of the {w539}-- Oh, Lord Yasuhira, is that...?"
+ },
+ "s747:113": {
+  "src": "37c968593c",
+  "en": "...What is it?"
+ },
+ "s747:114": {
+  "src": "d1d15d997d",
+  "en": "No, I thought that you did not eat... what common people eat, Lord Yasuhira."
+ },
+ "s747:115": {
+  "src": "a954234b3d",
+  "en": "Whatever I eat, I do not remember needing your permission."
+ },
+ "s747:116": {
+  "src": "0f6828b547",
+  "en": "Yes, it is just as you say..."
+ },
+ "s747:117": {
+  "src": "a228e39902",
+  "en": "If you have time for idle talk, open that drawing."
+ },
+ "s747:118": {
+  "src": "4c97ac0795",
+  "en": "Yes, my lord..."
+ },
+ "s747:119": {
+  "src": "733345ec2d",
+  "en": "Your kindness is more than I deserve. Go and give them to your {w480}."
+ },
+ "s747:120": {
+  "src": "cc70c95a45",
+  "en": "Shirogane, our guest seems to be done here. See her to the gate."
+ }
+}

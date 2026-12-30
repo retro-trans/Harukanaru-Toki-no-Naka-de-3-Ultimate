@@ -1,0 +1,594 @@
+{
+ "s409:0": {
+  "src": "0f3cdb6bd7",
+  "en": "Please teach me what you did just now, too."
+ },
+ "s409:1": {
+  "src": "12a9b74e58",
+  "en": "I'm really glad that you're one of the {w480}, {c23.k29}."
+ },
+ "s409:2": {
+  "src": "2188154b7f",
+  "en": "It'd be handy if I could teleport, too."
+ },
+ "s409:3": {
+  "src": "33e55431e0",
+  "en": "If it's about {c23.k29}, it has to be his student, {c23.k23}."
+ },
+ "s409:4": {
+  "src": "d5734b82cf",
+  "en": "To ask about this world, maybe {c23.k25}."
+ },
+ "s409:5": {
+  "src": "d65743fa27",
+  "en": "Maybe {c23.k26} has looked into it."
+ },
+ "s409:6": {
+  "src": "5aed0a27ef",
+  "en": "{c23.k28} is of {w499}, too, so maybe he knows something."
+ },
+ "s409:7": {
+  "src": "a11b83266d",
+  "en": "Mmm... What nice weather today."
+ },
+ "s409:8": {
+  "src": "8fd32268df",
+  "en": "Whoa... The wind's a little strong, though."
+ },
+ "s409:9": {
+  "src": "d66a7497f4",
+  "en": "Oh, {c23.k21}. Did my glove fly over this way?"
+ },
+ "s409:10": {
+  "src": "184cdb541e",
+  "en": "Your glove, {c23.k27}?"
+ },
+ "s409:11": {
+  "src": "ade5c54a90",
+  "en": "I'd hung it out to dry, but that gust just now blew it away."
+ },
+ "s409:12": {
+  "src": "1545ea0698",
+  "en": "It should've been blown over this way, but..."
+ },
+ "s409:13": {
+  "src": "79ce9d09ee",
+  "en": "You mean those dark blue gloves that you always wear, right--?"
+ },
+ "s409:14": {
+  "src": "21a342caba",
+  "en": "Oh, there it is! On top of the roof!"
+ },
+ "s409:15": {
+  "src": "9182baacae",
+  "en": "You're right. It got blown all the way up there."
+ },
+ "s409:16": {
+  "src": "59e7ee5e73",
+  "en": "We'll need a ladder to get that."
+ },
+ "s409:17": {
+  "src": "31c729be9a",
+  "en": "Is something the matter?"
+ },
+ "s409:18": {
+  "src": "75649c2d15",
+  "en": "Oh, {c23.k29}. The wind blew away some of the laundry."
+ },
+ "s409:19": {
+  "src": "da42722121",
+  "en": "Do you want to get that, on top of the roof?"
+ },
+ "s409:20": {
+  "src": "c80d53dc22",
+  "en": "Yes. Um, where's the ladder...?"
+ },
+ "s409:21": {
+  "src": "92ca343698",
+  "en": "{c23.k29}?!"
+ },
+ "s409:22": {
+  "src": "6fcb28d2f7",
+  "en": "This is the glove, is it not?"
+ },
+ "s409:23": {
+  "src": "d24418ede3",
+  "en": "Y-Yes, it is..."
+ },
+ "s409:24": {
+  "src": "0fd6da4614",
+  "en": "(I-I see... {c23.k29} teleported, and got it for us.)"
+ },
+ "s409:25": {
+  "src": "99cf3d1cb1",
+  "en": "That's amazing. That's {c23.k29} for you. You saved me some work."
+ },
+ "s409:26": {
+  "src": "cdd36a9e98",
+  "en": "I do not mind. It is easy for me."
+ },
+ "s409:27": {
+  "src": "6ed5cd5311",
+  "en": "{c23.k29}, thank you very much."
+ },
+ "s409:28": {
+  "src": "0ab04fde49",
+  "en": "Well, I've got the rest of the laundry to do."
+ },
+ "s409:29": {
+  "src": "bd00924972",
+  "en": "{c23.k29}, that's amazing. You went up to the roof and came back in an instant."
+ },
+ "s409:30": {
+  "src": "76c8848cb3",
+  "en": "If I learned your skill to move in an instant, {c23.k29}, I could get even stronger."
+ },
+ "s409:31": {
+  "src": "ccb889d1e7",
+  "en": "There are so many things that only you can do, {c23.k29}."
+ },
+ "s409:32": {
+  "src": "0d97d066be",
+  "en": "If I am of use to you, {c23.k21}, that is enough."
+ },
+ "s409:33": {
+  "src": "c1c1749d01",
+  "en": "The power of the {w480} is for the {w479}. Use it as much as you like."
+ },
+ "s409:34": {
+  "src": "4aae414e48",
+  "en": "You wouldn't need a ladder, like just now, and it'd be handy for all sorts of other things, too."
+ },
+ "s409:35": {
+  "src": "e39fdb221f",
+  "en": "{c18}...I am sorry, but I cannot teach you."
+ },
+ "s409:36": {
+  "src": "9ed7dfe881",
+  "en": "That art is not something that you can learn by training."
+ },
+ "s409:37": {
+  "src": "7c4551a115",
+  "en": "To use it, you need the power of my clan."
+ },
+ "s409:38": {
+  "src": "6510680137",
+  "en": "Your clan...? So you can't learn it unless you're of the {w379} clan."
+ },
+ "s409:39": {
+  "src": "2af857aee5",
+  "en": "Yes. Give it up."
+ },
+ "s409:40": {
+  "src": "145801ce89",
+  "en": "I understand. If I can't learn it, there's no helping it."
+ },
+ "s409:41": {
+  "src": "ecddcdf085",
+  "en": "That art is a power that is not human. It is nothing that you should take an interest in, {c23.k21}."
+ },
+ "s409:42": {
+  "src": "dad2d84f17",
+  "en": "A power that isn't human...? But you use it, {c23.k29}."
+ },
+ "s409:43": {
+  "src": "fad1b11dad",
+  "en": "{c18}To use that art, you need blood that is not human... the blood of the clan."
+ },
+ "s409:44": {
+  "src": "fe19150262",
+  "en": "It is enough that I alone use a power that is not human. You need not use it, {c23.k21}."
+ },
+ "s409:45": {
+  "src": "5875dd6273",
+  "en": "It is an art that you cannot use. Give it up."
+ },
+ "s409:46": {
+  "src": "22ab082023",
+  "en": "Oh, {c23.k29}..."
+ },
+ "s409:47": {
+  "src": "af54319fa1",
+  "en": "Even if he says that it's a power that isn't human... I don't understand."
+ },
+ "s409:48": {
+  "src": "cf7d24f55d",
+  "en": "Come to think of it, I feel like I've heard those words before, \"not human\"..."
+ },
+ "s409:49": {
+  "src": "73f19fe67f",
+  "en": "You want to lose the ones following you, do you not? Stay still."
+ },
+ "s409:50": {
+  "src": "552bb3c59c",
+  "en": "If we do this, they will not find you."
+ },
+ "s409:51": {
+  "src": "2db821afe3",
+  "en": "Even if you are Lord Kurou's teacher, I have no reason to take orders from an {w379} like you."
+ },
+ "s409:52": {
+  "src": "096970752a",
+  "en": "You mustn't, my lord... That's one of the {w379} from the legends. We'd be done for if he cursed us."
+ },
+ "s409:53": {
+  "src": "53f711988f",
+  "en": "Lord Kurou is an eccentric man, too. To choose an {w379} who is not even human as his teacher..."
+ },
+ "s409:54": {
+  "src": "b159e1f6bd",
+  "en": "In {w47}, too, they said that {c23.k29} was an {w379}, and not human, and they were afraid of him..."
+ },
+ "s409:55": {
+  "src": "074c376ab9",
+  "en": "Is the {w379} clan really that frightening in this world...?"
+ },
+ "s409:56": {
+  "src": "e763e128b3",
+  "en": "It's about {c23.k29}, and I don't really know... I want to know properly."
+ },
+ "s409:57": {
+  "src": "5cde15c5ce",
+  "en": "If I'm going to ask about the {w379} clan, who should I ask?"
+ },
+ "s409:58": {
+  "src": "7ea4f7d558",
+  "en": "He should've known {c23.k29} the longest. I'll ask {c23.k23}."
+ },
+ "s409:59": {
+  "src": "7e09ad7e4f",
+  "en": "...So I'd like you to tell me about {c23.k29}, and the {w379} clan."
+ },
+ "s409:60": {
+  "src": "b5d6e12d8f",
+  "en": "That rude {w29}, who was he, and where's he from?!"
+ },
+ "s409:61": {
+  "src": "270fbf03c0",
+  "en": "Huh? Uh, um... They were only chasing me, so I don't know..."
+ },
+ "s409:62": {
+  "src": "29a29dc52c",
+  "en": "To look down on {c23.k29}, of all people, because he's of the {w379} clan--"
+ },
+ "s409:63": {
+  "src": "086b311edc",
+  "en": "it can't be forgiven! I'll find out who he is, and make him apologize."
+ },
+ "s409:64": {
+  "src": "819d97bbaf",
+  "en": "But {c23.k29} didn't seem to mind it."
+ },
+ "s409:65": {
+  "src": "92cff70a3a",
+  "en": "That's because he's a man of character."
+ },
+ "s409:66": {
+  "src": "151eed28ce",
+  "en": "I'm sure that {c23.k29} is never bothered by worthless people like that."
+ },
+ "s409:67": {
+  "src": "6f351ad7df",
+  "en": "But I won't forgive it!"
+ },
+ "s409:68": {
+  "src": "1ae3d2a861",
+  "en": "{c23.k21}, if you see that {w29}, be sure to let me know."
+ },
+ "s409:69": {
+  "src": "6a9cc79049",
+  "en": "(Ugh... It looks like I asked the wrong person...)"
+ },
+ "s409:70": {
+  "src": "21a9ace8dc",
+  "en": "He seems to know all sorts of things."
+ },
+ "s409:71": {
+  "src": "7e09ad7e4f",
+  "en": "...So I'd like you to tell me about {c23.k29}, and the {w379} clan."
+ },
+ "s409:72": {
+  "src": "de89d37eb6",
+  "en": "Hmm... It's hard for me to explain it to you."
+ },
+ "s409:73": {
+  "src": "8399f5d200",
+  "en": "{c23.k29} is one of the {w480}, like me, and he's {c23.k23}'s teacher, too."
+ },
+ "s409:74": {
+  "src": "07058ef38f",
+  "en": "I don't think that you can hear anything of the sort from your friends."
+ },
+ "s409:75": {
+  "src": "5a8774f34e",
+  "en": "Besides, what the people of this world think of the {w379} clan..."
+ },
+ "s409:76": {
+  "src": "83f93e106a",
+  "en": "you won't know unless you ask someone who has always lived in {w46}."
+ },
+ "s409:77": {
+  "src": "94e2236ff8",
+  "en": "Hmm... Maybe you're right, but..."
+ },
+ "s409:78": {
+  "src": "a736cc987e",
+  "en": "but I want to know about {c23.k29} properly."
+ },
+ "s409:79": {
+  "src": "95c937b9b4",
+  "en": "...I see. I may have one idea of someone who could tell you."
+ },
+ "s409:80": {
+  "src": "6d1f91fa77",
+  "en": "I heard from {c23.k27} that you visited the {w464} in the spring."
+ },
+ "s409:81": {
+  "src": "d540c67f3a",
+  "en": "Yes. We went to {w57} to meet them."
+ },
+ "s409:82": {
+  "src": "e58ca16db8",
+  "en": "The {w464} might tell you the old legends."
+ },
+ "s409:83": {
+  "src": "602e71bd5e",
+  "en": "I see. The {w464} are people of {w46}, and they'd probably know a lot about the old days, too."
+ },
+ "s409:84": {
+  "src": "393ac7de46",
+  "en": "But please be prepared when you listen."
+ },
+ "s409:85": {
+  "src": "bd6e336973",
+  "en": "Whatever story they tell you, stay calm. All right?"
+ },
+ "s409:86": {
+  "src": "9031f7e7c9",
+  "en": "{c23.k25}... It sounds like you don't want me to know about {c23.k29}."
+ },
+ "s409:87": {
+  "src": "aa1754b862",
+  "en": "You're so eager that I'm jealous of {c23.k29}."
+ },
+ "s409:88": {
+  "src": "dba5997cb6",
+  "en": "...Please understand how I feel, too."
+ },
+ "s409:89": {
+  "src": "3934ce1c49",
+  "en": "Huh...? Do you mean--?"
+ },
+ "s409:90": {
+  "src": "debf6e0482",
+  "en": "Hehe."
+ },
+ "s409:91": {
+  "src": "b3b93afe53",
+  "en": "If you really can't stop thinking about the {w379}, please ask the {w464} in {w57}."
+ },
+ "s409:92": {
+  "src": "80bb613064",
+  "en": "That's all that I can tell you."
+ },
+ "s409:93": {
+  "src": "3a32f6e58b",
+  "en": "({c23.k25}... was teasing me, wasn't he...?)"
+ },
+ "s409:94": {
+  "src": "7314306aa2",
+  "en": "What you need now is {c23.k29}, who is by your side as one of the {w480}, isn't it?"
+ },
+ "s409:95": {
+  "src": "afead9f2a4",
+  "en": "Whatever people may think of the {w379} clan,"
+ },
+ "s409:96": {
+  "src": "1ecbad327a",
+  "en": "it won't change that {c23.k29} is your teacher, and one of the {w480}."
+ },
+ "s409:97": {
+  "src": "23dad083f5",
+  "en": "That's true, but... it bothers me."
+ },
+ "s409:98": {
+  "src": "88118b922b",
+  "en": "I'm rather curious by nature myself, but..."
+ },
+ "s409:99": {
+  "src": "eebea609fe",
+  "en": "it isn't pleasant to have someone pry into you out of curiosity alone."
+ },
+ "s409:100": {
+  "src": "d18f52869d",
+  "en": "{c23.k29} hasn't told you anything, has he? In that case--"
+ },
+ "s409:101": {
+  "src": "ab8ebe7fa3",
+  "en": "You're right... Maybe it's better not to pry."
+ },
+ "s409:102": {
+  "src": "fba154e844",
+  "en": "I'm sorry, {c23.k25}, for taking up your time."
+ },
+ "s409:103": {
+  "src": "e6f5bb3002",
+  "en": "No, I should apologize for not being of any help."
+ },
+ "s409:104": {
+  "src": "1823d62204",
+  "en": "Besides, if it's common sense in this world..."
+ },
+ "s409:105": {
+  "src": "0854d34307",
+  "en": "then maybe only {c23.k26} and I would even wonder about it."
+ },
+ "s409:106": {
+  "src": "c9c96414cf",
+  "en": "...So, have you looked into the {w379} clan at all?"
+ },
+ "s409:107": {
+  "src": "9cbc117164",
+  "en": "The {w379} clan?"
+ },
+ "s409:108": {
+  "src": "5b2dcd1be2",
+  "en": "I'm sorry."
+ },
+ "s409:109": {
+  "src": "f0b04b993a",
+  "en": "I don't know any more than that {c23.k29} is called one of the {w379} clan, either."
+ },
+ "s409:110": {
+  "src": "3a7a8498d5",
+  "en": "I see... So you don't know, either, {c23.k26}."
+ },
+ "s409:111": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s409:112": {
+  "src": "94697c4f6a",
+  "en": "Oh, right. There may be someone who does know about it."
+ },
+ "s409:113": {
+  "src": "5755771d90",
+  "en": "Huh? Really?!"
+ },
+ "s409:114": {
+  "src": "efb0e57956",
+  "en": "We visited the mansion of the {w464} in {w57} in the spring, didn't we?"
+ },
+ "s409:115": {
+  "src": "f6b955ef56",
+  "en": "She may know something about the {w379} clan, too."
+ },
+ "s409:116": {
+  "src": "610f717dd6",
+  "en": "That's right. The {w464} are people of {w46}, and they might know about the old days, too."
+ },
+ "s409:117": {
+  "src": "8147c7b95b",
+  "en": "{c23.k26}, thank you."
+ },
+ "s409:118": {
+  "src": "cc07ef820d",
+  "en": "Not at all. I hope that you find something out."
+ },
+ "s409:119": {
+  "src": "3961b95fe8",
+  "en": "...I'm sorry that I couldn't be of any help, Senpai."
+ },
+ "s409:120": {
+  "src": "b60d99983f",
+  "en": "There's no helping it."
+ },
+ "s409:121": {
+  "src": "9b2bcf363b",
+  "en": "Of course we don't know much about this world."
+ },
+ "s409:122": {
+  "src": "e17cad0f6a",
+  "en": "If only we knew someone who could tell us about this world, or the old days..."
+ },
+ "s409:123": {
+  "src": "9b3eaebaf8",
+  "en": "Hmm... Do I know anyone like that in {w46}...?"
+ },
+ "s409:124": {
+  "src": "9a4fbd6297",
+  "en": "At least he can tell me all sorts of things about this world."
+ },
+ "s409:125": {
+  "src": "7e09ad7e4f",
+  "en": "...So I'd like you to tell me about {c23.k29}, and the {w379} clan."
+ },
+ "s409:126": {
+  "src": "a795adda5d",
+  "en": "I am sorry, but..."
+ },
+ "s409:127": {
+  "src": "0a783c2d27",
+  "en": "I do not know enough about the {w379} clan to tell you of it, {c23.k21}."
+ },
+ "s409:128": {
+  "src": "81c08bf6cc",
+  "en": "Anything is fine. Please tell me."
+ },
+ "s409:129": {
+  "src": "00cc03baf3",
+  "en": "The {w379} that I know are the {w379} in stories."
+ },
+ "s409:130": {
+  "src": "aa11819d3d",
+  "en": "{w379} who live in the mountains band together, and ravage the villages and towns."
+ },
+ "s409:131": {
+  "src": "71885fbbe5",
+  "en": "In the mountains, {w379} attack people, and devour them. Those who bear a grudge turn into {w379}."
+ },
+ "s409:132": {
+  "src": "81367563da",
+  "en": "An {w379} whose arm was cut off comes in the dead of night to take it back."
+ },
+ "s409:133": {
+  "src": "6eb97413cd",
+  "en": "There are many such legends in {w46}."
+ },
+ "s409:134": {
+  "src": "d4590e61b9",
+  "en": "Th-That's... starting to sound like a ghost story."
+ },
+ "s409:135": {
+  "src": "7b5a03b1a7",
+  "en": "You are... right. This cannot be what you want to hear, {c23.k21}."
+ },
+ "s409:136": {
+  "src": "e809d29933",
+  "en": "The people of {w46} fear the {w379}, but few of them know the real {w379}."
+ },
+ "s409:137": {
+  "src": "5526197bd1",
+  "en": "I think that only the belief that the {w379} are frightening has spread."
+ },
+ "s409:138": {
+  "src": "16f245b965",
+  "en": "You're right... There's no way that {c23.k29} would eat people."
+ },
+ "s409:139": {
+  "src": "d80a246fe8",
+  "en": "{c23.k29}'s {w379} clan must be something other than the {w379} in stories."
+ },
+ "s409:140": {
+  "src": "f29a8f55d4",
+  "en": "One must not confuse a fine man like {c23.k29} with {w379} who do harm to people."
+ },
+ "s409:141": {
+  "src": "ff0e59af8c",
+  "en": "Yes, I think so, too."
+ },
+ "s409:142": {
+  "src": "7f39a179d8",
+  "en": "The question is why they confuse Sensei with the {w379} in the legends."
+ },
+ "s409:143": {
+  "src": "c48884ac7c",
+  "en": "I do not know that, either."
+ },
+ "s409:144": {
+  "src": "b0370c82c8",
+  "en": "...I cannot help you with what you want to know, {c23.k21}. Forgive me."
+ },
+ "s409:145": {
+  "src": "1a6ea5cb20",
+  "en": "Oh, no, I'm the one who should be sorry."
+ },
+ "s409:146": {
+  "src": "f5fc039bbd",
+  "en": "At least I understand now that the people of this world are afraid of the {w379}."
+ },
+ "s409:147": {
+  "src": "6e99dd1e0c",
+  "en": "And that it probably has nothing to do with {c23.k29}'s clan..."
+ }
+}

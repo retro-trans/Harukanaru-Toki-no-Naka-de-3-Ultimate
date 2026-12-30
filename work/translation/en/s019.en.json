@@ -1,0 +1,874 @@
+{
+ "s019:0": {
+  "src": "c37797df2c",
+  "en": "I just have to swing the sword faster than the wind."
+ },
+ "s019:1": {
+  "src": "b4694b3f92",
+  "en": "What if I predict how the petals will move, then swing...?"
+ },
+ "s019:2": {
+  "src": "e21a80b0e7",
+  "en": "(I'll trust this person.)"
+ },
+ "s019:3": {
+  "src": "bb377d95d8",
+  "en": "(I don't know whether I can trust him.)"
+ },
+ "s019:4": {
+  "src": "6d58ba01cc",
+  "en": "(I can't trust this person yet.)"
+ },
+ "s019:5": {
+  "src": "6811777754",
+  "en": "(Is it all right for me to trust this person?)"
+ },
+ "s019:6": {
+  "src": "bdd9947d20",
+  "en": "(Does he trust me?)"
+ },
+ "s019:7": {
+  "src": "e514bb3933",
+  "en": "(What does this person want from me?)"
+ },
+ "s019:8": {
+  "src": "75ca3b3166",
+  "en": "The cherry blossoms are so pretty. And I have to show him I can cut one..."
+ },
+ "s019:9": {
+  "src": "7c20996afb",
+  "en": "(But... how do I get to where I can cut them...?)"
+ },
+ "s019:10": {
+  "src": "371e300451",
+  "en": "(...)"
+ },
+ "s019:11": {
+  "src": "e148fa51c7",
+  "en": "(It's no use. Thinking about it isn't getting me anywhere.)"
+ },
+ "s019:12": {
+  "src": "1867a4d1e7",
+  "en": "(I said I'd try, but I hardly know anything about swords...)"
+ },
+ "s019:13": {
+  "src": "3fc6df4b8e",
+  "en": "(And it's kind of embarrassing to have everyone watching me...)"
+ },
+ "s019:14": {
+  "src": "c0e02d1af5",
+  "en": "(Oh, I remember. Last time, when I was practicing with my sword here alone...)"
+ },
+ "s019:15": {
+  "src": "2b1144f693",
+  "en": "({c23.k29} showed me {c29.k436}...)"
+ },
+ "s019:16": {
+  "src": "2db895434c",
+  "en": "{c23.k21}... Is something wrong?"
+ },
+ "s019:17": {
+  "src": "0661c592a6",
+  "en": "Huh...? Oh, n-no, it's nothing. I was just thinking."
+ },
+ "s019:18": {
+  "src": "79deff9848",
+  "en": "Is it about your promise to {c23.k23}?"
+ },
+ "s019:19": {
+  "src": "b8fafc4dca",
+  "en": "Yes. I have to practice {c29.k436}, don't I?"
+ },
+ "s019:20": {
+  "src": "c50ae14ed4",
+  "en": "Um... I'd like to practice by myself if I can. Would that be all right?"
+ },
+ "s019:21": {
+  "src": "1621487eb1",
+  "en": "It must be hard to concentrate with people watching."
+ },
+ "s019:22": {
+  "src": "e5f76b1ac5",
+  "en": "We'll all go for a little walk."
+ },
+ "s019:23": {
+  "src": "ac8a7a82f2",
+  "en": "Perhaps these blossoms will guide you."
+ },
+ "s019:24": {
+  "src": "d72a350f4c",
+  "en": "I hope so. Thanks, {c23.k30}. I'll give it a try."
+ },
+ "s019:25": {
+  "src": "456aed8836",
+  "en": "It'd be nice if the blossoms really did guide me..."
+ },
+ "s019:26": {
+  "src": "626d9e3777",
+  "en": "Anyway, let's see if I can cut one."
+ },
+ "s019:27": {
+  "src": "a583f5dd48",
+  "en": "Hah!"
+ },
+ "s019:28": {
+  "src": "3480797b70",
+  "en": "Yaah!"
+ },
+ "s019:29": {
+  "src": "8238e59b08",
+  "en": "...No good."
+ },
+ "s019:30": {
+  "src": "634a20d164",
+  "en": "When I just swing the sword around, it stirs up a breeze and the petals flutter away."
+ },
+ "s019:31": {
+  "src": "1eaddbf339",
+  "en": "Yes."
+ },
+ "s019:32": {
+  "src": "cd832c4a10",
+  "en": "But it is not a matter of being faster than the wind."
+ },
+ "s019:33": {
+  "src": "8340c889cb",
+  "en": "Wh-Who's there?!"
+ },
+ "s019:34": {
+  "src": "915fc12e0b",
+  "en": "But predicting how the petals... how the wind will move... Can I do that?"
+ },
+ "s019:35": {
+  "src": "e13b4e269d",
+  "en": "You can."
+ },
+ "s019:36": {
+  "src": "881cd57092",
+  "en": "You yourself are the wind-- the empty sky, bound by nothing."
+ },
+ "s019:37": {
+  "src": "8340c889cb",
+  "en": "Wh-Who's there?!"
+ },
+ "s019:38": {
+  "src": "e8c33f9f78",
+  "en": "Last time, when I was practicing here, {c23.k29} taught me about the sword..."
+ },
+ "s019:39": {
+  "src": "5e555a71a7",
+  "en": "It is not the blossoms that you cut."
+ },
+ "s019:40": {
+  "src": "4f1a898ea6",
+  "en": "Do you see the dream of your own sword? The dream of the power you wield?"
+ },
+ "s019:41": {
+  "src": "6fdee0b9ff",
+  "en": "It isn't the blossoms I'm cutting... The dream of the sword I wield...?"
+ },
+ "s019:42": {
+  "src": "0d9476d72b",
+  "en": "There's so much in what {c23.k29} teaches that I don't understand..."
+ },
+ "s019:43": {
+  "src": "558382c348",
+  "en": "I really don't understand anything. Is it right for me to use {c29.k436}... to use {c23.k29}'s sword?"
+ },
+ "s019:44": {
+  "src": "169797f13a",
+  "en": "No, that's not it!"
+ },
+ "s019:45": {
+  "src": "cb01edc325",
+  "en": "If I keep on doubting like this, {c23.k29} will be fed up with me..."
+ },
+ "s019:46": {
+  "src": "43c0d88084",
+  "en": "This is the time to practice with my sword. I have to do it properly--"
+ },
+ "s019:47": {
+  "src": "5772e6182e",
+  "en": "\"The wind is within me, and the stars are above me...\""
+ },
+ "s019:48": {
+  "src": "1d46f48154",
+  "en": "Yes. You are the wind, you are the stars-- you are the empty sky."
+ },
+ "s019:49": {
+  "src": "36b0f2f056",
+  "en": "{c23.k29}!"
+ },
+ "s019:50": {
+  "src": "1bf6657ba9",
+  "en": "Y-You startled me. Appearing out of nowhere again..."
+ },
+ "s019:51": {
+  "src": "71f8b53163",
+  "en": "--No, wait. First I should thank you for showing us the way the other day."
+ },
+ "s019:52": {
+  "src": "8514e578e1",
+  "en": "Um... Thank you for being our guide the other day."
+ },
+ "s019:53": {
+  "src": "bd28fe0ff3",
+  "en": "There is no need for thanks. It was I who offered."
+ },
+ "s019:54": {
+  "src": "44f6fa6937",
+  "en": "O-Oh. I see."
+ },
+ "s019:55": {
+  "src": "aba4a00924",
+  "en": "But... it surprised me when you suddenly disappeared."
+ },
+ "s019:56": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s019:57": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s019:58": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s019:59": {
+  "src": "0b0fb7d263",
+  "en": "(He really is a mystery. He won't tell me anything.)"
+ },
+ "s019:60": {
+  "src": "3a89da4877",
+  "en": "(...He just suddenly appeared in front of me... Was that teleportation...?)"
+ },
+ "s019:61": {
+  "src": "560fde6638",
+  "en": "(And... I don't know what he's after, either...)"
+ },
+ "s019:62": {
+  "src": "22aa559a1e",
+  "en": "(I did find out last time that he's one of the {w480}, but...)"
+ },
+ "s019:63": {
+  "src": "4b0f0914f4",
+  "en": "(I don't know anything else about him. I don't understand him at all...)"
+ },
+ "s019:64": {
+  "src": "5102f14c9c",
+  "en": "Wh-What? Out of nowhere?! Where did he... How..."
+ },
+ "s019:65": {
+  "src": "13dc9bbc63",
+  "en": "Wh-What do I do...? Are you an {w30} or something like that, too...?"
+ },
+ "s019:66": {
+  "src": "660177eda8",
+  "en": "No. I am not one who would do you harm."
+ },
+ "s019:67": {
+  "src": "5b7e2523e4",
+  "en": "I do not know whether this will serve as proof..."
+ },
+ "s019:68": {
+  "src": "cd646a3b27",
+  "en": "Oh! That's the mark of the {w480}. Um, are you one of the {w480}, too...?"
+ },
+ "s019:69": {
+  "src": "219db4087f",
+  "en": "Yes, I am one of the {w480}. That will not change. Nor will it ever."
+ },
+ "s019:70": {
+  "src": "41f8847f75",
+  "en": "Just as you are the {w477}."
+ },
+ "s019:71": {
+  "src": "26dc14da0a",
+  "en": "What do you mean? Who are you...?"
+ },
+ "s019:72": {
+  "src": "32047b5834",
+  "en": "{w8}."
+ },
+ "s019:73": {
+  "src": "61798efa07",
+  "en": "({w8}... That must be his name.)"
+ },
+ "s019:74": {
+  "src": "e877c6136b",
+  "en": "I'm {c21}. {c21} {c20}. And, um..."
+ },
+ "s019:75": {
+  "src": "a9ea209da5",
+  "en": "A-Are you the man I met at the {w51}? I think it was..."
+ },
+ "s019:76": {
+  "src": "32047b5834",
+  "en": "{w8}."
+ },
+ "s019:77": {
+  "src": "027ee86b68",
+  "en": "Um... {w8}. Why did you come to me...?"
+ },
+ "s019:78": {
+  "src": "178a6fcb47",
+  "en": "And you're... one of the {w480}, aren't you?"
+ },
+ "s019:79": {
+  "src": "219db4087f",
+  "en": "Yes, I am one of the {w480}. That will not change. Nor will it ever."
+ },
+ "s019:80": {
+  "src": "41f8847f75",
+  "en": "Just as you are the {w477}."
+ },
+ "s019:81": {
+  "src": "7f1725c0c1",
+  "en": "Just as I'm the {w479}? No, what I wanted to ask was..."
+ },
+ "s019:82": {
+  "src": "887f5c52f4",
+  "en": "I'm so glad I found you! I had a feeling I'd see you here."
+ },
+ "s019:83": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s019:84": {
+  "src": "cb34b6e335",
+  "en": "Who are you?"
+ },
+ "s019:85": {
+  "src": "078fead618",
+  "en": "You already know my name."
+ },
+ "s019:86": {
+  "src": "230df2c202",
+  "en": "Not your name. I mean, how you can appear out of nowhere, and... um..."
+ },
+ "s019:87": {
+  "src": "66adabca0b",
+  "en": "Some call me {w379}, or {w332}. Think of me so, and there is no mystery in it."
+ },
+ "s019:88": {
+  "src": "45a51f60c2",
+  "en": "Are you really one of the {w480}?"
+ },
+ "s019:89": {
+  "src": "113cb1abc0",
+  "en": "Yes. But that is not the question you need now."
+ },
+ "s019:90": {
+  "src": "a9123fb188",
+  "en": "The question... I need?"
+ },
+ "s019:91": {
+  "src": "c61f1ffaa0",
+  "en": "{c23.k21}, show me your hand."
+ },
+ "s019:92": {
+  "src": "7c1a5cedff",
+  "en": "My hand? Which one? The right one, I guess... Here."
+ },
+ "s019:93": {
+  "src": "c630f7718f",
+  "en": "Your hand is red. You must not grip the hilt so tightly."
+ },
+ "s019:94": {
+  "src": "7fd4dcc11c",
+  "en": "Oh... y-yes."
+ },
+ "s019:95": {
+  "src": "9a44e31f72",
+  "en": "Now... try to catch a petal in the air."
+ },
+ "s019:96": {
+  "src": "47ca9989e3",
+  "en": "One of these petals fluttering around?"
+ },
+ "s019:97": {
+  "src": "9ddbb1f33b",
+  "en": "Hup... Hey, don't run away!"
+ },
+ "s019:98": {
+  "src": "933a3fcc4c",
+  "en": "...Moving my arm makes a breeze, so I can't catch them very well."
+ },
+ "s019:99": {
+  "src": "b69aeecbb8",
+  "en": "Turn your palm upward and wait for a petal to fall."
+ },
+ "s019:100": {
+  "src": "639861a81e",
+  "en": "I see... But if the wind suddenly blows, the petal might fly away."
+ },
+ "s019:101": {
+  "src": "743953264a",
+  "en": "Feel the wind. Let your heart move with it, and you can receive the petal and catch it."
+ },
+ "s019:102": {
+  "src": "ece63f87f5",
+  "en": "Let my heart move with the wind...? How do I do that...?"
+ },
+ "s019:103": {
+  "src": "940416f2ff",
+  "en": "Do not think. Feel the wind... the blossoms... all things that surround you and are joined to you."
+ },
+ "s019:104": {
+  "src": "1688b2c3f6",
+  "en": "The wind is within you, the stars are above you, and the earth is below you."
+ },
+ "s019:105": {
+  "src": "7304b6dd77",
+  "en": "--It's beautiful. I didn't know a sword could trace such a beautiful line."
+ },
+ "s019:106": {
+  "src": "f524fb95a2",
+  "en": "He's not cutting the wind. He is the wind..."
+ },
+ "s019:107": {
+  "src": "4702329448",
+  "en": "Is this {c29.k436}? Who is this man, that he can do that...?"
+ },
+ "s019:108": {
+  "src": "5e555a71a7",
+  "en": "It is not the blossoms that you cut."
+ },
+ "s019:109": {
+  "src": "4f1a898ea6",
+  "en": "Do you see the dream of your own sword? The dream of the power you wield?"
+ },
+ "s019:110": {
+  "src": "4e84f5b9ec",
+  "en": "The dream... of my sword?"
+ },
+ "s019:111": {
+  "src": "8a5d4b7ac9",
+  "en": "(What is he thinking? Is it all right to trust him...?)"
+ },
+ "s019:112": {
+  "src": "56793d124c",
+  "en": "(I'm sure he's telling me something important.)"
+ },
+ "s019:113": {
+  "src": "dd065c7ad7",
+  "en": "I'll think hard about it. About what it is I'm cutting, and things like that..."
+ },
+ "s019:114": {
+  "src": "aebb2aa7f7",
+  "en": "Thank you very much. I promise I'll master {c29.k436}!"
+ },
+ "s019:115": {
+  "src": "bbb687a05a",
+  "en": "...I see."
+ },
+ "s019:116": {
+  "src": "80b3618af7",
+  "en": "Simply believe in what you wish to believe in, and do what you wish to do."
+ },
+ "s019:117": {
+  "src": "4727215893",
+  "en": "That will open your path."
+ },
+ "s019:118": {
+  "src": "fa4a6b0954",
+  "en": "...I still don't really understand. That's why I'm afraid to give an answer..."
+ },
+ "s019:119": {
+  "src": "cece5fc9f9",
+  "en": "There is no need to hurry. But there is nothing to fear, either."
+ },
+ "s019:120": {
+  "src": "d139e7ce61",
+  "en": "I have to think it through and see clearly what I should believe in."
+ },
+ "s019:121": {
+  "src": "2c085b7d63",
+  "en": "That is well. What you must believe in is not me, but yourself."
+ },
+ "s019:122": {
+  "src": "1da7dc1460",
+  "en": "There is no need to turn your heart toward the shadow."
+ },
+ "s019:123": {
+  "src": "b748e2652d",
+  "en": "White is the symbol of purity, and the symbol of nothingness as well."
+ },
+ "s019:124": {
+  "src": "4d2acef9da",
+  "en": "You are no one, and you are everything in the world."
+ },
+ "s019:125": {
+  "src": "585905dd91",
+  "en": "What do you mean? --Who are you, really?"
+ },
+ "s019:126": {
+  "src": "037e6532d9",
+  "en": "I am your shadow."
+ },
+ "s019:127": {
+  "src": "e6bbcc5c21",
+  "en": "My shadow...?"
+ },
+ "s019:128": {
+  "src": "f6ca5180be",
+  "en": "Do not lower your eyes to the shadow. Look ahead, to the path you must open... to the future."
+ },
+ "s019:129": {
+  "src": "f7708b6832",
+  "en": "You have the power to do so... You have a sword."
+ },
+ "s019:130": {
+  "src": "6ed64e02d7",
+  "en": "Oh, wait! Please wait!"
+ },
+ "s019:131": {
+  "src": "d46cd91611",
+  "en": "...Please wait."
+ },
+ "s019:132": {
+  "src": "726668fb74",
+  "en": "There's no one here anymore... Just like when he appeared, all of a sudden..."
+ },
+ "s019:133": {
+  "src": "100fe867b8",
+  "en": "It couldn't have been a dream... could it?"
+ },
+ "s019:134": {
+  "src": "5da758f114",
+  "en": "A dream these blossoms showed me..."
+ },
+ "s019:135": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s019:136": {
+  "src": "b71c86b00f",
+  "en": "This is no good. There's no use worrying over things I can't figure out. I'll go back to the others."
+ },
+ "s019:137": {
+  "src": "4e42441303",
+  "en": "{c23.k21}, {c23.k21}, our walk is over. Is {c23.k21} finished, too?"
+ },
+ "s019:138": {
+  "src": "3c143c801b",
+  "en": "Huh? Oh, y-yeah. It went... okay, I guess."
+ },
+ "s019:139": {
+  "src": "806fc31862",
+  "en": "...Something happened, didn't it? You look as though the blossoms have gone to your head."
+ },
+ "s019:140": {
+  "src": "15cb66fee8",
+  "en": "Yes... Well... Sort of..."
+ },
+ "s019:141": {
+  "src": "0ca29280ae",
+  "en": "\"Sort of,\" is it? ...So it's something you can't easily explain."
+ },
+ "s019:142": {
+  "src": "219aedd532",
+  "en": "Why don't we go back for today? Training is well and good, but you need rest, too."
+ },
+ "s019:143": {
+  "src": "5b98b04e2c",
+  "en": "Oh, all right. Then I'll tell you what happened on the way back."
+ },
+ "s019:144": {
+  "src": "7f38d357de",
+  "en": "Golden hair and blue eyes... That is one of the strange beings people call {w379}, or {w332}."
+ },
+ "s019:145": {
+  "src": "6f929234c1",
+  "en": "They are a different race from the people of {w46}. Some say they're demons with mysterious powers."
+ },
+ "s019:146": {
+  "src": "93a5b760e1",
+  "en": "And among them, one who wields {c29.k436}... I can think of only one."
+ },
+ "s019:147": {
+  "src": "65cde5ed2b",
+  "en": "Didn't he tell you his name?"
+ },
+ "s019:148": {
+  "src": "b761959886",
+  "en": "Yes, he said it was {w8}... Do you know him, {c23.k25}?"
+ },
+ "s019:149": {
+  "src": "28b999ca58",
+  "en": "I thought so. In that case, he's the one who taught {c23.k23} the sword."
+ },
+ "s019:150": {
+  "src": "179b3fae2a",
+  "en": "I don't know him well, but {c23.k23} respects him very deeply."
+ },
+ "s019:151": {
+  "src": "19df9ee183",
+  "en": "I've heard he was the one who taught {c23.k23} {c29.k436}, too."
+ },
+ "s019:152": {
+  "src": "f785329dad",
+  "en": "{c23.k23}'s teacher!"
+ },
+ "s019:153": {
+  "src": "328c9c7e90",
+  "en": "Then... maybe he'd teach me {c29.k436}, too."
+ },
+ "s019:154": {
+  "src": "250d21d43e",
+  "en": "{c23.k25}, where can I go to meet him?"
+ },
+ "s019:155": {
+  "src": "4fe37f2495",
+  "en": "If you go to {w331}, I think you'll be able to meet him."
+ },
+ "s019:156": {
+  "src": "400a344ed2",
+  "en": "After all, they call him the {w332} of {w331}."
+ },
+ "s019:157": {
+  "src": "d7cc062f92",
+  "en": "That's great. Then let's go and see him. I want to learn the sword, too..."
+ },
+ "s019:158": {
+  "src": "bb2494a597",
+  "en": "Besides, he's one of the {w480}."
+ },
+ "s019:159": {
+  "src": "90907f55e3",
+  "en": "--{w8} is? He's really one of the {w480}? That's unexpected..."
+ },
+ "s019:160": {
+  "src": "a8a425aae4",
+  "en": "It is?"
+ },
+ "s019:161": {
+  "src": "c5c699ad42",
+  "en": "I don't mean it in a bad way. With his strength, our battles would go in our favor."
+ },
+ "s019:162": {
+  "src": "a132b52b10",
+  "en": "Very well. Then let's go to {w331}."
+ },
+ "s019:163": {
+  "src": "48663ba26a",
+  "en": "I've heard that he hardly ever shows himself to people, though..."
+ },
+ "s019:164": {
+  "src": "86cb7648e4",
+  "en": "Perhaps he will for the {w477}."
+ },
+ "s019:165": {
+  "src": "10aa02d221",
+  "en": "Maybe I can meet him if I go to {w61}."
+ },
+ "s019:166": {
+  "src": "2ad47d4591",
+  "en": "You're as quiet as ever, {c23.k29}."
+ },
+ "s019:167": {
+  "src": "451948b209",
+  "en": "(...Oh no, I just went and called him {c23.k29}...)"
+ },
+ "s019:168": {
+  "src": "bee0a77e1b",
+  "en": "(Oops! It's weird to suddenly call him that, isn't it?)"
+ },
+ "s019:169": {
+  "src": "1f9744d8e4",
+  "en": "Um... I'm sorry, that was sudden. Uh, {c23.k29}, you're..."
+ },
+ "s019:170": {
+  "src": "024c0682d0",
+  "en": "Oh, no, I mean, you're one of the {w480}..."
+ },
+ "s019:171": {
+  "src": "82390712c8",
+  "en": "I know. I am one of the {w480}, {c23.k21}."
+ },
+ "s019:172": {
+  "src": "3f15b08356",
+  "en": "Whatever you call me, and whatever you think of me, I do not mind."
+ },
+ "s019:173": {
+  "src": "0f29f759a7",
+  "en": "{w8}, or some other name. Call me as you like."
+ },
+ "s019:174": {
+  "src": "f06d61fee2",
+  "en": "Even {c23.k29}?"
+ },
+ "s019:175": {
+  "src": "3801397075",
+  "en": "I do not mind."
+ },
+ "s019:176": {
+  "src": "f40ea88e72",
+  "en": "(Why? How can he say something like that?)"
+ },
+ "s019:177": {
+  "src": "5e2192c447",
+  "en": "(He shouldn't know anything about me...)"
+ },
+ "s019:178": {
+  "src": "f5a106e572",
+  "en": "(I don't know if I can trust him or not.)"
+ },
+ "s019:179": {
+  "src": "2a3c87d94b",
+  "en": "--{c23.k21}. You are always right."
+ },
+ "s019:180": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s019:181": {
+  "src": "27f69d9f6d",
+  "en": "You are the {w477}. The path you take is always the right one."
+ },
+ "s019:182": {
+  "src": "5cc1f4f2f2",
+  "en": "Go forward as your heart tells you. That is what the {w480} are for."
+ },
+ "s019:183": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s019:184": {
+  "src": "c17320a292",
+  "en": "Uh, um..."
+ },
+ "s019:185": {
+  "src": "40481132be",
+  "en": "Believe in yourself. That is the right thing to do. As you wish."
+ },
+ "s019:186": {
+  "src": "54c7fe5283",
+  "en": "Um... Can I really call you {c23.k29}?"
+ },
+ "s019:187": {
+  "src": "620c22c2be",
+  "en": "Yes. Call me what you want to call me."
+ },
+ "s019:188": {
+  "src": "930ab44ecc",
+  "en": "Why... would you let me?"
+ },
+ "s019:189": {
+  "src": "24484b9441",
+  "en": "That is..."
+ },
+ "s019:190": {
+  "src": "c79dfb49a5",
+  "en": "That, I cannot put into words. But let it be as you wish."
+ },
+ "s019:191": {
+  "src": "85f3d5f7e0",
+  "en": "What I wish for..."
+ },
+ "s019:192": {
+  "src": "d5ee7c0627",
+  "en": "Um, {c23.k29}, would you show me {c29.k436}?"
+ },
+ "s019:193": {
+  "src": "3e6da22735",
+  "en": "If you wish it, at any time."
+ },
+ "s019:194": {
+  "src": "d3010d4a71",
+  "en": "(Am I using {c29.k436} as beautifully as that?)"
+ },
+ "s019:195": {
+  "src": "503a03072b",
+  "en": "(Am I really doing what he taught me?)"
+ },
+ "s019:196": {
+  "src": "5debfadcd5",
+  "en": "So this is the real {c29.k436}... This is the finished form I should be aiming for."
+ },
+ "s019:197": {
+  "src": "21b5b0cbfa",
+  "en": "You can do it. Believe in yourself."
+ },
+ "s019:198": {
+  "src": "dfb442e703",
+  "en": "Believe in myself..."
+ },
+ "s019:199": {
+  "src": "c9e5512ed6",
+  "en": "{c23.k29}, do you believe in me?"
+ },
+ "s019:200": {
+  "src": "686b4ef765",
+  "en": "Of course."
+ },
+ "s019:201": {
+  "src": "7556f00127",
+  "en": "You are the light. And..."
+ },
+ "s019:202": {
+  "src": "cbffc06f78",
+  "en": "Wait, {c23.k29}...!"
+ },
+ "s019:203": {
+  "src": "dd2d03d930",
+  "en": "{c23.k29} is gone. He's always like that."
+ },
+ "s019:204": {
+  "src": "353afcc629",
+  "en": "(Oh, right. {c23.k25} knows {c23.k29}.)"
+ },
+ "s019:205": {
+  "src": "e7440a44af",
+  "en": "{c23.k25}! You know a man named {w8}, don't you?"
+ },
+ "s019:206": {
+  "src": "adeaafa5bd",
+  "en": "Y-Yes, I do, but..."
+ },
+ "s019:207": {
+  "src": "03463cad82",
+  "en": "How do you know {w8}'s name?"
+ },
+ "s019:208": {
+  "src": "93c78ac99c",
+  "en": "Oh, how do I put this...? The truth is..."
+ },
+ "s019:209": {
+  "src": "ef4ff29efc",
+  "en": "Could it be that you've met him?"
+ },
+ "s019:210": {
+  "src": "168f7d588d",
+  "en": "...Why don't we go back for today? If you don't mind, we can talk about it there."
+ },
+ "s019:211": {
+  "src": "161543fe0f",
+  "en": "So you're saying you want to go to {w331} no matter what."
+ },
+ "s019:212": {
+  "src": "bfb434b9ad",
+  "en": "It's true that he taught {c23.k23} the sword, so perhaps..."
+ },
+ "s019:213": {
+  "src": "ed68c7cd67",
+  "en": "He might teach you {c29.k436}."
+ },
+ "s019:214": {
+  "src": "5cf8a3fe21",
+  "en": "Will it really be all right?"
+ },
+ "s019:215": {
+  "src": "25dbbfcc70",
+  "en": "It'll be fine. {c23.k26}, you worry too much."
+ },
+ "s019:216": {
+  "src": "b3baefc8dc",
+  "en": "I'm sure he'll be willing to help us."
+ },
+ "s019:217": {
+  "src": "bb1c097d30",
+  "en": "Once you meet him, {c23.k26}... I'm sure you'll see."
+ }
+}

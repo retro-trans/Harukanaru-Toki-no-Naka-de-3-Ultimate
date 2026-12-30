@@ -1,0 +1,501 @@
+{
+ "s110:0": {
+  "src": "a4aecb81a6",
+  "en": "What did he mean by \"welcome home\"?"
+ },
+ "s110:1": {
+  "src": "efc0b1eb63",
+  "en": "I wonder why the {w252} took an interest in me."
+ },
+ "s110:2": {
+  "src": "6b7e346678",
+  "en": "Is the {w252} often away, by any chance?"
+ },
+ "s110:3": {
+  "src": "9dc0017a5f",
+  "en": "I can't. No way."
+ },
+ "s110:4": {
+  "src": "224f2ae25b",
+  "en": "I think he'll know as soon as he sees the real thing."
+ },
+ "s110:5": {
+  "src": "a1d432f9f2",
+  "en": "I think a clumsy trick would only backfire."
+ },
+ "s110:6": {
+  "src": "dd73d7e9d2",
+  "en": "We've finally made it to {w324}."
+ },
+ "s110:7": {
+  "src": "4184f61be3",
+  "en": "At last we can meet the {w252} who leads the {w382}."
+ },
+ "s110:8": {
+  "src": "f13307726a",
+  "en": "Meeting the {w252} is all very well..."
+ },
+ "s110:9": {
+  "src": "bbd5e36016",
+  "en": "but you've come all the way to {w87}, so go and say a prayer."
+ },
+ "s110:10": {
+  "src": "4b973f5622",
+  "en": "The gods of {w48} are kind to princesses, you know?"
+ },
+ "s110:11": {
+  "src": "64cf2da330",
+  "en": "You're right. I'll go and pray that they'll keep watching over us."
+ },
+ "s110:12": {
+  "src": "d6353fbdbe",
+  "en": "Then I'll make the rounds of the Ouji near here."
+ },
+ "s110:13": {
+  "src": "df7bbac5d3",
+  "en": "What are the Ouji?"
+ },
+ "s110:14": {
+  "src": "b92a710456",
+  "en": "Places where the child gods of {w48} are enshrined."
+ },
+ "s110:15": {
+  "src": "fc25b13352",
+  "en": "I have to go around and tell them that we got here safely. Well, see you later."
+ },
+ "s110:16": {
+  "src": "0bb45b46e4",
+  "en": "Honestly, always in a rush."
+ },
+ "s110:17": {
+  "src": "4dc51e0c37",
+  "en": "Well, that's just like {c23.k24}."
+ },
+ "s110:18": {
+  "src": "9211bfe225",
+  "en": "You're right. Then let's go and say a little prayer."
+ },
+ "s110:19": {
+  "src": "d161bdefa5",
+  "en": "There, now that we've prayed..."
+ },
+ "s110:20": {
+  "src": "2208ed8795",
+  "en": "all that's left is to meet the {w252}."
+ },
+ "s110:21": {
+  "src": "89797fec2c",
+  "en": "Did you young ladies come to see the {w253}?"
+ },
+ "s110:22": {
+  "src": "0968a8e9af",
+  "en": "The {w253} is away right now."
+ },
+ "s110:23": {
+  "src": "9d6c378602",
+  "en": "Oh, is he? Do you know when he'll be back?"
+ },
+ "s110:24": {
+  "src": "fd574361ab",
+  "en": "Who knows? They say he's chasing after a girl he fell for at first sight."
+ },
+ "s110:25": {
+  "src": "1b3b4db575",
+  "en": "So he won't be back for a while, I'd say."
+ },
+ "s110:26": {
+  "src": "45a0d6918a",
+  "en": "A girl he fell for at first sight?"
+ },
+ "s110:27": {
+  "src": "9be376fdb1",
+  "en": "Yes. Have you heard of the {w477}?"
+ },
+ "s110:28": {
+  "src": "cb14fa8137",
+  "en": "It seems that the {w252} is head over heels for that princess."
+ },
+ "s110:29": {
+  "src": "4c2cc6bf1c",
+  "en": "He sent word that he's busy winning over the {w477}, so we should look after things."
+ },
+ "s110:30": {
+  "src": "8f8e2d8e14",
+  "en": "He's chasing after the {w477}?"
+ },
+ "s110:31": {
+  "src": "53ddc0e09d",
+  "en": "Yes, it seems that the {w477} is a very beautiful princess."
+ },
+ "s110:32": {
+  "src": "f7360a9549",
+  "en": "--At least, that's what it said in the letter from the {w253}."
+ },
+ "s110:33": {
+  "src": "7b13f1e98c",
+  "en": "I see. Actually, we have something to talk about with the {w253}."
+ },
+ "s110:34": {
+  "src": "d2fe0124ac",
+  "en": "Oh, welcome home, sir."
+ },
+ "s110:35": {
+  "src": "338f0ae9ee",
+  "en": "It's been a long time. I've only dropped in for a moment this time, though."
+ },
+ "s110:36": {
+  "src": "0da8264724",
+  "en": "Anyway, it would be a help if you could tell us...",
+  "drop": [
+   "{w253}"
+  ]
+ },
+ "s110:37": {
+  "src": "5838b2eba6",
+  "en": "where the {w253} is, or even just give us a clue."
+ },
+ "s110:38": {
+  "src": "d20aeb8109",
+  "en": "Hmm, let me see..."
+ },
+ "s110:39": {
+  "src": "0305c616fd",
+  "en": "I've heard a rumor that the {w253} was seen at {w92} the other day."
+ },
+ "s110:40": {
+  "src": "4dd2c181dd",
+  "en": "{w92}...?"
+ },
+ "s110:41": {
+  "src": "c3e47c54db",
+  "en": "I see. Sorry to have kept you. You have my thanks."
+ },
+ "s110:42": {
+  "src": "fe31a7ef84",
+  "en": "Not at all. Then if you'll excuse me..."
+ },
+ "s110:43": {
+  "src": "54dd630082",
+  "en": "Benkei, I have a quick question."
+ },
+ "s110:44": {
+  "src": "f782e66d17",
+  "en": "Oh, {w48} is my hometown, you see."
+ },
+ "s110:45": {
+  "src": "6a75bc869c",
+  "en": "It's nice to have a hometown that welcomes you warmly."
+ },
+ "s110:46": {
+  "src": "17a1621aa7",
+  "en": "It's best to ask the man himself about that, face to face."
+ },
+ "s110:47": {
+  "src": "4d98c89bd5",
+  "en": "Let me see. He goes to the {w251} in {w399}, or he's off to {w46}..."
+ },
+ "s110:48": {
+  "src": "efef077330",
+  "en": "He may be a hard man to catch when you want to meet him."
+ },
+ "s110:49": {
+  "src": "c83aa56ec5",
+  "en": "And we came all this way... What a pity."
+ },
+ "s110:50": {
+  "src": "6ba2e0aa1a",
+  "en": "Do you know where he is now?"
+ },
+ "s110:51": {
+  "src": "e294a4382f",
+  "en": "Who knows? The {w253} comes and goes like a ghost."
+ },
+ "s110:52": {
+  "src": "a99da871f7",
+  "en": "I did hear that he was seen at {w92} the other day, though."
+ },
+ "s110:53": {
+  "src": "f405c43b23",
+  "en": "{w92}? Thank you very much."
+ },
+ "s110:54": {
+  "src": "b6d7491d74",
+  "en": "Lots of girls are looking for the {w253}, but none of them can catch him."
+ },
+ "s110:55": {
+  "src": "edd39d6cf2",
+  "en": "I hope you get to meet him."
+ },
+ "s110:56": {
+  "src": "92b1553979",
+  "en": "It looks as though {c23.k24} has come back."
+ },
+ "s110:57": {
+  "src": "5dbf99789b",
+  "en": "I'm back, princess. Did you say your prayers?"
+ },
+ "s110:58": {
+  "src": "b0f2f8618d",
+  "en": "Yeah. And I got to hear something interesting, too."
+ },
+ "s110:59": {
+  "src": "8eafd1d394",
+  "en": "They say that the {w252} of {w48} is away."
+ },
+ "s110:60": {
+  "src": "4206da0a92",
+  "en": "Someone saw him at {w92} a little while ago."
+ },
+ "s110:61": {
+  "src": "d0cd0e2bdb",
+  "en": "Huh, so they said that?"
+ },
+ "s110:62": {
+  "src": "eac8605a66",
+  "en": "Yes, they did."
+ },
+ "s110:63": {
+  "src": "b87bcf436e",
+  "en": "...That's just a rumor, isn't it? Are you really going all the way to {w92}?"
+ },
+ "s110:64": {
+  "src": "d45bac45b3",
+  "en": "We have no other clues. We have no choice but to go."
+ },
+ "s110:65": {
+  "src": "729f5166fc",
+  "en": "Or do you know that the {w252} isn't at {w92}, {w3}?"
+ },
+ "s110:66": {
+  "src": "8b361bdf6f",
+  "en": "Uh... Well, sort of."
+ },
+ "s110:67": {
+  "src": "fdf008cff0",
+  "en": "(Hehe, {c23.k24}'s in a fix.)"
+ },
+ "s110:68": {
+  "src": "c30b64733d",
+  "en": "After you came all the way to {w254}..."
+ },
+ "s110:69": {
+  "src": "7d45585869",
+  "en": "...Oh well. Maybe I should show my face at Hayatama once in a while, too."
+ },
+ "s110:70": {
+  "src": "ea906b442e",
+  "en": "{c23.k21}, it looks like all sorts of people have their eyes on you."
+ },
+ "s110:71": {
+  "src": "c02f4e85fd",
+  "en": "Even the {w252} of {w48} seems to be convinced that you're a princess."
+ },
+ "s110:72": {
+  "src": "1f115fe413",
+  "en": "Me, a princess... It feels strange, somehow."
+ },
+ "s110:73": {
+  "src": "90dc974c8c",
+  "en": "Why? {c23.k21} is a princess."
+ },
+ "s110:74": {
+  "src": "85c2601821",
+  "en": "Come on... Now even {c23.k31} is saying that."
+ },
+ "s110:75": {
+  "src": "90dc974c8c",
+  "en": "Why? {c23.k21} is a princess."
+ },
+ "s110:76": {
+  "src": "f82268d048",
+  "en": "Come on... Now {c23.k31}'s picked up something strange."
+ },
+ "s110:77": {
+  "src": "522d971625",
+  "en": "So the {w252} of {w48} thinks well of you, more or less."
+ },
+ "s110:78": {
+  "src": "f44efe6e59",
+  "en": "Then..."
+ },
+ "s110:79": {
+  "src": "40a62b1291",
+  "en": "Huh? What is it, {c23.k23}?"
+ },
+ "s110:80": {
+  "src": "a2c3ec7294",
+  "en": "In front of the {w252}, act like a graceful princess."
+ },
+ "s110:81": {
+  "src": "46518eff58",
+  "en": "Behave yourself for the time being."
+ },
+ "s110:82": {
+  "src": "29bafe6029",
+  "en": "What...?!"
+ },
+ "s110:83": {
+  "src": "c0811135c9",
+  "en": "I know full well that it's asking a lot."
+ },
+ "s110:84": {
+  "src": "621ee8bb6b",
+  "en": "Do your best not to be found out."
+ },
+ "s110:85": {
+  "src": "71b9e1a45c",
+  "en": "The moment you open your mouth, it's obvious you're no princess."
+ },
+ "s110:86": {
+  "src": "bfc568fa63",
+  "en": "Let's say you're a quiet, mysterious princess, and don't say a word."
+ },
+ "s110:87": {
+  "src": "04d079c472",
+  "en": "That's impossible!"
+ },
+ "s110:88": {
+  "src": "e1f463e9ee",
+  "en": "I've only just told you, and you're already giving yourself away."
+ },
+ "s110:89": {
+  "src": "b1851dba56",
+  "en": "Well... You may be right..."
+ },
+ "s110:90": {
+  "src": "035876c640",
+  "en": "But we can't afford to fail. We'd better do everything we can."
+ },
+ "s110:91": {
+  "src": "40d410fecd",
+  "en": "And I don't think that acting like a princess will make the {w252} dislike you."
+ },
+ "s110:92": {
+  "src": "1fa8bcf56d",
+  "en": "Hmm... I don't think it's going to work very well."
+ },
+ "s110:93": {
+  "src": "11e79f7aa0",
+  "en": "({c23.k24} knows, and he's not saying anything...)"
+ },
+ "s110:94": {
+  "src": "bc9c5e714f",
+  "en": "The {w252} of {w48} would never act on his taste in women, right, {c23.k24}?"
+ },
+ "s110:95": {
+  "src": "44737d7ff4",
+  "en": "No, I think one look at you as a princess would knock the {w252} right off his feet."
+ },
+ "s110:96": {
+  "src": "6abcc8624e",
+  "en": "I'd love to see it for myself."
+ },
+ "s110:97": {
+  "src": "64ec9fd56d",
+  "en": "Come on, won't you do it, just to amuse me?"
+ },
+ "s110:98": {
+  "src": "2469c00c63",
+  "en": "Anyway, is it really true that the {w252} is chasing after me?"
+ },
+ "s110:99": {
+  "src": "b76d2bc2fc",
+  "en": "I never noticed it at all."
+ },
+ "s110:100": {
+  "src": "6201d9e523",
+  "en": "Isn't that innocence what's so charming about you?"
+ },
+ "s110:101": {
+  "src": "a880e6e12b",
+  "en": "At least, I couldn't resist it."
+ },
+ "s110:102": {
+  "src": "f63fe6bf40",
+  "en": "Oh, you..."
+ },
+ "s110:103": {
+  "src": "fb6940cb61",
+  "en": "...Well, you're going all the way to {w92}."
+ },
+ "s110:104": {
+  "src": "ef01c165bb",
+  "en": "It'd be no fun if you couldn't meet the {w252} after that."
+ },
+ "s110:105": {
+  "src": "fca38a3d41",
+  "en": "I'll send a crow and let {w92} know."
+ },
+ "s110:106": {
+  "src": "34dbecf38d",
+  "en": "I'll ask them to arrange things so you can meet the {w252} face to face."
+ },
+ "s110:107": {
+  "src": "c9c7db59b5",
+  "en": "Oh, that's great. Please do."
+ },
+ "s110:108": {
+  "src": "83da58f634",
+  "en": "He could have refused to see us simply because we are with the {w245}."
+ },
+ "s110:109": {
+  "src": "3341b6300d",
+  "en": "It seems that it will go well this time."
+ },
+ "s110:110": {
+  "src": "60e036cccd",
+  "en": "All right, everyone. Let's hurry to {w92}."
+ },
+ "s110:111": {
+  "src": "756e482478",
+  "en": "You're right, and {c23.k28}'s waiting, too. Let's go."
+ },
+ "s110:112": {
+  "src": "efdff3dc39",
+  "en": "All right, let's hurry to {w92}."
+ },
+ "s110:113": {
+  "src": "f538d3f37b",
+  "en": "This time we have to meet the {w252}."
+ },
+ "s110:114": {
+  "src": "3ac77218d1",
+  "en": "Well, since you've come to {w87}, why don't you stay the night?"
+ },
+ "s110:115": {
+  "src": "07fe87c282",
+  "en": "There's a hot spring nearby, too. It's the best thing for a tired traveler."
+ },
+ "s110:116": {
+  "src": "55d807ca36",
+  "en": "No, but shouldn't we get to {w92} as soon as we can?"
+ },
+ "s110:117": {
+  "src": "55a149d4c6",
+  "en": "I've already done what needs to be done, so it's fine."
+ },
+ "s110:118": {
+  "src": "da82b40074",
+  "en": "If you're worried, you can leave early tomorrow morning."
+ },
+ "s110:119": {
+  "src": "ef0ffd7a4f",
+  "en": "Yeah, you're right. Then we'll stay here tonight."
+ },
+ "s110:120": {
+  "src": "c24f938f06",
+  "en": "All right! Let's go to {w92}."
+ },
+ "s110:121": {
+  "src": "f4a42a7f2d",
+  "en": "The {w253} is away."
+ },
+ "s110:122": {
+  "src": "9256d5c370",
+  "en": "Have you been to {w92}?"
+ },
+ "s110:123": {
+  "src": "cee1915469",
+  "en": "Oh... That's right. I'll go to {w92}."
+ }
+}

@@ -1,0 +1,510 @@
+{
+ "s466:0": {
+  "src": "952ec641a4",
+  "en": "You're not the only one, {c23.k30}. I'm scared, too."
+ },
+ "s466:1": {
+  "src": "97132645bf",
+  "en": "What's the matter, all of a sudden?"
+ },
+ "s466:2": {
+  "src": "e9ff2cf1f8",
+  "en": "It's all right. It won't end badly."
+ },
+ "s466:3": {
+  "src": "a154ae7377",
+  "en": "{c23.k30}, don't forget why we came here."
+ },
+ "s466:4": {
+  "src": "9509c8bf4a",
+  "en": "You can't do that. Please think again."
+ },
+ "s466:5": {
+  "src": "1864cd4806",
+  "en": "{c23.k30}, don't forget. Why we came here."
+ },
+ "s466:6": {
+  "src": "9509c8bf4a",
+  "en": "You can't do that. Please think again."
+ },
+ "s466:7": {
+  "src": "5ff712c9b6",
+  "en": "You're making too much of it. Take it a little easier... okay?"
+ },
+ "s466:8": {
+  "src": "9d1d88c863",
+  "en": "Grr... Grrrr..."
+ },
+ "s466:9": {
+  "src": "41a6270675",
+  "en": "Search. Find the intruders."
+ },
+ "s466:10": {
+  "src": "c0f0b8e227",
+  "en": "Lord Kiyomori commands it. Someone must be hiding near here."
+ },
+ "s466:11": {
+  "src": "af1fe5b3b3",
+  "en": "Grrr..."
+ },
+ "s466:12": {
+  "src": "e9bb63c936",
+  "en": "That's {c23.k36}'s seat for you. It's heavily guarded."
+ },
+ "s466:13": {
+  "src": "5e4d309ad8",
+  "en": "From here on, it will be hard to push through by force. Is there no path where we will not be seen?"
+ },
+ "s466:14": {
+  "src": "3c8e1ec004",
+  "en": "...I am sorry. I do not know {w56} well, either."
+ },
+ "s466:15": {
+  "src": "e11d1a2914",
+  "en": "... Then we'll have to think of a plan."
+ },
+ "s466:16": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s466:17": {
+  "src": "3d3d8c5bae",
+  "en": "...{c23.k30}? What's the matter? You look pale."
+ },
+ "s466:18": {
+  "src": "87f13a780d",
+  "en": "...'m afraid."
+ },
+ "s466:19": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s466:20": {
+  "src": "1981cb51f9",
+  "en": "...I'm afraid. To go on like this... To meet {c23.k36}..."
+ },
+ "s466:21": {
+  "src": "d327b3d6ad",
+  "en": "{c23.k30}... What are you--?"
+ },
+ "s466:22": {
+  "src": "fe580ce7d8",
+  "en": "I'm afraid... to learn the truth."
+ },
+ "s466:23": {
+  "src": "ecfe7bbeaa",
+  "en": "You're afraid...? {c23.k30}, are you worried?"
+ },
+ "s466:24": {
+  "src": "af327a53bc",
+  "en": "Really...?"
+ },
+ "s466:25": {
+  "src": "c9ddc29120",
+  "en": "Even someone as strong as you gets scared?"
+ },
+ "s466:26": {
+  "src": "fbc8a007af",
+  "en": "Of course I do."
+ },
+ "s466:27": {
+  "src": "6c53331257",
+  "en": "Does it happen to you, too? That you're so scared of your own bad feelings that you can't go on..."
+ },
+ "s466:28": {
+  "src": "5250728414",
+  "en": "It does. But, you know-- I go forward because I'm scared."
+ },
+ "s466:29": {
+  "src": "1e2f9cfebf",
+  "en": "Now, now. Calm down."
+ },
+ "s466:30": {
+  "src": "bf1a0be7be",
+  "en": "Hey, {c23.k30}. First, try saying everything that's on your mind."
+ },
+ "s466:31": {
+  "src": "d3d6b38849",
+  "en": "You can take your time. Tell us how you feel."
+ },
+ "s466:32": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s466:33": {
+  "src": "20c3293b1c",
+  "en": "When you say it, I feel that it really will be all right. It's strange."
+ },
+ "s466:34": {
+  "src": "2848a1e17b",
+  "en": "It's just... like something he would say..."
+ },
+ "s466:35": {
+  "src": "39b6495bef",
+  "en": "\"He\"...?"
+ },
+ "s466:36": {
+  "src": "55dbe397ee",
+  "en": "{w25}... The one I loved..."
+ },
+ "s466:37": {
+  "src": "340c4b68f1",
+  "en": "... I'm afraid to know."
+ },
+ "s466:38": {
+  "src": "ee2e05cc6b",
+  "en": "Why hasn't {w25} come back to me until now?"
+ },
+ "s466:39": {
+  "src": "0734b822a8",
+  "en": "Even if {w25} is here..."
+ },
+ "s466:40": {
+  "src": "635eb609d4",
+  "en": "is he the {w25} that I know?"
+ },
+ "s466:41": {
+  "src": "9dcf344a8f",
+  "en": "I'm afraid... to think about what's become of {w25}."
+ },
+ "s466:42": {
+  "src": "b9c462a323",
+  "en": "He may not remember me..."
+ },
+ "s466:43": {
+  "src": "5b5569af69",
+  "en": "And if... if it turns out that he isn't even here..."
+ },
+ "s466:44": {
+  "src": "fc1ed21ae2",
+  "en": "if I learn that I really can never see him again--"
+ },
+ "s466:45": {
+  "src": "f6ac2ee3c6",
+  "en": "I'm sure... that I can't go on living."
+ },
+ "s466:46": {
+  "src": "811d793042",
+  "en": "You can't go on living...?"
+ },
+ "s466:47": {
+  "src": "dd2006873b",
+  "en": "You're strong, aren't you?"
+ },
+ "s466:48": {
+  "src": "272c66ea24",
+  "en": "A {w477} who shines even in the darkness. You're different... from me."
+ },
+ "s466:49": {
+  "src": "95d29cc658",
+  "en": "So that we won't lose to our sorrow."
+ },
+ "s466:50": {
+  "src": "48583a1b56",
+  "en": "...To live. That's why we came here."
+ },
+ "s466:51": {
+  "src": "6763b3264a",
+  "en": "...You're right. To face the joy of living, and the sorrow."
+ },
+ "s466:52": {
+  "src": "7f403b443c",
+  "en": "We came here so that I won't forget him."
+ },
+ "s466:53": {
+  "src": "fcc17e5332",
+  "en": "I'm sorry. I don't want to trouble you."
+ },
+ "s466:54": {
+  "src": "aac9bc3013",
+  "en": "But... I'm worried. About myself..."
+ },
+ "s466:55": {
+  "src": "948abcd4b0",
+  "en": "If I learn that I've lost him--"
+ },
+ "s466:56": {
+  "src": "368d13d99a",
+  "en": "do you think that I can go on loving him?"
+ },
+ "s466:57": {
+  "src": "3f86aa7b9c",
+  "en": "I'm afraid to find out..."
+ },
+ "s466:58": {
+  "src": "daf501beba",
+  "en": "You can. I'm sure that you can."
+ },
+ "s466:59": {
+  "src": "8ad95f328c",
+  "en": "Why...? How can you be so sure?"
+ },
+ "s466:60": {
+  "src": "8ea02132d8",
+  "en": "Because I know how deep your feelings are, {c23.k30}."
+ },
+ "s466:61": {
+  "src": "eda0bcf310",
+  "en": "Your feelings are so strong, {c23.k30}. There's no way that they'd change."
+ },
+ "s466:62": {
+  "src": "6c11e377f7",
+  "en": "{c23.k30}, you said it yourself."
+ },
+ "s466:63": {
+  "src": "d8bce91348",
+  "en": "That no one can run from true love."
+ },
+ "s466:64": {
+  "src": "d5e73316d8",
+  "en": "However hard you try to run, it catches up with you... so all you can do is jump in."
+ },
+ "s466:65": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s466:66": {
+  "src": "64120cdb3f",
+  "en": "I laughed back then, and said that you were exaggerating, but..."
+ },
+ "s466:67": {
+  "src": "ad821e249b",
+  "en": "you're the one who taught me that there are feelings that deep, {c23.k30}."
+ },
+ "s466:68": {
+  "src": "945a7e6ee3",
+  "en": "You cheered me on like that, {c23.k30}. Was it a lie?"
+ },
+ "s466:69": {
+  "src": "f0bbce58b9",
+  "en": "It wasn't, was it?"
+ },
+ "s466:70": {
+  "src": "81c825f910",
+  "en": "I see... You're right."
+ },
+ "s466:71": {
+  "src": "7cae6f5f5b",
+  "en": "I said something like that to you, and now I'm the one losing my nerve--"
+ },
+ "s466:72": {
+  "src": "dd3c413a50",
+  "en": "I'm ashamed of myself."
+ },
+ "s466:73": {
+  "src": "4e05939006",
+  "en": "I won't... give up. --I won't be afraid. I promise."
+ },
+ "s466:74": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ },
+ "s466:75": {
+  "src": "8c2025e6e8",
+  "en": "--Shh!"
+ },
+ "s466:76": {
+  "src": "65af0ca29d",
+  "en": "Maybe my princesses have been chatting a little too much."
+ },
+ "s466:77": {
+  "src": "48e6837181",
+  "en": "I grew tired of waiting. Have you still not found the rats?"
+ },
+ "s466:78": {
+  "src": "85045fd878",
+  "en": "L-Lord Kiyomori! ...To have you come here yourself--"
+ },
+ "s466:79": {
+  "src": "17bbfc9975",
+  "en": "It is because you are so useless!!"
+ },
+ "s466:80": {
+  "src": "ec9568f9c8",
+  "en": "(It's {c23.k36}...)"
+ },
+ "s466:81": {
+  "src": "76808d3028",
+  "en": "That's... {c23.k36}...?"
+ },
+ "s466:82": {
+  "src": "937bd37ccb",
+  "en": "It can't be."
+ },
+ "s466:83": {
+  "src": "2a606b14cb",
+  "en": "Even if {c23.k36} were alive... he'd be about sixty-seven. He should be an old man."
+ },
+ "s466:84": {
+  "src": "5c943f5a9c",
+  "en": "He came back to life as an {w30}. He may not look the same as when he was alive."
+ },
+ "s466:85": {
+  "src": "1355ece09d",
+  "en": "The reverse scale is stirring. It is the {w479}... The {w476} is hiding on this island."
+ },
+ "s466:86": {
+  "src": "3f5466c129",
+  "en": "Bring the {w479} before me. The {w479} who seals {w30}, and defies us, the {w244}!"
+ },
+ "s466:87": {
+  "src": "1a7cb0aa50",
+  "en": "This is bad... {c23.k36} has noticed that we're here."
+ },
+ "s466:88": {
+  "src": "431877b23c",
+  "en": "...I'll go."
+ },
+ "s466:89": {
+  "src": "aea5a9db1c",
+  "en": "Huh? {c23.k30}...?!"
+ },
+ "s466:90": {
+  "src": "f5cb105b87",
+  "en": "It's no use hiding here, is it?"
+ },
+ "s466:91": {
+  "src": "d4613a1183",
+  "en": "It's better than all of us being found."
+ },
+ "s466:92": {
+  "src": "368e384e72",
+  "en": "But you can't go alone, {c23.k30}."
+ },
+ "s466:93": {
+  "src": "efd1cffdcd",
+  "en": "It's all right."
+ },
+ "s466:94": {
+  "src": "b45ad0aad7",
+  "en": "If it goes well, I may be able to ask him about {w25}."
+ },
+ "s466:95": {
+  "src": "5c0f0048ed",
+  "en": "Besides... I've had enough."
+ },
+ "s466:96": {
+  "src": "040cb73e0e",
+  "en": "Of closing my eyes, and closing my heart, and pretending that nothing happened."
+ },
+ "s466:97": {
+  "src": "dadc874395",
+  "en": "Whoever it is, if they can give me a clue about him-- about {w25}, I'll go to them."
+ },
+ "s466:98": {
+  "src": "2397306479",
+  "en": "Even if it's {c23.k36}-- even if it's an {w30}."
+ },
+ "s466:99": {
+  "src": "00b8fa6cf5",
+  "en": "{c23.k30}..."
+ },
+ "s466:100": {
+  "src": "7bc74e2bb5",
+  "en": "I'm right here! The {w476} is here!"
+ },
+ "s466:101": {
+  "src": "f58cedbb66",
+  "en": "Oh...? So you gave up on running and hiding, and came out."
+ },
+ "s466:102": {
+  "src": "29bae06f6f",
+  "en": "({c23.k30}... I'll come and save you, I promise.)"
+ },
+ "s466:103": {
+  "src": "3065e33c42",
+  "en": "{c36}(I'll be all right. Because I believe in everyone, and in you.)"
+ },
+ "s466:104": {
+  "src": "1749c277bc",
+  "en": "To come to a place like this... The {w476} is an eccentric, too."
+ },
+ "s466:105": {
+  "src": "2f4977250b",
+  "en": "Do you mean to offer me your head, and beg for forgiveness?"
+ },
+ "s466:106": {
+  "src": "20a92da586",
+  "en": "No, {c23.k36}. I came because there's something that I want to ask you."
+ },
+ "s466:107": {
+  "src": "efb296394a",
+  "en": "Hahahaha! How amusing, {w479}."
+ },
+ "s466:108": {
+  "src": "fd5d476084",
+  "en": "It has been a long time since anyone entertained me."
+ },
+ "s466:109": {
+  "src": "a23ab2822e",
+  "en": "Come. I shall tell you what you wish to know."
+ },
+ "s466:110": {
+  "src": "9a51eaeb8e",
+  "en": "...I understand."
+ },
+ "s466:111": {
+  "src": "fef812f040",
+  "en": "It is all right, {c23.k21}. I do not sense {w30} on the beach anymore."
+ },
+ "s466:112": {
+  "src": "757186ca2f",
+  "en": "They were on guard against {c23.k30} from the start."
+ },
+ "s466:113": {
+  "src": "f12f985d18",
+  "en": "As soon as {c23.k30} and {c23.k36} left, there were fewer guards."
+ },
+ "s466:114": {
+  "src": "11573b8443",
+  "en": "We should be able to go on from here now."
+ },
+ "s466:115": {
+  "src": "32ccdda8c6",
+  "en": "Yes. It will be a hard battle, but it is not impossible."
+ },
+ "s466:116": {
+  "src": "73ec7fd5a0",
+  "en": "--Then we have to go. To save {c23.k30}."
+ },
+ "s466:117": {
+  "src": "0a8adfcbd8",
+  "en": "It's thanks to {c23.k30} that we weren't caught. This time, I'm going to save her."
+ },
+ "s466:118": {
+  "src": "a3365f8be2",
+  "en": "Let's go to the {w135}. To save Saku--"
+ },
+ "s466:119": {
+  "src": "1c6ebca9fe",
+  "en": "You came all the way to {w56}, and yet--"
+ },
+ "s466:120": {
+  "src": "c0a4b90b5f",
+  "en": "you were rats who could do nothing but hide. How dull! How dull!"
+ },
+ "s466:121": {
+  "src": "91c5b3c71c",
+  "en": "I had thought to have a look at this {w479} who had come here, but I have had enough!"
+ },
+ "s466:122": {
+  "src": "b9515206e4",
+  "en": "L-Lord Kiyomori...? What do you mean to do...?"
+ },
+ "s466:123": {
+  "src": "4046c368f7",
+  "en": "I shall burn it all away. --Perish! You insignificant creatures."
+ },
+ "s466:124": {
+  "src": "c040482973",
+  "en": "It all happened in an instant."
+ },
+ "s466:125": {
+  "src": "aff5101092",
+  "en": "At a word from {c23.k36}, dark clouds gathered, and lightning rained down, and burned everything."
+ },
+ "s466:126": {
+  "src": "2cefbd7204",
+  "en": "There was nothing that we could do..."
+ }
+}

@@ -1,0 +1,689 @@
+{
+ "s244:0": {
+  "src": "010757fe7c",
+  "en": "Stop it. Why? Why are you doing this?"
+ },
+ "s244:1": {
+  "src": "b19b1a2bba",
+  "en": "I won't ever let you shoot again!"
+ },
+ "s244:2": {
+  "src": "0ec67dead5",
+  "en": "To make {c23.k27} betray us... Yoritomo, that's cruel."
+ },
+ "s244:3": {
+  "src": "faa017ea96",
+  "en": "{c23.k23}, {c23.k22}, run!!"
+ },
+ "s244:4": {
+  "src": "a7de7977ab",
+  "en": "Stop it... Please. Stop it already."
+ },
+ "s244:5": {
+  "src": "304c051287",
+  "en": "(Can't I stop {c23.k27}?!)"
+ },
+ "s244:6": {
+  "src": "1fc3b39cf8",
+  "en": "So this is what you were agonizing over all this time."
+ },
+ "s244:8": {
+  "src": "2473c07ca8",
+  "en": "Haaaaaaah!!"
+ },
+ "s244:9": {
+  "src": "f673cb1f80",
+  "en": "G-Graaaaah!"
+ },
+ "s244:11": {
+  "src": "2a5ff4c07c",
+  "en": "Small fry, make way. If you want to die-- I'll cut you down!"
+ },
+ "s244:12": {
+  "src": "8713ed2b26",
+  "en": "{w249}... You are young."
+ },
+ "s244:14": {
+  "src": "cf57b9c278",
+  "en": "...So you're {c23.k34}."
+ },
+ "s244:15": {
+  "src": "305244b8d0",
+  "en": "I am. So you are {w249}-- {w409}."
+ },
+ "s244:16": {
+  "src": "8b8ba219e8",
+  "en": "You seem to be quite different from the man of virtue that you were rumored to be in life."
+ },
+ "s244:17": {
+  "src": "d7805b565d",
+  "en": "You sacrificed {c23.k33} to draw {c23.k23} away, and came to strike me down..."
+ },
+ "s244:18": {
+  "src": "21f650500a",
+  "en": "You put my head before your brother's life. Is that, too, what makes a general?"
+ },
+ "s244:20": {
+  "src": "41bca4b460",
+  "en": "...You're more human than I thought, too."
+ },
+ "s244:21": {
+  "src": "44b0878c70",
+  "en": "Are you trying to shake me, after all this? --Here I come!"
+ },
+ "s244:22": {
+  "src": "0f752225b0",
+  "en": "...Stand back. I won't let you strike down {c23.k34}."
+ },
+ "s244:24": {
+  "src": "50f6d28e32",
+  "en": "You're...?"
+ },
+ "s244:25": {
+  "src": "963d939950",
+  "en": "{w377}."
+ },
+ "s244:27": {
+  "src": "960d5e24c9",
+  "en": "{c36}({c23.k27}... He's one of the {w480}, too--)"
+ },
+ "s244:28": {
+  "src": "ba2d0ee5ba",
+  "en": "{c36}(So the {w477} is with the {w245}. And the {w480} who protect the {w479}, and the {w245}'s {w29}s...)",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s244:30": {
+  "src": "82a9e5042a",
+  "en": "{c23.k27}... So you're the {w296} of the {w245}. You were the real thing."
+ },
+ "s244:31": {
+  "src": "b5fa3ae78d",
+  "en": "I never even wanted to think about it."
+ },
+ "s244:32": {
+  "src": "401a38c5b2",
+  "en": "{c23.k22}!!"
+ },
+ "s244:33": {
+  "src": "b2278cf97c",
+  "en": "{c23.k22}?! ...What are you doing... here?"
+ },
+ "s244:34": {
+  "src": "82c51317e2",
+  "en": "Cut him down. That is... {w249}."
+ },
+ "s244:36": {
+  "src": "cc496f5f4d",
+  "en": "--Tch!!"
+ },
+ "s244:37": {
+  "src": "6d7ecf1d06",
+  "en": "{c23.k22}... Why are you... pointing your sword at {c23.k34}?!"
+ },
+ "s244:39": {
+  "src": "dbbd1fc088",
+  "en": "He told you the reason. --You don't need to ask me!"
+ },
+ "s244:40": {
+  "src": "480ccfa2da",
+  "en": "Are you saying... that it's true? Were you deceiving us?"
+ },
+ "s244:41": {
+  "src": "f9443ae3b8",
+  "en": "I... We thought that you were one of the {w480}-- that you were our friend!"
+ },
+ "s244:43": {
+  "src": "3d06b9b11b",
+  "en": "Don't play the victim, {c23.k23}. --No, {w370}."
+ },
+ "s244:44": {
+  "src": "2783e76b9f",
+  "en": "My only enemy is Yoritomo. But if you're going to stand in my way... I'll cut you down, too."
+ },
+ "s244:45": {
+  "src": "91184ddd34",
+  "en": "{c23.k22}!!"
+ },
+ "s244:46": {
+  "src": "82b97fd270",
+  "en": "{c23.k22}...!"
+ },
+ "s244:47": {
+  "src": "3eb5c7be02",
+  "en": "{c23.k27}, shoot."
+ },
+ "s244:48": {
+  "src": "46e0571f4c",
+  "en": "But {c23.k34}, if I shoot now, Kurou will be..."
+ },
+ "s244:49": {
+  "src": "7640483bb5",
+  "en": "{c23.k27}."
+ },
+ "s244:50": {
+  "src": "31e1c8d85e",
+  "en": "{c18}...As you command."
+ },
+ "s244:51": {
+  "src": "8c3aa2d462",
+  "en": "Ngh... Kage... toki...?"
+ },
+ "s244:52": {
+  "src": "dd9e5df41b",
+  "en": "B-{c23.k27}?! What are you...?"
+ },
+ "s244:53": {
+  "src": "441250c214",
+  "en": "{c23.k30}... You stay back."
+ },
+ "s244:54": {
+  "src": "50445d97ca",
+  "en": "{c23.k27}. That one is still alive."
+ },
+ "s244:55": {
+  "src": "e034444c0c",
+  "en": "Yes... my lord."
+ },
+ "s244:56": {
+  "src": "aa11eb7b3a",
+  "en": "{c23.k27}, no, you can't!"
+ },
+ "s244:57": {
+  "src": "c4dae2d2e7",
+  "en": "{c18}...{c17.i10}{c19}I have to, no matter what."
+ },
+ "s244:58": {
+  "src": "9665aed526",
+  "en": "How? How do you mean to stop me?"
+ },
+ "s244:59": {
+  "src": "bcf2c75ba6",
+  "en": "--Well..."
+ },
+ "s244:60": {
+  "src": "95778df6aa",
+  "en": "To make him shoot {c23.k23}... Is that what you came here to do?!"
+ },
+ "s244:61": {
+  "src": "78a96efbc4",
+  "en": "Betray?"
+ },
+ "s244:62": {
+  "src": "7b24f0c35b",
+  "en": "{c23.k27} has been my dog from the start. A dog obeys no one but its master."
+ },
+ "s244:63": {
+  "src": "e511fe7659",
+  "en": "{c18}..."
+ },
+ "s244:64": {
+  "src": "1935dac87a",
+  "en": "{c23.k27}... Why...? {c23.k34}... Why, my lord...?"
+ },
+ "s244:66": {
+  "src": "6bc43a603d",
+  "en": "{c23.k23}, I know it's a shock, but leave it for later."
+ },
+ "s244:67": {
+  "src": "114fd08aea",
+  "en": "{c19}--{w370}. I hereby state the charges against you."
+ },
+ "s244:68": {
+  "src": "913678a395",
+  "en": "First, that you took the soldiers entrusted to you by {w278} as your own, and attacked the {w244} at {w53} without orders."
+ },
+ "s244:69": {
+  "src": "e4535f59b2",
+  "en": "To make light of your great duty to guard {w46}, and rush after glory, is unforgivable in a {w29}."
+ },
+ "s244:70": {
+  "src": "6d41519faa",
+  "en": "Moreover, by that battle you thwarted the {w259} with the {w244} that His Majesty and {w278} had intended."
+ },
+ "s244:71": {
+  "src": "eec052d725",
+  "en": "Your crimes are grave indeed."
+ },
+ "s244:72": {
+  "src": "36014cd860",
+  "en": "Further, among the {w244} captured at {w53}--"
+ },
+ "s244:73": {
+  "src": "9eb0774732",
+  "en": "not only did you fail to send {w7} to {w47}, but you kept them in your camp under your own command."
+ },
+ "s244:74": {
+  "src": "034e189fdf",
+  "en": "This is nothing other than to defy the orders of {w278}, and make a captive your private soldier."
+ },
+ "s244:75": {
+  "src": "2a9284c141",
+  "en": "From the above, it is clear that {w370} intends to rebel against {w47}."
+ },
+ "s244:76": {
+  "src": "67cc0e5bca",
+  "en": "{c23.k27}, it's a lie, isn't it...? Tell me that it's a lie."
+ },
+ "s244:77": {
+  "src": "d88fb687f0",
+  "en": "{c23.k34}... Do you, too... truly believe that I mean to rebel...?"
+ },
+ "s244:79": {
+  "src": "0f925c3a27",
+  "en": "Putting your own gain before your brother's life..."
+ },
+ "s244:80": {
+  "src": "426ef3fac2",
+  "en": "It looks like you were talking about yourself, {c23.k34}."
+ },
+ "s244:81": {
+  "src": "cb4d9cebea",
+  "en": "...This is how a general should be. Am I wrong, {w249}?"
+ },
+ "s244:82": {
+  "src": "94954ec8b4",
+  "en": "--{c23.k27}, finish it."
+ },
+ "s244:83": {
+  "src": "7e988807b9",
+  "en": "...As you command."
+ },
+ "s244:84": {
+  "src": "09475d99d5",
+  "en": "{c23.k27}... Are you serious?"
+ },
+ "s244:85": {
+  "src": "91e12b243f",
+  "en": "But... we can't. It's too dangerous to attack {w53}."
+ },
+ "s244:86": {
+  "src": "e806985ea8",
+  "en": "...As {w296}, I have to be against it."
+ },
+ "s244:87": {
+  "src": "dcb8e46099",
+  "en": "We can't just not fight the {w244} army here at {w52}."
+ },
+ "s244:88": {
+  "src": "7a3e383669",
+  "en": "So {c23.k23}'s fame resounds even in the town of {w47}. At {c23.k34}'s very feet..."
+ },
+ "s244:89": {
+  "src": "e9de043247",
+  "en": "{c23.k34} must be very proud, deep down."
+ },
+ "s244:90": {
+  "src": "e67132ebd4",
+  "en": "I-I guess so. {c23.k34} doesn't really show that sort of thing, but..."
+ },
+ "s244:91": {
+  "src": "fc76b203f6",
+  "en": "You're right... Well then, good night."
+ },
+ "s244:92": {
+  "src": "b2eb7caa58",
+  "en": "{c23.k27}!"
+ },
+ "s244:93": {
+  "src": "d66b8b694d",
+  "en": "{c23.k27}, please stop this!"
+ },
+ "s244:94": {
+  "src": "2be6c511c9",
+  "en": "Even if {c23.k34} ordered it, it can't be right to do something like this..."
+ },
+ "s244:95": {
+  "src": "cffe1b7af2",
+  "en": "I knew that you were down, {c23.k27}... I knew that you were in pain..."
+ },
+ "s244:96": {
+  "src": "a2e6880b52",
+  "en": "I knew. And I couldn't do anything for you..."
+ },
+ "s244:97": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s244:98": {
+  "src": "e204ed420a",
+  "en": "No matter what you say, the path I choose won't change."
+ },
+ "s244:99": {
+  "src": "63bf4cce8c",
+  "en": "My path has already been decided."
+ },
+ "s244:100": {
+  "src": "9fee5ae722",
+  "en": "{c23.k27}, you're one of the {w480}!"
+ },
+ "s244:101": {
+  "src": "3c7ec0d5a3",
+  "en": "And yet you hurt others of the {w480}, and grieve her... the {w479}..."
+ },
+ "s244:102": {
+  "src": "dde14ce350",
+  "en": "Before I'm one of the {w479}'s {w480}, I'm a {w29} of {c23.k34}."
+ },
+ "s244:103": {
+  "src": "4d7504d498",
+  "en": "Before you're one of my {w480}...?"
+ },
+ "s244:104": {
+  "src": "6d46d791dd",
+  "en": "That's right. My master is {c23.k34}."
+ },
+ "s244:105": {
+  "src": "5f64d6b033",
+  "en": "I'm not one of the {w480} who protect you... anymore."
+ },
+ "s244:106": {
+  "src": "ea47e71eb3",
+  "en": "{c23.k27}'s... {w472}..."
+ },
+ "s244:107": {
+  "src": "b259bc6c41",
+  "en": "So the {w472}... has come out, and gone back to the {w479}'s hand."
+ },
+ "s244:108": {
+  "src": "99fd9f2f1b",
+  "en": "I really have stopped being one of your {w480}."
+ },
+ "s244:109": {
+  "src": "86af55e208",
+  "en": "There's no way that {c23.k27} isn't one of the {w480}..."
+ },
+ "s244:110": {
+  "src": "f002f077a4",
+  "en": "This {w472}... It's some kind of mistake-- It has to be."
+ },
+ "s244:111": {
+  "src": "8fe1761cdd",
+  "en": "{c23.k27}. How long will you keep me waiting?"
+ },
+ "s244:113": {
+  "src": "c8fef06367",
+  "en": "--Now's my chance!!"
+ },
+ "s244:115": {
+  "src": "665faa1d80",
+  "en": "{c23.k34}--!! It's over!"
+ },
+ "s244:117": {
+  "src": "d378c1683f",
+  "en": "What the...? Damn--! Is it a wall?"
+ },
+ "s244:118": {
+  "src": "32f17cd134",
+  "en": "A barrier?"
+ },
+ "s244:120": {
+  "src": "e38cae4c4e",
+  "en": "Like I'm going to let {c23.k34} get away here!"
+ },
+ "s244:121": {
+  "src": "66dfd25b40",
+  "en": "The {w296} is protecting {w278} for us."
+ },
+ "s244:122": {
+  "src": "a257aa331f",
+  "en": "There's no fear of our arrows hitting {w278} now. Ready your bows!"
+ },
+ "s244:123": {
+  "src": "05074d2f6c",
+  "en": "The wind's blowing the wrong way for us. It doesn't look like we've got time to dawdle."
+ },
+ "s244:124": {
+  "src": "fb6a3ea438",
+  "en": "{c23.k30}, you stay back."
+ },
+ "s244:125": {
+  "src": "4b56f9c33d",
+  "en": "I've ordered the soldiers not to hurt you."
+ },
+ "s244:126": {
+  "src": "2a2fa7a615",
+  "en": "{c23.k27}... I..."
+ },
+ "s244:127": {
+  "src": "00b8fa6cf5",
+  "en": "{c23.k30}."
+ },
+ "s244:128": {
+  "src": "4a26576ac5",
+  "en": "Oh, no... I... What should I... do...? {c23.k21}... I..."
+ },
+ "s244:130": {
+  "src": "ede9f8d521",
+  "en": "--Tch! So it's no use, whatever I do with a sword..."
+ },
+ "s244:131": {
+  "src": "43bc90c22d",
+  "en": "We're pulling back!! {c23.k21}, {c23.k23}!"
+ },
+ "s244:132": {
+  "src": "725d9e4741",
+  "en": "I'm to pull back...? I'm to run... from {c23.k34}...? With the {w244}...?"
+ },
+ "s244:134": {
+  "src": "ec17fbc086",
+  "en": "Agonize over it later. All we can do now is get out of here."
+ },
+ "s244:135": {
+  "src": "fee372b1ff",
+  "en": "If you don't want to be killed here, lend me a hand. We'll cut our way out."
+ },
+ "s244:136": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s244:137": {
+  "src": "4f89aa9db7",
+  "en": "{w249}. We'll borrow your ship for now."
+ },
+ "s244:138": {
+  "src": "b9fd6105fb",
+  "en": "{c23.k23}, let's pull back for now. There's nothing that we can do by staying here."
+ },
+ "s244:139": {
+  "src": "fc0d9f37b4",
+  "en": "If we stay-- you'll only be struck down by {c23.k34}."
+ },
+ "s244:140": {
+  "src": "3e8be02bb5",
+  "en": "...Struck down... by {c23.k34}?"
+ },
+ "s244:141": {
+  "src": "eea7959864",
+  "en": "Is it true, {c23.k34}? Is this your decision?"
+ },
+ "s244:142": {
+  "src": "ce6360a229",
+  "en": "Do you... no longer need me, {c23.k34}?!"
+ },
+ "s244:143": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s244:144": {
+  "src": "8c130c1be9",
+  "en": "...I'll drop the barrier-- and strike down the traitor {w370}, and all who are with him."
+ },
+ "s244:145": {
+  "src": "902066dd6f",
+  "en": "{c23.k34}, please be careful."
+ },
+ "s244:146": {
+  "src": "31df27c943",
+  "en": "({c23.k27}'s serious... This is no time-- to be talking anymore!)"
+ },
+ "s244:147": {
+  "src": "7c59612900",
+  "en": "We're pulling back, everyone!"
+ },
+ "s244:148": {
+  "src": "734fe42786",
+  "en": "You won't get away!! We won't forgive this outrage against {w278}..."
+ },
+ "s244:149": {
+  "src": "2686cc4d18",
+  "en": "Gah--"
+ },
+ "s244:150": {
+  "src": "ae7e92d380",
+  "en": "Hurry and get across to the ship. The {w29}s are upon us."
+ },
+ "s244:151": {
+  "src": "9c5fb775af",
+  "en": "Leave them to me."
+ },
+ "s244:152": {
+  "src": "321a4c9ea1",
+  "en": "{c23.k29}! When we run, you're coming with us, {c23.k29}."
+ },
+ "s244:153": {
+  "src": "850135b725",
+  "en": "I know. I will come to {c23.k22}'s ship later, without fail."
+ },
+ "s244:154": {
+  "src": "8c2fb62079",
+  "en": "There are still things that I must teach you."
+ },
+ "s244:155": {
+  "src": "6461cb1326",
+  "en": "I will not fall here. {c23.k21}, go on ahead, and lead them all."
+ },
+ "s244:156": {
+  "src": "7ec54e4862",
+  "en": "Okay-- {c23.k29}! Everyone, follow me!"
+ },
+ "s244:157": {
+  "src": "0079976f6b",
+  "en": "Everyone's with us, except for {c23.k29}, right?"
+ },
+ "s244:158": {
+  "src": "a3308b547e",
+  "en": "--Oh! ...{c23.k30}?!"
+ },
+ "s244:159": {
+  "src": "11834ec284",
+  "en": "{c23.k30}... Come here. You stay with the {w245}."
+ },
+ "s244:160": {
+  "src": "04df78e390",
+  "en": "{c23.k30}, there is no time. Choose. Though it is painful, you must choose."
+ },
+ "s244:161": {
+  "src": "3130de5b06",
+  "en": "But, {c23.k29}... I can't choose... between {c23.k27} and her..."
+ },
+ "s244:162": {
+  "src": "c7dc9f43be",
+  "en": "{c23.k30}!!"
+ },
+ "s244:163": {
+  "src": "4c41add354",
+  "en": "--{c23.k21}... I...!"
+ },
+ "s244:164": {
+  "src": "e3d1ce4454",
+  "en": "{c23.k21}... Take me with you, too."
+ },
+ "s244:165": {
+  "src": "e6d17ddb91",
+  "en": "I... don't know. I don't... know about {c23.k27}. But I--"
+ },
+ "s244:166": {
+  "src": "c97950cf47",
+  "en": "I don't want to fight you."
+ },
+ "s244:167": {
+  "src": "243054514c",
+  "en": "...Yeah. Thank you."
+ },
+ "s244:168": {
+  "src": "e66a1f1c36",
+  "en": "...All who have chosen have crossed over to this ship."
+ },
+ "s244:170": {
+  "src": "582dc6b6a2",
+  "en": "All right, put out the ship! We're retreating!"
+ },
+ "s244:171": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s244:172": {
+  "src": "a681c1c265",
+  "en": "There are a lot of them after us. I'll hold them off so they can't board us, but please hurry."
+ },
+ "s244:173": {
+  "src": "c4e5da2c90",
+  "en": "You don't have to tell me."
+ },
+ "s244:174": {
+  "src": "b21c01268c",
+  "en": "As long as they don't surround us, it's a cinch to outrun the {w245} ships."
+ },
+ "s244:175": {
+  "src": "10bea3fde0",
+  "en": "{c23.k27}..."
+ },
+ "s244:176": {
+  "src": "96d631b233",
+  "en": "{c18}{c36}({c23.k21}... {c23.k30}... {c23.k23}...)"
+ },
+ "s244:177": {
+  "src": "e6cd97d764",
+  "en": "{c23.k27}, I hear that you let {c23.k23} and the others get away."
+ },
+ "s244:178": {
+  "src": "463366d853",
+  "en": "{c19}Yes, {c23.k35}."
+ },
+ "s244:179": {
+  "src": "628c821eef",
+  "en": "And that {w249} was there, too."
+ },
+ "s244:180": {
+  "src": "66a1ba5ddc",
+  "en": "That will not do. If you mean to go after them, you must hurry. Must you not?"
+ },
+ "s244:181": {
+  "src": "f16bc64bda",
+  "en": "{c18}There is no need for that."
+ },
+ "s244:182": {
+  "src": "be0c02f5aa",
+  "en": "Oh, my. And why is that?"
+ },
+ "s244:183": {
+  "src": "fb11da3ed5",
+  "en": "{c18}--Because that is not what {c23.k34} wishes.{c19}"
+ },
+ "s244:184": {
+  "src": "bdb74a0f38",
+  "en": "Hehe, heeheehee."
+ },
+ "s244:185": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s244:186": {
+  "src": "14d03d4820",
+  "en": "No, I am sorry. It is nothing."
+ },
+ "s244:187": {
+  "src": "d6610aee22",
+  "en": "What a truly excellent {w296} you are, {c23.k27}. I am so pleased."
+ },
+ "s244:188": {
+  "src": "b1aef116d9",
+  "en": "Tell me, {c23.k27}. How far will those children run, I wonder?"
+ },
+ "s244:189": {
+  "src": "f9191d6136",
+  "en": "I look forward to it."
+ }
+}

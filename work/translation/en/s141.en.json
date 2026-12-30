@@ -1,0 +1,262 @@
+{
+ "s141:0": {
+  "src": "cc08c64444",
+  "en": "(Didn't he say that he could outwit them from here?)"
+ },
+ "s141:1": {
+  "src": "61b9becf56",
+  "en": "(Hmm... I can't remember.)"
+ },
+ "s141:2": {
+  "src": "9210b35524",
+  "en": "But {w121} is no good."
+ },
+ "s141:3": {
+  "src": "193d06e4ce",
+  "en": "You could get down it, couldn't you, Kurou?"
+ },
+ "s141:4": {
+  "src": "9210b35524",
+  "en": "But {w121} is no good."
+ },
+ "s141:5": {
+  "src": "193d06e4ce",
+  "en": "You could get down it, couldn't you, Kurou?"
+ },
+ "s141:6": {
+  "src": "c92a6580e5",
+  "en": "Trust me. If we make a surprise attack from here, we'll win for sure."
+ },
+ "s141:7": {
+  "src": "b09dd7846f",
+  "en": "(I feel like {c23.k23} said something when we came through here before...)"
+ },
+ "s141:8": {
+  "src": "2b56b400aa",
+  "en": "What's the matter? Is something bothering you?"
+ },
+ "s141:9": {
+  "src": "da5037e5ce",
+  "en": "I guess you could say that..."
+ },
+ "s141:10": {
+  "src": "0741af1b44",
+  "en": "Attacking from here... Couldn't we make a surprise attack?"
+ },
+ "s141:11": {
+  "src": "f2cc56de6d",
+  "en": "How do you know about a surprise attack...?"
+ },
+ "s141:12": {
+  "src": "0c207c1781",
+  "en": "I was thinking of one from the slope at {w121}, but I haven't told anyone..."
+ },
+ "s141:13": {
+  "src": "518921e0cd",
+  "en": "{w121} is no good!"
+ },
+ "s141:14": {
+  "src": "57d901f99b",
+  "en": "Even so, the enemy has a camp on the road ahead of us from {w118}."
+ },
+ "s141:15": {
+  "src": "42470de51e",
+  "en": "There's just one place where it looks like we could make a surprise attack."
+ },
+ "s141:16": {
+  "src": "931ba53eeb",
+  "en": "But it's so steep that we could never charge down it."
+ },
+ "s141:17": {
+  "src": "1c70d89e7a",
+  "en": "...That sounds interesting. Show me."
+ },
+ "s141:18": {
+  "src": "0e53ee227c",
+  "en": "There's no place for a surprise attack, either."
+ },
+ "s141:19": {
+  "src": "bedc5ea719",
+  "en": "I know one. Please come this way."
+ },
+ "s141:20": {
+  "src": "ed7724026f",
+  "en": "It looks like we'd better leave this place to another force and go on ahead."
+ },
+ "s141:21": {
+  "src": "f409e4f9d1",
+  "en": "If there's no place for a surprise attack, there's no helping it."
+ },
+ "s141:22": {
+  "src": "2431f75274",
+  "en": "..."
+ },
+ "s141:23": {
+  "src": "f54c75edfb",
+  "en": "Let's go. We can't keep {c23.k27} waiting while he's fighting at {w269}."
+ },
+ "s141:24": {
+  "src": "bac6550f26",
+  "en": "Let's hurry on."
+ },
+ "s141:25": {
+  "src": "3ac7c2f507",
+  "en": "Don't stop. We hurry to {w121}."
+ },
+ "s141:26": {
+  "src": "29746970a4",
+  "en": "If we stop here, we'll keep {c23.k27} waiting while he's fighting at {w269}."
+ },
+ "s141:27": {
+  "src": "1cbeca8193",
+  "en": "So this is it... The enemy camp that's blocking the way out of the mountains is right below us..."
+ },
+ "s141:28": {
+  "src": "dd3ba00391",
+  "en": "Eeeek... Nobody can get down a cliff like this..."
+ },
+ "s141:29": {
+  "src": "7138e01ca9",
+  "en": "Even on foot, I wonder if it's possible to run down it... The soldiers couldn't do it."
+ },
+ "s141:30": {
+  "src": "85af1c6d0b",
+  "en": "(But if we make the surprise attack from {w121}... I'm sure we'll lose.)"
+ },
+ "s141:31": {
+  "src": "d01f403520",
+  "en": "(If we lose this battle, {c23.k23} is going to be blamed by {c23.k34} again.)"
+ },
+ "s141:32": {
+  "src": "a20eb7cfa1",
+  "en": "{c23.k23}, do not let the chance of victory slip away. Those who are poor riders can dismount."
+ },
+ "s141:33": {
+  "src": "302279f0dd",
+  "en": "I understand... {c23.k29}."
+ },
+ "s141:34": {
+  "src": "3d8319b941",
+  "en": "That's right... Even if only a few take part in the surprise attack, we have a good chance of winning."
+ },
+ "s141:35": {
+  "src": "097f57d4e0",
+  "en": "--All right. If you go that far, I'll bet on you."
+ },
+ "s141:36": {
+  "src": "b2aacb4f2d",
+  "en": "Half of you, go around by the front of the mountain road. The rest of you, follow me."
+ },
+ "s141:37": {
+  "src": "8875f4efc1",
+  "en": "Anyone who isn't sure of his riding, dismount."
+ },
+ "s141:38": {
+  "src": "61bddd8452",
+  "en": "Once you're down the cliff, the others will bring your horses to you."
+ },
+ "s141:39": {
+  "src": "4743705471",
+  "en": "What'll happen if we trip halfway down a cliff like this...?"
+ },
+ "s141:40": {
+  "src": "9a9cf1d8a1",
+  "en": "To die crossing swords with the enemy is one thing, but there's no honor in falling to your death..."
+ },
+ "s141:41": {
+  "src": "b582b3533a",
+  "en": "If you've got complaints, stay here and watch."
+ },
+ "s141:42": {
+  "src": "2eb80f1833",
+  "en": "I'm going to show you how it's done."
+ },
+ "s141:43": {
+  "src": "f5de4f39cc",
+  "en": "{c23.k23}! I'm going with you..."
+ },
+ "s141:44": {
+  "src": "ab8b5f925d",
+  "en": "You've got nerve."
+ },
+ "s141:45": {
+  "src": "7228fbd6d1",
+  "en": "If it gets out that the {w477} had more guts than a {w396}, you'll never live it down!"
+ },
+ "s141:46": {
+  "src": "30b229cab5",
+  "en": "You're ready to put your life in my hands, then?"
+ },
+ "s141:47": {
+  "src": "e680ff63bb",
+  "en": "...Yes!"
+ },
+ "s141:48": {
+  "src": "7518368757",
+  "en": "Let's go!"
+ },
+ "s141:49": {
+  "src": "01b8cac6ff",
+  "en": "All who call themselves horsemen of the Kantou, follow me!"
+ },
+ "s141:50": {
+  "src": "3c5155caa4",
+  "en": "(Everyone's following us!)"
+ },
+ "s141:51": {
+  "src": "eb09738515",
+  "en": "Don't let down your guard! The real fight starts now."
+ },
+ "s141:52": {
+  "src": "e27f1fa9ed",
+  "en": "Wh-What?!"
+ },
+ "s141:54": {
+  "src": "9a4e5d45a2",
+  "en": "From the cliff! The {w245} are attacking from the top of the cliff!"
+ },
+ "s141:55": {
+  "src": "9e59ae4b0b",
+  "en": "I am {w2}, {w266} of {w278}!"
+ },
+ "s141:56": {
+  "src": "6e0e4234a0",
+  "en": "Come at me, any man who wants to make a name for himself!"
+ },
+ "s141:58": {
+  "src": "509306d593",
+  "en": "To come charging down a cliff like that... We're no match for a {w396}."
+ },
+ "s141:59": {
+  "src": "9b2bc43011",
+  "en": "Retreat! Retreat!"
+ },
+ "s141:60": {
+  "src": "439d244786",
+  "en": "It seems that most of the {w244} who were guarding this place have run away."
+ },
+ "s141:61": {
+  "src": "c72a0a5e38",
+  "en": "I'm glad it worked out."
+ },
+ "s141:62": {
+  "src": "f1c2a4b36d",
+  "en": "The battle isn't over yet. We'll ride this momentum to {w269}, and back up {c23.k27}."
+ },
+ "s141:63": {
+  "src": "88c7b96407",
+  "en": "And if it goes well, we may be able to seize {c23.k41} and the {w263}."
+ },
+ "s141:64": {
+  "src": "81f5cc4220",
+  "en": "We owe this victory to you. You have my thanks."
+ },
+ "s141:65": {
+  "src": "a9c759e5d0",
+  "en": "Maybe you're the {w388}, who rules the fortunes of war."
+ },
+ "s141:66": {
+  "src": "93e40b82fd",
+  "en": "Let's go to {w119} to save Kagetoki."
+ }
+}

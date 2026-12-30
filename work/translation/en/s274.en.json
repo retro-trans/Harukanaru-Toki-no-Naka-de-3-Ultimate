@@ -1,0 +1,474 @@
+{
+ "s274:0": {
+  "src": "ad78e9dd1b",
+  "en": "I think it was one of the {w463}, wasn't it?"
+ },
+ "s274:1": {
+  "src": "e097ce1d0c",
+  "en": "What was that again?"
+ },
+ "s274:2": {
+  "src": "82bfd89ea0",
+  "en": "Yes. I want to get stronger."
+ },
+ "s274:3": {
+  "src": "86e6f465f1",
+  "en": "I don't want to, if we have to do something dangerous."
+ },
+ "s274:4": {
+  "src": "71344fdb99",
+  "en": "Yeah, let's get {w499} back, whatever it takes."
+ },
+ "s274:5": {
+  "src": "04f63ef0b3",
+  "en": "It might be dangerous to fight now..."
+ },
+ "s274:6": {
+  "src": "cba94b4bfc",
+  "en": "{c23.k28}, I'm telling you, it's impossible!"
+ },
+ "s274:7": {
+  "src": "e242f441fb",
+  "en": "{c23.k29}, are you serious?"
+ },
+ "s274:8": {
+  "src": "108653c004",
+  "en": "Oh, come on. Please stop joking."
+ },
+ "s274:9": {
+  "src": "683f6b4065",
+  "en": "It is... right there. It is a strong power."
+ },
+ "s274:10": {
+  "src": "eae98c110d",
+  "en": "You mean an {w30}? Or the {w244}...?"
+ },
+ "s274:11": {
+  "src": "3e21be626b",
+  "en": "I sense no ill will. I do not think that it is an {w30}."
+ },
+ "s274:12": {
+  "src": "daed469cb8",
+  "en": "It is different from an {w30}. A power that I know... {w499} is close."
+ },
+ "s274:13": {
+  "src": "ee69cea923",
+  "en": "It can feel the bond of {c23.k21} and the {w480}... the {w511}."
+ },
+ "s274:14": {
+  "src": "ba3312272e",
+  "en": "What's {w499}? Is it different from an {w30}?"
+ },
+ "s274:15": {
+  "src": "0facf1e8ec",
+  "en": "It is one of the {w463}. It served me. It will be {c23.k21}'s strength."
+ },
+ "s274:16": {
+  "src": "f1b6eb1be0",
+  "en": "The {w463}? I feel like I've heard of them, or maybe not..."
+ },
+ "s274:17": {
+  "src": "6d9abdfda8",
+  "en": "It looks as if we'd better explain it properly."
+ },
+ "s274:18": {
+  "src": "1ca3e96715",
+  "en": "The {w463} are four sacred beasts: {w496}, {w497}, {w498}, and {w499}."
+ },
+ "s274:19": {
+  "src": "4c046fc181",
+  "en": "Each of them rules over a direction."
+ },
+ "s274:20": {
+  "src": "81f7f4a639",
+  "en": "{w496} is the east, {w497} is the south, {w498} is the west, and {w499} is the north."
+ },
+ "s274:21": {
+  "src": "0dbec69e5c",
+  "en": "They used to serve {w473}, and protect {w46}, but..."
+ },
+ "s274:22": {
+  "src": "6d8e5d050e",
+  "en": "Because I lost my power... they all went away."
+ },
+ "s274:23": {
+  "src": "ba2792b5bc",
+  "en": "{w474}-- {w473} as it should be, lost its power, so it could no longer keep the {w463} at its side."
+ },
+ "s274:24": {
+  "src": "0a42a0c7e5",
+  "en": "But it isn't as if the {w463} are completely gone."
+ },
+ "s274:25": {
+  "src": "c5fe65fe3c",
+  "en": "It's the {w463} who grant us {w480} the power to protect the {w479}."
+ },
+ "s274:26": {
+  "src": "6a4e5d7281",
+  "en": "Each of the {w463} has two of us. The {w480} of Heaven and of Earth receive its protection."
+ },
+ "s274:27": {
+  "src": "95bc4fc59b",
+  "en": "They have not all come back, though..."
+ },
+ "s274:28": {
+  "src": "b9cccc7f4c",
+  "en": "What happens if they come back? Does something amazing happen?"
+ },
+ "s274:29": {
+  "src": "7e0edf19f1",
+  "en": "Yes. We'll be able to borrow the power of the {w463} when we fight {w30}."
+ },
+ "s274:30": {
+  "src": "2e83310503",
+  "en": "I hear that the {w476} of old faced the crisis of {w46} with the help of the {w463}, too."
+ },
+ "s274:31": {
+  "src": "e2a9373854",
+  "en": "So they'll lend us their power when we fight {w30}."
+ },
+ "s274:32": {
+  "src": "8767c0326e",
+  "en": "If it'd make the fighting easier for everyone, I want the {w463} to come back."
+ },
+ "s274:33": {
+  "src": "8d113c0c1c",
+  "en": "When you say {w499}..."
+ },
+ "s274:34": {
+  "src": "502b09cc63",
+  "en": "It is one of the {w463}. It is the sacred beast that rules over the north."
+ },
+ "s274:35": {
+  "src": "f1b6eb1be0",
+  "en": "The {w463}? I feel like I've heard of them, or maybe not..."
+ },
+ "s274:36": {
+  "src": "88e73ff4aa",
+  "en": "I have heard of them. They say that they are sacred beasts that grant power to the {w480}."
+ },
+ "s274:37": {
+  "src": "41e16cde2e",
+  "en": "If the {w463} return to {w473}, the power of the {w480} may grow, too."
+ },
+ "s274:38": {
+  "src": "abc88e84e6",
+  "en": "It would make {c23.k21} stronger, too."
+ },
+ "s274:39": {
+  "src": "23bc1392d2",
+  "en": "{c23.k21}, do you seek the power of {w499}?"
+ },
+ "s274:40": {
+  "src": "db13332c3d",
+  "en": "If you ask me whether I seek the power of {w499}..."
+ },
+ "s274:41": {
+  "src": "17097b2696",
+  "en": "--{w499}. Right there... I can feel its power."
+ },
+ "s274:42": {
+  "src": "544d094460",
+  "en": "(That's right, we fought {w499} here before, and got it to acknowledge us once.)"
+ },
+ "s274:43": {
+  "src": "6482fce42f",
+  "en": "{c23.k21}, let us get {w499} to acknowledge our strength."
+ },
+ "s274:44": {
+  "src": "dd543df40c",
+  "en": "To get it to acknowledge us, we'll have to fight {w499} again..."
+ },
+ "s274:45": {
+  "src": "f76002fec1",
+  "en": "Thank you, {c23.k21}. If {c23.k21} is with me, I am sure that {w499} will acknowledge us, too."
+ },
+ "s274:46": {
+  "src": "da7bf03db0",
+  "en": "I don't think we need to force it to come back right now."
+ },
+ "s274:47": {
+  "src": "c007ac387e",
+  "en": "All right, {c23.k21}. I will try not to think about {w499}."
+ },
+ "s274:48": {
+  "src": "16f72c7e5f",
+  "en": "As you wish. That is why the {w480} exist."
+ },
+ "s274:49": {
+  "src": "0fe2de69e1",
+  "en": "Then... where is {w499}?"
+ },
+ "s274:50": {
+  "src": "be2d42779e",
+  "en": "{c23.k31}, do you know?"
+ },
+ "s274:51": {
+  "src": "566bc469f9",
+  "en": "Over there. Come."
+ },
+ "s274:52": {
+  "src": "783617a744",
+  "en": "{w499} is deep inside this cave."
+ },
+ "s274:53": {
+  "src": "f3c53d2730",
+  "en": "You say this cave, but... the entrance is blocked by a rock."
+ },
+ "s274:54": {
+  "src": "e0c776020e",
+  "en": "There is no gap that a person could pass through."
+ },
+ "s274:55": {
+  "src": "22acb4cb5b",
+  "en": "Normally, there's no way that we could do anything about this rock..."
+ },
+ "s274:56": {
+  "src": "dce07d722f",
+  "en": "No... If it goes well, it may be possible to break it."
+ },
+ "s274:57": {
+  "src": "60eca8e44f",
+  "en": "Mm. It is not a thing that cannot be cut."
+ },
+ "s274:58": {
+  "src": "6a2dd16ac2",
+  "en": "You don't mean... Are you two going to break this rock?"
+ },
+ "s274:59": {
+  "src": "f927bc0c69",
+  "en": "{c23.k21}, you need not worry."
+ },
+ "s274:60": {
+  "src": "59eaa3b287",
+  "en": "I... have a power that ordinary people do not."
+ },
+ "s274:61": {
+  "src": "732a6c4b48",
+  "en": "(That's right, {c23.k28} is an {w30}. But...)"
+ },
+ "s274:62": {
+  "src": "3f03ddada4",
+  "en": "{c23.k21}, if I have startled you, I am sorry."
+ },
+ "s274:63": {
+  "src": "6861599f9c",
+  "en": "But I will be all right."
+ },
+ "s274:64": {
+  "src": "370941541d",
+  "en": "I would like you to leave it to me. Um... could you stand back a little?"
+ },
+ "s274:65": {
+  "src": "0567176d49",
+  "en": "But... {c23.k28}'s really going to break it all by himself...?"
+ },
+ "s274:66": {
+  "src": "55c04fedb0",
+  "en": "Believe in {c23.k28}... in your own {w480}."
+ },
+ "s274:67": {
+  "src": "756aded571",
+  "en": "Oh..."
+ },
+ "s274:68": {
+  "src": "5d898f03ff",
+  "en": "(I left it all to {c23.k28}, but... I wonder what's going to happen.)"
+ },
+ "s274:69": {
+  "src": "e7aba3b37d",
+  "en": "Whoa!! What was that just now?"
+ },
+ "s274:70": {
+  "src": "f835169e4c",
+  "en": "{c23.k28}."
+ },
+ "s274:71": {
+  "src": "e7d26f1812",
+  "en": "You don't mean... he really broke the rock?"
+ },
+ "s274:72": {
+  "src": "71fd12f0bb",
+  "en": "(He may have the power of an {w30}, but he's so reckless...)"
+ },
+ "s274:73": {
+  "src": "687ca21482",
+  "en": "The way is open. {c23.k21}, let us go."
+ },
+ "s274:74": {
+  "src": "5d3e7f9dc2",
+  "en": "Oh, please wait, {c23.k29}."
+ },
+ "s274:75": {
+  "src": "f5452fd6eb",
+  "en": "The rock really is broken..."
+ },
+ "s274:76": {
+  "src": "67143691f7",
+  "en": "(No way... What in the world is {c23.k28}...?)"
+ },
+ "s274:77": {
+  "src": "2df2e8f1cf",
+  "en": "The way is open. {c23.k21}, you must not keep {c23.k28} waiting."
+ },
+ "s274:78": {
+  "src": "5d3e7f9dc2",
+  "en": "Oh, please wait, {c23.k29}."
+ },
+ "s274:79": {
+  "src": "f5452fd6eb",
+  "en": "The rock really is broken..."
+ },
+ "s274:80": {
+  "src": "c61e1e42e9",
+  "en": "I am serious. {c23.k21}, stand back."
+ },
+ "s274:81": {
+  "src": "9fda03d71e",
+  "en": "O... Okay."
+ },
+ "s274:82": {
+  "src": "0e5e21a525",
+  "en": "{c23.k21}, if you stay so close, you may be in {c23.k29}'s way."
+ },
+ "s274:83": {
+  "src": "54fa48d65d",
+  "en": "Even Sensei couldn't cut a rock with a sword..."
+ },
+ "s274:84": {
+  "src": "0fb637a628",
+  "en": "--What?!! You don't mean he really...?!"
+ },
+ "s274:85": {
+  "src": "e9d5ad4aad",
+  "en": "{w479}, let us go back and see."
+ },
+ "s274:86": {
+  "src": "16b1a3a342",
+  "en": "I have kept you waiting."
+ },
+ "s274:87": {
+  "src": "bf04ff43eb",
+  "en": "Did you really... cut the rock in two with a sword?"
+ },
+ "s274:88": {
+  "src": "e7a8806fff",
+  "en": "It is not a thing that cannot be cut."
+ },
+ "s274:89": {
+  "src": "ef0a3b15dc",
+  "en": "...No, I was not joking..."
+ },
+ "s274:90": {
+  "src": "10f5719afa",
+  "en": "Enough. {c23.k21} does not wish it."
+ },
+ "s274:91": {
+  "src": "fe07f395e7",
+  "en": "Yes..."
+ },
+ "s274:92": {
+  "src": "4f4eddb5c5",
+  "en": "(Were they both serious? No way... right?)"
+ },
+ "s274:93": {
+  "src": "d4429c0741",
+  "en": "...{w499}'s presence is gone. It is no longer in here."
+ },
+ "s274:94": {
+  "src": "2b171b6b6f",
+  "en": "So {w499} didn't come back in the end. That's too bad."
+ },
+ "s274:95": {
+  "src": "1c580991fb",
+  "en": "{w499} is deep inside here. Let us go, {c23.k21}."
+ },
+ "s274:96": {
+  "src": "0952140a8a",
+  "en": "{w499}. Come back to my side."
+ },
+ "s274:97": {
+  "src": "c86fca6198",
+  "en": "...It is no use... {w499} says that we must show our strength."
+ },
+ "s274:98": {
+  "src": "fbab01a649",
+  "en": "It is only right to judge those to whom you entrust your power."
+ },
+ "s274:99": {
+  "src": "af41422bc6",
+  "en": "To show our strength in battle... --{c23.k21}, it is here."
+ },
+ "s274:100": {
+  "src": "80ec8edd41",
+  "en": "{c23.k21}, please. Let us get {w499} back together."
+ },
+ "s274:101": {
+  "src": "5c7a231330",
+  "en": "I know. Let's do our best, {c23.k31}."
+ },
+ "s274:102": {
+  "src": "4f11dd0a43",
+  "en": "{w499} did not acknowledge us..."
+ },
+ "s274:103": {
+  "src": "67ee5f5bfa",
+  "en": "...So someone like me... cannot receive the protection of the {w463}, after all..."
+ },
+ "s274:104": {
+  "src": "ab82267de8",
+  "en": "Save your regrets for later. For now, we must get away from this place."
+ },
+ "s274:105": {
+  "src": "d9e21f2a8f",
+  "en": "We did it! Now {w499}'s acknowledged us, too, right?"
+ },
+ "s274:106": {
+  "src": "58e79b529d",
+  "en": "Thank you, {c23.k28}, {c23.k29}."
+ },
+ "s274:107": {
+  "src": "1010cde725",
+  "en": "Um... There is no need to thank me... I think that this is... only natural for one of the {w480}."
+ },
+ "s274:108": {
+  "src": "c548a9f619",
+  "en": "Yes. From now on, too, the {w480} exist to grant your wishes."
+ },
+ "s274:109": {
+  "src": "d1d4e511e2",
+  "en": "{c23.k21} has built a strong bond with the {w511}."
+ },
+ "s274:110": {
+  "src": "14f4a14df0",
+  "en": "That is why {w499} acknowledged us, too."
+ },
+ "s274:111": {
+  "src": "3483237062",
+  "en": "Hooray! I'm glad that we got {w499} back, {c23.k31}."
+ },
+ "s274:112": {
+  "src": "8b808fe5ba",
+  "en": "Yes. Thank you, {c23.k21}. {c23.k21} is truly wonderful."
+ },
+ "s274:113": {
+  "src": "4876a4f8d9",
+  "en": "From now on, {w499} will lend us its power."
+ },
+ "s274:114": {
+  "src": "1ff8cd77e1",
+  "en": "{c23.k28} or {c23.k29}. Together with either of the {w511}, you can call {w499}."
+ },
+ "s274:115": {
+  "src": "e5bbc813f4",
+  "en": "With the power of {w499}..."
+ },
+ "s274:116": {
+  "src": "e1915c6801",
+  "en": "will it become a little easier to fight the {w30}, and seal and cleanse them?"
+ },
+ "s274:117": {
+  "src": "686b4ef765",
+  "en": "Of course."
+ }
+}

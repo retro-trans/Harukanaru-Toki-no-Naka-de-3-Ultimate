@@ -1,0 +1,366 @@
+{
+ "s204:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s204:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s204:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s204:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s204:4": {
+  "src": "7b2f0e53cd",
+  "en": "Common B, Final Chapter"
+ },
+ "s204:5": {
+  "src": "add0e46224",
+  "en": "{w10}, Final Chapter"
+ },
+ "s204:6": {
+  "src": "fc9a871ac8",
+  "en": "Kagetoki, Chapter 8"
+ },
+ "s204:7": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s204:8": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s204:9": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s204:10": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s204:11": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s204:12": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s204:13": {
+  "src": "7a12b26c7d",
+  "en": "Because they hate the {w244}?"
+ },
+ "s204:14": {
+  "src": "7618920951",
+  "en": "Because {c23.k42} wants the {w263} back."
+ },
+ "s204:15": {
+  "src": "2cdeadb552",
+  "en": "Don't they fight even without a reason?"
+ },
+ "s204:16": {
+  "src": "031c12f2a2",
+  "en": "It's because the {w244} are making {w30}!"
+ },
+ "s204:17": {
+  "src": "c9a07b2259",
+  "en": "Oh, the {w245} warriors are gathering."
+ },
+ "s204:18": {
+  "src": "513e557cf9",
+  "en": "Heh, heheheh! May those small fry all die, and become {w30}!!"
+ },
+ "s204:19": {
+  "src": "c0bea28eb7",
+  "en": "Fight. Die."
+ },
+ "s204:20": {
+  "src": "8f6c437e82",
+  "en": "Once they are dead, {w245} and {w244} alike are {w30} of our clan."
+ },
+ "s204:21": {
+  "src": "3644303181",
+  "en": "Tadanori, {w283}, comes before you, my lord."
+ },
+ "s204:22": {
+  "src": "274e27347a",
+  "en": "What is it, with that gloomy face of yours?"
+ },
+ "s204:23": {
+  "src": "8e5ae69801",
+  "en": "I have come to ask your leave to go into battle."
+ },
+ "s204:24": {
+  "src": "1f3aedddc6",
+  "en": "How hasty you are. Can you not wait until they come, and then take your time?"
+ },
+ "s204:25": {
+  "src": "46280f5db4",
+  "en": "{c23.k36}--"
+ },
+ "s204:26": {
+  "src": "a1018bb33e",
+  "en": "This battle will likely decide whether our clan survives or perishes."
+ },
+ "s204:27": {
+  "src": "b7962d15c0",
+  "en": "I am already prepared."
+ },
+ "s204:28": {
+  "src": "e6c8fac256",
+  "en": "I mean to die in a way that will not shame the name of our warrior house."
+ },
+ "s204:29": {
+  "src": "8c87e87f36",
+  "en": "But I beg you, {c23.k36}, to leave {w54} with {c23.k40} and {c23.k41}--"
+ },
+ "s204:30": {
+  "src": "4cd32b58a4",
+  "en": "What, what? Have you lost your nerve, {c23.k38}?!"
+ },
+ "s204:31": {
+  "src": "0c656e4569",
+  "en": "You do not understand. There is no way that we could lose."
+ },
+ "s204:32": {
+  "src": "a0ff3fdf64",
+  "en": "We are a clan that cannot die. We have the dragon's blessing upon us."
+ },
+ "s204:33": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s204:35": {
+  "src": "e2e365c5cd",
+  "en": "However you look at it, there aren't enough ships to get the clan away from {w54}."
+ },
+ "s204:36": {
+  "src": "13dc9e2f42",
+  "en": "The {w244} fleet is in {w126}."
+ },
+ "s204:37": {
+  "src": "6e04d90cb9",
+  "en": "But the enemy has blocked the mouth of the bay, so the ships cannot put out."
+ },
+ "s204:38": {
+  "src": "3dbcda5e03",
+  "en": "To bring the fleet here, someone must break through the {w245} siege."
+ },
+ "s204:40": {
+  "src": "412fc24c12",
+  "en": "So we've got no choice but to break through it ourselves, and bring the fleet."
+ },
+ "s204:42": {
+  "src": "886d5db50e",
+  "en": "Oh, {c23.k38}, we were just--"
+ },
+ "s204:43": {
+  "src": "26b244f3ae",
+  "en": "{c23.k22}, I have come to ask something of you."
+ },
+ "s204:44": {
+  "src": "2b6c5e1e0f",
+  "en": "I leave {c23.k41}, {c23.k40}... and the {w244} clan in your hands."
+ },
+ "s204:45": {
+  "src": "d500895ad5",
+  "en": "What are you saying, {c23.k38}?!"
+ },
+ "s204:47": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s204:48": {
+  "src": "e523ba5b06",
+  "en": "Plum blossoms... And here I thought that it was still winter."
+ },
+ "s204:50": {
+  "src": "6ce07f9c34",
+  "en": "{c19}You're going?"
+ },
+ "s204:51": {
+  "src": "42c7c807b5",
+  "en": "{c23.k22}."
+ },
+ "s204:52": {
+  "src": "dbb6a980a5",
+  "en": "One who is not a warrior may live for the sake of the clan."
+ },
+ "s204:53": {
+  "src": "215d6f79ed",
+  "en": "But one who is a warrior-- can only die for it."
+ },
+ "s204:55": {
+  "src": "b077a4ded0",
+  "en": "...{c23.k38}..."
+ },
+ "s204:57": {
+  "src": "61ea4a8809",
+  "en": "{c23.k37}, sorry, but go before {c23.k40}, and tell her this."
+ },
+ "s204:58": {
+  "src": "973e5f3f39",
+  "en": "\"If the {w122} is in danger, flee to {w123} at once.\""
+ },
+ "s204:59": {
+  "src": "9af18197f0",
+  "en": "\"We'll send ships to meet you.\""
+ },
+ "s204:60": {
+  "src": "c5fc2aeed7",
+  "en": "As you command."
+ },
+ "s204:62": {
+  "src": "5b467c2de6",
+  "en": "Let's hurry. We've got to be back while {c23.k38} is still holding {w124}."
+ },
+ "s204:63": {
+  "src": "3aaeeeea35",
+  "en": "Having crushed {c23.k39}'s plot, we came west once more. The {w244} had made their base at {w54}."
+ },
+ "s204:64": {
+  "src": "6a811888de",
+  "en": "If this place falls, the {w244} will lose much of their strength. {c23.k41} should be here, too."
+ },
+ "s204:65": {
+  "src": "118fd0bc0e",
+  "en": "{c23.k28}... Are you really all right with this?"
+ },
+ "s204:66": {
+  "src": "bebbe4b015",
+  "en": "...Yes."
+ },
+ "s204:67": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s204:68": {
+  "src": "df4538205b",
+  "en": "It looks like something's clouding that pretty face, princess. Then let me ask you."
+ },
+ "s204:69": {
+  "src": "b81646889d",
+  "en": "Why do you think this war is still going on?"
+ },
+ "s204:70": {
+  "src": "77bede310a",
+  "en": "There were some like {c23.k39}, but the {w244} have pulled back to {w54} for now."
+ },
+ "s204:71": {
+  "src": "46c9bf8030",
+  "en": "And the {w245} have gone out of their way to attack them there. What for?"
+ },
+ "s204:72": {
+  "src": "fc11e83cbe",
+  "en": "The reason why the {w245} fight the {w244}..."
+ },
+ "s204:73": {
+  "src": "eec723d2ed",
+  "en": "Heh, you're so honest and cute, princess. But, no."
+ },
+ "s204:74": {
+  "src": "45358cd1f5",
+  "en": "There's something they need, no matter what, to end the war."
+ },
+ "s204:75": {
+  "src": "a605c4a3a0",
+  "en": "As long as the {w244} have the {w263}, {c23.k34} has to go after the {w244}."
+ },
+ "s204:76": {
+  "src": "19fd395e16",
+  "en": "That is so. People are hunted, and die... and more {w30} are..."
+ },
+ "s204:77": {
+  "src": "30e44c236f",
+  "en": "What are you moping about? That's why we're going to stop it, right?"
+ },
+ "s204:78": {
+  "src": "9992326fe1",
+  "en": "Yes. --That is... right."
+ },
+ "s204:79": {
+  "src": "8879df3bda",
+  "en": "That's right. You're clever, princess."
+ },
+ "s204:80": {
+  "src": "a605c4a3a0",
+  "en": "As long as the {w244} have the {w263}, {c23.k34} has to go after the {w244}."
+ },
+ "s204:81": {
+  "src": "438759c2c8",
+  "en": "Heh, true enough. There can't have been any reason, at first."
+ },
+ "s204:82": {
+  "src": "019d67786a",
+  "en": "The {w245} have been asked by {c23.k42} to win back the {w263}, you see."
+ },
+ "s204:83": {
+  "src": "b3ef5f284d",
+  "en": "Until that is done, {c23.k34} can't stop the war."
+ },
+ "s204:84": {
+  "src": "6c8b8057ba",
+  "en": "And neither can we."
+ },
+ "s204:85": {
+  "src": "b5ce47293e",
+  "en": "You are right. That is your reason to fight, {c23.k21}."
+ },
+ "s204:86": {
+  "src": "754e631c5a",
+  "en": "But even without the {w30}, they would have no choice but to fight."
+ },
+ "s204:87": {
+  "src": "41f4add65f",
+  "en": "Not as long as the {w244} have the {w263}."
+ },
+ "s204:88": {
+  "src": "48e44e0ed1",
+  "en": "I wonder if we can take it that the {w263} are here, too."
+ },
+ "s204:89": {
+  "src": "caa27b6e11",
+  "en": "I do not know much about the {w263}, either."
+ },
+ "s204:90": {
+  "src": "37e5b78250",
+  "en": "But I have heard that it is the {w263} that are needed to make {w30}."
+ },
+ "s204:91": {
+  "src": "5bb88bf376",
+  "en": "The {w284} has already lost its form, but as for the others..."
+ },
+ "s204:92": {
+  "src": "26e5e124be",
+  "en": "Still, the {w263} are the symbol of the emperor."
+ },
+ "s204:93": {
+  "src": "b309bf9e2e",
+  "en": "If {c23.k41} is at the {w122}, then they should be there."
+ },
+ "s204:94": {
+  "src": "8adc50b941",
+  "en": "If only we get the {w263} back, the war will be over."
+ },
+ "s204:95": {
+  "src": "de726bba77",
+  "en": "But the defenses of {w54} are likely to be strong."
+ },
+ "s204:96": {
+  "src": "237a257551",
+  "en": "They must be even firmer than those of {w53}, which we took by surprise."
+ },
+ "s204:97": {
+  "src": "15970dc351",
+  "en": "For now, {w124} is the key to their defense."
+ },
+ "s204:98": {
+  "src": "2969d30598",
+  "en": "This is where we're headed. The {w122}."
+ }
+}

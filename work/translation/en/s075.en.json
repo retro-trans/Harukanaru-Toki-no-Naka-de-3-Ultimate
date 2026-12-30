@@ -1,0 +1,366 @@
+{
+ "s075:0": {
+  "src": "3f8e9c41c7",
+  "en": "It's not just my power. It's thanks to everyone."
+ },
+ "s075:1": {
+  "src": "a4c08a26b9",
+  "en": "Th-Thank you... It's a little embarrassing, though."
+ },
+ "s075:2": {
+  "src": "79089dea9f",
+  "en": "It's not over yet. Don't let your guard down."
+ },
+ "s075:3": {
+  "src": "8153b98708",
+  "en": "I'll go with you."
+ },
+ "s075:4": {
+  "src": "34831c8382",
+  "en": "I think I'll stay here after all."
+ },
+ "s075:5": {
+  "src": "0c4c2d2d6a",
+  "en": "I won't give up, either. Let's fight again."
+ },
+ "s075:6": {
+  "src": "5f5fef4313",
+  "en": "It's no use... I can't do it."
+ },
+ "s075:7": {
+  "src": "21980f3e5b",
+  "en": "Grr. How can this be...?"
+ },
+ "s075:8": {
+  "src": "7ec9d53600",
+  "en": "We've broken into {w271} itself, and still we can't take it?"
+ },
+ "s075:10": {
+  "src": "a8e662d4eb",
+  "en": "...Th-They say {w249} has come back from {w52}."
+ },
+ "s075:11": {
+  "src": "75ade92f1d",
+  "en": "Impossible! {w249}?!"
+ },
+ "s075:12": {
+  "src": "cd228d9c97",
+  "en": "So that's why the {w244} are suddenly so lively..."
+ },
+ "s075:14": {
+  "src": "9ef7894947",
+  "en": "Aaah! Our men who got inside the {w258} gate are being pushed back out!"
+ },
+ "s075:15": {
+  "src": "ff26ea5beb",
+  "en": "What's going on? Haven't we taken {w271} yet?"
+ },
+ "s075:16": {
+  "src": "bcd1f74510",
+  "en": "Lord Kurou! W-Well, there's a rumor that {w249} has come back..."
+ },
+ "s075:17": {
+  "src": "9549fd0fdb",
+  "en": "How can you flinch at something like that?!"
+ },
+ "s075:18": {
+  "src": "a63fe8a838",
+  "en": "We left {w46} to fight {w249} in the first place. Didn't we?"
+ },
+ "s075:19": {
+  "src": "5da1637967",
+  "en": "If {w249} has come back to {w53}, then we'll just settle things here."
+ },
+ "s075:20": {
+  "src": "8d0b7cba47",
+  "en": "Lord Kurou... That is true, sir."
+ },
+ "s075:21": {
+  "src": "a4bc4e1f76",
+  "en": "{c23.k23}'s energy is spreading. It lifts the energies of people whose hearts have sunk."
+ },
+ "s075:22": {
+  "src": "b0129a5a8b",
+  "en": "Yes. That is {c23.k23}'s gift as a general, and nothing can replace it."
+ },
+ "s075:23": {
+  "src": "aa2c26f6d4",
+  "en": "We attack {w271}. Follow me!!"
+ },
+ "s075:24": {
+  "src": "8957625b0e",
+  "en": "Are the {w245} rallying? If I can just shoot down that general..."
+ },
+ "s075:25": {
+  "src": "47ec26a8bb",
+  "en": "Gwaaah!"
+ },
+ "s075:26": {
+  "src": "2940c1b502",
+  "en": "I'll cover you until you break through the gate."
+ },
+ "s075:27": {
+  "src": "93f3a67692",
+  "en": "Much obliged. Let's go!"
+ },
+ "s075:28": {
+  "src": "603e89edfa",
+  "en": "Good, we're through the gate. Now we scatter the {w244} in one go."
+ },
+ "s075:29": {
+  "src": "0167bb1f21",
+  "en": "Take care. Do not think that it will end this easily."
+ },
+ "s075:30": {
+  "src": "3d26723689",
+  "en": "Yes, {c23.k29}."
+ },
+ "s075:31": {
+  "src": "049bf8316b",
+  "en": "Kieeeeeh!!"
+ },
+ "s075:33": {
+  "src": "aea4d45c4d",
+  "en": "Wh-What is that?!"
+ },
+ "s075:34": {
+  "src": "daf0fbc801",
+  "en": "I-It's huge. How are we supposed to fight a monster like that?"
+ },
+ "s075:35": {
+  "src": "09237f2f0d",
+  "en": "Well, here comes another troublesome one. What do we do?"
+ },
+ "s075:36": {
+  "src": "c10f984de6",
+  "en": "What do we do...? If the enemy is an {w30}, we have to fight it!"
+ },
+ "s075:37": {
+  "src": "b26b44456e",
+  "en": "I like that answer. Well... let's show the {w244} what we can do."
+ },
+ "s075:38": {
+  "src": "99727395cb",
+  "en": "Yeah. Everyone, leave the {w30} to us."
+ },
+ "s075:39": {
+  "src": "3aec28b678",
+  "en": "Well done. That was a splendid sealing."
+ },
+ "s075:40": {
+  "src": "b12f69b904",
+  "en": "I didn't do anything special... It's because we all fought together."
+ },
+ "s075:41": {
+  "src": "0b8c55c6b0",
+  "en": "Please don't be modest. Can't you hear the soldiers' voices?"
+ },
+ "s075:42": {
+  "src": "c4b787b1d7",
+  "en": "To think that they defeated an {w30} like that..."
+ },
+ "s075:43": {
+  "src": "d08cb32a73",
+  "en": "So the rumors of the {w476} were true."
+ },
+ "s075:45": {
+  "src": "f756a0d7d3",
+  "en": "Lady {w479}, you'll go on siding with the {w245}, won't you?"
+ },
+ "s075:46": {
+  "src": "6a7aa0dde6",
+  "en": "As long as we have Lady {w479}, the {w244}'s {w30} don't scare us!"
+ },
+ "s075:47": {
+  "src": "5c8bed3d49",
+  "en": "Everyone's happy."
+ },
+ "s075:48": {
+  "src": "19aa5b6482",
+  "en": "Ooh, you do us honor. We will go on serving the {w476}!"
+ },
+ "s075:49": {
+  "src": "57b679539b",
+  "en": "Whoa, what a cheer..."
+ },
+ "s075:50": {
+  "src": "8fc8cad707",
+  "en": "The {w245} soldiers are lucky, getting to fight beside such a beautiful battle princess."
+ },
+ "s075:51": {
+  "src": "8d2c5b4344",
+  "en": "Don't be embarrassed. As your counterpart, I'm proud of you, too."
+ },
+ "s075:52": {
+  "src": "faf41671cf",
+  "en": "Yes. I love the {w479}, and so does everyone."
+ },
+ "s075:53": {
+  "src": "bdf6660f5d",
+  "en": "Idiot, this is no time to get carried away."
+ },
+ "s075:54": {
+  "src": "c5642ebd6c",
+  "en": "The {w30} is dealt with. We're going to capture the {w244} left in the {w258}."
+ },
+ "s075:55": {
+  "src": "23197dd18b",
+  "en": "...Oh, right. The battle isn't over yet."
+ },
+ "s075:57": {
+  "src": "9482fa5728",
+  "en": "Y... You're right. Sorry for getting carried away, Lady {w479}."
+ },
+ "s075:58": {
+  "src": "142648ae15",
+  "en": "That is well, {c23.k21}. You must not relax on the battlefield."
+ },
+ "s075:59": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s075:60": {
+  "src": "cc32b536bb",
+  "en": "So you have not only the power of sealing, but the mindset for battle, too."
+ },
+ "s075:61": {
+  "src": "23e267c14d",
+  "en": "It's reassuring to have a {w479} like you on our side."
+ },
+ "s075:62": {
+  "src": "bbedf3448d",
+  "en": "All of you, learn from the {w479}. Get into the {w258} and capture the {w244} who are left."
+ },
+ "s075:63": {
+  "src": "de0b9e5617",
+  "en": "Yes, sir."
+ },
+ "s075:64": {
+  "src": "7db07a2396",
+  "en": "There's nobody here, either. They must have run a long time ago..."
+ },
+ "s075:65": {
+  "src": "1e125b14a4",
+  "en": "{w249} must have resolved to abandon {w271}-- and {w53} with it."
+ },
+ "s075:66": {
+  "src": "14da6bdde8",
+  "en": "The {w30} just now must have been a decoy. A splendid withdrawal."
+ },
+ "s075:67": {
+  "src": "5b457b1dbb",
+  "en": "We had them cornered, and we still let them get away..."
+ },
+ "s075:68": {
+  "src": "6a7474a52b",
+  "en": "But we won this battle, right?"
+ },
+ "s075:69": {
+  "src": "355bb81360",
+  "en": "When they hear that {w271} has fallen, the {w244} will have no reason to stay in {w53}."
+ },
+ "s075:70": {
+  "src": "336d2739d4",
+  "en": "Then is tonight's fighting over?"
+ },
+ "s075:71": {
+  "src": "8a7fe76160",
+  "en": "Unfortunately, we can't say that it's over yet."
+ },
+ "s075:72": {
+  "src": "fefcd51c29",
+  "en": "{c23.k27}'s unit, attacking from {w269}, hasn't joined us."
+ },
+ "s075:73": {
+  "src": "de2918f991",
+  "en": "We'll leave just enough men to hold the {w258}, and go to support {c23.k27}."
+ },
+ "s075:74": {
+  "src": "28377e0420",
+  "en": "Even when you've won, the fighting still goes on..."
+ },
+ "s075:75": {
+  "src": "94047aad18",
+  "en": "Maybe I should go, too."
+ },
+ "s075:76": {
+  "src": "11ea8aaf04",
+  "en": "But they need people to protect this place, too."
+ },
+ "s075:77": {
+  "src": "d5cb1452b8",
+  "en": "Don't push yourself. You don't have to do everything alone."
+ },
+ "s075:78": {
+  "src": "3c44648c46",
+  "en": "It's all right, I can still fight. I can't be the only one resting."
+ },
+ "s075:79": {
+  "src": "587a18b61e",
+  "en": "All right."
+ },
+ "s075:80": {
+  "src": "6bac14b54e",
+  "en": "But however strong you are, this is your first battle."
+ },
+ "s075:81": {
+  "src": "6aaad327f8",
+  "en": "If you feel tired, don't hold back. Tell me."
+ },
+ "s075:82": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s075:83": {
+  "src": "fe2e66537b",
+  "en": "Then I'll leave {w271} to you."
+ },
+ "s075:84": {
+  "src": "386913e9c3",
+  "en": "Should any {w30} come back here, your power of sealing is what we'll depend on."
+ },
+ "s075:85": {
+  "src": "32ff0b09ec",
+  "en": "Yes, leave it to me."
+ },
+ "s075:86": {
+  "src": "32e9a9f1d3",
+  "en": "Heh, what a reassuring answer."
+ },
+ "s075:87": {
+  "src": "a7add44e45",
+  "en": "When I hear your voice, the fatigue of marching all night seems to vanish."
+ },
+ "s075:88": {
+  "src": "1c43e58cd4",
+  "en": "Thank you. Now I can keep going a little longer. I'll be off, then."
+ },
+ "s075:89": {
+  "src": "2b52036340",
+  "en": "Okay, I'll be waiting for you to come back."
+ },
+ "s075:90": {
+  "src": "0adb24824c",
+  "en": "It's no good... This {w30} is strong."
+ },
+ "s075:91": {
+  "src": "93749512d0",
+  "en": "But we're one step away from beating the {w244}. We can't pull back here."
+ },
+ "s075:92": {
+  "src": "38d62c66b7",
+  "en": "{c23.k23} still isn't going to give up."
+ },
+ "s075:93": {
+  "src": "45c4d76ceb",
+  "en": "Yes. I will answer... the {w479}'s wish."
+ },
+ "s075:94": {
+  "src": "5d389e6897",
+  "en": "Look out!! {c23.k21}!"
+ },
+ "s075:95": {
+  "src": "4823a184e2",
+  "en": "Once the {w479} is slain, there is nothing left to fear."
+ }
+}

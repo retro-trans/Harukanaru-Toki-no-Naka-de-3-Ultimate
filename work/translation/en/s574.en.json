@@ -1,0 +1,614 @@
+{
+ "s574:0": {
+  "src": "090e39c7b7",
+  "en": "I'm sorry. It's nothing."
+ },
+ "s574:1": {
+  "src": "81ed2edc82",
+  "en": "I just wanted to talk a little. It's been a while."
+ },
+ "s574:2": {
+  "src": "0a424be626",
+  "en": "(What should I do...? Was I wrong about it?)"
+ },
+ "s574:3": {
+  "src": "98960f0b7b",
+  "en": "I'm sorry... {c23.k27}..."
+ },
+ "s574:4": {
+  "src": "2a7e3243bd",
+  "en": "Did something happen in {w47}, by any chance?"
+ },
+ "s574:5": {
+  "src": "2de7d174aa",
+  "en": "You give up because it's impossible?"
+ },
+ "s574:6": {
+  "src": "2a7e3243bd",
+  "en": "Did something happen in {w47}, by any chance?"
+ },
+ "s574:7": {
+  "src": "2de7d174aa",
+  "en": "You give up because it's impossible?"
+ },
+ "s574:8": {
+  "src": "eb51fdcd22",
+  "en": "I mean, you're a precious friend."
+ },
+ "s574:9": {
+  "src": "c1cfe8f612",
+  "en": "But it isn't because I'm kind. It's because I like you."
+ },
+ "s574:10": {
+  "src": "5640263af4",
+  "en": "So please tell me. Don't carry it all alone."
+ },
+ "s574:11": {
+  "src": "6fd32924c5",
+  "en": "Even so, I may not be able to give up."
+ },
+ "s574:12": {
+  "src": "d069cf89b4",
+  "en": "I feel as if you could do it, {c23.k27}."
+ },
+ "s574:13": {
+  "src": "6223897c1a",
+  "en": "I'm sure that it hurts to give up."
+ },
+ "s574:14": {
+  "src": "ebd63752d4",
+  "en": "Huh... What's the matter, {c23.k21}?"
+ },
+ "s574:15": {
+  "src": "9347bd0735",
+  "en": "Did I drop something, maybe?"
+ },
+ "s574:16": {
+  "src": "4f75071ae0",
+  "en": "Oh, no. It's not that..."
+ },
+ "s574:17": {
+  "src": "9a77993e63",
+  "en": "(Huh? He's the same {c23.k27} as always.)"
+ },
+ "s574:18": {
+  "src": "0e94e6aacb",
+  "en": "(Was it only my imagination?)"
+ },
+ "s574:19": {
+  "src": "b58414cf5c",
+  "en": "Hahaha, it's fine, it's fine."
+ },
+ "s574:20": {
+  "src": "19f416ab5a",
+  "en": "But if anything happens, don't hold back. Call me anytime."
+ },
+ "s574:21": {
+  "src": "fa8140db65",
+  "en": "I thought I heard whispering. Now that's a sultry little consultation."
+ },
+ "s574:22": {
+  "src": "419f8b06a5",
+  "en": "My princess, if you're going to call someone in the middle of the night, make it me."
+ },
+ "s574:23": {
+  "src": "d07c5cd908",
+  "en": "C-Come on. It wasn't meant like that."
+ },
+ "s574:24": {
+  "src": "18d210d6c2",
+  "en": "That's right, {c23.k24}. Don't say weird things to {c23.k27}."
+ },
+ "s574:25": {
+  "src": "96ffce9e02",
+  "en": "Bye, then. Good night, for real this time."
+ },
+ "s574:26": {
+  "src": "64ba307a5b",
+  "en": "Um... Oh, I see. Yep, sure."
+ },
+ "s574:27": {
+  "src": "7ff24c70fe",
+  "en": "Then shall we go out into the garden?"
+ },
+ "s574:28": {
+  "src": "c4a07eecb3",
+  "en": "...Haha, you look troubled."
+ },
+ "s574:29": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s574:30": {
+  "src": "cd925f06b3",
+  "en": "Oh, come to think of it, I had something to do in the garden, I think."
+ },
+ "s574:31": {
+  "src": "36f100669d",
+  "en": "I want to get the mud off my shoes, too."
+ },
+ "s574:32": {
+  "src": "7391199ba9",
+  "en": "If you're going to cool off a little longer, why don't you join me?"
+ },
+ "s574:33": {
+  "src": "9521e6e789",
+  "en": "I won't ask you to help me with it."
+ },
+ "s574:34": {
+  "src": "a88d656c50",
+  "en": "The moon's so beautiful. Is it full, I wonder?"
+ },
+ "s574:35": {
+  "src": "ad3e0bc76f",
+  "en": "It's night, and yet the shadows are this sharp."
+ },
+ "s574:36": {
+  "src": "b14e0c3179",
+  "en": "(I was worried before, and called out to him, but...)"
+ },
+ "s574:37": {
+  "src": "7b8cb46b11",
+  "en": "(how should I bring it up...?)"
+ },
+ "s574:38": {
+  "src": "117969eac6",
+  "en": "Is it true that there's a sea on that moon?"
+ },
+ "s574:39": {
+  "src": "7c87e3e5ee",
+  "en": "Huh...?"
+ },
+ "s574:40": {
+  "src": "02d1efdd72",
+  "en": "I heard it from {c23.k26}, you see."
+ },
+ "s574:41": {
+  "src": "86f60c8984",
+  "en": "He said that the moon's a \"star,\" just like the ground that we're standing on."
+ },
+ "s574:42": {
+  "src": "f4dec220dc",
+  "en": "And that just as there are seas in this world, there are seas on the moon. Those dark shadows are the seas, right?"
+ },
+ "s574:43": {
+  "src": "3397f2bd46",
+  "en": "Yes. There's no real water, but we call them seas."
+ },
+ "s574:44": {
+  "src": "b1376173d9",
+  "en": "I hear that in your world, there are even people who got to the moon."
+ },
+ "s574:45": {
+  "src": "345b413837",
+  "en": "To a place called the \"Sea of Tranquility,\" in the shadows of the moon..."
+ },
+ "s574:46": {
+  "src": "0e1ffae5c5",
+  "en": "It's strange. However far you reach, you can't touch it..."
+ },
+ "s574:47": {
+  "src": "798a384d4b",
+  "en": "{c18}To think that there are people who can get even to a place like that..."
+ },
+ "s574:48": {
+  "src": "26b26b92c2",
+  "en": "{c18}It'd be absolutely impossible for someone like me, though... {c19}"
+ },
+ "s574:49": {
+  "src": "89d2eab3c6",
+  "en": "Absolutely impossible..."
+ },
+ "s574:50": {
+  "src": "c8c58dc10e",
+  "en": "Huh, {c23.k21}?! What's the matter?"
+ },
+ "s574:51": {
+  "src": "4baac1dbe9",
+  "en": "...Ngh... Because I... chose this."
+ },
+ "s574:52": {
+  "src": "2483f1f891",
+  "en": "(I knew that this fate would make {c23.k27} suffer, and yet...)"
+ },
+ "s574:53": {
+  "src": "6da6b4b907",
+  "en": "I'm sorry..."
+ },
+ "s574:54": {
+  "src": "c27488168b",
+  "en": "{c23.k21}, it's all right. I'm fine."
+ },
+ "s574:55": {
+  "src": "dc57d6960e",
+  "en": "I'm sorry. I made you worry, didn't I?"
+ },
+ "s574:56": {
+  "src": "4244b11ec6",
+  "en": "...I do know it, too."
+ },
+ "s574:57": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s574:58": {
+  "src": "760e4f068c",
+  "en": "{c23.k27}... You look as if you're hurting somehow, so..."
+ },
+ "s574:59": {
+  "src": "7493286d22",
+  "en": "...So I made you worry. That's why, right? Why you called out to me, too."
+ },
+ "s574:60": {
+  "src": "b1dfdc8ba4",
+  "en": "You're so kind. You're always thinking of everyone."
+ },
+ "s574:61": {
+  "src": "4a398b0446",
+  "en": "When you're not cheerful, {c23.k27}, I worry."
+ },
+ "s574:62": {
+  "src": "ef40760889",
+  "en": "I'm sorry. The Hachiyou are supposed to protect you, too."
+ },
+ "s574:63": {
+  "src": "b7b37e2ab6",
+  "en": "All I've done is make you worry, isn't it? I'm all right now."
+ },
+ "s574:64": {
+  "src": "7c36ad2733",
+  "en": "Really? I haven't been any help at all, though."
+ },
+ "s574:65": {
+  "src": "77d2987e2e",
+  "en": "You cheered me up just fine."
+ },
+ "s574:66": {
+  "src": "ee9e3df45c",
+  "en": "You know, I get really worried, too, when one of our friends is down."
+ },
+ "s574:67": {
+  "src": "08f03f147d",
+  "en": "I'm sure that it's the same thing."
+ },
+ "s574:68": {
+  "src": "a07d37df81",
+  "en": "So when I know that I'm making someone worry..."
+ },
+ "s574:69": {
+  "src": "5c9fc52d18",
+  "en": "I have to cheer up, even if it's just for show!"
+ },
+ "s574:70": {
+  "src": "802b6d1b1d",
+  "en": "...That's the feeling that keeps me going."
+ },
+ "s574:71": {
+  "src": "cc8481d711",
+  "en": "{c23.k27}... You really are an adult."
+ },
+ "s574:72": {
+  "src": "dc67e13617",
+  "en": "If I were a real adult, I wouldn't make you worry. I'm sorry about today."
+ },
+ "s574:73": {
+  "src": "adef5d5a0e",
+  "en": "I'm sure that it's because I was nervous after meeting {c23.k34}."
+ },
+ "s574:74": {
+  "src": "0805118777",
+  "en": "Tomorrow, I'll go back to being the usual me..."
+ },
+ "s574:75": {
+  "src": "16bca1ee24",
+  "en": "Good night."
+ },
+ "s574:76": {
+  "src": "2cdc650815",
+  "en": "Good night, {c23.k27}."
+ },
+ "s574:77": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s574:78": {
+  "src": "a134c8879a",
+  "en": "I'm not that kind to just anyone."
+ },
+ "s574:79": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s574:80": {
+  "src": "6b9bed7114",
+  "en": "The truth is, I want to get rid of everything that makes you suffer, {c23.k27}."
+ },
+ "s574:81": {
+  "src": "4fa3aa5a6d",
+  "en": "If there's anything that I can do..."
+ },
+ "s574:82": {
+  "src": "01c7b60f96",
+  "en": "...You don't have to brood over it that much. Thank you."
+ },
+ "s574:83": {
+  "src": "b68a277e30",
+  "en": "I'm not a person who's worth having you think of me like that, though."
+ },
+ "s574:84": {
+  "src": "77be100941",
+  "en": "{c23.k27}!"
+ },
+ "s574:85": {
+  "src": "b1437977ec",
+  "en": "Sorry, sorry. Don't be angry."
+ },
+ "s574:86": {
+  "src": "4d1511effb",
+  "en": "But I'm happy. That's really true."
+ },
+ "s574:87": {
+  "src": "92710f954c",
+  "en": "You're right... If I could get rid of everything that makes you suffer, too..."
+ },
+ "s574:88": {
+  "src": "b83202c92b",
+  "en": "I wish that I had that kind of power."
+ },
+ "s574:89": {
+  "src": "4405f3e340",
+  "en": "I really do wish... that there were something I could do."
+ },
+ "s574:90": {
+  "src": "73c7c2d801",
+  "en": "Thank you... I'm happy that you feel that way."
+ },
+ "s574:91": {
+  "src": "d4135c1aa7",
+  "en": "{c18}The truth is, maybe I wanted to tell someone."
+ },
+ "s574:92": {
+  "src": "145070e780",
+  "en": "That I'm sick of it, that what's impossible is impossible. That I want to run away."
+ },
+ "s574:93": {
+  "src": "1235d43af2",
+  "en": "And I'm a grown man. Funny, isn't it?"
+ },
+ "s574:94": {
+  "src": "63ac6fbfca",
+  "en": "No. It isn't funny at all."
+ },
+ "s574:95": {
+  "src": "960e3b420b",
+  "en": "It's okay, you don't have to force yourself."
+ },
+ "s574:96": {
+  "src": "b46b49928e",
+  "en": "I don't know what's making you suffer, {c23.k27}, but..."
+ },
+ "s574:97": {
+  "src": "ad4c1fcd3e",
+  "en": "if it's something that makes {c23.k27} feel this bad--"
+ },
+ "s574:98": {
+  "src": "a78f7f5dea",
+  "en": "I'm sure that it must really hurt."
+ },
+ "s574:99": {
+  "src": "577f08419f",
+  "en": "So I'm glad... that you told me, that you didn't hide your suffering."
+ },
+ "s574:100": {
+  "src": "1ee18d888d",
+  "en": "I see... Thank you."
+ },
+ "s574:101": {
+  "src": "f46e9c59dd",
+  "en": "I do know what I have to do. I really do..."
+ },
+ "s574:102": {
+  "src": "b042d0ead8",
+  "en": "They say that the {w480} are there to protect the {w479}, but..."
+ },
+ "s574:103": {
+  "src": "21bf1987a4",
+  "en": "you know, I want to protect you, too."
+ },
+ "s574:104": {
+  "src": "30c204188c",
+  "en": "Of course I do."
+ },
+ "s574:105": {
+  "src": "6acf2f48e2",
+  "en": "Even if I thought right now that I had to go to the moon, whatever it took..."
+ },
+ "s574:106": {
+  "src": "bbe79c6166",
+  "en": "a place like that is out of my reach."
+ },
+ "s574:107": {
+  "src": "7895382acf",
+  "en": "It's the same for you, right?"
+ },
+ "s574:108": {
+  "src": "0fe393f02e",
+  "en": "It may be impossible to go to the moon, but..."
+ },
+ "s574:109": {
+  "src": "a55fe3195e",
+  "en": "if there's something that you really can't give up on, and you just can't do it..."
+ },
+ "s574:110": {
+  "src": "7f8fa38ed8",
+  "en": "you have to live on, carrying it with you forever."
+ },
+ "s574:111": {
+  "src": "a8c26b534c",
+  "en": "You're right... The truth is, giving up is pretty hard, too."
+ },
+ "s574:112": {
+  "src": "9830cedfdc",
+  "en": "Even to give up, you have to decide on the end of it yourself."
+ },
+ "s574:113": {
+  "src": "a8ccfeaf22",
+  "en": "I... may not be able to do that."
+ },
+ "s574:114": {
+  "src": "d339098254",
+  "en": "I can't give up, so I just remember it again and again, and gaze at it."
+ },
+ "s574:115": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s574:116": {
+  "src": "0848a1c23c",
+  "en": "Sorry. You went out of your way for me, and I've made it gloomy..."
+ },
+ "s574:117": {
+  "src": "e6da78ee3a",
+  "en": "I'm sure... that I can go back to the usual me tomorrow."
+ },
+ "s574:118": {
+  "src": "9b6daa3b4a",
+  "en": "So you'd better rest for today. ...Okay?"
+ },
+ "s574:119": {
+  "src": "1825d43fec",
+  "en": "You're... right. Good night, {c23.k27}."
+ },
+ "s574:120": {
+  "src": "f937838422",
+  "en": "You'd go, even to the moon?"
+ },
+ "s574:121": {
+  "src": "07e008b537",
+  "en": "Yes. If I had to go there, whatever it took."
+ },
+ "s574:122": {
+  "src": "38e8269f2b",
+  "en": "I'm sure that I couldn't give up looking for a way."
+ },
+ "s574:123": {
+  "src": "1c9c88c14f",
+  "en": "I-I see... You're amazing."
+ },
+ "s574:124": {
+  "src": "6db20db6d0",
+  "en": "Isn't it the same for you, {c23.k27}?"
+ },
+ "s574:125": {
+  "src": "4d4b842032",
+  "en": "If it's something that you really want to do, whatever it takes,"
+ },
+ "s574:126": {
+  "src": "c40cb1e161",
+  "en": "don't you find that you can't give up?"
+ },
+ "s574:127": {
+  "src": "a01d59ee7c",
+  "en": "Me...? I wonder."
+ },
+ "s574:128": {
+  "src": "994ac6039a",
+  "en": "Giving up is the one thing that I think I'm used to..."
+ },
+ "s574:129": {
+  "src": "dd6e6d8c30",
+  "en": "But if I could have a wish as strong as yours..."
+ },
+ "s574:130": {
+  "src": "51c9357e52",
+  "en": "maybe a time will come when I can't give up, either."
+ },
+ "s574:131": {
+  "src": "73bab6b367",
+  "en": "Whaat?! {c23.k21}, you're not serious, are you?"
+ },
+ "s574:132": {
+  "src": "cd60c8252e",
+  "en": "No, no, no way. What do you take me for? Of course it's impossible."
+ },
+ "s574:133": {
+  "src": "81582c13fc",
+  "en": "You're a wizard, {c23.k27}."
+ },
+ "s574:134": {
+  "src": "e07e488ba4",
+  "en": "Huh? I'm... a \"wizard\"?"
+ },
+ "s574:135": {
+  "src": "d43788becc",
+  "en": "Yes, {c23.k27}, you're a wizard."
+ },
+ "s574:136": {
+  "src": "7bd30b6a3f",
+  "en": "You know little spells that no one notices, and spells that make people happy."
+ },
+ "s574:137": {
+  "src": "738e5d3c8e",
+  "en": "You're like a kind wizard, so I feel as if you could do it."
+ },
+ "s574:138": {
+  "src": "f11859339b",
+  "en": "Haha... You think far too much of me."
+ },
+ "s574:139": {
+  "src": "e3b9ab71d5",
+  "en": "But I guess I'm happy. That you think of me like that."
+ },
+ "s574:140": {
+  "src": "ba082b304c",
+  "en": "Maybe the day will come when I can reach that moon, too."
+ },
+ "s574:141": {
+  "src": "fdb5957bae",
+  "en": "{c18}Even if I can't reach it, I can't help stretching out my hand... {c19}"
+ },
+ "s574:142": {
+  "src": "aea01fd0fb",
+  "en": "A-Ahahaha... I'm saying strange things, too, aren't I?"
+ },
+ "s574:143": {
+  "src": "471b751c7d",
+  "en": "Maybe it's because the moon's so bright."
+ },
+ "s574:144": {
+  "src": "d4cdef6dae",
+  "en": "We have to get up early tomorrow, too. You'd better sleep now."
+ },
+ "s574:145": {
+  "src": "d8b776ffc4",
+  "en": "Yes... You may be right. Good night, {c23.k27}."
+ },
+ "s574:146": {
+  "src": "36ba0b12b7",
+  "en": "Good night, {c23.k21}."
+ },
+ "s574:147": {
+  "src": "47689084d4",
+  "en": "Um, {c23.k27}. For keeping you when it's so late, I'm..."
+ },
+ "s574:148": {
+  "src": "c14f504de7",
+  "en": "... Thank you. I'm glad that I could tell you."
+ },
+ "s574:149": {
+  "src": "3c715bfa6d",
+  "en": "Huh? What's the matter, {c23.k21}?"
+ },
+ "s574:150": {
+  "src": "3fe15b3f60",
+  "en": "(Huh? He really does seem like the same {c23.k27} as always...)"
+ },
+ "s574:151": {
+  "src": "0e94e6aacb",
+  "en": "(Was it only my imagination?)"
+ },
+ "s574:152": {
+  "src": "090e39c7b7",
+  "en": "I'm sorry. It's nothing."
+ }
+}

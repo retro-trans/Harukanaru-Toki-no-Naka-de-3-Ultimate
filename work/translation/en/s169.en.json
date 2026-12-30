@@ -1,0 +1,234 @@
+{
+ "s169:0": {
+  "src": "c8bce5628c",
+  "en": "What's happening at {w81}?"
+ },
+ "s169:1": {
+  "src": "aa96f148bd",
+  "en": "What's happening at the {w77}?"
+ },
+ "s169:2": {
+  "src": "828d5d02e3",
+  "en": "What's happening at the {w74}?"
+ },
+ "s169:3": {
+  "src": "ecdf46f75c",
+  "en": "But I already know, so maybe I don't have to ask."
+ },
+ "s169:4": {
+  "src": "c8bce5628c",
+  "en": "What's happening at {w81}?"
+ },
+ "s169:5": {
+  "src": "aa96f148bd",
+  "en": "What's happening at the {w77}?"
+ },
+ "s169:6": {
+  "src": "828d5d02e3",
+  "en": "What's happening at the {w74}?"
+ },
+ "s169:7": {
+  "src": "1c9dfdef22",
+  "en": "Mother, I'm home!"
+ },
+ "s169:8": {
+  "src": "b7e16a2789",
+  "en": "I'm home, Mother."
+ },
+ "s169:9": {
+  "src": "f72925cbf5",
+  "en": "Oh, Kagetoki, Saku. Welcome home."
+ },
+ "s169:10": {
+  "src": "508169ffdc",
+  "en": "I've heard tales of all that you two have done."
+ },
+ "s169:11": {
+  "src": "2a3e13d55b",
+  "en": "I'm so very glad that you've come back safely..."
+ },
+ "s169:12": {
+  "src": "66d5b8421b",
+  "en": "And... who are all these people?"
+ },
+ "s169:13": {
+  "src": "c2cc4132c8",
+  "en": "Huh...? Oh, right."
+ },
+ "s169:14": {
+  "src": "69d25ca0db",
+  "en": "I never properly introduced them, did I? They're our friends."
+ },
+ "s169:15": {
+  "src": "8b1409fba1",
+  "en": "Nice to meet you. My name is {c21} {c20}."
+ },
+ "s169:16": {
+  "src": "456c7e2bb6",
+  "en": "I'm sorry to drop in on you so suddenly."
+ },
+ "s169:17": {
+  "src": "64e04375f1",
+  "en": "Not at all. Thank you for all that you do for Kagetoki and Saku."
+ },
+ "s169:18": {
+  "src": "361e50e783",
+  "en": "Now, now, please come in."
+ },
+ "s169:19": {
+  "src": "a3e2d87292",
+  "en": "Mother, I'd like to have everyone stay with us for a while."
+ },
+ "s169:20": {
+  "src": "12a1b45db9",
+  "en": "Would that be all right?"
+ },
+ "s169:21": {
+  "src": "8a0ba0d4bb",
+  "en": "Yes, of course. They're your guests, after all."
+ },
+ "s169:22": {
+  "src": "a31da6b997",
+  "en": "While you're here, please think of this as your own home, and make yourselves comfortable."
+ },
+ "s169:23": {
+  "src": "29162a7b71",
+  "en": "Thank you very much."
+ },
+ "s169:24": {
+  "src": "242cdfabf2",
+  "en": "We'd feel bad if we only imposed on you."
+ },
+ "s169:25": {
+  "src": "2ab0ccb9b5",
+  "en": "If there's anything that we can help with, please just tell us."
+ },
+ "s169:26": {
+  "src": "2f9c3c9742",
+  "en": "Then we'll take you up on that. {c23.k26}'s cooking is out of this world, you know."
+ },
+ "s169:27": {
+  "src": "c201e1d32b",
+  "en": "My, Kagetoki... Isn't that rude to a guest?"
+ },
+ "s169:28": {
+  "src": "921d871cf6",
+  "en": "Mother, if you treat them too much like guests, they won't feel at ease."
+ },
+ "s169:29": {
+  "src": "18a09b0490",
+  "en": "So, about what we do now..."
+ },
+ "s169:30": {
+  "src": "3c9ecc6036",
+  "en": "You've only just arrived, and you're going out again already?"
+ },
+ "s169:31": {
+  "src": "de887ac407",
+  "en": "We came to protect {w47} from {w30}."
+ },
+ "s169:32": {
+  "src": "bb7ebf9d90",
+  "en": "Oh, my... From {w30}..."
+ },
+ "s169:33": {
+  "src": "d2caf90d49",
+  "en": "Um... Mother. Has anything strange been happening here in {w47}?"
+ },
+ "s169:34": {
+  "src": "1781b15692",
+  "en": "Has anything strange been happening in {w47}, you ask...?"
+ },
+ "s169:35": {
+  "src": "c41d1695a9",
+  "en": "...Now that you mention it, there have been rumors of mysterious things lately."
+ },
+ "s169:36": {
+  "src": "f0437766db",
+  "en": "Where would that be?"
+ },
+ "s169:37": {
+  "src": "a3416ca32d",
+  "en": "I believe it was... {w81}, and the {w77}. Oh, yes, and there were rumors about the {w74}, too."
+ },
+ "s169:38": {
+  "src": "fc3612cb9a",
+  "en": "I'll ask what's happening there."
+ },
+ "s169:39": {
+  "src": "98f6a2a4c4",
+  "en": "I'm afraid that I don't know the details, either..."
+ },
+ "s169:40": {
+  "src": "98894b4f07",
+  "en": "But they say that a number of people have fallen ill and collapsed as they passed by there."
+ },
+ "s169:41": {
+  "src": "b9ad36280f",
+  "en": "Rumor has it that something eerie is reflected in the water..."
+ },
+ "s169:42": {
+  "src": "57a2d64e1e",
+  "en": "I haven't heard just what it is that's reflected... I'm sorry."
+ },
+ "s169:43": {
+  "src": "e22d3968bf",
+  "en": "They say that many flames can be seen there every night, but they vanish when anyone comes near."
+ },
+ "s169:44": {
+  "src": "a383005fa8",
+  "en": "And there was no sign that people had gathered there, either..."
+ },
+ "s169:45": {
+  "src": "b5c81806b1",
+  "en": "I see. Thank you very much for telling us so much."
+ },
+ "s169:46": {
+  "src": "3f48ed950c",
+  "en": "I'm glad if I was of help."
+ },
+ "s169:47": {
+  "src": "a141e9cc84",
+  "en": "Kagetoki, to think that you would bring such a nice young lady home..."
+ },
+ "s169:48": {
+  "src": "b836423c23",
+  "en": "It pays to live a long life. Your mother is so happy."
+ },
+ "s169:49": {
+  "src": "29bb4a3f45",
+  "en": "Huh? Whaaat? U-Um, Mother..."
+ },
+ "s169:50": {
+  "src": "4363b4a8fd",
+  "en": "Really, Mother. She's my friend. Don't say strange things."
+ },
+ "s169:51": {
+  "src": "b9e29a9c64",
+  "en": "Yes, yes, I understand."
+ },
+ "s169:52": {
+  "src": "f9e1577610",
+  "en": "Well, we've got our information, so let's get going and look into it."
+ },
+ "s169:53": {
+  "src": "08da61b5a3",
+  "en": "You're right. If there are apparitions, we'd better deal with them quickly."
+ },
+ "s169:54": {
+  "src": "6ef991cb50",
+  "en": "The places we have to look into here in {w47} are-- {w81},"
+ },
+ "s169:55": {
+  "src": "1186c39593",
+  "en": "the {w77},"
+ },
+ "s169:56": {
+  "src": "ea91de68fd",
+  "en": "and the {w74}. Those three."
+ },
+ "s169:57": {
+  "src": "fc3612cb9a",
+  "en": "I'll ask what's happening there."
+ }
+}

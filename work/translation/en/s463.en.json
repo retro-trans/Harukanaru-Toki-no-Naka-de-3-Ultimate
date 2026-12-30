@@ -1,0 +1,642 @@
+{
+ "s463:0": {
+  "src": "bff2f70944",
+  "en": "I really am worried. I can't leave her alone."
+ },
+ "s463:1": {
+  "src": "34db33a1e6",
+  "en": "It'd be better to leave her alone for now."
+ },
+ "s463:2": {
+  "src": "aae9a6bff2",
+  "en": "You don't have to talk. But I can't leave you alone."
+ },
+ "s463:3": {
+  "src": "7561117209",
+  "en": "Maybe I'm meddling, but isn't there something that I can do?"
+ },
+ "s463:4": {
+  "src": "a043195ca1",
+  "en": "So you loved {w25}..."
+ },
+ "s463:5": {
+  "src": "5d28635404",
+  "en": "It's not strange at all."
+ },
+ "s463:6": {
+  "src": "d115dbc8ec",
+  "en": "Do you want to stop being the {w478}?"
+ },
+ "s463:7": {
+  "src": "5d28635404",
+  "en": "It's not strange at all."
+ },
+ "s463:8": {
+  "src": "d115dbc8ec",
+  "en": "Do you want to stop being the {w478}?"
+ },
+ "s463:9": {
+  "src": "ad3af5dee0",
+  "en": "Then... why do you have to freeze your feelings?"
+ },
+ "s463:10": {
+  "src": "6559d27286",
+  "en": "You don't have to freeze... the feeling of loving someone."
+ },
+ "s463:11": {
+  "src": "f346cb8c12",
+  "en": "I'm on your side, {c23.k30}. Let's look for {w25}."
+ },
+ "s463:12": {
+  "src": "e772a77676",
+  "en": "But isn't it... better to forget?"
+ },
+ "s463:13": {
+  "src": "71020beaee",
+  "en": "... Haah..."
+ },
+ "s463:14": {
+  "src": "363278c710",
+  "en": "...? {c23.k30}... What's the matter? You're sighing."
+ },
+ "s463:15": {
+  "src": "f8f59368b7",
+  "en": "Oh... Were you watching?"
+ },
+ "s463:16": {
+  "src": "6b3d26079f",
+  "en": "It's just... a little something. I feel like being alone right now..."
+ },
+ "s463:17": {
+  "src": "d10b7a712e",
+  "en": "You want to be alone...?"
+ },
+ "s463:18": {
+  "src": "dd3fa3bceb",
+  "en": "I'm sorry. I'll be back soon, so for now... please..."
+ },
+ "s463:19": {
+  "src": "741b2bec23",
+  "en": "Oh... {c23.k30}? She said that she wants to be alone, but..."
+ },
+ "s463:20": {
+  "src": "ed505d311c",
+  "en": "Sorry about that. {c23.k30} can be difficult, too, you see."
+ },
+ "s463:21": {
+  "src": "cf9100debc",
+  "en": "I'm sorry. I kept you waiting."
+ },
+ "s463:22": {
+  "src": "2a740a527d",
+  "en": "Are you all right now?"
+ },
+ "s463:23": {
+  "src": "2fe02a0a92",
+  "en": "Yes. To make up for keeping you waiting, I'll..."
+ },
+ "s463:24": {
+  "src": "5f59b6fe3d",
+  "en": "Let me see, it's the day of the eastern market, so I'll treat you to something."
+ },
+ "s463:25": {
+  "src": "debf158a38",
+  "en": "Really?! Yay!"
+ },
+ "s463:26": {
+  "src": "debf6e0482",
+  "en": "Hehe."
+ },
+ "s463:27": {
+  "src": "7775139e8c",
+  "en": "I'm going to go and check on {c23.k30}. I'll be right back, so wait here, everyone."
+ },
+ "s463:28": {
+  "src": "b0c6a52b6e",
+  "en": "Oh, {c23.k21}!"
+ },
+ "s463:29": {
+  "src": "ad4f34ca1f",
+  "en": "{c23.k31}, could you not go after her?"
+ },
+ "s463:30": {
+  "src": "0decfd0b8b",
+  "en": "I'd like you to leave the two of them alone for now..."
+ },
+ "s463:31": {
+  "src": "9d3d638059",
+  "en": "{c23.k30}, so here you are."
+ },
+ "s463:32": {
+  "src": "f22074d5af",
+  "en": "...I'm sorry. You must have something that you want to ask me."
+ },
+ "s463:33": {
+  "src": "0a834f7f26",
+  "en": "But... I don't think that I can talk about it. I don't have that much to spare, either..."
+ },
+ "s463:34": {
+  "src": "185f0d9463",
+  "en": "(She told me flat out that she can't talk about it... What should I do...?)"
+ },
+ "s463:35": {
+  "src": "2e9500a563",
+  "en": "It's selfish of me, but can't I?"
+ },
+ "s463:36": {
+  "src": "afa2d5da2c",
+  "en": "{c23.k21}... You really are..."
+ },
+ "s463:37": {
+  "src": "2c63e19091",
+  "en": "There's no helping it, is there? With you, or with me..."
+ },
+ "s463:38": {
+  "src": "9f71d17f25",
+  "en": "I'm the one who's being selfish, so I can't blame you for it."
+ },
+ "s463:39": {
+  "src": "4488edd2c7",
+  "en": "...You really do meddle, don't you?"
+ },
+ "s463:40": {
+  "src": "8e2070abcd",
+  "en": "But there's no helping it. I'm the one who's making you worry like that."
+ },
+ "s463:41": {
+  "src": "676898b9d5",
+  "en": "Then will you tell me--?"
+ },
+ "s463:42": {
+  "src": "8e10352ced",
+  "en": "I'm sorry, I don't mean to talk about it."
+ },
+ "s463:43": {
+  "src": "352e5374bf",
+  "en": "I can't... Not now... at least."
+ },
+ "s463:44": {
+  "src": "842b773884",
+  "en": "({c23.k30} said herself that she can't bring herself to talk about it, and it's just as she says...)"
+ },
+ "s463:45": {
+  "src": "31b09e270e",
+  "en": "Then I'll wait. Until you feel like talking to me, {c23.k30}."
+ },
+ "s463:46": {
+  "src": "569cadd680",
+  "en": "Even though I may never feel like it, however long you wait?"
+ },
+ "s463:47": {
+  "src": "ad53680082",
+  "en": "Even so, I don't mind. I only want to be by your side now, {c23.k30}."
+ },
+ "s463:48": {
+  "src": "2784916764",
+  "en": "{c18}..."
+ },
+ "s463:49": {
+  "src": "c941c2c0c7",
+  "en": "(It's so quiet... I can almost hear the ripples on the water...)"
+ },
+ "s463:50": {
+  "src": "c69c44aee3",
+  "en": "...This {w59} has deep ties to {w473}."
+ },
+ "s463:51": {
+  "src": "4dcfdaed5d",
+  "en": "A sacred spring that never runs dry, with the protection of {w473}..."
+ },
+ "s463:52": {
+  "src": "ef3132e51b",
+  "en": "It was at this {w59}, too, that you offered a dance to {w473}, and called the rain, wasn't it?"
+ },
+ "s463:53": {
+  "src": "ca8a55147d",
+  "en": "Now that you mention it... that did happen."
+ },
+ "s463:54": {
+  "src": "8b103a0867",
+  "en": "They say that it was at this {w59}, too, that {w473} appeared, long ago."
+ },
+ "s463:55": {
+  "src": "085399fd89",
+  "en": "This is a place where the {w479} offers a prayer, and {w473} answers."
+ },
+ "s463:56": {
+  "src": "55cf37790c",
+  "en": "When I look at this spring, I feel... as if {w473} might really appear..."
+ },
+ "s463:57": {
+  "src": "50a76e1a76",
+  "en": "That's what came over me."
+ },
+ "s463:58": {
+  "src": "d194bc1f18",
+  "en": "You mean {w25}, who chose you as the {w479}, {c23.k30}?"
+ },
+ "s463:59": {
+  "src": "0264aaf556",
+  "en": "Yes... You have {c23.k31}, who chose you."
+ },
+ "s463:60": {
+  "src": "506eeac540",
+  "en": "But... I don't have {w25}."
+ },
+ "s463:61": {
+  "src": "e2f819374e",
+  "en": "{w25} isn't here. He disappeared, and yet... I wonder why..."
+ },
+ "s463:62": {
+  "src": "a68f37bb53",
+  "en": "It's strange, isn't it? {w25}, who asked for my power, and entrusted the world of people to me, is gone, and still..."
+ },
+ "s463:63": {
+  "src": "3dbf15b8e8",
+  "en": "I'm the {w478}."
+ },
+ "s463:64": {
+  "src": "9593ec79cb",
+  "en": "{c23.k30}... You think it's strange to be the {w478}..."
+ },
+ "s463:65": {
+  "src": "22ce645531",
+  "en": "... Huh...?"
+ },
+ "s463:66": {
+  "src": "3aa6830036",
+  "en": "...You're right. I've shown you how I am. It's only natural that you'd know."
+ },
+ "s463:67": {
+  "src": "583ec4713b",
+  "en": "You became a {w272} for {w25}'s sake, too, didn't you, {c23.k30}?"
+ },
+ "s463:68": {
+  "src": "9c6bb65944",
+  "en": "Who told you that? ...It doesn't matter who."
+ },
+ "s463:69": {
+  "src": "c1efa8a73a",
+  "en": "{c18}Yes... I became a {w272} so that I wouldn't betray him-- {w25}."
+ },
+ "s463:70": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s463:71": {
+  "src": "65c1059fcd",
+  "en": "--No. I won't stop."
+ },
+ "s463:72": {
+  "src": "0889da35db",
+  "en": "Don't be silly. I would never stop being a {w479}, and leave you behind."
+ },
+ "s463:73": {
+  "src": "f9876affb9",
+  "en": "I'm your counterpart, after all."
+ },
+ "s463:74": {
+  "src": "f1e7786383",
+  "en": "I thought that you would say that."
+ },
+ "s463:75": {
+  "src": "13b8f49c53",
+  "en": "Because you're a straightforward... and pure {w479}... who has the power to go forward."
+ },
+ "s463:76": {
+  "src": "6b2da5c433",
+  "en": "You see, I can't forget him, whatever I do. I can't forget... {w25}..."
+ },
+ "s463:77": {
+  "src": "9648860a8d",
+  "en": "Tell me, if you'd like to. About you and {w25}, {c23.k30}."
+ },
+ "s463:78": {
+  "src": "7b34331a2e",
+  "en": "Yes... It's already been three years since I met... and parted from {w25}."
+ },
+ "s463:79": {
+  "src": "c86ffedf19",
+  "en": "I was truly surprised when he came down from Heaven in the form of a dragon."
+ },
+ "s463:80": {
+  "src": "13d4eaef87",
+  "en": "But I knew right away that he'd come to see me."
+ },
+ "s463:81": {
+  "src": "2e04a336a3",
+  "en": "That we were fated to meet. Right away."
+ },
+ "s463:82": {
+  "src": "4e953f8fc2",
+  "en": "He fell to the earth, lost his dragon form, and took one that looked human."
+ },
+ "s463:83": {
+  "src": "69e181b0a3",
+  "en": "He said that he was losing his power, because the {w475} of {w46} had been defiled."
+ },
+ "s463:84": {
+  "src": "77cefb7ea0",
+  "en": "So he chose the {w478}, and came to ask for help."
+ },
+ "s463:85": {
+  "src": "b69c584636",
+  "en": "What did you do, {c23.k30}? Did you say yes?"
+ },
+ "s463:86": {
+  "src": "7d957c6f52",
+  "en": "Yes... At first, I was bewildered sometimes, too, but--"
+ },
+ "s463:87": {
+  "src": "e4fb149b6d",
+  "en": "I made up my mind to help him."
+ },
+ "s463:88": {
+  "src": "480db22a5b",
+  "en": "He'd lost most of {w473}'s power, and turned into a human. He had no one on his side but the {w479}."
+ },
+ "s463:89": {
+  "src": "be888d4506",
+  "en": "The {w478}-- He had only me."
+ },
+ "s463:90": {
+  "src": "4b679c2ff1",
+  "en": "...No, that's not it. I was drawn to him. To everything about him."
+ },
+ "s463:91": {
+  "src": "0ca900e4e2",
+  "en": "You really loved him, didn't you? {w25}."
+ },
+ "s463:92": {
+  "src": "a2d3e9f84e",
+  "en": "Yes. I even lied, and said that he was a noble who'd come down from the capital--"
+ },
+ "s463:93": {
+  "src": "5c3ea58f00",
+  "en": "and I was allowed to be with him."
+ },
+ "s463:94": {
+  "src": "27bd155d31",
+  "en": "It seems that {c23.k27} knew it was a lie... but he kept quiet for me."
+ },
+ "s463:95": {
+  "src": "5a4481230d",
+  "en": "He and I pledged ourselves as husband and wife... and when we were about to go up to {w46} together--"
+ },
+ "s463:96": {
+  "src": "2438e78d85",
+  "en": "on the very day that we were going to set out for {w46}... {w25} disappeared."
+ },
+ "s463:97": {
+  "src": "32015eed27",
+  "en": "He didn't tell me anything. Just as he'd feared, the {w475} was cut off completely, and he vanished."
+ },
+ "s463:98": {
+  "src": "8f89c03993",
+  "en": "I didn't know what to do."
+ },
+ "s463:99": {
+  "src": "5161b81d1b",
+  "en": "Just when I thought that I could help him, everything disappeared."
+ },
+ "s463:100": {
+  "src": "969eac2530",
+  "en": "There was no morning, and no night... I was always in the dark, and nothing mattered to me."
+ },
+ "s463:101": {
+  "src": "822e27553e",
+  "en": "I think that I was like an empty shell... I did nothing but long for him."
+ },
+ "s463:102": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s463:103": {
+  "src": "38d011e564",
+  "en": "They must have been worried about me. I'd become like the living dead."
+ },
+ "s463:104": {
+  "src": "a2bae0fed8",
+  "en": "My mother started to bring me offers of marriage."
+ },
+ "s463:105": {
+  "src": "8aeecc1fae",
+  "en": "She'd heard from somewhere that he hadn't really been one of the {w352}, but a dragon."
+ },
+ "s463:106": {
+  "src": "482d1bc358",
+  "en": "It's better to forget... soon. They all tell me to forget {w25}, and that I'm the {w479}, too."
+ },
+ "s463:107": {
+  "src": "1589ac326c",
+  "en": "I became a {w272} to get away from my mother's offers."
+ },
+ "s463:108": {
+  "src": "b18e3fbf9f",
+  "en": "{c18}Because I thought that if I became a {w272}... I wouldn't have to betray him."
+ },
+ "s463:109": {
+  "src": "b2837c0908",
+  "en": "So that's what happened..."
+ },
+ "s463:110": {
+  "src": "f49fadf499",
+  "en": "{c19}I did try to forget worldly things a little, as a {w272} should."
+ },
+ "s463:111": {
+  "src": "3d4cd0dec7",
+  "en": "My longing for him only hurt, too, so I tried to freeze my heart."
+ },
+ "s463:112": {
+  "src": "a15b2e49af",
+  "en": "I thought... that I'd frozen it."
+ },
+ "s463:113": {
+  "src": "efda1643fe",
+  "en": "But sometimes... some little thing makes my heart melt."
+ },
+ "s463:114": {
+  "src": "5217848bd5",
+  "en": "I remember him, and I can't think about anything else...!"
+ },
+ "s463:115": {
+  "src": "5c7b774e91",
+  "en": "So for now... please, give me time."
+ },
+ "s463:116": {
+  "src": "547caa5550",
+  "en": "Everyone says that someday... time will make me forget."
+ },
+ "s463:117": {
+  "src": "b4e28108db",
+  "en": "All I can do is wish that it's true."
+ },
+ "s463:118": {
+  "src": "0796e86f6b",
+  "en": "(It's this painful... for {c23.k30}...)"
+ },
+ "s463:119": {
+  "src": "8d6c712011",
+  "en": "(There's no way that I can say anything about it...)"
+ },
+ "s463:120": {
+  "src": "61eb2af0a0",
+  "en": "(I can tell that {c23.k30}'s pushing herself...)"
+ },
+ "s463:121": {
+  "src": "e6998ec14c",
+  "en": "(And yet... isn't there anything that I can do?)"
+ },
+ "s463:122": {
+  "src": "6a806b2bf8",
+  "en": "{c23.k30}, you love {w25} that much..."
+ },
+ "s463:123": {
+  "src": "034f946e15",
+  "en": "You're right. It's just as you say."
+ },
+ "s463:124": {
+  "src": "b9a688003f",
+  "en": "You love him, don't you? If you love him, why not just go on loving him?"
+ },
+ "s463:125": {
+  "src": "97488b3dbf",
+  "en": "You don't have to try to forget someone precious to you."
+ },
+ "s463:126": {
+  "src": "2f30b144b8",
+  "en": "...Why?"
+ },
+ "s463:127": {
+  "src": "5310b14f19",
+  "en": "Why?"
+ },
+ "s463:128": {
+  "src": "0cd2a39b38",
+  "en": "The feeling that you love him is real, isn't it? Then--"
+ },
+ "s463:129": {
+  "src": "14ba26192c",
+  "en": "to forget it... to give up on it, is too sad."
+ },
+ "s463:130": {
+  "src": "082cc62479",
+  "en": "{w10} is here, too, after all."
+ },
+ "s463:131": {
+  "src": "1026ab705f",
+  "en": "{w25} might be somewhere, too."
+ },
+ "s463:132": {
+  "src": "c91a81e451",
+  "en": "Stop it. Don't say that."
+ },
+ "s463:133": {
+  "src": "77d69eadb6",
+  "en": "Don't say it...?"
+ },
+ "s463:134": {
+  "src": "005ee5f766",
+  "en": "I want to help you, {c23.k30}."
+ },
+ "s463:135": {
+  "src": "8457fcc057",
+  "en": "--Don't say it as if it were so easy!"
+ },
+ "s463:136": {
+  "src": "153a232d8b",
+  "en": "You don't understand. When someone precious to you disappears..."
+ },
+ "s463:137": {
+  "src": "5f895ce0f3",
+  "en": "and you don't even know what happened, and all you can do is wait. What that's like!"
+ },
+ "s463:138": {
+  "src": "9e233f4e41",
+  "en": "{c23.k30}..."
+ },
+ "s463:139": {
+  "src": "8d6173397c",
+  "en": "If I could do something... if there were anything that I could do, I wouldn't give up, either!"
+ },
+ "s463:140": {
+  "src": "e03e9c0185",
+  "en": "But he isn't here anymore-- he isn't in this world."
+ },
+ "s463:141": {
+  "src": "649f44defa",
+  "en": "It's ironic... I know because I'm the {w478}. ...{w25} hasn't been born."
+ },
+ "s463:142": {
+  "src": "8246ff8a9c",
+  "en": "To the ends of the earth... and across the sea... However far I search--"
+ },
+ "s463:143": {
+  "src": "f5a1138f64",
+  "en": "he isn't there!"
+ },
+ "s463:144": {
+  "src": "e8e96180ab",
+  "en": "So... So... I'll freeze my feelings for him."
+ },
+ "s463:145": {
+  "src": "7e71bc98fb",
+  "en": "{c23.k30}..."
+ },
+ "s463:146": {
+  "src": "aa29096e81",
+  "en": "...I'm sorry. I'm taking it out on you..."
+ },
+ "s463:147": {
+  "src": "723a91d3d2",
+  "en": "It's not your fault, and it can't be helped."
+ },
+ "s463:148": {
+  "src": "f46cd631ac",
+  "en": "...I'm no good. To lose control of myself in front of you like this..."
+ },
+ "s463:149": {
+  "src": "12a2042dc8",
+  "en": "I'm sure... that I can't be calm again."
+ },
+ "s463:150": {
+  "src": "1726c3e33e",
+  "en": "If I'm with you any longer... I'll only make you feel worse..."
+ },
+ "s463:151": {
+  "src": "a07e9ffad7",
+  "en": "I'm sorry--"
+ },
+ "s463:152": {
+  "src": "863588f5ca",
+  "en": "{c23.k30}!!"
+ },
+ "s463:153": {
+  "src": "24137c4405",
+  "en": "{c23.k30} never looked back."
+ },
+ "s463:154": {
+  "src": "b5d5fa97ec",
+  "en": "And I couldn't go after {c23.k30}."
+ },
+ "s463:155": {
+  "src": "737b0f1f0e",
+  "en": "{c23.k30}'s sorrow was so deep... that I had no words for her."
+ },
+ "s463:156": {
+  "src": "c363d95d30",
+  "en": "After that, {c23.k30} never came back."
+ },
+ "s463:157": {
+  "src": "6d373d177c",
+  "en": "We all searched everywhere in {w46} together... but we couldn't find out where Saku was."
+ },
+ "s463:158": {
+  "src": "8a0fe1edc9",
+  "en": "It was hard that {c23.k30} was gone... but we decided to go on with our search for the {w244}."
+ },
+ "s463:159": {
+  "src": "207938f7a8",
+  "en": "Because we couldn't just leave a plot to throw {w46} into chaos."
+ }
+}

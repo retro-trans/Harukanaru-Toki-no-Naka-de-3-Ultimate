@@ -1,0 +1,314 @@
+{
+ "s042:0": {
+  "src": "500dee3790",
+  "en": "Um... I'm probably okay."
+ },
+ "s042:1": {
+  "src": "6538816e31",
+  "en": "Of course. Watch and be amazed."
+ },
+ "s042:2": {
+  "src": "3179a2c259",
+  "en": "Yes, I trained properly, so I'll be fine."
+ },
+ "s042:3": {
+  "src": "524d06f220",
+  "en": "(Oh right, an {w30} shows up here!)"
+ },
+ "s042:4": {
+  "src": "606adf5216",
+  "en": "(Wasn't someone going to show up?)"
+ },
+ "s042:5": {
+  "src": "7900dad704",
+  "en": "That's amazing. I'll do my best, too."
+ },
+ "s042:6": {
+  "src": "31a091e963",
+  "en": "Maybe it's not enough to just polish my sword skills..."
+ },
+ "s042:7": {
+  "src": "137e8a516f",
+  "en": "Oh well. They're them, and I'm me."
+ },
+ "s042:8": {
+  "src": "d8657c7884",
+  "en": "If you've come to {w59}, you must be ready to show {c23.k23} {c29.k436}."
+ },
+ "s042:9": {
+  "src": "345fad88f2",
+  "en": "Ugh... When you put it like that, I'm not so sure..."
+ },
+ "s042:10": {
+  "src": "06a426e941",
+  "en": "You have not yet mastered {c29.k436}. You need more training."
+ },
+ "s042:11": {
+  "src": "1ae7715b44",
+  "en": "Oh no! That's right."
+ },
+ "s042:12": {
+  "src": "6ffb8f0c3e",
+  "en": "I have to use {w473}'s power and really learn {c29.k436}."
+ },
+ "s042:13": {
+  "src": "6ff2645f53",
+  "en": "Everyone, I've brought {c23.k23}."
+ },
+ "s042:14": {
+  "src": "fc9e89d5af",
+  "en": "{c23.k29}...?!"
+ },
+ "s042:15": {
+  "src": "b9c01e9881",
+  "en": "It has been far too long, {c23.k29}."
+ },
+ "s042:16": {
+  "src": "d010b4caf6",
+  "en": "...You seem to be in {w282}."
+ },
+ "s042:17": {
+  "src": "c4ee6346da",
+  "en": "Yes. And you have not changed either, {c23.k29}."
+ },
+ "s042:18": {
+  "src": "e31de78033",
+  "en": "But... why are you here with these people, Sensei?"
+ },
+ "s042:19": {
+  "src": "767e7c831f",
+  "en": "{c23.k29} is my sword teacher, too."
+ },
+ "s042:20": {
+  "src": "15dc557648",
+  "en": "I knew you didn't give up easily, but I never thought you'd go as far as studying under {c23.k29}..."
+ },
+ "s042:21": {
+  "src": "e5c6e73d65",
+  "en": "After all that, can you use that technique now?"
+ },
+ "s042:22": {
+  "src": "e685a9f643",
+  "en": "Well..."
+ },
+ "s042:23": {
+  "src": "8f71896ce1",
+  "en": "Do not be afraid. Believe in yourself."
+ },
+ "s042:24": {
+  "src": "d3d04533c6",
+  "en": "If you can't do it even after he's taught you, there's no hope for you."
+ },
+ "s042:25": {
+  "src": "e8ee20bf70",
+  "en": "Do not give in to emotion. Cast aside your doubt, and the way will open."
+ },
+ "s042:26": {
+  "src": "f103ff65c9",
+  "en": "(That's right... I'll never be able to do it if my heart isn't calm.)"
+ },
+ "s042:27": {
+  "src": "2faff947f6",
+  "en": "(I have to calm down now. Calm down...)"
+ },
+ "s042:28": {
+  "src": "5e7cb21795",
+  "en": "Enough talk. Hurry up and show me."
+ },
+ "s042:29": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s042:30": {
+  "src": "3bef83f928",
+  "en": "...Fine. I'll use {c29.k436} and show him."
+ },
+ "s042:31": {
+  "src": "2ea6253ea7",
+  "en": "I know that. Show me what your training has done for you."
+ },
+ "s042:32": {
+  "src": "f51e938fb0",
+  "en": "(That's right. I can do it if I show what I've practiced...)"
+ },
+ "s042:33": {
+  "src": "5fd55b6a9e",
+  "en": "(Everyone has helped me get this far.)"
+ },
+ "s042:34": {
+  "src": "68159b3b12",
+  "en": "(I have to do it right, for everyone who's been cheering me on.)"
+ },
+ "s042:35": {
+  "src": "5f495ec63b",
+  "en": "--So that is... the sword technique she learned from the {w379}!"
+ },
+ "s042:36": {
+  "src": "fbfd46852d",
+  "en": "Amazing, amazing! I couldn't take my eyes off it!"
+ },
+ "s042:37": {
+  "src": "136b3ffde4",
+  "en": "You really did master a technique like that. I'm surprised."
+ },
+ "s042:38": {
+  "src": "1c68a43080",
+  "en": "Well done."
+ },
+ "s042:39": {
+  "src": "ff6526f816",
+  "en": "It's all thanks to you, Sensei."
+ },
+ "s042:40": {
+  "src": "fe0609835b",
+  "en": "So it wasn't just talk."
+ },
+ "s042:41": {
+  "src": "f8e3e832c8",
+  "en": "I'm impressed that you've learned this much."
+ },
+ "s042:42": {
+  "src": "79c6059a95",
+  "en": "Amazing! You're amazing, my {w479}."
+ },
+ "s042:43": {
+  "src": "5a1fa60511",
+  "en": "To learn a secret technique in so short a time. That's the {w477} for you."
+ },
+ "s042:44": {
+  "src": "7e29d37076",
+  "en": "Now you'll accept me, won't you?"
+ },
+ "s042:45": {
+  "src": "b88d7162c4",
+  "en": "Of course. I keep my word."
+ },
+ "s042:46": {
+  "src": "31777eb9cc",
+  "en": "And also... I'm sorry for deciding that you couldn't fight."
+ },
+ "s042:47": {
+  "src": "eda356bc47",
+  "en": "...Hm..."
+ },
+ "s042:48": {
+  "src": "a1cd0f7e4f",
+  "en": "(Oh, right. I think this is where...)"
+ },
+ "s042:49": {
+  "src": "cba405f135",
+  "en": "{c23.k21}! You can handle {w30} like this, can't you?!"
+ },
+ "s042:50": {
+  "src": "083bd3dcc4",
+  "en": "Huh, what? What's wrong, {c23.k23}? {c23.k29}...?"
+ },
+ "s042:51": {
+  "src": "0b440af087",
+  "en": "Fshhhhh..."
+ },
+ "s042:52": {
+  "src": "b82043170c",
+  "en": "Whoa! {w30}?!"
+ },
+ "s042:53": {
+  "src": "25839871a8",
+  "en": "Don't just stand there. We'll take care of these {w30} in no time."
+ },
+ "s042:54": {
+  "src": "9abd0d737b",
+  "en": "Well, that was a surprise."
+ },
+ "s042:55": {
+  "src": "bc60b89a9f",
+  "en": "I never expected {w30} to turn up in a place like this."
+ },
+ "s042:56": {
+  "src": "f797852bf9",
+  "en": "Because the {w244} are using {w30}, even {w59} has been touched by defilement."
+ },
+ "s042:57": {
+  "src": "2a67fe78db",
+  "en": "You did well to sense the {w30}."
+ },
+ "s042:58": {
+  "src": "fb1af0202c",
+  "en": "It seems technique isn't the only thing you learned from Sensei."
+ },
+ "s042:59": {
+  "src": "d4deaff40a",
+  "en": "Y-Yes..."
+ },
+ "s042:60": {
+  "src": "2f0582bcbf",
+  "en": "(It's only because I already knew.)"
+ },
+ "s042:61": {
+  "src": "0181921fc3",
+  "en": "Even so, that your body answered was your own strength."
+ },
+ "s042:62": {
+  "src": "b8a32bd8e2",
+  "en": "Oh, right. Thank you very much."
+ },
+ "s042:63": {
+  "src": "50e3fe9612",
+  "en": "(Huh...? Did I just say that out loud?)"
+ },
+ "s042:64": {
+  "src": "9c2188a3f5",
+  "en": "(Or... did {c23.k29} read my mind...?)"
+ },
+ "s042:65": {
+  "src": "75017d2798",
+  "en": "(No, that can't be.)"
+ },
+ "s042:66": {
+  "src": "beddcd9f16",
+  "en": "It seems you can use a sword a little now, but you're not alert enough."
+ },
+ "s042:67": {
+  "src": "72c8274332",
+  "en": "If you don't improve your skills, there's no telling what will happen to you in battle."
+ },
+ "s042:68": {
+  "src": "2ada9b9310",
+  "en": "{c23.k23} and {c23.k29} had both noticed the {w30} and were ready..."
+ },
+ "s042:69": {
+  "src": "8cd88f38cd",
+  "en": "How reassuring."
+ },
+ "s042:70": {
+  "src": "bbf9b20cf8",
+  "en": "I can see why you've grown so strong so quickly."
+ },
+ "s042:71": {
+  "src": "1f9ebc58d3",
+  "en": "Please don't take it all on yourself."
+ },
+ "s042:72": {
+  "src": "945072e881",
+  "en": "You have the {w480}, Senpai. You're not fighting alone, are you?"
+ },
+ "s042:73": {
+  "src": "f09c54c8d3",
+  "en": "Thank you... {c23.k26}."
+ },
+ "s042:74": {
+  "src": "7bc634716e",
+  "en": "Yes, {c23.k21}. The {w480} are here to help the {w479}."
+ },
+ "s042:75": {
+  "src": "96b7bb16b8",
+  "en": "Well, the {w30} are gone, so all's well that ends well, right? What a relief."
+ },
+ "s042:76": {
+  "src": "aeabfa5a5f",
+  "en": "How can you let {w30} like this beat you?!"
+ },
+ "s042:77": {
+  "src": "1f39779ffa",
+  "en": "Right. I'll fight them again!"
+ }
+}

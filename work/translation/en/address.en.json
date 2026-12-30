@@ -1,0 +1,1695 @@
+{
+ "w1452:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1453:0": {
+  "src": "41eb84d54b",
+  "en": "Masaomi"
+ },
+ "w1454:0": {
+  "src": "3b284377db",
+  "en": "Kurou"
+ },
+ "w1455:0": {
+  "src": "e98b7a7a30",
+  "en": "{w3}"
+ },
+ "w1456:0": {
+  "src": "460759e124",
+  "en": "Benkei"
+ },
+ "w1457:0": {
+  "src": "d912e03fa5",
+  "en": "Yuzuru"
+ },
+ "w1458:0": {
+  "src": "f79247c7f5",
+  "en": "Kagetoki"
+ },
+ "w1459:0": {
+  "src": "4780a79432",
+  "en": "Atsumori"
+ },
+ "w1460:0": {
+  "src": "a6e9f6d970",
+  "en": "Sensei"
+ },
+ "w1461:0": {
+  "src": "5d544fe890",
+  "en": "Saku"
+ },
+ "w1464:0": {
+  "src": "0022bd1701",
+  "en": "Tomomori"
+ },
+ "w1465:0": {
+  "src": "9d6d309018",
+  "en": "Yoritomo"
+ },
+ "w1466:0": {
+  "src": "a3276282b7",
+  "en": "Masako"
+ },
+ "w1467:0": {
+  "src": "45d81c3d35",
+  "en": "Kiyomori"
+ },
+ "w1468:0": {
+  "src": "f1863ab0f4",
+  "en": "Tsunemasa"
+ },
+ "w1469:0": {
+  "src": "ca887fb5ab",
+  "en": "Tadanori"
+ },
+ "w1470:0": {
+  "src": "806967fd2e",
+  "en": "Koremori"
+ },
+ "w1471:0": {
+  "src": "4d251ebeea",
+  "en": "Ama Gozen",
+  "drop": [
+   "{w18}"
+  ]
+ },
+ "w1473:0": {
+  "src": "080fcc104e",
+  "en": "{w268}"
+ },
+ "w1474:0": {
+  "src": "0d7f30f4b1",
+  "en": "Yasuhira"
+ },
+ "w1475:0": {
+  "src": "c1fa785301",
+  "en": "Hidehira"
+ },
+ "w1477:0": {
+  "src": "2a6f313911",
+  "en": "I"
+ },
+ "w1478:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1480:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1481:0": {
+  "src": "9130597005",
+  "en": "Yuzuru"
+ },
+ "w1482:0": {
+  "src": "9bb4539227",
+  "en": "Kagetoki"
+ },
+ "w1483:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1484:0": {
+  "src": "aadb9113e4",
+  "en": "Rid-sensei"
+ },
+ "w1485:0": {
+  "src": "5d544fe890",
+  "en": "Saku"
+ },
+ "w1488:0": {
+  "src": "0022bd1701",
+  "en": "Tomomori"
+ },
+ "w1489:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1490:0": {
+  "src": "a5cf1c7766",
+  "en": "Lady {w12}"
+ },
+ "w1491:0": {
+  "src": "45d81c3d35",
+  "en": "Kiyomori"
+ },
+ "w1492:0": {
+  "src": "b0bf64c297",
+  "en": "Tsunemasa"
+ },
+ "w1493:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1494:0": {
+  "src": "806967fd2e",
+  "en": "Koremori"
+ },
+ "w1496:0": {
+  "src": "0bacedfe57",
+  "en": "His Majesty"
+ },
+ "w1498:0": {
+  "src": "0a450c9fac",
+  "en": "Lord Yasuhira"
+ },
+ "w1499:0": {
+  "src": "04966a1828",
+  "en": "Lord Hidehira"
+ },
+ "w1501:0": {
+  "src": "59de355817",
+  "en": "Masaomi"
+ },
+ "w1502:0": {
+  "src": "2a6f313911",
+  "en": "I"
+ },
+ "w1504:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1505:0": {
+  "src": "9130597005",
+  "en": "Yuzuru"
+ },
+ "w1506:0": {
+  "src": "9bb4539227",
+  "en": "Kagetoki"
+ },
+ "w1507:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1508:0": {
+  "src": "a6e9f6d970",
+  "en": "Sensei"
+ },
+ "w1509:0": {
+  "src": "1ddae68bb4",
+  "en": "Lady Saku"
+ },
+ "w1513:0": {
+  "src": "ed71516a3f",
+  "en": "my brother"
+ },
+ "w1514:0": {
+  "src": "250db45674",
+  "en": "Lady Masako"
+ },
+ "w1522:0": {
+  "src": "0a450c9fac",
+  "en": "Lord Yasuhira"
+ },
+ "w1525:0": {
+  "src": "59de355817",
+  "en": "Masaomi"
+ },
+ "w1526:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1527:0": {
+  "src": "cf18151c29",
+  "en": "I"
+ },
+ "w1528:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1529:0": {
+  "src": "9130597005",
+  "en": "Yuzuru"
+ },
+ "w1530:0": {
+  "src": "9bb4539227",
+  "en": "Kagetoki"
+ },
+ "w1531:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1532:0": {
+  "src": "aadb9113e4",
+  "en": "Rid-sensei"
+ },
+ "w1533:0": {
+  "src": "2e4c8d86ae",
+  "en": "Saku"
+ },
+ "w1536:0": {
+  "src": "0022bd1701",
+  "en": "Tomomori"
+ },
+ "w1537:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1538:0": {
+  "src": "a3276282b7",
+  "en": "Masako"
+ },
+ "w1539:0": {
+  "src": "45d81c3d35",
+  "en": "Kiyomori"
+ },
+ "w1540:0": {
+  "src": "b0bf64c297",
+  "en": "Tsunemasa"
+ },
+ "w1541:0": {
+  "src": "fb6b5ebd33",
+  "en": "Tadanori"
+ },
+ "w1542:0": {
+  "src": "806967fd2e",
+  "en": "Koremori"
+ },
+ "w1543:0": {
+  "src": "5dcc14f254",
+  "en": "Ama Gozen"
+ },
+ "w1546:0": {
+  "src": "5677a8b9ce",
+  "en": "Yasuhira"
+ },
+ "w1547:0": {
+  "src": "04966a1828",
+  "en": "Lord Hidehira"
+ },
+ "w1548:0": {
+  "src": "850de27d57",
+  "en": "{c21}"
+ },
+ "w1549:0": {
+  "src": "41eb84d54b",
+  "en": "Masaomi"
+ },
+ "w1550:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1552:0": {
+  "src": "d9b58894b2",
+  "en": "I"
+ },
+ "w1553:0": {
+  "src": "d912e03fa5",
+  "en": "Yuzuru"
+ },
+ "w1554:0": {
+  "src": "9bb4539227",
+  "en": "Kagetoki"
+ },
+ "w1555:0": {
+  "src": "aab958ec07",
+  "en": "Atsumori"
+ },
+ "w1556:0": {
+  "src": "aadb9113e4",
+  "en": "Rid-sensei"
+ },
+ "w1557:0": {
+  "src": "1ddae68bb4",
+  "en": "Lady Saku"
+ },
+ "w1559:0": {
+  "src": "b7422d065c",
+  "en": "Lord Shirogane",
+  "drop": [
+   "{w1518}"
+  ]
+ },
+ "w1560:0": {
+  "src": "cf53482ade",
+  "en": "Lord Tomomori"
+ },
+ "w1562:0": {
+  "src": "34a4b8749c",
+  "en": "Lady Masako"
+ },
+ "w1563:0": {
+  "src": "f573bf10e0",
+  "en": "Lord Kiyomori"
+ },
+ "w1564:0": {
+  "src": "b3eac74a0a",
+  "en": "Lord Tsunemasa"
+ },
+ "w1565:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1566:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1570:0": {
+  "src": "0a450c9fac",
+  "en": "Lord Yasuhira"
+ },
+ "w1572:0": {
+  "src": "b86c8cd8e5",
+  "en": "{c20}-senpai"
+ },
+ "w1573:0": {
+  "src": "86e330d225",
+  "en": "Masaomi"
+ },
+ "w1574:0": {
+  "src": "3b284377db",
+  "en": "Kurou"
+ },
+ "w1576:0": {
+  "src": "460759e124",
+  "en": "Benkei"
+ },
+ "w1577:0": {
+  "src": "2a6f313911",
+  "en": "I"
+ },
+ "w1578:0": {
+  "src": "f79247c7f5",
+  "en": "Kagetoki"
+ },
+ "w1579:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1580:0": {
+  "src": "aadb9113e4",
+  "en": "Rid-sensei"
+ },
+ "w1581:0": {
+  "src": "5d544fe890",
+  "en": "Saku"
+ },
+ "w1583:0": {
+  "src": "fc11fa9ee4",
+  "en": "Shirogane",
+  "drop": [
+   "{w1518}"
+  ]
+ },
+ "w1584:0": {
+  "src": "0022bd1701",
+  "en": "Tomomori"
+ },
+ "w1585:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1586:0": {
+  "src": "a3276282b7",
+  "en": "Masako"
+ },
+ "w1587:0": {
+  "src": "45d81c3d35",
+  "en": "Kiyomori"
+ },
+ "w1588:0": {
+  "src": "b0bf64c297",
+  "en": "Tsunemasa"
+ },
+ "w1589:0": {
+  "src": "fb6b5ebd33",
+  "en": "Tadanori"
+ },
+ "w1590:0": {
+  "src": "806967fd2e",
+  "en": "Koremori"
+ },
+ "w1591:0": {
+  "src": "5dcc14f254",
+  "en": "Ama Gozen"
+ },
+ "w1594:0": {
+  "src": "0d7f30f4b1",
+  "en": "Yasuhira"
+ },
+ "w1595:0": {
+  "src": "c1fa785301",
+  "en": "Hidehira"
+ },
+ "w1596:0": {
+  "src": "b062bf6c6a",
+  "en": "{c21}"
+ },
+ "w1597:0": {
+  "src": "41eb84d54b",
+  "en": "Masaomi"
+ },
+ "w1598:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1599:0": {
+  "src": "e98b7a7a30",
+  "en": "{w3}"
+ },
+ "w1600:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1601:0": {
+  "src": "d912e03fa5",
+  "en": "Yuzuru"
+ },
+ "w1602:0": {
+  "src": "cf18151c29",
+  "en": "I"
+ },
+ "w1603:0": {
+  "src": "aab958ec07",
+  "en": "Atsumori"
+ },
+ "w1604:0": {
+  "src": "aadb9113e4",
+  "en": "Rid-sensei"
+ },
+ "w1605:0": {
+  "src": "5d544fe890",
+  "en": "Saku"
+ },
+ "w1608:0": {
+  "src": "cf53482ade",
+  "en": "Lord Tomomori"
+ },
+ "w1609:0": {
+  "src": "cb9411dd83",
+  "en": "Lord Yoritomo"
+ },
+ "w1610:0": {
+  "src": "250db45674",
+  "en": "Lady Masako"
+ },
+ "w1611:0": {
+  "src": "f573bf10e0",
+  "en": "Lord Kiyomori"
+ },
+ "w1612:0": {
+  "src": "b3eac74a0a",
+  "en": "Lord Tsunemasa"
+ },
+ "w1613:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1614:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1618:0": {
+  "src": "0a450c9fac",
+  "en": "Lord Yasuhira"
+ },
+ "w1619:0": {
+  "src": "04966a1828",
+  "en": "Lord Hidehira"
+ },
+ "w1621:0": {
+  "src": "a91d80d1c5",
+  "en": "Lord Masaomi"
+ },
+ "w1622:0": {
+  "src": "f7bdc137f7",
+  "en": "Lord Kurou"
+ },
+ "w1624:0": {
+  "src": "11ab605fab",
+  "en": "Lord Benkei"
+ },
+ "w1625:0": {
+  "src": "9130597005",
+  "en": "Yuzuru"
+ },
+ "w1626:0": {
+  "src": "03f9d3554d",
+  "en": "Lord Kagetoki"
+ },
+ "w1627:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1628:0": {
+  "src": "aadb9113e4",
+  "en": "Rid-sensei"
+ },
+ "w1629:0": {
+  "src": "1ddae68bb4",
+  "en": "Lady Saku"
+ },
+ "w1631:0": {
+  "src": "b7422d065c",
+  "en": "Lord Shirogane",
+  "drop": [
+   "{w1518}"
+  ]
+ },
+ "w1632:0": {
+  "src": "cf53482ade",
+  "en": "Lord Tomomori"
+ },
+ "w1633:0": {
+  "src": "457a7c1c66",
+  "en": "Lord Yoritomo"
+ },
+ "w1634:0": {
+  "src": "34a4b8749c",
+  "en": "Lady Masako"
+ },
+ "w1635:0": {
+  "src": "06b8bc858f",
+  "en": "Uncle"
+ },
+ "w1636:0": {
+  "src": "ed71516a3f",
+  "en": "my brother"
+ },
+ "w1637:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1638:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1640:0": {
+  "src": "0bacedfe57",
+  "en": "His Majesty"
+ },
+ "w1642:0": {
+  "src": "0a450c9fac",
+  "en": "Lord Yasuhira"
+ },
+ "w1643:0": {
+  "src": "04966a1828",
+  "en": "Lord Hidehira"
+ },
+ "w1645:0": {
+  "src": "59de355817",
+  "en": "Masaomi"
+ },
+ "w1646:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1648:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1649:0": {
+  "src": "9130597005",
+  "en": "Yuzuru"
+ },
+ "w1650:0": {
+  "src": "9bb4539227",
+  "en": "Kagetoki"
+ },
+ "w1651:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1652:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1653:0": {
+  "src": "5d544fe890",
+  "en": "Saku"
+ },
+ "w1656:0": {
+  "src": "0022bd1701",
+  "en": "Tomomori"
+ },
+ "w1657:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1658:0": {
+  "src": "f7eb3d99c0",
+  "en": "Masako"
+ },
+ "w1659:0": {
+  "src": "45d81c3d35",
+  "en": "Kiyomori"
+ },
+ "w1660:0": {
+  "src": "b0bf64c297",
+  "en": "Tsunemasa"
+ },
+ "w1661:0": {
+  "src": "fb6b5ebd33",
+  "en": "Tadanori"
+ },
+ "w1662:0": {
+  "src": "806967fd2e",
+  "en": "Koremori"
+ },
+ "w1666:0": {
+  "src": "5677a8b9ce",
+  "en": "Yasuhira"
+ },
+ "w1667:0": {
+  "src": "0d5ca657df",
+  "en": "Hidehira"
+ },
+ "w1669:0": {
+  "src": "a91d80d1c5",
+  "en": "Lord Masaomi"
+ },
+ "w1670:0": {
+  "src": "f7bdc137f7",
+  "en": "Lord Kurou"
+ },
+ "w1671:0": {
+  "src": "82e7bd6c02",
+  "en": "Lord {w3}"
+ },
+ "w1672:0": {
+  "src": "11ab605fab",
+  "en": "Lord Benkei"
+ },
+ "w1673:0": {
+  "src": "79372d3002",
+  "en": "Lord Yuzuru"
+ },
+ "w1674:0": {
+  "src": "ed71516a3f",
+  "en": "my brother"
+ },
+ "w1675:0": {
+  "src": "565f5189c1",
+  "en": "Lord Atsumori"
+ },
+ "w1676:0": {
+  "src": "aadb9113e4",
+  "en": "Rid-sensei"
+ },
+ "w1677:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1679:0": {
+  "src": "b7422d065c",
+  "en": "Lord Shirogane",
+  "drop": [
+   "{w1518}"
+  ]
+ },
+ "w1680:0": {
+  "src": "0022bd1701",
+  "en": "Tomomori"
+ },
+ "w1682:0": {
+  "src": "250db45674",
+  "en": "Lady Masako"
+ },
+ "w1683:0": {
+  "src": "45d81c3d35",
+  "en": "Kiyomori"
+ },
+ "w1684:0": {
+  "src": "b0bf64c297",
+  "en": "Tsunemasa"
+ },
+ "w1685:0": {
+  "src": "fb6b5ebd33",
+  "en": "Tadanori"
+ },
+ "w1686:0": {
+  "src": "806967fd2e",
+  "en": "Koremori"
+ },
+ "w1687:0": {
+  "src": "5532971f9f",
+  "en": "Ama Gozen",
+  "drop": [
+   "{w18}"
+  ]
+ },
+ "w1690:0": {
+  "src": "0a450c9fac",
+  "en": "Lord Yasuhira"
+ },
+ "w1691:0": {
+  "src": "04966a1828",
+  "en": "Lord Hidehira"
+ },
+ "w1693:0": {
+  "src": "59de355817",
+  "en": "Masaomi"
+ },
+ "w1694:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1696:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1697:0": {
+  "src": "9130597005",
+  "en": "Yuzuru"
+ },
+ "w1698:0": {
+  "src": "9bb4539227",
+  "en": "Kagetoki"
+ },
+ "w1699:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1701:0": {
+  "src": "5d544fe890",
+  "en": "Saku"
+ },
+ "w1702:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1704:0": {
+  "src": "0022bd1701",
+  "en": "Tomomori"
+ },
+ "w1705:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1706:0": {
+  "src": "f7eb3d99c0",
+  "en": "Masako"
+ },
+ "w1707:0": {
+  "src": "45d81c3d35",
+  "en": "Kiyomori"
+ },
+ "w1708:0": {
+  "src": "b0bf64c297",
+  "en": "Tsunemasa"
+ },
+ "w1709:0": {
+  "src": "fb6b5ebd33",
+  "en": "Tadanori"
+ },
+ "w1710:0": {
+  "src": "806967fd2e",
+  "en": "Koremori"
+ },
+ "w1711:0": {
+  "src": "b422eef2e7",
+  "en": "Taira no Tokiko"
+ },
+ "w1712:0": {
+  "src": "fd6963d420",
+  "en": "Antoku"
+ },
+ "w1713:0": {
+  "src": "04aa0d28f8",
+  "en": "Go-Shirakawa"
+ },
+ "w1714:0": {
+  "src": "5677a8b9ce",
+  "en": "Yasuhira"
+ },
+ "w1715:0": {
+  "src": "0d5ca657df",
+  "en": "Hidehira"
+ },
+ "w1716:0": {
+  "src": "e11619b5b8",
+  "en": "Lady Priestess",
+  "drop": [
+   "{w1301}"
+  ]
+ },
+ "w1717:0": {
+  "src": "44fa6c5ed4",
+  "en": "Lord Masaomi"
+ },
+ "w1718:0": {
+  "src": "788f9a4b17",
+  "en": "Lord Kurou"
+ },
+ "w1719:0": {
+  "src": "c0a208c8f9",
+  "en": "Lord {w3}"
+ },
+ "w1720:0": {
+  "src": "d3174bf9c0",
+  "en": "Lord Benkei"
+ },
+ "w1721:0": {
+  "src": "8b29add6b6",
+  "en": "Lord Yuzuru"
+ },
+ "w1722:0": {
+  "src": "03f9d3554d",
+  "en": "Lord Kagetoki"
+ },
+ "w1723:0": {
+  "src": "2a81629103",
+  "en": "Lord Atsumori"
+ },
+ "w1724:0": {
+  "src": "90dbc61989",
+  "en": "Lord {w8}"
+ },
+ "w1725:0": {
+  "src": "12bbcf7bcf",
+  "en": "Lady Saku"
+ },
+ "w1726:0": {
+  "src": "d822f8bae2",
+  "en": "{w473}"
+ },
+ "w1727:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1728:0": {
+  "src": "ed71516a3f",
+  "en": "my brother"
+ },
+ "w1730:0": {
+  "src": "ba7513b225",
+  "en": "Lady {w12}"
+ },
+ "w1731:0": {
+  "src": "8718fce349",
+  "en": "Father"
+ },
+ "w1732:0": {
+  "src": "b3eac74a0a",
+  "en": "Lord Tsunemasa"
+ },
+ "w1733:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1734:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1735:0": {
+  "src": "dd72cc5745",
+  "en": "Mother"
+ },
+ "w1736:0": {
+  "src": "0bacedfe57",
+  "en": "His Majesty"
+ },
+ "w1738:0": {
+  "src": "ba5c3f6d4c",
+  "en": "Lord Yasuhira"
+ },
+ "w1740:0": {
+  "src": "803ee679fe",
+  "en": "{w245} Priestess",
+  "drop": [
+   "{w1301}"
+  ]
+ },
+ "w1741:0": {
+  "src": "456c6a41bd",
+  "en": "{w249}"
+ },
+ "w1744:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1745:0": {
+  "src": "883ab567b2",
+  "en": "the archer"
+ },
+ "w1746:0": {
+  "src": "f65e904275",
+  "en": "Kajiwara"
+ },
+ "w1747:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1749:0": {
+  "src": "17bf28ee8c",
+  "en": "Kajiwara's sister"
+ },
+ "w1752:0": {
+  "src": "2a6f313911",
+  "en": "I"
+ },
+ "w1753:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1755:0": {
+  "src": "8718fce349",
+  "en": "Father"
+ },
+ "w1756:0": {
+  "src": "b3eac74a0a",
+  "en": "Lord Tsunemasa"
+ },
+ "w1757:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1758:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1759:0": {
+  "src": "dd72cc5745",
+  "en": "Mother"
+ },
+ "w1760:0": {
+  "src": "0bacedfe57",
+  "en": "His Majesty"
+ },
+ "w1762:0": {
+  "src": "5677a8b9ce",
+  "en": "Yasuhira"
+ },
+ "w1763:0": {
+  "src": "0d5ca657df",
+  "en": "Hidehira"
+ },
+ "w1766:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1768:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1770:0": {
+  "src": "9bb4539227",
+  "en": "Kagetoki"
+ },
+ "w1772:0": {
+  "src": "44473c9b68",
+  "en": "{w379}"
+ },
+ "w1777:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1778:0": {
+  "src": "f7eb3d99c0",
+  "en": "Masako"
+ },
+ "w1783:0": {
+  "src": "b422eef2e7",
+  "en": "Taira no Tokiko"
+ },
+ "w1788:0": {
+  "src": "0bed136135",
+  "en": "young lady"
+ },
+ "w1789:0": {
+  "src": "a91d80d1c5",
+  "en": "Lord Masaomi"
+ },
+ "w1790:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1791:0": {
+  "src": "82e7bd6c02",
+  "en": "Lord {w3}"
+ },
+ "w1792:0": {
+  "src": "11ab605fab",
+  "en": "Lord Benkei"
+ },
+ "w1793:0": {
+  "src": "79372d3002",
+  "en": "Lord Yuzuru"
+ },
+ "w1794:0": {
+  "src": "9bb4539227",
+  "en": "Kagetoki"
+ },
+ "w1795:0": {
+  "src": "565f5189c1",
+  "en": "Lord Atsumori"
+ },
+ "w1796:0": {
+  "src": "d620fe357e",
+  "en": "{w379}"
+ },
+ "w1797:0": {
+  "src": "1ddae68bb4",
+  "en": "Lady Saku"
+ },
+ "w1799:0": {
+  "src": "c09e442726",
+  "en": "Lord {w693}"
+ },
+ "w1800:0": {
+  "src": "cf53482ade",
+  "en": "Lord Tomomori"
+ },
+ "w1802:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1803:0": {
+  "src": "f573bf10e0",
+  "en": "Lord Kiyomori"
+ },
+ "w1804:0": {
+  "src": "b3eac74a0a",
+  "en": "Lord Tsunemasa"
+ },
+ "w1805:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1806:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1807:0": {
+  "src": "4d251ebeea",
+  "en": "Ama Gozen",
+  "drop": [
+   "{w18}"
+  ]
+ },
+ "w1808:0": {
+  "src": "def8c1472b",
+  "en": "Lord Antoku"
+ },
+ "w1809:0": {
+  "src": "e70aa75378",
+  "en": "Lord Go-Shirakawa"
+ },
+ "w1810:0": {
+  "src": "0a450c9fac",
+  "en": "Lord Yasuhira"
+ },
+ "w1811:0": {
+  "src": "04966a1828",
+  "en": "Lord Hidehira"
+ },
+ "w1814:0": {
+  "src": "d59df1bd8a",
+  "en": "{w245} whelp"
+ },
+ "w1815:0": {
+  "src": "4c78e97d53",
+  "en": "{w48} whelp"
+ },
+ "w1816:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1817:0": {
+  "src": "ee7950466d",
+  "en": "whelp"
+ },
+ "w1818:0": {
+  "src": "f65e904275",
+  "en": "Kajiwara"
+ },
+ "w1819:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1824:0": {
+  "src": "0022bd1701",
+  "en": "Tomomori"
+ },
+ "w1825:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1826:0": {
+  "src": "791cf2c629",
+  "en": "the Houjou girl"
+ },
+ "w1827:0": {
+  "src": "34f201bc50",
+  "en": "I"
+ },
+ "w1828:0": {
+  "src": "b0bf64c297",
+  "en": "Tsunemasa"
+ },
+ "w1829:0": {
+  "src": "fb6b5ebd33",
+  "en": "Tadanori"
+ },
+ "w1830:0": {
+  "src": "806967fd2e",
+  "en": "Koremori"
+ },
+ "w1831:0": {
+  "src": "c92af85094",
+  "en": "Tokiko"
+ },
+ "w1832:0": {
+  "src": "0bacedfe57",
+  "en": "His Majesty"
+ },
+ "w1833:0": {
+  "src": "04aa0d28f8",
+  "en": "Go-Shirakawa"
+ },
+ "w1836:0": {
+  "src": "d292930c95",
+  "en": "Lady Priestess",
+  "drop": [
+   "{w1301}"
+  ]
+ },
+ "w1837:0": {
+  "src": "456c6a41bd",
+  "en": "{w249}"
+ },
+ "w1838:0": {
+  "src": "f7bdc137f7",
+  "en": "Lord Kurou"
+ },
+ "w1839:0": {
+  "src": "82e7bd6c02",
+  "en": "Lord {w3}"
+ },
+ "w1840:0": {
+  "src": "11ab605fab",
+  "en": "Lord Benkei"
+ },
+ "w1841:0": {
+  "src": "79372d3002",
+  "en": "Lord Yuzuru"
+ },
+ "w1842:0": {
+  "src": "02a3842ce3",
+  "en": "Lord Kajiwara"
+ },
+ "w1843:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1844:0": {
+  "src": "d620fe357e",
+  "en": "{w379}"
+ },
+ "w1845:0": {
+  "src": "1ddae68bb4",
+  "en": "Lady Saku"
+ },
+ "w1847:0": {
+  "src": "c09e442726",
+  "en": "Lord {w693}"
+ },
+ "w1848:0": {
+  "src": "cf53482ade",
+  "en": "Lord Tomomori"
+ },
+ "w1849:0": {
+  "src": "457a7c1c66",
+  "en": "Lord Yoritomo"
+ },
+ "w1850:0": {
+  "src": "a5cf1c7766",
+  "en": "Lady {w12}"
+ },
+ "w1851:0": {
+  "src": "06b8bc858f",
+  "en": "Uncle"
+ },
+ "w1852:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1853:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1854:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1856:0": {
+  "src": "0bacedfe57",
+  "en": "His Majesty"
+ },
+ "w1858:0": {
+  "src": "0a450c9fac",
+  "en": "Lord Yasuhira"
+ },
+ "w1859:0": {
+  "src": "04966a1828",
+  "en": "Lord Hidehira"
+ },
+ "w1860:0": {
+  "src": "803ee679fe",
+  "en": "{w245} Priestess",
+  "drop": [
+   "{w1301}"
+  ]
+ },
+ "w1861:0": {
+  "src": "456c6a41bd",
+  "en": "{w249}"
+ },
+ "w1866:0": {
+  "src": "f65e904275",
+  "en": "Kajiwara"
+ },
+ "w1867:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1869:0": {
+  "src": "17bf28ee8c",
+  "en": "Kajiwara's sister"
+ },
+ "w1871:0": {
+  "src": "c09e442726",
+  "en": "Lord {w693}"
+ },
+ "w1872:0": {
+  "src": "cf53482ade",
+  "en": "Lord Tomomori"
+ },
+ "w1873:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1875:0": {
+  "src": "ed71516a3f",
+  "en": "my brother"
+ },
+ "w1876:0": {
+  "src": "b3eac74a0a",
+  "en": "Lord Tsunemasa"
+ },
+ "w1877:0": {
+  "src": "8334f44a20",
+  "en": "I"
+ },
+ "w1878:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1880:0": {
+  "src": "0bacedfe57",
+  "en": "His Majesty"
+ },
+ "w1884:0": {
+  "src": "803ee679fe",
+  "en": "{w245} Priestess",
+  "drop": [
+   "{w1301}"
+  ]
+ },
+ "w1886:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1888:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1890:0": {
+  "src": "f65e904275",
+  "en": "Kajiwara"
+ },
+ "w1891:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1893:0": {
+  "src": "17bf28ee8c",
+  "en": "Kajiwara's sister"
+ },
+ "w1895:0": {
+  "src": "c09e442726",
+  "en": "Lord {w693}"
+ },
+ "w1896:0": {
+  "src": "cf53482ade",
+  "en": "Lord Tomomori"
+ },
+ "w1897:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1899:0": {
+  "src": "6986a0a36f",
+  "en": "Grandfather"
+ },
+ "w1900:0": {
+  "src": "b3eac74a0a",
+  "en": "Lord Tsunemasa"
+ },
+ "w1901:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1902:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1904:0": {
+  "src": "0bacedfe57",
+  "en": "His Majesty"
+ },
+ "w1908:0": {
+  "src": "803ee679fe",
+  "en": "{w245} Priestess",
+  "drop": [
+   "{w1301}"
+  ]
+ },
+ "w1909:0": {
+  "src": "456c6a41bd",
+  "en": "{w249}"
+ },
+ "w1910:0": {
+  "src": "f7bdc137f7",
+  "en": "Lord Kurou"
+ },
+ "w1911:0": {
+  "src": "82e7bd6c02",
+  "en": "Lord {w3}"
+ },
+ "w1912:0": {
+  "src": "11ab605fab",
+  "en": "Lord Benkei"
+ },
+ "w1913:0": {
+  "src": "79372d3002",
+  "en": "Lord Yuzuru"
+ },
+ "w1914:0": {
+  "src": "02a3842ce3",
+  "en": "Lord Kajiwara"
+ },
+ "w1915:0": {
+  "src": "565f5189c1",
+  "en": "Lord Atsumori"
+ },
+ "w1916:0": {
+  "src": "d620fe357e",
+  "en": "{w379}"
+ },
+ "w1917:0": {
+  "src": "5d14a37839",
+  "en": "Kajiwara's sister"
+ },
+ "w1920:0": {
+  "src": "cf53482ade",
+  "en": "Lord Tomomori"
+ },
+ "w1921:0": {
+  "src": "457a7c1c66",
+  "en": "Lord Yoritomo"
+ },
+ "w1922:0": {
+  "src": "a5cf1c7766",
+  "en": "Lady {w12}"
+ },
+ "w1923:0": {
+  "src": "f573bf10e0",
+  "en": "Lord Kiyomori"
+ },
+ "w1924:0": {
+  "src": "b3eac74a0a",
+  "en": "Lord Tsunemasa"
+ },
+ "w1925:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1926:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1927:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1928:0": {
+  "src": "0bacedfe57",
+  "en": "His Majesty"
+ },
+ "w1930:0": {
+  "src": "0a450c9fac",
+  "en": "Lord Yasuhira"
+ },
+ "w1931:0": {
+  "src": "826d4429c9",
+  "en": "Lord Fujiwara"
+ },
+ "w1932:0": {
+  "src": "803ee679fe",
+  "en": "{w245} Priestess",
+  "drop": [
+   "{w1301}"
+  ]
+ },
+ "w1933:0": {
+  "src": "456c6a41bd",
+  "en": "{w249}"
+ },
+ "w1934:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1936:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1937:0": {
+  "src": "9130597005",
+  "en": "Yuzuru"
+ },
+ "w1938:0": {
+  "src": "f65e904275",
+  "en": "Kajiwara"
+ },
+ "w1939:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1941:0": {
+  "src": "5d544fe890",
+  "en": "Saku"
+ },
+ "w1943:0": {
+  "src": "c09e442726",
+  "en": "Lord {w693}"
+ },
+ "w1944:0": {
+  "src": "cf53482ade",
+  "en": "Lord Tomomori"
+ },
+ "w1945:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1947:0": {
+  "src": "6986a0a36f",
+  "en": "Grandfather"
+ },
+ "w1948:0": {
+  "src": "b3eac74a0a",
+  "en": "Lord Tsunemasa"
+ },
+ "w1949:0": {
+  "src": "6c7f5f5323",
+  "en": "Lord Tadanori"
+ },
+ "w1950:0": {
+  "src": "b311aca467",
+  "en": "Lord Koremori"
+ },
+ "w1951:0": {
+  "src": "1b5a26b697",
+  "en": "Grandmother"
+ },
+ "w1952:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w1953:0": {
+  "src": "6986a0a36f",
+  "en": "Grandfather"
+ },
+ "w1954:0": {
+  "src": "5677a8b9ce",
+  "en": "Yasuhira"
+ },
+ "w1955:0": {
+  "src": "0d5ca657df",
+  "en": "Hidehira"
+ },
+ "w1958:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1960:0": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "w1961:0": {
+  "src": "9130597005",
+  "en": "Yuzuru"
+ },
+ "w1962:0": {
+  "src": "f65e904275",
+  "en": "Kajiwara"
+ },
+ "w1963:0": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "w1965:0": {
+  "src": "17bf28ee8c",
+  "en": "Kajiwara's sister"
+ },
+ "w1968:0": {
+  "src": "0022bd1701",
+  "en": "Tomomori"
+ },
+ "w1969:0": {
+  "src": "ce917bccd5",
+  "en": "Yoritomo"
+ },
+ "w1971:0": {
+  "src": "45d81c3d35",
+  "en": "Kiyomori"
+ },
+ "w1972:0": {
+  "src": "b0bf64c297",
+  "en": "Tsunemasa"
+ },
+ "w1973:0": {
+  "src": "fb6b5ebd33",
+  "en": "Tadanori"
+ },
+ "w1974:0": {
+  "src": "806967fd2e",
+  "en": "Koremori"
+ },
+ "w1976:0": {
+  "src": "543dbe24a6",
+  "en": "Tokihito"
+ },
+ "w1977:0": {
+  "src": "998dcba759",
+  "en": "I"
+ },
+ "w1978:0": {
+  "src": "5677a8b9ce",
+  "en": "Yasuhira"
+ },
+ "w1979:0": {
+  "src": "0d5ca657df",
+  "en": "Hidehira"
+ },
+ "w1981:0": {
+  "src": "a91d80d1c5",
+  "en": "Lord Masaomi"
+ },
+ "w1982:0": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "w1983:0": {
+  "src": "8ccc0a0533",
+  "en": "{w253}"
+ },
+ "w1984:0": {
+  "src": "11ab605fab",
+  "en": "Lord Benkei"
+ },
+ "w1985:0": {
+  "src": "79372d3002",
+  "en": "Lord Yuzuru"
+ },
+ "w1986:0": {
+  "src": "02a3842ce3",
+  "en": "Lord Kajiwara"
+ },
+ "w1987:0": {
+  "src": "565f5189c1",
+  "en": "Lord Atsumori"
+ },
+ "w1988:0": {
+  "src": "2e0e192b92",
+  "en": "Kurou's master"
+ },
+ "w1994:0": {
+  "src": "a5cf1c7766",
+  "en": "Lady {w12}"
+ },
+ "w2002:0": {
+  "src": "4bbe59fd17",
+  "en": "I"
+ },
+ "w2004:0": {
+  "src": "d292930c95",
+  "en": "Lady Priestess",
+  "drop": [
+   "{w1301}"
+  ]
+ },
+ "w2005:0": {
+  "src": "a91d80d1c5",
+  "en": "Lord Masaomi"
+ },
+ "w2006:0": {
+  "src": "f7bdc137f7",
+  "en": "Lord Kurou"
+ },
+ "w2007:0": {
+  "src": "8ccc0a0533",
+  "en": "{w253}"
+ },
+ "w2008:0": {
+  "src": "11ab605fab",
+  "en": "Lord Benkei"
+ },
+ "w2009:0": {
+  "src": "79372d3002",
+  "en": "Lord Yuzuru"
+ },
+ "w2010:0": {
+  "src": "02a3842ce3",
+  "en": "Lord Kajiwara"
+ },
+ "w2011:0": {
+  "src": "565f5189c1",
+  "en": "Lord Atsumori"
+ },
+ "w2012:0": {
+  "src": "d620fe357e",
+  "en": "{w379}"
+ },
+ "w2013:0": {
+  "src": "64f982573d",
+  "en": "{w478}"
+ },
+ "w2014:0": {
+  "src": "d822f8bae2",
+  "en": "{w473}"
+ },
+ "w2018:0": {
+  "src": "a5cf1c7766",
+  "en": "Lady {w12}"
+ },
+ "w2026:0": {
+  "src": "5677a8b9ce",
+  "en": "Yasuhira"
+ },
+ "w2027:0": {
+  "src": "abe1be5160",
+  "en": "I"
+ }
+}

@@ -1,0 +1,469 @@
+{
+ "s066:0": {
+  "src": "c05dc90b1a",
+  "en": "Then from now on, you're our friend."
+ },
+ "s066:1": {
+  "src": "3c9218958e",
+  "en": "But you're one of the {w244}..."
+ },
+ "s066:2": {
+  "src": "39230f5824",
+  "en": "But you can't fight with those wounds, can you...?"
+ },
+ "s066:3": {
+  "src": "aac6f31a6e",
+  "en": "We were to return to {w46} by way of the {w111}."
+ },
+ "s066:4": {
+  "src": "cf464fd06a",
+  "en": "Once the order was given, it took no time at all for the {w245} army to pull out--"
+ },
+ "s066:5": {
+  "src": "e0a619a5f5",
+  "en": "So this was what it meant to be used to war. I was impressed all over again."
+ },
+ "s066:6": {
+  "src": "e09d49c7f2",
+  "en": "Among the {w245} going back to {w46}, there was a feeling of relief at having survived another battle."
+ },
+ "s066:7": {
+  "src": "df858be63e",
+  "en": "And with them-- the {w244} taken prisoner were walking toward {w46}, too, with heavy steps.",
+  "drop": [
+   "{w245}"
+  ]
+ },
+ "s066:8": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s066:9": {
+  "src": "3a20071bc0",
+  "en": "Um... don't your wounds hurt? Isn't it hard to walk?"
+ },
+ "s066:10": {
+  "src": "f9061f60d9",
+  "en": "This is nothing."
+ },
+ "s066:11": {
+  "src": "70e2cd83a2",
+  "en": "(He can already walk with those wounds. He recovers amazingly fast.)"
+ },
+ "s066:12": {
+  "src": "c9e4bdd1a1",
+  "en": "Hey, {c23.k28}."
+ },
+ "s066:13": {
+  "src": "419ac6ce6e",
+  "en": "{c23.k24}... Why are you here?"
+ },
+ "s066:14": {
+  "src": "ac0287cf44",
+  "en": "Shh, you're too loud."
+ },
+ "s066:15": {
+  "src": "8c01c15b69",
+  "en": "Why do you have to walk along so diligently?"
+ },
+ "s066:16": {
+  "src": "dd5e56eb5e",
+  "en": "If you fell behind, I could find a chance to let you get away."
+ },
+ "s066:17": {
+  "src": "ff41e1807c",
+  "en": "I only wish not to stay here long. If I am here..."
+ },
+ "s066:18": {
+  "src": "93960a4b5c",
+  "en": "Ngh...!"
+ },
+ "s066:19": {
+  "src": "362e41c2a7",
+  "en": "Are you all right?! Hang in there!"
+ },
+ "s066:20": {
+  "src": "691b33d3e4",
+  "en": "I guess it was still too soon for him to walk... Can you stand?"
+ },
+ "s066:21": {
+  "src": "e545a697b4",
+  "en": "Yes..."
+ },
+ "s066:22": {
+  "src": "6cb7738707",
+  "en": "But why do you lend me a hand? I should be your enemy."
+ },
+ "s066:23": {
+  "src": "a04e5c10a5",
+  "en": "I'm not really one of the {w245}."
+ },
+ "s066:24": {
+  "src": "5ab11de1c7",
+  "en": "And since I saved you, I'm responsible for you."
+ },
+ "s066:25": {
+  "src": "ebd9430872",
+  "en": "I see... Forgive me."
+ },
+ "s066:26": {
+  "src": "17d252cdac",
+  "en": "Gyaguaaah!"
+ },
+ "s066:27": {
+  "src": "1b220b14cf",
+  "en": "What?!"
+ },
+ "s066:28": {
+  "src": "834f2720e2",
+  "en": "It must be a stray {w30} the {w244} failed to recover when they withdrew."
+ },
+ "s066:29": {
+  "src": "972598eee1",
+  "en": "So... it has come after all."
+ },
+ "s066:30": {
+  "src": "d2145b6e54",
+  "en": "Stay back. I will fight it."
+ },
+ "s066:31": {
+  "src": "4b1f725c68",
+  "en": "No human can fight that thing."
+ },
+ "s066:32": {
+  "src": "6aa968d813",
+  "en": "What are you talking about? You can't, not in that condition!"
+ },
+ "s066:33": {
+  "src": "f4ebc580cc",
+  "en": "--Ngh! It's coming this way!!"
+ },
+ "s066:34": {
+  "src": "db48efe16e",
+  "en": "(Oh, right. When I came to {w52} before, it was around here that...)"
+ },
+ "s066:35": {
+  "src": "a7ad8c2f83",
+  "en": "...Don't you think {w30} might show up around here?"
+ },
+ "s066:36": {
+  "src": "c0520dc2b7",
+  "en": "Huh...?"
+ },
+ "s066:37": {
+  "src": "13e6a0930c",
+  "en": "--It is coming. Be careful."
+ },
+ "s066:38": {
+  "src": "17d252cdac",
+  "en": "Gyaguaaah!"
+ },
+ "s066:39": {
+  "src": "0efd1da4a8",
+  "en": "It doesn't look like we can avoid a fight."
+ },
+ "s066:40": {
+  "src": "3dca4555be",
+  "en": "We did it..."
+ },
+ "s066:41": {
+  "src": "56e86276c3",
+  "en": "No, but an {w30} is--"
+ },
+ "s066:42": {
+  "src": "8765fc555d",
+  "en": "You're right. I have to seal it. Otherwise it can't be purified."
+ },
+ "s066:43": {
+  "src": "178ec80db9",
+  "en": "Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s066:44": {
+  "src": "9547a4556b",
+  "en": "Seal this being!"
+ },
+ "s066:45": {
+  "src": "41b7512843",
+  "en": "...Ngh?! Gigi... Gi..."
+ },
+ "s066:46": {
+  "src": "b452afe750",
+  "en": "...! It was... purified...?"
+ },
+ "s066:47": {
+  "src": "4bde7df29c",
+  "en": "How many {w30}... did the {w244} bring to {w52}?"
+ },
+ "s066:48": {
+  "src": "f621edd9e6",
+  "en": "Really. With this many {w30} around..."
+ },
+ "s066:49": {
+  "src": "eaf881b9bd",
+  "en": "I'm just glad everyone's safe."
+ },
+ "s066:50": {
+  "src": "a9c4d46453",
+  "en": "You have the power to seal {w30}...?"
+ },
+ "s066:51": {
+  "src": "d7bcd3df48",
+  "en": "The {w477}'s power of sealing, which purifies {w30} and saves them..."
+ },
+ "s066:52": {
+  "src": "648d294610",
+  "en": "I had heard of it, but I could not believe it until I saw it with my own eyes."
+ },
+ "s066:53": {
+  "src": "15910ed2b5",
+  "en": "I could never bring myself to believe... and yet..."
+ },
+ "s066:54": {
+  "src": "640e36fe3d",
+  "en": "..."
+ },
+ "s066:55": {
+  "src": "297bf7db3a",
+  "en": "{c23.k21}, I have a request."
+ },
+ "s066:56": {
+  "src": "17c1acb9b6",
+  "en": "Will you not let me join your fight?"
+ },
+ "s066:57": {
+  "src": "690bbfdc28",
+  "en": "You mean you'll fight the {w30} with us?"
+ },
+ "s066:58": {
+  "src": "e4a6e46b22",
+  "en": "A friend...? I?"
+ },
+ "s066:59": {
+  "src": "1a8a672c39",
+  "en": "No. I am more like your hands and feet."
+ },
+ "s066:60": {
+  "src": "ca6fd93c94",
+  "en": "There is no need to treat me as you do the {w245}."
+ },
+ "s066:61": {
+  "src": "704905cd05",
+  "en": "Use me as you please. I will obey your orders."
+ },
+ "s066:62": {
+  "src": "fd37471642",
+  "en": "...I see. That makes me a little sad, somehow."
+ },
+ "s066:63": {
+  "src": "8bdda82faa",
+  "en": "What do you mean?"
+ },
+ "s066:64": {
+  "src": "adffc9c608",
+  "en": "You're going to fight with us, right?"
+ },
+ "s066:65": {
+  "src": "54fb9c7ea6",
+  "en": "Then I think you're an important friend."
+ },
+ "s066:66": {
+  "src": "d5bc3e6f7f",
+  "en": "It makes no difference whether you're {w245} or {w244}."
+ },
+ "s066:67": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s066:68": {
+  "src": "55327f6709",
+  "en": "I do not think that I deserve such treatment, but..."
+ },
+ "s066:69": {
+  "src": "00ca1d372c",
+  "en": "...If that is what you wish, I do not mind. I leave it to you."
+ },
+ "s066:70": {
+  "src": "168e4f6eb9",
+  "en": "The sleep of the dead must not be disturbed. No matter who it may be..."
+ },
+ "s066:71": {
+  "src": "ce3447dd8e",
+  "en": "I believe that what the {w244} are doing is wrong."
+ },
+ "s066:72": {
+  "src": "b8af4dd298",
+  "en": "Wounds like these will soon heal."
+ },
+ "s066:73": {
+  "src": "d85301b92c",
+  "en": "The very existence of {w30} is painful and sad..."
+ },
+ "s066:74": {
+  "src": "a227176864",
+  "en": "I wish to purify every {w30}, and grant them peace."
+ },
+ "s066:75": {
+  "src": "5fb77188fb",
+  "en": "...Even if it means turning against my own clan."
+ },
+ "s066:76": {
+  "src": "664b49df2a",
+  "en": "You mean to turn your blade on the {w244}?"
+ },
+ "s066:77": {
+  "src": "bee1378b4b",
+  "en": "Yes."
+ },
+ "s066:78": {
+  "src": "5a8667f867",
+  "en": "But I can't believe it's easy to cast aside your clan."
+ },
+ "s066:79": {
+  "src": "91fcb1e631",
+  "en": "Even if I wanted to trust those words..."
+ },
+ "s066:80": {
+  "src": "c3bb2e0c86",
+  "en": "But there are plenty of people in the {w245} army who were {w265} to begin with, right?"
+ },
+ "s066:81": {
+  "src": "8f1aa16a1f",
+  "en": "I mean, I'm of Taira blood myself, if you want to put it that way."
+ },
+ "s066:82": {
+  "src": "10bea3fde0",
+  "en": "{c23.k27}..."
+ },
+ "s066:83": {
+  "src": "dc114c3127",
+  "en": "Yes, and if he truly will side with the {w245}, it would benefit us, too."
+ },
+ "s066:84": {
+  "src": "0645ab1624",
+  "en": "All the more so if he's an important figure among the Taira..."
+ },
+ "s066:85": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s066:86": {
+  "src": "29fcb27b63",
+  "en": "You are certain that you want to join the {w245} army?"
+ },
+ "s066:87": {
+  "src": "d7a98f59d7",
+  "en": "{c18}--{c19}Yes."
+ },
+ "s066:88": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s066:89": {
+  "src": "f7ceb874e5",
+  "en": "In that case--{c17.i5} I'll allow you to join the army."
+ },
+ "s066:90": {
+  "src": "d7593a1e5f",
+  "en": "You have my thanks."
+ },
+ "s066:91": {
+  "src": "661e8f8445",
+  "en": "Oh, wait."
+ },
+ "s066:92": {
+  "src": "15a89ecfda",
+  "en": "I don't even know your name yet."
+ },
+ "s066:93": {
+  "src": "d1f9af9a77",
+  "en": "I'm {c21} {c20}. And you?"
+ },
+ "s066:94": {
+  "src": "76b1f6350c",
+  "en": "{c18}I am turning against my clan, and may have no right to use this name..."
+ },
+ "s066:95": {
+  "src": "88aa6cbafb",
+  "en": "{c19}But I was once called {w7}."
+ },
+ "s066:96": {
+  "src": "e3dcb2dec9",
+  "en": "I do not mind if you forget my name."
+ },
+ "s066:97": {
+  "src": "f2fad2f870",
+  "en": "The {w506} has joined us. I'm glad Atsumori has become our friend."
+ },
+ "s066:98": {
+  "src": "4a6f5905d3",
+  "en": "{c23.k28}, you said?"
+ },
+ "s066:99": {
+  "src": "3f3bb3a2e7",
+  "en": "{w7}, the {w325}?! That {c23.k36}'s nephew?!"
+ },
+ "s066:100": {
+  "src": "afe8b0a244",
+  "en": "Yes, {w7}. He is one of the {w480}, of the {w493}."
+ },
+ "s066:101": {
+  "src": "f1aa4609fc",
+  "en": "The {w480} have grown in number. That is good, {c23.k21}."
+ },
+ "s066:102": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s066:103": {
+  "src": "f0f50869f1",
+  "en": "Gishaaaah!!"
+ },
+ "s066:104": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s066:105": {
+  "src": "86e08df695",
+  "en": "{c23.k21}!"
+ },
+ "s066:106": {
+  "src": "54e5a93309",
+  "en": "{c23.k21}, wish for it out loud! For the power to seal!"
+ },
+ "s066:107": {
+  "src": "80fb071dfa",
+  "en": "I will grant your wish!"
+ },
+ "s066:108": {
+  "src": "a29d709fad",
+  "en": "{c23.k31}... All right."
+ },
+ "s066:109": {
+  "src": "fd22bf60e4",
+  "en": "--I will seal this {w30}. {c23.k31}, please lend me your power."
+ },
+ "s066:110": {
+  "src": "1f704c43a6",
+  "en": "Come around, voice of Heaven! Resound, voice of Earth!{c17.i5} Seal this being!"
+ },
+ "s066:111": {
+  "src": "41b7512843",
+  "en": "...Ngh?! Gigi... Gi..."
+ },
+ "s066:112": {
+  "src": "cfc83f572e",
+  "en": "Phew... That was close, but I managed to seal it."
+ },
+ "s066:113": {
+  "src": "fee5f7a154",
+  "en": "Yes. {c23.k21} sealed it. It has been purified."
+ },
+ "s066:114": {
+  "src": "e7ccec5995",
+  "en": "Thank you for lending me your power, {c23.k31}."
+ },
+ "s066:115": {
+  "src": "21d4374546",
+  "en": "I am {c23.k21}'s dragon. I will grant {c23.k21}'s wishes."
+ }
+}

@@ -1,0 +1,23 @@
+# Raw game data, licences and Japanese script: never commit
+*.pkg
+*.rif
+work.bin
+/incoming/
+/work/source/
+/work/build/
+/work/output/
+/work/emulator/
+/work/translation/**/*.json
+!/work/translation/**/*.en.json
+# Local only: handling of the game package, its keys and the licence
+/tools/pkg_outer.py
+/tools/decrypt_eboot.py
+/tools/install_pkg.py
+# Working files and large picture sets
+/work/translation/batches/
+/work/playtests/
+/work/ui/*
+!/work/ui/0.1.4/
+!/work/ui/0.1.5/
+__pycache__/
+*.log

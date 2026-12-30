@@ -1,0 +1,400 @@
+{
+ "s079:0": {
+  "src": "258df17e09",
+  "en": "N-Nice to meet you..."
+ },
+ "s079:1": {
+  "src": "ee3529d40a",
+  "en": "Who on earth are you?"
+ },
+ "s079:2": {
+  "src": "4527162075",
+  "en": "Why do you think I'm the {w477}?"
+ },
+ "s079:3": {
+  "src": "bd3d80f5f6",
+  "en": "Won't you come with us?"
+ },
+ "s079:4": {
+  "src": "3ac75530a2",
+  "en": "But if it's a bother, I guess that's that."
+ },
+ "s079:5": {
+  "src": "9461aadcd0",
+  "en": "Is it that you don't want to be one of the {w480}?"
+ },
+ "s079:6": {
+  "src": "372e877114",
+  "en": "We've made it safely as far as {w399}. I'm glad."
+ },
+ "s079:7": {
+  "src": "7daf50c038",
+  "en": "Safely? Do the {w480} run into that much trouble?"
+ },
+ "s079:8": {
+  "src": "2a12f90da7",
+  "en": "The {w479}'s power to seal is a rare thing."
+ },
+ "s079:9": {
+  "src": "42f289570d",
+  "en": "Some shun that power, and some desire it... It can bring you harm."
+ },
+ "s079:10": {
+  "src": "c404fbf644",
+  "en": "So I have to be careful."
+ },
+ "s079:11": {
+  "src": "1308d40329",
+  "en": "It's a pity that we have to be on our guard even in such a beautiful place."
+ },
+ "s079:12": {
+  "src": "ce11b2dda6",
+  "en": "But we never know what might be out there."
+ },
+ "s079:13": {
+  "src": "6bbc4f5af3",
+  "en": "(...Here they come. So that's her. Huh... She's got a whole string of extras with her.)"
+ },
+ "s079:14": {
+  "src": "1b8f1b94b6",
+  "en": "Hm...?"
+ },
+ "s079:15": {
+  "src": "791371772a",
+  "en": "Yuzuru?"
+ },
+ "s079:16": {
+  "src": "14072dac12",
+  "en": "...Please stand back."
+ },
+ "s079:17": {
+  "src": "02422af979",
+  "en": "You up in that tree, come down! Who are you?!"
+ },
+ "s079:18": {
+  "src": "007f4d63e1",
+  "en": "Tch, too bad. You spotted me."
+ },
+ "s079:19": {
+  "src": "dd1c535d5c",
+  "en": "Hey, nice to meet you. Are you the {w477} I've heard about? You're as cute as they say."
+ },
+ "s079:20": {
+  "src": "b20cb6ac13",
+  "en": "I've never seen a princess like you before, who puts the very flowers to shame."
+ },
+ "s079:21": {
+  "src": "6dd25add95",
+  "en": "Are you made of moonlight, by any chance?"
+ },
+ "s079:22": {
+  "src": "b4b7d40a4a",
+  "en": "Or are you {w400}, the beauty of legend whose radiance shone through her robes?"
+ },
+ "s079:23": {
+  "src": "4af510416e",
+  "en": "I'm honored to meet you. A pleasure, princess."
+ },
+ "s079:24": {
+  "src": "87e3b34573",
+  "en": "Oh... Um, nice to meet you."
+ },
+ "s079:25": {
+  "src": "b7b0b0dbb4",
+  "en": "Oh, you're shy. That makes you even cuter."
+ },
+ "s079:26": {
+  "src": "dad2599a21",
+  "en": "You want to know more about me? I'm flattered."
+ },
+ "s079:27": {
+  "src": "d4cf94961f",
+  "en": "There can't be many princesses like you in this world, can there?"
+ },
+ "s079:28": {
+  "src": "23b5b168c1",
+  "en": "From what I hear, you're all going to {w254}."
+ },
+ "s079:29": {
+  "src": "2592d9eb1a",
+  "en": "{w399} here is the home of the {w382}, you know."
+ },
+ "s079:30": {
+  "src": "402f52c6eb",
+  "en": "As one of the {w382}, I bid you welcome, my princess {w479}."
+ },
+ "s079:31": {
+  "src": "f52692037b",
+  "en": "Thank you. But you don't have to call me something so grand. I can't get used to it..."
+ },
+ "s079:32": {
+  "src": "d402c0ef46",
+  "en": "{c21} is fine. Just {c21}."
+ },
+ "s079:33": {
+  "src": "eb2793c876",
+  "en": "Oh, that's a nice name. Then I think I'll call you that."
+ },
+ "s079:34": {
+  "src": "b698cbc40a",
+  "en": "What's your name?"
+ },
+ "s079:35": {
+  "src": "22025917e1",
+  "en": "Me? Let's see... I guess you could call me {w3}."
+ },
+ "s079:36": {
+  "src": "3ecb782958",
+  "en": "Hello, {c23.k24}. I knew you'd be here."
+ },
+ "s079:37": {
+  "src": "705b3b48c1",
+  "en": "After all, {w399} is the home of the {w382}."
+ },
+ "s079:38": {
+  "src": "ffb7bb1e99",
+  "en": "Oh, you could tell I'm from the {w382} just by looking at me?"
+ },
+ "s079:39": {
+  "src": "9da2de2fea",
+  "en": "And you even know my name. That's a princess {w479} for you."
+ },
+ "s079:40": {
+  "src": "7db8eb4c74",
+  "en": "Y-Yeah, well. But you don't have to call me something so grand. I can't get used to it."
+ },
+ "s079:41": {
+  "src": "d402c0ef46",
+  "en": "{c21} is fine. Just {c21}."
+ },
+ "s079:42": {
+  "src": "1370e6398b",
+  "en": "Oh, that's a cute name. Then I think I'll call you that."
+ },
+ "s079:43": {
+  "src": "e6ae6aef24",
+  "en": "\"O maiden with your pretty basket, gathering herbs upon this hill, tell me of your house, tell me your name...\""
+ },
+ "s079:44": {
+  "src": "f64c7e8e9c",
+  "en": "\"And I shall tell you mine, my house and my name as well.\""
+ },
+ "s079:45": {
+  "src": "a9e446c1d9",
+  "en": "Did you know? Long ago, to tell someone your name..."
+ },
+ "s079:46": {
+  "src": "00ea576cde",
+  "en": "meant the same as giving them your heart."
+ },
+ "s079:47": {
+  "src": "327b3a375f",
+  "en": "Oh, I see... Huh?"
+ },
+ "s079:48": {
+  "src": "14c6e57b7d",
+  "en": "Whaaat?!"
+ },
+ "s079:49": {
+  "src": "78f12da299",
+  "en": "Heh, you're blushing. You're so cute."
+ },
+ "s079:50": {
+  "src": "43ea0f90c3",
+  "en": "{c23.k24}."
+ },
+ "s079:51": {
+  "src": "984e27e773",
+  "en": "Why don't you stop sweet-talking every girl you find without thinking of what comes after?"
+ },
+ "s079:52": {
+  "src": "4c13864e57",
+  "en": "Oh, it's you. Sorry, I've got no eyes for men."
+ },
+ "s079:53": {
+  "src": "6682a7a09c",
+  "en": "Do you know each other?"
+ },
+ "s079:54": {
+  "src": "2c605b1bca",
+  "en": "I'm not sure I'd put it that way... Well, please use your imagination."
+ },
+ "s079:55": {
+  "src": "4aacb75677",
+  "en": "{c23.k24}, you have not changed."
+ },
+ "s079:56": {
+  "src": "d9f9063a93",
+  "en": "Hey, if it isn't {c23.k28}. It's been a while."
+ },
+ "s079:57": {
+  "src": "c60213bf1b",
+  "en": "When did you get to know the princess?"
+ },
+ "s079:58": {
+  "src": "6e0074dc10",
+  "en": "You're not as innocent as you look."
+ },
+ "s079:59": {
+  "src": "18057036a9",
+  "en": "If you say such things, you will trouble {c23.k21}."
+ },
+ "s079:60": {
+  "src": "5ab3065ac6",
+  "en": "I am one of {c23.k21}'s {w480}."
+ },
+ "s079:61": {
+  "src": "b67fd13fc2",
+  "en": "...The {w480}?"
+ },
+ "s079:62": {
+  "src": "f5e4866431",
+  "en": "(Oh, that light... Could it be?)"
+ },
+ "s079:63": {
+  "src": "05c996c88f",
+  "en": "I'm sorry, {c23.k21}."
+ },
+ "s079:64": {
+  "src": "46c83c7b6f",
+  "en": "Please don't think that everyone in {w48} is like this."
+ },
+ "s079:65": {
+  "src": "c1a3612744",
+  "en": "Look, {c23.k28} grew up in {w48}, too, you know."
+ },
+ "s079:66": {
+  "src": "34c5c4db5d",
+  "en": "At least you know better than to mention yourself."
+ },
+ "s079:67": {
+  "src": "81df850aa0",
+  "en": "But look at you, Atsumori."
+ },
+ "s079:68": {
+  "src": "1698f57711",
+  "en": "Traveling with such a cute girl."
+ },
+ "s079:69": {
+  "src": "8ebec9640e",
+  "en": "Please do not put it like that. You will trouble {c23.k21}."
+ },
+ "s079:70": {
+  "src": "5ab3065ac6",
+  "en": "I am one of {c23.k21}'s {w480}."
+ },
+ "s079:71": {
+  "src": "430c3a4e2d",
+  "en": "{c23.k24}. You are one of the {w480}, too."
+ },
+ "s079:72": {
+  "src": "fa1f9ab76d",
+  "en": "{c23.k24}, you are one of the {w480}, too."
+ },
+ "s079:73": {
+  "src": "09bd3a3751",
+  "en": "Huh, me?"
+ },
+ "s079:74": {
+  "src": "8769466b10",
+  "en": "Yes. The {w480} of the {w490}, with the energy of fire. {c23.k24} is the {w502}.",
+  "drop": [
+   "{w487}"
+  ]
+ },
+ "s079:75": {
+  "src": "8769466b10",
+  "en": "Yes. The {w480} of the {w490}, with the energy of fire. {c23.k24} is the {w502}.",
+  "drop": [
+   "{w487}"
+  ]
+ },
+ "s079:76": {
+  "src": "1ef65fb601",
+  "en": "Hey, now. The {w480}, those are the ones who protect the {w476}..."
+ },
+ "s079:77": {
+  "src": "ae9d823839",
+  "en": "That's kind of a problem."
+ },
+ "s079:78": {
+  "src": "7ddb95bd6a",
+  "en": "So {c23.k24} is the eighth of the {w480}."
+ },
+ "s079:79": {
+  "src": "6c120826b6",
+  "en": "If it's just you and me, I don't mind."
+ },
+ "s079:80": {
+  "src": "758fc06918",
+  "en": "That's a little... I'd rather be with everyone."
+ },
+ "s079:81": {
+  "src": "cbca9cebab",
+  "en": "Too bad. Then no."
+ },
+ "s079:82": {
+  "src": "603ab23ec4",
+  "en": "It pains me to refuse an invitation from a cute princess, though."
+ },
+ "s079:83": {
+  "src": "eb636b0aa6",
+  "en": "I'd love to say that you can bother me as much as you like, princess..."
+ },
+ "s079:84": {
+  "src": "fe3de29de3",
+  "en": "But I'm not keen on it. Working for free doesn't suit me."
+ },
+ "s079:85": {
+  "src": "4d41a814bd",
+  "en": "A trip with a cute princess does sound tempting, though."
+ },
+ "s079:86": {
+  "src": "a3c04256aa",
+  "en": "But let's see... You'll be in {w48} for a while, right?"
+ },
+ "s079:87": {
+  "src": "349c553467",
+  "en": "Then I'll come and see you."
+ },
+ "s079:88": {
+  "src": "a48a4bdd60",
+  "en": "We need some time to get to know each other, don't we?"
+ },
+ "s079:89": {
+  "src": "e040bcb16c",
+  "en": "{c23.k21}. Will you allow me to come and see you again?"
+ },
+ "s079:90": {
+  "src": "5e5aab8543",
+  "en": "S-Sure."
+ },
+ "s079:91": {
+  "src": "51ec617d89",
+  "en": "I'm glad. See you, then."
+ },
+ "s079:92": {
+  "src": "092801cb15",
+  "en": "Oh!"
+ },
+ "s079:93": {
+  "src": "62f28c9a9b",
+  "en": "There is no need to worry. He leapt into the trees."
+ },
+ "s079:94": {
+  "src": "4fc7d15ac6",
+  "en": "As I thought, he isn't easy to deal with."
+ },
+ "s079:95": {
+  "src": "5f467c0570",
+  "en": "But it may be convenient for us that {c23.k24} is one of the {w480}."
+ },
+ "s079:96": {
+  "src": "ce27d9cc96",
+  "en": "Huh? What do you mean?"
+ },
+ "s079:97": {
+  "src": "b6a0e31e4b",
+  "en": "Oh, nothing. I just think we've found a good guide to {w48}."
+ }
+}

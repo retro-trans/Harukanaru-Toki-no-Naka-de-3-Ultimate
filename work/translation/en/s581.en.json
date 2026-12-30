@@ -1,0 +1,878 @@
+{
+ "s581:0": {
+  "src": "3ca6cd18d0",
+  "en": "The weather's nice again today. The laundry looks like it'll dry well, too."
+ },
+ "s581:1": {
+  "src": "ae88786c77",
+  "en": "The war with the Heike, and the fight with Dakiniten, had ended, and it was a year since {c23.k34} had pardoned us."
+ },
+ "s581:2": {
+  "src": "77a43eae46",
+  "en": "We had come to Kyou, and were living in the mansion at {w334}."
+ },
+ "s581:3": {
+  "src": "2b26def78d",
+  "en": "Spring had come around again, and I could feel that our life in Kyou had completely settled down."
+ },
+ "s581:4": {
+  "src": "799c5dc985",
+  "en": "I feel a little sad that the cherry blossoms have fallen, but..."
+ },
+ "s581:5": {
+  "src": "cdbb5fe1a2",
+  "en": "now we can enjoy the scent of the citrus flowers. It's fresh, and it feels good."
+ },
+ "s581:6": {
+  "src": "e85fd8d642",
+  "en": "It makes me wish that the scent would pass to the clothes that we washed."
+ },
+ "s581:7": {
+  "src": "ed06c84760",
+  "en": "Yep, that's so true. Then we'd always be in a good mood."
+ },
+ "s581:8": {
+  "src": "f96bbe8077",
+  "en": "Kagetoki, so this is where you were. You have a guest."
+ },
+ "s581:9": {
+  "src": "aac9ab70bb",
+  "en": "Huh, here, at our house?"
+ },
+ "s581:10": {
+  "src": "604880bfd2",
+  "en": "I don't think that I'd promised to meet anyone... I wonder what it is."
+ },
+ "s581:11": {
+  "src": "661337615a",
+  "en": "I wonder... I did not ask what he wanted, but... he seemed to be troubled."
+ },
+ "s581:12": {
+  "src": "f4d8e5cc46",
+  "en": "I guess I shouldn't keep him waiting. Shall I go and see him first?"
+ },
+ "s581:13": {
+  "src": "842d3f83f9",
+  "en": "Lord Kajiwara, I am very sorry to push my way into your mansion so suddenly."
+ },
+ "s581:14": {
+  "src": "35219d2a20",
+  "en": "I know that this is your day of rest, but--"
+ },
+ "s581:15": {
+  "src": "a2231f7c53",
+  "en": "Oh, please don't be so formal."
+ },
+ "s581:16": {
+  "src": "aa534478ce",
+  "en": "But what's the matter? Is it something that you can't talk about at the office?"
+ },
+ "s581:17": {
+  "src": "c039e48b8c",
+  "en": "Yes... Truly... it is just as you guess."
+ },
+ "s581:18": {
+  "src": "d80871db85",
+  "en": "It is something that is hard to talk about... I hesitate even to consult Lord Kajiwara about it, but..."
+ },
+ "s581:19": {
+  "src": "3f9bf7b0f5",
+  "en": "(...He looks so serious.)"
+ },
+ "s581:20": {
+  "src": "4772d0d9ad",
+  "en": "(His hands look stiff, too, he's so nervous...)"
+ },
+ "s581:21": {
+  "src": "dfc68b4437",
+  "en": "...Having come this far, I cannot very well not tell you."
+ },
+ "s581:22": {
+  "src": "284b92196f",
+  "en": "I have come to ask this of you, and I stake my life upon it."
+ },
+ "s581:23": {
+  "src": "0ef21fd27f",
+  "en": "Would you please compose a poem in my place?!"
+ },
+ "s581:24": {
+  "src": "18b43a9223",
+  "en": "A poem?"
+ },
+ "s581:25": {
+  "src": "7d41032b0d",
+  "en": "Is that all that you wanted to ask?"
+ },
+ "s581:26": {
+  "src": "a660e7a4be",
+  "en": "Yes... Since I came to Rokuhara, I have become friendly with the court nobles, too."
+ },
+ "s581:27": {
+  "src": "efe031fb26",
+  "en": "{w278}, too, has ordered us"
+ },
+ "s581:28": {
+  "src": "cdf0e0d144",
+  "en": "to make our ties with Kyou sure ones."
+ },
+ "s581:29": {
+  "src": "62b06ef53a",
+  "en": "I am bad at it, but I learned the manners of Kyou, and at last I have been invited to a {w797}."
+ },
+ "s581:30": {
+  "src": "38720d3f1c",
+  "en": "Oh, y-yeah... I see."
+ },
+ "s581:31": {
+  "src": "9aa6a76505",
+  "en": "Yep, laying the groundwork every day is important. I think that it's admirable."
+ },
+ "s581:32": {
+  "src": "5f2b7a1284",
+  "en": "It is no laughing matter!"
+ },
+ "s581:33": {
+  "src": "39ac707e10",
+  "en": "Since I came to Kyou, I have trouble enough with everyday manners, and now poems, too!"
+ },
+ "s581:34": {
+  "src": "3731d8b1fa",
+  "en": "I have never once in my life composed one."
+ },
+ "s581:35": {
+  "src": "6444dd9e76",
+  "en": "If I copied what others do, it would surely be nothing but a thin veneer."
+ },
+ "s581:36": {
+  "src": "830af781f9",
+  "en": "I can already see them sneering at me, as a {w396}, a boar who knows nothing of elegance!"
+ },
+ "s581:37": {
+  "src": "e732b52478",
+  "en": "Y-You're right. It's not something that you can learn overnight."
+ },
+ "s581:38": {
+  "src": "567543d562",
+  "en": "But in {w46}'s society, poetry is something that you just have to know..."
+ },
+ "s581:39": {
+  "src": "2989e8edfb",
+  "en": "I have already given up on my having any talent for poetry. But Lord Kajiwara, you...!"
+ },
+ "s581:40": {
+  "src": "a19255901b",
+  "en": "I hear that {w278} values your talent for poetry highly, too, and that the two of you compose poems together."
+ },
+ "s581:41": {
+  "src": "833f89fbc7",
+  "en": "Lord Kajiwara, famed as a man of elegance, you are my only hope. Please!"
+ },
+ "s581:42": {
+  "src": "0c4bc1b3fb",
+  "en": "No, no, no, no! I'm not all that good at poetry, either."
+ },
+ "s581:43": {
+  "src": "0111f20b82",
+  "en": "It's just that there wasn't anyone else to share {c23.k34}'s hobby."
+ },
+ "s581:44": {
+  "src": "0740cf817b",
+  "en": "Do not say anything so cruel."
+ },
+ "s581:45": {
+  "src": "ab145f868e",
+  "en": "Please lend me your strength, to protect the pride of the warriors of Kantou."
+ },
+ "s581:46": {
+  "src": "9df06a627e",
+  "en": "(I kind of feel sorry for him...)"
+ },
+ "s581:47": {
+  "src": "303b095849",
+  "en": "Hmm..."
+ },
+ "s581:48": {
+  "src": "297c62349e",
+  "en": "If you count on me that much, I can't say no..."
+ },
+ "s581:49": {
+  "src": "3c5454838b",
+  "en": "All right, all right. Just leave it to me!"
+ },
+ "s581:50": {
+  "src": "ced8659d85",
+  "en": "Th-Then, Lord Kajiwara!"
+ },
+ "s581:51": {
+  "src": "2e43d231fa",
+  "en": "If you tell me the theme of the {w797}, and the place, and who's coming..."
+ },
+ "s581:52": {
+  "src": "b0e83d5633",
+  "en": "I'll make two or three that should be fine."
+ },
+ "s581:53": {
+  "src": "7883504686",
+  "en": "Thank you very much. I shall never forget this kindness!"
+ },
+ "s581:54": {
+  "src": "43f9bcc461",
+  "en": "...And so you agreed, just like that, to compose poems for other people, {c23.k27}."
+ },
+ "s581:55": {
+  "src": "0d78830cc7",
+  "en": "I can't very well leave him to it."
+ },
+ "s581:56": {
+  "src": "76e6587dd7",
+  "en": "Over in Kamakura, they hardly ever hold a {w797}."
+ },
+ "s581:57": {
+  "src": "ce6837b03e",
+  "en": "If you're suddenly told to make a poem after you come to Kyou, anyone would be at a loss, right?"
+ },
+ "s581:58": {
+  "src": "d0d0c4aef0",
+  "en": "But will it be all right? You agreed to it so easily."
+ },
+ "s581:59": {
+  "src": "28d93df161",
+  "en": "At this time of year, there's no lack of things to write about, and I can manage two or three."
+ },
+ "s581:60": {
+  "src": "a501e40d4b",
+  "en": "The theme is to see the cherry blossoms at night, from a boat..."
+ },
+ "s581:61": {
+  "src": "1f1b395804",
+  "en": "Also, the {w798} of Kadenokouji, known for his integrity, invited us, so--"
+ },
+ "s581:62": {
+  "src": "5c03aac832",
+  "en": "the content shouldn't be too playful... Something like this, I guess."
+ },
+ "s581:63": {
+  "src": "7728cb8336",
+  "en": "Wow, you made one in no time at all!"
+ },
+ "s581:64": {
+  "src": "0b6cc06249",
+  "en": "Haha... I'm embarrassed, if you're so impressed."
+ },
+ "s581:65": {
+  "src": "a8bb57fd41",
+  "en": "It isn't a great masterpiece, you know."
+ },
+ "s581:66": {
+  "src": "014d8c1bd9",
+  "en": "But it's amazing. You can make a poem right away."
+ },
+ "s581:67": {
+  "src": "8f2a0e61c1",
+  "en": "There are times when you have to make a clever poem in reply on the spot."
+ },
+ "s581:68": {
+  "src": "5891339449",
+  "en": "I keep myself ready to make them, with the help of old poems and things."
+ },
+ "s581:69": {
+  "src": "500ca0117d",
+  "en": "I used to be in Kyou, too, so I'm glad that I learned this sort of thing."
+ },
+ "s581:70": {
+  "src": "378134281b",
+  "en": "Then the poem that he asked for is easily solved. I'm glad."
+ },
+ "s581:71": {
+  "src": "957b1101e3",
+  "en": "See, there's no need to worry, right?"
+ },
+ "s581:72": {
+  "src": "8ac15a5068",
+  "en": "You're right. If this is really all there is to it, that is."
+ },
+ "s581:73": {
+  "src": "166773e9c3",
+  "en": "And then..."
+ },
+ "s581:74": {
+  "src": "a3fca95f82",
+  "en": "That time, we just laughed about it, but a while later--"
+ },
+ "s581:75": {
+  "src": "bacdbefc95",
+  "en": "Huh? What's the matter, I wonder? There's a crowd at the gate."
+ },
+ "s581:76": {
+  "src": "9655eb91ac",
+  "en": "Did something happen, I wonder?"
+ },
+ "s581:77": {
+  "src": "aab156a850",
+  "en": "Let's hurry inside!"
+ },
+ "s581:78": {
+  "src": "beba8e0ee4",
+  "en": "Excuse me, please let us through!"
+ },
+ "s581:79": {
+  "src": "82816b865a",
+  "en": "{c23.k27}! What happened? There's a crowd in front of the gate!"
+ },
+ "s581:80": {
+  "src": "3419192ae9",
+  "en": "Oh... Sorry. I surprised you, didn't I?"
+ },
+ "s581:81": {
+  "src": "9bb5a9a980",
+  "en": "They say that there'll be another {w797} soon."
+ },
+ "s581:82": {
+  "src": "3c8a284264",
+  "en": "A {w797}? Like the one the other day?"
+ },
+ "s581:83": {
+  "src": "6b602f6641",
+  "en": "Yep. I'm thankful to say that the poem from the other day was well received, it seems."
+ },
+ "s581:84": {
+  "src": "bc332991d9",
+  "en": "But the rumor got around, and a whole lot of people have gathered."
+ },
+ "s581:85": {
+  "src": "b54c6c5eeb",
+  "en": "It's a bit of a problem."
+ },
+ "s581:86": {
+  "src": "21cb49c251",
+  "en": "It's more than a bit!"
+ },
+ "s581:87": {
+  "src": "5792bea7b2",
+  "en": "What do you mean to do with that many people?"
+ },
+ "s581:88": {
+  "src": "a2f9116c22",
+  "en": "Kagetoki, your guests are waiting."
+ },
+ "s581:89": {
+  "src": "5de679405f",
+  "en": "But if you are tired, shall I turn them away?"
+ },
+ "s581:90": {
+  "src": "b7463889f8",
+  "en": "I guess I can't very well do that..."
+ },
+ "s581:91": {
+  "src": "a4486ae6d7",
+  "en": "In my position, it'd be bad to look as if I'd favored just one man..."
+ },
+ "s581:92": {
+  "src": "4da6531d65",
+  "en": "I'll go and hear them out, at least."
+ },
+ "s581:93": {
+  "src": "e5f91b5a72",
+  "en": "And so... you agreed to it again?"
+ },
+ "s581:94": {
+  "src": "0dfb8bb76e",
+  "en": "If I could've said no, I'd have wanted to, too, but..."
+ },
+ "s581:95": {
+  "src": "c7dce58c10",
+  "en": "they're all in so much trouble..."
+ },
+ "s581:96": {
+  "src": "e590c4c3e5",
+  "en": "W-Well, you don't have to worry, nope."
+ },
+ "s581:97": {
+  "src": "a15db3c132",
+  "en": "We seem to have a lot more time this time, too. I'll manage."
+ },
+ "s581:98": {
+  "src": "4411bc79f4",
+  "en": "(He's putting on a brave face, but he's definitely pushing himself.)"
+ },
+ "s581:99": {
+  "src": "01df2fc90c",
+  "en": "(Is he really okay, I wonder...?)"
+ },
+ "s581:100": {
+  "src": "601b09ed23",
+  "en": "After that, {c23.k27} went on making poems until late every night..."
+ },
+ "s581:101": {
+  "src": "e344405bc9",
+  "en": "{c23.k27} looked a bit pale today, didn't he? I wonder if he's all right."
+ },
+ "s581:102": {
+  "src": "8f35fb9508",
+  "en": "Lately, he seems to be working hard at it until late at night, too."
+ },
+ "s581:103": {
+  "src": "1e05c593cd",
+  "en": "His job keeps him busy enough. I'm worried about him."
+ },
+ "s581:104": {
+  "src": "4b2735c52b",
+  "en": "It's {c23.k27}'s own fault for agreeing to everything so readily."
+ },
+ "s581:105": {
+  "src": "3438059ca4",
+  "en": "He brought it on himself, so you don't have to worry about it."
+ },
+ "s581:106": {
+  "src": "b62d942341",
+  "en": "That may be true, but..."
+ },
+ "s581:107": {
+  "src": "612a3b5d00",
+  "en": "Maybe I'll take him some tea."
+ },
+ "s581:108": {
+  "src": "d31db00a71",
+  "en": "...\"From the boundless... falls the...\""
+ },
+ "s581:109": {
+  "src": "eac666d2e5",
+  "en": "Oh, it's no use. I used that in the last poem..."
+ },
+ "s581:110": {
+  "src": "dcb8f24479",
+  "en": "You seem to be... having a hard time of it."
+ },
+ "s581:111": {
+  "src": "336523cd20",
+  "en": "Yep... Well, but... I'm the one who agreed to it."
+ },
+ "s581:112": {
+  "src": "b24691114b",
+  "en": "Thank you, you brought me some tea. That helps."
+ },
+ "s581:113": {
+  "src": "d8b6f3d999",
+  "en": "A bush warbler's singing."
+ },
+ "s581:114": {
+  "src": "6f799afd87",
+  "en": "That's right, couldn't you write a poem about the song of the bush warbler?"
+ },
+ "s581:115": {
+  "src": "7de3075ea0",
+  "en": "Oh... Yep... But, sorry. I've made about twenty already about the song of the bush warbler."
+ },
+ "s581:116": {
+  "src": "b3644340b3",
+  "en": "I'm starting to run out of ideas."
+ },
+ "s581:117": {
+  "src": "ab53bf2958",
+  "en": "(He's in a really bad way... I have to do something.)"
+ },
+ "s581:118": {
+  "src": "4f62d8228d",
+  "en": "...I'll leave the tea here. Please take your time drinking it."
+ },
+ "s581:119": {
+  "src": "7a58f2968b",
+  "en": "(He really does seem to be in trouble. I want to help him somehow, but...)"
+ },
+ "s581:120": {
+  "src": "5947a954b4",
+  "en": "(I can't make waka at all, either. What should I do?)"
+ },
+ "s581:121": {
+  "src": "ed8dc019f0",
+  "en": "Sorry to bother you. We're coming in."
+ },
+ "s581:122": {
+  "src": "43a1c6cb95",
+  "en": "{c23.k23}, {c23.k25}. What's the matter?"
+ },
+ "s581:123": {
+  "src": "7e261e01b5",
+  "en": "Sorry to come so suddenly. {c23.k27} seems to have no spirit lately."
+ },
+ "s581:124": {
+  "src": "3f890ca615",
+  "en": "We were passing by near here, so we thought that we'd drop in."
+ },
+ "s581:125": {
+  "src": "a68674c17c",
+  "en": "So you can tell that he isn't well, too."
+ },
+ "s581:126": {
+  "src": "f39ea9adc0",
+  "en": "He's doing his duty. I've got no complaints, but it's been on my mind."
+ },
+ "s581:127": {
+  "src": "a92b60dcac",
+  "en": "I wondered if {c23.k34} had given him some harsh order."
+ },
+ "s581:128": {
+  "src": "c99934a7ce",
+  "en": "Oh, it's nothing as serious as that."
+ },
+ "s581:129": {
+  "src": "5785e21a51",
+  "en": "The truth is, {c23.k27}..."
+ },
+ "s581:130": {
+  "src": "03809189ec",
+  "en": "He's having a hard time making poems for other people?!"
+ },
+ "s581:131": {
+  "src": "3eb8d08df4",
+  "en": "What does he think he's doing?!"
+ },
+ "s581:132": {
+  "src": "4588e0867d",
+  "en": "He should make them do things like that themselves!"
+ },
+ "s581:133": {
+  "src": "075a35947c",
+  "en": "(Uh-oh, this is bad. I made him angry...)"
+ },
+ "s581:134": {
+  "src": "1f160645ee",
+  "en": "{c23.k27} doesn't need to be bothered with their private affairs, too."
+ },
+ "s581:135": {
+  "src": "0e07fefc2d",
+  "en": "If it's hard for him to say no, I'll say no to them for him."
+ },
+ "s581:136": {
+  "src": "2881b7de61",
+  "en": "Please don't get angry at him without hearing his side."
+ },
+ "s581:137": {
+  "src": "83253fcc6e",
+  "en": "If you think of how {w774} was judged in Kyou, I can well understand why he couldn't leave it alone."
+ },
+ "s581:138": {
+  "src": "a992e5f95e",
+  "en": "The nobles of Kyou look down on those who can't do the arts of the court."
+ },
+ "s581:139": {
+  "src": "10c26a5914",
+  "en": "{c23.k27} is taking care to uphold {c23.k34}'s prestige, too."
+ },
+ "s581:140": {
+  "src": "dcbfd1c3c2",
+  "en": "I think that you could give him credit for his efforts."
+ },
+ "s581:141": {
+  "src": "7eae54a7d3",
+  "en": "But we can't let {c23.k27} go on wearing himself out like this, either."
+ },
+ "s581:142": {
+  "src": "3e3ff5cd97",
+  "en": "You're right... We'll have to think about what to do from now on."
+ },
+ "s581:143": {
+  "src": "b306886c9d",
+  "en": "First, the poems that he's already agreed to have to be finished."
+ },
+ "s581:144": {
+  "src": "fd81f7669d",
+  "en": "Should we divide them up, and make poems, too?"
+ },
+ "s581:145": {
+  "src": "6706c0e7f2",
+  "en": "I don't think that's a good plan, either. {c23.k27}'s reputation is at stake."
+ },
+ "s581:146": {
+  "src": "5948c12b46",
+  "en": "First, we should give {c23.k27} the surroundings that he needs to make poems."
+ },
+ "s581:147": {
+  "src": "472199c7ac",
+  "en": "All {c23.k27} does is go back and forth between Rokuhara and here, so he can't think of anything to write about..."
+ },
+ "s581:148": {
+  "src": "812126b965",
+  "en": "Maybe it'd be better to go out, for a change of mood."
+ },
+ "s581:149": {
+  "src": "b98113c44f",
+  "en": "Oh, that's a fine idea."
+ },
+ "s581:150": {
+  "src": "3887889217",
+  "en": "{c23.k21}, thank you for the tea. I'm returning the cup--"
+ },
+ "s581:151": {
+  "src": "b5813c01c5",
+  "en": "Huh? {c23.k23}, {c23.k25}. So you're both here."
+ },
+ "s581:152": {
+  "src": "f0b678ade4",
+  "en": "Yes, to see how you are. We heard all about it."
+ },
+ "s581:153": {
+  "src": "4181c59019",
+  "en": "No more making poems for today. We're going to {w71}."
+ },
+ "s581:154": {
+  "src": "2db66db740",
+  "en": "Huh, {w71}? Why, all of a sudden?"
+ },
+ "s581:155": {
+  "src": "75adaadb79",
+  "en": "It's too unhealthy to shut yourself up in the mansion on a fine day like this."
+ },
+ "s581:156": {
+  "src": "95cf56d1bf",
+  "en": "You'll get better ideas if you go outside, too."
+ },
+ "s581:157": {
+  "src": "cdcd35a7a3",
+  "en": "Hmm... You're right. I'm happy that you're inviting me, but..."
+ },
+ "s581:158": {
+  "src": "026d75c126",
+  "en": "it's gotten to where I can't really go out to have fun right now..."
+ },
+ "s581:159": {
+  "src": "37bbd87b40",
+  "en": "You haven't agreed to something again, have you?"
+ },
+ "s581:160": {
+  "src": "1aeedf756e",
+  "en": "Huh? Um, well..."
+ },
+ "s581:161": {
+  "src": "50cd26d605",
+  "en": "Come to think of it, the {w457} from the {w456} asked Kagetoki for some favor..."
+ },
+ "s581:162": {
+  "src": "55cb245a30",
+  "en": "I heard a rumor like that as I was leaving. Is it true?"
+ },
+ "s581:163": {
+  "src": "403269ca90",
+  "en": "Oh, no, no, it's nothing much."
+ },
+ "s581:164": {
+  "src": "e1a75e42a3",
+  "en": "He's in {w776} with the {w775}'s daughter, and he wants me to help him tell her how he feels..."
+ },
+ "s581:165": {
+  "src": "b4eda3b949",
+  "en": "You mean..."
+ },
+ "s581:166": {
+  "src": "dadb171af6",
+  "en": "You even agreed to make love poems?!"
+ },
+ "s581:167": {
+  "src": "d031f25123",
+  "en": "{c23.k27}! You're too soft on them all!"
+ },
+ "s581:168": {
+  "src": "c8ca6714d6",
+  "en": "That's right!"
+ },
+ "s581:169": {
+  "src": "73953d2232",
+  "en": "Anyway, if someone else makes a thing like that, there's no feeling in it."
+ },
+ "s581:170": {
+  "src": "441ff7a5ee",
+  "en": "Never mind that, let's go out today!"
+ },
+ "s581:171": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s581:172": {
+  "src": "78f5e25c83",
+  "en": "No buts. We're going."
+ },
+ "s581:173": {
+  "src": "82ad03296b",
+  "en": "Ah... What nice weather. It's been a long time since I felt such a pleasant wind."
+ },
+ "s581:174": {
+  "src": "60cb2d67c4",
+  "en": "It feels different from when we came for the cherry blossoms."
+ },
+ "s581:175": {
+  "src": "6daf5abd41",
+  "en": "It's dyed bright red with azaleas. It's just like the leaves in autumn."
+ },
+ "s581:176": {
+  "src": "ae189861cd",
+  "en": "Next to the fresh green of the maples, the colors look even more vivid."
+ },
+ "s581:177": {
+  "src": "e57db65c25",
+  "en": "The sunshine's warm, too. It's just the day for a picnic."
+ },
+ "s581:178": {
+  "src": "2ef0af3c11",
+  "en": "Let's have our lunch over there."
+ },
+ "s581:179": {
+  "src": "2bbd4bd6a4",
+  "en": "You care more for food than for flowers, don't you?"
+ },
+ "s581:180": {
+  "src": "a503ffa625",
+  "en": "No, we're going to have lunch while we look at the flowers!"
+ },
+ "s581:181": {
+  "src": "506b8f7af1",
+  "en": "It tastes better than usual when you sit in the grass to eat, right?"
+ },
+ "s581:182": {
+  "src": "0a00dfb1b4",
+  "en": "You're right. Then shall we go over there?"
+ },
+ "s581:183": {
+  "src": "c1fe993f5f",
+  "en": "{c23.k30}, let's go and get some water."
+ },
+ "s581:184": {
+  "src": "88149875da",
+  "en": "Okay."
+ },
+ "s581:185": {
+  "src": "c91923cd65",
+  "en": "Haah... I think I can take it easy. This is a nice break."
+ },
+ "s581:186": {
+  "src": "7640483bb5",
+  "en": "{c23.k27}."
+ },
+ "s581:187": {
+  "src": "099228cf66",
+  "en": "What?"
+ },
+ "s581:188": {
+  "src": "ccde197b00",
+  "en": "You're good at poetry and at {w777}, too. Men like you are rare in Kamakura."
+ },
+ "s581:189": {
+  "src": "2ac0713a23",
+  "en": "...If anything were to happen to you, {c23.k34} would be in trouble, and so would I."
+ },
+ "s581:190": {
+  "src": "392e90ab70",
+  "en": "Remember that."
+ },
+ "s581:191": {
+  "src": "863544a858",
+  "en": "{c23.k23}..."
+ },
+ "s581:192": {
+  "src": "af53c66a44",
+  "en": "Lunch is ready."
+ },
+ "s581:193": {
+  "src": "915e647520",
+  "en": "--What's the matter? Did you have a fight with {c23.k23}?"
+ },
+ "s581:194": {
+  "src": "f2b1495ab1",
+  "en": "{c18}No, I was just thinking how much everyone worries about me."
+ },
+ "s581:195": {
+  "src": "36148bf88d",
+  "en": "{c19}I have you, and I have my friends. I was thinking that I really am a lucky man."
+ },
+ "s581:196": {
+  "src": "95112b8722",
+  "en": "Hehe, what's this, all of a sudden?"
+ },
+ "s581:197": {
+  "src": "f263fdf92e",
+  "en": "I guess it's weird. I've gotten strangely easy to move to tears."
+ },
+ "s581:198": {
+  "src": "8998a1ff42",
+  "en": "I did my best together with you, and now I'm here, like this..."
+ },
+ "s581:199": {
+  "src": "c15ecd6673",
+  "en": "and it makes me so happy... that I can hardly stand it."
+ },
+ "s581:200": {
+  "src": "50301092fe",
+  "en": "--Oh. I think I could make a poem right now."
+ },
+ "s581:201": {
+  "src": "842b579908",
+  "en": "Whaat, were you still thinking about poems?"
+ },
+ "s581:202": {
+  "src": "12d00130d4",
+  "en": "No, no, it's not one of the poems that they asked me for."
+ },
+ "s581:203": {
+  "src": "a082647c46",
+  "en": "It's not something you make because someone asked you to. It's my..."
+ },
+ "s581:204": {
+  "src": "fde02848aa",
+  "en": "Your what, {c23.k27}?"
+ },
+ "s581:205": {
+  "src": "8706ff0bf2",
+  "en": "I've thought of a love poem... to give to you."
+ },
+ "s581:206": {
+  "src": "be24aae568",
+  "en": "--And so, as for what happened after that..."
+ },
+ "s581:207": {
+  "src": "cbeff5e780",
+  "en": "L-Lord Kajiwara, is it true that you will no longer compose poems for us?"
+ },
+ "s581:208": {
+  "src": "024e253d79",
+  "en": "Yep, a poem is something that you should compose yourself, after all."
+ },
+ "s581:209": {
+  "src": "bdacb8a926",
+  "en": "Otherwise, there's no feeling in it, nope."
+ },
+ "s581:210": {
+  "src": "4eef7f5f6f",
+  "en": "But then what are we supposed to do--?!"
+ },
+ "s581:211": {
+  "src": "a6a9c613b9",
+  "en": "Let's all hold waka lessons, here at this mansion."
+ },
+ "s581:212": {
+  "src": "62179ce19b",
+  "en": "It's all right. The nobles of Kyou studied to be able to compose them, too, just the same."
+ },
+ "s581:213": {
+  "src": "5d7c06f9e0",
+  "en": "There's no way that the men of {w351}, with their {w778} will, can't do it!"
+ },
+ "s581:214": {
+  "src": "8b16d52b4e",
+  "en": "After all, you've got me! There's no need to worry."
+ },
+ "s581:215": {
+  "src": "9159fad71a",
+  "en": "Lord Kajiwara! We are counting on you."
+ },
+ "s581:217": {
+  "src": "fd46e0d65b",
+  "en": "I shall follow you all my life!"
+ },
+ "s581:218": {
+  "src": "9d94ce27a8",
+  "en": "{c23.k27}... Have you really learned your lesson, I wonder?"
+ },
+ "s581:219": {
+  "src": "1e77b87605",
+  "en": "It looks like this mansion will stay lively for a while yet."
+ }
+}

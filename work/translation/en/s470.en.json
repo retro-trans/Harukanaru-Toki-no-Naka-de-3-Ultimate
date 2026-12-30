@@ -1,0 +1,366 @@
+{
+ "s470:0": {
+  "src": "5b60491c28",
+  "en": "What did you do to {c23.k30}?!"
+ },
+ "s470:1": {
+  "src": "57f1567186",
+  "en": "I won't back down! I won't let you have your way."
+ },
+ "s470:2": {
+  "src": "5c7483f541",
+  "en": "I won't forgive you for making {c23.k30} cry."
+ },
+ "s470:3": {
+  "src": "4af16690f3",
+  "en": "You can't! You mustn't listen to him."
+ },
+ "s470:4": {
+  "src": "d42b41a589",
+  "en": "You won't do as {c23.k36} says, will you?"
+ },
+ "s470:5": {
+  "src": "a931594e9c",
+  "en": "All right... if that's what you really want to do, {c23.k30}."
+ },
+ "s470:6": {
+  "src": "650800a62a",
+  "en": "...No... I... I came all this way, and..."
+ },
+ "s470:7": {
+  "src": "a7ce110fc2",
+  "en": "Weep, and mourn."
+ },
+ "s470:8": {
+  "src": "c2e665cec3",
+  "en": "For now, sink into the sea of your grief as much as you like."
+ },
+ "s470:9": {
+  "src": "f0315e3ba9",
+  "en": "But do not forget."
+ },
+ "s470:10": {
+  "src": "3c812393ed",
+  "en": "As long as you are the {w478}, you cannot defy {w241}, which is in my hands."
+ },
+ "s470:11": {
+  "src": "54bfa11a9d",
+  "en": "--{c23.k30}! {c23.k30}, I'm here!"
+ },
+ "s470:12": {
+  "src": "54058744b5",
+  "en": "... {c23.k21}...?"
+ },
+ "s470:13": {
+  "src": "b1aafe9d2c",
+  "en": "So there were still rats hiding... You are noisy. Stand back."
+ },
+ "s470:14": {
+  "src": "947f6202dc",
+  "en": "{c23.k36}, are you the one who hurt {c23.k30}?"
+ },
+ "s470:15": {
+  "src": "e2cd70fb45",
+  "en": "I only answered what this {c23.k30} asked me."
+ },
+ "s470:16": {
+  "src": "9d103410f6",
+  "en": "That {w25}'s power is in my hands. That I am the one who inherited {w25}'s power."
+ },
+ "s470:17": {
+  "src": "1f85159492",
+  "en": "Hahahaha. You do as you please on my {w56}, and you say that to me?"
+ },
+ "s470:18": {
+  "src": "1c1727fc98",
+  "en": "... Ngh..."
+ },
+ "s470:19": {
+  "src": "9d52ecac68",
+  "en": "I only answered the {w478}'s question."
+ },
+ "s470:20": {
+  "src": "40912a85ff",
+  "en": "If she weeps and wails to hear it, she need only not have heard it."
+ },
+ "s470:21": {
+  "src": "f28772bdb6",
+  "en": "{c23.k30}. I shall give you your first duty in my service."
+ },
+ "s470:22": {
+  "src": "4ba1043e02",
+  "en": "Destroy them."
+ },
+ "s470:23": {
+  "src": "afd8d804c6",
+  "en": "What are you saying? There's no way that {c23.k30} would obey an order like that."
+ },
+ "s470:24": {
+  "src": "d958212971",
+  "en": "Now... I wonder."
+ },
+ "s470:25": {
+  "src": "2976630e72",
+  "en": "If you serve me, then the {w25} that you long for--"
+ },
+ "s470:26": {
+  "src": "5e6a4fe652",
+  "en": "I might let you meet him, once at least."
+ },
+ "s470:27": {
+  "src": "15d98e16e1",
+  "en": "Meet... him?"
+ },
+ "s470:28": {
+  "src": "1d1a1485ea",
+  "en": "I told you that {w25}'s power is in my hands."
+ },
+ "s470:29": {
+  "src": "17f00af5bf",
+  "en": "If you serve me well... I might consider it."
+ },
+ "s470:30": {
+  "src": "5628b71f96",
+  "en": "{c23.k30}!"
+ },
+ "s470:31": {
+  "src": "d6258a7956",
+  "en": "I know... It's all right. I'm all right..."
+ },
+ "s470:32": {
+  "src": "47c8512952",
+  "en": "I'm... a fool, but I won't make a mistake like that."
+ },
+ "s470:33": {
+  "src": "f42f2edeed",
+  "en": "You and I could never be enemies."
+ },
+ "s470:34": {
+  "src": "085bf3d85e",
+  "en": "...Of course not. Even if I could see him, just once--"
+ },
+ "s470:35": {
+  "src": "83173f1291",
+  "en": "{c23.k21}, I would never sacrifice you."
+ },
+ "s470:36": {
+  "src": "6da71e5a06",
+  "en": "{c23.k21}... At a time like this, you really are..."
+ },
+ "s470:37": {
+  "src": "bfdf7e6b55",
+  "en": "There's no helping you, is there?"
+ },
+ "s470:38": {
+  "src": "8bde25fdca",
+  "en": "If I sacrificed you for my sake, and only for my sake..."
+ },
+ "s470:39": {
+  "src": "75134ddccf",
+  "en": "if I hurt you, when you're so precious to me, there's no way that I could be happy."
+ },
+ "s470:40": {
+  "src": "8c4f70bece",
+  "en": "{c23.k21}... Please. Lend me... your hand."
+ },
+ "s470:41": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ },
+ "s470:42": {
+  "src": "f9e37a5f58",
+  "en": "I want you to support me. If you're here, I won't be led astray."
+ },
+ "s470:43": {
+  "src": "809d41a696",
+  "en": "Because by myself, I may not be able to stand up to {c23.k36}."
+ },
+ "s470:44": {
+  "src": "a9e2845ee2",
+  "en": "If I can help you, then sure."
+ },
+ "s470:45": {
+  "src": "11370418b7",
+  "en": "No one can help me but you."
+ },
+ "s470:46": {
+  "src": "19d74473ae",
+  "en": "Are you sure, {c23.k30}? Even if you can never again meet {w25}, whom you serve?"
+ },
+ "s470:47": {
+  "src": "f4fb16166b",
+  "en": "{c23.k36}, I won't be led astray by your honeyed words!"
+ },
+ "s470:48": {
+  "src": "252869f56d",
+  "en": "I know it."
+ },
+ "s470:49": {
+  "src": "3f68ba0424",
+  "en": "That even if I did as you say, I'd never see him."
+ },
+ "s470:50": {
+  "src": "03661cee08",
+  "en": "Oh...? How do you know that?"
+ },
+ "s470:51": {
+  "src": "3431b903f2",
+  "en": "He wasn't someone who would give in to force, and give up."
+ },
+ "s470:52": {
+  "src": "5eb8fd66c6",
+  "en": "He would never give in to your rule."
+ },
+ "s470:53": {
+  "src": "3533154838",
+  "en": "I want to be someone that he wouldn't be ashamed of."
+ },
+ "s470:54": {
+  "src": "7efa0504e0",
+  "en": "The one I loved was quick to anger, and argumentative--"
+ },
+ "s470:55": {
+  "src": "85fe643eb7",
+  "en": "and suspicious, and clumsy... but honest..."
+ },
+ "s470:56": {
+  "src": "72f068f8dd",
+  "en": "I loved him, and he loved me, too."
+ },
+ "s470:57": {
+  "src": "b30f201e0d",
+  "en": "If I gave in here, I'd be betraying him."
+ },
+ "s470:58": {
+  "src": "963148fc16",
+  "en": "And not only him."
+ },
+ "s470:59": {
+  "src": "56038e0ae0",
+  "en": "I'd betray the people who didn't abandon me, and who supported me, too."
+ },
+ "s470:60": {
+  "src": "5eb87941b6",
+  "en": "I'll never do that. I won't be led astray!"
+ },
+ "s470:61": {
+  "src": "07a657c36d",
+  "en": "Hehe... I understand your feelings so well that it hurts."
+ },
+ "s470:62": {
+  "src": "ec621edbf5",
+  "en": "And what can you do with those feelings?"
+ },
+ "s470:63": {
+  "src": "040f56933d",
+  "en": "Love that is only words is an empty thing."
+ },
+ "s470:64": {
+  "src": "55a53acce1",
+  "en": "That's not true. I won't let you say that."
+ },
+ "s470:65": {
+  "src": "66d3a9114f",
+  "en": "{c23.k30} knows what it is to be truly empty, and how it hurts to have no choice but to freeze your feelings."
+ },
+ "s470:66": {
+  "src": "ce417fed9a",
+  "en": "It isn't love that's only words!"
+ },
+ "s470:67": {
+  "src": "e70765983d",
+  "en": "{c23.k36}, give back the reverse scale-- Give back the one who is precious to me."
+ },
+ "s470:68": {
+  "src": "421921556c",
+  "en": "I have to do what he must be wishing for now."
+ },
+ "s470:69": {
+  "src": "d1787affe4",
+  "en": "So in the end, you, too, only want this reverse scale."
+ },
+ "s470:70": {
+  "src": "d812f773d1",
+  "en": "They speak of love, but all that people seek is power that obeys their will."
+ },
+ "s470:71": {
+  "src": "b4aaf5d941",
+  "en": "--What...?! The reverse scale is still stirring...!!"
+ },
+ "s470:72": {
+  "src": "effe6d01f6",
+  "en": "Oh... His power... {w25}'s power... is gathering."
+ },
+ "s470:73": {
+  "src": "b42abf99e3",
+  "en": "{w25}...?!"
+ },
+ "s470:74": {
+  "src": "a62a41769c",
+  "en": "Be still! Be still, {w25}!!"
+ },
+ "s470:75": {
+  "src": "868a662ef6",
+  "en": "You have no power to break my binding."
+ },
+ "s470:76": {
+  "src": "8caf7068ee",
+  "en": "--{w25}... You really... hadn't perished."
+ },
+ "s470:77": {
+  "src": "320fa5e97e",
+  "en": "Hehe... Learn how strong a curse lies on the reverse scale, the source of your power."
+ },
+ "s470:78": {
+  "src": "ec94e04a85",
+  "en": "You cannot break my binding."
+ },
+ "s470:79": {
+  "src": "b26af1f70b",
+  "en": "{w25}!! It's me... It's me! Don't you know me?!"
+ },
+ "s470:80": {
+  "src": "a8bd9f0b9c",
+  "en": "({w25} looks like he's in pain. He's fighting {c23.k36}'s binding.)"
+ },
+ "s470:81": {
+  "src": "3d7832a692",
+  "en": "Do not underestimate my power, which is beyond any human."
+ },
+ "s470:82": {
+  "src": "81ff349dff",
+  "en": "{w25}, god of destruction and stagnation! Devour them all!!"
+ },
+ "s470:83": {
+  "src": "2eff5e68c3",
+  "en": "I shall make you regret that you ever came back!!"
+ },
+ "s470:84": {
+  "src": "021c611473",
+  "en": "What should we do...? Kiyomori's still controlling {w25}..."
+ },
+ "s470:85": {
+  "src": "630bef3738",
+  "en": "{c23.k21}... Let's fight."
+ },
+ "s470:86": {
+  "src": "a69d9d847a",
+  "en": "{c23.k30}! What are you saying?"
+ },
+ "s470:87": {
+  "src": "ffb056da8f",
+  "en": "We can't let ourselves be beaten here."
+ },
+ "s470:88": {
+  "src": "a1366252b3",
+  "en": "If we win, and survive... there'll be a chance to bring him back to his senses--"
+ },
+ "s470:89": {
+  "src": "c10298bee0",
+  "en": "Hahahahaha!"
+ },
+ "s470:90": {
+  "src": "7bc4a27aee",
+  "en": "A {w479}, dead in the jaws of the one she loved. It was a sight to see."
+ }
+}

@@ -1,0 +1,970 @@
+{
+ "s512:0": {
+  "src": "43bbffe5d2",
+  "en": "After that long, long battle... peace was made with {w47}, too, and we left Hiraizumi."
+ },
+ "s512:1": {
+  "src": "544fa6e553",
+  "en": "We were bound for a new land."
+ },
+ "s512:2": {
+  "src": "6c463174ad",
+  "en": "So that there would be no war between {w528} and {w47}, and so that everyone could live happily..."
+ },
+ "s512:3": {
+  "src": "cfb4a447a5",
+  "en": "we set sail for the wide world."
+ },
+ "s512:4": {
+  "src": "8439848cce",
+  "en": "What happened this time showed me again that I need you."
+ },
+ "s512:5": {
+  "src": "27b14556de",
+  "en": "Even if I waver, I can go forward, because I'm with you."
+ },
+ "s512:6": {
+  "src": "44f3aaf909",
+  "en": "{c23.k23}..."
+ },
+ "s512:7": {
+  "src": "d53c59d1be",
+  "en": "I'm sorry for suddenly calling you out here to talk about this."
+ },
+ "s512:8": {
+  "src": "d51e7a0fad",
+  "en": "I wanted to tell you before I leave Hiraizumi, whatever happened."
+ },
+ "s512:9": {
+  "src": "3d23150bfd",
+  "en": "Huh? Are you going somewhere?"
+ },
+ "s512:10": {
+  "src": "02a737f059",
+  "en": "To leave this land..."
+ },
+ "s512:11": {
+  "src": "5c8641223f",
+  "en": "I think that it's the last service that I can do for the {w245}."
+ },
+ "s512:12": {
+  "src": "09a82ac0e8",
+  "en": "But, if you'd like to, um..."
+ },
+ "s512:13": {
+  "src": "dd6a023037",
+  "en": "you, too... together with me..."
+ },
+ "s512:14": {
+  "src": "c18e59007b",
+  "en": "Of course, you'll take me along with you, won't you?"
+ },
+ "s512:15": {
+  "src": "7decd30994",
+  "en": "Y-Yeah..."
+ },
+ "s512:16": {
+  "src": "5515e8052f",
+  "en": "Of course."
+ },
+ "s512:17": {
+  "src": "debf6e0482",
+  "en": "Heh."
+ },
+ "s512:18": {
+  "src": "f60464cc96",
+  "en": "What's the matter, {c23.k21}? Smiling to yourself all of a sudden..."
+ },
+ "s512:19": {
+  "src": "c4ed462bf7",
+  "en": "Sorry, sorry, but I can't tell you. It's a secret."
+ },
+ "s512:20": {
+  "src": "3f2fb63f2b",
+  "en": "(He did say that he had something to tell me when the war was over...)"
+ },
+ "s512:21": {
+  "src": "282a1e313f",
+  "en": "(But to say that he wants to be with me even after we leave {w528}...)"
+ },
+ "s512:22": {
+  "src": "4b4a502240",
+  "en": "(I never thought that he'd confess his love so clearly.)"
+ },
+ "s512:23": {
+  "src": "6271f2ebd6",
+  "en": "Hehehehe."
+ },
+ "s512:24": {
+  "src": "77e4623175",
+  "en": "Geez, you've been like that this whole time."
+ },
+ "s512:25": {
+  "src": "9c6b76c2d5",
+  "en": "I can't help it, my face just smiles by itself."
+ },
+ "s512:26": {
+  "src": "a5970ca616",
+  "en": "Huh? Come to think of it, I haven't seen {c23.k23} around."
+ },
+ "s512:27": {
+  "src": "a3958fd1e5",
+  "en": "Is {c23.k23} the only one you care about? The other men are gone, too."
+ },
+ "s512:28": {
+  "src": "5186446ef7",
+  "en": "I wonder where they went."
+ },
+ "s512:29": {
+  "src": "fe48a02e04",
+  "en": "..."
+ },
+ "s512:30": {
+  "src": "fe48a02e04",
+  "en": "..."
+ },
+ "s512:31": {
+  "src": "fe48a02e04",
+  "en": "..."
+ },
+ "s512:32": {
+  "src": "1ac4ce55e5",
+  "en": "Haah..."
+ },
+ "s512:33": {
+  "src": "dd5889bdd6",
+  "en": "What on earth's the matter with you, {c23.k23}? You're so gloomy that I can't stand it."
+ },
+ "s512:34": {
+  "src": "f879a40703",
+  "en": "And after I went to the trouble of getting a ship that can cross to the continent."
+ },
+ "s512:35": {
+  "src": "9594dd7680",
+  "en": "You've done nothing but brood ever since we left the harbor."
+ },
+ "s512:36": {
+  "src": "3df5a0b23e",
+  "en": "Oh, yeah... Sorry."
+ },
+ "s512:37": {
+  "src": "f307a33ef8",
+  "en": "It was careless of me, as the commander, to show a worried face in front of everyone."
+ },
+ "s512:38": {
+  "src": "f1817feef6",
+  "en": "That part's fine. It's just that we're on a cramped ship, you know?"
+ },
+ "s512:39": {
+  "src": "659dafa182",
+  "en": "If you brood the whole time, we can't help noticing."
+ },
+ "s512:40": {
+  "src": "9aed27789b",
+  "en": "Well, if it's something you can talk about, let's hear it."
+ },
+ "s512:41": {
+  "src": "f9b01b24b6",
+  "en": "It's healthier than keeping it all to yourself and worrying."
+ },
+ "s512:42": {
+  "src": "93005c026d",
+  "en": "...You're right. If it's all of you..."
+ },
+ "s512:43": {
+  "src": "df4f973ceb",
+  "en": "maybe I can talk about it. The truth is--"
+ },
+ "s512:44": {
+  "src": "711fc19691",
+  "en": "--The proper way to propose marriage?"
+ },
+ "s512:45": {
+  "src": "19db7bf3c0",
+  "en": "Wait... that's what you were worried about?"
+ },
+ "s512:46": {
+  "src": "4c4be8f622",
+  "en": "What do you mean, \"that\"? It's a serious matter that will decide my whole life."
+ },
+ "s512:47": {
+  "src": "f55420d97f",
+  "en": "Sure, but... you still hadn't told her how you feel?"
+ },
+ "s512:48": {
+  "src": "98b6715c24",
+  "en": "I thought that had been settled long ago..."
+ },
+ "s512:49": {
+  "src": "378a702a87",
+  "en": "I did talk to her about going to the continent together, but..."
+ },
+ "s512:50": {
+  "src": "55cd8923be",
+  "en": "it seems that she keeps dodging the question."
+ },
+ "s512:51": {
+  "src": "0d85c09e61",
+  "en": "I know that I should talk to her properly once more, though."
+ },
+ "s512:52": {
+  "src": "035d93112e",
+  "en": "You're awfully clumsy, for the {w245} commander who's famous for his godlike speed."
+ },
+ "s512:53": {
+  "src": "574233b879",
+  "en": "There's no helping it!"
+ },
+ "s512:54": {
+  "src": "1e5b6a8d61",
+  "en": "I looked for a chance any number of times while we were in Hiraizumi."
+ },
+ "s512:55": {
+  "src": "7307e17daa",
+  "en": "But whenever I was about to tell her, she'd cut me off, and there was just no {w454}."
+ },
+ "s512:56": {
+  "src": "3c77df3bef",
+  "en": "Maybe she's trying to avoid having that talk with you?"
+ },
+ "s512:57": {
+  "src": "6642889c01",
+  "en": "...!"
+ },
+ "s512:58": {
+  "src": "7a06eb9205",
+  "en": "{c23.k22}!"
+ },
+ "s512:59": {
+  "src": "adf504ed85",
+  "en": "--...No, I don't mind. ...I'd had a vague feeling that it was so, too."
+ },
+ "s512:60": {
+  "src": "4f04a74392",
+  "en": "But that's exactly why I don't like to leave it vague like this."
+ },
+ "s512:61": {
+  "src": "22119807e5",
+  "en": "I need to know how she feels, and get a clear yes or no."
+ },
+ "s512:62": {
+  "src": "7b9a32258f",
+  "en": "You're right. What we do from now on will change, depending on how things are between you two."
+ },
+ "s512:63": {
+  "src": "a6141a612e",
+  "en": "There may be some who hope to turn the tables, too, you know?"
+ },
+ "s512:64": {
+  "src": "601686e13b",
+  "en": "Turn the tables? What do you mean?"
+ },
+ "s512:65": {
+  "src": "9a7b8e2c82",
+  "en": "{c23.k23}. First, think of yourself, and not of others."
+ },
+ "s512:66": {
+  "src": "ce2efe831d",
+  "en": "You made a promise to {c23.k21}, did you not?"
+ },
+ "s512:67": {
+  "src": "842257f5b0",
+  "en": "That when this war was over, you would tell her of your feelings."
+ },
+ "s512:68": {
+  "src": "36f30a2894",
+  "en": "Yes... I did."
+ },
+ "s512:69": {
+  "src": "aff8c229b9",
+  "en": "Then should I keep my promise right now, after all?"
+ },
+ "s512:70": {
+  "src": "349cbf6900",
+  "en": "I wonder about that."
+ },
+ "s512:71": {
+  "src": "31aafd08dd",
+  "en": "If you're going to go strolling up to her empty-handed at this point, I can't agree."
+ },
+ "s512:72": {
+  "src": "6269bd9efd",
+  "en": "{c23.k24}... What are you plotting?"
+ },
+ "s512:73": {
+  "src": "0a3831f3fa",
+  "en": "I'm saying it for {c23.k23}'s own good."
+ },
+ "s512:74": {
+  "src": "2701edb41c",
+  "en": "Just think about it. How many days has it been since the ship left the harbor?"
+ },
+ "s512:75": {
+  "src": "fc6c1a7859",
+  "en": "You promised her \"when the war's over,\" and then you just left it at that."
+ },
+ "s512:76": {
+  "src": "9591a713d9",
+  "en": "At a time like that, what's in the princess's heart is--"
+ },
+ "s512:77": {
+  "src": "d2587089f1",
+  "en": "She must be wondering why the promise isn't kept."
+ },
+ "s512:78": {
+  "src": "63aa7e517a",
+  "en": "But... if a promise that one has waited for is kept, one is happy."
+ },
+ "s512:79": {
+  "src": "7883791373",
+  "en": "Then... I do not think that it would be a bad thing to tell her of his feelings now..."
+ },
+ "s512:80": {
+  "src": "ef72f7c581",
+  "en": "I wonder. Getting her hopes up doesn't mean that it'll go well."
+ },
+ "s512:81": {
+  "src": "469b8aefbb",
+  "en": "You've kept her waiting this long."
+ },
+ "s512:82": {
+  "src": "4dd3e92b8b",
+  "en": "You won't look good unless you've got the very best place, time, and words all ready."
+ },
+ "s512:83": {
+  "src": "7c65577798",
+  "en": "Her hopes have grown that much, so if you disappoint her..."
+ },
+ "s512:84": {
+  "src": "7e8a514d77",
+  "en": "it may lead to the worst result."
+ },
+ "s512:85": {
+  "src": "48a95b257b",
+  "en": "...! But what am I supposed to do on a ship like this?"
+ },
+ "s512:86": {
+  "src": "8912362c9a",
+  "en": "...Why do you not send her a poem first?"
+ },
+ "s512:87": {
+  "src": "4cc4d7323a",
+  "en": "A poem?"
+ },
+ "s512:88": {
+  "src": "77455e45fe",
+  "en": "...Yes. With a poem, you can tell her of your feelings, wherever you are."
+ },
+ "s512:89": {
+  "src": "62cef1388d",
+  "en": "It is a proper way to propose marriage, and courteous to the lady, too."
+ },
+ "s512:90": {
+  "src": "27d594fe30",
+  "en": "I think that it is the usual thing to send a letter with a poem first..."
+ },
+ "s512:91": {
+  "src": "1259ebf2e1",
+  "en": "I see... There's something in that."
+ },
+ "s512:92": {
+  "src": "3026bfb499",
+  "en": "You're too soft, {c23.k28}."
+ },
+ "s512:93": {
+  "src": "8ddd34fabd",
+  "en": "You think she could read it if she got a letter with a poem in it?"
+ },
+ "s512:94": {
+  "src": "22ed33aee4",
+  "en": "What... do you mean?"
+ },
+ "s512:95": {
+  "src": "fb62fb05d4",
+  "en": "Senpai would... ask {c23.k30} about it, and have her read it for her."
+ },
+ "s512:96": {
+  "src": "8c4fc6ee4b",
+  "en": "--And then {c23.k30} goes..."
+ },
+ "s512:97": {
+  "src": "bb7af04534",
+  "en": "\"I think that Lord {c23.k23} wrote it to mean this.\""
+ },
+ "s512:98": {
+  "src": "fef5d3002c",
+  "en": "\"So that's what it was. Thank you, Saku!\" That's how it'd go."
+ },
+ "s512:99": {
+  "src": "b9a8b7dc50",
+  "en": "That's a long way from the perfect mood, right? There's no romance in it at all."
+ },
+ "s512:100": {
+  "src": "5a129cc9da",
+  "en": "You're... right. That could easily happen."
+ },
+ "s512:101": {
+  "src": "cf8f0608d9",
+  "en": "Besides, I don't have a gift for poetry."
+ },
+ "s512:102": {
+  "src": "8cbbb446c1",
+  "en": "I've never been able to write a good poem, either."
+ },
+ "s512:103": {
+  "src": "b557067b9a",
+  "en": "I'm sorry, {c23.k28}... but it may not be for me."
+ },
+ "s512:104": {
+  "src": "43a94f997b",
+  "en": "At times like this, it's the guys who can dance or play music who come out ahead."
+ },
+ "s512:105": {
+  "src": "fe3517010e",
+  "en": "Oh, right, how about that?"
+ },
+ "s512:106": {
+  "src": "e8c47e452b",
+  "en": "About what?"
+ },
+ "s512:107": {
+  "src": "65876d34ff",
+  "en": "You were given a famous flute by {c23.k42} once, right?"
+ },
+ "s512:108": {
+  "src": "87baba2fe8",
+  "en": "You know a lot."
+ },
+ "s512:109": {
+  "src": "6750778c9a",
+  "en": "Well, rumors travel faster and further than the wind."
+ },
+ "s512:110": {
+  "src": "af01223092",
+  "en": "If you've got a famous flute like that, it's perfect."
+ },
+ "s512:111": {
+  "src": "3a9393271d",
+  "en": "You tell her, \"I'll play a song for you. I want you to listen.\""
+ },
+ "s512:112": {
+  "src": "2458d23541",
+  "en": "A starry, moonlit sky above, and a wondrous melody on the earth below..."
+ },
+ "s512:113": {
+  "src": "05d16e1898",
+  "en": "It's a secret plan that'll melt even a stubborn girl's heart in no time."
+ },
+ "s512:114": {
+  "src": "71bd4e1592",
+  "en": "Huh. That's you for you. It's pretty convincing."
+ },
+ "s512:115": {
+  "src": "2d1b6fba06",
+  "en": "...You only say that because you don't know how I play the flute."
+ },
+ "s512:116": {
+  "src": "b2d116963a",
+  "en": "...Even if your skill is somewhat lacking... if you put your heart into it..."
+ },
+ "s512:117": {
+  "src": "5355fb3b58",
+  "en": "No, to be honest, I can't recommend it, either."
+ },
+ "s512:118": {
+  "src": "e3b6904c1e",
+  "en": "With {c23.k23}'s flute, it would be no time for telling her his feelings."
+ },
+ "s512:119": {
+  "src": "4c74ff46e1",
+  "en": "If you must play the flute, please do it where it won't reach my ears."
+ },
+ "s512:120": {
+  "src": "e66b81021e",
+  "en": "Just how awful is this flute of yours?"
+ },
+ "s512:121": {
+  "src": "d7beafe61d",
+  "en": "What about a flute?"
+ },
+ "s512:122": {
+  "src": "08eba0d6af",
+  "en": "--Ngh!"
+ },
+ "s512:123": {
+  "src": "ba985bbb5b",
+  "en": "You're all gathered together, and looking like you're having fun."
+ },
+ "s512:124": {
+  "src": "bffb2f1833",
+  "en": "What are you talking about?"
+ },
+ "s512:125": {
+  "src": "48b948bd62",
+  "en": "N-No... It has nothing to do with you."
+ },
+ "s512:126": {
+  "src": "b707ceb6ee",
+  "en": "Really?"
+ },
+ "s512:127": {
+  "src": "0f5f5b4026",
+  "en": "Th-That's right. We were only talking about sailing the ship."
+ },
+ "s512:128": {
+  "src": "dd998f07a6",
+  "en": "Huh? But... I feel like I've been hearing my name for a while now..."
+ },
+ "s512:129": {
+  "src": "f45140cc42",
+  "en": "What...? How much of it did you hear?!"
+ },
+ "s512:130": {
+  "src": "df3a02c3c9",
+  "en": "From around the part about some poem."
+ },
+ "s512:131": {
+  "src": "14cb13e101",
+  "en": "That's almost from the very start! Were you eavesdropping?!"
+ },
+ "s512:132": {
+  "src": "056c034186",
+  "en": "Why would you think that?! I wasn't eavesdropping."
+ },
+ "s512:133": {
+  "src": "d70fa5ea75",
+  "en": "You're all gathered on a cramped ship like this, talking so loudly."
+ },
+ "s512:134": {
+  "src": "c6cb314862",
+  "en": "I only heard bits and pieces of it."
+ },
+ "s512:135": {
+  "src": "4463bb730c",
+  "en": "But you left me out, and you're all talking about something that sounds fun."
+ },
+ "s512:136": {
+  "src": "d59a8ea0fc",
+  "en": "That's not fair."
+ },
+ "s512:137": {
+  "src": "d49f9a5d9c",
+  "en": "We're talking about something that I can't tell you!"
+ },
+ "s512:138": {
+  "src": "6aa9939759",
+  "en": "I'll tell you properly as soon as it's decided!"
+ },
+ "s512:139": {
+  "src": "d236aeb187",
+  "en": "Go over there!!"
+ },
+ "s512:140": {
+  "src": "c99c82fbf0",
+  "en": "Y--You don't have to say it like that!"
+ },
+ "s512:141": {
+  "src": "224d921259",
+  "en": "Fine. If it's something that you can't tell me, then don't!!"
+ },
+ "s512:142": {
+  "src": "8c85505b88",
+  "en": "--Oh, w-wait! {c23.k21}!"
+ },
+ "s512:143": {
+  "src": "e36583c7c8",
+  "en": "Aw, now you've done it."
+ },
+ "s512:144": {
+  "src": "ee4c7da1f4",
+  "en": "It doesn't look like you'll be telling her how you feel anytime soon."
+ },
+ "s512:145": {
+  "src": "8a9f5dddcb",
+  "en": "He ran after her in a hurry, but will he be all right?"
+ },
+ "s512:146": {
+  "src": "c241db3782",
+  "en": "Well, we've done all that we can do."
+ },
+ "s512:147": {
+  "src": "6226006fcc",
+  "en": "From here on, let's leave it to {c23.k23}'s own wits."
+ },
+ "s512:148": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s512:149": {
+  "src": "2adef842b3",
+  "en": "...{c23.k21}."
+ },
+ "s512:150": {
+  "src": "ec868ed9b6",
+  "en": "...Do you want something?"
+ },
+ "s512:151": {
+  "src": "13b7929614",
+  "en": "I know that you're angry, but look at me."
+ },
+ "s512:152": {
+  "src": "6cf51c6740",
+  "en": "You've got things to talk about with everyone, right?"
+ },
+ "s512:153": {
+  "src": "d3a70abcc7",
+  "en": "Shouldn't you be doing that instead of talking to me?"
+ },
+ "s512:154": {
+  "src": "c72e87e1e8",
+  "en": "What I said just now--"
+ },
+ "s512:155": {
+  "src": "dcbbf69b86",
+  "en": "I'm sorry. I shouldn't have said it."
+ },
+ "s512:156": {
+  "src": "4776235a0f",
+  "en": "I didn't want you to know what we were talking about..."
+ },
+ "s512:157": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s512:158": {
+  "src": "95420e25b6",
+  "en": "What on earth... were you talking about?"
+ },
+ "s512:159": {
+  "src": "d58fbccc09",
+  "en": "Something that you can't even tell me..."
+ },
+ "s512:160": {
+  "src": "fe48a02e04",
+  "en": "..."
+ },
+ "s512:161": {
+  "src": "d863fd959b",
+  "en": "{c18}There's no need to dodge it at this point."
+ },
+ "s512:162": {
+  "src": "86c7b7a542",
+  "en": "I'm sorry, but I have no beautiful flowers, and no music."
+ },
+ "s512:163": {
+  "src": "5281118913",
+  "en": "It may not be what you were hoping for..."
+ },
+ "s512:164": {
+  "src": "4c4faf0be9",
+  "en": "Even so, I want to tell you now. Will you listen?"
+ },
+ "s512:165": {
+  "src": "eef30d3fcf",
+  "en": "Y-Yes."
+ },
+ "s512:166": {
+  "src": "d7b80ade13",
+  "en": "I love you."
+ },
+ "s512:167": {
+  "src": "8f6b4f2270",
+  "en": "Yes--"
+ },
+ "s512:168": {
+  "src": "01032d1df4",
+  "en": "Huh? And...?"
+ },
+ "s512:169": {
+  "src": "b066bc3bf3",
+  "en": "That's all."
+ },
+ "s512:170": {
+  "src": "ca9a86a0a5",
+  "en": "I told you. I'm sorry that I couldn't get a poem, or anything else..."
+ },
+ "s512:171": {
+  "src": "e5d78c9799",
+  "en": "I'd left it at a promise before the battle with Kamakura, hadn't I?"
+ },
+ "s512:172": {
+  "src": "a81c6780dd",
+  "en": "I asked you to wait for me until the world was at peace."
+ },
+ "s512:173": {
+  "src": "a30c21ce61",
+  "en": "And that was the last I said about it."
+ },
+ "s512:174": {
+  "src": "70089d720f",
+  "en": "It's a serious matter that will decide my whole life."
+ },
+ "s512:175": {
+  "src": "64c6e3f609",
+  "en": "Really, I should have made the mood better--"
+ },
+ "s512:176": {
+  "src": "afae191fa6",
+  "en": "and told you in some beautiful place."
+ },
+ "s512:177": {
+  "src": "d5d4b0762c",
+  "en": "That's what everyone said, too, but..."
+ },
+ "s512:178": {
+  "src": "4758b65eae",
+  "en": "Then... what you were talking about with everyone was..."
+ },
+ "s512:179": {
+  "src": "6e5a6659e5",
+  "en": "I couldn't use any of their ideas, but there's no helping it."
+ },
+ "s512:180": {
+  "src": "4f7743e1c0",
+  "en": "I can only be myself."
+ },
+ "s512:181": {
+  "src": "618ef424ba",
+  "en": "It felt like the best thing would be to tell you these feelings honestly."
+ },
+ "s512:182": {
+  "src": "f3df07b21d",
+  "en": "I want to walk into the future together, just the two of us."
+ },
+ "s512:183": {
+  "src": "c4d1f98e00",
+  "en": "Will you... wish for that, too?"
+ },
+ "s512:184": {
+  "src": "fe07f395e7",
+  "en": "Yes..."
+ },
+ "s512:185": {
+  "src": "c2cbf12baa",
+  "en": "Of course I do!"
+ },
+ "s512:186": {
+  "src": "8733935887",
+  "en": "--I see... ...Thank you."
+ },
+ "s512:187": {
+  "src": "e61803819b",
+  "en": "{c18}Haha, the tension's gone all at once, and my strength may go with it."
+ },
+ "s512:188": {
+  "src": "05e5f4bfc1",
+  "en": "I'd thought quite a lot about what I'd do if you turned me down, too."
+ },
+ "s512:189": {
+  "src": "8482d66aad",
+  "en": "Hehe, were you worried about something like that?"
+ },
+ "s512:190": {
+  "src": "83cf8da885",
+  "en": "There's no way that I'd turn you down."
+ },
+ "s512:191": {
+  "src": "dce8098340",
+  "en": "{c23.k21}, hold out your hand."
+ },
+ "s512:192": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s512:193": {
+  "src": "fc4a063ed3",
+  "en": "I don't know if it's suitable as a token of my proposal."
+ },
+ "s512:194": {
+  "src": "b406046861",
+  "en": "...It's my mother's {w788}."
+ },
+ "s512:195": {
+  "src": "732bbaca0c",
+  "en": "She gave it to me when we parted, so that it would protect me."
+ },
+ "s512:196": {
+  "src": "6bf1761eaa",
+  "en": "I want you to have it from now on."
+ },
+ "s512:197": {
+  "src": "ed5875029b",
+  "en": "Huh? S-Something so precious..."
+ },
+ "s512:198": {
+  "src": "464ebf7836",
+  "en": "I want you to have it because it's precious."
+ },
+ "s512:199": {
+  "src": "2756c15295",
+  "en": "As proof of my heart."
+ },
+ "s512:200": {
+  "src": "f5965a5de0",
+  "en": "{c23.k23}... Thank you. I'll take good care of it."
+ },
+ "s512:201": {
+  "src": "51a895a7c1",
+  "en": "Hehe, you really had nothing to worry about."
+ },
+ "s512:202": {
+  "src": "a09ee9bb76",
+  "en": "Even without a poem or flowers, your heart was in it, and that's far more romantic."
+ },
+ "s512:203": {
+  "src": "b43c383d0d",
+  "en": "Is... it?"
+ },
+ "s512:204": {
+  "src": "bb584102c1",
+  "en": "Yes. To think that I'd get such a lovely memory..."
+ },
+ "s512:205": {
+  "src": "280924440f",
+  "en": "And I thought that I'd already had your words of promise. I got an extra one."
+ },
+ "s512:206": {
+  "src": "a2661f0a48",
+  "en": "What are you talking about? When did I give you any words of promise?"
+ },
+ "s512:207": {
+  "src": "57a782f269",
+  "en": "You know, at {w537}, before we left {w528}."
+ },
+ "s512:208": {
+  "src": "cb20b0dad2",
+  "en": "You asked me to go to the continent with you, right?"
+ },
+ "s512:209": {
+  "src": "c513115f74",
+  "en": "I thought that was your proposal..."
+ },
+ "s512:210": {
+  "src": "771dc3259e",
+  "en": "A-Are you an idiot?! What part of that was a proposal?"
+ },
+ "s512:211": {
+  "src": "54e5d460b1",
+  "en": "I...--"
+ },
+ "s512:212": {
+  "src": "9ff12cfecb",
+  "en": "What do you mean, an idiot?! To me, it's a precious memory!"
+ },
+ "s512:213": {
+  "src": "deee0230e4",
+  "en": "It's the same for me, too."
+ },
+ "s512:214": {
+  "src": "a2eeea1fec",
+  "en": "But that was only an invitation to the continent!"
+ },
+ "s512:215": {
+  "src": "3bdf8dd5ea",
+  "en": "If you hadn't cut me off that time in the first place--"
+ },
+ "s512:216": {
+  "src": "e6eec09119",
+  "en": "it wouldn't have turned into such a bother."
+ },
+ "s512:217": {
+  "src": "a13cc03a28",
+  "en": "You don't have to say it like that!"
+ },
+ "s512:218": {
+  "src": "f22f666f39",
+  "en": "You looked like you were having trouble saying it, {c23.k23}, so I told you how I feel!"
+ },
+ "s512:219": {
+  "src": "4368039f65",
+  "en": "Don't tell me-- you meant that as a proposal from you?"
+ },
+ "s512:220": {
+  "src": "f2bc1dfde3",
+  "en": "I'd never have guessed."
+ },
+ "s512:221": {
+  "src": "6d1b5a61f4",
+  "en": "{c23.k23}, you idiot! You blockhead!"
+ },
+ "s512:222": {
+  "src": "f736960ba5",
+  "en": "It took me so much courage to say it that time, too."
+ },
+ "s512:223": {
+  "src": "2909202280",
+  "en": "It was such a special night, and what do you think a woman's heart is?!"
+ },
+ "s512:224": {
+  "src": "5a96a1daf8",
+  "en": "You're the one who could be a little more ladylike and cute at a time like this!"
+ },
+ "s512:225": {
+  "src": "6a3425b847",
+  "en": "Well, I'm sorry! This is just the way I am!"
+ },
+ "s512:226": {
+  "src": "3ca063ca8f",
+  "en": "Hehe. Geez, it looks like they've made up."
+ },
+ "s512:227": {
+  "src": "2c4b4b9c37",
+  "en": "It seems that there was no need to worry."
+ },
+ "s512:228": {
+  "src": "c63916244c",
+  "en": "...It's a cramped ship, after all..."
+ },
+ "s512:229": {
+  "src": "d2daff0323",
+  "en": "You'd think they'd know that we can hear everything if they fight like that."
+ },
+ "s512:230": {
+  "src": "e87361fc8c",
+  "en": "Oh, well. It was a nice way to kill time."
+ },
+ "s512:231": {
+  "src": "4418353d89",
+  "en": "But... should we truly not stop the two of them from quarreling?"
+ },
+ "s512:232": {
+  "src": "952e6b4915",
+  "en": "It's fine. Leave them alone."
+ },
+ "s512:233": {
+  "src": "c7ba2fc0cb",
+  "en": "Let's all just go to bed."
+ },
+ "s512:234": {
+  "src": "eb64157fa4",
+  "en": "It's only a lovers' quarrel, after all."
+ },
+ "s512:235": {
+  "src": "6a826dc2e7",
+  "en": "--You're always like this...!"
+ },
+ "s512:236": {
+  "src": "bd5999b089",
+  "en": "You're the one who's always... {c23.k23}!"
+ },
+ "s512:237": {
+  "src": "86b7cd6b31",
+  "en": "Tonight, too, the night grows late, as lively as ever."
+ },
+ "s512:238": {
+  "src": "0416a2d6f9",
+  "en": "The journey to the continent is still long."
+ },
+ "s512:239": {
+  "src": "3f0985f5da",
+  "en": "I'm sure that these fun days will go on just the same from now on, too."
+ },
+ "s512:240": {
+  "src": "bf337e1dd0",
+  "en": "Together with everyone... and with {c23.k23}."
+ },
+ "s512:241": {
+  "src": "b3aea447b8",
+  "en": "It was a spring night that gave me that feeling."
+ }
+}

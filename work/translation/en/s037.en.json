@@ -1,0 +1,437 @@
+{
+ "s037:0": {
+  "src": "49b22025ec",
+  "en": "Right, about {c23.k27}..."
+ },
+ "s037:1": {
+  "src": "193022cac3",
+  "en": "Sorry, could it wait until tomorrow? I think I'm tired today."
+ },
+ "s037:2": {
+  "src": "0632ec541c",
+  "en": "But he's good at what he does, right?"
+ },
+ "s037:3": {
+  "src": "19b41fcb3b",
+  "en": "Still, he's not a bad person."
+ },
+ "s037:4": {
+  "src": "6235af38dc",
+  "en": "All we can do now is trust {c23.k27}."
+ },
+ "s037:5": {
+  "src": "895c258c29",
+  "en": "I'm starting to get a little worried..."
+ },
+ "s037:6": {
+  "src": "24b0381ed3",
+  "en": "But his men look up to him, too."
+ },
+ "s037:7": {
+  "src": "19b41fcb3b",
+  "en": "Still, he's not a bad person."
+ },
+ "s037:8": {
+  "src": "6235af38dc",
+  "en": "All we can do now is trust {c23.k27}."
+ },
+ "s037:9": {
+  "src": "895c258c29",
+  "en": "I'm starting to get a little worried..."
+ },
+ "s037:10": {
+  "src": "19b41fcb3b",
+  "en": "Still, he's not a bad person."
+ },
+ "s037:11": {
+  "src": "6235af38dc",
+  "en": "All we can do now is trust {c23.k27}."
+ },
+ "s037:12": {
+  "src": "895c258c29",
+  "en": "I'm starting to get a little worried..."
+ },
+ "s037:13": {
+  "src": "b2ffd81e85",
+  "en": "All right. I won't tell anyone."
+ },
+ "s037:14": {
+  "src": "c0e4e2c9f6",
+  "en": "What's the problem? They're only rumors."
+ },
+ "s037:15": {
+  "src": "a1e21727b2",
+  "en": "Once the secret's out, you won't have to worry about rumors."
+ },
+ "s037:16": {
+  "src": "b8139b252c",
+  "en": "So I just need to keep quiet about it, right?"
+ },
+ "s037:17": {
+  "src": "3836131acc",
+  "en": "But it's easier not to have any secrets."
+ },
+ "s037:18": {
+  "src": "732f73ea69",
+  "en": "{c23.k21}. Do you have a moment?"
+ },
+ "s037:19": {
+  "src": "94453c1201",
+  "en": "What is it? Sure."
+ },
+ "s037:20": {
+  "src": "2c5c054401",
+  "en": "It's about {c23.k27}, and what happened this afternoon..."
+ },
+ "s037:21": {
+  "src": "8ddf64719a",
+  "en": "About {c23.k27}?"
+ },
+ "s037:22": {
+  "src": "0c177e0874",
+  "en": "He's... pretty different from what I'd heard."
+ },
+ "s037:23": {
+  "src": "ad533f74ff",
+  "en": "I did tell you not to expect too much, but you must be worried."
+ },
+ "s037:24": {
+  "src": "4e1d6bae3e",
+  "en": "I think I can see why he's popular."
+ },
+ "s037:25": {
+  "src": "69cf456a8b",
+  "en": "He is good at pleasing people, if nothing else."
+ },
+ "s037:26": {
+  "src": "ccfa3c8883",
+  "en": "...Is that it?"
+ },
+ "s037:27": {
+  "src": "1f41827b62",
+  "en": "Anyway, I'm glad we met him. It looks like he can do something about the barrier on {w61}."
+ },
+ "s037:28": {
+  "src": "f2e6822074",
+  "en": "I hope so..."
+ },
+ "s037:29": {
+  "src": "cd3806e0d3",
+  "en": "You saw it yourself, didn't you? He's really a coward, and yet he loves to show off."
+ },
+ "s037:30": {
+  "src": "a2dad0ed96",
+  "en": "Even when he isn't sure he can do something, he wants to look good, so he agrees to everything."
+ },
+ "s037:31": {
+  "src": "9a0450a599",
+  "en": "And then he ends up taking on all sorts of things he needn't have..."
+ },
+ "s037:32": {
+  "src": "9dda472bc3",
+  "en": "Hmm... So that's how {c23.k27} looks to you, {c23.k30}..."
+ },
+ "s037:33": {
+  "src": "8683b3b22f",
+  "en": "I wonder."
+ },
+ "s037:34": {
+  "src": "4e2cd11e3e",
+  "en": "You'd do better to think that he's only half as good as he says.",
+  "drop": [
+   "{c23.k27}"
+  ]
+ },
+ "s037:35": {
+  "src": "70925e8289",
+  "en": "You're pretty hard on him."
+ },
+ "s037:36": {
+  "src": "3d15f271cc",
+  "en": "But there are people who believe what {c23.k27} says."
+ },
+ "s037:37": {
+  "src": "2d4b1b97fd",
+  "en": "Doesn't that mean he must be pretty good?"
+ },
+ "s037:38": {
+  "src": "d8b941a40c",
+  "en": "I know he means no harm. But it's all on the surface."
+ },
+ "s037:39": {
+  "src": "99658ed12b",
+  "en": "But... maybe it takes talent to keep up appearances like that."
+ },
+ "s037:40": {
+  "src": "add78e7399",
+  "en": "And he promised he'd do something about the barrier on {w61}."
+ },
+ "s037:41": {
+  "src": "eaec239838",
+  "en": "I just hope he doesn't give up halfway..."
+ },
+ "s037:42": {
+  "src": "131c3b7ce1",
+  "en": "{c23.k21}. I'm sorry that my good-for-nothing brother is one of the {w480}."
+ },
+ "s037:43": {
+  "src": "07fef85f97",
+  "en": "I'll help you enough to make up for {c23.k27}."
+ },
+ "s037:44": {
+  "src": "fbdf24690b",
+  "en": "That's because he's a smooth talker, and good at covering up his mistakes."
+ },
+ "s037:45": {
+  "src": "8616c5d678",
+  "en": "Even so, isn't it amazing that people look up to him?"
+ },
+ "s037:46": {
+  "src": "ed093e651a",
+  "en": "I'd never thought of it that way."
+ },
+ "s037:47": {
+  "src": "5fd92b6780",
+  "en": "Do you have a second?"
+ },
+ "s037:48": {
+  "src": "d23785bcda",
+  "en": "Sure, come on in."
+ },
+ "s037:49": {
+  "src": "626a495e0c",
+  "en": "Good evening! You two were having fun. What were you talking about?"
+ },
+ "s037:50": {
+  "src": "807a3bdaba",
+  "en": "I was saying how amazing you are, {c23.k27}."
+ },
+ "s037:51": {
+  "src": "8f2d137057",
+  "en": "Huh? Really? That makes me happy."
+ },
+ "s037:52": {
+  "src": "7a53c250f2",
+  "en": "I wasn't praising {c23.k27}."
+ },
+ "s037:53": {
+  "src": "ff4dc49be9",
+  "en": "Haha, I figured."
+ },
+ "s037:54": {
+  "src": "2b5bde5f64",
+  "en": "But, {c23.k21}... Thank you."
+ },
+ "s037:55": {
+  "src": "52308329ce",
+  "en": "You're awfully hard on your brother. Did something happen?"
+ },
+ "s037:56": {
+  "src": "2f34a96c06",
+  "en": "He's always agreeing to do things he can't, and then whining about it."
+ },
+ "s037:57": {
+  "src": "4e9aab0764",
+  "en": "He's nothing but a smooth talker."
+ },
+ "s037:58": {
+  "src": "5fd92b6780",
+  "en": "Do you have a second?"
+ },
+ "s037:59": {
+  "src": "dca42acbb6",
+  "en": "Y-Yes! Come in."
+ },
+ "s037:60": {
+  "src": "10be651b4a",
+  "en": "Hm? Did I come at a bad time?"
+ },
+ "s037:61": {
+  "src": "2b9ffa1722",
+  "en": "Sorry. Should I come back later?"
+ },
+ "s037:62": {
+  "src": "309b9dbe90",
+  "en": "Don't trouble yourself. There's no need for that."
+ },
+ "s037:63": {
+  "src": "b8417338aa",
+  "en": "Hmm... Now I'm kind of curious."
+ },
+ "s037:64": {
+  "src": "344279cdd1",
+  "en": "(Ugh... I'm sorry, {c23.k27}.)"
+ },
+ "s037:65": {
+  "src": "eac557c1d4",
+  "en": "...So, {c23.k27}, what brings you here?"
+ },
+ "s037:66": {
+  "src": "24187d09ec",
+  "en": "Right, right, I almost forgot. The thing is, I have a favor to ask..."
+ },
+ "s037:67": {
+  "src": "f44de48862",
+  "en": "{c23.k21}. Could you keep what happened in the garden this afternoon a secret?"
+ },
+ "s037:68": {
+  "src": "136d870a86",
+  "en": "In the garden...? You mean about not wanting to fight the {w30}?"
+ },
+ "s037:69": {
+  "src": "494b375ce2",
+  "en": "Yeah. That, and, um... the laundry, too."
+ },
+ "s037:70": {
+  "src": "8257fea6d9",
+  "en": "...? Is that something you need to keep secret?"
+ },
+ "s037:71": {
+  "src": "bdabe832cd",
+  "en": "Believe it or not, I'm the {w296} of the {w245}."
+ },
+ "s037:72": {
+  "src": "72b62a5e18",
+  "en": "If word got around that I'm a coward who loves doing laundry, it'd be bad."
+ },
+ "s037:73": {
+  "src": "e1021d029f",
+  "en": "You're worried about rumors, {c23.k27}..."
+ },
+ "s037:74": {
+  "src": "bccffe7c3c",
+  "en": "Hmm, let's see."
+ },
+ "s037:75": {
+  "src": "13770ff630",
+  "en": "If their general hates fighting, it affects how the men feel, and morale, and so on..."
+ },
+ "s037:76": {
+  "src": "51d34762d8",
+  "en": "Well, anyway, it'd make things awkward in all sorts of ways."
+ },
+ "s037:77": {
+  "src": "a0811ab65f",
+  "en": "I guess it might be hard to understand..."
+ },
+ "s037:78": {
+  "src": "c212598d17",
+  "en": "...Oh. So it's awkward for someone in your position, {c23.k27}."
+ },
+ "s037:79": {
+  "src": "1b75faad4b",
+  "en": "No, no, no, I can't do that."
+ },
+ "s037:80": {
+  "src": "fa0e122308",
+  "en": "I'd be happy if nobody minded, the way you don't."
+ },
+ "s037:81": {
+  "src": "a82f3f2f21",
+  "en": "For me, it's not just my own problem, or, how do I put it..."
+ },
+ "s037:82": {
+  "src": "8ab5879927",
+  "en": "Haah... What am I going to do? You really won't?"
+ },
+ "s037:83": {
+  "src": "13cba9228b",
+  "en": "...{c23.k21}, would you go along with {c23.k27}'s selfish request?"
+ },
+ "s037:84": {
+  "src": "ac8e513de7",
+  "en": "A few words aren't going to cure {c23.k27} of putting on airs."
+ },
+ "s037:85": {
+  "src": "34dd11295b",
+  "en": "I'm sure he'll come and beg you again and again until you say yes."
+ },
+ "s037:86": {
+  "src": "65693db9b5",
+  "en": "(Ugh... I definitely don't want that.)"
+ },
+ "s037:87": {
+  "src": "c4c71b9dbf",
+  "en": "Gods, Buddhas, great {c21}, please!"
+ },
+ "s037:88": {
+  "src": "54d26cac32",
+  "en": "Please keep it a secret!"
+ },
+ "s037:89": {
+  "src": "66cedbfe39",
+  "en": "Oh, all right... I just have to keep it a secret, right?"
+ },
+ "s037:90": {
+  "src": "6f2b35686b",
+  "en": "Phew. I didn't know what I was going to do for a minute there."
+ },
+ "s037:91": {
+  "src": "999a957e2f",
+  "en": "Really? Thank goodness! It never hurts to ask."
+ },
+ "s037:92": {
+  "src": "0d4becc285",
+  "en": "Now I'll have to thank you somehow."
+ },
+ "s037:93": {
+  "src": "3bc372b11f",
+  "en": "Um, it was the barrier on {w61}, right? Just leave it to me."
+ },
+ "s037:94": {
+  "src": "b1349810dd",
+  "en": "Or would it be better to work hard as one of the {w480}?"
+ },
+ "s037:95": {
+  "src": "a34a5ee0f3",
+  "en": "If I can... could I ask for both?"
+ },
+ "s037:96": {
+  "src": "43c2514485",
+  "en": "Hahaha. Yep, of course."
+ },
+ "s037:97": {
+  "src": "6ce729d763",
+  "en": "Thanks. You saved me. Sorry it's so late. Well, good night."
+ },
+ "s037:98": {
+  "src": "021090eba2",
+  "en": "Honestly, {c23.k27}. I'm sorry for all the noise."
+ },
+ "s037:99": {
+  "src": "220b8edbc9",
+  "en": "No, it's nothing you need to worry about, {c23.k30}."
+ },
+ "s037:100": {
+  "src": "3321362036",
+  "en": "Anyway, we should get some rest."
+ },
+ "s037:101": {
+  "src": "427467eaa2",
+  "en": "You're right. Good night."
+ },
+ "s037:102": {
+  "src": "b1a642e4e6",
+  "en": "{c23.k21}. Do you have a moment? It's about {c23.k27}..."
+ },
+ "s037:103": {
+  "src": "42ce6fd658",
+  "en": "(Oh... That's right...)"
+ },
+ "s037:104": {
+  "src": "3d4af1271c",
+  "en": "(After this, {c23.k27} came to ask me to keep quiet about this afternoon.)"
+ },
+ "s037:105": {
+  "src": "52e81deded",
+  "en": "Oh, I'm sorry. I didn't realize..."
+ },
+ "s037:106": {
+  "src": "ad00b68512",
+  "en": "Then you'd better get some rest early tonight. Good night, {c23.k21}."
+ },
+ "s037:107": {
+  "src": "1b5e2dcc57",
+  "en": "Yeah. Good night, {c23.k30}."
+ }
+}

@@ -1,0 +1,654 @@
+{
+ "s752:0": {
+  "src": "e1894f3ca1",
+  "en": "It's all right. I'll walk."
+ },
+ "s752:1": {
+  "src": "c957ceefa3",
+  "en": "(Oh, wow... I'm nervous.)"
+ },
+ "s752:2": {
+  "src": "cedd17cfce",
+  "en": "Then I'll take you up on that."
+ },
+ "s752:3": {
+  "src": "e819145880",
+  "en": "I have one right here! See?!"
+ },
+ "s752:4": {
+  "src": "1b240c2292",
+  "en": "Huh, come to think of it... did I forget my fan...?"
+ },
+ "s752:5": {
+  "src": "1d5e8c8603",
+  "en": "Isn't that a bit too rude?!"
+ },
+ "s752:6": {
+  "src": "8c7e6f9a03",
+  "en": "Is he... praising me, I wonder?"
+ },
+ "s752:7": {
+  "src": "cfd5e5dc52",
+  "en": "And I did my best, too..."
+ },
+ "s752:8": {
+  "src": "6a5be986d4",
+  "en": "The day came to go to the banquet of the {w647} of Dewa, which Yasuhira had told me about."
+ },
+ "s752:9": {
+  "src": "8202747024",
+  "en": "Shirogane came to get me, and showed me the way to the {w533}."
+ },
+ "s752:10": {
+  "src": "fa45236c26",
+  "en": "Are we leaving from here?"
+ },
+ "s752:11": {
+  "src": "28eaddfb65",
+  "en": "Yes, we will go up this river as far as Kitakami, and then west along the highway."
+ },
+ "s752:12": {
+  "src": "37620184bb",
+  "en": "We will take a riverboat and horses, so we should be there by evening."
+ },
+ "s752:13": {
+  "src": "7866b9a2bb",
+  "en": "I see. It's pretty close."
+ },
+ "s752:14": {
+  "src": "571154238e",
+  "en": "That is because the Mitachi has built highways that lead to {w528}."
+ },
+ "s752:15": {
+  "src": "8cd03e6d31",
+  "en": "My lady Priestess... So you really came."
+ },
+ "s752:16": {
+  "src": "f5954e3acc",
+  "en": "Huh? Well, yes..."
+ },
+ "s752:17": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s752:18": {
+  "src": "5373882ff0",
+  "en": "(...This silence is heavy...)"
+ },
+ "s752:19": {
+  "src": "47a47424b3",
+  "en": "Lady Priestess, the boat landing is this way."
+ },
+ "s752:20": {
+  "src": "3b6cda794a",
+  "en": "Oh, okay."
+ },
+ "s752:21": {
+  "src": "c714183135",
+  "en": "(I'm glad that Shirogane's here...)"
+ },
+ "s752:22": {
+  "src": "96667e2621",
+  "en": "(If it were just me and Yasuhira, I wouldn't know what to do.)"
+ },
+ "s752:23": {
+  "src": "af727d3437",
+  "en": "And then we went up the river by boat..."
+ },
+ "s752:24": {
+  "src": "234c9a85fb",
+  "en": "The road goes pretty deep into the mountains, doesn't it?"
+ },
+ "s752:25": {
+  "src": "e9558f3409",
+  "en": "Is it all right for you not to ride a horse, Shirogane?"
+ },
+ "s752:26": {
+  "src": "4f967ca618",
+  "en": "Please do not worry. To lead your horse is my role, too, Lady Priestess."
+ },
+ "s752:27": {
+  "src": "42dc4e0745",
+  "en": "We will soon be in Yokote."
+ },
+ "s752:28": {
+  "src": "79aa8bf6b6",
+  "en": "Please take your time, and enjoy the autumn leaves on the mountains, Lady Priestess."
+ },
+ "s752:29": {
+  "src": "a295c9da1e",
+  "en": "Thank you. ...Huh, someone's riding this way--"
+ },
+ "s752:30": {
+  "src": "f58b58650b",
+  "en": "Lord Yasuhira!"
+ },
+ "s752:31": {
+  "src": "7cff9b1c3a",
+  "en": "I have urgent word from Lord Tadahira. I have brought a letter."
+ },
+ "s752:32": {
+  "src": "b44ae1575a",
+  "en": "Here it is."
+ },
+ "s752:33": {
+  "src": "f352093fa4",
+  "en": "...Can he not even handle something like this by himself?"
+ },
+ "s752:34": {
+  "src": "218473119e",
+  "en": "Give this to Tadahira."
+ },
+ "s752:35": {
+  "src": "7c07b8b03f",
+  "en": "As you command!"
+ },
+ "s752:36": {
+  "src": "501c5e835f",
+  "en": "Shirogane, I hear that there are signs of unrest at the {w542}."
+ },
+ "s752:37": {
+  "src": "2a45878eca",
+  "en": "Take Tadahira's letter, and let the Mitachi know, too."
+ },
+ "s752:38": {
+  "src": "916e88ee9b",
+  "en": "As you command."
+ },
+ "s752:39": {
+  "src": "ffefe4e36c",
+  "en": "Huh, are you going back to {w528}, Shirogane?"
+ },
+ "s752:40": {
+  "src": "be12361da8",
+  "en": "I am very sorry. Please excuse me, Lady Priestess."
+ },
+ "s752:41": {
+  "src": "3a177ee4d5",
+  "en": "Then use the horse that I'm riding."
+ },
+ "s752:42": {
+  "src": "aff7799043",
+  "en": "Lady Priestess..."
+ },
+ "s752:43": {
+  "src": "7fe6185566",
+  "en": "If it isn't that far from here, I'll be all right."
+ },
+ "s752:44": {
+  "src": "a8d7f75245",
+  "en": "If you walk back, it'll be night."
+ },
+ "s752:45": {
+  "src": "94f0b0054c",
+  "en": "But I could never do something so presumptuous..."
+ },
+ "s752:46": {
+  "src": "e7ba859f1f",
+  "en": "I said it's all right. I've even walked through the mountains of Kumano on a journey, you know."
+ },
+ "s752:47": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s752:48": {
+  "src": "63576e5903",
+  "en": "Then I will borrow it."
+ },
+ "s752:49": {
+  "src": "ad53d21ed3",
+  "en": "Now, then, shall we go?"
+ },
+ "s752:50": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s752:51": {
+  "src": "136d9144e8",
+  "en": "(Never mind having no horse, this silence is a lot harder to bear.)"
+ },
+ "s752:52": {
+  "src": "1495a1f1d1",
+  "en": "My lady Priestess."
+ },
+ "s752:53": {
+  "src": "8b9236cd4b",
+  "en": "Yes?"
+ },
+ "s752:54": {
+  "src": "618b8aa232",
+  "en": "Your hand."
+ },
+ "s752:55": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s752:56": {
+  "src": "f6f8c00d23",
+  "en": "Do you not understand?"
+ },
+ "s752:57": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s752:58": {
+  "src": "c667c2c419",
+  "en": "At this rate, the sun will set before we are there."
+ },
+ "s752:59": {
+  "src": "c1a1591ffb",
+  "en": "There is no choice but for the two of us to ride this horse."
+ },
+ "s752:60": {
+  "src": "fe1ee346a2",
+  "en": "It may not be to your liking, but I will have you put up with it."
+ },
+ "s752:61": {
+  "src": "686adc4095",
+  "en": "Are the two of us going to ride on your horse, Yasuhira?"
+ },
+ "s752:62": {
+  "src": "e1b9a680e5",
+  "en": "I am telling you that we will not make it."
+ },
+ "s752:63": {
+  "src": "7ebb91759b",
+  "en": "Unless you do not mind if I leave you behind, alone in the mountains?"
+ },
+ "s752:64": {
+  "src": "125598ea6f",
+  "en": "If you do not like it, think about something else."
+ },
+ "s752:65": {
+  "src": "bebbe4b015",
+  "en": "...Yes."
+ },
+ "s752:66": {
+  "src": "409838dbc9",
+  "en": "Then again, I could have a {w323} stand in for me, and go home myself."
+ },
+ "s752:67": {
+  "src": "bb6a7d7681",
+  "en": "Whaat...?! Do you mean to go home, too, Yasuhira?"
+ },
+ "s752:68": {
+  "src": "edfedf0b6f",
+  "en": "Is there a problem?"
+ },
+ "s752:69": {
+  "src": "9a6551e9a9",
+  "en": "The other person may not notice, but..."
+ },
+ "s752:70": {
+  "src": "6decc6fe00",
+  "en": "aren't there things that a {w323} can't do?"
+ },
+ "s752:71": {
+  "src": "66873800cb",
+  "en": "Nothing much. It is linked to me, and shares even my senses."
+ },
+ "s752:72": {
+  "src": "e2667a1644",
+  "en": "It is no different from my being there."
+ },
+ "s752:73": {
+  "src": "bec8c9a936",
+  "en": "Huh...?"
+ },
+ "s752:74": {
+  "src": "2735f73096",
+  "en": "What is it?"
+ },
+ "s752:75": {
+  "src": "d60dbaa439",
+  "en": "Well, I mean, when we met at {w535}..."
+ },
+ "s752:76": {
+  "src": "d3e9c3b0ff",
+  "en": "(I'll grab his hand myself.)"
+ },
+ "s752:77": {
+  "src": "1644e97bd9",
+  "en": "...Ngh...!"
+ },
+ "s752:78": {
+  "src": "e703864361",
+  "en": "That time, I took your hand, Yasuhira..."
+ },
+ "s752:79": {
+  "src": "7c68b6dbb7",
+  "en": "Did it feel the same as if I'd touched your real hand, by any chance...?"
+ },
+ "s752:80": {
+  "src": "3e59592659",
+  "en": "{c18}..."
+ },
+ "s752:81": {
+  "src": "8c1369c401",
+  "en": "Please don't go quiet!"
+ },
+ "s752:82": {
+  "src": "4007a29322",
+  "en": "Do not dig that up. I will throw you off the horse."
+ },
+ "s752:83": {
+  "src": "e149f62f01",
+  "en": "(Ugh... So it did after all...)"
+ },
+ "s752:84": {
+  "src": "47b69225c2",
+  "en": "We walked home hand in hand that time, you know?"
+ },
+ "s752:85": {
+  "src": "e4a61f7d05",
+  "en": "{c18}Do not put it so strangely. I only held your wrist."
+ },
+ "s752:86": {
+  "src": "badf6b903d",
+  "en": "So you do know what happened that time--?"
+ },
+ "s752:87": {
+  "src": "65aa6de7db",
+  "en": "...You are persistent. Something like that is nothing much, is it?"
+ },
+ "s752:88": {
+  "src": "9619e9457b",
+  "en": "This is the end of this silly talk. We will soon be at the {w616}."
+ },
+ "s752:89": {
+  "src": "d207f08195",
+  "en": "The {w616}? I think that's--"
+ },
+ "s752:90": {
+  "src": "e6881a7183",
+  "en": "About a hundred years ago, {w395} was split in two, in a long war."
+ },
+ "s752:91": {
+  "src": "9d4e0b90ca",
+  "en": "The war ended when the {w616}, which was said to be impregnable, fell."
+ },
+ "s752:92": {
+  "src": "b34d65c722",
+  "en": "In the freezing winter, their food was cut off. They starved, and lost all hope..."
+ },
+ "s752:93": {
+  "src": "f19214f0a6",
+  "en": "and they say that the people in the fort set fire to it themselves."
+ },
+ "s752:94": {
+  "src": "2c03b29bc0",
+  "en": "Yes, this place was once the {w616}."
+ },
+ "s752:95": {
+  "src": "c70bfb804d",
+  "en": "{c18}They say that it was once a great mountain castle, likened even to a peacock, but..."
+ },
+ "s752:96": {
+  "src": "e9cbb1c95a",
+  "en": "now it is only wasteland, with a few traces of the fort left."
+ },
+ "s752:97": {
+  "src": "4d964253a2",
+  "en": "(There's really nothing left anymore...)"
+ },
+ "s752:98": {
+  "src": "979188d35d",
+  "en": "This is no place to stay for long. Hold on. We will ride fast."
+ },
+ "s752:99": {
+  "src": "aadd144f2d",
+  "en": "I'm glad that we made it here safely somehow."
+ },
+ "s752:100": {
+  "src": "8f84dfd152",
+  "en": "Pretty many people have gathered here."
+ },
+ "s752:101": {
+  "src": "d818194ab1",
+  "en": "All of them want to know what they should do from here on."
+ },
+ "s752:102": {
+  "src": "11233376c1",
+  "en": "They cannot decide if they should side with {w528}, or run to {w47}."
+ },
+ "s752:103": {
+  "src": "629c5116ab",
+  "en": "Oh, Lord Yasuhira! Welcome."
+ },
+ "s752:104": {
+  "src": "943e7d1336",
+  "en": "Is that lady, by any chance, the famous...?"
+ },
+ "s752:105": {
+  "src": "a7b477b718",
+  "en": "My name is {c21} {c20}. Thank you very much for inviting us."
+ },
+ "s752:106": {
+  "src": "b03bc21d21",
+  "en": "No, no, I am honored that you have come all this way."
+ },
+ "s752:107": {
+  "src": "7909ac5570",
+  "en": "Word of my lady Priestess has reached this land, too."
+ },
+ "s752:108": {
+  "src": "ea709fcda9",
+  "en": "That you are not only skilled in battle, but dance as beautifully as a heavenly maiden."
+ },
+ "s752:109": {
+  "src": "fb657730a5",
+  "en": "I am very sorry to ask something so bold, but if you do not mind,"
+ },
+ "s752:110": {
+  "src": "e7cbb2a710",
+  "en": "would you add a flower to our banquet?"
+ },
+ "s752:111": {
+  "src": "7b83836f71",
+  "en": "Do you mean that you want me to dance?"
+ },
+ "s752:112": {
+  "src": "245773f7cc",
+  "en": "Well, I don't mind, but..."
+ },
+ "s752:113": {
+  "src": "e8dc977ff9",
+  "en": "Oh, I am most grateful. I will go and tell the musicians right away."
+ },
+ "s752:114": {
+  "src": "ea847bef36",
+  "en": "Is it all right to agree so easily?"
+ },
+ "s752:115": {
+  "src": "1872de04c9",
+  "en": "If you dance badly, you could bring down even Kurou's name."
+ },
+ "s752:116": {
+  "src": "fc2c55e46b",
+  "en": "You may not think so, but I can dance fairly well."
+ },
+ "s752:117": {
+  "src": "597980b6f1",
+  "en": "Saku taught me-- Huh?"
+ },
+ "s752:118": {
+  "src": "fc2c55e46b",
+  "en": "You may not think so, but I can dance fairly well."
+ },
+ "s752:119": {
+  "src": "b8817cc254",
+  "en": "Now I just need my dance fan--"
+ },
+ "s752:120": {
+  "src": "0af7715ccb",
+  "en": "...? Is that...?"
+ },
+ "s752:121": {
+  "src": "95235c0a19",
+  "en": "Hehe, are you surprised? They match."
+ },
+ "s752:122": {
+  "src": "b6bba647fe",
+  "en": "...I will use another fan from tomorrow on."
+ },
+ "s752:123": {
+  "src": "2d420cce04",
+  "en": "Geez, you're always so quick to say things like that!"
+ },
+ "s752:124": {
+  "src": "9c762a1386",
+  "en": "Oh, no. ...I didn't bring my dance fan."
+ },
+ "s752:125": {
+  "src": "4ce0e69cb1",
+  "en": "I meant to take care of it, so I left it at {w530}."
+ },
+ "s752:126": {
+  "src": "bf72a29e6d",
+  "en": "...My lady Priestess."
+ },
+ "s752:127": {
+  "src": "37e84ac539",
+  "en": "I never thought that they'd ask me to dance."
+ },
+ "s752:128": {
+  "src": "06a476cd5b",
+  "en": "What do I do? I guess a sword dance or something would be no good..."
+ },
+ "s752:129": {
+  "src": "01fda8e8cb",
+  "en": "Ow! What are you doing--? Wait, this is..."
+ },
+ "s752:130": {
+  "src": "992140ed18",
+  "en": "Will you lend me this fan?"
+ },
+ "s752:131": {
+  "src": "b47ee00507",
+  "en": "{c18}I would be in trouble if you did something strange, and I were shamed, too."
+ },
+ "s752:132": {
+  "src": "4177090349",
+  "en": "You only have to be better than a wild monkey. Get us through this."
+ },
+ "s752:133": {
+  "src": "b9d50845d6",
+  "en": "A wild monkey?!"
+ },
+ "s752:134": {
+  "src": "b60ec4f16b",
+  "en": "My lady Priestess, the music is ready, but... is something the matter?"
+ },
+ "s752:135": {
+  "src": "91695c722a",
+  "en": "No, it's nothing."
+ },
+ "s752:136": {
+  "src": "026c11ee80",
+  "en": "(Just you wait... I'll surprise him.)"
+ },
+ "s752:137": {
+  "src": "b181b34b2a",
+  "en": "Oh... This is... How noble she is..."
+ },
+ "s752:138": {
+  "src": "ff3a0d6140",
+  "en": "I can see why they say that even Ryuujin loves the Priestess's dance."
+ },
+ "s752:139": {
+  "src": "242b742208",
+  "en": "..."
+ },
+ "s752:140": {
+  "src": "9658c0ed11",
+  "en": "Haah, that was fun. And the feast was good, too."
+ },
+ "s752:141": {
+  "src": "b8e7cef865",
+  "en": "They were happy with my dance."
+ },
+ "s752:142": {
+  "src": "ce04557dc0",
+  "en": "How was it? I think that I danced pretty well."
+ },
+ "s752:143": {
+  "src": "1f53e0e344",
+  "en": "Well... If you were always as you were just now..."
+ },
+ "s752:144": {
+  "src": "51f622cdb1",
+  "en": "I might be able to hear you called the Priestess without tilting my head."
+ },
+ "s752:145": {
+  "src": "326a67c0cd",
+  "en": "...Do you mean...?"
+ },
+ "s752:146": {
+  "src": "9c36154359",
+  "en": "{c18}If you do not want to be upset, had you not better not ask me what I think?"
+ },
+ "s752:147": {
+  "src": "8927ceb98a",
+  "en": "{c18}Heh... Does that sound like praise to my lady Priestess? How simple you are."
+ },
+ "s752:148": {
+  "src": "52d9de6373",
+  "en": "...!"
+ },
+ "s752:149": {
+  "src": "4f86da91cb",
+  "en": "I did not say that your dance was bad. ...At least, I do not think that I did."
+ },
+ "s752:150": {
+  "src": "15a22fe564",
+  "en": "Lord Yasuhira. I am very sorry that I am late."
+ },
+ "s752:151": {
+  "src": "2380729a54",
+  "en": "Shirogane."
+ },
+ "s752:152": {
+  "src": "0f83044429",
+  "en": "I have reported to the Mitachi, and come back. Did you not need me?"
+ },
+ "s752:153": {
+  "src": "b15dca6a60",
+  "en": "No, you are just in time. ...I leave my lady Priestess to you."
+ },
+ "s752:154": {
+  "src": "d9dd3871a2",
+  "en": "...Haah..."
+ },
+ "s752:155": {
+  "src": "309b9bd00c",
+  "en": "Lady Priestess, please rest at this mansion tonight."
+ },
+ "s752:156": {
+  "src": "91de0e197d",
+  "en": "I will take you to {w530} tomorrow morning."
+ },
+ "s752:157": {
+  "src": "ba94309827",
+  "en": "Yeah..."
+ },
+ "s752:158": {
+  "src": "5b3edfa916",
+  "en": "(And I felt like we were about to get along a little, too.)"
+ },
+ "s752:159": {
+  "src": "9b3c860a9a",
+  "en": "Is something the matter?"
+ },
+ "s752:160": {
+  "src": "66412abedf",
+  "en": "No, it's nothing. I'm all right."
+ },
+ "s752:161": {
+  "src": "50490209a2",
+  "en": "(Oh... That's right, this. I meant to give it back to Yasuhira.)"
+ },
+ "s752:162": {
+  "src": "02e761cd3f",
+  "en": "(It turned into something like a fight, and I missed my chance to give it back.)"
+ }
+}

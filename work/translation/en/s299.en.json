@@ -1,0 +1,418 @@
+{
+ "s299:0": {
+  "src": "8426eab243",
+  "en": "Please, please be safe!"
+ },
+ "s299:1": {
+  "src": "1a545fff7a",
+  "en": "Concentrate on hitting the target!"
+ },
+ "s299:2": {
+  "src": "932d8c7fe3",
+  "en": "{c23.k26}... I can believe in you, right?"
+ },
+ "s299:3": {
+  "src": "67be25c6b9",
+  "en": "This is our chance to beat {c23.k36}!!"
+ },
+ "s299:4": {
+  "src": "934d90a68f",
+  "en": "{c23.k22}'s going to be in danger!"
+ },
+ "s299:5": {
+  "src": "a051d89739",
+  "en": "I'm sure that this will be the last battle."
+ },
+ "s299:6": {
+  "src": "bf62e5f6ea",
+  "en": "Okay. Masaomi, you have... something you need to do."
+ },
+ "s299:7": {
+  "src": "690d8d04ff",
+  "en": "Why in the world...?"
+ },
+ "s299:8": {
+  "src": "be1812ce98",
+  "en": "{c23.k22}, let's go home together."
+ },
+ "s299:10": {
+  "src": "81400f5efe",
+  "en": "They've put up a fan on a {w244} boat! It's a challenge from the {w244}!"
+ },
+ "s299:11": {
+  "src": "f25b223629",
+  "en": "Hmm, this is a problem. What should we do?"
+ },
+ "s299:12": {
+  "src": "686e0fc135",
+  "en": "Now that they've challenged us, we have no choice but to answer."
+ },
+ "s299:13": {
+  "src": "8736a6c385",
+  "en": "But as for an archer who's good enough to shoot that down..."
+ },
+ "s299:14": {
+  "src": "9a9f7cecc5",
+  "en": "What about {w422}?"
+ },
+ "s299:15": {
+  "src": "b05de053b1",
+  "en": "His wounds haven't healed yet, so we didn't bring him to {w54}."
+ },
+ "s299:16": {
+  "src": "95bf964d8a",
+  "en": "{c23.k26}, what about you? Can you do it?"
+ },
+ "s299:17": {
+  "src": "5640932ec5",
+  "en": "You're right."
+ },
+ "s299:18": {
+  "src": "a5a5f0eae1",
+  "en": "I'm an unworthy student, but I'll stand in for my teacher."
+ },
+ "s299:19": {
+  "src": "ef09dd4aea",
+  "en": "I see. You'll do it for us?"
+ },
+ "s299:20": {
+  "src": "1ec60eab47",
+  "en": "{c23.k26}!"
+ },
+ "s299:21": {
+  "src": "84ea1627e2",
+  "en": "Yes, Senpai. It's all right. Don't worry."
+ },
+ "s299:22": {
+  "src": "35248bfaf3",
+  "en": "I believe in you. Please believe in me, too."
+ },
+ "s299:23": {
+  "src": "0d3c0df525",
+  "en": "({c23.k26}, I believe in you. It'll never turn into that future again.)"
+ },
+ "s299:24": {
+  "src": "5fbea6883c",
+  "en": "Heheheh. The fools, they know nothing. Look at this."
+ },
+ "s299:26": {
+  "src": "3b91db7ff5",
+  "en": "--Is that {w25}'s?"
+ },
+ "s299:27": {
+  "src": "da6f78fd69",
+  "en": "Oh, I would expect no less of you, {c23.k22}. This is indeed {w241}."
+ },
+ "s299:28": {
+  "src": "505d622054",
+  "en": "Even {c23.k21} will not last a moment if she is struck by this power."
+ },
+ "s299:29": {
+  "src": "59664dd11c",
+  "en": "Watch from there, as the baleful light of {w241} pierces {c23.k21}!"
+ },
+ "s299:31": {
+  "src": "59bc3544ee",
+  "en": "...I knew it... Then-- is that {c23.k26}?"
+ },
+ "s299:32": {
+  "src": "339b6e37a2",
+  "en": "{c18}The best defense is a good offense... In that case!"
+ },
+ "s299:33": {
+  "src": "03f8bf3e1f",
+  "en": "Hail, Great Bodhisattva Hachiman, gods of my home province, Nikkou Gongen, Utsunomiya--"
+ },
+ "s299:34": {
+  "src": "d0dc166d49",
+  "en": "Yuzen Daimyoujin of Nasu, I pray you..."
+ },
+ "s299:35": {
+  "src": "71dc61a058",
+  "en": "{c23.k22}?! What are you doing?!"
+ },
+ "s299:37": {
+  "src": "4049890304",
+  "en": "{c23.k26}, now!"
+ },
+ "s299:38": {
+  "src": "a5271bc0cd",
+  "en": "Impossible! Kokuryuu's reverse scale!!"
+ },
+ "s299:39": {
+  "src": "d9ae8b9cb4",
+  "en": "He shot through Kokuryuu's reverse scale?! Something that small--"
+ },
+ "s299:40": {
+  "src": "e9b90c24ad",
+  "en": "Aaah! The black dragon..."
+ },
+ "s299:41": {
+  "src": "91662b5372",
+  "en": "The one on that ship is... {c23.k22}?!"
+ },
+ "s299:42": {
+  "src": "16a4ca3e39",
+  "en": "Wh... Why is he in a place like that? But--"
+ },
+ "s299:43": {
+  "src": "74264a80b8",
+  "en": "{c23.k26}, let's go!"
+ },
+ "s299:44": {
+  "src": "c6b4301e70",
+  "en": "Yes, let's go."
+ },
+ "s299:45": {
+  "src": "14be132cf3",
+  "en": "{c23.k22}! Do you mean to betray the clan?!"
+ },
+ "s299:47": {
+  "src": "07ae251cd2",
+  "en": "You're right... I'm going to betray you."
+ },
+ "s299:48": {
+  "src": "ac3430e5bc",
+  "en": "{c18}To protect the things I care about, I'll..."
+ },
+ "s299:49": {
+  "src": "3bd4150f10",
+  "en": "{c19}Even if I have to strike you down, I'm going to stop you!"
+ },
+ "s299:50": {
+  "src": "8c1795a136",
+  "en": "L-Lord {w249}?!"
+ },
+ "s299:52": {
+  "src": "5754b85e83",
+  "en": "I might have to give that name back now."
+ },
+ "s299:53": {
+  "src": "7a06eb9205",
+  "en": "{c23.k22}!"
+ },
+ "s299:54": {
+  "src": "95ca08660e",
+  "en": "Not bad, {c23.k26}. Did my advice help a little?"
+ },
+ "s299:55": {
+  "src": "a85caa0a74",
+  "en": "{c23.k22}... Do you truly mean to turn against me...? ...You say you will turn against me?!"
+ },
+ "s299:56": {
+  "src": "9ea1c024e5",
+  "en": "I will not forgive this... I will not forgive this!"
+ },
+ "s299:57": {
+  "src": "3465761581",
+  "en": "Sorry. I've already decided. The only way to end this war is to strike you down."
+ },
+ "s299:58": {
+  "src": "7aa5bfa466",
+  "en": "He's gone? Where--?!"
+ },
+ "s299:59": {
+  "src": "9b8e3dba8c",
+  "en": "Senpai, he's coming. Be careful!"
+ },
+ "s299:60": {
+  "src": "6aaa051a31",
+  "en": "{c18}Ahh... {c23.k22}, {c23.k22}, why did you defy your father?"
+ },
+ "s299:61": {
+  "src": "301ef4cc9c",
+  "en": "--{c23.k21}... Cleanse him."
+ },
+ "s299:62": {
+  "src": "1e8543b9e5",
+  "en": "...No."
+ },
+ "s299:63": {
+  "src": "178ec80db9",
+  "en": "Come around, voice of Heaven! Resound, voice of Earth!"
+ },
+ "s299:64": {
+  "src": "b3827e9a73",
+  "en": "{c18}...Maybe I don't have the right to call you this, but..."
+ },
+ "s299:65": {
+  "src": "371d6ee12e",
+  "en": "goodbye... Father."
+ },
+ "s299:66": {
+  "src": "b0739be921",
+  "en": "--Seal this being!"
+ },
+ "s299:67": {
+  "src": "abe982c26a",
+  "en": "{c23.k22}...!"
+ },
+ "s299:68": {
+  "src": "e9c64f0993",
+  "en": "No, you are... You are--?"
+ },
+ "s299:69": {
+  "src": "e794a28feb",
+  "en": "...Ma...sao...mi."
+ },
+ "s299:70": {
+  "src": "07a84ec134",
+  "en": "It's over, {c23.k22}."
+ },
+ "s299:71": {
+  "src": "9a38a341bf",
+  "en": "...Yeah... It is."
+ },
+ "s299:72": {
+  "src": "4e4803eaee",
+  "en": "{c23.k21}... The power is filling me...!"
+ },
+ "s299:73": {
+  "src": "83757d90cf",
+  "en": "The {w471} are filling my body..."
+ },
+ "s299:74": {
+  "src": "5e20f1c7c1",
+  "en": "{c23.k31}!"
+ },
+ "s299:75": {
+  "src": "7a60b0cdb8",
+  "en": "The {w471} that had stopped are flowing... They are returning to the {w475}--"
+ },
+ "s299:76": {
+  "src": "d62ebe5819",
+  "en": "{c23.k21}..."
+ },
+ "s299:77": {
+  "src": "52e61f5e02",
+  "en": "One half of {w474} is born, and I become one dragon again. The power that watches over the world."
+ },
+ "s299:78": {
+  "src": "16eea26d2c",
+  "en": "The power that... watches over the world..."
+ },
+ "s299:79": {
+  "src": "d65a0c4243",
+  "en": "Are you really... the real {w10}? That {w10}...?"
+ },
+ "s299:80": {
+  "src": "9884680fa9",
+  "en": "Yes. I can see beyond time and space."
+ },
+ "s299:81": {
+  "src": "a9a53762fd",
+  "en": "With this power, I can send you back across time and space now."
+ },
+ "s299:82": {
+  "src": "62433f4d37",
+  "en": "I'm so glad, Senpai. We can finally go home to our world."
+ },
+ "s299:83": {
+  "src": "e0b8d76cc4",
+  "en": "Wait. I'm staying here, in this world."
+ },
+ "s299:84": {
+  "src": "8058a04bb7",
+  "en": "{c23.k22}?!"
+ },
+ "s299:85": {
+  "src": "b816c0166f",
+  "en": "Are you serious? If you stay in this world..."
+ },
+ "s299:86": {
+  "src": "d74378682c",
+  "en": "you might never be able to go home again."
+ },
+ "s299:87": {
+  "src": "a1d36b5d47",
+  "en": "And even so, {c23.k22}... you're staying here...?"
+ },
+ "s299:88": {
+  "src": "95054c8057",
+  "en": "You said that you had something to do. So that's what it was."
+ },
+ "s299:89": {
+  "src": "6033a5e23e",
+  "en": "This world needs you, {c23.k22}..."
+ },
+ "s299:90": {
+  "src": "a0dd61bb97",
+  "en": "Needs me... I hope so. I've got to finish what I started."
+ },
+ "s299:91": {
+  "src": "1899f791d3",
+  "en": "In this world, there was someone who called me his son."
+ },
+ "s299:92": {
+  "src": "7a5dd6ef64",
+  "en": "We went different ways, but we wished for the same thing. Well, it's a pain, though."
+ },
+ "s299:93": {
+  "src": "568bcdc051",
+  "en": "Sorry, but I can't do that."
+ },
+ "s299:94": {
+  "src": "3cbb43162b",
+  "en": "I've got a responsibility to see through here."
+ },
+ "s299:95": {
+  "src": "577bcf0dd4",
+  "en": "{c18}When it comes to things like that... I'm no match for you, {c23.k22}."
+ },
+ "s299:96": {
+  "src": "abbe1399de",
+  "en": "Hahaha, don't be stupid. Have a little more confidence."
+ },
+ "s299:97": {
+  "src": "09ab942beb",
+  "en": "What happened to the guts that shot through a scale from that far away?"
+ },
+ "s299:98": {
+  "src": "5edf0d8b65",
+  "en": "{c23.k22}..."
+ },
+ "s299:99": {
+  "src": "9198dcd8eb",
+  "en": "{c23.k26}, take care of Dad and Mom."
+ },
+ "s299:100": {
+  "src": "0eac81a3fb",
+  "en": "And of her, too-- But I guess that's not for me to say."
+ },
+ "s299:101": {
+  "src": "78ac7a7880",
+  "en": "See you."
+ },
+ "s299:102": {
+  "src": "88e3d9fee1",
+  "en": "...You two are really going home to your own world. So this is goodbye."
+ },
+ "s299:103": {
+  "src": "9b70deddba",
+  "en": "Thank you for everything."
+ },
+ "s299:104": {
+  "src": "d663e99ba7",
+  "en": "I did think of staying a little longer, but..."
+ },
+ "s299:105": {
+  "src": "8fff175a26",
+  "en": "if we did, I'm sure that it'd be hard to go home."
+ },
+ "s299:106": {
+  "src": "41ae6b72dd",
+  "en": "{c23.k21}... Goodbye. Please take care."
+ },
+ "s299:107": {
+  "src": "22bcb3e8b2",
+  "en": "Okay, you, too, {c23.k30}... Take care."
+ },
+ "s299:108": {
+  "src": "7561ed798f",
+  "en": "--Let's go home, {c23.k26}."
+ },
+ "s299:109": {
+  "src": "724b741cf2",
+  "en": "Yes. To our own world."
+ }
+}

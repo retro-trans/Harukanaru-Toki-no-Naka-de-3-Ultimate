@@ -1,0 +1,333 @@
+{
+ "s010:0": {
+  "src": "8ee6036ce2",
+  "en": "So then you really are an {w30}?"
+ },
+ "s010:1": {
+  "src": "6bf45994a6",
+  "en": "{c23.k29}, that's just going to make them misunderstand even more."
+ },
+ "s010:2": {
+  "src": "dc643f4664",
+  "en": "Who knows what he'll do to us! Let's run!"
+ },
+ "s010:3": {
+  "src": "df22f52501",
+  "en": "...Well then, we'll be going now."
+ },
+ "s010:4": {
+  "src": "986b6b5a1e",
+  "en": "But he could be one of the {w480}. Let's hear him out."
+ },
+ "s010:5": {
+  "src": "7e8277de31",
+  "en": "You're right. I think I'll pass."
+ },
+ "s010:6": {
+  "src": "b4e35f3bdd",
+  "en": "He seems to know the way, so let's have him guide us."
+ },
+ "s010:7": {
+  "src": "c83bb23037",
+  "en": "Where do you intend to go?"
+ },
+ "s010:8": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s010:9": {
+  "src": "025e0d1e19",
+  "en": "Where did you come from?! There was no sign of you a moment ago."
+ },
+ "s010:10": {
+  "src": "529ace4159",
+  "en": "Don't tell me it's another {w30}--"
+ },
+ "s010:11": {
+  "src": "73fd0a68a1",
+  "en": "I am no {w30}. Though some call me an {w379}, or a {w332}."
+ },
+ "s010:12": {
+  "src": "2dcce7e322",
+  "en": "An {w379} or a {w332}... So you are some kind of monster..."
+ },
+ "s010:13": {
+  "src": "bdc526c0fc",
+  "en": "Was that just now...?! Is this person one of the {w480}, too?"
+ },
+ "s010:14": {
+  "src": "af754539a0",
+  "en": "Yes. It seems so."
+ },
+ "s010:15": {
+  "src": "26cc6c4f98",
+  "en": "The {w480} are people who lend me their strength, right?"
+ },
+ "s010:16": {
+  "src": "d8def359ec",
+  "en": "So an {w379} or a {w332} could be one of the {w480}, too?"
+ },
+ "s010:17": {
+  "src": "30506ae899",
+  "en": "The {w472} choose the {w480}. They may choose an {w379}, or someone from a different world."
+ },
+ "s010:18": {
+  "src": "abd62c08e6",
+  "en": "They might even choose... a {w332}."
+ },
+ "s010:19": {
+  "src": "7ca71c4f03",
+  "en": "If you say you're an {w379} or a {w332}..."
+ },
+ "s010:20": {
+  "src": "661ed79033",
+  "en": "Very well. I am neither an {w30} nor a {w332}."
+ },
+ "s010:21": {
+  "src": "9f54ed2d4a",
+  "en": "(--Hm? Something's strange.)"
+ },
+ "s010:22": {
+  "src": "545c2b1c30",
+  "en": "(What is it? Something feels off.)"
+ },
+ "s010:23": {
+  "src": "2b802f7411",
+  "en": "Will that do?"
+ },
+ "s010:24": {
+  "src": "ae69095adf",
+  "en": "Please don't come any closer."
+ },
+ "s010:25": {
+  "src": "3fe1178d68",
+  "en": "I can't just trust someone I've never met because of a few words."
+ },
+ "s010:26": {
+  "src": "d8c2f8ba5f",
+  "en": "(Right. {c23.k29} and I are supposed to be meeting for the first time, too, so why--)"
+ },
+ "s010:27": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s010:28": {
+  "src": "20cbe7a6d3",
+  "en": "What did you come here for?"
+ },
+ "s010:29": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s010:30": {
+  "src": "b50c953bd3",
+  "en": "Why don't you say something?"
+ },
+ "s010:31": {
+  "src": "879f483ea3",
+  "en": "You said you cannot trust words. Then I have none to offer you."
+ },
+ "s010:32": {
+  "src": "04449e3725",
+  "en": "What...?"
+ },
+ "s010:33": {
+  "src": "2a95249f7e",
+  "en": "(Well... I guess Sensei's the same old Sensei.)"
+ },
+ "s010:34": {
+  "src": "0aed3cc819",
+  "en": "(You can never really tell what he's thinking.)"
+ },
+ "s010:35": {
+  "src": "feee09034b",
+  "en": "...You are going to {w108}. I will guide you."
+ },
+ "s010:36": {
+  "src": "cb04e4dea3",
+  "en": "Yes. Please do."
+ },
+ "s010:37": {
+  "src": "930919925b",
+  "en": "Are you serious, Senpai?"
+ },
+ "s010:38": {
+  "src": "2f3d9370bf",
+  "en": "Do not worry."
+ },
+ "s010:39": {
+  "src": "10a750fd3f",
+  "en": "It's fine, {c23.k26}. {c23.k29}, please show us the way."
+ },
+ "s010:40": {
+  "src": "2af0c98770",
+  "en": "Mm."
+ },
+ "s010:41": {
+  "src": "373dd4d835",
+  "en": "Ah, Senpai, please wait! ...Honestly, I guess I have no choice."
+ },
+ "s010:42": {
+  "src": "c4842497bb",
+  "en": "...Sensei? He must be someone she knows..."
+ },
+ "s010:43": {
+  "src": "ff214605b5",
+  "en": "I am merely called a {w332}. I am not an {w30}."
+ },
+ "s010:44": {
+  "src": "f80f86bb11",
+  "en": "Um... Then what are you?"
+ },
+ "s010:45": {
+  "src": "32047b5834",
+  "en": "{w8}."
+ },
+ "s010:46": {
+  "src": "e4d4ac74dd",
+  "en": "Rid...van?"
+ },
+ "s010:47": {
+  "src": "f0ca14051a",
+  "en": "So I was once called."
+ },
+ "s010:48": {
+  "src": "f5cb917fef",
+  "en": "I wonder if he's a foreigner."
+ },
+ "s010:49": {
+  "src": "1407b5f831",
+  "en": "Wait, {c23.k21}. We don't know yet that he isn't dangerous."
+ },
+ "s010:50": {
+  "src": "782e9be90e",
+  "en": "That golden hair, and the color of his eyes... He's just like the {w379} in the legends of {w46}."
+ },
+ "s010:51": {
+  "src": "0f55163944",
+  "en": "They say the {w379} lead people astray and do them harm."
+ },
+ "s010:52": {
+  "src": "007ceaf24f",
+  "en": "And he appeared out of nowhere just now, too, as if he'd teleported."
+ },
+ "s010:53": {
+  "src": "28daabea56",
+  "en": "There's something about him... He doesn't seem like an ordinary human."
+ },
+ "s010:54": {
+  "src": "5354f22af4",
+  "en": "Well... I can't deny he's a suspicious person..."
+ },
+ "s010:55": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s010:56": {
+  "src": "d3357f7e83",
+  "en": "I wonder if it was rude to run away like that."
+ },
+ "s010:57": {
+  "src": "d4d60d7cd7",
+  "en": "It can't be helped. We can't be too careful right now."
+ },
+ "s010:58": {
+  "src": "27a14a44c1",
+  "en": "We need to get to a place called {w108} right now."
+ },
+ "s010:59": {
+  "src": "96b04bbe7a",
+  "en": "If you are going to {w108}, it is not that way. It is over there."
+ },
+ "s010:60": {
+  "src": "cb538fee42",
+  "en": "Oh, that's very kind of you. Thank you."
+ },
+ "s010:61": {
+  "src": "5aa13af02c",
+  "en": "I will guide you."
+ },
+ "s010:62": {
+  "src": "cdf60d7a32",
+  "en": "Um, {w8}, was it? Did you want something from us...?"
+ },
+ "s010:63": {
+  "src": "204d3f1bf1",
+  "en": "Will you pass beyond the laws of time, and let your eyes reflect the wind and frost?",
+  "drop": [
+   "{w246}"
+  ]
+ },
+ "s010:64": {
+  "src": "474f7196ae",
+  "en": "Huh? The laws of time? Wind and frost?"
+ },
+ "s010:65": {
+  "src": "b05abe82d9",
+  "en": "...Um, I have absolutely no idea what you mean."
+ },
+ "s010:66": {
+  "src": "bbb687a05a",
+  "en": "...I see."
+ },
+ "s010:67": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s010:68": {
+  "src": "375d7e4232",
+  "en": "(Urk... This silence is so awkward...)"
+ },
+ "s010:69": {
+  "src": "f35be5d71a",
+  "en": "This is no time to be standing around here, either."
+ },
+ "s010:70": {
+  "src": "dfa7ee5699",
+  "en": "Let's hurry to {w108} before the {w30} come."
+ },
+ "s010:71": {
+  "src": "b4185842bd",
+  "en": "You are going to {w108}. I will guide you."
+ },
+ "s010:72": {
+  "src": "fd90e09c53",
+  "en": "You'll take us there?"
+ },
+ "s010:73": {
+  "src": "1802eeafea",
+  "en": "Senpai, do you mean to go with this man?"
+ },
+ "s010:74": {
+  "src": "88f4a747b0",
+  "en": "It does seem dangerous to trust a stranger so easily on a battlefield..."
+ },
+ "s010:75": {
+  "src": "2af405d4c6",
+  "en": "You're both against it? What should we do...?"
+ },
+ "s010:76": {
+  "src": "587a18b61e",
+  "en": "Very well."
+ },
+ "s010:77": {
+  "src": "0acf27a3c4",
+  "en": "Has he... vanished again?"
+ },
+ "s010:78": {
+  "src": "1220c0756b",
+  "en": "Yeah... Anyway, let's hurry on ahead."
+ },
+ "s010:79": {
+  "src": "587a18b61e",
+  "en": "Very well."
+ },
+ "s010:80": {
+  "src": "164461d1e8",
+  "en": "Senpai, are you really sure about this?"
+ },
+ "s010:81": {
+  "src": "6529de4b6f",
+  "en": "It's fine. Probably. He is one of the {w480}, after all..."
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "s397:0": {
+  "src": "8be8f167f0",
+  "en": "Isn't {c23.k29} afraid?"
+ },
+ "s397:1": {
+  "src": "bea9aa2be6",
+  "en": "I feel bad for {c23.k29}, who's fighting alone..."
+ },
+ "s397:2": {
+  "src": "31ee86339d",
+  "en": "I realized that I didn't know anything about {c23.k29}..."
+ },
+ "s397:3": {
+  "src": "408cc31031",
+  "en": "It looks like the {w244} have already gotten away..."
+ },
+ "s397:4": {
+  "src": "9482220dbe",
+  "en": "I guess it's only natural, after we lost so much time at {w124}."
+ },
+ "s397:5": {
+  "src": "e61fb11459",
+  "en": "You're... right."
+ },
+ "s397:6": {
+  "src": "5032e2166c",
+  "en": "What surprises me is that the {w244} would give up a key position like this so readily."
+ },
+ "s397:7": {
+  "src": "a70d6ded7e",
+  "en": "I guess they ran off as soon as it looked like {w124} would be broken."
+ },
+ "s397:8": {
+  "src": "cf413e4246",
+  "en": "Lord {w249} is quick to seize the moment..."
+ },
+ "s397:9": {
+  "src": "955230137a",
+  "en": "Got a second? I found an interesting one among the {w244} prisoners."
+ },
+ "s397:10": {
+  "src": "661b43cbf5",
+  "en": "Eek..."
+ },
+ "s397:11": {
+  "src": "874c2ab73a",
+  "en": "What's with him?"
+ },
+ "s397:12": {
+  "src": "9806ec36f6",
+  "en": "He says that he saw the {w379} assassin at {w124}. You're interested, right?"
+ },
+ "s397:13": {
+  "src": "f1e1987131",
+  "en": "You saw {c23.k29}?"
+ },
+ "s397:14": {
+  "src": "9ea91b01ac",
+  "en": "Sensei...? I do not know... any such man..."
+ },
+ "s397:15": {
+  "src": "112939b90d",
+  "en": "...We mean the {w379} assassin that you saw."
+ },
+ "s397:16": {
+  "src": "582e9b839f",
+  "en": "...I see. So you {w245} fear and revere that {w379}, too..."
+ },
+ "s397:17": {
+  "src": "90f2ea4891",
+  "en": "We're not afraid of him."
+ },
+ "s397:18": {
+  "src": "2985040b5f",
+  "en": "...Is that true? If a monster like that were after my life..."
+ },
+ "s397:19": {
+  "src": "fd872268e3",
+  "en": "I would never be saved. I would be cut down like Lord Tadanori..."
+ },
+ "s397:20": {
+  "src": "bf51cde76b",
+  "en": "So it really was {c23.k29} who struck down {c23.k38}."
+ },
+ "s397:21": {
+  "src": "6e209415cb",
+  "en": "Tell us about it in detail."
+ },
+ "s397:22": {
+  "src": "1c76954337",
+  "en": "Very well-- we had been told to be especially wary of the assassin at {w124}."
+ },
+ "s397:23": {
+  "src": "9f0bd0dc7b",
+  "en": "The tale of those who fell to the {w379} assassin at {w53} had spread, after all."
+ },
+ "s397:24": {
+  "src": "4704fd4c8e",
+  "en": "It was also for fear of the {w379} assassin that we let His Majesty escape to sea so soon."
+ },
+ "s397:25": {
+  "src": "9c787b2612",
+  "en": "But... however strict our guard, it meant nothing to that {w379}..."
+ },
+ "s397:26": {
+  "src": "1947c0714d",
+  "en": "Your guard meant nothing?"
+ },
+ "s397:27": {
+  "src": "700b94b07f",
+  "en": "That {w379} comes and goes like a phantom. Neither {w444} nor {w298} is any use."
+ },
+ "s397:28": {
+  "src": "8df2d49f20",
+  "en": "An ordinary warrior could not even catch sight of him. We were only toyed with..."
+ },
+ "s397:29": {
+  "src": "e180375b0b",
+  "en": "So it was {c23.k29} who caused the chaos among the {w244} when we got to {w124}, too."
+ },
+ "s397:30": {
+  "src": "0785f740b1",
+  "en": "When you {w245} attacked, we thought that the assassin had withdrawn, too..."
+ },
+ "s397:31": {
+  "src": "89c5435902",
+  "en": "But that was just what the {w379} was after."
+ },
+ "s397:32": {
+  "src": "958e30aba7",
+  "en": "Lord Tadanori was giving commands to pull us together, and the {w379} appeared right before his eyes."
+ },
+ "s397:33": {
+  "src": "2cff342352",
+  "en": "Even for {c23.k29}, that's a bold thing to do."
+ },
+ "s397:34": {
+  "src": "27dd93d66f",
+  "en": "There must have been quite a few soldiers around the general."
+ },
+ "s397:35": {
+  "src": "f9363854d2",
+  "en": "The {w379} paid no mind to the men who stood in his way. He challenged Lord Tadanori to single combat..."
+ },
+ "s397:36": {
+  "src": "93d8a6a753",
+  "en": "and it was over in an instant. No one knew what had happened."
+ },
+ "s397:37": {
+  "src": "8fdfa07b8e",
+  "en": "And what did {c23.k29}... what did that assassin do?"
+ },
+ "s397:38": {
+  "src": "3fdf869668",
+  "en": "He must have been surrounded by you {w244} soldiers."
+ },
+ "s397:39": {
+  "src": "b259e6fb41",
+  "en": "To avenge Lord Tadanori, we all summoned up our courage, and went at the {w379}."
+ },
+ "s397:40": {
+  "src": "250b1b158a",
+  "en": "But the {w379} assassin vanished. All of a sudden..."
+ },
+ "s397:41": {
+  "src": "44d301a618",
+  "en": "All of a sudden... I see, he used the power of the {w379}?!"
+ },
+ "s397:42": {
+  "src": "f6d8291394",
+  "en": "Even with the power of the {w379}, and {c23.k29}'s skill, it's too reckless..."
+ },
+ "s397:43": {
+  "src": "3f8408abeb",
+  "en": "It's as if he were a completely different person from the {c23.k29} I know."
+ },
+ "s397:44": {
+  "src": "be56269cec",
+  "en": "{c18}He was so strict in forbidding us to fight as if we were throwing our lives away. Why... {c23.k29}?"
+ },
+ "s397:45": {
+  "src": "e12290b6b7",
+  "en": "(Even {c23.k23} can see that {c23.k29}'s way of fighting isn't normal...)"
+ },
+ "s397:46": {
+  "src": "df52992610",
+  "en": "{c23.k23}. I understand that you're worried about {c23.k29}, but..."
+ },
+ "s397:47": {
+  "src": "73e37da427",
+  "en": "there should be other things that need doing now."
+ },
+ "s397:48": {
+  "src": "d11818559a",
+  "en": "--Sorry. Finding out where the {w244} went comes first now..."
+ },
+ "s397:49": {
+  "src": "8a29b37dc6",
+  "en": "After that, {c23.k23} searched for the {w244}, and looked into {c23.k29} for me at the same time."
+ },
+ "s397:50": {
+  "src": "558b87fa8f",
+  "en": "But we couldn't gather any new information about {c23.k29}."
+ },
+ "s397:51": {
+  "src": "8d885fd500",
+  "en": "({c23.k23} said it. That {c23.k29} is fighting as if he were throwing his life away.)"
+ },
+ "s397:52": {
+  "src": "a4e7602499",
+  "en": "(Why does {c23.k29} fight in such a dangerous way...?)"
+ },
+ "s397:53": {
+  "src": "eb003136b7",
+  "en": "{c23.k21}. Are you not cold?"
+ },
+ "s397:54": {
+  "src": "456306f2cf",
+  "en": "{c23.k31}... {c23.k30}..."
+ },
+ "s397:55": {
+  "src": "bbf9c133ea",
+  "en": "I heard that you'd gone out to the beach. May we join you?"
+ },
+ "s397:56": {
+  "src": "16931e106b",
+  "en": "...When you brood by yourself, you only imagine the worst."
+ },
+ "s397:57": {
+  "src": "b0b16ea383",
+  "en": "{c23.k21}'s energy has been low all this time. Is there anything that I can do?"
+ },
+ "s397:58": {
+  "src": "ab94012902",
+  "en": "Thank you. I was only thinking about {c23.k29}."
+ },
+ "s397:59": {
+  "src": "46dd523ed3",
+  "en": "...You're that worried about {c23.k29}."
+ },
+ "s397:60": {
+  "src": "87edca8ebe",
+  "en": "Some people have nothing dear to them, and nothing to lose, so they don't fear death."
+ },
+ "s397:61": {
+  "src": "cd95ed64da",
+  "en": "Warriors who like to be in the middle of a war..."
+ },
+ "s397:62": {
+  "src": "51702280c4",
+  "en": "But I can't believe that {c23.k29} is like that."
+ },
+ "s397:63": {
+  "src": "438a6faa18",
+  "en": "I wonder what he wants to do, and what he's fighting for..."
+ },
+ "s397:64": {
+  "src": "7a7e6ae7b5",
+  "en": "What {c23.k29} is after..."
+ },
+ "s397:65": {
+  "src": "51d7641f25",
+  "en": "It is the path that {c23.k29} chose for himself."
+ },
+ "s397:66": {
+  "src": "8694c5cead",
+  "en": "No one can stop him."
+ },
+ "s397:67": {
+  "src": "a6ff9a02db",
+  "en": "{c23.k31} is right. It won't do any good to blame yourself here."
+ },
+ "s397:68": {
+  "src": "99a0ed9988",
+  "en": "Maybe not, but..."
+ },
+ "s397:69": {
+  "src": "74d926259b",
+  "en": "there's so much that I don't know about {c23.k29}."
+ },
+ "s397:70": {
+  "src": "816aaadcfe",
+  "en": "If only I'd caught up with {c23.k29}... at {w124}... or at {w126}..."
+ },
+ "s397:71": {
+  "src": "c2093a42e6",
+  "en": "then I wouldn't be fretting like this here."
+ },
+ "s397:72": {
+  "src": "63a035277d",
+  "en": "If only I could do the battle of {w54} over again..."
+ },
+ "s397:73": {
+  "src": "96ca382802",
+  "en": "I know that it's hard, but... you can't do the past over."
+ },
+ "s397:74": {
+  "src": "0d08ff1340",
+  "en": "That's not true!!"
+ },
+ "s397:75": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s397:76": {
+  "src": "986ed5bc7b",
+  "en": "S-Sorry. For raising my voice."
+ },
+ "s397:77": {
+  "src": "c340659588",
+  "en": "(I don't have {w226} now. I can't do fate over...)"
+ },
+ "s397:78": {
+  "src": "cf9b864499",
+  "en": "(I want {w226} now-- the power to cross time and space.)"
+ },
+ "s397:79": {
+  "src": "7cb82c7859",
+  "en": "(If only I had that power, I'd do {w54} over again.)"
+ },
+ "s397:80": {
+  "src": "e6c4063ed8",
+  "en": "(And I'd catch up with {c23.k29}...)"
+ },
+ "s397:81": {
+  "src": "2afe49bc67",
+  "en": "Do you want to write over fate?"
+ },
+ "s397:82": {
+  "src": "c3991b7212",
+  "en": "Not every fate can be changed."
+ },
+ "s397:83": {
+  "src": "9075ddf4ab",
+  "en": "However many times you repeat it, you may not gain the fate that you wish for, {c23.k21}."
+ },
+ "s397:84": {
+  "src": "520a3651be",
+  "en": "There must be more that cannot be changed."
+ },
+ "s397:85": {
+  "src": "301a0056fd",
+  "en": "\"Fates that change\"... \"Fates that cannot be changed\"..."
+ },
+ "s397:86": {
+  "src": "8cdb2aaf87",
+  "en": "Just as there are fates that change, there are fates that cannot be changed."
+ },
+ "s397:87": {
+  "src": "cd79af44b8",
+  "en": "There are fates that cannot be written over, even with that power."
+ },
+ "s397:88": {
+  "src": "c7b7460087",
+  "en": "{c18}{c23.k21}, forget the power of {w226}."
+ },
+ "s397:89": {
+  "src": "f9d3b8904a",
+  "en": "What are you two talking about? \"Write over\"...?"
+ },
+ "s397:90": {
+  "src": "1b93d20830",
+  "en": "You're... right. There's no way that this makes sense to you."
+ },
+ "s397:91": {
+  "src": "cfb2304eae",
+  "en": "{c23.k29} knew about the power of {w226}..."
+ },
+ "s397:92": {
+  "src": "13a999d831",
+  "en": "And that I'd crossed time and space, and was writing over fate..."
+ },
+ "s397:93": {
+  "src": "cda6d803a2",
+  "en": "Things that you couldn't possibly know unless you had a reverse scale."
+ },
+ "s397:94": {
+  "src": "be8a32c4c2",
+  "en": "{c23.k21}, are you all right? Pull yourself together... {c23.k21}!"
+ },
+ "s397:95": {
+  "src": "aae6ac8cbc",
+  "en": "(That boy is {c23.k29}...)"
+ },
+ "s397:96": {
+  "src": "d84290e52e",
+  "en": "({c23.k29} has {w226}-- he has the power to write over fate.)"
+ },
+ "s397:97": {
+  "src": "6177e6b841",
+  "en": "(He can do fate over, again and again... so he can take any risk...)"
+ },
+ "s397:98": {
+  "src": "8b80e95bf6",
+  "en": "He has that power... Is that why you can fight alone, {c23.k29}, without fearing death?"
+ },
+ "s397:99": {
+  "src": "563fbee773",
+  "en": "No... That's just... too much... {c23.k29}..."
+ }
+}

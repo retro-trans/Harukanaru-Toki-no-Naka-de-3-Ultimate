@@ -1,0 +1,2046 @@
+{
+ "s899:0": {
+  "src": "b2e1ae192b",
+  "en": "Joy"
+ },
+ "s899:1": {
+  "src": "8d6f48e8b9",
+  "en": "Serious (love)"
+ },
+ "s899:2": {
+  "src": "26fa279ba2",
+  "en": "Appear"
+ },
+ "s899:3": {
+  "src": "e9e877c90c",
+  "en": "Erase"
+ },
+ "s899:4": {
+  "src": "26fa279ba2",
+  "en": "Appear"
+ },
+ "s899:5": {
+  "src": "e9e877c90c",
+  "en": "Erase"
+ },
+ "s899:6": {
+  "src": "26fa279ba2",
+  "en": "Appear"
+ },
+ "s899:7": {
+  "src": "c335450b00",
+  "en": "Dakini"
+ },
+ "s899:8": {
+  "src": "9a97fc3ae6",
+  "en": "Move"
+ },
+ "s899:9": {
+  "src": "e9e877c90c",
+  "en": "Erase"
+ },
+ "s899:10": {
+  "src": "69fde7369e",
+  "en": "Onmyou arts"
+ },
+ "s899:11": {
+  "src": "88b06814e8",
+  "en": "Hakuryuu's power"
+ },
+ "s899:12": {
+  "src": "4610378672",
+  "en": "Hachiyou decided"
+ },
+ "s899:13": {
+  "src": "a92908ac61",
+  "en": "Onryou appear"
+ },
+ "s899:14": {
+  "src": "1034921af8",
+  "en": "Flare"
+ },
+ "s899:15": {
+  "src": "d93b065092",
+  "en": "Curse lifted"
+ },
+ "s899:16": {
+  "src": "475e34943f",
+  "en": "Onryou effect"
+ },
+ "s899:17": {
+  "src": "48b2798d21",
+  "en": "Firework effect"
+ },
+ "s899:18": {
+  "src": "f11c159a0b",
+  "en": "Talisman effect"
+ },
+ "s899:19": {
+  "src": "9a97fc3ae6",
+  "en": "Move"
+ },
+ "s899:20": {
+  "src": "e9e877c90c",
+  "en": "Erase"
+ },
+ "s899:21": {
+  "src": "1492c464f7",
+  "en": "Vanish"
+ },
+ "s899:22": {
+  "src": "9ed9ea5306",
+  "en": "Dakini attack"
+ },
+ "s899:23": {
+  "src": "0b8360d04a",
+  "en": "Fireworks"
+ },
+ "s899:24": {
+  "src": "947cc8221e",
+  "en": "Before fireworks"
+ },
+ "s899:25": {
+  "src": "0405706b33",
+  "en": "During fireworks"
+ },
+ "s899:26": {
+  "src": "4df7b27b60",
+  "en": "After fireworks"
+ },
+ "s899:27": {
+  "src": "6f716da717",
+  "en": "Is this Star Clan or whatever really here, deep in the mountains?"
+ },
+ "s899:28": {
+  "src": "d366bbac0d",
+  "en": "Yeah, {c23.k27} looked it up for us. I'm sure that we're almost there."
+ },
+ "s899:29": {
+  "src": "73997aa1b8",
+  "en": "I hope so."
+ },
+ "s899:30": {
+  "src": "be68674d22",
+  "en": "The Star Clan had a mansion on Shijou, but..."
+ },
+ "s899:31": {
+  "src": "71b75252c8",
+  "en": "it seems that they moved to escape the war. Arashiyama is quieter, after all."
+ },
+ "s899:32": {
+  "src": "3edcb9467d",
+  "en": "It's way too quiet. They could've just stayed on Shijou."
+ },
+ "s899:33": {
+  "src": "3f9af87d1d",
+  "en": "Hehe, we're the ones who are going to be taught by them. We can't be picky."
+ },
+ "s899:34": {
+  "src": "de9c815322",
+  "en": "The Hachiyou, and the Jewels... What is this power that dwells in me?"
+ },
+ "s899:35": {
+  "src": "f349e7c256",
+  "en": "Yes, only the Star Clan, who serve the Priestess, know that."
+ },
+ "s899:36": {
+  "src": "f3a555366b",
+  "en": "Oh, isn't that it? It looks like there's a house."
+ },
+ "s899:37": {
+  "src": "7afc5e60bf",
+  "en": "Animation check"
+ },
+ "s899:38": {
+  "src": "e378a6ac27",
+  "en": "Call test. Which one should I pick?"
+ },
+ "s899:39": {
+  "src": "32869a9b60",
+  "en": "First choice"
+ },
+ "s899:40": {
+  "src": "bec7679809",
+  "en": "Second choice"
+ },
+ "s899:41": {
+  "src": "c380354617",
+  "en": "Jump test 8901?"
+ },
+ "s899:42": {
+  "src": "cdaa11de35",
+  "en": "Ujigami Shrine 789012"
+ },
+ "s899:43": {
+  "src": "c0f91aa848",
+  "en": "Hashihime Shrine 789012"
+ },
+ "s899:44": {
+  "src": "db4bf0d6b5",
+  "en": "Jump test 89012 Jump test 8901?"
+ },
+ "s899:45": {
+  "src": "c4fee869d0",
+  "en": "Ujigami Shrine First choice 012"
+ },
+ "s899:46": {
+  "src": "dc65562266",
+  "en": "Hashihime Shrine Second choice 012"
+ },
+ "s899:47": {
+  "src": "2032423451",
+  "en": "Byoudou-in Third choice 012"
+ },
+ "s899:48": {
+  "src": "9bd443eb31",
+  "en": "Jump test 89012 Jump test 89012 Jump test 8901?"
+ },
+ "s899:49": {
+  "src": "cdaa11de35",
+  "en": "Ujigami Shrine 789012"
+ },
+ "s899:50": {
+  "src": "c0f91aa848",
+  "en": "Hashihime Shrine 789012"
+ },
+ "s899:51": {
+  "src": "a4956a6b32",
+  "en": "Byoudou-in 56789012"
+ },
+ "s899:52": {
+  "src": "34266ffed6",
+  "en": "Mikusayama 56789012"
+ },
+ "s899:53": {
+  "src": "65378a3309",
+  "en": "Jump 1"
+ },
+ "s899:54": {
+  "src": "cd4aade2d7",
+  "en": "Jump 2"
+ },
+ "s899:55": {
+  "src": "f08f6504cd",
+  "en": "Jump 3"
+ },
+ "s899:56": {
+  "src": "27fc4581b1",
+  "en": "Jump 4"
+ },
+ "s899:57": {
+  "src": "c8936384fb",
+  "en": "1234567890"
+ },
+ "s899:58": {
+  "src": "473244f70c",
+  "en": "1. Masaomi Arikawa: I want to believe that she is Ryuujin's Priestess."
+ },
+ "s899:59": {
+  "src": "0eab218520",
+  "en": "2. Minamoto no Kurou Yoshitsune: I want to believe that she is Ryuujin's Priestess."
+ },
+ "s899:60": {
+  "src": "4c84059121",
+  "en": "3. Hinoe: I want to believe that she is Ryuujin's Priestess."
+ },
+ "s899:61": {
+  "src": "d5b05e204f",
+  "en": "4. Musashibou Benkei: I want to believe that she is Ryuujin's Priestess."
+ },
+ "s899:62": {
+  "src": "666386c53f",
+  "en": "5+. Yuzuru Arikawa: You believe it, don't you?"
+ },
+ "s899:63": {
+  "src": "1911fa08d0",
+  "en": "1. Kajiwara Kagetoki: I want to believe that she is Ryuujin's Priestess."
+ },
+ "s899:64": {
+  "src": "558705f12a",
+  "en": "2. Taira no Atsumori: I want to believe that she is Ryuujin's Priestess."
+ },
+ "s899:65": {
+  "src": "941e07c4e6",
+  "en": "3. Ridvan: I want to believe that she is Ryuujin's Priestess."
+ },
+ "s899:67": {
+  "src": "88abf4d199",
+  "en": "Masaomi IN"
+ },
+ "s899:68": {
+  "src": "13928713ad",
+  "en": "Benkei IN"
+ },
+ "s899:70": {
+  "src": "87619a00c9",
+  "en": "What is this power that dwells in me?"
+ },
+ "s899:71": {
+  "src": "87619a00c9",
+  "en": "What is this power that dwells in me?"
+ },
+ "s899:72": {
+  "src": "87619a00c9",
+  "en": "What is this power that dwells in me?"
+ },
+ "s899:73": {
+  "src": "87619a00c9",
+  "en": "What is this power that dwells in me?"
+ },
+ "s899:74": {
+  "src": "87619a00c9",
+  "en": "What is this power that dwells in me?"
+ },
+ "s899:75": {
+  "src": "87619a00c9",
+  "en": "What is this power that dwells in me?"
+ },
+ "s899:76": {
+  "src": "4c560ac959",
+  "en": "Real name, Masaomi version: Masaomi Arikawa"
+ },
+ "s899:78": {
+  "src": "ef6f643fd3",
+  "en": "False name, Masaomi version: Masaomi Arikawa"
+ },
+ "s899:79": {
+  "src": "b467383cc9",
+  "en": "Real name, Yoritomo version: Masaomi Arikawa"
+ },
+ "s899:81": {
+  "src": "3cb5980447",
+  "en": "False name, Yoritomo version: Masaomi Arikawa"
+ },
+ "s899:82": {
+  "src": "cb32b97280",
+  "en": "Real name, shirabyoushi version: Masaomi Arikawa"
+ },
+ "s899:84": {
+  "src": "575f6f046c",
+  "en": "False name, shirabyoushi version: Masaomi Arikawa"
+ },
+ "s899:85": {
+  "src": "a4078bf857",
+  "en": "Real name, monk (center) version: Masaomi Arikawa"
+ },
+ "s899:87": {
+  "src": "6233682e8b",
+  "en": "False name, monk (center) version: Masaomi Arikawa"
+ },
+ "s899:88": {
+  "src": "2941675715",
+  "en": "PF Masaomi, alone"
+ },
+ "s899:89": {
+  "src": "42fda39f73",
+  "en": "MF Masaomi, left"
+ },
+ "s899:90": {
+  "src": "29e2c434e3",
+  "en": "PF Kurou, center"
+ },
+ "s899:91": {
+  "src": "2d0e5e2c59",
+  "en": "MC right center, normal"
+ },
+ "s899:92": {
+  "src": "1cc6947be7",
+  "en": "MF Kurou, right"
+ },
+ "s899:93": {
+  "src": "8635a43c6c",
+  "en": "PF Benkei, center"
+ },
+ "s899:94": {
+  "src": "ca59009a0d",
+  "en": "DF Kurou"
+ },
+ "s899:95": {
+  "src": "4637a847a6",
+  "en": "MC left center"
+ },
+ "s899:96": {
+  "src": "552006bc23",
+  "en": "DF Benkei"
+ },
+ "s899:97": {
+  "src": "749bc524a0",
+  "en": "MF Masaomi, alone"
+ },
+ "s899:98": {
+  "src": "ecc8edea5c",
+  "en": "End"
+ },
+ "s899:99": {
+  "src": "fe3e987a1b",
+  "en": "Masaomi, damage 1"
+ },
+ "s899:100": {
+  "src": "52105ba6a6",
+  "en": "Kurou, damage 2"
+ },
+ "s899:101": {
+  "src": "b248b2b015",
+  "en": "SHAKE, small"
+ },
+ "s899:102": {
+  "src": "408303da90",
+  "en": "SHAKE, medium"
+ },
+ "s899:103": {
+  "src": "5618a10c54",
+  "en": "SHAKE, large"
+ },
+ "s899:104": {
+  "src": "839f251ff4",
+  "en": "SHAKE, small, medium, large"
+ },
+ "s899:105": {
+  "src": "da3348ddbe",
+  "en": "Barrier, Masaomi 1"
+ },
+ "s899:106": {
+  "src": "da3348ddbe",
+  "en": "Barrier, Masaomi 1"
+ },
+ "s899:107": {
+  "src": "4727a8653f",
+  "en": "Barrier, Kurou 2"
+ },
+ "s899:108": {
+  "src": "6abe2fb331",
+  "en": "Kurou, bond UP"
+ },
+ "s899:109": {
+  "src": "432b3c034c",
+  "en": "Masaomi, bond DOWN"
+ },
+ "s899:110": {
+  "src": "1cca525969",
+  "en": "Cross"
+ },
+ "s899:111": {
+  "src": "da1c4de254",
+  "en": "Fade"
+ },
+ "s899:112": {
+  "src": "70952919cf",
+  "en": "White"
+ },
+ "s899:113": {
+  "src": "e4a31a7316",
+  "en": "Wipe"
+ },
+ "s899:114": {
+  "src": "023811221c",
+  "en": "Overlap"
+ },
+ "s899:115": {
+  "src": "cfeecd0c31",
+  "en": "Blur"
+ },
+ "s899:116": {
+  "src": "1e41773b2b",
+  "en": "Mosaic"
+ },
+ "s899:117": {
+  "src": "4c9e58e064",
+  "en": "Yuzuru IN"
+ },
+ "s899:118": {
+  "src": "aa9385fab4",
+  "en": "Background 111"
+ },
+ "s899:119": {
+  "src": "97c976a02c",
+  "en": "FLASH"
+ },
+ "s899:120": {
+  "src": "da1c4de254",
+  "en": "Fade"
+ },
+ "s899:121": {
+  "src": "808aa52292",
+  "en": "Wait"
+ },
+ "s899:122": {
+  "src": "8762a616eb",
+  "en": "Seal"
+ },
+ "s899:123": {
+  "src": "b1a302e2c2",
+  "en": "Transparent"
+ },
+ "s899:124": {
+  "src": "4c1fdeffaf",
+  "en": "..."
+ },
+ "s899:125": {
+  "src": "4c1fdeffaf",
+  "en": "..."
+ },
+ "s899:126": {
+  "src": "4c1fdeffaf",
+  "en": "..."
+ },
+ "s899:127": {
+  "src": "4c1fdeffaf",
+  "en": "..."
+ },
+ "s899:128": {
+  "src": "e234598d2b",
+  "en": "SP 1"
+ },
+ "s899:129": {
+  "src": "f1bc135d4a",
+  "en": "SP 2"
+ },
+ "s899:130": {
+  "src": "09eafa59e4",
+  "en": "Sepia ON"
+ },
+ "s899:131": {
+  "src": "4c1fdeffaf",
+  "en": "..."
+ },
+ "s899:132": {
+  "src": "0bb6f028de",
+  "en": "Sepia OFF"
+ },
+ "s899:133": {
+  "src": "17975a05a2",
+  "en": "What will you do?"
+ },
+ "s899:134": {
+  "src": "4227307ca9",
+  "en": "Normal"
+ },
+ "s899:135": {
+  "src": "f58ac571c9",
+  "en": "Simple"
+ },
+ "s899:136": {
+  "src": "5408c1debd",
+  "en": "Map"
+ },
+ "s899:137": {
+  "src": "18ca8614b7",
+  "en": "Stop"
+ },
+ "s899:138": {
+  "src": "4cff093381",
+  "en": "Normal mode"
+ },
+ "s899:139": {
+  "src": "0189e57215",
+  "en": "Simple mode 1"
+ },
+ "s899:140": {
+  "src": "831d29eaf6",
+  "en": "Simple mode 2"
+ },
+ "s899:141": {
+  "src": "7c7347fdc0",
+  "en": "Is this Star Clan or whatever"
+ },
+ "s899:142": {
+  "src": "1a10233e33",
+  "en": "really here, deep in the mountains?"
+ },
+ "s899:143": {
+  "src": "f491c57a87",
+  "en": "Kiyomizu-dera"
+ },
+ "s899:144": {
+  "src": "95099844ce",
+  "en": "Kurama"
+ },
+ "s899:145": {
+  "src": "c9af6ccd84",
+  "en": "Start battle"
+ },
+ "s899:146": {
+  "src": "bd3455e23b",
+  "en": "Normal"
+ },
+ "s899:147": {
+  "src": "f9ab14124b",
+  "en": "Ridvan / sword drawn"
+ },
+ "s899:148": {
+  "src": "db969a8014",
+  "en": "Tomomori / sword drawn"
+ },
+ "s899:149": {
+  "src": "f9ab14124b",
+  "en": "Ridvan / sword drawn"
+ },
+ "s899:150": {
+  "src": "bd3455e23b",
+  "en": "Normal"
+ },
+ "s899:151": {
+  "src": "f9ab14124b",
+  "en": "Ridvan / sword drawn"
+ },
+ "s899:152": {
+  "src": "db969a8014",
+  "en": "Tomomori / sword drawn"
+ },
+ "s899:153": {
+  "src": "db969a8014",
+  "en": "Tomomori / sword drawn"
+ },
+ "s899:154": {
+  "src": "f9ab14124b",
+  "en": "Ridvan / sword drawn"
+ },
+ "s899:155": {
+  "src": "bd3455e23b",
+  "en": "Normal"
+ },
+ "s899:156": {
+  "src": "db969a8014",
+  "en": "Tomomori / sword drawn"
+ },
+ "s899:157": {
+  "src": "f9ab14124b",
+  "en": "Ridvan / sword drawn"
+ },
+ "s899:158": {
+  "src": "13b3b4bfa8",
+  "en": "Grand finale"
+ },
+ "s899:159": {
+  "src": "1a2e920ba7",
+  "en": "None"
+ },
+ "s899:160": {
+  "src": "59de355817",
+  "en": "Masaomi"
+ },
+ "s899:161": {
+  "src": "d33844a189",
+  "en": "Kurou"
+ },
+ "s899:162": {
+  "src": "f6738b3e16",
+  "en": "Hinoe"
+ },
+ "s899:163": {
+  "src": "01d5f6d1dc",
+  "en": "Benkei"
+ },
+ "s899:164": {
+  "src": "9130597005",
+  "en": "Yuzuru"
+ },
+ "s899:165": {
+  "src": "9bb4539227",
+  "en": "Kagetoki"
+ },
+ "s899:166": {
+  "src": "de69c9b7fe",
+  "en": "Atsumori"
+ },
+ "s899:167": {
+  "src": "0df8565e68",
+  "en": "Ridvan"
+ },
+ "s899:168": {
+  "src": "5d544fe890",
+  "en": "Saku"
+ },
+ "s899:169": {
+  "src": "651c2cf4ee",
+  "en": "Hakuryuu"
+ },
+ "s899:170": {
+  "src": "c4d3cc8344",
+  "en": "Nozomi"
+ },
+ "s899:171": {
+  "src": "b2e1ae192b",
+  "en": "Joy"
+ },
+ "s899:172": {
+  "src": "8d6f48e8b9",
+  "en": "Serious (love)"
+ },
+ "s899:173": {
+  "src": "bd3455e23b",
+  "en": "Normal"
+ },
+ "s899:174": {
+  "src": "d8350149d7",
+  "en": "Flashback"
+ },
+ "s899:175": {
+  "src": "808a575b09",
+  "en": "MOON"
+ },
+ "s899:176": {
+  "src": "9be7abb796",
+  "en": "Go closer"
+ },
+ "s899:177": {
+  "src": "231100596c",
+  "en": "Run away"
+ },
+ "s899:178": {
+  "src": "3685e063f8",
+  "en": "CG: Common 3"
+ },
+ "s899:179": {
+  "src": "304515efd4",
+  "en": "CG: Common 1"
+ },
+ "s899:180": {
+  "src": "b9cedaf9c6",
+  "en": "CG: Common 2"
+ },
+ "s899:181": {
+  "src": "3685e063f8",
+  "en": "CG: Common 3"
+ },
+ "s899:182": {
+  "src": "b894c824fb",
+  "en": "CG: Common 4"
+ },
+ "s899:183": {
+  "src": "76de2f5c3f",
+  "en": "CG: Common 4-2"
+ },
+ "s899:184": {
+  "src": "2d626e17fb",
+  "en": "CG: Common 5-1"
+ },
+ "s899:185": {
+  "src": "a3c410d7de",
+  "en": "CG: Common 5-2"
+ },
+ "s899:186": {
+  "src": "d28c7e076f",
+  "en": "CG: Common 5-3"
+ },
+ "s899:187": {
+  "src": "c6e4c24d81",
+  "en": "CG: Common ending 1"
+ },
+ "s899:188": {
+  "src": "4793794509",
+  "en": "CG: Common ending 2"
+ },
+ "s899:189": {
+  "src": "6804daa3ff",
+  "en": "CG: Common ending 3"
+ },
+ "s899:190": {
+  "src": "c66e52b415",
+  "en": "CG: Common special 1"
+ },
+ "s899:191": {
+  "src": "591222f9c9",
+  "en": "CG: Common special 2"
+ },
+ "s899:192": {
+  "src": "c175c16562",
+  "en": "CG: Common special 3"
+ },
+ "s899:193": {
+  "src": "07ed5d715d",
+  "en": "CG: Common special 4"
+ },
+ "s899:194": {
+  "src": "ad3ac873c5",
+  "en": "CG: Common DLC 1"
+ },
+ "s899:195": {
+  "src": "8db9d28266",
+  "en": "CG: Common DLC 2"
+ },
+ "s899:196": {
+  "src": "463fefd244",
+  "en": "CG: Common DLC 3"
+ },
+ "s899:197": {
+  "src": "d1149eb49a",
+  "en": "CG: Common DLC 4"
+ },
+ "s899:198": {
+  "src": "5e1df42ebe",
+  "en": "CG: Common DLC 5"
+ },
+ "s899:199": {
+  "src": "aff2897dbf",
+  "en": "CG: Common DLC 6"
+ },
+ "s899:200": {
+  "src": "bfd2839d1f",
+  "en": "CG: Common DLC 7"
+ },
+ "s899:201": {
+  "src": "0596b0917b",
+  "en": "CG: Common DLC 8"
+ },
+ "s899:202": {
+  "src": "6a463c912e",
+  "en": "CG: Common DLC 9"
+ },
+ "s899:203": {
+  "src": "d6c9b26ee3",
+  "en": "CG: Common DLC 10"
+ },
+ "s899:204": {
+  "src": "7e143eced4",
+  "en": "CG: Masaomi romance 1-1"
+ },
+ "s899:205": {
+  "src": "db71ca0bbb",
+  "en": "CG: Masaomi romance 1-2"
+ },
+ "s899:206": {
+  "src": "a6384162b9",
+  "en": "CG: Masaomi romance 1-3"
+ },
+ "s899:207": {
+  "src": "67b7ca20fe",
+  "en": "CG: Masaomi romance 2"
+ },
+ "s899:208": {
+  "src": "d57a699c85",
+  "en": "CG: Masaomi romance 3"
+ },
+ "s899:209": {
+  "src": "ef0afb9673",
+  "en": "CG: Masaomi romance 4"
+ },
+ "s899:210": {
+  "src": "7e0669d05f",
+  "en": "CG: Masaomi romance 5"
+ },
+ "s899:211": {
+  "src": "f8e9e49df4",
+  "en": "CG: Masaomi romance 6"
+ },
+ "s899:212": {
+  "src": "f488246a04",
+  "en": "CG: Masaomi romance 7"
+ },
+ "s899:213": {
+  "src": "a9646e76a9",
+  "en": "CG: Masaomi romance ending 1"
+ },
+ "s899:214": {
+  "src": "cfe058f1d0",
+  "en": "CG: Masaomi romance 8"
+ },
+ "s899:215": {
+  "src": "3d3bcf391a",
+  "en": "CG: Masaomi romance 9"
+ },
+ "s899:216": {
+  "src": "c27a5af3f7",
+  "en": "CG: Masaomi romance ending 2"
+ },
+ "s899:217": {
+  "src": "c64fd5bf0f",
+  "en": "CG: Masaomi special 1"
+ },
+ "s899:218": {
+  "src": "751538fb5e",
+  "en": "CG: Masaomi special 2"
+ },
+ "s899:219": {
+  "src": "03550d102b",
+  "en": "CG: Kurou romance 1"
+ },
+ "s899:220": {
+  "src": "1e3ebb7cc7",
+  "en": "CG: Kurou romance 2"
+ },
+ "s899:221": {
+  "src": "852b174714",
+  "en": "CG: Kurou romance 3"
+ },
+ "s899:222": {
+  "src": "6e6daab547",
+  "en": "CG: Kurou romance 4"
+ },
+ "s899:223": {
+  "src": "6b4a776a2d",
+  "en": "CG: Kurou romance 5"
+ },
+ "s899:224": {
+  "src": "16f6abc723",
+  "en": "CG: Kurou romance 6"
+ },
+ "s899:225": {
+  "src": "6273a61733",
+  "en": "CG: Kurou romance 7"
+ },
+ "s899:226": {
+  "src": "044076c89d",
+  "en": "CG: Kurou romance ending 1"
+ },
+ "s899:227": {
+  "src": "1a14641d13",
+  "en": "CG: Kurou romance 8"
+ },
+ "s899:228": {
+  "src": "51f8030091",
+  "en": "CG: Kurou romance 9"
+ },
+ "s899:229": {
+  "src": "7d18037961",
+  "en": "CG: Kurou romance ending 2"
+ },
+ "s899:230": {
+  "src": "c987d71556",
+  "en": "CG: Kurou special 1"
+ },
+ "s899:231": {
+  "src": "a33e0e4734",
+  "en": "CG: Kurou special 2"
+ },
+ "s899:232": {
+  "src": "83865e2575",
+  "en": "CG: Hinoe romance 1"
+ },
+ "s899:233": {
+  "src": "9e933f944c",
+  "en": "CG: Hinoe romance 2"
+ },
+ "s899:234": {
+  "src": "c912f5f559",
+  "en": "CG: Hinoe romance 3"
+ },
+ "s899:235": {
+  "src": "a647c49b5e",
+  "en": "CG: Hinoe romance 4"
+ },
+ "s899:236": {
+  "src": "72c8bed8cb",
+  "en": "CG: Hinoe romance 5"
+ },
+ "s899:237": {
+  "src": "b914a517da",
+  "en": "CG: Hinoe romance 6"
+ },
+ "s899:238": {
+  "src": "81f9d14c4d",
+  "en": "CG: Hinoe romance ending 1"
+ },
+ "s899:239": {
+  "src": "2905e1ff79",
+  "en": "CG: Hinoe romance 8"
+ },
+ "s899:240": {
+  "src": "b8dad02443",
+  "en": "CG: Hinoe romance 9"
+ },
+ "s899:241": {
+  "src": "1420f93786",
+  "en": "CG: Hinoe romance 10"
+ },
+ "s899:242": {
+  "src": "bbf4807b75",
+  "en": "CG: Hinoe romance ending 2"
+ },
+ "s899:243": {
+  "src": "07dcfcf6c2",
+  "en": "CG: Hinoe special 1"
+ },
+ "s899:244": {
+  "src": "9c313d7d5b",
+  "en": "CG: Hinoe special 2"
+ },
+ "s899:245": {
+  "src": "4b1a9870d0",
+  "en": "CG: Benkei romance 1"
+ },
+ "s899:246": {
+  "src": "a0c7a5edad",
+  "en": "CG: Benkei romance 2"
+ },
+ "s899:247": {
+  "src": "dd65cdf29d",
+  "en": "CG: Benkei romance 3"
+ },
+ "s899:248": {
+  "src": "d12dff7bb0",
+  "en": "CG: Benkei romance 4"
+ },
+ "s899:249": {
+  "src": "ed18c72dae",
+  "en": "CG: Benkei romance 5"
+ },
+ "s899:250": {
+  "src": "10e60f24b5",
+  "en": "CG: Benkei romance 5-1"
+ },
+ "s899:251": {
+  "src": "cc6672d5a5",
+  "en": "CG: Benkei romance 6"
+ },
+ "s899:252": {
+  "src": "2054d71d4e",
+  "en": "CG: Benkei romance ending 1"
+ },
+ "s899:253": {
+  "src": "0b99429791",
+  "en": "CG: Benkei romance 7"
+ },
+ "s899:254": {
+  "src": "b9b665c4da",
+  "en": "CG: Benkei romance 8"
+ },
+ "s899:255": {
+  "src": "b295d16699",
+  "en": "CG: Benkei romance 9"
+ },
+ "s899:256": {
+  "src": "7d2fac0ec9",
+  "en": "CG: Benkei romance ending 2"
+ },
+ "s899:257": {
+  "src": "cb00ac784c",
+  "en": "CG: Benkei special 1"
+ },
+ "s899:258": {
+  "src": "d4aea7d1fe",
+  "en": "CG: Benkei special 2"
+ },
+ "s899:259": {
+  "src": "e5748d1c8c",
+  "en": "CG: Benkei special 2-2"
+ },
+ "s899:260": {
+  "src": "c5ac6c4fe3",
+  "en": "CG: Yuzuru romance 1"
+ },
+ "s899:261": {
+  "src": "c408e1a0a9",
+  "en": "CG: Yuzuru romance 2"
+ },
+ "s899:262": {
+  "src": "dfb53aa43d",
+  "en": "CG: Yuzuru romance 3"
+ },
+ "s899:263": {
+  "src": "2e03a7dc76",
+  "en": "CG: Yuzuru romance 4"
+ },
+ "s899:264": {
+  "src": "ddaaad385c",
+  "en": "CG: Yuzuru romance 5"
+ },
+ "s899:265": {
+  "src": "c69e9b722d",
+  "en": "CG: Yuzuru romance 6"
+ },
+ "s899:266": {
+  "src": "d23888722e",
+  "en": "CG: Yuzuru romance 6-1"
+ },
+ "s899:267": {
+  "src": "e3a43cc21a",
+  "en": "CG: Yuzuru romance 7"
+ },
+ "s899:268": {
+  "src": "78abc58b08",
+  "en": "CG: Yuzuru romance 7-1"
+ },
+ "s899:269": {
+  "src": "6587df676a",
+  "en": "CG: Yuzuru ending 1"
+ },
+ "s899:270": {
+  "src": "f7fdc7dbd5",
+  "en": "CG: Yuzuru romance 8"
+ },
+ "s899:271": {
+  "src": "98661b1f6a",
+  "en": "CG: Yuzuru romance 9"
+ },
+ "s899:272": {
+  "src": "b346a85397",
+  "en": "CG: Yuzuru ending 2"
+ },
+ "s899:273": {
+  "src": "fdcf7c0d9b",
+  "en": "CG: Yuzuru special 1"
+ },
+ "s899:274": {
+  "src": "ed040d130d",
+  "en": "CG: Yuzuru special 2"
+ },
+ "s899:275": {
+  "src": "21551759bc",
+  "en": "CG: Kagetoki romance 1"
+ },
+ "s899:276": {
+  "src": "621bbacd0f",
+  "en": "CG: Kagetoki romance 2"
+ },
+ "s899:277": {
+  "src": "cdfca7ecc9",
+  "en": "CG: Kagetoki romance 2-1"
+ },
+ "s899:278": {
+  "src": "e8ea7fab03",
+  "en": "CG: Kagetoki romance 3"
+ },
+ "s899:279": {
+  "src": "e9aac5effd",
+  "en": "CG: Kagetoki romance 4"
+ },
+ "s899:280": {
+  "src": "2bc9cdc33b",
+  "en": "CG: Kagetoki romance 5"
+ },
+ "s899:281": {
+  "src": "c347373fe3",
+  "en": "CG: Kagetoki romance 6"
+ },
+ "s899:282": {
+  "src": "a810231ea7",
+  "en": "CG: Kagetoki romance 7"
+ },
+ "s899:283": {
+  "src": "e99fef687b",
+  "en": "CG: Kagetoki ending 1"
+ },
+ "s899:284": {
+  "src": "2dea95e512",
+  "en": "CG: Kagetoki romance 8"
+ },
+ "s899:285": {
+  "src": "aee92ea622",
+  "en": "CG: Kagetoki romance 9"
+ },
+ "s899:286": {
+  "src": "fcded66a20",
+  "en": "CG: Kagetoki ending 2"
+ },
+ "s899:287": {
+  "src": "0a8472662b",
+  "en": "CG: Kagetoki special 1"
+ },
+ "s899:288": {
+  "src": "3fc893293c",
+  "en": "CG: Kagetoki special 2"
+ },
+ "s899:289": {
+  "src": "3e2209545c",
+  "en": "CG: Atsumori romance 1"
+ },
+ "s899:290": {
+  "src": "37247517cd",
+  "en": "CG: Atsumori romance 2"
+ },
+ "s899:291": {
+  "src": "dcb39fc3da",
+  "en": "CG: Atsumori romance 3"
+ },
+ "s899:292": {
+  "src": "eb429b96ef",
+  "en": "CG: Atsumori romance 4"
+ },
+ "s899:293": {
+  "src": "615238e711",
+  "en": "CG: Atsumori romance 5"
+ },
+ "s899:294": {
+  "src": "5a0c21cc3d",
+  "en": "CG: Atsumori romance 6"
+ },
+ "s899:295": {
+  "src": "b5fb81ef73",
+  "en": "CG: Atsumori romance 7"
+ },
+ "s899:296": {
+  "src": "979c0f39ff",
+  "en": "CG: Atsumori ending 1"
+ },
+ "s899:297": {
+  "src": "1185015c3a",
+  "en": "CG: Atsumori romance 8"
+ },
+ "s899:298": {
+  "src": "de97b92dc2",
+  "en": "CG: Atsumori romance 9"
+ },
+ "s899:299": {
+  "src": "41286789a2",
+  "en": "CG: Atsumori ending 2"
+ },
+ "s899:300": {
+  "src": "c6835f1134",
+  "en": "CG: Atsumori special 1"
+ },
+ "s899:301": {
+  "src": "62022868dd",
+  "en": "CG: Atsumori special 2"
+ },
+ "s899:302": {
+  "src": "499229ffb1",
+  "en": "CG: Ridvan romance 1"
+ },
+ "s899:303": {
+  "src": "cdbe36746d",
+  "en": "CG: Ridvan romance 2"
+ },
+ "s899:304": {
+  "src": "d552e7b06d",
+  "en": "CG: Ridvan romance 3"
+ },
+ "s899:305": {
+  "src": "1cac1420f5",
+  "en": "CG: Ridvan romance 4"
+ },
+ "s899:306": {
+  "src": "ba1f1106ae",
+  "en": "CG: Ridvan romance 5"
+ },
+ "s899:307": {
+  "src": "7f88094801",
+  "en": "CG: Ridvan romance 6"
+ },
+ "s899:308": {
+  "src": "608b2f414b",
+  "en": "CG: Ridvan ending 1"
+ },
+ "s899:309": {
+  "src": "2787ee60cf",
+  "en": "CG: Ridvan romance 7"
+ },
+ "s899:310": {
+  "src": "a7b9e03876",
+  "en": "CG: Ridvan romance 8"
+ },
+ "s899:311": {
+  "src": "c19224295d",
+  "en": "CG: Ridvan romance 9"
+ },
+ "s899:312": {
+  "src": "db6499912a",
+  "en": "CG: Ridvan ending 2"
+ },
+ "s899:313": {
+  "src": "95df03ec66",
+  "en": "CG: Ridvan special 1"
+ },
+ "s899:314": {
+  "src": "f3a2ca2ee1",
+  "en": "CG: Ridvan special 2"
+ },
+ "s899:315": {
+  "src": "98e91b6162",
+  "en": "CG: Saku romance 1"
+ },
+ "s899:316": {
+  "src": "bb7d284e01",
+  "en": "CG: Saku romance 2"
+ },
+ "s899:317": {
+  "src": "bcbf4f93f5",
+  "en": "CG: Saku romance 3"
+ },
+ "s899:318": {
+  "src": "7423e082e2",
+  "en": "CG: Saku romance 4"
+ },
+ "s899:319": {
+  "src": "74808057ff",
+  "en": "CG: Saku ending"
+ },
+ "s899:320": {
+  "src": "1483e01da6",
+  "en": "CG: Hakuryuu romance 1"
+ },
+ "s899:321": {
+  "src": "10446334e8",
+  "en": "CG: Hakuryuu romance 2"
+ },
+ "s899:322": {
+  "src": "3f8d86517c",
+  "en": "CG: Hakuryuu romance 3"
+ },
+ "s899:323": {
+  "src": "5949fe5d2f",
+  "en": "CG: Hakuryuu romance 4-1"
+ },
+ "s899:324": {
+  "src": "f7ac441593",
+  "en": "CG: Hakuryuu romance 4-2"
+ },
+ "s899:325": {
+  "src": "d848a284e0",
+  "en": "CG: Hakuryuu romance 5"
+ },
+ "s899:326": {
+  "src": "6b3cef5912",
+  "en": "CG: Hakuryuu romance 6"
+ },
+ "s899:327": {
+  "src": "e9d4b279b5",
+  "en": "CG: Hakuryuu romance 7"
+ },
+ "s899:328": {
+  "src": "2e03960ea9",
+  "en": "CG: Hakuryuu romance 8"
+ },
+ "s899:329": {
+  "src": "d4edb9c49d",
+  "en": "CG: Hakuryuu ending 1"
+ },
+ "s899:330": {
+  "src": "30ea6f9170",
+  "en": "CG: Hakuryuu ending 2"
+ },
+ "s899:331": {
+  "src": "68d87e0d3a",
+  "en": "CG: Hakuryuu special 1"
+ },
+ "s899:332": {
+  "src": "7b57b08935",
+  "en": "CG: Hakuryuu special 2"
+ },
+ "s899:333": {
+  "src": "fea0721391",
+  "en": "CG: Shirogane romance 1-1"
+ },
+ "s899:334": {
+  "src": "89539fe031",
+  "en": "CG: Shirogane romance 1-2"
+ },
+ "s899:335": {
+  "src": "ab049c1030",
+  "en": "CG: Shirogane romance 2"
+ },
+ "s899:336": {
+  "src": "450256b2bf",
+  "en": "CG: Shirogane romance 3"
+ },
+ "s899:337": {
+  "src": "c3f27150d7",
+  "en": "CG: Shirogane romance 4"
+ },
+ "s899:338": {
+  "src": "16b3d32cd1",
+  "en": "CG: Shirogane romance 5"
+ },
+ "s899:339": {
+  "src": "11ebe5bf3f",
+  "en": "CG: Shirogane romance 6"
+ },
+ "s899:340": {
+  "src": "de09ff6327",
+  "en": "CG: Shirogane ending"
+ },
+ "s899:341": {
+  "src": "5a198a4054",
+  "en": "CG: Shirogane special 1"
+ },
+ "s899:342": {
+  "src": "be0cc1464b",
+  "en": "CG: Tomomori romance 1"
+ },
+ "s899:343": {
+  "src": "86127617ce",
+  "en": "CG: Tomomori romance 2"
+ },
+ "s899:344": {
+  "src": "8695f144fa",
+  "en": "CG: Tomomori romance 3"
+ },
+ "s899:345": {
+  "src": "aa443a24a3",
+  "en": "CG: Tomomori romance 4"
+ },
+ "s899:346": {
+  "src": "ec53f06ad3",
+  "en": "CG: Tomomori romance ending"
+ },
+ "s899:347": {
+  "src": "b5720bee8d",
+  "en": "CG: Tomomori00"
+ },
+ "s899:348": {
+  "src": "4438c635b7",
+  "en": "Displeased, blushing"
+ },
+ "s899:349": {
+  "src": "4438c635b7",
+  "en": "Displeased, blushing"
+ },
+ "s899:350": {
+  "src": "3a7e48df66",
+  "en": "Joy 2"
+ },
+ "s899:351": {
+  "src": "bfb2ce6331",
+  "en": "Surprised, blushing"
+ },
+ "s899:352": {
+  "src": "90e7dfdf3b",
+  "en": "Casual clothes, Displeased, blushing"
+ },
+ "s899:353": {
+  "src": "90e7dfdf3b",
+  "en": "Casual clothes, Displeased, blushing"
+ },
+ "s899:354": {
+  "src": "587e6c94c3",
+  "en": "Casual clothes, Surprised, blushing"
+ },
+ "s899:355": {
+  "src": "b2e1ae192b",
+  "en": "Joy"
+ },
+ "s899:356": {
+  "src": "4df8eef416",
+  "en": "Casting 2"
+ },
+ "s899:357": {
+  "src": "5171473ccb",
+  "en": "Normal, blushing"
+ },
+ "s899:358": {
+  "src": "4438c635b7",
+  "en": "Displeased, blushing"
+ },
+ "s899:359": {
+  "src": "3a7e48df66",
+  "en": "Joy 2"
+ },
+ "s899:360": {
+  "src": "2c6fd9870e",
+  "en": "Displeased (love)"
+ },
+ "s899:361": {
+  "src": "862926d393",
+  "en": "Surprised (love)"
+ },
+ "s899:362": {
+  "src": "7a0c246a94",
+  "en": "Angry (love)"
+ },
+ "s899:363": {
+  "src": "5c821643ad",
+  "en": "Displeased, blushing (love)"
+ },
+ "s899:364": {
+  "src": "90156b3782",
+  "en": "Normal (love)"
+ },
+ "s899:365": {
+  "src": "90156b3782",
+  "en": "Normal (love)"
+ },
+ "s899:366": {
+  "src": "5c821643ad",
+  "en": "Displeased, blushing (love)"
+ },
+ "s899:367": {
+  "src": "15ab8f4a23",
+  "en": "Joy (love)"
+ },
+ "s899:368": {
+  "src": "90156b3782",
+  "en": "Normal (love)"
+ },
+ "s899:369": {
+  "src": "c7a2385db9",
+  "en": "Surprised, blushing (love)"
+ },
+ "s899:370": {
+  "src": "2c3d3a54db",
+  "en": "Rejecting (love)"
+ },
+ "s899:371": {
+  "src": "90156b3782",
+  "en": "Normal (love)"
+ },
+ "s899:372": {
+  "src": "2c6fd9870e",
+  "en": "Displeased (love)"
+ },
+ "s899:373": {
+  "src": "15ab8f4a23",
+  "en": "Joy (love)"
+ },
+ "s899:374": {
+  "src": "862926d393",
+  "en": "Surprised (love)"
+ },
+ "s899:375": {
+  "src": "02f4fd6377",
+  "en": "Anguished (love)"
+ },
+ "s899:376": {
+  "src": "94da70276f",
+  "en": "Shy (love)"
+ },
+ "s899:377": {
+  "src": "bd104b430f",
+  "en": "Sad (love)"
+ },
+ "s899:378": {
+  "src": "3bbb8dbbb5",
+  "en": "Crying (love)"
+ },
+ "s899:379": {
+  "src": "6e2531a58d",
+  "en": "Exasperated (love)"
+ },
+ "s899:380": {
+  "src": "90156b3782",
+  "en": "Normal (love)"
+ },
+ "s899:381": {
+  "src": "90156b3782",
+  "en": "Normal (love)"
+ },
+ "s899:382": {
+  "src": "2c6fd9870e",
+  "en": "Displeased (love)"
+ },
+ "s899:383": {
+  "src": "862926d393",
+  "en": "Surprised (love)"
+ },
+ "s899:384": {
+  "src": "bd104b430f",
+  "en": "Sad (love)"
+ },
+ "s899:385": {
+  "src": "d609f0fb03",
+  "en": "Casual clothes, Surprised (love)"
+ },
+ "s899:386": {
+  "src": "63114d0868",
+  "en": "Casual clothes, Displeased, blushing (love)"
+ },
+ "s899:387": {
+  "src": "eb9d0d18fa",
+  "en": "Casual clothes, Joy (love)"
+ },
+ "s899:388": {
+  "src": "63114d0868",
+  "en": "Casual clothes, Displeased, blushing (love)"
+ },
+ "s899:389": {
+  "src": "eb9d0d18fa",
+  "en": "Casual clothes, Joy (love)"
+ },
+ "s899:390": {
+  "src": "f35a9f2f29",
+  "en": "Casual clothes, Surprised, blushing (love)"
+ },
+ "s899:391": {
+  "src": "d9b2666cdd",
+  "en": "Casual clothes, Rejecting (love)"
+ },
+ "s899:392": {
+  "src": "862926d393",
+  "en": "Surprised (love)"
+ },
+ "s899:393": {
+  "src": "d609f0fb03",
+  "en": "Casual clothes, Surprised (love)"
+ },
+ "s899:394": {
+  "src": "862926d393",
+  "en": "Surprised (love)"
+ },
+ "s899:395": {
+  "src": "8d6f48e8b9",
+  "en": "Serious (love)"
+ },
+ "s899:396": {
+  "src": "a46aa5581e",
+  "en": "In pain (love)"
+ },
+ "s899:397": {
+  "src": "a3e90c3db3",
+  "en": "Court robe, Normal (love)"
+ },
+ "s899:398": {
+  "src": "90156b3782",
+  "en": "Normal (love)"
+ },
+ "s899:399": {
+  "src": "a9c78880ae",
+  "en": "Gentle (love)"
+ },
+ "s899:400": {
+  "src": "2c6fd9870e",
+  "en": "Displeased (love)"
+ },
+ "s899:401": {
+  "src": "15ab8f4a23",
+  "en": "Joy (love)"
+ },
+ "s899:402": {
+  "src": "862926d393",
+  "en": "Surprised (love)"
+ },
+ "s899:403": {
+  "src": "8d6f48e8b9",
+  "en": "Serious (love)"
+ },
+ "s899:404": {
+  "src": "5a00d09f05",
+  "en": "Normal, blushing (love)"
+ },
+ "s899:405": {
+  "src": "5c821643ad",
+  "en": "Displeased, blushing (love)"
+ },
+ "s899:406": {
+  "src": "bd34b07c49",
+  "en": "Joy 2 (love)"
+ },
+ "s899:407": {
+  "src": "8e850a06ce",
+  "en": "Trophy 01"
+ },
+ "s899:408": {
+  "src": "b24496247a",
+  "en": "Trophy 02"
+ },
+ "s899:409": {
+  "src": "c4ad1d2cb1",
+  "en": "Trophy 03"
+ },
+ "s899:410": {
+  "src": "f2a622575b",
+  "en": "Trophy 04"
+ },
+ "s899:411": {
+  "src": "fe48851f94",
+  "en": "Trophy 05"
+ },
+ "s899:412": {
+  "src": "fff424d4cb",
+  "en": "Trophy 06"
+ },
+ "s899:413": {
+  "src": "108f85522a",
+  "en": "Trophy 07"
+ },
+ "s899:414": {
+  "src": "9d192c3b76",
+  "en": "Trophy 08"
+ },
+ "s899:415": {
+  "src": "1645b72384",
+  "en": "Trophy 09"
+ },
+ "s899:416": {
+  "src": "249d443afc",
+  "en": "Trophy 10"
+ },
+ "s899:417": {
+  "src": "89d4ecf715",
+  "en": "Trophy 11"
+ },
+ "s899:418": {
+  "src": "3f22e4a9b1",
+  "en": "Trophy 12"
+ },
+ "s899:419": {
+  "src": "0003c21723",
+  "en": "Trophy 13"
+ },
+ "s899:420": {
+  "src": "96bd0bce41",
+  "en": "Trophy 14"
+ },
+ "s899:421": {
+  "src": "82d6528ef2",
+  "en": "Trophy 15"
+ },
+ "s899:422": {
+  "src": "0c1f6775e9",
+  "en": "Trophy 16"
+ },
+ "s899:423": {
+  "src": "54068d294c",
+  "en": "Trophy 17"
+ },
+ "s899:424": {
+  "src": "65a50fc264",
+  "en": "Trophy 18"
+ },
+ "s899:425": {
+  "src": "a415f5082a",
+  "en": "Trophy 19"
+ },
+ "s899:426": {
+  "src": "b75862887a",
+  "en": "Trophy 20"
+ },
+ "s899:427": {
+  "src": "11e7ace582",
+  "en": "Trophy 21"
+ },
+ "s899:428": {
+  "src": "ed9b5c6f63",
+  "en": "Trophy 22"
+ },
+ "s899:429": {
+  "src": "99103e7b3e",
+  "en": "Trophy 23"
+ },
+ "s899:430": {
+  "src": "998d66e55a",
+  "en": "Trophy 24"
+ },
+ "s899:431": {
+  "src": "5b8b5cc05e",
+  "en": "Trophy 25"
+ },
+ "s899:432": {
+  "src": "432cfef782",
+  "en": "Trophy 26"
+ },
+ "s899:433": {
+  "src": "1d15dc718b",
+  "en": "Trophy 27"
+ },
+ "s899:434": {
+  "src": "8325db512a",
+  "en": "Trophy 28"
+ },
+ "s899:435": {
+  "src": "9dd8958063",
+  "en": "Trophy 29"
+ },
+ "s899:436": {
+  "src": "81a57b46ae",
+  "en": "Cut-in 00, horizontal, top"
+ },
+ "s899:437": {
+  "src": "f836027dce",
+  "en": "Cut-in 00, ST_DEL"
+ },
+ "s899:438": {
+  "src": "9d36bebb39",
+  "en": "Cut-in 00, horizontal, middle"
+ },
+ "s899:439": {
+  "src": "ab2105a99f",
+  "en": "Cut-in 00, horizontal, bottom"
+ },
+ "s899:440": {
+  "src": "d28303ec3a",
+  "en": "Cut-in 01, horizontal, top"
+ },
+ "s899:441": {
+  "src": "1861dbef48",
+  "en": "Cut-in 06, vertical, left"
+ },
+ "s899:442": {
+  "src": "71e1491705",
+  "en": "Cut-in 06, ST_DEL"
+ },
+ "s899:443": {
+  "src": "b880a2f1b4",
+  "en": "Cut-in 06, vertical, middle"
+ },
+ "s899:444": {
+  "src": "57eea87450",
+  "en": "Cut-in 06, vertical, right"
+ },
+ "s899:445": {
+  "src": "4f2588b702",
+  "en": "Cut-in 06, vertical, far left"
+ },
+ "s899:446": {
+  "src": "bd36d7c8db",
+  "en": "Cut-in 06, vertical, far right"
+ },
+ "s899:447": {
+  "src": "9d36bebb39",
+  "en": "Cut-in 00, horizontal, middle"
+ },
+ "s899:448": {
+  "src": "4526da4fcd",
+  "en": "Cut-in 01, horizontal, middle"
+ },
+ "s899:449": {
+  "src": "b0e94b7be4",
+  "en": "Cut-in 02, horizontal, middle"
+ },
+ "s899:450": {
+  "src": "4c50c5f32b",
+  "en": "Cut-in 03, horizontal, middle"
+ },
+ "s899:451": {
+  "src": "f1998b718d",
+  "en": "Cut-in 04, horizontal, middle"
+ },
+ "s899:452": {
+  "src": "0952294d56",
+  "en": "Cut-in 05, horizontal, middle"
+ },
+ "s899:453": {
+  "src": "b880a2f1b4",
+  "en": "Cut-in 06, vertical, middle"
+ },
+ "s899:454": {
+  "src": "c82213aafe",
+  "en": "Cut-in 07, horizontal, middle"
+ },
+ "s899:455": {
+  "src": "96eacdb38c",
+  "en": "Cut-in 08, horizontal, middle"
+ },
+ "s899:456": {
+  "src": "2412975808",
+  "en": "Cut-in 09, horizontal, middle"
+ },
+ "s899:457": {
+  "src": "bb1f693c3f",
+  "en": "Cut-in 10, horizontal, middle"
+ },
+ "s899:458": {
+  "src": "b38c6933ba",
+  "en": "Cut-in 11, horizontal, middle"
+ },
+ "s899:459": {
+  "src": "2471cd5025",
+  "en": "Cut-in 12, vertical, middle"
+ },
+ "s899:460": {
+  "src": "cbf048abbb",
+  "en": "Cut-in 13, horizontal, middle"
+ },
+ "s899:461": {
+  "src": "a49c582f78",
+  "en": "Cut-in 14, horizontal, middle"
+ },
+ "s899:462": {
+  "src": "8142f02e14",
+  "en": "Cut-in 15, horizontal, middle"
+ },
+ "s899:463": {
+  "src": "d355d5b9a9",
+  "en": "Cut-in 16, horizontal, middle"
+ },
+ "s899:464": {
+  "src": "758b9a533d",
+  "en": "Cut-in 17, horizontal, middle"
+ },
+ "s899:465": {
+  "src": "5b4d6f308a",
+  "en": "Cut-in 18, horizontal, middle"
+ },
+ "s899:466": {
+  "src": "ea242b6b46",
+  "en": "Cut-in 19, horizontal, middle"
+ },
+ "s899:467": {
+  "src": "2faf3152d7",
+  "en": "Cut-in 20, horizontal, middle"
+ },
+ "s899:468": {
+  "src": "1406e30055",
+  "en": "Cut-in 21, horizontal, middle"
+ },
+ "s899:469": {
+  "src": "986f491eca",
+  "en": "Cut-in 22, horizontal, middle"
+ },
+ "s899:470": {
+  "src": "5b82097660",
+  "en": "Cut-in 23, horizontal, middle"
+ },
+ "s899:471": {
+  "src": "e53e507d09",
+  "en": "Cut-in 24, vertical, middle"
+ },
+ "s899:472": {
+  "src": "57034fd17d",
+  "en": "Cut-in 25, vertical, middle"
+ },
+ "s899:473": {
+  "src": "153b0b317c",
+  "en": "Cut-in 26, horizontal, middle"
+ },
+ "s899:474": {
+  "src": "1cfb65af9e",
+  "en": "Cut-in 27, horizontal, middle"
+ },
+ "s899:475": {
+  "src": "45a7d7a697",
+  "en": "Cut-in 28, horizontal, middle"
+ },
+ "s899:476": {
+  "src": "c733902a72",
+  "en": "Cut-in 29, horizontal, middle"
+ },
+ "s899:477": {
+  "src": "61436e7cd3",
+  "en": "Cut-in 30, horizontal, middle"
+ },
+ "s899:478": {
+  "src": "4c6fbd0942",
+  "en": "Cut-in 31, horizontal, middle"
+ },
+ "s899:479": {
+  "src": "4c6b3176df",
+  "en": "Cut-in 32, horizontal, middle"
+ },
+ "s899:480": {
+  "src": "2037a8edf1",
+  "en": "Cut-in 33, horizontal, middle"
+ },
+ "s899:481": {
+  "src": "9258bc8bf1",
+  "en": "Cut-in 34, horizontal, middle"
+ },
+ "s899:482": {
+  "src": "0b6b699d31",
+  "en": "Cut-in 35, horizontal, middle"
+ },
+ "s899:483": {
+  "src": "73ba61e889",
+  "en": "Cut-in 36, vertical, middle"
+ },
+ "s899:484": {
+  "src": "a82b6e232c",
+  "en": "Cut-in 37, horizontal, middle"
+ },
+ "s899:485": {
+  "src": "16a1abd825",
+  "en": "Flag check"
+ },
+ "s899:486": {
+  "src": "345923288c",
+  "en": "Unit test"
+ },
+ "s899:487": {
+  "src": "16a1abd825",
+  "en": "Flag check"
+ },
+ "s899:488": {
+  "src": "4a77f8cfd6",
+  "en": "Trial version"
+ },
+ "s899:489": {
+  "src": "ed390049a6",
+  "en": "Full version"
+ },
+ "s899:490": {
+  "src": "63b560db88",
+  "en": "Test"
+ },
+ "s899:491": {
+  "src": "a469243621",
+  "en": "Show"
+ },
+ "s899:492": {
+  "src": "e9e877c90c",
+  "en": "Erase"
+ },
+ "s899:493": {
+  "src": "d598fcaf7b",
+  "en": "Before playback"
+ },
+ "s899:494": {
+  "src": "e895567a16",
+  "en": "After playback"
+ },
+ "s899:495": {
+  "src": "bc81de24a4",
+  "en": "SE 265"
+ },
+ "s899:496": {
+  "src": "3f5b172d8f",
+  "en": "SE 265, no. 2"
+ },
+ "s899:497": {
+  "src": "abf917e477",
+  "en": "SE 146"
+ },
+ "s899:498": {
+  "src": "8cda674a6a",
+  "en": "Effect 8"
+ },
+ "s899:499": {
+  "src": "9aa3d6ef6e",
+  "en": "Effect 8, no. 2"
+ },
+ "s899:500": {
+  "src": "fe961a6ce1",
+  "en": "Effect 9"
+ },
+ "s899:501": {
+  "src": "e43cd59c2c",
+  "en": "Ambient SE 068"
+ },
+ "s899:502": {
+  "src": "28138cd9af",
+  "en": "One-shot SE 048"
+ },
+ "s899:503": {
+  "src": "595386f6a3",
+  "en": "{c36}Lip-sync stop test"
+ },
+ "s899:504": {
+  "src": "73eb391ec3",
+  "en": "Lip-sync test"
+ },
+ "s899:505": {
+  "src": "88b0343cc9",
+  "en": "{c36}Lip-sync stop test 2"
+ },
+ "s899:506": {
+  "src": "cb8c9cc3d6",
+  "en": "Lip-sync stop test 3 {c36}Lip-sync stop test 4 {c37}Lip-sync stop test 5"
+ },
+ "s899:507": {
+  "src": "3b177d8156",
+  "en": "16 years old"
+ },
+ "s899:508": {
+  "src": "859bda6a71",
+  "en": "17 years old"
+ },
+ "s899:509": {
+  "src": "5cc85752fb",
+  "en": "18 years old"
+ },
+ "s899:510": {
+  "src": "fe74244a30",
+  "en": "Bond UP, large"
+ },
+ "s899:511": {
+  "src": "69a77fa78f",
+  "en": "Bond UP, medium"
+ },
+ "s899:512": {
+  "src": "9edcac07c8",
+  "en": "Bond UP, small"
+ },
+ "s899:513": {
+  "src": "f18226dadd",
+  "en": "Bond DOWN"
+ },
+ "s899:514": {
+  "src": "7f5d115d16",
+  "en": "Call 1"
+ },
+ "s899:515": {
+  "src": "4e99f1243d",
+  "en": "Call 2"
+ },
+ "s899:516": {
+  "src": "ecc8edea5c",
+  "en": "End"
+ }
+}

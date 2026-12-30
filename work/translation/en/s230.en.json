@@ -1,0 +1,374 @@
+{
+ "s230:0": {
+  "src": "b1ef9bd983",
+  "en": "They say {c23.k42}'s here?"
+ },
+ "s230:1": {
+  "src": "9e5f596216",
+  "en": "Yeah. So I think that woman... the {w30}, is here, too."
+ },
+ "s230:2": {
+  "src": "df71e01624",
+  "en": "What should we do?"
+ },
+ "s230:3": {
+  "src": "90d91af5b0",
+  "en": "Perfect. Let's ask that guy."
+ },
+ "s230:4": {
+  "src": "6e91234629",
+  "en": "Hey, got a minute?"
+ },
+ "s230:5": {
+  "src": "788961088f",
+  "en": "...Hm? Who are you?"
+ },
+ "s230:6": {
+  "src": "83f6c78be1",
+  "en": "{c23.k42} asked for her to come. Could you tell him that she's here?"
+ },
+ "s230:7": {
+  "src": "58b85a5082",
+  "en": "His Majesty did...? I do not mind telling him, but what are your names?"
+ },
+ "s230:8": {
+  "src": "cdde5b4776",
+  "en": "Our names, huh...?"
+ },
+ "s230:9": {
+  "src": "8ee02cde16",
+  "en": "Hey, will they really let us through if I just tell them your name?"
+ },
+ "s230:10": {
+  "src": "f252e4632f",
+  "en": "D-Don't ask me. I don't know..."
+ },
+ "s230:11": {
+  "src": "6de4d372b3",
+  "en": "What is the matter? I cannot bring those who will not give their names before His Majesty."
+ },
+ "s230:12": {
+  "src": "5992d84f98",
+  "en": "...I am sure that His Majesty has not forgotten, either."
+ },
+ "s230:13": {
+  "src": "64e03d8be5",
+  "en": "\"My tender child, when you have flown home, take wing and raise him well, great bird god...\""
+ },
+ "s230:14": {
+  "src": "0e04159529",
+  "en": "You are... It cannot be?! Forgive my rudeness--"
+ },
+ "s230:15": {
+  "src": "3f8502bc4f",
+  "en": "Ah... Would you be so good as not to speak my name?"
+ },
+ "s230:16": {
+  "src": "4249812183",
+  "en": "...There is no telling who may be listening."
+ },
+ "s230:17": {
+  "src": "984bace5dd",
+  "en": "I have come from {w54}, at the private summons of {c23.k42}."
+ },
+ "s230:18": {
+  "src": "93670026f2",
+  "en": "It is only natural that you were not told of it, but please announce us."
+ },
+ "s230:19": {
+  "src": "a4012beaa6",
+  "en": "Well... The {w268} has gone to {w89} today."
+ },
+ "s230:20": {
+  "src": "9a5e812159",
+  "en": "I am terribly sorry, but could you come again on another day?"
+ },
+ "s230:21": {
+  "src": "007b8f5420",
+  "en": "...Is that so? I am sorry to have troubled you."
+ },
+ "s230:22": {
+  "src": "b397f6cb24",
+  "en": "...{w89}... they say. Will you go, {w479}?"
+ },
+ "s230:23": {
+  "src": "79b4f4082a",
+  "en": "You're right. They went to the trouble of telling us, so let's go."
+ },
+ "s230:24": {
+  "src": "5bd53146e3",
+  "en": "But what was that song just now?"
+ },
+ "s230:25": {
+  "src": "6f8ba44836",
+  "en": "Ah... It'd be a bother to explain about the {w479} and all that."
+ },
+ "s230:26": {
+  "src": "ec0bd3e96f",
+  "en": "I thought that he'd understand if I let him hear a song that ties {c23.k36} to {w48}."
+ },
+ "s230:27": {
+  "src": "faf680969a",
+  "en": "It seems that neither {c23.k42} nor his servants have forgotten our faces."
+ },
+ "s230:28": {
+  "src": "cfd03babfc",
+  "en": "...It makes me thirsty to act like a court noble for the first time in so long."
+ },
+ "s230:29": {
+  "src": "8045f5f2e4",
+  "en": "--I'll borrow this."
+ },
+ "s230:30": {
+  "src": "20604e52ab",
+  "en": "Oh, that flask..."
+ },
+ "s230:31": {
+  "src": "14cae5470c",
+  "en": "I was still drinking from that. Did you drink it?"
+ },
+ "s230:32": {
+  "src": "8936d6b5d7",
+  "en": "Heh... Don't get so worked up. Here... I'll give you back the rest."
+ },
+ "s230:33": {
+  "src": "2c8b8a0ca8",
+  "en": "...I only enjoyed the taste of your lips."
+ },
+ "s230:34": {
+  "src": "f37528301f",
+  "en": "Geez, that's not it. Apologize a little."
+ },
+ "s230:35": {
+  "src": "c2c5ef80c5",
+  "en": "It looks like the {w268} went to {w89}. Let's go and see him."
+ },
+ "s230:36": {
+  "src": "e074cc78c4",
+  "en": "{c23.k42} is staying here, isn't he?"
+ },
+ "s230:37": {
+  "src": "be1b7fa20a",
+  "en": "I wonder if he's here today."
+ },
+ "s230:38": {
+  "src": "10c9c27673",
+  "en": "To think that that {w30} got in here..."
+ },
+ "s230:39": {
+  "src": "18faec6b8f",
+  "en": "What's the matter, {c23.k24}?"
+ },
+ "s230:40": {
+  "src": "2ab85c396f",
+  "en": "The {w262} are protected by a barrier, so {w30} shouldn't be able to get in."
+ },
+ "s230:41": {
+  "src": "f5a717325f",
+  "en": "If that {w30} can get in, the divine power of the barrier must be getting weak."
+ },
+ "s230:42": {
+  "src": "a82e221588",
+  "en": "I wonder why the barrier has gotten weak."
+ },
+ "s230:43": {
+  "src": "bbfe2ce7e5",
+  "en": "Because the {w30} are defiling the land... the {w475}s."
+ },
+ "s230:44": {
+  "src": "6fe71e1498",
+  "en": "Distorted flows of energy give birth to still greater distortion, and weaken the power of the land."
+ },
+ "s230:45": {
+  "src": "d3b96349cd",
+  "en": "To think that the {w244} using {w30} has even affected {w48}..."
+ },
+ "s230:46": {
+  "src": "f9bb04d3a0",
+  "en": "If even {w48} is being defiled, other lands are probably a lot worse off."
+ },
+ "s230:47": {
+  "src": "46349a60ef",
+  "en": "Isn't there anything we can do?"
+ },
+ "s230:48": {
+  "src": "c72f1273d6",
+  "en": "Well, what we can do now is start by beating that {w30} the {w268}'s got with him."
+ },
+ "s230:49": {
+  "src": "f189e29855",
+  "en": "I'm counting on you."
+ },
+ "s230:50": {
+  "src": "fd508fcf53",
+  "en": "You're right. That's why we came to see {c23.k42}, after all."
+ },
+ "s230:51": {
+  "src": "321a02b4cb",
+  "en": "First, we have to ask someone to announce us."
+ },
+ "s230:52": {
+  "src": "5036cebad3",
+  "en": "We do have permission, so I don't think there'll be a problem, but..."
+ },
+ "s230:53": {
+  "src": "887f643a8f",
+  "en": "Let's ask that person over there."
+ },
+ "s230:54": {
+  "src": "c10206449a",
+  "en": "Excuse me. Do you have a moment?"
+ },
+ "s230:55": {
+  "src": "9db037bfe1",
+  "en": "Hm...? No."
+ },
+ "s230:56": {
+  "src": "b9944b2ef9",
+  "en": "No...? You don't look busy to me."
+ },
+ "s230:57": {
+  "src": "f17fdb4902",
+  "en": "If I say no, it is no."
+ },
+ "s230:58": {
+  "src": "46b803e760",
+  "en": "I have no time to talk with commoners like you."
+ },
+ "s230:59": {
+  "src": "be3055edfb",
+  "en": "(Whoa... He looks like he's in a bad mood.)"
+ },
+ "s230:60": {
+  "src": "e2ad220f31",
+  "en": "...Good grief."
+ },
+ "s230:61": {
+  "src": "2babd14e3c",
+  "en": "{c23.k42} invited us here. Could you announce us, please?"
+ },
+ "s230:62": {
+  "src": "7f7a55036a",
+  "en": "Invited by the {w268}, you say...?"
+ },
+ "s230:63": {
+  "src": "f388e2ab1f",
+  "en": "Oh, now that I look at you, are you not the people we met in {w95}?"
+ },
+ "s230:64": {
+  "src": "8c6afd6a88",
+  "en": "Yes. We've come to see {c23.k42}."
+ },
+ "s230:65": {
+  "src": "2aa8a6b11a",
+  "en": "No."
+ },
+ "s230:66": {
+  "src": "b3ef496432",
+  "en": "Why not? {c23.k42} said that we could come and visit at any time."
+ },
+ "s230:67": {
+  "src": "32e45b5bbf",
+  "en": "Girl, one should listen to what people say to the end."
+ },
+ "s230:68": {
+  "src": "4a73be73bf",
+  "en": "The {w268} is not here at present. That is why the answer is no."
+ },
+ "s230:69": {
+  "src": "0ca1810dcd",
+  "en": "He takes advantage of the {w88}'s flooding, which keeps him from {w254}..."
+ },
+ "s230:70": {
+  "src": "03e5a94836",
+  "en": "and goes out here and there, day after day."
+ },
+ "s230:71": {
+  "src": "86791fd744",
+  "en": "That's just like {c23.k42}."
+ },
+ "s230:72": {
+  "src": "b742dcb09c",
+  "en": "Last night, too, he held a banquet of {w737}s until late."
+ },
+ "s230:73": {
+  "src": "861a1db393",
+  "en": "I cannot say that I approve of keeping lowborn people by his side, but..."
+ },
+ "s230:74": {
+  "src": "3de6217a51",
+  "en": "This is the {w268}. He must have his reasons."
+ },
+ "s230:75": {
+  "src": "11cfd90130",
+  "en": "So, where has he gone today?"
+ },
+ "s230:76": {
+  "src": "b6c55e665e",
+  "en": "That, I cannot tell you."
+ },
+ "s230:77": {
+  "src": "a996f8ea6f",
+  "en": "I am sure that the {w268} does not want to be disturbed by you, either."
+ },
+ "s230:78": {
+  "src": "82b4320716",
+  "en": "You say that, but you really just don't know, do you?"
+ },
+ "s230:79": {
+  "src": "e5f445e142",
+  "en": "After all, you got left behind."
+ },
+ "s230:80": {
+  "src": "1b67edd136",
+  "en": "N-N-No... You are wrong."
+ },
+ "s230:81": {
+  "src": "e405184134",
+  "en": "I-It is because the {w268} trusts me so deeply that I have been left in charge here."
+ },
+ "s230:82": {
+  "src": "813ea7f344",
+  "en": "It must be so. That I was left behind... No..."
+ },
+ "s230:83": {
+  "src": "408095f13f",
+  "en": "Yes, His Majesty must be uneasy, too, without you by his side."
+ },
+ "s230:84": {
+  "src": "9c47f09b06",
+  "en": "Y-You are right. The {w268} may be in difficulty without me..."
+ },
+ "s230:85": {
+  "src": "ffb147b20b",
+  "en": "I must go to {w91} at once, and see how he is."
+ },
+ "s230:86": {
+  "src": "98f95d5694",
+  "en": "I see. So {c23.k42} seems to be at {w91}."
+ },
+ "s230:87": {
+  "src": "33cc81888a",
+  "en": "Wow, and he was so stubborn, too. I'm impressed that you got it out of him."
+ },
+ "s230:88": {
+  "src": "a708c717f2",
+  "en": "Something like this is easy."
+ },
+ "s230:89": {
+  "src": "923bd81fb8",
+  "en": "Compared to turning your heart toward me... that is."
+ },
+ "s230:90": {
+  "src": "0f8d443cd5",
+  "en": "B-Benkei..."
+ },
+ "s230:91": {
+  "src": "4789db5c36",
+  "en": "Well, shall we leave that for another time, too?"
+ },
+ "s230:92": {
+  "src": "0f3da400ff",
+  "en": "Let's go to {w91}, where the {w268} is."
+ }
+}

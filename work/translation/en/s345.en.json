@@ -1,0 +1,390 @@
+{
+ "s345:0": {
+  "src": "842e132296",
+  "en": "Were the ones who ran away from {w123} the main force?"
+ },
+ "s345:1": {
+  "src": "884bdecab0",
+  "en": "Let's look carefully. They might be hiding."
+ },
+ "s345:2": {
+  "src": "884bdecab0",
+  "en": "Let's look carefully. They might be hiding."
+ },
+ "s345:3": {
+  "src": "600c52329d",
+  "en": "Be careful! It might be a trap."
+ },
+ "s345:4": {
+  "src": "47745ad072",
+  "en": "So this is the {w122}... where {c23.k41} is. It's awfully quiet, isn't it?"
+ },
+ "s345:5": {
+  "src": "24f99a50a0",
+  "en": "... It doesn't look like there's anyone here."
+ },
+ "s345:6": {
+  "src": "9f2bd1bca8",
+  "en": "We didn't see anybody run away from the {w122}, did we? What's going on?"
+ },
+ "s345:7": {
+  "src": "1745f15b84",
+  "en": "Is there nobody in the {w122}?"
+ },
+ "s345:8": {
+  "src": "92c951aa7e",
+  "en": "No, that cannot be."
+ },
+ "s345:9": {
+  "src": "0afdead8de",
+  "en": "There were far too few soldiers at {w123} for the {w244}'s main force."
+ },
+ "s345:10": {
+  "src": "237e3ec5b9",
+  "en": "You are right. Their main force must be elsewhere."
+ },
+ "s345:11": {
+  "src": "8c532700cc",
+  "en": "So you think so, too? I agree. It couldn't be more suspicious."
+ },
+ "s345:12": {
+  "src": "f83cef932a",
+  "en": "...Even so, we can't just stand here in front of the gate."
+ },
+ "s345:13": {
+  "src": "d65b3c29f1",
+  "en": "It may be the {w244}'s plan to put us on our guard, and buy time."
+ },
+ "s345:14": {
+  "src": "5bfe3106b8",
+  "en": "In the end, we won't know anything unless we go in. Let's go!"
+ },
+ "s345:15": {
+  "src": "0264889c43",
+  "en": "Are you all really going in?! --Wait!"
+ },
+ "s345:16": {
+  "src": "dd2d960a0d",
+  "en": "For now, I guess all we can do is search the {w122}."
+ },
+ "s345:17": {
+  "src": "d108c7b5fd",
+  "en": "There may still be someone who knows where they went. We're going in."
+ },
+ "s345:18": {
+  "src": "653b54a021",
+  "en": "There is no one here... It is completely empty."
+ },
+ "s345:19": {
+  "src": "1c34b62211",
+  "en": "So the {w122} was a decoy."
+ },
+ "s345:20": {
+  "src": "0554b40fa7",
+  "en": "What was... that sound just now?"
+ },
+ "s345:21": {
+  "src": "db51b7f9a2",
+  "en": "It's terrible! Somebody's shut the gate of the {w122}!"
+ },
+ "s345:22": {
+  "src": "764d68e247",
+  "en": "Don't panic over something like that."
+ },
+ "s345:23": {
+  "src": "a2fe41499b",
+  "en": "If the enemy's ambush comes out, we'll just fight it off."
+ },
+ "s345:24": {
+  "src": "a01f0db39e",
+  "en": "B-But the gate won't move. It's like it's turned to stone..."
+ },
+ "s345:25": {
+  "src": "7efc9d8011",
+  "en": "We can't get out."
+ },
+ "s345:26": {
+  "src": "a4cff853af",
+  "en": "What do you mean?"
+ },
+ "s345:27": {
+  "src": "4c3eaea380",
+  "en": "Shutting us in here was what they were after. I suppose that's what it means."
+ },
+ "s345:28": {
+  "src": "805f60890c",
+  "en": "I'm sorry, {c23.k21}. If only I'd listened to your warning..."
+ },
+ "s345:29": {
+  "src": "791641f14a",
+  "en": "It will not help to regret what is done."
+ },
+ "s345:30": {
+  "src": "cf162a5180",
+  "en": "For now, we'd better look into that shut gate first."
+ },
+ "s345:31": {
+  "src": "892992b5f4",
+  "en": "It's no good. It looks like they've put a curse on it from outside the gate, to keep it from moving."
+ },
+ "s345:32": {
+  "src": "a8084be729",
+  "en": "{c23.k27}, can't you undo it?"
+ },
+ "s345:33": {
+  "src": "c365d9b323",
+  "en": "It's not like I can't... But it's a tricky curse, so it'll take time."
+ },
+ "s345:34": {
+  "src": "85496bbf81",
+  "en": "Honestly... You're never any use when it matters, {c23.k27}."
+ },
+ "s345:35": {
+  "src": "e821fce830",
+  "en": "But it's not as if they're attacking us."
+ },
+ "s345:36": {
+  "src": "3f18ae9298",
+  "en": "What do they want to do, shutting us in here?"
+ },
+ "s345:37": {
+  "src": "caac2eb9dc",
+  "en": "They're buying time. If they hold our vanguard back, far away, then what the {w244} want is--"
+ },
+ "s345:38": {
+  "src": "4a91d031d2",
+  "en": "Don't tell me...! The main camp at {w125}... {c23.k34}?!"
+ },
+ "s345:39": {
+  "src": "f18e076ded",
+  "en": "{w278}! The {w244} are almost upon us!"
+ },
+ "s345:40": {
+  "src": "882cb68750",
+  "en": "So they came straight for the main camp-- for me alone. Not bad."
+ },
+ "s345:41": {
+  "src": "d361962494",
+  "en": "{w278}! Please pull back! At this rate..."
+ },
+ "s345:42": {
+  "src": "8e48058618",
+  "en": "They risked danger to come and see me. Do you tell me... to run?"
+ },
+ "s345:43": {
+  "src": "2b5b836806",
+  "en": "B-But... The {w244} are already that close--"
+ },
+ "s345:44": {
+  "src": "9394bca1a5",
+  "en": "Gaaaaaah!!"
+ },
+ "s345:45": {
+  "src": "0384287d70",
+  "en": "Is this Yoritomo's camp?!"
+ },
+ "s345:46": {
+  "src": "19cf3d2ec5",
+  "en": "...So they have come."
+ },
+ "s345:48": {
+  "src": "79c69cdc75",
+  "en": "You're {c23.k34}, right?"
+ },
+ "s345:49": {
+  "src": "2ec2af3264",
+  "en": "I am. And your name?"
+ },
+ "s345:51": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s345:52": {
+  "src": "6ce992fc46",
+  "en": "You are asked, and do not give your name. It is as they say, {w249}-- {w409}."
+ },
+ "s345:53": {
+  "src": "82431a4d09",
+  "en": "But... are we going to break down the gate by force, just because they shut it with a curse?"
+ },
+ "s345:54": {
+  "src": "75acaa98b5",
+  "en": "I guess it's fine, since the building's the {w244}'s... but I don't feel right about it."
+ },
+ "s345:55": {
+  "src": "4fde17616a",
+  "en": "Oh, don't say that!"
+ },
+ "s345:56": {
+  "src": "670b992a1c",
+  "en": "When a trap's this elaborate, a simple way like this is what works."
+ },
+ "s345:57": {
+  "src": "158d3ea70a",
+  "en": "Well, we can't think of any other way..."
+ },
+ "s345:58": {
+  "src": "8e781f232f",
+  "en": "Lord Kajiwara! We've broken the gate!"
+ },
+ "s345:59": {
+  "src": "e746e19dc0",
+  "en": "...See?"
+ },
+ "s345:60": {
+  "src": "161a90735a",
+  "en": "You're right."
+ },
+ "s345:61": {
+  "src": "800f767bd1",
+  "en": "If I'd undone it with my spells, it'd have taken days and days."
+ },
+ "s345:62": {
+  "src": "e609ff4641",
+  "en": "Whoa! {w30}! There are {w30} outside!"
+ },
+ "s345:63": {
+  "src": "678e2385fa",
+  "en": "They still mean to hold us up. The {w244} are seriously persistent."
+ },
+ "s345:64": {
+  "src": "1a583655d4",
+  "en": "Well, if they're {w30}, we'll just beat them down. Let's go."
+ },
+ "s345:65": {
+  "src": "f1e6175d7e",
+  "en": "Go, {w360}! Avenge Lord Koremori!"
+ },
+ "s345:67": {
+  "src": "5d14b2573a",
+  "en": "Chi!! Chichichichi--!"
+ },
+ "s345:68": {
+  "src": "e4e81a0cbf",
+  "en": "No... Are we going to lose in a place like this...?"
+ },
+ "s345:70": {
+  "src": "5d14b2573a",
+  "en": "Chi!! Chichichichi--!"
+ },
+ "s345:71": {
+  "src": "dfacd9d33d",
+  "en": "Phew... I wonder how many battles that makes today."
+ },
+ "s345:72": {
+  "src": "ec1fde14f0",
+  "en": "Everyone really is tired."
+ },
+ "s345:73": {
+  "src": "101f61ece0",
+  "en": "I hope that this is the last one, but..."
+ },
+ "s345:74": {
+  "src": "15dc6077d9",
+  "en": "No... If {w125}... if {c23.k34}'s camp is under attack--"
+ },
+ "s345:76": {
+  "src": "007595334a",
+  "en": "{c23.k34}. If I cut you down, this war will end--!"
+ },
+ "s345:77": {
+  "src": "b816aac155",
+  "en": "He does not waver, even in cutting a man down. A good general."
+ },
+ "s345:78": {
+  "src": "ed16dee8e9",
+  "en": "But--"
+ },
+ "s345:80": {
+  "src": "9394bca1a5",
+  "en": "Gaaaaaah!!"
+ },
+ "s345:82": {
+  "src": "db3d1ae321",
+  "en": "Eeeeek! My arm, my arm...!"
+ },
+ "s345:84": {
+  "src": "9c82085980",
+  "en": "{c36}(What-- happened?!)"
+ },
+ "s345:85": {
+  "src": "2d36fdbb7d",
+  "en": "What a pity."
+ },
+ "s345:86": {
+  "src": "07a529efb4",
+  "en": "Oh, how it reeks of blood. But there is no helping it..."
+ },
+ "s345:87": {
+  "src": "1a52bac1cf",
+  "en": "I can hardly forgive anyone who defies {c23.k34}, after all."
+ },
+ "s345:89": {
+  "src": "bf48efe810",
+  "en": "{c36}(I'm the only one left... Is this woman... the one who cut down my men?)"
+ },
+ "s345:90": {
+  "src": "123372e5eb",
+  "en": "It was splendid of you to break into the main camp, but this is as far as you go, Lord {w249}."
+ },
+ "s345:91": {
+  "src": "950ffe77bc",
+  "en": "{c23.k34} has the protection of a god of another world. It is no use to strike at him."
+ },
+ "s345:93": {
+  "src": "70b8d415c9",
+  "en": "A god of another world? Is that the one called Dakiniten or something...?"
+ },
+ "s345:94": {
+  "src": "9bbc5d66b4",
+  "en": "Oh, my, Lord {w249}, you are not only brave, but well-read, too."
+ },
+ "s345:96": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s345:97": {
+  "src": "c11c52c6bb",
+  "en": "{c36}(She's so calm. --Tch... I can't win... huh?)"
+ },
+ "s345:98": {
+  "src": "473dda061e",
+  "en": "{w278}! Are you safe?"
+ },
+ "s345:99": {
+  "src": "564e907c8d",
+  "en": "Are you not late in coming to our aid?"
+ },
+ "s345:100": {
+  "src": "23a1ed0ea7",
+  "en": "I beg your pardon. ...And where is the enemy who attacked?"
+ },
+ "s345:101": {
+  "src": "9d55fda8ea",
+  "en": "If you mean Lord {w249}, he ran away long ago."
+ },
+ "s345:102": {
+  "src": "69d74314b4",
+  "en": "Because you were so slow..."
+ },
+ "s345:103": {
+  "src": "68d9a83f24",
+  "en": "--W-We will go after him at once!"
+ },
+ "s345:104": {
+  "src": "c0ebea862d",
+  "en": "Leave him be."
+ },
+ "s345:105": {
+  "src": "fda2c0bf6d",
+  "en": "...My lord? Is it all right to let {w249} run away?"
+ },
+ "s345:106": {
+  "src": "7681b81ea7",
+  "en": "It is."
+ },
+ "s345:107": {
+  "src": "40ba0414ab",
+  "en": "I still have a use for him. He must lead the {w244} for me..."
+ }
+}

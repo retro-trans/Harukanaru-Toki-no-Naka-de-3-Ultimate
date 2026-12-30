@@ -1,0 +1,658 @@
+{
+ "s362:0": {
+  "src": "6c7e37d1ca",
+  "en": "See you later. Take care."
+ },
+ "s362:1": {
+  "src": "a9ee1cd957",
+  "en": "Then maybe I'll go out with you, too."
+ },
+ "s362:2": {
+  "src": "da85e18eb6",
+  "en": "Since we've got the chance, let's all three of us go."
+ },
+ "s362:3": {
+  "src": "e39358c182",
+  "en": "The fireworks that {c23.k27} showed us were pretty, too."
+ },
+ "s362:4": {
+  "src": "55719a27e9",
+  "en": "I went with everyone last year, too."
+ },
+ "s362:5": {
+  "src": "1f1107507a",
+  "en": "The three of us went, with {c23.k26}, right, {c23.k22}?"
+ },
+ "s362:6": {
+  "src": "55719a27e9",
+  "en": "I went with everyone last year, too."
+ },
+ "s362:7": {
+  "src": "1f1107507a",
+  "en": "The three of us went, with {c23.k26}, right, {c23.k22}?"
+ },
+ "s362:8": {
+  "src": "a28684a1e5",
+  "en": "With you, {c23.k22}...? Did we ever come here?"
+ },
+ "s362:9": {
+  "src": "ee71baab95",
+  "en": "I mean, I didn't want to take it off, even at home."
+ },
+ "s362:10": {
+  "src": "12b54e1536",
+  "en": "I was so happy that I just forgot."
+ },
+ "s362:11": {
+  "src": "3ae407ad17",
+  "en": "That was a mistake. If I'd taken it off, they wouldn't have found out."
+ },
+ "s362:12": {
+  "src": "6b617300e8",
+  "en": "...So that's all you need, right?"
+ },
+ "s362:13": {
+  "src": "cb0f2be217",
+  "en": "Yeah. Be back by evening."
+ },
+ "s362:14": {
+  "src": "cc262b8ca1",
+  "en": "I know, I know. You really don't trust me."
+ },
+ "s362:15": {
+  "src": "2bbb55c5a4",
+  "en": "Hm? What's going on, you two?"
+ },
+ "s362:16": {
+  "src": "32f25d2437",
+  "en": "Oh, I was thinking of going out to {w76}."
+ },
+ "s362:17": {
+  "src": "aabcd6a55f",
+  "en": "I was asking him to do some shopping while he's there."
+ },
+ "s362:18": {
+  "src": "b3771c0940",
+  "en": "You're going to {w76}, {c23.k22}?"
+ },
+ "s362:19": {
+  "src": "dfae117c9a",
+  "en": "Yeah. Well, I'm off."
+ },
+ "s362:20": {
+  "src": "a7ba0fbd28",
+  "en": "{c23.k26}, what did you ask {c23.k22} to get?"
+ },
+ "s362:21": {
+  "src": "c3071dbefe",
+  "en": "Just some everyday things. Paper for letters, and salt."
+ },
+ "s362:22": {
+  "src": "c62aa585dd",
+  "en": "I only hope that he comes back on time."
+ },
+ "s362:23": {
+  "src": "4efd22e9b6",
+  "en": "Hmm, maybe I should've gone with him."
+ },
+ "s362:24": {
+  "src": "20307a266d",
+  "en": "Can I come with you?"
+ },
+ "s362:25": {
+  "src": "ee4f8758e5",
+  "en": "Yeah, sure."
+ },
+ "s362:26": {
+  "src": "8924cec9c9",
+  "en": "{c23.k22}, it seems that {w30} sometimes come after Senpai."
+ },
+ "s362:27": {
+  "src": "e90a3e9e5b",
+  "en": "I think it'll be all right with you there, {c23.k22}, but please be careful."
+ },
+ "s362:28": {
+  "src": "f2c39cf460",
+  "en": "Do they? Well, I'll watch out."
+ },
+ "s362:29": {
+  "src": "615b0367c7",
+  "en": "Huh? Me, too?"
+ },
+ "s362:30": {
+  "src": "dd9082aabb",
+  "en": "Yeah. Or are you too busy to get away?"
+ },
+ "s362:31": {
+  "src": "19d86bd51a",
+  "en": "...No, not that busy."
+ },
+ "s362:32": {
+  "src": "2f8753e1e7",
+  "en": "Then let's go out, the three of us, for the first time in a while."
+ },
+ "s362:33": {
+  "src": "910c6fb459",
+  "en": "This world's a lot different from ours, but..."
+ },
+ "s362:34": {
+  "src": "6ff912f0f6",
+  "en": "once in a while, you run into a spot where you think, this is the same place."
+ },
+ "s362:35": {
+  "src": "49d7de0fe7",
+  "en": "Yeah, I know what you mean. {w76} is like that, too, isn't it?"
+ },
+ "s362:36": {
+  "src": "c96a026725",
+  "en": "That's because the {w665} of {w78} is at the end of it."
+ },
+ "s362:37": {
+  "src": "147a930db5",
+  "en": "It's easy to imagine whereabouts on our own {w76} we're standing, isn't it?"
+ },
+ "s362:38": {
+  "src": "a05fe932a9",
+  "en": "Like how far it is to {w47} Station."
+ },
+ "s362:39": {
+  "src": "a8822b2c00",
+  "en": "And just before that, there's the sable cookie shop, right?"
+ },
+ "s362:40": {
+  "src": "dec4f738ff",
+  "en": "...And when you turn into the street around there, there's the curry place."
+ },
+ "s362:41": {
+  "src": "c705cc7e63",
+  "en": "You like that curry place, don't you, {c23.k22}?"
+ },
+ "s362:42": {
+  "src": "8f1e44dea0",
+  "en": "They give you a lot, that place."
+ },
+ "s362:43": {
+  "src": "4604f3e3c2",
+  "en": "And it smells so good when you walk by. I just kind of drift in."
+ },
+ "s362:44": {
+  "src": "bc6bc2cde8",
+  "en": "Man... I haven't had curry in ages."
+ },
+ "s362:45": {
+  "src": "0477318c6c",
+  "en": "I guess there's no way to get it in this world."
+ },
+ "s362:46": {
+  "src": "d4f5473467",
+  "en": "Chicken curry, and beef curry, and cheese curry..."
+ },
+ "s362:47": {
+  "src": "59e1e7bbcb",
+  "en": "Don't go listing the whole menu."
+ },
+ "s362:48": {
+  "src": "05f7c2c793",
+  "en": "I know that I can't have it, and now I want it even more."
+ },
+ "s362:49": {
+  "src": "10c07e640d",
+  "en": "...It might not be impossible."
+ },
+ "s362:50": {
+  "src": "af164ffb4d",
+  "en": "{w764} is out, but most of what goes into curry powder is used in herbal medicine, too."
+ },
+ "s362:51": {
+  "src": "e152b914e0",
+  "en": "{c23.k25} might have some."
+ },
+ "s362:52": {
+  "src": "11f6566104",
+  "en": "Huh? It's medicine?"
+ },
+ "s362:53": {
+  "src": "a7bba6c019",
+  "en": "Yes. Turmeric is ukon, and cumin is {w753}. They're real medicines."
+ },
+ "s362:54": {
+  "src": "5942698dd1",
+  "en": "Wow, when did you learn all that?"
+ },
+ "s362:55": {
+  "src": "b19efcaab7",
+  "en": "When I have time, {c23.k25} teaches me all sorts of things."
+ },
+ "s362:56": {
+  "src": "d981b6908c",
+  "en": "I thought that medicine, especially, would be useful right away."
+ },
+ "s362:57": {
+  "src": "591f808e82",
+  "en": "So you've settled into this world, too."
+ },
+ "s362:58": {
+  "src": "a26e4ce304",
+  "en": "You're pretty tough."
+ },
+ "s362:59": {
+  "src": "6dcc0b8d4f",
+  "en": "I guess so. ...I'm your brother, after all, {c23.k22}."
+ },
+ "s362:60": {
+  "src": "cf529405c4",
+  "en": "{c23.k26}, that's amazing."
+ },
+ "s362:61": {
+  "src": "987491dff7",
+  "en": "It's nothing like that. I only do it because I have to..."
+ },
+ "s362:62": {
+  "src": "dc990c5f4b",
+  "en": "Just be honest and brag about it. I think you're amazing, too."
+ },
+ "s362:63": {
+  "src": "190af1e077",
+  "en": "Do you...?"
+ },
+ "s362:64": {
+  "src": "76717a766b",
+  "en": "If {c23.k25} can share some with me, I'll give it a try. Curry."
+ },
+ "s362:65": {
+  "src": "5ace573938",
+  "en": "Really? I can't wait."
+ },
+ "s362:66": {
+  "src": "0d48ec3066",
+  "en": "I'm counting on you, {c23.k26}."
+ },
+ "s362:67": {
+  "src": "d31a4acb89",
+  "en": "That's right, that's right. It takes me back."
+ },
+ "s362:68": {
+  "src": "e09a3b071e",
+  "en": "Now that I've remembered it, I want to eat some."
+ },
+ "s362:69": {
+  "src": "cac7ff80bd",
+  "en": "If we start missing our own world,"
+ },
+ "s362:70": {
+  "src": "7b7d94ded2",
+  "en": "it looks like we could pass the time forever."
+ },
+ "s362:71": {
+  "src": "0b5b88525b",
+  "en": "Oh, right. We had some shopping to do. Let's get it done."
+ },
+ "s362:72": {
+  "src": "758905bb98",
+  "en": "You're right."
+ },
+ "s362:73": {
+  "src": "d57fa3680f",
+  "en": "This salt was the last of what he asked for."
+ },
+ "s362:74": {
+  "src": "5fbd055f67",
+  "en": "That was easier than I thought."
+ },
+ "s362:75": {
+  "src": "d5fc7c6a0a",
+  "en": "The shops are lined up along the street, so it was easy to find things."
+ },
+ "s362:76": {
+  "src": "f154bdc27a",
+  "en": "Things like that are kind of like the {w76} in our world, too."
+ },
+ "s362:77": {
+  "src": "7440fe30f2",
+  "en": "You're right."
+ },
+ "s362:78": {
+  "src": "fe70bf0e19",
+  "en": "And if you go straight on, you pass the torii, and come out at the sea. It's just the same."
+ },
+ "s362:79": {
+  "src": "91927efc39",
+  "en": "We've got time, so do you want to go see it?"
+ },
+ "s362:80": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ },
+ "s362:81": {
+  "src": "6ca3db146d",
+  "en": "The lay of the land is the same, so it feels even more like home when we come out at the sea."
+ },
+ "s362:82": {
+  "src": "9764b9ff20",
+  "en": "I guess so."
+ },
+ "s362:83": {
+  "src": "806f41dfab",
+  "en": "I haven't come to swim on this side much, though, so it's been ages for me."
+ },
+ "s362:84": {
+  "src": "9b25e8e41b",
+  "en": "Really?"
+ },
+ "s362:85": {
+  "src": "95986de911",
+  "en": "The swimming beaches at {w666} and {w667} are crowded, right?"
+ },
+ "s362:86": {
+  "src": "dab69aa30e",
+  "en": "When was the last time that I came out to this beach...?"
+ },
+ "s362:87": {
+  "src": "61f3b09288",
+  "en": "Oh, right. Wasn't it that fireworks show, when we were kids?"
+ },
+ "s362:88": {
+  "src": "ed18f27254",
+  "en": "You mean the summer fireworks."
+ },
+ "s362:89": {
+  "src": "ed18f27254",
+  "en": "You mean the summer fireworks."
+ },
+ "s362:90": {
+  "src": "14c8420df6",
+  "en": "Yeah, the ones in {w48} in the summer. Those surprised me."
+ },
+ "s362:91": {
+  "src": "cac2e02126",
+  "en": "I never thought that we'd get to see fireworks in this world."
+ },
+ "s362:92": {
+  "src": "169bad81a0",
+  "en": "Maybe it was because it was so dark around us. They looked much prettier."
+ },
+ "s362:93": {
+  "src": "96c89d1dea",
+  "en": "The best part was that it wasn't crowded."
+ },
+ "s362:94": {
+  "src": "13d09dab21",
+  "en": "If it's a fireworks show like that, I wouldn't mind doing it again."
+ },
+ "s362:95": {
+  "src": "d357e9e0ee",
+  "en": "Yeah."
+ },
+ "s362:96": {
+  "src": "3cdc4d49b2",
+  "en": "Well, it's about time to go home. If we're too late, {c23.k26} will worry."
+ },
+ "s362:97": {
+  "src": "3cf638ab8e",
+  "en": "{c23.k22}, why didn't you go?"
+ },
+ "s362:98": {
+  "src": "425ed1eb01",
+  "en": "It's a pain. There are too many people, and the {w668} is packed..."
+ },
+ "s362:99": {
+  "src": "434b164da6",
+  "en": "You'd have to be crazy to force yourself to go in that heat."
+ },
+ "s362:100": {
+  "src": "012d39d5e6",
+  "en": "Oh, come on... I thought it'd be something like that."
+ },
+ "s362:101": {
+  "src": "0fcda1cce9",
+  "en": "Some of the girls were really disappointed that you weren't coming, {c23.k22}."
+ },
+ "s362:102": {
+  "src": "0fb4fec59e",
+  "en": "I mean, almost everyone who went was a girl you're friends with, right?"
+ },
+ "s362:103": {
+  "src": "14c0bb2f05",
+  "en": "I'd hardly know anyone if I tagged along. What can you do?"
+ },
+ "s362:104": {
+  "src": "af9386a6a5",
+  "en": "Was it like that...? I think quite a few boys came, too."
+ },
+ "s362:105": {
+  "src": "a776edcfbe",
+  "en": "Let's go together next year."
+ },
+ "s362:106": {
+  "src": "0b636a92bf",
+  "en": "Well, if we get the chance."
+ },
+ "s362:107": {
+  "src": "3cdc4d49b2",
+  "en": "Well, it's about time to go home. If we're too late, {c23.k26} will worry."
+ },
+ "s362:108": {
+  "src": "7fe495d044",
+  "en": "Right, right. We sneaked out of the house."
+ },
+ "s362:109": {
+  "src": "e9c2fd4b33",
+  "en": "We did. Don't you remember?"
+ },
+ "s362:110": {
+  "src": "c3cffcc793",
+  "en": "You'd been looking forward to it, but they told you that you couldn't go, because you had a bit of a cold."
+ },
+ "s362:111": {
+  "src": "9de63362ad",
+  "en": "So {c23.k26} and I sneaked you out, right?"
+ },
+ "s362:112": {
+  "src": "7ac8005641",
+  "en": "Is it really okay...? Won't Mom get mad?"
+ },
+ "s362:113": {
+  "src": "61f79e26c4",
+  "en": "If she does, we'll get yelled at with you. Right, Yuzuru?"
+ },
+ "s362:114": {
+  "src": "fcb246f334",
+  "en": "Huh...? Um... But it'll be okay."
+ },
+ "s362:115": {
+  "src": "949b2c8a65",
+  "en": "Our moms were talking in our living room."
+ },
+ "s362:116": {
+  "src": "c4e6b235c4",
+  "en": "When they get like that, they go on for two or three hours, so they'll never find out."
+ },
+ "s362:117": {
+  "src": "ef4727926d",
+  "en": "Come on, let's go."
+ },
+ "s362:118": {
+  "src": "30585b3105",
+  "en": "We were pretty bad kids, weren't we?"
+ },
+ "s362:119": {
+  "src": "2b08bef0da",
+  "en": "All we ever used our heads for was mischief."
+ },
+ "s362:120": {
+  "src": "97c4d9638d",
+  "en": "Wow! Look, look! It's already started!"
+ },
+ "s362:121": {
+  "src": "2c3435113b",
+  "en": "Let's go closer. We can buy some takoyaki around here."
+ },
+ "s362:122": {
+  "src": "9c1e550cf7",
+  "en": "Yeah. And cotton candy, and a candy apple. --Oh..."
+ },
+ "s362:123": {
+  "src": "36d7dbc62c",
+  "en": "What's wrong, {c21}?"
+ },
+ "s362:124": {
+  "src": "c8d739267e",
+  "en": "It's a ring..."
+ },
+ "s362:125": {
+  "src": "7cacf72e2e",
+  "en": "Yeah, it's cute."
+ },
+ "s362:126": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s362:127": {
+  "src": "eb68ae6935",
+  "en": "Do you want it? Um, I'll--"
+ },
+ "s362:128": {
+  "src": "97613c197b",
+  "en": "That's just a toy. You can't even eat it."
+ },
+ "s362:129": {
+  "src": "b21c255766",
+  "en": "Yeah... I guess you're right..."
+ },
+ "s362:130": {
+  "src": "bd4a88f1e6",
+  "en": "--Oh, fine. Is the one with the red stone okay? Ma'am, it's two hundred yen, right?"
+ },
+ "s362:131": {
+  "src": "afeefd90ef",
+  "en": "Huh?"
+ },
+ "s362:132": {
+  "src": "31e27d642a",
+  "en": "Here, give me your hand."
+ },
+ "s362:133": {
+  "src": "ad66147ed2",
+  "en": "But you don't have to. It's your pocket money, Masaomi."
+ },
+ "s362:134": {
+  "src": "7b4421729f",
+  "en": "I'll buy it myself."
+ },
+ "s362:135": {
+  "src": "1a5000c19d",
+  "en": "You didn't bring your purse, did you? It's fine. Here."
+ },
+ "s362:136": {
+  "src": "2aa128c4fe",
+  "en": "Wow..."
+ },
+ "s362:137": {
+  "src": "f421017263",
+  "en": "Do you like it?"
+ },
+ "s362:138": {
+  "src": "7befce6f27",
+  "en": "Yeah... I'll treasure it."
+ },
+ "s362:139": {
+  "src": "44f414a1b6",
+  "en": "Well, in the end, that ring's what gave us away."
+ },
+ "s362:140": {
+  "src": "8604524dc0",
+  "en": "I went home with the ring still on, after all."
+ },
+ "s362:141": {
+  "src": "5f1cf1e7d8",
+  "en": "...O-Oh... I see..."
+ },
+ "s362:142": {
+  "src": "45249b7671",
+  "en": "{c23.k22}, what's the matter?"
+ },
+ "s362:143": {
+  "src": "dc2bc6c006",
+  "en": "Nothing... You just kind of... caught me off guard."
+ },
+ "s362:144": {
+  "src": "3cf018288d",
+  "en": "...?"
+ },
+ "s362:145": {
+  "src": "3739773043",
+  "en": "I mean, what are you going to do, making me this happy?"
+ },
+ "s362:146": {
+  "src": "dd6a3dc66d",
+  "en": "Ah... We've got to head home soon."
+ },
+ "s362:147": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s362:148": {
+  "src": "49ff2d3d53",
+  "en": "Come on, don't fret like that. We're going home to the same place, right?"
+ },
+ "s362:149": {
+  "src": "d2f969be9c",
+  "en": "We can be together now, after all."
+ },
+ "s362:150": {
+  "src": "88298cc983",
+  "en": "Well, I... couldn't tell you to take it off, either."
+ },
+ "s362:151": {
+  "src": "d034e5e60e",
+  "en": "Even if you had, I might not have taken it off."
+ },
+ "s362:152": {
+  "src": "e0caca6575",
+  "en": "...Why not?"
+ },
+ "s362:153": {
+  "src": "eea0573a54",
+  "en": "I mean, I was really, really happy."
+ },
+ "s362:154": {
+  "src": "26cbb373c1",
+  "en": "O... Oh..."
+ },
+ "s362:155": {
+  "src": "9f047b4f89",
+  "en": "I'm glad, then."
+ },
+ "s362:156": {
+  "src": "dd6a3dc66d",
+  "en": "Ah... We've got to head home soon."
+ },
+ "s362:157": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s362:158": {
+  "src": "49ff2d3d53",
+  "en": "Come on, don't fret like that. We're going home to the same place, right?"
+ },
+ "s362:159": {
+  "src": "d2f969be9c",
+  "en": "We can be together now, after all."
+ },
+ "s362:160": {
+  "src": "e65822ddaf",
+  "en": "I guess it wasn't the perfect crime."
+ },
+ "s362:161": {
+  "src": "87f6655daa",
+  "en": "Well, they didn't yell at us as much as I'd thought, so don't worry about it."
+ },
+ "s362:162": {
+  "src": "69569c22b4",
+  "en": "Didn't... they? Weren't you two shut up in the storehouse all night, {c23.k22}?"
+ },
+ "s362:163": {
+  "src": "4f3e67d6b7",
+  "en": "That's all it was, right? It was no big deal."
+ }
+}

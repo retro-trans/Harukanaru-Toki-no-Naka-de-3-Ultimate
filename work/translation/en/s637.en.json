@@ -1,0 +1,734 @@
+{
+ "s637:0": {
+  "src": "d3573bad19",
+  "en": "Stop saying rude things to {c23.k32}."
+ },
+ "s637:1": {
+  "src": "8b6dd21c95",
+  "en": "Get out of the way! I'm going to everyone."
+ },
+ "s637:2": {
+  "src": "19dc92eca5",
+  "en": "But I can't fight like this. What should I do?"
+ },
+ "s637:3": {
+  "src": "0fdfc6e74d",
+  "en": "I can't believe that."
+ },
+ "s637:4": {
+  "src": "9d940e10c6",
+  "en": "Is it true, {c23.k32}?"
+ },
+ "s637:5": {
+  "src": "be551af0fc",
+  "en": "Because I wanted {c23.k32} to get his memories back."
+ },
+ "s637:6": {
+  "src": "9412b76f57",
+  "en": "It's no use anymore, whatever I say to him."
+ },
+ "s637:7": {
+  "src": "a6635069c5",
+  "en": "{c23.k32} wasn't betraying you."
+ },
+ "s637:8": {
+  "src": "6e8b73c324",
+  "en": "I won't forgive you. I'll never forgive you!"
+ },
+ "s637:9": {
+  "src": "824d7e33e7",
+  "en": "{c23.k32}... may not have had to die, and yet..."
+ },
+ "s637:10": {
+  "src": "a10ed2c417",
+  "en": "Haah... Haah... Haah..."
+ },
+ "s637:11": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s637:12": {
+  "src": "dd07c0ff95",
+  "en": "...Ngh..."
+ },
+ "s637:13": {
+  "src": "2d596c1ce3",
+  "en": "--Yeah, I'm all right... I'm still all right. Let's go."
+ },
+ "s637:14": {
+  "src": "db603ab61c",
+  "en": "(Everyone's waiting. I can't stop in a place like this.)"
+ },
+ "s637:15": {
+  "src": "fc596e8318",
+  "en": "We will be at {w530} soon."
+ },
+ "s637:16": {
+  "src": "17edc9ed13",
+  "en": "When they know that {c23.k21} is safe, the {w480} inside will rise up, too."
+ },
+ "s637:17": {
+  "src": "56ff4fcbda",
+  "en": "Yeah. When we get to {w530}, {c23.k31} will be there. Everyone will be there."
+ },
+ "s637:18": {
+  "src": "ab2269429d",
+  "en": "That voice is...?"
+ },
+ "s637:19": {
+  "src": "b05de7da45",
+  "en": "Woof! Woof, woof, woof!"
+ },
+ "s637:20": {
+  "src": "31dc4a9d00",
+  "en": "Kugane--... It can't be."
+ },
+ "s637:21": {
+  "src": "caa5f8d3a2",
+  "en": "{c23.k43}..."
+ },
+ "s637:22": {
+  "src": "61d1b3d0dc",
+  "en": "Whine..."
+ },
+ "s637:23": {
+  "src": "de5db159e8",
+  "en": "You did well, Kugane. You are loyal."
+ },
+ "s637:24": {
+  "src": "b7249f17e8",
+  "en": "How different from a certain mutt that bares its fangs at its master."
+ },
+ "s637:25": {
+  "src": "c3eb3a2cc6",
+  "en": "...Ngh..."
+ },
+ "s637:26": {
+  "src": "0fa2f5c175",
+  "en": "My lady {w479}, you tamed him well, too."
+ },
+ "s637:27": {
+  "src": "86420b54d8",
+  "en": "I suppose that with the {w480} at your heel, you are used to handling dogs."
+ },
+ "s637:28": {
+  "src": "5f79e2b5c4",
+  "en": "{c23.k43}, you came after us..."
+ },
+ "s637:29": {
+  "src": "5aa1e9edf5",
+  "en": "He isn't obeying me. {c23.k32} decided for himself to help me."
+ },
+ "s637:30": {
+  "src": "163cb1d940",
+  "en": "Heh... For himself? I never thought that it would have a will of its own."
+ },
+ "s637:31": {
+  "src": "7021511238",
+  "en": "I commend you, my lady {w479}."
+ },
+ "s637:32": {
+  "src": "4616ff3565",
+  "en": "Is that all you have to say?"
+ },
+ "s637:33": {
+  "src": "1e8447ed89",
+  "en": "I won't let you get in our way."
+ },
+ "s637:34": {
+  "src": "aad984e725",
+  "en": "Hehe... You are wiser than I thought."
+ },
+ "s637:35": {
+  "src": "2157b37f1f",
+  "en": "Then have you noticed? The reason why the power of the {w475} is defiled."
+ },
+ "s637:36": {
+  "src": "d8fc30677f",
+  "en": "If you don't move right now, I'll cut you down."
+ },
+ "s637:37": {
+  "src": "1819d5de29",
+  "en": "Go ahead. Try it, if you can."
+ },
+ "s637:38": {
+  "src": "b8256a7cdd",
+  "en": "--!"
+ },
+ "s637:39": {
+  "src": "92f1d3369a",
+  "en": "Is that all?"
+ },
+ "s637:40": {
+  "src": "eca6a86bf0",
+  "en": "Ngh..."
+ },
+ "s637:41": {
+  "src": "af92083ead",
+  "en": "Hehe... So this is the renowned swordsmanship of the {w477}."
+ },
+ "s637:42": {
+  "src": "d75d4d9a75",
+  "en": "Why, you... Move... my body...!"
+ },
+ "s637:43": {
+  "src": "33fdecca29",
+  "en": "{c23.k21}...!"
+ },
+ "s637:44": {
+  "src": "7a11caf286",
+  "en": "I'm all right... Thank you, {c23.k32}."
+ },
+ "s637:45": {
+  "src": "101e471c12",
+  "en": "Heh, what a joke."
+ },
+ "s637:46": {
+  "src": "2097f8bff4",
+  "en": "{w477}. You must have lost your power because the {w475} was defiled."
+ },
+ "s637:47": {
+  "src": "f9d6a53f0f",
+  "en": "The {w47} side buried {w591}s, which defile the {w475}, all over {w528}."
+ },
+ "s637:48": {
+  "src": "b3a335fbbb",
+  "en": "That curse still goes on defiling the {w475} of {w528}."
+ },
+ "s637:49": {
+  "src": "6d49174404",
+  "en": "I know that. There's still a {w591} somewhere, isn't there?"
+ },
+ "s637:50": {
+  "src": "b330ff2495",
+  "en": "Do you not know? Where the {w591} that you failed to purify is."
+ },
+ "s637:51": {
+  "src": "145c7618b8",
+  "en": "{c23.k43}..."
+ },
+ "s637:52": {
+  "src": "ba3934810a",
+  "en": "What are you trying to say--?"
+ },
+ "s637:53": {
+  "src": "7de866d6e1",
+  "en": "The last {w591} is {w570}-- that man."
+ },
+ "s637:54": {
+  "src": "7c87e3e5ee",
+  "en": "Huh...?"
+ },
+ "s637:55": {
+  "src": "5b0e5020e5",
+  "en": "{c23.k43}... So you knew..."
+ },
+ "s637:56": {
+  "src": "037353f056",
+  "en": "What are you saying? {c23.k32}'s a human. He isn't a {w591}!"
+ },
+ "s637:57": {
+  "src": "6b01ac2f5c",
+  "en": "A {w591} looks like a stone, and--"
+ },
+ "s637:58": {
+  "src": "ff6befd6c0",
+  "en": "Many of the {w591}s did."
+ },
+ "s637:59": {
+  "src": "05910580d8",
+  "en": "The curses that were buried all over {w528} were almost all carved in stone tablets."
+ },
+ "s637:60": {
+  "src": "f2562314a3",
+  "en": "And so everyone was convinced that a curse is a stone tablet. They did it well."
+ },
+ "s637:61": {
+  "src": "7779d8f54c",
+  "en": "But you, too, saw just one that was different, did you not?"
+ },
+ "s637:62": {
+  "src": "bc845a1ef7",
+  "en": "...So that was the curse that was defiling this land?"
+ },
+ "s637:63": {
+  "src": "701b16a2ce",
+  "en": "There is nothing left of it now, but..."
+ },
+ "s637:64": {
+  "src": "5e329217e8",
+  "en": "So they put a curse on the tree that was growing here."
+ },
+ "s637:65": {
+  "src": "f80eee677b",
+  "en": "Geez, what a pain."
+ },
+ "s637:66": {
+  "src": "27d9153fd8",
+  "en": "The ones who mean to bring {w528} down--"
+ },
+ "s637:67": {
+  "src": "b6ca0e5262",
+  "en": "can carve a curse not only into lifeless things, but into a living soul."
+ },
+ "s637:68": {
+  "src": "5ce6ec4880",
+  "en": "Even so, that's..."
+ },
+ "s637:69": {
+  "src": "6c66026985",
+  "en": "You cannot believe it? Then shall we try it? Go, Kugane."
+ },
+ "s637:70": {
+  "src": "d355f7a50d",
+  "en": "...Grr... Grrr..."
+ },
+ "s637:71": {
+  "src": "7854df9ada",
+  "en": "--Kugane."
+ },
+ "s637:72": {
+  "src": "e411067ad9",
+  "en": "Woof, woof, woof!"
+ },
+ "s637:73": {
+  "src": "ed73a67dee",
+  "en": "Aah!"
+ },
+ "s637:74": {
+  "src": "9015b82f34",
+  "en": "Stop it!"
+ },
+ "s637:75": {
+  "src": "104bd203e8",
+  "en": "Stop it... Even if it is you, I will not allow you to hurt her."
+ },
+ "s637:76": {
+  "src": "065c01c549",
+  "en": "Heh, you have shown your true colors."
+ },
+ "s637:77": {
+  "src": "4b9bd5783a",
+  "en": "{c23.k32}..."
+ },
+ "s637:78": {
+  "src": "5874d07c42",
+  "en": "So the {w479} knew of it, too. That ugly form of yours."
+ },
+ "s637:79": {
+  "src": "cffd3471b7",
+  "en": "Then it is a curse carved not into your {w736}, but into your {w735}."
+ },
+ "s637:80": {
+  "src": "1425cbfb3c",
+  "en": "You hid it well, saying that you had lost your memories, and lost your feelings."
+ },
+ "s637:81": {
+  "src": "05ffc28fcc",
+  "en": "...His memories?"
+ },
+ "s637:82": {
+  "src": "0d2a8c9e57",
+  "en": "My..."
+ },
+ "s637:84": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s637:85": {
+  "src": "d82c0b61d7",
+  "en": "So this is that {w693}. He does not even stir anymore."
+ },
+ "s637:86": {
+  "src": "59280452a3",
+  "en": "No. This child's soul has been shut away completely, after all."
+ },
+ "s637:87": {
+  "src": "af7a8179f5",
+  "en": "Even if we send him to {w528}, no one will find the curse."
+ },
+ "s637:88": {
+  "src": "a1bf97f38b",
+  "en": "Nor will the curse... ever sprout?"
+ },
+ "s637:89": {
+  "src": "638267f17d",
+  "en": "Hehe, please do not worry. This child's soul will surely be set free in time."
+ },
+ "s637:90": {
+  "src": "bc99733990",
+  "en": "That young lady will give him back both his memories and his feelings."
+ },
+ "s637:91": {
+  "src": "ba7c44ecd5",
+  "en": "She is the merciful and kind {w477}, after all."
+ },
+ "s637:92": {
+  "src": "2eb075a52e",
+  "en": "It's because I... made {c23.k32} remember?"
+ },
+ "s637:93": {
+  "src": "680f55c57c",
+  "en": "If you cannot believe it, so be it."
+ },
+ "s637:94": {
+  "src": "72061aa5e2",
+  "en": "Whatever you may think, it does not change that he goes on defiling the {w475}."
+ },
+ "s637:95": {
+  "src": "0b92d72c2b",
+  "en": "Ngh!"
+ },
+ "s637:96": {
+  "src": "06c8444a11",
+  "en": "{c23.k21}... It is true."
+ },
+ "s637:97": {
+  "src": "f04d7c11ca",
+  "en": "You were... a {w591}."
+ },
+ "s637:98": {
+  "src": "4628bdaa68",
+  "en": "...Yes."
+ },
+ "s637:99": {
+  "src": "60503540ba",
+  "en": "No... {c23.k21}, it is not your fault. It is my sin."
+ },
+ "s637:100": {
+  "src": "f3e024ce0d",
+  "en": "I felt it each time my past became clear, as if a mist were lifting."
+ },
+ "s637:101": {
+  "src": "17e9444e86",
+  "en": "My world was like a lake without wind... and whenever my heart was stirred, the curse came back to life, too."
+ },
+ "s637:102": {
+  "src": "fc6f9544a7",
+  "en": "I met you, and I knew joy, and sorrow, and peace, and pain--"
+ },
+ "s637:103": {
+  "src": "87dfe33e9f",
+  "en": "Each time I touch a feeling, my world, too, regains its colors."
+ },
+ "s637:104": {
+  "src": "fc56216759",
+  "en": "And each time, the curse regains its power... I had noticed it, too."
+ },
+ "s637:105": {
+  "src": "d376196c8a",
+  "en": "And even so, I could not stop it."
+ },
+ "s637:106": {
+  "src": "9a1bd4f830",
+  "en": "I could not stop my heart from being drawn to you, no matter what."
+ },
+ "s637:107": {
+  "src": "0f68170353",
+  "en": "Though my feelings, my love, are the very curse that makes you suffer..."
+ },
+ "s637:108": {
+  "src": "27565fbbd6",
+  "en": "{c18}No, my Lady of the Sixteenth Night. Please forgive me for making you suffer."
+ },
+ "s637:109": {
+  "src": "0343833afb",
+  "en": "Me, who was drawn to you, and could not stop it."
+ },
+ "s637:110": {
+  "src": "ecd24b8574",
+  "en": "...Farewell... ...My Lady of the Sixteenth Night."
+ },
+ "s637:111": {
+  "src": "dd4a85564e",
+  "en": "...Yes... Give me your orders."
+ },
+ "s637:112": {
+  "src": "8bad6e3f60",
+  "en": "(Back then... if {c23.k32} became just like a puppet...)"
+ },
+ "s637:113": {
+  "src": "22320b39d6",
+  "en": "(it was to erase the curse?)"
+ },
+ "s637:114": {
+  "src": "ac05c5b70e",
+  "en": "(It was to erase the curse that was making me suffer?)"
+ },
+ "s637:115": {
+  "src": "7d4d7e02d9",
+  "en": "So you knew, and still kept it hidden."
+ },
+ "s637:116": {
+  "src": "668e9ae017",
+  "en": "I seem to have underestimated you."
+ },
+ "s637:117": {
+  "src": "7f44aa03f1",
+  "en": "You had rebelled long ago, and I put you by the {w479}'s side. What a clown I am."
+ },
+ "s637:118": {
+  "src": "cc129942c0",
+  "en": "...{c23.k43}..."
+ },
+ "s637:119": {
+  "src": "cf2708462a",
+  "en": "But this is the end. The last curse vanishes now."
+ },
+ "s637:120": {
+  "src": "8c0042f9da",
+  "en": "--Yes."
+ },
+ "s637:121": {
+  "src": "44c73fabca",
+  "en": "It can't be-- {c23.k43}."
+ },
+ "s637:122": {
+  "src": "f77feccece",
+  "en": "What are you going to do?! Stop it!"
+ },
+ "s637:123": {
+  "src": "41d38bcd76",
+  "en": "Stop it! {c23.k32}, run away!!"
+ },
+ "s637:124": {
+  "src": "0b070f72ff",
+  "en": "My legs... move...! Why? Why can't I stand up?!"
+ },
+ "s637:125": {
+  "src": "32a1f7c11c",
+  "en": "At a time like this, why can't I...!"
+ },
+ "s637:126": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s637:127": {
+  "src": "95dd89e5d7",
+  "en": "{c23.k43}. Will you promise me that {c23.k21} will be safe?"
+ },
+ "s637:128": {
+  "src": "487c27bb1b",
+  "en": "You are bold to say it, traitor."
+ },
+ "s637:129": {
+  "src": "e85ab4c41a",
+  "en": "Do you think that you can trust my word?"
+ },
+ "s637:130": {
+  "src": "911bbfa5a3",
+  "en": "Yes. If {c23.k43} will promise me that,"
+ },
+ "s637:131": {
+  "src": "f868b6e229",
+  "en": "I do not mind what becomes of me."
+ },
+ "s637:132": {
+  "src": "9cbf01f51f",
+  "en": "Stop it, don't say anything so stupid!"
+ },
+ "s637:133": {
+  "src": "7e75a19da2",
+  "en": "Don't... disappear again, like before..."
+ },
+ "s637:134": {
+  "src": "c790459368",
+  "en": "{c23.k21}... I am very sorry."
+ },
+ "s637:135": {
+  "src": "ff52d766a3",
+  "en": "I do not intend to let you live."
+ },
+ "s637:136": {
+  "src": "b66d856898",
+  "en": "Yes. If that is what {c23.k43} wishes... then so be it."
+ },
+ "s637:137": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s637:138": {
+  "src": "2c3272be45",
+  "en": "Stop it! {c23.k32}, {c23.k32}...!!"
+ },
+ "s637:139": {
+  "src": "03789e261a",
+  "en": "Lady... {w479}..."
+ },
+ "s637:140": {
+  "src": "7f8b322f81",
+  "en": "{c23.k32}--!!"
+ },
+ "s637:141": {
+  "src": "1789312336",
+  "en": "{c23.k32}! {c23.k32}... where are you?!"
+ },
+ "s637:142": {
+  "src": "9d156b91ac",
+  "en": "It is no use. No one falls from this cliff and lives."
+ },
+ "s637:143": {
+  "src": "8fd563dd2c",
+  "en": "Do you mean to die, too?"
+ },
+ "s637:144": {
+  "src": "41ab4d2d65",
+  "en": "But maybe, somewhere--"
+ },
+ "s637:145": {
+  "src": "cd04b0a3ce",
+  "en": "{c23.k32}!"
+ },
+ "s637:146": {
+  "src": "a2abb3a34b",
+  "en": "It vanished of its own accord. It was told to vanish, and it vanished."
+ },
+ "s637:147": {
+  "src": "dabff8d69b",
+  "en": "It was nothing but a puppet to the end."
+ },
+ "s637:148": {
+  "src": "8e6a046782",
+  "en": "Don't insult him. He isn't a puppet!!"
+ },
+ "s637:149": {
+  "src": "3bf71af64a",
+  "en": "Heh, you have become quite lively, have you not, my lady {w477}?"
+ },
+ "s637:150": {
+  "src": "28f90da81a",
+  "en": "Why not be happier that the {w591} that made you suffer is gone?"
+ },
+ "s637:151": {
+  "src": "f5e65c5679",
+  "en": "It died for your sake, did it not?"
+ },
+ "s637:152": {
+  "src": "3cf68427b9",
+  "en": "Why... are you laughing? Doesn't it bother you at all?!"
+ },
+ "s637:153": {
+  "src": "4550427f19",
+  "en": "We could never understand each other. There's no way we could."
+ },
+ "s637:154": {
+  "src": "99da963bb9",
+  "en": "You know that, too, don't you?"
+ },
+ "s637:155": {
+  "src": "a38204a780",
+  "en": "...I do not need my lady Priestess to tell me that."
+ },
+ "s637:156": {
+  "src": "7a11fff997",
+  "en": "But it must not exist. So that {w528} may win."
+ },
+ "s637:157": {
+  "src": "ca447436a5",
+  "en": "So that you... can win?"
+ },
+ "s637:158": {
+  "src": "35adfebe0a",
+  "en": "Is there any other reason? I must win."
+ },
+ "s637:159": {
+  "src": "117d4a0fab",
+  "en": "You wail that you will not forgive me... and then what?"
+ },
+ "s637:160": {
+  "src": "7a374dc252",
+  "en": "Will you kill me, {w477}?"
+ },
+ "s637:161": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s637:162": {
+  "src": "1c7e22aaf1",
+  "en": "How powerless you are."
+ },
+ "s637:163": {
+  "src": "6777c4f9e5",
+  "en": "The {w475}'s power may be back, but as worn out as you are now, you could never be a match for me."
+ },
+ "s637:164": {
+  "src": "10c05bc426",
+  "en": "I do not hope to be forgiven by you."
+ },
+ "s637:165": {
+  "src": "9995783838",
+  "en": "{c18}...I do not hope to be forgiven by anyone."
+ },
+ "s637:166": {
+  "src": "4de7aa150e",
+  "en": "We might even have found some way to undo the curse."
+ },
+ "s637:167": {
+  "src": "fc5326d3f8",
+  "en": "Maybe you didn't have to kill him, did you?"
+ },
+ "s637:168": {
+  "src": "b28809c636",
+  "en": "...Perhaps. But there may have been no way, either."
+ },
+ "s637:169": {
+  "src": "6e55a6e4ca",
+  "en": "It is a curse carved into the soul. Does my lady {w479} have the means to undo it?"
+ },
+ "s637:170": {
+  "src": "127e7900cd",
+  "en": "I have already chosen what it is that I must protect."
+ },
+ "s637:171": {
+  "src": "27030710d5",
+  "en": "{c18}How much is there that one can protect without giving anything up, I wonder?"
+ },
+ "s637:172": {
+  "src": "4daa47a516",
+  "en": "{c19}Are you as blessed as that, my lady {w479}?"
+ },
+ "s637:173": {
+  "src": "5fc21dc28c",
+  "en": "Whine..."
+ },
+ "s637:174": {
+  "src": "b2aaf95a49",
+  "en": "Yasuhira...?"
+ },
+ "s637:175": {
+  "src": "0d889d6fc7",
+  "en": "Heh... How absurd. It is meaningless nonsense."
+ },
+ "s637:176": {
+  "src": "eae597eb8f",
+  "en": "The yang energy has come back, just as I thought. So it was drawing its power from the {w475}."
+ },
+ "s637:177": {
+  "src": "1488d1a922",
+  "en": "The power of the scale... Was it for that?"
+ },
+ "s637:178": {
+  "src": "166488819c",
+  "en": "Give it back. I don't want you to have it!"
+ },
+ "s637:179": {
+  "src": "b886bf6602",
+  "en": "...You are so noisy that I am sick of it. Be quiet for a while."
+ },
+ "s637:180": {
+  "src": "f22fff2c96",
+  "en": "Lord Yasuhira! The {w47} side is on the move!"
+ },
+ "s637:181": {
+  "src": "f1734cd862",
+  "en": "They seem to be heading for the {w539}!"
+ },
+ "s637:182": {
+  "src": "9dd3ccefdf",
+  "en": "I see. You will come with me, {w477}."
+ },
+ "s637:183": {
+  "src": "bd3b61fae0",
+  "en": "I will show you the moment when I annihilate the {w47} side, who are after all of you."
+ }
+}

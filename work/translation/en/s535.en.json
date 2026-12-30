@@ -1,0 +1,618 @@
+{
+ "s535:0": {
+  "src": "646fc8f819",
+  "en": "I can't afford to lose to you!"
+ },
+ "s535:1": {
+  "src": "c52df85b4e",
+  "en": "Can't you give us the {w263}?"
+ },
+ "s535:2": {
+  "src": "bdc28bf68f",
+  "en": "I... I've been hurting you, haven't I?"
+ },
+ "s535:3": {
+  "src": "b0a74576ed",
+  "en": "You've saved me again."
+ },
+ "s535:4": {
+  "src": "b0593348b8",
+  "en": "Thank you for everything, all this time."
+ },
+ "s535:5": {
+  "src": "6bb9c902a9",
+  "en": "{c23.k31}, the light's so bright..."
+ },
+ "s535:6": {
+  "src": "eab29e7b28",
+  "en": "It's no use, I can't fight anymore."
+ },
+ "s535:7": {
+  "src": "84e1695e75",
+  "en": "No, I won't give up!! I'll fight once more."
+ },
+ "s535:8": {
+  "src": "8fc3d96c17",
+  "en": "I don't want to leave you...!"
+ },
+ "s535:9": {
+  "src": "97b1bc4e9c",
+  "en": "Please take this. Send me home to my own world!"
+ },
+ "s535:10": {
+  "src": "117757415c",
+  "en": "... I feel something."
+ },
+ "s535:11": {
+  "src": "52d9fa0dfe",
+  "en": "An immense power. Grief and hatred are mingled in it..."
+ },
+ "s535:12": {
+  "src": "c236ac64a5",
+  "en": "Huh?!"
+ },
+ "s535:13": {
+  "src": "0820095f82",
+  "en": "It is all right. {c23.k21}, I will not let anything hurt you."
+ },
+ "s535:14": {
+  "src": "828b409f89",
+  "en": "Oh...? {c23.k31}, and {c23.k21}. It was good of you to show yourselves."
+ },
+ "s535:15": {
+  "src": "3e4c631e9a",
+  "en": "You're...? You're {c23.k36}?"
+ },
+ "s535:16": {
+  "src": "f58dd42fe0",
+  "en": "{c23.k36}... So you, too, have become an {w30}..."
+ },
+ "s535:17": {
+  "src": "4baeb58c1d",
+  "en": "{c23.k21}, do you mean to stand in my way?"
+ },
+ "s535:18": {
+  "src": "f804a593ea",
+  "en": "Heh, hahahahaha! Amusing. How amusing, {c23.k21}!!"
+ },
+ "s535:19": {
+  "src": "6077a0a210",
+  "en": "{w473}, who gives the {w479} his blessing, is incomplete. And the {w480} are one short."
+ },
+ "s535:20": {
+  "src": "85fc7dd652",
+  "en": "Do you think that you can defeat me like that?!"
+ },
+ "s535:21": {
+  "src": "4d1745e3ec",
+  "en": "{c23.k36}, if you're the {w318} of the {w244}..."
+ },
+ "s535:22": {
+  "src": "c00a9cedf2",
+  "en": "Well said, {c23.k21}."
+ },
+ "s535:23": {
+  "src": "38ec1ebc00",
+  "en": "I would like the women of my clan to hear such a fine, bold speech."
+ },
+ "s535:24": {
+  "src": "dd1f508c0e",
+  "en": "But your crimes far outweigh even that!"
+ },
+ "s535:25": {
+  "src": "e30de6cd08",
+  "en": "What nonsense... Impossible!!"
+ },
+ "s535:26": {
+  "src": "56a6d42f82",
+  "en": "{c23.k36}, but it is already clear that the {w244} are doomed. To end the war--"
+ },
+ "s535:27": {
+  "src": "ca85fcafbd",
+  "en": "What are you saying, traitor?! The {w244} will not be destroyed!"
+ },
+ "s535:28": {
+  "src": "b2590b8563",
+  "en": "As long as we have the {w263}, our clan can never be destroyed!!"
+ },
+ "s535:29": {
+  "src": "a30bed1b8e",
+  "en": "Heheheh... How soft you are."
+ },
+ "s535:30": {
+  "src": "a0803a67b2",
+  "en": "You are soft, {c23.k21}. This is war."
+ },
+ "s535:31": {
+  "src": "e69964abbb",
+  "en": "It is a wonder that you have lived this long with such a heart."
+ },
+ "s535:32": {
+  "src": "5ab4a35711",
+  "en": "{c23.k21}, don't hesitate. It won't end until we defeat him!"
+ },
+ "s535:33": {
+  "src": "96eba18056",
+  "en": "{c23.k23}... {w453}'s child. So you are {w370}."
+ },
+ "s535:34": {
+  "src": "df25e87665",
+  "en": "I am. {w2}, son of {w369}! I'll be your opponent!"
+ },
+ "s535:35": {
+  "src": "d4b3c8a678",
+  "en": "Heh, hahahahaha! I am one to talk, {c23.k21}!"
+ },
+ "s535:36": {
+  "src": "6f2769d257",
+  "en": "I, too, was soft. I was foolish enough to spare the life of {w297}'s child."
+ },
+ "s535:37": {
+  "src": "ca03639142",
+  "en": "Yes, it will never end unless those who defy me are torn out by the roots!!"
+ },
+ "s535:38": {
+  "src": "581df47376",
+  "en": "{c23.k21}! You sent {c23.k38} to {w47}--"
+ },
+ "s535:39": {
+  "src": "e01db68a53",
+  "en": "You tore {c23.k22}, and {c23.k41}, and {c23.k40} from me, and killed {c23.k33}, and so--"
+ },
+ "s535:40": {
+  "src": "e232be6d59",
+  "en": "I have no intention of forgiving you!"
+ },
+ "s535:41": {
+  "src": "a2826acd4e",
+  "en": "He vanished? Where did he go?!"
+ },
+ "s535:42": {
+  "src": "715a17445d",
+  "en": "...{c23.k21}, he is coming! Above us!"
+ },
+ "s535:43": {
+  "src": "b15dfb3482",
+  "en": "{c23.k36}, I'm going to seal you."
+ },
+ "s535:44": {
+  "src": "62e2a28f51",
+  "en": "I'll take back {w473}'s power, and make {c23.k31} a perfect {w473} again!"
+ },
+ "s535:45": {
+  "src": "345116e02d",
+  "en": "Kukuku... True enough. The {w471} return to the {w475}, and his power rises."
+ },
+ "s535:46": {
+  "src": "f50795883a",
+  "en": "{c23.k31}, your power has risen."
+ },
+ "s535:47": {
+  "src": "3a3360021b",
+  "en": "You had perished, and lost the power of the {w471}. It was well done, to gain so much power from that."
+ },
+ "s535:48": {
+  "src": "c62d56cb2e",
+  "en": "You have my thanks."
+ },
+ "s535:49": {
+  "src": "febb36b80a",
+  "en": "What are you talking about?!"
+ },
+ "s535:50": {
+  "src": "46bbe327ce",
+  "en": "{w473} is the union of the two dragons of {w320}. If {w10} gains power, so does {w473}-- {w474}."
+ },
+ "s535:51": {
+  "src": "fc2bb882c8",
+  "en": "{w25}, the other half of {c23.k31}... I hold his reverse scale, and you have raised my power well!!"
+ },
+ "s535:52": {
+  "src": "858df9ce2c",
+  "en": "...!!"
+ },
+ "s535:53": {
+  "src": "0a1ff73181",
+  "en": "It was you... So it was you?! You're the one who destroyed {w25}...!!"
+ },
+ "s535:54": {
+  "src": "6671bf66e5",
+  "en": "Give it back! Give me back his reverse scale!!"
+ },
+ "s535:55": {
+  "src": "ba01cbf152",
+  "en": "Oh...? {c23.k30}, is it? ...How pitiful."
+ },
+ "s535:56": {
+  "src": "df191c7322",
+  "en": "What? A whirlwind?!"
+ },
+ "s535:57": {
+  "src": "c0088cbc5b",
+  "en": "Now, {w476}, both of you--"
+ },
+ "s535:58": {
+  "src": "1b8f045833",
+  "en": "can you withstand the power of a dragon?!"
+ },
+ "s535:59": {
+  "src": "15b0d9a543",
+  "en": "Uwaah...?!"
+ },
+ "s535:60": {
+  "src": "b408144081",
+  "en": "{c23.k21}!!"
+ },
+ "s535:61": {
+  "src": "8192e889b0",
+  "en": "{c23.k21}, your hand!!"
+ },
+ "s535:62": {
+  "src": "dc045872f3",
+  "en": "{c23.k31}...!"
+ },
+ "s535:63": {
+  "src": "3179300d35",
+  "en": "Be swallowed up! All who stand in the way of my rule shall perish!!"
+ },
+ "s535:64": {
+  "src": "73d2ea2566",
+  "en": "...{c23.k21}!!"
+ },
+ "s535:65": {
+  "src": "42152dbeea",
+  "en": "--My... {c23.k21}!!"
+ },
+ "s535:66": {
+  "src": "7a88ba6cae",
+  "en": "What? The reverse scale is..."
+ },
+ "s535:67": {
+  "src": "71ae595c1d",
+  "en": "Curse you, {c23.k31}...!! {c18}Ugh... Ngh!!"
+ },
+ "s535:68": {
+  "src": "060bcd6ae6",
+  "en": "{c18}Gaaaaaaah!"
+ },
+ "s535:69": {
+  "src": "c2fb9dea0b",
+  "en": "{c19}Curse you, {w25}! Do you... defy me?!"
+ },
+ "s535:70": {
+  "src": "68c70d79b5",
+  "en": "--Ngh...!"
+ },
+ "s535:71": {
+  "src": "7f898abf4f",
+  "en": "{c23.k21}, it is all right."
+ },
+ "s535:72": {
+  "src": "3f24dca186",
+  "en": "There is nothing to fear... Open your eyes."
+ },
+ "s535:73": {
+  "src": "a1c57327d9",
+  "en": "{c23.k31}...?"
+ },
+ "s535:74": {
+  "src": "b40fc8fb8b",
+  "en": "Yes, I am your dragon."
+ },
+ "s535:75": {
+  "src": "b8432ac9c5",
+  "en": "{w25}..."
+ },
+ "s535:76": {
+  "src": "65e58ce066",
+  "en": "I am your dragon."
+ },
+ "s535:77": {
+  "src": "a2bb26a8a7",
+  "en": "{c23.k21}, this is my true form."
+ },
+ "s535:78": {
+  "src": "3cb407d217",
+  "en": "I see, {c23.k31}, you've regained your power."
+ },
+ "s535:79": {
+  "src": "1dff3f0470",
+  "en": "You're a proper god now, aren't you?"
+ },
+ "s535:80": {
+  "src": "c6197fbd38",
+  "en": "...Mm... Mmm..."
+ },
+ "s535:81": {
+  "src": "96c13d3b2c",
+  "en": "{c23.k21}! You've come to!"
+ },
+ "s535:82": {
+  "src": "a5caaab2f3",
+  "en": "I'm so glad..."
+ },
+ "s535:83": {
+  "src": "55278c03dd",
+  "en": "Huh, where... am I...? Where's {c23.k36}?"
+ },
+ "s535:84": {
+  "src": "8ce6577de4",
+  "en": "He was struck by {w473}'s power, and vanished."
+ },
+ "s535:85": {
+  "src": "be8c8b17d9",
+  "en": "...{c23.k31} and {w25} saved us."
+ },
+ "s535:86": {
+  "src": "c3f8934535",
+  "en": "Huh?"
+ },
+ "s535:87": {
+  "src": "41f4ffb217",
+  "en": "Look, over there..."
+ },
+ "s535:88": {
+  "src": "71b2efc4ed",
+  "en": "{c23.k31}... So it wasn't a dream."
+ },
+ "s535:89": {
+  "src": "fcd15c2a61",
+  "en": "To protect {c23.k21} is my vow."
+ },
+ "s535:90": {
+  "src": "172c87885e",
+  "en": "The power within me, too, comes from what {c23.k21} has done."
+ },
+ "s535:91": {
+  "src": "a319da4f10",
+  "en": "I am happy if my power was of use to {c23.k21}."
+ },
+ "s535:92": {
+  "src": "32736e3045",
+  "en": "No... It isn't your power."
+ },
+ "s535:93": {
+  "src": "52214ff4b9",
+  "en": "It is because yang energy fills me. It may be too strong for a person."
+ },
+ "s535:94": {
+  "src": "19391ba1e4",
+  "en": "No... I can't have lost..."
+ },
+ "s535:95": {
+  "src": "e81bd684f5",
+  "en": "I'll run away, across time and space--"
+ },
+ "s535:96": {
+  "src": "fb0e5ce80b",
+  "en": "{c23.k21}, I feel a breath that is dear to me."
+ },
+ "s535:97": {
+  "src": "6ae435a796",
+  "en": "The {w471}, which make up all things, have begun to flow strongly."
+ },
+ "s535:98": {
+  "src": "7fb7144cfc",
+  "en": "{c23.k31}..."
+ },
+ "s535:99": {
+  "src": "975d4b138d",
+  "en": "{c23.k31}... You really are a god that this world needs."
+ },
+ "s535:100": {
+  "src": "fc0f24e4db",
+  "en": "{c23.k21}, tell me. What is your wish?"
+ },
+ "s535:101": {
+  "src": "9325ce2e29",
+  "en": "My wish?"
+ },
+ "s535:102": {
+  "src": "c9d57e0f69",
+  "en": "Now that I have a dragon's form, I can hear and grant any wish at all."
+ },
+ "s535:103": {
+  "src": "b21936dfd4",
+  "en": "My wish is..."
+ },
+ "s535:104": {
+  "src": "465792969d",
+  "en": "My wish is..."
+ },
+ "s535:105": {
+  "src": "e4c6f055f8",
+  "en": "(I mustn't say it aloud, so--)"
+ },
+ "s535:106": {
+  "src": "d032231c9a",
+  "en": "I want you to take this reverse scale."
+ },
+ "s535:107": {
+  "src": "6f982e1156",
+  "en": "And I want you to send me home to my own world."
+ },
+ "s535:108": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s535:109": {
+  "src": "21a4d467f1",
+  "en": "... {c23.k31}?"
+ },
+ "s535:110": {
+  "src": "6f765d905d",
+  "en": "I cannot."
+ },
+ "s535:111": {
+  "src": "c2b13fc9e5",
+  "en": "Huh...? But they said that {w10} could do anything, now that your power's back."
+ },
+ "s535:112": {
+  "src": "d465c48e91",
+  "en": "I cannot. Because that is not {c23.k21}'s true wish."
+ },
+ "s535:113": {
+  "src": "0f2660681a",
+  "en": "It is my true wish! This is my...!!"
+ },
+ "s535:114": {
+  "src": "b5edc3d95a",
+  "en": "I mean, it has to be!"
+ },
+ "s535:115": {
+  "src": "8f8e3ff8cd",
+  "en": "But you are crying."
+ },
+ "s535:116": {
+  "src": "a809cb1b72",
+  "en": "I want to grant your true wish."
+ },
+ "s535:117": {
+  "src": "75adfc7357",
+  "en": "I cannot grant it if it is not your true wish."
+ },
+ "s535:118": {
+  "src": "d421afc5c6",
+  "en": "{c23.k21}... Put your true feelings, your wish, into words."
+ },
+ "s535:119": {
+  "src": "e9cb25f8f3",
+  "en": "{w10}-- My true wish is..."
+ },
+ "s535:120": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s535:121": {
+  "src": "a292fce6f0",
+  "en": "...But I can't. I know it. You're a god, after all, {c23.k31}."
+ },
+ "s535:122": {
+  "src": "b5ec20249a",
+  "en": "You mustn't listen to a wish like this."
+ },
+ "s535:123": {
+  "src": "5cf8dd0237",
+  "en": "No, {c23.k21}. That is my wish."
+ },
+ "s535:124": {
+  "src": "9cc9c58a54",
+  "en": "Your wish is the same as my wish."
+ },
+ "s535:125": {
+  "src": "866a17abb2",
+  "en": "I do not want to leave you, either...!"
+ },
+ "s535:126": {
+  "src": "45fb794816",
+  "en": "Perhaps it is not allowed. Even so, I cannot help but wish for it."
+ },
+ "s535:127": {
+  "src": "7f320a2644",
+  "en": "I want-- to be with {c23.k31} forever."
+ },
+ "s535:128": {
+  "src": "0285e6b63d",
+  "en": "{c23.k21}'s wish..."
+ },
+ "s535:129": {
+  "src": "dc045872f3",
+  "en": "{c23.k31}...!"
+ },
+ "s535:130": {
+  "src": "aa3720bbcc",
+  "en": "{c23.k21}... I want to be with you, too."
+ },
+ "s535:131": {
+  "src": "5e20f1c7c1",
+  "en": "{c23.k31}!"
+ },
+ "s535:132": {
+  "src": "f5e5f8a025",
+  "en": "{c18}The reverse scale is... coming off...! I am turning into a dragon...?!"
+ },
+ "s535:133": {
+  "src": "e8939fb7de",
+  "en": "{c23.k21}... I want to be with {c23.k21}, too!"
+ },
+ "s535:134": {
+  "src": "5e20f1c7c1",
+  "en": "{c23.k31}!"
+ },
+ "s535:135": {
+  "src": "30bff59ed8",
+  "en": "{c18}Oh... The reverse scale... I am turning into a dragon?!"
+ },
+ "s535:137": {
+  "src": "66a7ff3268",
+  "en": "I will grant it."
+ },
+ "s535:138": {
+  "src": "7e85909e4f",
+  "en": "A person and a dragon have wished for the dragon to become human. I will divide myself in two."
+ },
+ "s535:139": {
+  "src": "8d31b83af9",
+  "en": "One is the dragon who protects the world. The other is--"
+ },
+ "s535:140": {
+  "src": "59d1ecc22c",
+  "en": "just as the person and the dragon wish."
+ },
+ "s535:141": {
+  "src": "1acee1f5b4",
+  "en": "What will you do?"
+ },
+ "s535:142": {
+  "src": "073bc5826f",
+  "en": "My love for you has taken human form."
+ },
+ "s535:143": {
+  "src": "09c917250d",
+  "en": "I will go on watching over this world once more."
+ },
+ "s535:144": {
+  "src": "b87a59e22a",
+  "en": "May you both have... much happiness."
+ },
+ "s535:146": {
+  "src": "4eb5d6c970",
+  "en": "Thank you. My other self... White {w473}."
+ },
+ "s535:148": {
+  "src": "8c142aaf7f",
+  "en": "Yes, thank you. My other... self."
+ },
+ "s535:149": {
+  "src": "1d4d8caed4",
+  "en": "I understand. If {c23.k21} wishes for it with all your heart."
+ },
+ "s535:150": {
+  "src": "403ebebe32",
+  "en": "I will grant your wish."
+ },
+ "s535:151": {
+  "src": "1e8543b9e5",
+  "en": "...No."
+ },
+ "s535:152": {
+  "src": "98c914d45c",
+  "en": "{c23.k21}, the one... who was always with me, and is precious to me."
+ },
+ "s535:153": {
+  "src": "77bc47645b",
+  "en": "You are the first... and the last to have given me human feelings."
+ },
+ "s535:154": {
+  "src": "98803a9d6e",
+  "en": "I give you my deepest thanks."
+ },
+ "s535:155": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s535:156": {
+  "src": "99e0e0c0e0",
+  "en": "Goodbye, {c23.k21}."
+ }
+}

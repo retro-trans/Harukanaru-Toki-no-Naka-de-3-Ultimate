@@ -1,0 +1,294 @@
+{
+ "s067:0": {
+  "src": "7095bbf569",
+  "en": "There's no enemy there?"
+ },
+ "s067:1": {
+  "src": "3848aab435",
+  "en": "The enemy noticed us?!"
+ },
+ "s067:2": {
+  "src": "336c9ce1be",
+  "en": "The enemy's lying in wait?"
+ },
+ "s067:3": {
+  "src": "ddd327c608",
+  "en": "Don't keep us in suspense. Please tell us."
+ },
+ "s067:4": {
+  "src": "1e83b4dc25",
+  "en": "Is there a trick to seeing through it?"
+ },
+ "s067:5": {
+  "src": "5c20406c3f",
+  "en": "Come on, let's hurry and find the enemy."
+ },
+ "s067:6": {
+  "src": "c276b07b5f",
+  "en": "That sounds kind of hard."
+ },
+ "s067:7": {
+  "src": "5590283ab4",
+  "en": "So it's winning without fighting?"
+ },
+ "s067:8": {
+  "src": "82c983fd5b",
+  "en": "(I don't like that kind of thing...)"
+ },
+ "s067:9": {
+  "src": "6670b9b7f9",
+  "en": "We're almost at {w114}."
+ },
+ "s067:10": {
+  "src": "942946e52a",
+  "en": "If our information is right, there should be an enemy camp."
+ },
+ "s067:11": {
+  "src": "16b9bfce2d",
+  "en": "... Something doesn't seem right..."
+ },
+ "s067:12": {
+  "src": "b6496e2fd8",
+  "en": "Something strange? But... I don't feel anything bad."
+ },
+ "s067:13": {
+  "src": "fae2b7530e",
+  "en": "Yeah. It's too quiet, considering how close the enemy camp is."
+ },
+ "s067:14": {
+  "src": "72f92ca817",
+  "en": "...Mm."
+ },
+ "s067:15": {
+  "src": "de34457d3c",
+  "en": "You say that, {c23.k27}, but don't you just want to go back to our own camp?"
+ },
+ "s067:16": {
+  "src": "70a2c83b96",
+  "en": "N-No, not at all. Ahaha, come on."
+ },
+ "s067:17": {
+  "src": "5be2372623",
+  "en": "Shh, we're out scouting."
+ },
+ "s067:18": {
+  "src": "1cfaeb6b43",
+  "en": "Sorry, sorry. You're right, I should be careful."
+ },
+ "s067:19": {
+  "src": "559a8defca",
+  "en": "Oh, you say that, but don't you really just want to go back to our own camp?"
+ },
+ "s067:20": {
+  "src": "7393b02fd5",
+  "en": "N-No, not at all, Hinoe. Ahaha, come on."
+ },
+ "s067:21": {
+  "src": "d63371a207",
+  "en": "Hey, keep it down. We are out scouting, after all."
+ },
+ "s067:22": {
+  "src": "fa25cee890",
+  "en": "Oh, that's right. Sorry, sorry."
+ },
+ "s067:23": {
+  "src": "e234298103",
+  "en": "But, you know, this might be..."
+ },
+ "s067:24": {
+  "src": "0b9832818e",
+  "en": "Might be what?"
+ },
+ "s067:25": {
+  "src": "5e3eb4a260",
+  "en": "Yeah, that's just what I was thinking, too."
+ },
+ "s067:26": {
+  "src": "59c34d4807",
+  "en": "{c23.k21}... Is that something scary?"
+ },
+ "s067:27": {
+  "src": "6b423de750",
+  "en": "I-It's fine. If they'd noticed us, they'd be making more of a fuss."
+ },
+ "s067:28": {
+  "src": "9eb052f5eb",
+  "en": "It's not that..."
+ },
+ "s067:29": {
+  "src": "795a021223",
+  "en": "No... It feels a little different from that, too..."
+ },
+ "s067:30": {
+  "src": "d9ff7e2efd",
+  "en": "Oh... No, I'm not trying to keep you in suspense."
+ },
+ "s067:31": {
+  "src": "edbee14793",
+  "en": "I'm just not quite sure yet..."
+ },
+ "s067:32": {
+  "src": "33d648cfbc",
+  "en": "Then what's your best guess right now?"
+ },
+ "s067:33": {
+  "src": "f732ef2a49",
+  "en": "Hmm, don't get mad if I'm wrong, okay?"
+ },
+ "s067:34": {
+  "src": "8b9236cd4b",
+  "en": "I won't."
+ },
+ "s067:35": {
+  "src": "89cf47a382",
+  "en": "The camp's too quiet."
+ },
+ "s067:36": {
+  "src": "ce878a7468",
+  "en": "But it doesn't look like they've got troops hidden around it, either."
+ },
+ "s067:37": {
+  "src": "5b77b87287",
+  "en": "If it's not an ambush, then..."
+ },
+ "s067:38": {
+  "src": "5378125a16",
+  "en": "I think that camp might be empty."
+ },
+ "s067:39": {
+  "src": "a8a425aae4",
+  "en": "Is it?"
+ },
+ "s067:40": {
+  "src": "2323844d23",
+  "en": "Probably. No doubt about it."
+ },
+ "s067:41": {
+  "src": "a5c2172f8e",
+  "en": "Then we'll have to go back to the {w245} camp and report it."
+ },
+ "s067:42": {
+  "src": "0d60621a24",
+  "en": "Wait. We've come all this way."
+ },
+ "s067:43": {
+  "src": "28e6929636",
+  "en": "Let's find out where the enemy's main camp is."
+ },
+ "s067:44": {
+  "src": "dc4023c597",
+  "en": "{c23.k27}. Are you really sure about this...?"
+ },
+ "s067:45": {
+  "src": "3ddec98b58",
+  "en": "No need to worry. Leave it to me."
+ },
+ "s067:46": {
+  "src": "9a3c102c89",
+  "en": "Nobody's here."
+ },
+ "s067:47": {
+  "src": "3047b1d58d",
+  "en": "So it really was a fake camp..."
+ },
+ "s067:48": {
+  "src": "a609b6f33e",
+  "en": "You could tell just by looking from far away. That's impressive, {c23.k27}."
+ },
+ "s067:49": {
+  "src": "eb9b77775a",
+  "en": "I use this kind of plan a lot myself. Decoys, diversions, that sort of thing."
+ },
+ "s067:50": {
+  "src": "6caf32c36c",
+  "en": "So I just kind of get a hunch."
+ },
+ "s067:51": {
+  "src": "19744cc352",
+  "en": "So you like decoys and diversions, {c23.k27}..."
+ },
+ "s067:52": {
+  "src": "6ab111b4f8",
+  "en": "The point is, I just think about what I'd do myself."
+ },
+ "s067:53": {
+  "src": "db470da75c",
+  "en": "How would I hide, how would I fool them? Like that."
+ },
+ "s067:54": {
+  "src": "871cfcf600",
+  "en": "...It still sounds hard."
+ },
+ "s067:55": {
+  "src": "ddcc82ed1d",
+  "en": "Haha, well, it's not only in strategy that you dress up appearances."
+ },
+ "s067:56": {
+  "src": "ba22ba497f",
+  "en": "It has something in common with the art of yin and yang, too."
+ },
+ "s067:57": {
+  "src": "e9e82f27ab",
+  "en": "Right, right, that's it! People don't have a good word to say about empty show, but..."
+ },
+ "s067:58": {
+  "src": "ba8c7772ca",
+  "en": "If you can win with nothing but show, I think that's the best way."
+ },
+ "s067:59": {
+  "src": "825d6c1d16",
+  "en": "Nobody has to get into any danger."
+ },
+ "s067:60": {
+  "src": "cb5f129d89",
+  "en": "If looks alone can be of use, don't you think that's good enough?"
+ },
+ "s067:61": {
+  "src": "6e1aa7ab8e",
+  "en": "You should just fight them head-on."
+ },
+ "s067:62": {
+  "src": "d6ebac9d53",
+  "en": "I guess that's what people really praise. I'm a warrior too, more or less."
+ },
+ "s067:63": {
+  "src": "94fcce2878",
+  "en": "But, you know, I'm just not good at it."
+ },
+ "s067:64": {
+  "src": "2a51de161c",
+  "en": "You don't want to go out of your way to do something dangerous, do you?"
+ },
+ "s067:65": {
+  "src": "b9d325ac83",
+  "en": "...That is..."
+ },
+ "s067:66": {
+  "src": "40694bcc71",
+  "en": "Sensei?"
+ },
+ "s067:67": {
+  "src": "d12516f795",
+  "en": "There are fresh footprints here."
+ },
+ "s067:68": {
+  "src": "1cf8929f46",
+  "en": "Oh! That's {c23.k29} for you!"
+ },
+ "s067:69": {
+  "src": "fad835a6a5",
+  "en": "You did well to find them in this darkness."
+ },
+ "s067:70": {
+  "src": "ea9438620b",
+  "en": "Once we've got footprints, it's easy to look for the enemy's main camp."
+ },
+ "s067:71": {
+  "src": "25c8ee895b",
+  "en": "{c23.k27} sent out scouts. They found that the {w244}'s main camp was on the far side of {w52}, at {w116}."
+ },
+ "s067:72": {
+  "src": "3c949dd06a",
+  "en": "Well, now that we know where the enemy's main camp is, let's go back to the {w245} camp."
+ }
+}

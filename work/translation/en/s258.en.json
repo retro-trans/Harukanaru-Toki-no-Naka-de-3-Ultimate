@@ -1,0 +1,358 @@
+{
+ "s258:0": {
+  "src": "fb843325d7",
+  "en": "{c23.k43} is kinder than I thought, isn't he?"
+ },
+ "s258:1": {
+  "src": "8e7e5962dd",
+  "en": "I'm glad for you, {w575}."
+ },
+ "s258:2": {
+  "src": "0c9b5af492",
+  "en": "But what does \"Kugane\" mean?"
+ },
+ "s258:3": {
+  "src": "9a5785934a",
+  "en": "{c23.k43} and {c23.k23} are more alike than I thought."
+ },
+ "s258:4": {
+  "src": "41664fbc9b",
+  "en": "Huh? That bark is..."
+ },
+ "s258:5": {
+  "src": "45e5a7841f",
+  "en": "Woof!"
+ },
+ "s258:6": {
+  "src": "f31bcb8a6a",
+  "en": "Oh, {w575}. What's the matter?"
+ },
+ "s258:7": {
+  "src": "e23bb3c59c",
+  "en": "Did you come to play?"
+ },
+ "s258:8": {
+  "src": "776550d1b2",
+  "en": "Woof!"
+ },
+ "s258:9": {
+  "src": "e35f34819b",
+  "en": "{c23.k21}, about the {w591}--"
+ },
+ "s258:10": {
+  "src": "6eacc0cdc0",
+  "en": "{w575}?!"
+ },
+ "s258:11": {
+  "src": "e0a75184d6",
+  "en": "Woof! Woof, woof!!"
+ },
+ "s258:12": {
+  "src": "d63d8fb7cc",
+  "en": "Pant, pant, pant..."
+ },
+ "s258:13": {
+  "src": "acf586fa90",
+  "en": "Hey, {w575}! That tickles!"
+ },
+ "s258:14": {
+  "src": "552240f89c",
+  "en": "You've gotten awfully big, though. You're heavy!"
+ },
+ "s258:15": {
+  "src": "9738f56aab",
+  "en": "{w575} is really attached to you, {c23.k23}."
+ },
+ "s258:16": {
+  "src": "65045fa1d9",
+  "en": "Yeah. When I lived in {w528} long ago, we always used to play together."
+ },
+ "s258:17": {
+  "src": "56a6d3ec6e",
+  "en": "I was the one who found him, too, when he'd been abandoned."
+ },
+ "s258:18": {
+  "src": "2e6f355392",
+  "en": "Whoa, what a big dog!"
+ },
+ "s258:19": {
+  "src": "01c1eb6046",
+  "en": "Pant, pant..."
+ },
+ "s258:20": {
+  "src": "ab802a8ac1",
+  "en": "Hahaha! That tickles!"
+ },
+ "s258:21": {
+  "src": "4f8c33ae60",
+  "en": "He's so used to people. I wonder whose dog he is."
+ },
+ "s258:22": {
+  "src": "48113228a3",
+  "en": "{c23.k21}, about looking into the {w533}--"
+ },
+ "s258:23": {
+  "src": "764a699c51",
+  "en": "Hm? You... It can't be..."
+ },
+ "s258:24": {
+  "src": "9ca81d7af6",
+  "en": "Woof, woof, woof!"
+ },
+ "s258:25": {
+  "src": "f17c654471",
+  "en": "{w575}! Is that you, {w575}? You've gotten so big!"
+ },
+ "s258:26": {
+  "src": "45e5a7841f",
+  "en": "Woof!"
+ },
+ "s258:27": {
+  "src": "7c51369e73",
+  "en": "Do you know this dog, {c23.k23}?"
+ },
+ "s258:28": {
+  "src": "d9eba43618",
+  "en": "Yeah. He's {c23.k43}'s dog."
+ },
+ "s258:29": {
+  "src": "73ef05f750",
+  "en": "When I was in {w528} before, I found him after he'd been abandoned."
+ },
+ "s258:30": {
+  "src": "8e07354282",
+  "en": "I'd love to take you with me. But..."
+ },
+ "s258:31": {
+  "src": "8aa3438e83",
+  "en": "I'm living on someone's kindness, too. I can't just take you home with me..."
+ },
+ "s258:32": {
+  "src": "6bf1551203",
+  "en": "--Kurou, so this is where you were. The Mitachi was looking for you."
+ },
+ "s258:33": {
+  "src": "d6f16465aa",
+  "en": "Hm? ...What is that?"
+ },
+ "s258:34": {
+  "src": "99b4910733",
+  "en": "Ah, stop!"
+ },
+ "s258:36": {
+  "src": "7a296dec14",
+  "en": "Yelp!"
+ },
+ "s258:37": {
+  "src": "bcd78c2da0",
+  "en": "...What a filthy dog."
+ },
+ "s258:38": {
+  "src": "7f9c7a8333",
+  "en": "Back then, I wondered what would happen to him if I gave him to {c23.k43}."
+ },
+ "s258:39": {
+  "src": "bc89ab2764",
+  "en": "Huh? But he's {c23.k43}'s dog now, isn't he?"
+ },
+ "s258:40": {
+  "src": "bee1378b4b",
+  "en": "Yeah."
+ },
+ "s258:41": {
+  "src": "3bf5c33ecf",
+  "en": "If it bothers you that much, why not keep it yourself?"
+ },
+ "s258:42": {
+  "src": "62b2690bc1",
+  "en": "...I'm only living here by the kindness of the Mitachi."
+ },
+ "s258:43": {
+  "src": "2d30e45989",
+  "en": "I can't do as I please."
+ },
+ "s258:44": {
+  "src": "7a99bcebd1",
+  "en": "...Then just leave it here."
+ },
+ "s258:45": {
+  "src": "a3f0d61d8e",
+  "en": "...Leave him... behind...?"
+ },
+ "s258:47": {
+  "src": "d624bbe577",
+  "en": "Whine..."
+ },
+ "s258:48": {
+  "src": "a33e56eae2",
+  "en": "...This one doesn't have a father or a mother. He's the same as me."
+ },
+ "s258:49": {
+  "src": "6fd93cee5a",
+  "en": "I can't... abandon him."
+ },
+ "s258:50": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s258:52": {
+  "src": "978ba35051",
+  "en": "Yelp!"
+ },
+ "s258:53": {
+  "src": "5da5107b8b",
+  "en": "...Hm. It barks well, for such a scrawny dog. I suppose it could make a watchdog."
+ },
+ "s258:54": {
+  "src": "ae4e7bcfb6",
+  "en": "Yasuhira?!"
+ },
+ "s258:55": {
+  "src": "bf24761540",
+  "en": "I will take it. You go to the Mitachi at once."
+ },
+ "s258:56": {
+  "src": "71fff566e6",
+  "en": "{w575} was small back then, and weak from hunger."
+ },
+ "s258:57": {
+  "src": "3ef43a0f9a",
+  "en": "And {c23.k43} said such awful things about him, but..."
+ },
+ "s258:58": {
+  "src": "4584e15984",
+  "en": "I never thought that he'd grow this big."
+ },
+ "s258:59": {
+  "src": "45e5a7841f",
+  "en": "Woof!"
+ },
+ "s258:60": {
+  "src": "f11b803a12",
+  "en": "So that's what happened."
+ },
+ "s258:61": {
+  "src": "0d3a9b3134",
+  "en": "...I wonder about that."
+ },
+ "s258:62": {
+  "src": "cdf7f7ca60",
+  "en": "It was decided that {w575} would be kept at the Fujiwara residence,"
+ },
+ "s258:63": {
+  "src": "1992137e14",
+  "en": "but I've never seen {c23.k43} take care of {w575}."
+ },
+ "s258:64": {
+  "src": "54173963e7",
+  "en": "He always left him alone. I took care of him whenever I could find the time."
+ },
+ "s258:65": {
+  "src": "dac27f0f65",
+  "en": "But {c23.k43} said that he'd keep {w575}, didn't he?"
+ },
+ "s258:66": {
+  "src": "9028012d32",
+  "en": "Well, yes. I could thank him for that, but... according to {c23.k43},"
+ },
+ "s258:67": {
+  "src": "f62ed1df37",
+  "en": "that was all he could say, to get me to go to the Mitachi quickly."
+ },
+ "s258:68": {
+  "src": "5083ee2654",
+  "en": "He had no interest, it was all just an excuse, and so it was only right that I should take care of him."
+ },
+ "s258:69": {
+  "src": "aee42ba6b4",
+  "en": "He said that just when I was about to thank him, so I lost all desire to."
+ },
+ "s258:70": {
+  "src": "c976e20798",
+  "en": "Hmm... He's a hard person to figure out."
+ },
+ "s258:71": {
+  "src": "29d405acbd",
+  "en": "Woof! Woof, woof!"
+ },
+ "s258:72": {
+  "src": "6d989ee545",
+  "en": "It looks like {w575} has taken a liking to you, too."
+ },
+ "s258:73": {
+  "src": "6c797674ca",
+  "en": "He's always been quick to take to people,"
+ },
+ "s258:74": {
+  "src": "b709463861",
+  "en": "but I've never seen him take to anyone this fast, either."
+ },
+ "s258:75": {
+  "src": "f497a82858",
+  "en": "Haha, I wonder if he already knows who I am. He's really smart."
+ },
+ "s258:76": {
+  "src": "969e9b7b41",
+  "en": "I think so, too."
+ },
+ "s258:77": {
+  "src": "d5f53a5332",
+  "en": "But it seems that {c23.k43} wasn't happy about that."
+ },
+ "s258:78": {
+  "src": "10f4817e89",
+  "en": "About what?"
+ },
+ "s258:79": {
+  "src": "cf97ef0116",
+  "en": "He took him in as a watchdog, but he's so friendly that he's no use, he says."
+ },
+ "s258:80": {
+  "src": "2062978b6c",
+  "en": "You write it with the character for gold. That's what it means."
+ },
+ "s258:81": {
+  "src": "dbf2988a9d",
+  "en": "What a gorgeous name. I wonder if it's from the color of his fur."
+ },
+ "s258:82": {
+  "src": "a3d6eab9f3",
+  "en": "Maybe so. {c23.k43} was the one who named him, so I don't really know."
+ },
+ "s258:83": {
+  "src": "7396cf0c9b",
+  "en": "(But {w575} and {c23.k32}... Gold and silver. It's kind of like they're a set.)"
+ },
+ "s258:84": {
+  "src": "3c7502da00",
+  "en": "And {w395} is a land that produces gold."
+ },
+ "s258:85": {
+  "src": "83b4b89daf",
+  "en": "Maybe it was something that {c23.k43} knew well."
+ },
+ "s258:86": {
+  "src": "6c37a898f0",
+  "en": "He and I are alike? How?"
+ },
+ "s258:87": {
+  "src": "a14696f3b2",
+  "en": "If you ask me how..."
+ },
+ "s258:88": {
+  "src": "f01fcdca14",
+  "en": "I guess it's that you have a sharp tongue, but you seem to take good care of others."
+ },
+ "s258:89": {
+  "src": "301105ff59",
+  "en": "...Is my tongue so sharp that I'm like him? I'd better be careful, too."
+ },
+ "s258:90": {
+  "src": "f31ae5afca",
+  "en": "If I'm the same as {c23.k43}, who knows how many enemies I'll make."
+ },
+ "s258:91": {
+  "src": "afdd1c60b5",
+  "en": "(I think it's the way that he goes and says things like that that's like him...)"
+ }
+}

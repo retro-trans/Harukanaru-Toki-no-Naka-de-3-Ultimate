@@ -1,0 +1,590 @@
+{
+ "s018:0": {
+  "src": "7faea5d3c1",
+  "en": "Don't just decide that I can't fight!"
+ },
+ "s018:1": {
+  "src": "55e357bd2a",
+  "en": "So if I can fight, I'm allowed to go into battle, right?"
+ },
+ "s018:2": {
+  "src": "1ddd387d65",
+  "en": "I don't want to go through something that scary again, either..."
+ },
+ "s018:3": {
+  "src": "73b9d11c80",
+  "en": "(Maybe some fates only open if I don't show {c29.k436}...)"
+ },
+ "s018:4": {
+  "src": "184e29c0ec",
+  "en": "I'll manage somehow."
+ },
+ "s018:5": {
+  "src": "676b351a6a",
+  "en": "That'll be a piece of cake!"
+ },
+ "s018:6": {
+  "src": "d78ac85420",
+  "en": "Then I guess I'll take you up on that."
+ },
+ "s018:7": {
+  "src": "bc277df62b",
+  "en": "You don't have to wait for me!"
+ },
+ "s018:8": {
+  "src": "fe795877ec",
+  "en": "I'll be fine. I can do it."
+ },
+ "s018:9": {
+  "src": "e8898de889",
+  "en": "I wonder if I could ever learn to do something like that..."
+ },
+ "s018:10": {
+  "src": "e9a29dad09",
+  "en": "It'll be hard, but... I just have to do it."
+ },
+ "s018:11": {
+  "src": "e8898de889",
+  "en": "I wonder if I could ever learn to do something like that..."
+ },
+ "s018:12": {
+  "src": "e9a29dad09",
+  "en": "It'll be hard, but... I just have to do it."
+ },
+ "s018:13": {
+  "src": "efd87c2620",
+  "en": "But I'm sure I'll manage if I practice."
+ },
+ "s018:14": {
+  "src": "f018e787ca",
+  "en": "Sure."
+ },
+ "s018:15": {
+  "src": "1853eea569",
+  "en": "Hmm... What should I do?"
+ },
+ "s018:16": {
+  "src": "422659c2d6",
+  "en": "I can't tell you for free."
+ },
+ "s018:17": {
+  "src": "56e038d519",
+  "en": "{c23.k23} should have come here... Ah, there he is."
+ },
+ "s018:18": {
+  "src": "7220728f31",
+  "en": "{c23.k25}, is it urgent?"
+ },
+ "s018:19": {
+  "src": "68a5bc65e9",
+  "en": "--No, if it were, you wouldn't have brought women and children."
+ },
+ "s018:20": {
+  "src": "493f7e7140",
+  "en": "What do you want?"
+ },
+ "s018:21": {
+  "src": "353857747e",
+  "en": "You don't have to ask like you're interrogating us..."
+ },
+ "s018:22": {
+  "src": "ee7d137fbd",
+  "en": "If you have business here, get to the point. If you don't, go home."
+ },
+ "s018:23": {
+  "src": "2570b11f4e",
+  "en": "Go home...? Obviously we came because we have business with you."
+ },
+ "s018:24": {
+  "src": "9c62b7ec56",
+  "en": "Now, now, calm down, both of you."
+ },
+ "s018:25": {
+  "src": "ac3ca1145c",
+  "en": "{c23.k21}, you came for permission to travel with the {w245} army, didn't you?"
+ },
+ "s018:26": {
+  "src": "5924b6539e",
+  "en": "What are you talking about? Don't joke around."
+ },
+ "s018:27": {
+  "src": "031f55103f",
+  "en": "{c23.k23}, never hearing people out to the end is a bad habit of yours."
+ },
+ "s018:28": {
+  "src": "884cba3d60",
+  "en": "...Well, sorry. I'll listen, at least. Go on."
+ },
+ "s018:29": {
+  "src": "71fb5fc717",
+  "en": "{c23.k25} explained all sorts of things to {c23.k23} and tried to convince him to let us go with the {w245}."
+ },
+ "s018:30": {
+  "src": "9947de1f20",
+  "en": "That I was the {w477}, what the {w480} are for, that this child was the real {w10}, and..."
+ },
+ "s018:31": {
+  "src": "f1bdaef6d8",
+  "en": "That {w10} couldn't open the path to the gap between the ages, so we couldn't go back to our own world."
+ },
+ "s018:32": {
+  "src": "303e236506",
+  "en": "And that the {w30} had to be sealed to build up {w10}'s power."
+ },
+ "s018:33": {
+  "src": "691fc22c10",
+  "en": "It shouldn't be a bad thing for the {w245}, either."
+ },
+ "s018:34": {
+  "src": "f93df9b0b6",
+  "en": "If we are to fight the {w30} of the {w244}, we are bound to need the {w479}'s power."
+ },
+ "s018:35": {
+  "src": "387757bd8f",
+  "en": "I don't know how great the power of the {w476} is, but..."
+ },
+ "s018:36": {
+  "src": "c87b2a913b",
+  "en": "Whatever the reason, I can't send women and children who can't fight onto the battlefield."
+ },
+ "s018:37": {
+  "src": "2b4dd0c874",
+  "en": "So you won't take us because we're women and children who can't fight. Is that it?"
+ },
+ "s018:38": {
+  "src": "f7b27a9882",
+  "en": "If you're going to go that far, then show me proof that you can."
+ },
+ "s018:39": {
+  "src": "90c90677f2",
+  "en": "...That's right. Are you confident?"
+ },
+ "s018:40": {
+  "src": "cf29507b0e",
+  "en": "No one has said for certain that she can't fight. At the very least--"
+ },
+ "s018:41": {
+  "src": "48a153799c",
+  "en": "Against the {w30}, she is more dependable than an unskilled warrior."
+ },
+ "s018:42": {
+  "src": "f0b50f29fb",
+  "en": "On the battlefield, the {w30} aren't the only thing you have to fight."
+ },
+ "s018:43": {
+  "src": "f84a7e8146",
+  "en": "Anyone who can't protect themselves is a burden."
+ },
+ "s018:44": {
+  "src": "cf8b118ad5",
+  "en": "Then I wonder what she could do to prove she can fight?"
+ },
+ "s018:45": {
+  "src": "2be87f3e4e",
+  "en": "...All right. Follow me."
+ },
+ "s018:46": {
+  "src": "03c3c179fe",
+  "en": "Will this be okay...? It looks like we've made him pretty angry."
+ },
+ "s018:47": {
+  "src": "7ae6536f0f",
+  "en": "There's no need to worry."
+ },
+ "s018:48": {
+  "src": "d68f236805",
+  "en": "{c23.k23} has a sharp tongue, but he would never put a woman in danger."
+ },
+ "s018:49": {
+  "src": "74fe741d6f",
+  "en": "What does he mean to make her do, bringing us all the way to {w59}?"
+ },
+ "s018:50": {
+  "src": "6f1be2d84f",
+  "en": "What do I have to do...?"
+ },
+ "s018:51": {
+  "src": "1119d33277",
+  "en": "Are you afraid?"
+ },
+ "s018:52": {
+  "src": "096254cf97",
+  "en": "If something like this is enough to make you scared or nervous, we have a problem."
+ },
+ "s018:53": {
+  "src": "c5df418594",
+  "en": "This is {w59}, isn't it? I wonder what {c23.k23} is going to have you do."
+ },
+ "s018:54": {
+  "src": "97ee15608e",
+  "en": "Whatever it is, I have to give it my best."
+ },
+ "s018:55": {
+  "src": "8b144e2d50",
+  "en": "You've got enthusiasm, if nothing else."
+ },
+ "s018:56": {
+  "src": "bd4bcd85c7",
+  "en": "But let's find out if there's anything behind it."
+ },
+ "s018:57": {
+  "src": "4ec6d01a34",
+  "en": "(The way I am now, I should be able to do this much.)"
+ },
+ "s018:58": {
+  "src": "4928f307e3",
+  "en": "You're calmer than I expected."
+ },
+ "s018:59": {
+  "src": "96e7d22c65",
+  "en": "I suppose you'd need some nerve to ask to go into battle."
+ },
+ "s018:60": {
+  "src": "4eec2e1f83",
+  "en": "I don't like making a show of it, but--"
+ },
+ "s018:61": {
+  "src": "96e77b5af1",
+  "en": "If you can really handle a sword, you should be able to do this much."
+ },
+ "s018:62": {
+  "src": "7f38880cb5",
+  "en": "What was that...?! His sword moved so fast..."
+ },
+ "s018:63": {
+  "src": "0dfc14adc8",
+  "en": "--!! Did he just cut through a cherry petal with his sword?"
+ },
+ "s018:64": {
+  "src": "dcd2a64d5e",
+  "en": "That technique is called {c29.k436}."
+ },
+ "s018:65": {
+  "src": "679806aac8",
+  "en": "I still have a long way to go, but I can at least cut a petal."
+ },
+ "s018:66": {
+  "src": "982ee8fc83",
+  "en": "If this is enough to surprise you, give up on going to the battlefield."
+ },
+ "s018:67": {
+  "src": "1d56f39d43",
+  "en": "Wait, I never said I was giving up!"
+ },
+ "s018:68": {
+  "src": "820252d59c",
+  "en": "(His swordsmanship is so beautiful...)"
+ },
+ "s018:69": {
+  "src": "ffec5b313c",
+  "en": "({c23.k23}'s sword moves so straight and true. I could get lost just watching it.)"
+ },
+ "s018:70": {
+  "src": "18b550eead",
+  "en": "Well? Can you do it?"
+ },
+ "s018:71": {
+  "src": "33a23c615d",
+  "en": "(Oh, I see. He won't accept me unless I show him {c29.k436} right here.)"
+ },
+ "s018:72": {
+  "src": "ebc6dbd595",
+  "en": "Hmm... I might not be able to right away."
+ },
+ "s018:73": {
+  "src": "2f7b1c5b21",
+  "en": "It doesn't have to be right now. If you want time, I don't mind waiting."
+ },
+ "s018:74": {
+  "src": "8fb5a3e96d",
+  "en": "I expect I'll be in {w46} for a while."
+ },
+ "s018:75": {
+  "src": "d8bb0d4298",
+  "en": "{c23.k23} says he's willing to wait."
+ },
+ "s018:76": {
+  "src": "cefc55b655",
+  "en": "I'll show you right here and now!"
+ },
+ "s018:77": {
+  "src": "fbebd1b7dc",
+  "en": "Really?"
+ },
+ "s018:78": {
+  "src": "38165df6a4",
+  "en": "...Hold on. Could you actually be able to do it?"
+ },
+ "s018:79": {
+  "src": "645c81c6ba",
+  "en": "If you're that sure of yourself, let's see it."
+ },
+ "s018:80": {
+  "src": "96dbdfb57a",
+  "en": "You think so?"
+ },
+ "s018:81": {
+  "src": "2259af6860",
+  "en": "Are you confident or not...? I really can't figure you out."
+ },
+ "s018:82": {
+  "src": "7d2a263bc9",
+  "en": "Once you can do it, show me. Then I'll accept you."
+ },
+ "s018:83": {
+  "src": "46870feeb8",
+  "en": "He said what he wanted to say and just left..."
+ },
+ "s018:84": {
+  "src": "b693242f52",
+  "en": "He's set you quite a difficult challenge."
+ },
+ "s018:85": {
+  "src": "1ba1edbe74",
+  "en": "A challenge from {c23.k23}, huh..."
+ },
+ "s018:86": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s018:87": {
+  "src": "fbad463e18",
+  "en": "({c23.k31}... I'll only cause worry if I look too serious.)"
+ },
+ "s018:88": {
+  "src": "8371aba70e",
+  "en": "I'm going to do everything I can after all."
+ },
+ "s018:89": {
+  "src": "9025ca71cb",
+  "en": "If I give up here, we can't go back to our own world."
+ },
+ "s018:90": {
+  "src": "c8ddecfbf0",
+  "en": "That's right. I'll be cheering for you. If there's any way I can help, just say so."
+ },
+ "s018:91": {
+  "src": "5a66260e76",
+  "en": "You're going to learn swordsmanship like that?"
+ },
+ "s018:92": {
+  "src": "b9152a4179",
+  "en": "Don't worry, don't worry. If I work at it, it'll turn out fine."
+ },
+ "s018:93": {
+  "src": "67439453d4",
+  "en": "You're amazing, Senpai..."
+ },
+ "s018:94": {
+  "src": "eb54dcc370",
+  "en": "If someone had said that to me, there's no way I could be smiling like you are."
+ },
+ "s018:95": {
+  "src": "109708d48b",
+  "en": "{c23.k21}, it's reassuring to hear you so positive."
+ },
+ "s018:96": {
+  "src": "56b5b1e37c",
+  "en": "I need to practice that sword technique."
+ },
+ "s018:97": {
+  "src": "f7be22f5b2",
+  "en": "Now? It looks like the sun will be going down soon..."
+ },
+ "s018:98": {
+  "src": "11a301936f",
+  "en": "You've only just come to this world. It isn't good to push yourself too hard."
+ },
+ "s018:99": {
+  "src": "2736e6e90a",
+  "en": "You're right. I won't be able to see the petals in the dark. Maybe I'll start tomorrow."
+ },
+ "s018:100": {
+  "src": "e0773382f0",
+  "en": "I wonder where I should practice."
+ },
+ "s018:101": {
+  "src": "1aaf58350f",
+  "en": "I have to cut a petal, so it needs to be somewhere with lots of them in the air..."
+ },
+ "s018:102": {
+  "src": "2181c8d0a8",
+  "en": "I think right here in {w59} would be fine."
+ },
+ "s018:103": {
+  "src": "bcd1a45a6f",
+  "en": "It's close to the {w65}, so it's easy to come here, too."
+ },
+ "s018:104": {
+  "src": "48e40f9bf4",
+  "en": "It's getting dark. Let's go back to the residence."
+ },
+ "s018:105": {
+  "src": "6215ca676f",
+  "en": "Let's go to {w59} again and practice with the sword."
+ },
+ "s018:106": {
+  "src": "5fd5f50356",
+  "en": "All right, watch me."
+ },
+ "s018:107": {
+  "src": "57a9559c90",
+  "en": "...I see. So you weren't just talking big."
+ },
+ "s018:108": {
+  "src": "35f38713dd",
+  "en": "I keep my word. I'll allow you to join the army."
+ },
+ "s018:109": {
+  "src": "6987e9b445",
+  "en": "I'm so glad. Now if we seal {w30} together..."
+ },
+ "s018:110": {
+  "src": "97f291c221",
+  "en": "I'm sure you'll be able to go home to your own world someday."
+ },
+ "s018:111": {
+  "src": "79814b405f",
+  "en": "That's a relief to me as well."
+ },
+ "s018:112": {
+  "src": "885ff8915f",
+  "en": "I had no idea you could use a sword like that, Senpai."
+ },
+ "s018:113": {
+  "src": "08416d3473",
+  "en": "I'd better train properly, too..."
+ },
+ "s018:114": {
+  "src": "232222d54c",
+  "en": "There's one thing I want to make sure of."
+ },
+ "s018:115": {
+  "src": "d9ec977a70",
+  "en": "That technique just now. Didn't you learn it from Master {w8}?"
+ },
+ "s018:116": {
+  "src": "9aeaad05d4",
+  "en": "That's right. How could you tell?"
+ },
+ "s018:117": {
+  "src": "c79178e680",
+  "en": "\"{c29.k436}\" is {c23.k29}'s secret technique. There can't be many people who can use it."
+ },
+ "s018:118": {
+  "src": "e4b9650c08",
+  "en": "Where did you meet {c23.k29}?"
+ },
+ "s018:119": {
+  "src": "967b80cfaf",
+  "en": "Um... Well..."
+ },
+ "s018:120": {
+  "src": "d2ac735186",
+  "en": "(I can't exactly tell him it was before I went back in time...)"
+ },
+ "s018:121": {
+  "src": "ad654dba01",
+  "en": "He taught me here in {w46}."
+ },
+ "s018:122": {
+  "src": "7edcbc34c0",
+  "en": "What? When did that happen?"
+ },
+ "s018:123": {
+  "src": "a91a717779",
+  "en": "Um..."
+ },
+ "s018:124": {
+  "src": "914a709d02",
+  "en": "(It's hard to explain.)"
+ },
+ "s018:125": {
+  "src": "89dfcf766c",
+  "en": "Hehe, it's a secret!"
+ },
+ "s018:126": {
+  "src": "71fcff95ec",
+  "en": "Honestly. You're good at dodging the question, Senpai."
+ },
+ "s018:127": {
+  "src": "803d7ff799",
+  "en": "{c23.k29} is still in {w46}? Will you tell me where he is?"
+ },
+ "s018:128": {
+  "src": "fa3751745c",
+  "en": "It looks like {c23.k23} wants to know where {c23.k29} is."
+ },
+ "s018:129": {
+  "src": "82830ae093",
+  "en": "The coming battle won't be like any ordinary war."
+ },
+ "s018:130": {
+  "src": "475137fba6",
+  "en": "I'd like to ask Sensei for his help, too, but..."
+ },
+ "s018:131": {
+  "src": "1c1656c3fe",
+  "en": "(There's no point making him wait for it.)"
+ },
+ "s018:132": {
+  "src": "eedfa24bdc",
+  "en": "What?! I don't have time to play your games!"
+ },
+ "s018:133": {
+  "src": "c4a9f41546",
+  "en": "All right, all right. {c23.k23}, you ought to learn a little more about the subtleties of conversation."
+ },
+ "s018:134": {
+  "src": "51f53cd8d9",
+  "en": "If you're always like this, the young ladies will come to dislike you."
+ },
+ "s018:135": {
+  "src": "c47a98b0ab",
+  "en": "It's not as if I want them to like me."
+ },
+ "s018:136": {
+  "src": "66561d1b61",
+  "en": "That's nothing to be stubborn about."
+ },
+ "s018:137": {
+  "src": "32241e572a",
+  "en": "{c23.k21}, if we tease him any more, {c23.k23} is going to be angry with us again."
+ },
+ "s018:138": {
+  "src": "5757831216",
+  "en": "Won't you tell us now where {w8} is?"
+ },
+ "s018:139": {
+  "src": "cbde42821e",
+  "en": "I'm sure he's deep in the mountains of {w61}."
+ },
+ "s018:140": {
+  "src": "67d5b3ad31",
+  "en": "Then please take us there, tomorrow perhaps. You'll be coming too, won't you, Kurou?"
+ },
+ "s018:141": {
+  "src": "8d4a008f3a",
+  "en": "Of course. It's been a long time since I last saw {c23.k29}."
+ },
+ "s018:142": {
+  "src": "cbde42821e",
+  "en": "I'm sure he's deep in the mountains of {w61}."
+ },
+ "s018:143": {
+  "src": "33cfb81fe6",
+  "en": "Then take us there tomorrow."
+ },
+ "s018:144": {
+  "src": "b6c46eda51",
+  "en": "I want to see Sensei, too."
+ },
+ "s018:145": {
+  "src": "7ad60965b0",
+  "en": "Let's go back to the {w65} for today."
+ },
+ "s018:146": {
+  "src": "4d86772162",
+  "en": "Let's go to {w61} to see Sensei."
+ }
+}

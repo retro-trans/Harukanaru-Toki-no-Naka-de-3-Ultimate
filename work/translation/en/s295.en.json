@@ -1,0 +1,322 @@
+{
+ "s295:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s295:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s295:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s295:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s295:4": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s295:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s295:6": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s295:7": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s295:8": {
+  "src": "83c8488522",
+  "en": "Do you remember what I said before?"
+ },
+ "s295:9": {
+  "src": "5088efa5d5",
+  "en": "Are you all right? You don't have bad dreams anymore?"
+ },
+ "s295:10": {
+  "src": "a1d19ee4c1",
+  "en": "What if the same thing happens again...?"
+ },
+ "s295:11": {
+  "src": "611d59354c",
+  "en": "And the seasons turned, and the battle of {w54} was about to begin once more."
+ },
+ "s295:12": {
+  "src": "98a69ac38f",
+  "en": "On the ship to {w54}, I told {c23.k23} that {c23.k36} had become an {w30}."
+ },
+ "s295:13": {
+  "src": "6867aa9b88",
+  "en": "What?! {c23.k36} is leading the {w244}-- is that true?"
+ },
+ "s295:14": {
+  "src": "8c4b845daf",
+  "en": "Yes. {c23.k36} has come back to life as an {w30}."
+ },
+ "s295:15": {
+  "src": "d0993bac1f",
+  "en": "It's hard to believe such an outrageous story all of a sudden..."
+ },
+ "s295:16": {
+  "src": "8509e4e041",
+  "en": "The {w244} have brought many of their generals back to life as {w30}."
+ },
+ "s295:17": {
+  "src": "bf1ffd98e8",
+  "en": "There is no reason why they would not bring back {c23.k36}, their {w318}."
+ },
+ "s295:18": {
+  "src": "74974321cf",
+  "en": "If it's the {w244}, who have {w249}... they might have brought {c23.k36} back, too..."
+ },
+ "s295:19": {
+  "src": "5228f2a524",
+  "en": "All right. Let's hold a war council, in case {c23.k36} has come back to life."
+ },
+ "s295:20": {
+  "src": "ac05a643a7",
+  "en": "If {c23.k36} has come back to life..."
+ },
+ "s295:21": {
+  "src": "dc3c83c487",
+  "en": "we have to strike him down, whatever it takes."
+ },
+ "s295:22": {
+  "src": "0f55143769",
+  "en": "If we can strike down {c23.k36}, it should be possible to end this war at {w54}, too."
+ },
+ "s295:23": {
+  "src": "6abf77a8d8",
+  "en": "So we only have to make a situation where {c23.k36} has no choice but to show himself."
+ },
+ "s295:24": {
+  "src": "e9f581f520",
+  "en": "If we can close in on the {w122} all at once,"
+ },
+ "s295:25": {
+  "src": "7787b7c850",
+  "en": "the {w244} should try to get {c23.k41} and {c23.k40} away."
+ },
+ "s295:26": {
+  "src": "ef480b5c75",
+  "en": "It is as {c23.k21} says."
+ },
+ "s295:27": {
+  "src": "96ecfef917",
+  "en": "...If they see that the {w122} is in danger, the {w244} should put the safety of the {w263} and {c23.k41} first..."
+ },
+ "s295:28": {
+  "src": "0d17682c5e",
+  "en": "You're right. And then, about what comes after that."
+ },
+ "s295:29": {
+  "src": "d8a8684c82",
+  "en": "I think the {w244} are hiding ships on the shore across from {w54}, aren't they?"
+ },
+ "s295:30": {
+  "src": "b7109c7cd8",
+  "en": "Then it's natural to think that they'll all head there, to get away by ship."
+ },
+ "s295:31": {
+  "src": "610568f5ab",
+  "en": "And if we block the way of those guys as they run--"
+ },
+ "s295:32": {
+  "src": "5f068dc02f",
+  "en": "Kiyomori will think that his clan's being driven into the sea, and come out in a panic."
+ },
+ "s295:33": {
+  "src": "48982db084",
+  "en": "But if we corner the {w244} clan on the beach, I think they'll fight back desperately..."
+ },
+ "s295:34": {
+  "src": "7d2d340703",
+  "en": "(And then {c23.k36} will appear there... And {c23.k26} will...)"
+ },
+ "s295:35": {
+  "src": "0333cc255e",
+  "en": "{c23.k26}!! It's dangerous to go out on the beach!"
+ },
+ "s295:36": {
+  "src": "f2662ac054",
+  "en": "Huh...? Yes. I think that the beach is the most dangerous place, too."
+ },
+ "s295:37": {
+  "src": "ee6ccd70d5",
+  "en": "After all, that'll be where we fight the decisive battle with the {w244}."
+ },
+ "s295:38": {
+  "src": "6c757dad28",
+  "en": "So the decisive battle is on the beach east of the {w122}..."
+ },
+ "s295:39": {
+  "src": "021db7f72d",
+  "en": "Shall we leave the attack on the {w122} to another unit, and have our main force meet them on the beach?"
+ },
+ "s295:40": {
+  "src": "9c17cab13f",
+  "en": "You're right. It's a dangerous plan, but..."
+ },
+ "s295:41": {
+  "src": "a3e131ea24",
+  "en": "if {c23.k36} comes out, I want to save the strength of our main force."
+ },
+ "s295:42": {
+  "src": "01c0b96647",
+  "en": "I also think that it would be best to hide the main force on the shore across from the {w122}."
+ },
+ "s295:43": {
+  "src": "b334df0340",
+  "en": "(The plan's a little different from last time...)"
+ },
+ "s295:44": {
+  "src": "b2db20c962",
+  "en": "(Will this change fate? Or will it be the same again...?)"
+ },
+ "s295:45": {
+  "src": "f430ec72b1",
+  "en": "All right, it's settled. Everyone, give it all you've got!"
+ },
+ "s295:46": {
+  "src": "a0014eba87",
+  "en": "What's the matter, Senpai? You look so uneasy."
+ },
+ "s295:47": {
+  "src": "ba6a9e7180",
+  "en": "The battle's about to begin, so I can't look uneasy, can I?"
+ },
+ "s295:48": {
+  "src": "906b5dc41e",
+  "en": "Everyone would worry..."
+ },
+ "s295:49": {
+  "src": "456a745e8d",
+  "en": "It's all right. No one's looking right now..."
+ },
+ "s295:50": {
+  "src": "953da178fc",
+  "en": "More importantly, won't you tell me what you're uneasy about?"
+ },
+ "s295:51": {
+  "src": "a076af2e68",
+  "en": "It's not that I'm uneasy..."
+ },
+ "s295:52": {
+  "src": "7075c9ce10",
+  "en": "Even if {c23.k36} aims at you, I must never shield you-- Isn't that right?"
+ },
+ "s295:53": {
+  "src": "1571aee374",
+  "en": "I'll keep that promise. But I'll protect you in my own way."
+ },
+ "s295:54": {
+  "src": "76523cda3d",
+  "en": "{c23.k26}, promise me that you won't do anything reckless."
+ },
+ "s295:55": {
+  "src": "2eebac1c47",
+  "en": "I promise. Do you trust me that little?"
+ },
+ "s295:56": {
+  "src": "9e1eafd79a",
+  "en": "I won't do anything that would make you sad. Never."
+ },
+ "s295:57": {
+  "src": "8b073f4af1",
+  "en": "Okay... \"Never,\" all right?"
+ },
+ "s295:58": {
+  "src": "888b0d6716",
+  "en": "No, the dream hasn't changed."
+ },
+ "s295:59": {
+  "src": "484121276c",
+  "en": "What? Th-Then..."
+ },
+ "s295:60": {
+  "src": "59daf4f2f0",
+  "en": "I'm sorry. I've made you uneasy."
+ },
+ "s295:61": {
+  "src": "909e9d7141",
+  "en": "The nightmare hasn't changed. But that's all right now."
+ },
+ "s295:62": {
+  "src": "535cb5a74f",
+  "en": "I don't mean to let it turn out like the dream. I'll... survive, you'll see."
+ },
+ "s295:63": {
+  "src": "06e079ebd2",
+  "en": "Is it really... all right? Maybe we'd better not do this..."
+ },
+ "s295:64": {
+  "src": "69e76b6339",
+  "en": "{c23.k21}... It's all right. It really is."
+ },
+ "s295:65": {
+  "src": "edf11e151b",
+  "en": "So please don't look so uneasy."
+ },
+ "s295:66": {
+  "src": "0f0ce3b7b8",
+  "en": "{c23.k26}..."
+ },
+ "s295:67": {
+  "src": "0dffe5db50",
+  "en": "If it turns out... the way I saw it before again..."
+ },
+ "s295:68": {
+  "src": "8de2768332",
+  "en": "I'll..."
+ },
+ "s295:69": {
+  "src": "34e09df9a5",
+  "en": "I know well how uneasy you are, Senpai. ...I think I do."
+ },
+ "s295:70": {
+  "src": "a9a9a62934",
+  "en": "After all, I was tormented by nightmares for a long time, too."
+ },
+ "s295:71": {
+  "src": "072b400cd0",
+  "en": "Um, if you like... would you keep this with you?"
+ },
+ "s295:72": {
+  "src": "4d006fc4d4",
+  "en": "This is... a charm?"
+ },
+ "s295:73": {
+  "src": "156781d76f",
+  "en": "I got it in {w47}. I wanted it to keep you out of danger, Senpai."
+ },
+ "s295:74": {
+  "src": "7503ee6a71",
+  "en": "Thank you, {c23.k26}."
+ },
+ "s295:75": {
+  "src": "bcf2e9a38d",
+  "en": "Now I'm sure that everything will go well."
+ },
+ "s295:76": {
+  "src": "9b145fa4aa",
+  "en": "Yes, I'm sure it will."
+ },
+ "s295:77": {
+  "src": "6ece179906",
+  "en": "(...I'm sure that this will be the last battle.)"
+ },
+ "s295:78": {
+  "src": "7334231a7b",
+  "en": "{c23.k26}, let's go. To end this war."
+ },
+ "s295:79": {
+  "src": "4733f830ed",
+  "en": "You're right. To settle everything."
+ }
+}

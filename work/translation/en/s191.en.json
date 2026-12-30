@@ -1,0 +1,338 @@
+{
+ "s191:0": {
+  "src": "6f1f830183",
+  "en": "How about the second floor of the tower gate?"
+ },
+ "s191:1": {
+  "src": "69cdf26008",
+  "en": "Let's look at the trees around here."
+ },
+ "s191:2": {
+  "src": "8f2a8dd836",
+  "en": "Let's look at the shrine grounds again."
+ },
+ "s191:3": {
+  "src": "ccc65e4100",
+  "en": "We didn't find anything last time, but let's do our best this time."
+ },
+ "s191:5": {
+  "src": "136e548035",
+  "en": "How long do we have to search before we find it?"
+ },
+ "s191:7": {
+  "src": "319e2b901d",
+  "en": "Ah, you said it."
+ },
+ "s191:8": {
+  "src": "cd528f3c6f",
+  "en": "Still, they do say that the crows are cawing as strangely as ever."
+ },
+ "s191:9": {
+  "src": "49867bad08",
+  "en": "It doesn't look like they've found anything yet, either."
+ },
+ "s191:10": {
+  "src": "b31eb4bfa4",
+  "en": "So we've come to the {w60}... I wonder if we'll find anything."
+ },
+ "s191:11": {
+  "src": "a0f40132ab",
+  "en": "Oh, there's somebody over there."
+ },
+ "s191:13": {
+  "src": "b44607601d",
+  "en": "*Sigh*... Our search isn't getting us anywhere."
+ },
+ "s191:15": {
+  "src": "d6da1796f3",
+  "en": "It's been a long time since the crows began to caw so strangely, but..."
+ },
+ "s191:16": {
+  "src": "9e1b820cbf",
+  "en": "we haven't turned up a single odd thing."
+ },
+ "s191:18": {
+  "src": "e4ebdd4329",
+  "en": "There's no way that we could solve an apparition like this by ourselves."
+ },
+ "s191:19": {
+  "src": "1ef7b786ff",
+  "en": "It seems that apparitions are appearing here, too."
+ },
+ "s191:20": {
+  "src": "a26fccb16d",
+  "en": "Um, excuse me. Are you looking into the apparition here?"
+ },
+ "s191:22": {
+  "src": "2969dd549a",
+  "en": "Yes. An eerie number of crows gather around here and caw."
+ },
+ "s191:23": {
+  "src": "327b019a10",
+  "en": "They called it an apparition, so we searched very carefully, from the {w365} to the shrine grounds..."
+ },
+ "s191:25": {
+  "src": "621fdf427c",
+  "en": "But there's no sign that anything will turn up."
+ },
+ "s191:26": {
+  "src": "332d127dde",
+  "en": "And thanks to that, our superior does nothing but scold us."
+ },
+ "s191:28": {
+  "src": "f87e592038",
+  "en": "Come, let's not stand around talking. Let's go and search the forest a little more."
+ },
+ "s191:29": {
+  "src": "63b8343e85",
+  "en": "Senpai, why don't we look for a place that they haven't searched yet?"
+ },
+ "s191:30": {
+  "src": "626dce5c24",
+  "en": "You're right. Um, they've searched the {w365} and the shrine grounds, right?"
+ },
+ "s191:31": {
+  "src": "5a7b1d9283",
+  "en": "Then where should we look first?"
+ },
+ "s191:32": {
+  "src": "edf123e4de",
+  "en": "You're right. They may not have searched as far as the second floor."
+ },
+ "s191:33": {
+  "src": "1c08ceebb0",
+  "en": "Then let's all have a look."
+ },
+ "s191:34": {
+  "src": "d57097d0ee",
+  "en": "That's strange... The door won't open."
+ },
+ "s191:35": {
+  "src": "2c6e03c014",
+  "en": "It's almost as if someone were holding it shut from the inside."
+ },
+ "s191:36": {
+  "src": "e4cb92c845",
+  "en": "Is someone hiding in there?"
+ },
+ "s191:37": {
+  "src": "d2e9d6b9bb",
+  "en": "No, {c23.k21}. What is inside is not a person."
+ },
+ "s191:38": {
+  "src": "43ba5dd5f8",
+  "en": "It is grief."
+ },
+ "s191:39": {
+  "src": "043522dfd8",
+  "en": "Grief-- Someone's thoughts linger there still, do they not, {c23.k29}?"
+ },
+ "s191:40": {
+  "src": "2af0c98770",
+  "en": "Mm."
+ },
+ "s191:41": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s191:42": {
+  "src": "18c92fd15d",
+  "en": "Hey, what are you going to do?"
+ },
+ "s191:43": {
+  "src": "c66e0f2347",
+  "en": "(What a beautiful sound...)"
+ },
+ "s191:44": {
+  "src": "0fd2746a29",
+  "en": "(It's quiet, and sad... but it's so calming to listen to...)"
+ },
+ "s191:45": {
+  "src": "f30b5b631d",
+  "en": "A flute?"
+ },
+ "s191:46": {
+  "src": "04363c855c",
+  "en": "...Be silent."
+ },
+ "s191:47": {
+  "src": "8b9236cd4b",
+  "en": "Yes, Sensei."
+ },
+ "s191:48": {
+  "src": "35d724e55a",
+  "en": "It has been calmed."
+ },
+ "s191:49": {
+  "src": "db5a79a3eb",
+  "en": "Yes, I believe so..."
+ },
+ "s191:50": {
+  "src": "cf339f9f49",
+  "en": "Thanks, {c23.k28}. Not bad."
+ },
+ "s191:51": {
+  "src": "806cd49507",
+  "en": "N-No..."
+ },
+ "s191:52": {
+  "src": "756282b171",
+  "en": "I, too, could feel the yin energy..."
+ },
+ "s191:53": {
+  "src": "efa693a36b",
+  "en": "I wonder if we can get into the tower gate now."
+ },
+ "s191:54": {
+  "src": "7b5e299289",
+  "en": "I'll go and look. It'd be dangerous if anything were still left in there."
+ },
+ "s191:55": {
+  "src": "6552aa5e57",
+  "en": "--Oh, {c23.k26}?"
+ },
+ "s191:56": {
+  "src": "8923695774",
+  "en": "He went by himself... If there's anything left in there, it's dangerous for {c23.k26}, too."
+ },
+ "s191:57": {
+  "src": "ce523ecf09",
+  "en": "Senpai, I found this doll on the second floor of the tower gate."
+ },
+ "s191:58": {
+  "src": "5c7df7fdb0",
+  "en": "Could this be the source of the curse?"
+ },
+ "s191:59": {
+  "src": "c902bb63e8",
+  "en": "...This doll gives me a really bad feeling..."
+ },
+ "s191:60": {
+  "src": "120d10114a",
+  "en": "I think that to get rid of a curse... all I had to do was touch it."
+ },
+ "s191:61": {
+  "src": "ef9712ae38",
+  "en": "There--"
+ },
+ "s191:62": {
+  "src": "c6744614c5",
+  "en": "{c23.k21}, touch it. If {c23.k21} touches it, the curse will vanish."
+ },
+ "s191:63": {
+  "src": "e14e7fcdb1",
+  "en": "All I have to do is touch it?"
+ },
+ "s191:64": {
+  "src": "388551b1a6",
+  "en": "Yes, because my {c23.k21} is pure. Pure energy drives away a curse."
+ },
+ "s191:65": {
+  "src": "113f796a61",
+  "en": "Oh, come on... Is that really true?"
+ },
+ "s191:66": {
+  "src": "e312f3dfb9",
+  "en": "Then I'll just touch it. Like this?"
+ },
+ "s191:67": {
+  "src": "5299f93591",
+  "en": "Oh?!"
+ },
+ "s191:68": {
+  "src": "f1efdcb9e7",
+  "en": "That's good, Senpai. Now we've broken the curse safely."
+ },
+ "s191:69": {
+  "src": "82ced13e9c",
+  "en": "Yeah, but... {c23.k26}, you can't do something as reckless as going to search alone."
+ },
+ "s191:70": {
+  "src": "141848e83f",
+  "en": "No, I'm all right. ...I'm sorry to make you worry."
+ },
+ "s191:71": {
+  "src": "4154bc1e39",
+  "en": "I hope that the crows will settle, too, now that {c23.k21} has broken the curse..."
+ },
+ "s191:72": {
+  "src": "4e6041fc13",
+  "en": "{c23.k28}. Have faith in the power of our {c23.k21}."
+ },
+ "s191:73": {
+  "src": "9a97de0aed",
+  "en": "It's only because everyone was here."
+ },
+ "s191:74": {
+  "src": "2ee9000413",
+  "en": "Now, we have to keep this up and look into the other places, too."
+ },
+ "s191:75": {
+  "src": "0c325e92a6",
+  "en": "That's all three of the apparitions from the rumors solved, but..."
+ },
+ "s191:76": {
+  "src": "69a9b43c15",
+  "en": "Will the heart of {c23.k39}'s curse come to light now?"
+ },
+ "s191:77": {
+  "src": "e798888df2",
+  "en": "Yes. Let us go."
+ },
+ "s191:78": {
+  "src": "c762cf390a",
+  "en": "Did those {w44}s not say that they had already searched the {w365}?"
+ },
+ "s191:79": {
+  "src": "56cb662dd6",
+  "en": "You're right... Then shall we look at the trees near the tower gate?"
+ },
+ "s191:80": {
+  "src": "860e617c30",
+  "en": "Yeah, let's."
+ },
+ "s191:81": {
+  "src": "af5833be94",
+  "en": "Phew... We've searched this much, but we can't find anything."
+ },
+ "s191:82": {
+  "src": "081d1788b8",
+  "en": "I looked up in the trees quite a bit, too, but there was nothing. Maybe it isn't here?"
+ },
+ "s191:83": {
+  "src": "199082a8fd",
+  "en": "I think we'd better look for a place that the {w44}s haven't searched yet, after all."
+ },
+ "s191:84": {
+  "src": "9e291a7097",
+  "en": "You're right. There's no helping it. Let's come back another time."
+ },
+ "s191:85": {
+  "src": "d47eb9791f",
+  "en": "They said that they'd searched the shrine grounds, but..."
+ },
+ "s191:86": {
+  "src": "2419224243",
+  "en": "the grounds are so big, I think there must be places they haven't looked yet."
+ },
+ "s191:87": {
+  "src": "b794042b06",
+  "en": "You're right, they may have overlooked something. Let's look."
+ },
+ "s191:88": {
+  "src": "b2c638d398",
+  "en": "Phew, it sure is big inside a shrine."
+ },
+ "s191:89": {
+  "src": "a0e169b19b",
+  "en": "We found nothing this time, but..."
+ },
+ "s191:90": {
+  "src": "819a942672",
+  "en": "next time, perhaps we should search somewhere that no one has searched yet."
+ },
+ "s191:91": {
+  "src": "7dbac45677",
+  "en": "You're right... There's no helping it. Let's come back another time."
+ }
+}

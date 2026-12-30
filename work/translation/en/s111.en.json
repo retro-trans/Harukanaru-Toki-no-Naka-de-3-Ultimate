@@ -1,0 +1,674 @@
+{
+ "s111:0": {
+  "src": "e3d1791a43",
+  "en": "But I want to meet the {w252} soon."
+ },
+ "s111:1": {
+  "src": "e946410d8d",
+  "en": "Maybe I'm tired from walking the mountain roads."
+ },
+ "s111:2": {
+  "src": "d66b46d22a",
+  "en": "This much is... no trouble... at all."
+ },
+ "s111:3": {
+  "src": "ce0b9c0d9a",
+  "en": "Do you think you can get away with this?"
+ },
+ "s111:4": {
+  "src": "9b8b8438a6",
+  "en": "Wh-What are you going to do to me...?!"
+ },
+ "s111:5": {
+  "src": "2a4a8f9de9",
+  "en": "(Let's stay calm. I'm sure everyone will come to save me.)"
+ },
+ "s111:6": {
+  "src": "22b37a85db",
+  "en": "These clothes are all borrowed, you know."
+ },
+ "s111:7": {
+  "src": "2e9bc09248",
+  "en": "You must be crazy to mistake me for a princess!"
+ },
+ "s111:8": {
+  "src": "bfe1ae07ce",
+  "en": "I only wore it because there was someone I wanted to show it to."
+ },
+ "s111:9": {
+  "src": "95e44c8b55",
+  "en": "It really was too much for me by myself. I owe you one."
+ },
+ "s111:10": {
+  "src": "816fdd6401",
+  "en": "But how did you get here?"
+ },
+ "s111:11": {
+  "src": "61ad2e1f20",
+  "en": "You saved me. Thank you."
+ },
+ "s111:12": {
+  "src": "956d416604",
+  "en": "You were so cool."
+ },
+ "s111:13": {
+  "src": "06a2be5e65",
+  "en": "Why... didn't you tell me sooner?"
+ },
+ "s111:14": {
+  "src": "1083c198b0",
+  "en": "If this hadn't happened, would you have kept it from me forever?"
+ },
+ "s111:15": {
+  "src": "bd8c211210",
+  "en": "You knew how hard we were trying... That's too cruel!"
+ },
+ "s111:16": {
+  "src": "e7d8834b90",
+  "en": "We're finally at {w92}, but... Phew. It really is hot..."
+ },
+ "s111:17": {
+  "src": "24ad3104f7",
+  "en": "Oh... Huh?"
+ },
+ "s111:18": {
+  "src": "cb7e7f1e15",
+  "en": "Are you all right? You don't look well, {c23.k21}."
+ },
+ "s111:19": {
+  "src": "e72e93d076",
+  "en": "Maybe you're tired. You may need to rest."
+ },
+ "s111:20": {
+  "src": "49456d4990",
+  "en": "Do I? I did feel a little dizzy, but..."
+ },
+ "s111:21": {
+  "src": "b2cddda3ee",
+  "en": "No, you should take a good rest today."
+ },
+ "s111:22": {
+  "src": "22bb2bd862",
+  "en": "Then we'd better meet the {w252} after a night's rest."
+ },
+ "s111:23": {
+  "src": "766430b3b7",
+  "en": "You don't want to go and meet the {w252} with a tired face, do you?"
+ },
+ "s111:24": {
+  "src": "be8c8cf77e",
+  "en": "What are you saying? You have to rest properly."
+ },
+ "s111:25": {
+  "src": "0839de79cc",
+  "en": "Then let's meet the {w252} tomorrow, and all of us get some rest now."
+ },
+ "s111:26": {
+  "src": "0839de79cc",
+  "en": "Then let's meet the {w252} tomorrow, and all of us get some rest now."
+ },
+ "s111:27": {
+  "src": "8ed7370402",
+  "en": "Phew... Mountain roads really are hard going."
+ },
+ "s111:28": {
+  "src": "d8f087f9e7",
+  "en": "...{c8}"
+ },
+ "s111:29": {
+  "src": "b9508d67a7",
+  "en": "Are you tired, {c23.k21}? I will stay by your side. So sleep well."
+ },
+ "s111:30": {
+  "src": "a2c796a48b",
+  "en": "Hehe, thank you."
+ },
+ "s111:31": {
+  "src": "774a6cdb49",
+  "en": "I love being like this with {c23.k21}."
+ },
+ "s111:32": {
+  "src": "f55c2f688c",
+  "en": "You mean sleeping next to each other?"
+ },
+ "s111:33": {
+  "src": "fc3387482b",
+  "en": "Yes. My heart gets all warm."
+ },
+ "s111:34": {
+  "src": "0562795919",
+  "en": "When I sleep, and when I wake up in the morning, always together."
+ },
+ "s111:35": {
+  "src": "f8064eb6b7",
+  "en": "I am so happy that it is a waste to sleep."
+ },
+ "s111:36": {
+  "src": "e3f58a3c0d",
+  "en": "No, no. You have to get some sleep."
+ },
+ "s111:37": {
+  "src": "380a45552b",
+  "en": "Yes. ...Good night. See you tomorrow."
+ },
+ "s111:38": {
+  "src": "17981050df",
+  "en": "Mm... mm."
+ },
+ "s111:39": {
+  "src": "d8a9c12311",
+  "en": "Good morning, {c23.k21}. Are you awake?"
+ },
+ "s111:40": {
+  "src": "44ff507d95",
+  "en": "Yeah..."
+ },
+ "s111:41": {
+  "src": "14c6e57b7d",
+  "en": "Whaaat?!"
+ },
+ "s111:42": {
+  "src": "28f786df44",
+  "en": "It is a very fine morning."
+ },
+ "s111:43": {
+  "src": "16689f90f5",
+  "en": "H-{c23.k31}, you look..."
+ },
+ "s111:44": {
+  "src": "0f5fae4814",
+  "en": "If you open your eyes that wide, they might fall out."
+ },
+ "s111:45": {
+  "src": "9a2106a50b",
+  "en": "Morning, everyone."
+ },
+ "s111:46": {
+  "src": "afaa86a534",
+  "en": "--?!"
+ },
+ "s111:47": {
+  "src": "c0e67ba556",
+  "en": "Good morning, {c23.k21}..."
+ },
+ "s111:48": {
+  "src": "2ea6ca5d01",
+  "en": "Wh-Who are you?!"
+ },
+ "s111:49": {
+  "src": "36dbe03f48",
+  "en": "What is wrong, {c23.k26}? Your face is stiff."
+ },
+ "s111:50": {
+  "src": "5bf19e6748",
+  "en": "Don't say my name as if you know me! Who the hell are you?"
+ },
+ "s111:51": {
+  "src": "0f86192209",
+  "en": "How did you get into this room? Depending on your answer--"
+ },
+ "s111:52": {
+  "src": "bc2f276d60",
+  "en": "Wait, {c23.k26}. There's a long story behind this that I can't explain in a word!"
+ },
+ "s111:53": {
+  "src": "9dac929c89",
+  "en": "Oh, could this be...?"
+ },
+ "s111:54": {
+  "src": "d4b0d96522",
+  "en": "Yeah, it's {c23.k31}."
+ },
+ "s111:55": {
+  "src": "16de934a15",
+  "en": "This is {c23.k31}...? That's ridiculous..."
+ },
+ "s111:56": {
+  "src": "53c800698e",
+  "en": "My! {c23.k31}. You've grown so much."
+ },
+ "s111:57": {
+  "src": "54b5235d55",
+  "en": "Is this really {c23.k31}?"
+ },
+ "s111:58": {
+  "src": "4fbc909d6e",
+  "en": "Yes. Exactly like {w25}, it's true. The air about them is a little different, though."
+ },
+ "s111:59": {
+  "src": "a50083a229",
+  "en": "{c23.k21} brought my power back to me, so I could grow."
+ },
+ "s111:60": {
+  "src": "5b23965bbd",
+  "en": "What a surprise... I can't believe it."
+ },
+ "s111:61": {
+  "src": "53b7f43356",
+  "en": "And you were such a small child..."
+ },
+ "s111:62": {
+  "src": "2295ed34ee",
+  "en": "Oh, but you know, now that you've grown this much..."
+ },
+ "s111:63": {
+  "src": "19a3c58edd",
+  "en": "you can't spend your nights with the girls anymore."
+ },
+ "s111:64": {
+  "src": "3846e61d24",
+  "en": "What?!"
+ },
+ "s111:65": {
+  "src": "b52f3beaa9",
+  "en": "That's right. From now on, you'll have to move over to where the {w480} sleep."
+ },
+ "s111:66": {
+  "src": "7a8196c967",
+  "en": "But I..."
+ },
+ "s111:67": {
+  "src": "8a297a7305",
+  "en": "This way, {c23.k31}."
+ },
+ "s111:68": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s111:69": {
+  "src": "ec58ba671e",
+  "en": "Go on, {c23.k31}."
+ },
+ "s111:70": {
+  "src": "1af1bfb69e",
+  "en": "Yes... I understand."
+ },
+ "s111:71": {
+  "src": "2af358dca1",
+  "en": "Hmm. I can't help feeling a little sorry, though."
+ },
+ "s111:72": {
+  "src": "713f7a07ed",
+  "en": "It can't be helped. A grown-up is a grown-up."
+ },
+ "s111:73": {
+  "src": "381b3faafc",
+  "en": "I've arranged for us to meet the {w252}."
+ },
+ "s111:74": {
+  "src": "3c924f3daa",
+  "en": "I see. Then it was worth coming all this way."
+ },
+ "s111:75": {
+  "src": "12b6f52824",
+  "en": "Listen, don't give yourself away. Sorry, but act like a princess, as we planned."
+ },
+ "s111:76": {
+  "src": "6ef86a78dc",
+  "en": "That's right, like a princess."
+ },
+ "s111:77": {
+  "src": "a35cb9d9a5",
+  "en": "...Y-Yeah. Right."
+ },
+ "s111:78": {
+  "src": "eec095a2d3",
+  "en": "Since I'm at {w92}, I'll go and say a quick hello."
+ },
+ "s111:79": {
+  "src": "cc1fddcbb8",
+  "en": "Then come over here, {c23.k21}. I'll dress you up beautifully."
+ },
+ "s111:80": {
+  "src": "c2b508b853",
+  "en": "I'm looking forward to it. Well, see you later."
+ },
+ "s111:81": {
+  "src": "7e4e9601d0",
+  "en": "Heh, you're beautiful. You're a perfect princess, whichever way I look at you."
+ },
+ "s111:82": {
+  "src": "c8296736e2",
+  "en": "It must be because I had something good to work with."
+ },
+ "s111:83": {
+  "src": "9a7bbab9bc",
+  "en": "Oh, come on. Don't tease me."
+ },
+ "s111:84": {
+  "src": "89e6551f16",
+  "en": "It's true. Why don't you go and show everyone, now that you're dressed up?"
+ },
+ "s111:85": {
+  "src": "74ec53c0d0",
+  "en": "Yeah, you're right. Maybe I'll let them see."
+ },
+ "s111:87": {
+  "src": "ec3871a2b9",
+  "en": "Dammit, they say {w48}'s crawling with treasure."
+ },
+ "s111:88": {
+  "src": "758c4426ca",
+  "en": "But with this tight a guard, we can't lay a finger on it."
+ },
+ "s111:90": {
+  "src": "b08b366ea0",
+  "en": "But we stuck our necks out to get this far."
+ },
+ "s111:91": {
+  "src": "4c7b7d9005",
+  "en": "It ain't right to go home empty-handed, is it?"
+ },
+ "s111:92": {
+  "src": "2f9b9278cc",
+  "en": "Wh-Who are those people?"
+ },
+ "s111:94": {
+  "src": "88849a3c47",
+  "en": "Heheh, she's a real prize. Just what we need. Let's grab her and go!"
+ },
+ "s111:95": {
+  "src": "1ccaef5335",
+  "en": "(I think this is where I ran into the pirates last time.)"
+ },
+ "s111:96": {
+  "src": "5e44b7a561",
+  "en": "(I can't let them catch me this time. I'll go another way.)"
+ },
+ "s111:98": {
+  "src": "88849a3c47",
+  "en": "Heheh, she's a real prize. Just what we need. Let's grab her and go!"
+ },
+ "s111:99": {
+  "src": "ab5f3abafc",
+  "en": "Wh-Why do they come out over here this time?!"
+ },
+ "s111:100": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s111:102": {
+  "src": "8c963fdfd0",
+  "en": "Let's get outta here!"
+ },
+ "s111:103": {
+  "src": "dd664c7a10",
+  "en": "Where am I...?"
+ },
+ "s111:105": {
+  "src": "4902c0ac0b",
+  "en": "Heheh, awake now, princess?"
+ },
+ "s111:106": {
+  "src": "e8f85c6609",
+  "en": "What?! Let me go!"
+ },
+ "s111:108": {
+  "src": "93dc0ebc28",
+  "en": "Keep quiet! You wanna get thrown in the sea?!"
+ },
+ "s111:109": {
+  "src": "62f5c2c196",
+  "en": "(I knew it, they're pirates.)"
+ },
+ "s111:111": {
+  "src": "caee4579bc",
+  "en": "So where are you a princess from, huh?"
+ },
+ "s111:112": {
+  "src": "a3f1e9ac8d",
+  "en": "(--! I mustn't show that I'm scared...)"
+ },
+ "s111:113": {
+  "src": "18e03c1293",
+  "en": "(It'll only make these pirates get carried away...)"
+ },
+ "s111:114": {
+  "src": "51531d692a",
+  "en": "I-I'm not a princess or anything..."
+ },
+ "s111:116": {
+  "src": "dce87e1dae",
+  "en": "Bwahaha! That's some pretty nice stuff you got on."
+ },
+ "s111:117": {
+  "src": "caee4579bc",
+  "en": "So where are you a princess from, huh?"
+ },
+ "s111:118": {
+  "src": "ac1dc6471b",
+  "en": "I'm not a princess!"
+ },
+ "s111:120": {
+  "src": "b795d73889",
+  "en": "Quit whining and write to your folks!"
+ },
+ "s111:121": {
+  "src": "4fe67263c5",
+  "en": "Tell 'em to please pay the ransom!"
+ },
+ "s111:122": {
+  "src": "af9db92743",
+  "en": "I told you, I'm not a princess. I don't have any parents or brothers, either."
+ },
+ "s111:123": {
+  "src": "d0d7ef669d",
+  "en": "(Not in this world, anyway.)"
+ },
+ "s111:125": {
+  "src": "406ea1684f",
+  "en": "Then why're you swanning around in such fancy clothes?"
+ },
+ "s111:126": {
+  "src": "6dd2e01b45",
+  "en": "Wearing nice clothes doesn't make someone a princess."
+ },
+ "s111:128": {
+  "src": "9e9cddc787",
+  "en": "What?! Dammit, all that for nothing!"
+ },
+ "s111:129": {
+  "src": "8f670328dd",
+  "en": "Then I'll toss her in the sea, and..."
+ },
+ "s111:130": {
+  "src": "261b2716c3",
+  "en": "Hold it!"
+ },
+ "s111:131": {
+  "src": "674d532e43",
+  "en": "{c23.k24}?!"
+ },
+ "s111:133": {
+  "src": "890648f2ce",
+  "en": "Wh-Who the hell are you?!"
+ },
+ "s111:134": {
+  "src": "cfc050a1b7",
+  "en": "You don't know me? And you call yourselves men of the sea?"
+ },
+ "s111:135": {
+  "src": "8f769e140d",
+  "en": "If you can't see what's right in front of you, there's no point in having eyes."
+ },
+ "s111:137": {
+  "src": "1a4799a664",
+  "en": "You brat, watch your mouth!"
+ },
+ "s111:138": {
+  "src": "de950e77f1",
+  "en": "I guess small fry like you won't get it unless I give my name."
+ },
+ "s111:139": {
+  "src": "733c58e2ff",
+  "en": "I'm the {w386}, {w257}."
+ },
+ "s111:140": {
+  "src": "157bb55fe5",
+  "en": "You touched my princess with your dirty hands. You're ready to pay for it, right?"
+ },
+ "s111:142": {
+  "src": "5112412a81",
+  "en": "Gah! The {w252} of {w48}!!"
+ },
+ "s111:143": {
+  "src": "8924fe8e1f",
+  "en": "I'll send you off on the {w401}. You can take your time being sorry."
+ },
+ "s111:144": {
+  "src": "a91563d028",
+  "en": "Now then... Who's first?"
+ },
+ "s111:146": {
+  "src": "088be468c2",
+  "en": "H-Hey..."
+ },
+ "s111:148": {
+  "src": "fd7eb86665",
+  "en": "You go!"
+ },
+ "s111:150": {
+  "src": "f0bdf80ec9",
+  "en": "What're you scared of?! He's all alone!"
+ },
+ "s111:151": {
+  "src": "479ac5899b",
+  "en": "Alone, huh...? Maybe I was, until just now. But unfortunately for you..."
+ },
+ "s111:152": {
+  "src": "dd3c517fe0",
+  "en": "{w252}! Sorry to keep you waiting!"
+ },
+ "s111:153": {
+  "src": "73fefeb3b7",
+  "en": "--time's up."
+ },
+ "s111:155": {
+  "src": "cca4322151",
+  "en": "Eeeek!"
+ },
+ "s111:156": {
+  "src": "b85d1164a0",
+  "en": "{c23.k24}, you came to save me!"
+ },
+ "s111:157": {
+  "src": "6a78963064",
+  "en": "What, you meant to fight them on your own? That's something..."
+ },
+ "s111:158": {
+  "src": "1365137254",
+  "en": "Slipping onto a ship without that lot noticing is child's play."
+ },
+ "s111:159": {
+  "src": "1ea2f53854",
+  "en": "You can throw your arms around me to say thanks, you know?"
+ },
+ "s111:160": {
+  "src": "6520eda949",
+  "en": "Oh, you idiot!"
+ },
+ "s111:161": {
+  "src": "8e423c43be",
+  "en": "You only noticed now? Of course I am."
+ },
+ "s111:162": {
+  "src": "1b2fc5fe94",
+  "en": "When a princess is in danger, this much is no trouble at all."
+ },
+ "s111:163": {
+  "src": "c80caf8577",
+  "en": "Well then, {w252}, shall we head home in triumph?"
+ },
+ "s111:164": {
+  "src": "afaf3c1637",
+  "en": "Yeah!"
+ },
+ "s111:165": {
+  "src": "c3caf884dc",
+  "en": "...Oh, I see..."
+ },
+ "s111:166": {
+  "src": "3e0e4a34ab",
+  "en": "Yeah? What is it?"
+ },
+ "s111:167": {
+  "src": "e318d9e4a1",
+  "en": "You were the {w252} of {w48}, {c23.k24}."
+ },
+ "s111:168": {
+  "src": "215b2d8297",
+  "en": "You were with us all this time, and you never said a word..."
+ },
+ "s111:169": {
+  "src": "81fa6abf0e",
+  "en": "Whoa... This is bad. I didn't mean to make you cry."
+ },
+ "s111:170": {
+  "src": "42478a3552",
+  "en": "Hmm? I wonder."
+ },
+ "s111:171": {
+  "src": "96984fc488",
+  "en": "There you go, dodging the question again..."
+ },
+ "s111:172": {
+  "src": "3406fc130c",
+  "en": "Is it that much fun to tease us and surprise us?"
+ },
+ "s111:173": {
+  "src": "e3a05be7d4",
+  "en": "Life is full of surprises. ...But maybe I surprised you a little too much."
+ },
+ "s111:174": {
+  "src": "9b6812b59b",
+  "en": "...Maybe."
+ },
+ "s111:175": {
+  "src": "3b4079f598",
+  "en": "Is that all you have to say?!"
+ },
+ "s111:176": {
+  "src": "994fce4eae",
+  "en": "It's true that I hid it from you."
+ },
+ "s111:177": {
+  "src": "0ff5d396bb",
+  "en": "There's no point in making excuses."
+ },
+ "s111:178": {
+  "src": "489d99ba4b",
+  "en": "...You must be tired after all that's happened."
+ },
+ "s111:179": {
+  "src": "9bac542e36",
+  "en": "I'll listen to everything you have to say before long, so get some rest for now."
+ },
+ "s111:180": {
+  "src": "29fb5c504a",
+  "en": "You should go into town later for a change of air."
+ },
+ "s111:181": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s111:182": {
+  "src": "b8033a06f0",
+  "en": "{c23.k24} brought me back to the harbor, and then went off again on the ship."
+ },
+ "s111:183": {
+  "src": "64c2a0f966",
+  "en": "He had all sorts of business to see to, like deciding what to do with the pirates who tried to ransack {w48}."
+ },
+ "s111:184": {
+  "src": "fb68d9bd21",
+  "en": "\"If you come to {w95}, I'll hear you out as the {w252} of the {w382},\" he said, but..."
+ },
+ "s111:185": {
+  "src": "0d0ec04b87",
+  "en": "If this hadn't happened, {c23.k24} wouldn't have told us who he was. When I thought of that, it was still a shock."
+ },
+ "s111:186": {
+  "src": "1095cc08d6",
+  "en": "{w3}... the {w252} of {w48} is in {w95}. I have no choice but to go and see him..."
+ }
+}

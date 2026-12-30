@@ -1,0 +1,474 @@
+{
+ "s097:0": {
+  "src": "c32b8f5ec1",
+  "en": "Let's rest, too."
+ },
+ "s097:1": {
+  "src": "75536552cb",
+  "en": "But I'm still full of energy. Let's hurry on."
+ },
+ "s097:2": {
+  "src": "25f3fe08c1",
+  "en": "If all you do is tease me, I'll leave you behind."
+ },
+ "s097:3": {
+  "src": "992faae7f3",
+  "en": "{c23.k29}, please say something to {c23.k24}, too."
+ },
+ "s097:4": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s097:5": {
+  "src": "8444ed74e1",
+  "en": "...Hm? I think someone was looking at me just now."
+ },
+ "s097:6": {
+  "src": "f7987a9dc4",
+  "en": "\"Someone\"?"
+ },
+ "s097:7": {
+  "src": "4b2c873538",
+  "en": "Who'd be in a place like this? You're too on edge."
+ },
+ "s097:8": {
+  "src": "b3140702cf",
+  "en": "I wonder... Am I imagining it?"
+ },
+ "s097:9": {
+  "src": "7e9be0b70d",
+  "en": "...Man. Talk about bad timing."
+ },
+ "s097:10": {
+  "src": "c0df601053",
+  "en": "What is it, {c23.k22}?"
+ },
+ "s097:11": {
+  "src": "e2c20740f9",
+  "en": "Well, it's just... I'm no good at doing things as a group."
+ },
+ "s097:12": {
+  "src": "756344c684",
+  "en": "Sorry, but I'm starting to feel stifled."
+ },
+ "s097:13": {
+  "src": "1b95ff8033",
+  "en": "{c23.k22}, are you feeling sick?"
+ },
+ "s097:14": {
+  "src": "784347e3ca",
+  "en": "No, no. Don't worry."
+ },
+ "s097:15": {
+  "src": "8b9e7a6fda",
+  "en": "I'm just... getting tired of all of us trooping along together."
+ },
+ "s097:16": {
+  "src": "c5a7fa1772",
+  "en": "What are you saying, {c23.k22}? You'll cause trouble if you go off on your own."
+ },
+ "s097:17": {
+  "src": "54772ea746",
+  "en": "Stop being selfish."
+ },
+ "s097:18": {
+  "src": "07e45582e3",
+  "en": "You hold back too much. You need to refresh yourself once in a while."
+ },
+ "s097:19": {
+  "src": "e449a7825a",
+  "en": "You get it, don't you, {c23.k29}? How good it is to be alone."
+ },
+ "s097:20": {
+  "src": "b8f6ab99d2",
+  "en": "I do not mind. If you wish to be alone, then so be it."
+ },
+ "s097:21": {
+  "src": "fd1a79752d",
+  "en": "That's {c23.k29} for you. You understand."
+ },
+ "s097:22": {
+  "src": "388a7b77d8",
+  "en": "Well, I've got permission, so I guess I'll go and enjoy a little private time."
+ },
+ "s097:23": {
+  "src": "ce4d6db9a8",
+  "en": "What?! {c23.k22}! Where are you going?"
+ },
+ "s097:24": {
+  "src": "fac363dd4e",
+  "en": "Just wandering around for a bit. I'll be back in a while."
+ },
+ "s097:25": {
+  "src": "34535f728e",
+  "en": "You can go on ahead, if you want. I'll catch up with you soon."
+ },
+ "s097:26": {
+  "src": "dc1f7c1c1b",
+  "en": "{c23.k22} really did leave."
+ },
+ "s097:27": {
+  "src": "f15fa61997",
+  "en": "Going off alone and leaving the {w479} behind... What kind of {w480} is he?"
+ },
+ "s097:28": {
+  "src": "c8d81d0180",
+  "en": "I'm sorry, {c23.k30}."
+ },
+ "s097:29": {
+  "src": "90cc8231f1",
+  "en": "It isn't for you to apologize."
+ },
+ "s097:30": {
+  "src": "f6fbb18f9a",
+  "en": "There is no need to worry. He will be back soon. You should all rest, too."
+ },
+ "s097:31": {
+  "src": "6296640092",
+  "en": "It's such a beautiful place, so maybe it'd be nice to take our time."
+ },
+ "s097:32": {
+  "src": "c4055dffa6",
+  "en": "And I think {c23.k22} will be back soon, too."
+ },
+ "s097:33": {
+  "src": "a540006f3d",
+  "en": "I just hope he really does come back soon."
+ },
+ "s097:34": {
+  "src": "b6d1c24e45",
+  "en": "If we relax here, maybe {c23.k24} will show up again."
+ },
+ "s097:35": {
+  "src": "ad684f6b72",
+  "en": "Heh, are you gossiping about me? I'm all for it."
+ },
+ "s097:36": {
+  "src": "3aa4125218",
+  "en": "{c23.k24}! You startled me."
+ },
+ "s097:37": {
+  "src": "54113aec53",
+  "en": "Good day, princess."
+ },
+ "s097:38": {
+  "src": "37ea6e46ab",
+  "en": "I got my hands on a little tribute for you. Take it."
+ },
+ "s097:39": {
+  "src": "c8b33441ba",
+  "en": "Huh, he sure does as he pleases."
+ },
+ "s097:40": {
+  "src": "126dc36ec8",
+  "en": "Can a guy like that serve as one of the {w480}?"
+ },
+ "s097:41": {
+  "src": "58428e0ca6",
+  "en": "Ahaha, look who's talking, {c23.k24}."
+ },
+ "s097:42": {
+  "src": "bd4fbfd4a5",
+  "en": "{c23.k22} and I are nothing alike."
+ },
+ "s097:43": {
+  "src": "c716d1b8e2",
+  "en": "I'd never be so rude as to neglect a princess."
+ },
+ "s097:44": {
+  "src": "c3f265bcd3",
+  "en": "Would you stop putting it like that?"
+ },
+ "s097:45": {
+  "src": "62ea749248",
+  "en": "It's true that {c23.k22} is... irresponsible and selfish."
+ },
+ "s097:46": {
+  "src": "d22d33b9dd",
+  "en": "But not so much that you get to say it, {c23.k24}."
+ },
+ "s097:47": {
+  "src": "cf4c0f600b",
+  "en": "Oh, so you're fond of your big brother."
+ },
+ "s097:48": {
+  "src": "d2b4783cee",
+  "en": "...Are you trying to pick a fight with me, too?"
+ },
+ "s097:49": {
+  "src": "4026ef1522",
+  "en": "There is more than one way for the {w480} to be the {w479}'s strength. It takes many forms."
+ },
+ "s097:50": {
+  "src": "91d105fb90",
+  "en": "Nicely put, {c23.k29}."
+ },
+ "s097:51": {
+  "src": "ce51397b29",
+  "en": "Then I guess my role is to make the princess Priestess happy for life."
+ },
+ "s097:52": {
+  "src": "63f034fa26",
+  "en": "For life...? That's got to be a joke."
+ },
+ "s097:53": {
+  "src": "be52f60394",
+  "en": "Huh. You're good at brushing me off, too."
+ },
+ "s097:54": {
+  "src": "da3f78c447",
+  "en": "But if you leave me behind, then you'll be leaving {c23.k22} behind, too."
+ },
+ "s097:55": {
+  "src": "cf998409ef",
+  "en": "Oh... I guess that would be bad?"
+ },
+ "s097:56": {
+  "src": "ac31760d08",
+  "en": "I think it's fine. He did say that we could go on ahead."
+ },
+ "s097:57": {
+  "src": "4c096471e1",
+  "en": "What, you're still here? You could've gone on without me."
+ },
+ "s097:58": {
+  "src": "147575182c",
+  "en": "Welcome back, {c23.k22}. That was quicker than I thought."
+ },
+ "s097:59": {
+  "src": "ea89f430d1",
+  "en": "Did you get your change of air?"
+ },
+ "s097:60": {
+  "src": "64e7efa759",
+  "en": "Change of air...?"
+ },
+ "s097:61": {
+  "src": "fcdccaa285",
+  "en": "Y... Yeah, right. That's right."
+ },
+ "s097:62": {
+  "src": "2be77bf5cd",
+  "en": "Thanks to you, I got plenty of it."
+ },
+ "s097:63": {
+  "src": "20c2c979fd",
+  "en": "All right, let's hurry on and make up for lost time."
+ },
+ "s097:64": {
+  "src": "e2e43591c7",
+  "en": "{c23.k22}. You kept us waiting, so shouldn't you apologize first? Honestly..."
+ },
+ "s097:65": {
+  "src": "050a45ce2c",
+  "en": "...What should I say?"
+ },
+ "s097:66": {
+  "src": "df01479d97",
+  "en": "No scolding, huh? Then we've got {c23.k29}'s blessing."
+ },
+ "s097:67": {
+  "src": "18b58f692e",
+  "en": "Come on... {c23.k24}, you don't listen to people, do you?"
+ },
+ "s097:68": {
+  "src": "aadc9bfeb2",
+  "en": "Heh, did I make you mad?"
+ },
+ "s097:69": {
+  "src": "0f7ee156b9",
+  "en": "My apologies. Won't you let this tribute cheer you up?"
+ },
+ "s097:70": {
+  "src": "f5595fdf0d",
+  "en": "What is it?"
+ },
+ "s097:71": {
+  "src": "6598db3801",
+  "en": "Oh, sweets? They look delicious!"
+ },
+ "s097:72": {
+  "src": "043629547b",
+  "en": "They're {w442} from overseas. They're pretty good. Have some."
+ },
+ "s097:73": {
+  "src": "618b376e0a",
+  "en": "Can I really have them?"
+ },
+ "s097:74": {
+  "src": "5f1bfbb3dd",
+  "en": "Of course. I got them for you, princess."
+ },
+ "s097:75": {
+  "src": "3a2b24a98a",
+  "en": "Taking a man's gifts without a fuss is part of being a fine woman, too."
+ },
+ "s097:76": {
+  "src": "f5501fa890",
+  "en": "(\"A fine woman\"... Oh, how much of that does he mean?)"
+ },
+ "s097:77": {
+  "src": "a21c9bb641",
+  "en": "{c23.k24}, you shouldn't be so flippant."
+ },
+ "s097:78": {
+  "src": "5ebe4f0f37",
+  "en": "It's my mission in life to make the princesses of this world happy."
+ },
+ "s097:79": {
+  "src": "1b9165f129",
+  "en": "Your mission is making passes at women? Don't you have any other?"
+ },
+ "s097:80": {
+  "src": "1c3fd67296",
+  "en": "Everybody has their own purpose in life. Right, {c23.k31}?"
+ },
+ "s097:81": {
+  "src": "4705b4d996",
+  "en": "Yes. You cannot lie about your own wishes."
+ },
+ "s097:82": {
+  "src": "349ab40885",
+  "en": "Do they? {c23.k24}?"
+ },
+ "s097:83": {
+  "src": "f42b0b75fe",
+  "en": "I can't believe you. Don't drag {c23.k31} into it."
+ },
+ "s097:84": {
+  "src": "4c1bba3adf",
+  "en": "Hahaha. Then it's fine if I ask someone else, right?"
+ },
+ "s097:85": {
+  "src": "aaea8d7a74",
+  "en": "Hey, {c23.k29}, you think so, too, don't you? Everyone has their own purpose in life."
+ },
+ "s097:86": {
+  "src": "686b4ef765",
+  "en": "Of course."
+ },
+ "s097:87": {
+  "src": "11fc8fab4b",
+  "en": "Come to think of it, {c23.k29}, what's your purpose?"
+ },
+ "s097:88": {
+  "src": "19a711cf07",
+  "en": "An {w379} of legend, coming down to the world of men to travel. Isn't there some reason?"
+ },
+ "s097:89": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s097:90": {
+  "src": "8db3fa66d1",
+  "en": "...Not talking, huh? That's not like you, {c23.k29}. You always say things straight out."
+ },
+ "s097:91": {
+  "src": "115b3a97ab",
+  "en": "I cannot answer. And so I do not answer."
+ },
+ "s097:92": {
+  "src": "8550c9be66",
+  "en": "You mean there's a reason... why you can't answer?"
+ },
+ "s097:93": {
+  "src": "87732f5e3a",
+  "en": "It means that it goes without saying."
+ },
+ "s097:94": {
+  "src": "7b643f7048",
+  "en": "{c23.k29} has resolved to lend his strength to the {w245}."
+ },
+ "s097:95": {
+  "src": "3a60e65e26",
+  "en": "To the {w245}... huh?"
+ },
+ "s097:96": {
+  "src": "e5b199c1c6",
+  "en": "{c23.k29} taught me swordsmanship so that I could bring down the {w244}."
+ },
+ "s097:97": {
+  "src": "1cc8b629c5",
+  "en": "And that's not all."
+ },
+ "s097:98": {
+  "src": "3c5085dbef",
+  "en": "After the Heiji Rebellion, my father was nearly murdered."
+ },
+ "s097:99": {
+  "src": "d2ffa5a40b",
+  "en": "It was {c23.k29} who saved him then, too."
+ },
+ "s097:100": {
+  "src": "c03afe7834",
+  "en": "And he's lending us his strength in the war with the {w244} even now. There's no reason to doubt him."
+ },
+ "s097:101": {
+  "src": "628e5b40b8",
+  "en": "...I... wonder. Well, it's fine. It's nothing to do with me."
+ },
+ "s097:102": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s097:103": {
+  "src": "1c9d4e52bf",
+  "en": "Well, I'll be going now."
+ },
+ "s097:104": {
+  "src": "0a8fe3b85b",
+  "en": "See you, {c23.k21}. Let's meet again."
+ },
+ "s097:105": {
+  "src": "94a6dc133c",
+  "en": "Hey, {c23.k21}, let's get going."
+ },
+ "s097:106": {
+  "src": "b01ffaa6cf",
+  "en": "We're in {w48} in the summer, after all."
+ },
+ "s097:107": {
+  "src": "1a6816f3d1",
+  "en": "We can sit around talking at night, right?"
+ },
+ "s097:108": {
+  "src": "e828ccad3b",
+  "en": "Oh, y-yeah."
+ },
+ "s097:109": {
+  "src": "85f01b8a4b",
+  "en": "(Come to think of it... what is {c23.k29}'s purpose?)"
+ },
+ "s097:110": {
+  "src": "323735dc05",
+  "en": "(I think he said it was only natural because he's one of the {w480}, but...)"
+ },
+ "s097:111": {
+  "src": "7be8177cd9",
+  "en": "(Is that really the only reason? Maybe I should ask him.)"
+ },
+ "s097:112": {
+  "src": "afe8d21e99",
+  "en": "Um, {c23.k29}..."
+ },
+ "s097:113": {
+  "src": "48c938d981",
+  "en": "Yeah, I knew it. I figured you'd be resting, too."
+ },
+ "s097:114": {
+  "src": "d5584ce717",
+  "en": "Welcome back, {c23.k22}."
+ },
+ "s097:115": {
+  "src": "28c945ea1a",
+  "en": "You could've gone on ahead, you know?"
+ },
+ "s097:116": {
+  "src": "f462b28e2b",
+  "en": "Well, sorry to keep you waiting. Let's get going."
+ },
+ "s097:117": {
+  "src": "38c9ddeb25",
+  "en": "Y-Yeah. Let's go."
+ }
+}

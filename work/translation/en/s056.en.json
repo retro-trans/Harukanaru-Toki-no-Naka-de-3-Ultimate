@@ -1,0 +1,398 @@
+{
+ "s056:0": {
+  "src": "04db5e1e94",
+  "en": "Is he really that amazing?"
+ },
+ "s056:1": {
+  "src": "b7f013cc80",
+  "en": "That name sounds kind of familiar."
+ },
+ "s056:2": {
+  "src": "751cb36ce7",
+  "en": "Yeah, I know him. He's a master archer, right?"
+ },
+ "s056:3": {
+  "src": "d072ee3e67",
+  "en": "(If only there were a way to make him feel even a little better...)"
+ },
+ "s056:4": {
+  "src": "da31ece486",
+  "en": "(Why does he have dreams like that?)"
+ },
+ "s056:5": {
+  "src": "ccc06d607d",
+  "en": "But you're learning archery, aren't you?"
+ },
+ "s056:6": {
+  "src": "8e6526e8dc",
+  "en": "Is that why you decided to learn from {w422}?"
+ },
+ "s056:7": {
+  "src": "b0654cdd0c",
+  "en": "I'm not sure that's really the point..."
+ },
+ "s056:8": {
+  "src": "c5fe0386b1",
+  "en": "Well, Sensei is teaching me, too."
+ },
+ "s056:9": {
+  "src": "3b38a1c402",
+  "en": "I have to seal {w30} and everything."
+ },
+ "s056:10": {
+  "src": "70e748db21",
+  "en": "I'd feel bad relying on you, {c23.k26}."
+ },
+ "s056:11": {
+  "src": "b19f947b3a",
+  "en": "Hm? Did you hear something?"
+ },
+ "s056:12": {
+  "src": "4a24101a46",
+  "en": "Is it an {w30}?!"
+ },
+ "s056:13": {
+  "src": "ad52d51cb2",
+  "en": "...There!"
+ },
+ "s056:14": {
+  "src": "55c4a5ccd7",
+  "en": "Huh...? Did you... hit it?"
+ },
+ "s056:15": {
+  "src": "72ee131324",
+  "en": "Yes. I felt it connect."
+ },
+ "s056:16": {
+  "src": "615c5b2b89",
+  "en": "Senpai, are you hurt?"
+ },
+ "s056:17": {
+  "src": "b5cddf0b81",
+  "en": "N-No. I'm fine. ...But you're amazing, {c23.k26}."
+ },
+ "s056:18": {
+  "src": "d73c546ac8",
+  "en": "You can hit something when it's this dark."
+ },
+ "s056:19": {
+  "src": "f9d11057dd",
+  "en": "I didn't even know there was an enemy."
+ },
+ "s056:20": {
+  "src": "899771fc09",
+  "en": "No, I couldn't see it, either. Not in this darkness."
+ },
+ "s056:21": {
+  "src": "6e75e7ce81",
+  "en": "Huh? Then how did you do it?"
+ },
+ "s056:22": {
+  "src": "37ef94ab12",
+  "en": "\"If only your mind's eye is open, you can hit whatever you wish.\""
+ },
+ "s056:23": {
+  "src": "61d7aaae8a",
+  "en": "--That's what my teacher says."
+ },
+ "s056:24": {
+  "src": "cda3c95a2b",
+  "en": "Your teacher? You don't mean the one from your club, do you?"
+ },
+ "s056:25": {
+  "src": "e288326d96",
+  "en": "Are you learning archery in this world, too?"
+ },
+ "s056:26": {
+  "src": "35b0627257",
+  "en": "Yes. Actually, I'm learning archery from {w422} himself."
+ },
+ "s056:27": {
+  "src": "cce27834e2",
+  "en": "I never dreamed I'd be taught by him. It's amazing, isn't it?"
+ },
+ "s056:28": {
+  "src": "b244df3dd0",
+  "en": "{w422}? You mean..."
+ },
+ "s056:29": {
+  "src": "d0dd7b44da",
+  "en": "Yes. You can see why his name is still known centuries later."
+ },
+ "s056:30": {
+  "src": "74e5ad90f0",
+  "en": "I'm nowhere near his level."
+ },
+ "s056:31": {
+  "src": "47fde3ee54",
+  "en": "He must be what they call a genius. His skill is wonderful."
+ },
+ "s056:32": {
+  "src": "cb03a961da",
+  "en": "Haven't you heard of him? He's in the {w744}, too."
+ },
+ "s056:33": {
+  "src": "b53b3e5f28",
+  "en": "Didn't you learn about him in classical literature class?"
+ },
+ "s056:34": {
+  "src": "4de65846a3",
+  "en": "{w422}'s name comes up in a passage of the {w744}."
+ },
+ "s056:35": {
+  "src": "138e2f4d21",
+  "en": "I can't believe you're a student of {w422} himself."
+ },
+ "s056:36": {
+  "src": "47603f1c12",
+  "en": "How did you meet him?"
+ },
+ "s056:37": {
+  "src": "80d21ecb4a",
+  "en": "The {w245} warriors gather at the residence in {w337}. I met him there."
+ },
+ "s056:38": {
+  "src": "91433932fd",
+  "en": "He isn't much older than me. He's cheerful, and a good person."
+ },
+ "s056:39": {
+  "src": "8d59a09520",
+  "en": "I'd made friends with him before I asked his name, so it was a surprise."
+ },
+ "s056:40": {
+  "src": "d7eb754d05",
+  "en": "To think that this was {w422}."
+ },
+ "s056:41": {
+  "src": "0f1c03d24d",
+  "en": "He's the one who shoots down the fan, right?"
+ },
+ "s056:42": {
+  "src": "edbdd8d718",
+  "en": "Yes. At the battle of {w54}, as the sun was going down--"
+ },
+ "s056:43": {
+  "src": "8ab8c7aee8",
+  "en": "...I see. It's so much like that scene."
+ },
+ "s056:44": {
+  "src": "6b13f9bdaa",
+  "en": "What's wrong?"
+ },
+ "s056:45": {
+  "src": "58c9c42bdc",
+  "en": "{c18}...No, it's nothing. Nothing at all."
+ },
+ "s056:46": {
+  "src": "a4a136f67a",
+  "en": "That's not true. You look so pale."
+ },
+ "s056:47": {
+  "src": "e200699bcd",
+  "en": "It's really just something silly."
+ },
+ "s056:48": {
+  "src": "ffb0390cfa",
+  "en": "Then that's all the more reason to say it out loud."
+ },
+ "s056:49": {
+  "src": "20536470a2",
+  "en": "You'll feel better, right?"
+ },
+ "s056:50": {
+  "src": "5f98381df7",
+  "en": "Please don't laugh when you hear it."
+ },
+ "s056:51": {
+  "src": "a540481e81",
+  "en": "...Do you remember when I told you that I keep having bad dreams?"
+ },
+ "s056:52": {
+  "src": "0dac05a8eb",
+  "en": "Yeah. We talked about it in {w46}, didn't we?"
+ },
+ "s056:53": {
+  "src": "cad7bd4c71",
+  "en": "I can't help connecting everything to those dreams."
+ },
+ "s056:54": {
+  "src": "d22f6dc91b",
+  "en": "It's only that I'm not getting enough sleep. It's pathetic, I know."
+ },
+ "s056:55": {
+  "src": "1fd44efba9",
+  "en": "(Come to think of it, {c23.k26}'s dream was... about his own death.)"
+ },
+ "s056:56": {
+  "src": "06940bc3c7",
+  "en": "Oh, right, wasn't there a charm for when you have a bad dream?"
+ },
+ "s056:57": {
+  "src": "0dc15ea321",
+  "en": "I think your grandmother taught it to me when I was little, {c23.k26}."
+ },
+ "s056:58": {
+  "src": "399220db86",
+  "en": "Oh, do you mean the \"dream-changing\" charm?"
+ },
+ "s056:59": {
+  "src": "6c9ea0a0bb",
+  "en": "Yeah. When I cried because of a scary dream, she took me to {w78}."
+ },
+ "s056:60": {
+  "src": "4e0b37c81d",
+  "en": "We went together that time, remember?"
+ },
+ "s056:61": {
+  "src": "00fbcce26d",
+  "en": "Yes. She bought us charms."
+ },
+ "s056:62": {
+  "src": "65699cf9b2",
+  "en": "Your grandmother said that nightmares are a warning."
+ },
+ "s056:63": {
+  "src": "5fd07439f2",
+  "en": "That they're telling you to be careful, so that they don't come true."
+ },
+ "s056:64": {
+  "src": "023b1d22b9",
+  "en": "That's right, she did say that."
+ },
+ "s056:65": {
+  "src": "0b441faddb",
+  "en": "That they teach you what to do to avoid misfortune."
+ },
+ "s056:66": {
+  "src": "c72541875e",
+  "en": "Maybe it means that your real worries show up in the form of dreams."
+ },
+ "s056:67": {
+  "src": "931a02a509",
+  "en": "There's no use in just being worried."
+ },
+ "s056:68": {
+  "src": "3edc837029",
+  "en": "I'll get better at archery. We'll need the power to fight in this world."
+ },
+ "s056:69": {
+  "src": "648fb8ae20",
+  "en": "I need more training. I guess I'm not calm, with a real battle ahead."
+ },
+ "s056:70": {
+  "src": "dd9fb43205",
+  "en": "Back in our own world, I was fairly confident in my archery, too..."
+ },
+ "s056:71": {
+  "src": "e078336b43",
+  "en": "You think you haven't trained enough, {c23.k26}?"
+ },
+ "s056:72": {
+  "src": "b406072068",
+  "en": "I still have a long way to go."
+ },
+ "s056:73": {
+  "src": "f6db24ab63",
+  "en": "My teacher says he's been learning to ride and shoot since he was a child."
+ },
+ "s056:74": {
+  "src": "06c333ea81",
+  "en": "There's a limit to what I can do on my own."
+ },
+ "s056:75": {
+  "src": "9054799792",
+  "en": "They say that anxiety turns into bad dreams, right?"
+ },
+ "s056:76": {
+  "src": "f52af65a80",
+  "en": "If I practice properly, it'll give me confidence."
+ },
+ "s056:77": {
+  "src": "95d5a17619",
+  "en": "And then the anxiety should go away, too."
+ },
+ "s056:78": {
+  "src": "55d4ff361f",
+  "en": "I think it's important to train every day."
+ },
+ "s056:79": {
+  "src": "eb50efcf41",
+  "en": "I see... I'd better do my best, too."
+ },
+ "s056:80": {
+  "src": "44fe7389ac",
+  "en": "More than you already do? You're working hard enough, Senpai."
+ },
+ "s056:81": {
+  "src": "3f0ab85e09",
+  "en": "You think so? But I want to be stronger, too."
+ },
+ "s056:82": {
+  "src": "3dc7393215",
+  "en": "I see. It looks like there's a lot to learn from {c23.k29}."
+ },
+ "s056:83": {
+  "src": "7dd2de5e0a",
+  "en": "I was surprised when we first met him, but..."
+ },
+ "s056:84": {
+  "src": "23ed2b835a",
+  "en": "I think I can understand why {c23.k23} respects him."
+ },
+ "s056:85": {
+  "src": "8664fccb0b",
+  "en": "Of course. He's my teacher, after all."
+ },
+ "s056:86": {
+  "src": "397c5106e5",
+  "en": "I'll have to learn from my teacher and get better with the bow, too."
+ },
+ "s056:87": {
+  "src": "227d93d71a",
+  "en": "So that I can keep up with how hard you work, Senpai."
+ },
+ "s056:88": {
+  "src": "e2087707ca",
+  "en": "That's true. To seal the {w30}, you have to fight."
+ },
+ "s056:89": {
+  "src": "155619c695",
+  "en": "It's dangerous. If I could, I'd want to stop you, but..."
+ },
+ "s056:90": {
+  "src": "d0eec26c22",
+  "en": "Yeah, but I--"
+ },
+ "s056:91": {
+  "src": "04927d0b48",
+  "en": "Yes, I know. You've made up your mind, haven't you, Senpai?"
+ },
+ "s056:92": {
+  "src": "adeda40d3e",
+  "en": "In that case, I want the power to protect you."
+ },
+ "s056:93": {
+  "src": "880be2b6a7",
+  "en": "I'm... one of the {w480}, after all."
+ },
+ "s056:94": {
+  "src": "c9e309bff3",
+  "en": "Is that... so?"
+ },
+ "s056:95": {
+  "src": "6904d8e51b",
+  "en": "{c23.k26}?"
+ },
+ "s056:96": {
+  "src": "48cede42ea",
+  "en": "No. It's nothing."
+ },
+ "s056:97": {
+  "src": "ebeb6c4a39",
+  "en": "Oh, we've been talking for quite a while."
+ },
+ "s056:98": {
+  "src": "fc270f28ce",
+  "en": "We should get going."
+ }
+}

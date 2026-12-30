@@ -1,0 +1,356 @@
+{
+ "s277:0": {
+  "src": "c473dc113a",
+  "en": "Then tell my fortune instead."
+ },
+ "s277:1": {
+  "src": "b20d5da1b2",
+  "en": "{c23.k26}, do you have bad memories of fortune-telling?"
+ },
+ "s277:2": {
+  "src": "31323ce877",
+  "en": "I think it's not giving up, whatever happens."
+ },
+ "s277:3": {
+  "src": "040b0bf482",
+  "en": "It's not clinging to something that's wrong."
+ },
+ "s277:4": {
+  "src": "05323bc943",
+  "en": "Not relying on something else. Believing in yourself, I guess."
+ },
+ "s277:5": {
+  "src": "5d676c3391",
+  "en": "E-Excuse me. Um... you're... {w6}, aren't you?"
+ },
+ "s277:6": {
+  "src": "eb93a842f6",
+  "en": "Huh? Oh, yep... I'm Kagetoki, but is something the matter?"
+ },
+ "s277:7": {
+  "src": "79e39fec80",
+  "en": "{c23.k27}, did you cause someone trouble again?"
+ },
+ "s277:8": {
+  "src": "9aba804ffc",
+  "en": "Oh, come on... There's no way I'd do that."
+ },
+ "s277:9": {
+  "src": "885aa4ca27",
+  "en": "Hey, could you tell her, too?"
+ },
+ "s277:10": {
+  "src": "52593093e3",
+  "en": "I-I came to... t-to ask you to tell my fortune, Kagetoki!"
+ },
+ "s277:11": {
+  "src": "c8502a3da4",
+  "en": "She came looking for you to have her fortune told... {c23.k27}, so you're good at it."
+ },
+ "s277:12": {
+  "src": "9de0c98ec3",
+  "en": "It's nothing that special."
+ },
+ "s277:13": {
+  "src": "3e14a938e0",
+  "en": "What made you want me to tell your fortune? We've never met, have we?"
+ },
+ "s277:14": {
+  "src": "e30eb61261",
+  "en": "Um, I asked an {w247} I know to tell my fortune, and..."
+ },
+ "s277:15": {
+  "src": "e618da5549",
+  "en": "I was told that you'd be the right person for it, Kagetoki."
+ },
+ "s277:16": {
+  "src": "e08fc8c4e5",
+  "en": "If a fellow student sent you to me, I can't really say no."
+ },
+ "s277:17": {
+  "src": "d474e264be",
+  "en": "I'll go and tell her fortune, so could you wait a little?"
+ },
+ "s277:18": {
+  "src": "5398e2da16",
+  "en": "Oh, okay. We'll be waiting."
+ },
+ "s277:19": {
+  "src": "cbe49ee9e5",
+  "en": "Sorry to keep you waiting, everyone!"
+ },
+ "s277:20": {
+  "src": "431ece4d79",
+  "en": "Kagetoki, thank you very much for today!"
+ },
+ "s277:21": {
+  "src": "ab96799b62",
+  "en": "No, no, it's no trouble at all."
+ },
+ "s277:22": {
+  "src": "3652eb8dda",
+  "en": "I'm so glad that I had you tell my fortune, Kagetoki."
+ },
+ "s277:23": {
+  "src": "15c371c592",
+  "en": "I hear that you've been really popular ever since you trained with the {w339} family."
+ },
+ "s277:24": {
+  "src": "fb1aa10dcf",
+  "en": "The {w339} family are the authorities on divination in {w46}, aren't they?"
+ },
+ "s277:25": {
+  "src": "a9101fffce",
+  "en": "To think that you were popular in that family... You're amazing, {c23.k27}.",
+  "drop": [
+   "{w339}"
+  ]
+ },
+ "s277:26": {
+  "src": "fed630a25a",
+  "en": "It's not like I was any better at it than anyone else, though."
+ },
+ "s277:27": {
+  "src": "4c60a49dc8",
+  "en": "If there's someone on your mind, why don't you have your fortune told, too, mister?"
+ },
+ "s277:28": {
+  "src": "da2a472934",
+  "en": "Me...?"
+ },
+ "s277:29": {
+  "src": "297f4883cc",
+  "en": "I'll do it cheap for you, {c23.k26}."
+ },
+ "s277:30": {
+  "src": "bcefa5e557",
+  "en": "No, thank you. I don't believe in fortune-telling."
+ },
+ "s277:31": {
+  "src": "0026dbf32a",
+  "en": "I wonder if {c23.k26} isn't interested in fortune-telling."
+ },
+ "s277:32": {
+  "src": "12373e4740",
+  "en": "Sure! I'd be glad to, of course."
+ },
+ "s277:33": {
+  "src": "5b0e273c6f",
+  "en": "It isn't much of a story, but..."
+ },
+ "s277:34": {
+  "src": "c249a18871",
+  "en": "Um... I've never had a good result, with fortune-telling or with drawing lots."
+ },
+ "s277:35": {
+  "src": "75816ffded",
+  "en": "They're always fortunes that I'd be better off not believing."
+ },
+ "s277:36": {
+  "src": "0940ecab6e",
+  "en": "Hmm, I guess that'd put you off it."
+ },
+ "s277:37": {
+  "src": "06f9d3a912",
+  "en": "If you're interested, Senpai, why don't you have {c23.k27} tell your fortune?"
+ },
+ "s277:38": {
+  "src": "d2d1cc1ee0",
+  "en": "Then... {c23.k21}, your fortune is--?"
+ },
+ "s277:39": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s277:40": {
+  "src": "c696cdc73e",
+  "en": "Whoa! Please don't point that thing at me!"
+ },
+ "s277:41": {
+  "src": "7d9e7c2ec1",
+  "en": "There, that's done. Sorry I scared you."
+ },
+ "s277:42": {
+  "src": "459c74144c",
+  "en": "So you use that gun for fortune-telling, too."
+ },
+ "s277:43": {
+  "src": "193fc2c023",
+  "en": "I'm used to handling this gun, you know~"
+ },
+ "s277:44": {
+  "src": "0642c50f87",
+  "en": "Now, {c23.k21}, about your fortune..."
+ },
+ "s277:45": {
+  "src": "bb3da60614",
+  "en": "It looks like you were born under a very rare star."
+ },
+ "s277:46": {
+  "src": "a2b9d31f9c",
+  "en": "You go back and forth in fate... It says that you'll have a stormy life."
+ },
+ "s277:47": {
+  "src": "1d8dd72993",
+  "en": "(I go back and forth in fate... He might be right.)"
+ },
+ "s277:48": {
+  "src": "b4ef862817",
+  "en": "But you can rest easy. A lot will happen, but you should end up happy in the end."
+ },
+ "s277:49": {
+  "src": "b8a2e057c2",
+  "en": "Huh? Didn't you say that to me just now, too?"
+ },
+ "s277:50": {
+  "src": "9205c7b14d",
+  "en": "D-Did I?"
+ },
+ "s277:51": {
+  "src": "563565796b",
+  "en": "{c23.k27}, don't tell me... Do you tell people good things, whatever the result is?"
+ },
+ "s277:52": {
+  "src": "203731a8f7",
+  "en": "No, no, it's not like I always do that."
+ },
+ "s277:53": {
+  "src": "dd9fba960d",
+  "en": "But if you're going to do it, it's better to finish a fortune in a good mood, right?"
+ },
+ "s277:54": {
+  "src": "ec9b7cee92",
+  "en": "It's not some stuffy ceremony that they do at court."
+ },
+ "s277:55": {
+  "src": "e8c7b4dce6",
+  "en": "All's well that ends well."
+ },
+ "s277:56": {
+  "src": "3848263084",
+  "en": "There might be that way of thinking, too, but... it's only a comfort, isn't it?"
+ },
+ "s277:57": {
+  "src": "49eabc88f3",
+  "en": "Shouldn't people face it, with the strength to bear even a harsh result?"
+ },
+ "s277:58": {
+  "src": "83024e0009",
+  "en": "Haha, that hits home. I don't think that I can be that strong."
+ },
+ "s277:59": {
+  "src": "24b6f81570",
+  "en": "Strength, huh...?"
+ },
+ "s277:60": {
+  "src": "07f5cd147c",
+  "en": "Yep, yep. It's in hard times that strength shows itself, right?"
+ },
+ "s277:61": {
+  "src": "da6838aeb3",
+  "en": "Not giving up... I'd like to learn from you, too, Senpai."
+ },
+ "s277:62": {
+  "src": "6e77653828",
+  "en": "Well said! I think that people who aren't tied down really are strong."
+ },
+ "s277:63": {
+  "src": "f2b5fa5ece",
+  "en": "The strength not to be tied down... It's true, you could look at it that way, too."
+ },
+ "s277:64": {
+  "src": "45db236fdd",
+  "en": "You're right. Whatever happens, all you can rely on in the end is yourself."
+ },
+ "s277:65": {
+  "src": "bd7aaf2226",
+  "en": "You two are so sensible for your age. I'm impressed."
+ },
+ "s277:66": {
+  "src": "5e63ec2759",
+  "en": "Well, fortune-telling's fun once in a while, isn't it?"
+ },
+ "s277:67": {
+  "src": "bfb3d40f7a",
+  "en": "If you got a good result, then I'm glad."
+ },
+ "s277:68": {
+  "src": "e5f4a6727f",
+  "en": "I see. You have shown here the strength of your hearts, and your bond."
+ },
+ "s277:69": {
+  "src": "d3b428f52f",
+  "en": "The strength of our hearts? Our bond? What in the world happened to you?"
+ },
+ "s277:71": {
+  "src": "a191a4f6e7",
+  "en": "{w477}, and the {w510}. I have seen your bond for certain."
+ },
+ "s277:73": {
+  "src": "2dc4ea359f",
+  "en": "I am {w469}. I am the one who rules over the protection of the west."
+ },
+ "s277:74": {
+  "src": "eec2dba8b3",
+  "en": "I shall entrust to you a talisman that holds my power."
+ },
+ "s277:75": {
+  "src": "c64c942a60",
+  "en": "Um, you're giving us a talisman...? And who are you?"
+ },
+ "s277:77": {
+  "src": "5942aa49eb",
+  "en": "I am one of the {w465}. I am {w469}."
+ },
+ "s277:78": {
+  "src": "bfbd1d75e2",
+  "en": "It is the duty of us Myouou to exorcise the evil that does not follow the law of the Buddha, and to save it.",
+  "drop": [
+   "{w274}"
+  ]
+ },
+ "s277:79": {
+  "src": "eb784722f2",
+  "en": "Once, we answered the prayers of the people, and strengthened {w473}'s barrier, which protects {w46}."
+ },
+ "s277:80": {
+  "src": "b92dc10fce",
+  "en": "But because {w473} disappeared, the barrier, too, was lost."
+ },
+ "s277:82": {
+  "src": "dabb557694",
+  "en": "{w477}. Strengthen your bonds with the {w480}."
+ },
+ "s277:83": {
+  "src": "4fa2a2e7a7",
+  "en": "If you show your bonds and are acknowledged, the other Myouou will entrust their power to you, too."
+ },
+ "s277:84": {
+  "src": "78e79d6e06",
+  "en": "If I strengthen my bonds with the {w480}, the Myouou will acknowledge us..."
+ },
+ "s277:85": {
+  "src": "ab9139dd17",
+  "en": "Myouou, thank you very much."
+ },
+ "s277:87": {
+  "src": "678737a90d",
+  "en": "When you fight the {w30}, pray to the talisman together with the {w510}."
+ },
+ "s277:88": {
+  "src": "89d2989b41",
+  "en": "With great majesty and wrath, I shall strike down the {w30}."
+ },
+ "s277:89": {
+  "src": "938ae06d8f",
+  "en": "The Myouou... disappeared?"
+ },
+ "s277:90": {
+  "src": "fc547f4bc4",
+  "en": "What in the world... was that?"
+ },
+ "s277:91": {
+  "src": "b9e4c6eca2",
+  "en": "The gods called Myouou are going to lend us their power. Isn't that great?"
+ }
+}

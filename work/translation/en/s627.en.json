@@ -1,0 +1,686 @@
+{
+ "s627:0": {
+  "src": "c9389c6821",
+  "en": "Don't worry. I'm sure that it'll be all right."
+ },
+ "s627:1": {
+  "src": "2250d59952",
+  "en": "What's going to become of us now?"
+ },
+ "s627:2": {
+  "src": "9d9f04d342",
+  "en": "I'm more worried about {c23.k31} than about me."
+ },
+ "s627:3": {
+  "src": "edd45ba126",
+  "en": "I'm fine, I'm fine! I'm all better now."
+ },
+ "s627:4": {
+  "src": "540fe5b635",
+  "en": "I could sleep well, thanks to the incense."
+ },
+ "s627:5": {
+  "src": "9a9086dacf",
+  "en": "I'm still a little uneasy, but..."
+ },
+ "s627:6": {
+  "src": "c8ce38cc26",
+  "en": "If I'm with you, {c23.k32}, it has nothing to do with who you look like."
+ },
+ "s627:7": {
+  "src": "37071faaf6",
+  "en": "So please don't talk like that."
+ },
+ "s627:8": {
+  "src": "932ea4d8c4",
+  "en": "I don't think that I can forget {c23.k33}, either, but..."
+ },
+ "s627:9": {
+  "src": "98c4c8619c",
+  "en": "The war with {w47} is about to begin..."
+ },
+ "s627:10": {
+  "src": "cd4aecf181",
+  "en": "But... can we really win?"
+ },
+ "s627:11": {
+  "src": "18f872cd0a",
+  "en": "{c23.k21}... are you uneasy?"
+ },
+ "s627:12": {
+  "src": "553fb9421e",
+  "en": "I am sorry. Because I... do not have enough power."
+ },
+ "s627:13": {
+  "src": "144c97dc80",
+  "en": "No, that's not it. I'm sorry, {c23.k31}."
+ },
+ "s627:14": {
+  "src": "07bfa1f272",
+  "en": "At a time like this, of all times, I mustn't be uneasy."
+ },
+ "s627:15": {
+  "src": "b0179da697",
+  "en": "H-Huh...? Again--"
+ },
+ "s627:16": {
+  "src": "01161a0c6e",
+  "en": "{c23.k21}?!"
+ },
+ "s627:17": {
+  "src": "5d83404b5b",
+  "en": "{c23.k21}, hold on."
+ },
+ "s627:18": {
+  "src": "9c844d7e52",
+  "en": "...You seem to be greatly worn out."
+ },
+ "s627:19": {
+  "src": "0308b31703",
+  "en": "It is my fault. Because I lost my power, {c23.k21} lost her power, too..."
+ },
+ "s627:20": {
+  "src": "20c9c1e0b2",
+  "en": "Because {c23.k21} and I are connected."
+ },
+ "s627:21": {
+  "src": "9bff8f1ee7",
+  "en": "The defilement of the {w475} here in {w528} is serious."
+ },
+ "s627:22": {
+  "src": "cb37b7e799",
+  "en": "{c23.k31} can no longer keep his grown form, and the {w479} is affected, too."
+ },
+ "s627:23": {
+  "src": "c6e7b2a0e3",
+  "en": "I can only think that there's still a {w591} hidden somewhere."
+ },
+ "s627:24": {
+  "src": "69adae88ae",
+  "en": "But there's nowhere left in the town with anything strange going on."
+ },
+ "s627:25": {
+  "src": "094bed0edc",
+  "en": "Could it be a curse of a kind that we do not know?"
+ },
+ "s627:26": {
+  "src": "80f62d4580",
+  "en": "I'm sorry... Just when the fighting's about to begin..."
+ },
+ "s627:27": {
+  "src": "1de3ff71fe",
+  "en": "{c23.k21}. You mustn't push yourself."
+ },
+ "s627:28": {
+  "src": "37b3ff6116",
+  "en": "She is right. {c23.k21} may have lost the power to fight and seal {w30}, too, as she is now."
+ },
+ "s627:29": {
+  "src": "bd0bc86e65",
+  "en": "{c18}{c23.k21}..."
+ },
+ "s627:30": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s627:31": {
+  "src": "5555f36018",
+  "en": "All of us have overcome so many troubles together until now."
+ },
+ "s627:32": {
+  "src": "80ddb75cc1",
+  "en": "I'm sure that it'll work out somehow this time, too. Let's believe that."
+ },
+ "s627:33": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s627:34": {
+  "src": "7616c69ccb",
+  "en": "I believe it. I will overcome it together with you, too."
+ },
+ "s627:35": {
+  "src": "f58efbe15e",
+  "en": "You mustn't. Don't push yourself."
+ },
+ "s627:36": {
+  "src": "d53348c4ba",
+  "en": "...I cannot see the future... I do not know."
+ },
+ "s627:37": {
+  "src": "0af28c6d0d",
+  "en": "You two... I understand that you're uneasy, but please don't worry too much."
+ },
+ "s627:38": {
+  "src": "30c586c80c",
+  "en": "Unlike the {w244}, {w47} doesn't rely on {w30} for its strength."
+ },
+ "s627:39": {
+  "src": "fc196117e0",
+  "en": "{w528} can't mean to fight without any chance of winning, either."
+ },
+ "s627:40": {
+  "src": "dcc4dfc5d7",
+  "en": "For now, please think of resting first of all."
+ },
+ "s627:41": {
+  "src": "b9e17910c4",
+  "en": "I see..."
+ },
+ "s627:42": {
+  "src": "795e93b0ab",
+  "en": "He seems to be more strongly affected by the defilement of the {w475} than I am, too."
+ },
+ "s627:43": {
+  "src": "d9a6e5c106",
+  "en": "...I am fine. It is sadder for me if {c23.k21} is in pain..."
+ },
+ "s627:44": {
+  "src": "4ae19d4da7",
+  "en": "You are both weakened. Do not take any risks."
+ },
+ "s627:45": {
+  "src": "2318bcb545",
+  "en": "I ask it of you as an apothecary, too."
+ },
+ "s627:46": {
+  "src": "c4d7f898c6",
+  "en": "Please rest quietly today, both of you."
+ },
+ "s627:47": {
+  "src": "53e3140853",
+  "en": "Okay..."
+ },
+ "s627:48": {
+  "src": "53e3140853",
+  "en": "Yes..."
+ },
+ "s627:49": {
+  "src": "551dd07e5a",
+  "en": "(What's going to become of us now, I wonder...?)"
+ },
+ "s627:50": {
+  "src": "1ab9bfa8c9",
+  "en": "(But... right now, I'm just sleepy...)"
+ },
+ "s627:51": {
+  "src": "dd3c1acc3a",
+  "en": "(What is it...? It smells nice.)"
+ },
+ "s627:52": {
+  "src": "8e2900753b",
+  "en": "(It's gentle... and quiet... and it calms me--)"
+ },
+ "s627:53": {
+  "src": "5a28354a7f",
+  "en": "(Somewhere, I've-- this scent...)"
+ },
+ "s627:54": {
+  "src": "fa6f7f78b2",
+  "en": "(That's right, it was then--)"
+ },
+ "s627:55": {
+  "src": "a7259ba2f3",
+  "en": "Mm... Mmm..."
+ },
+ "s627:56": {
+  "src": "ec54b8658c",
+  "en": "Is it... evening now? I slept the whole time."
+ },
+ "s627:57": {
+  "src": "4ec67fb111",
+  "en": "You're awake."
+ },
+ "s627:58": {
+  "src": "47fdf698a3",
+  "en": "You were sleeping well. How do you feel? You aren't feeling ill, are you?"
+ },
+ "s627:59": {
+  "src": "a9ca5b37bd",
+  "en": "No, I feel much better, thanks to the rest. I had a nice dream, too."
+ },
+ "s627:60": {
+  "src": "462599b7d9",
+  "en": "I see. ...I'm glad."
+ },
+ "s627:61": {
+  "src": "6f761e7b20",
+  "en": "...Hm? This room smells nice, just like in my dream--"
+ },
+ "s627:62": {
+  "src": "df940ba7b5",
+  "en": "Oh, is this an incense burner?"
+ },
+ "s627:63": {
+  "src": "c2cf3b1f23",
+  "en": "{c23.k32} left it when he came to see how you were."
+ },
+ "s627:64": {
+  "src": "0590bd6ab9",
+  "en": "It has a calming effect, so {c23.k25} said that it'd be good to burn it, too."
+ },
+ "s627:65": {
+  "src": "d36904bb2e",
+  "en": "{c23.k32} came to see me. Is he here now?"
+ },
+ "s627:66": {
+  "src": "154972195a",
+  "en": "He went back to the {w633} for now. He must be busy."
+ },
+ "s627:67": {
+  "src": "b004e70d06",
+  "en": "But he said that he'd come again in the evening."
+ },
+ "s627:68": {
+  "src": "c6115c3426",
+  "en": "I think that he'll be here soon."
+ },
+ "s627:69": {
+  "src": "d0d487bfa0",
+  "en": "I see. I can't wait. Maybe I'll go and meet him."
+ },
+ "s627:70": {
+  "src": "4a181b3d04",
+  "en": "{c23.k21}, is it all right for you to get up?"
+ },
+ "s627:71": {
+  "src": "71dc905ca5",
+  "en": "I'm fine. I've been sleeping the whole time, so I want to get up and clear my head."
+ },
+ "s627:72": {
+  "src": "1763486cc1",
+  "en": "Hehe, all right. But don't push yourself."
+ },
+ "s627:73": {
+  "src": "06cd938c16",
+  "en": "Okay. Then I'm off."
+ },
+ "s627:74": {
+  "src": "38a2e6920e",
+  "en": "Oh... The one who's coming from over there is-- {c23.k32}!"
+ },
+ "s627:75": {
+  "src": "779984060e",
+  "en": "{c23.k21}, why are you here? Were you not in bed?"
+ },
+ "s627:76": {
+  "src": "b7b0d49c19",
+  "en": "I wanted to see you soon, {c23.k32}. I came to meet you."
+ },
+ "s627:77": {
+  "src": "108eb8a918",
+  "en": "To see me... Thank you very much."
+ },
+ "s627:78": {
+  "src": "2ed1623e5c",
+  "en": "Are you feeling well again?"
+ },
+ "s627:79": {
+  "src": "eabe5c10a1",
+  "en": "How I feel...?"
+ },
+ "s627:80": {
+  "src": "7e7de75bde",
+  "en": "I am glad to hear it. ...I am relieved."
+ },
+ "s627:81": {
+  "src": "8c61df3b1c",
+  "en": "I'm all right now. Thank you."
+ },
+ "s627:82": {
+  "src": "340a4b4547",
+  "en": "If I was of use to {c23.k21}, I could ask for nothing more."
+ },
+ "s627:83": {
+  "src": "58ea552b66",
+  "en": "If it's just going out for a bit, I'm fine."
+ },
+ "s627:84": {
+  "src": "65ad9165a4",
+  "en": "Hehe, what am I to do with you, {c23.k21}?"
+ },
+ "s627:85": {
+  "src": "dbe12e7c82",
+  "en": "But you are lovely in that way, too."
+ },
+ "s627:86": {
+  "src": "fc51c91f2a",
+  "en": "To have {c23.k21} come from her sickbed to meet me..."
+ },
+ "s627:87": {
+  "src": "625e6f5e1a",
+  "en": "I ought to feel sorry for it, and yet"
+ },
+ "s627:88": {
+  "src": "0a82aaa700",
+  "en": "I am glad that I could see {c23.k21}."
+ },
+ "s627:89": {
+  "src": "c22d56bf52",
+  "en": "{c18}Sinfully enough, I cannot help thinking so. Will you forgive me?"
+ },
+ "s627:90": {
+  "src": "9fadb5e6a3",
+  "en": "Huh? Oh, y-yes..."
+ },
+ "s627:91": {
+  "src": "6df2c8b0fe",
+  "en": "(So {c23.k32}... smiles like this.)"
+ },
+ "s627:92": {
+  "src": "b2fc9ea5cc",
+  "en": "I am glad. {c23.k21}, you are truly kind."
+ },
+ "s627:93": {
+  "src": "7f53914744",
+  "en": "To tell you the truth... I was a little afraid."
+ },
+ "s627:94": {
+  "src": "f2592874ab",
+  "en": "When I thought that you might be appalled at me, for not knowing my place..."
+ },
+ "s627:95": {
+  "src": "343fcabe2c",
+  "en": "Huh, no..."
+ },
+ "s627:96": {
+  "src": "7e90b430bd",
+  "en": "If {c23.k21} is so kind, and cares for me..."
+ },
+ "s627:97": {
+  "src": "053c525f7c",
+  "en": "it is because I look like someone who is precious to {c23.k21}."
+ },
+ "s627:98": {
+  "src": "a3198b96df",
+  "en": "I know that it is only that--"
+ },
+ "s627:99": {
+  "src": "4f177fb2ca",
+  "en": "No, you're not."
+ },
+ "s627:100": {
+  "src": "43232d3ed4",
+  "en": "If you mean {c23.k33}, it's not like that anymore."
+ },
+ "s627:101": {
+  "src": "a9eee99b9f",
+  "en": "{c23.k32}, you're not {c23.k33}. I really do know that."
+ },
+ "s627:102": {
+  "src": "b2047ccc8b",
+  "en": "If I'm kind to you, {c23.k32}, it's... because you're {c23.k32}."
+ },
+ "s627:103": {
+  "src": "8bf1faad03",
+  "en": "It's not because you look like someone else."
+ },
+ "s627:104": {
+  "src": "de05f1abc5",
+  "en": "{c23.k21}... --Yes. I was wrong."
+ },
+ "s627:105": {
+  "src": "03ebee2476",
+  "en": "Lady {w479}, you... were kind to me, and to no one else."
+ },
+ "s627:106": {
+  "src": "cadbb91bda",
+  "en": "Your gentle voice, and your clear smile, all of it..."
+ },
+ "s627:107": {
+  "src": "eceddc26f4",
+  "en": "is for me, and for no one else. {c18}Is that not so?"
+ },
+ "s627:108": {
+  "src": "093a3b0c0e",
+  "en": "Huh..."
+ },
+ "s627:109": {
+  "src": "d4deaff40a",
+  "en": "Y-Yes..."
+ },
+ "s627:110": {
+  "src": "f6e94b492f",
+  "en": "I'd never be appalled at you, {c23.k32}."
+ },
+ "s627:111": {
+  "src": "a504da71ca",
+  "en": "Then that I am happy to have this time with you, Lady {w479}..."
+ },
+ "s627:112": {
+  "src": "1562291d03",
+  "en": "will you forgive me for that, too?"
+ },
+ "s627:113": {
+  "src": "5403f4ffc6",
+  "en": "Yeah, because I'm happy, too."
+ },
+ "s627:114": {
+  "src": "21f2edb00a",
+  "en": "{c23.k21}, you trouble me. When you say something so lovely..."
+ },
+ "s627:115": {
+  "src": "35e1b27415",
+  "en": "{c18}You are innocent... and cruel."
+ },
+ "s627:116": {
+  "src": "baa888d0c0",
+  "en": "So I may hurt you again."
+ },
+ "s627:117": {
+  "src": "afe4b4b26f",
+  "en": "I do not mind. If it is a wound that you give me, even the pain is sweet to me."
+ },
+ "s627:118": {
+  "src": "ab1647bd69",
+  "en": "Your feelings run deeper than anyone's... You do not have to try to forget."
+ },
+ "s627:119": {
+  "src": "9d3853f113",
+  "en": "Only, please, will you not forgive me one sin?"
+ },
+ "s627:120": {
+  "src": "eedbf3fb25",
+  "en": "The sin of envying... of being jealous of the one who lives in your heart."
+ },
+ "s627:121": {
+  "src": "9bb95c037b",
+  "en": "That... isn't a sin, I'm sure."
+ },
+ "s627:122": {
+  "src": "bca4878ccf",
+  "en": "I am happy. Your kind heart is so warm..."
+ },
+ "s627:123": {
+  "src": "27bedaa779",
+  "en": "{c23.k21}... This warm thing that fills my breast... Is this what happiness is, I wonder?"
+ },
+ "s627:124": {
+  "src": "74ed2821b8",
+  "en": "{c18}This heart, which fills the emptiness in me..."
+ },
+ "s627:125": {
+  "src": "6b899e87ca",
+  "en": "--Ngh..."
+ },
+ "s627:126": {
+  "src": "267cc621c9",
+  "en": "{c23.k32}? What's wrong?"
+ },
+ "s627:127": {
+  "src": "091a33c269",
+  "en": "{c18}Ngh...! Ugh... Do I... see it... again...?"
+ },
+ "s627:128": {
+  "src": "ac67a4bccd",
+  "en": "{c19}{c36}(I see it... my...)"
+ },
+ "s627:129": {
+  "src": "56f5b33520",
+  "en": "...Ngh, what's this? My head... hurts, too..."
+ },
+ "s627:131": {
+  "src": "896375a2d4",
+  "en": "--My Lady of the Sixteenth Night."
+ },
+ "s627:132": {
+  "src": "868dd443b2",
+  "en": "You are..."
+ },
+ "s627:134": {
+  "src": "e080a29349",
+  "en": "Do forget. --Everything."
+ },
+ "s627:135": {
+  "src": "708969fc84",
+  "en": "Until the curse sprouts at last, you need only lose everything, and forget."
+ },
+ "s627:136": {
+  "src": "c4e8107e25",
+  "en": "--...{w570}? Are you all right? Hold on!"
+ },
+ "s627:137": {
+  "src": "17f953c0f8",
+  "en": "{c18}Lady... {w479}... I... I must..."
+ },
+ "s627:138": {
+  "src": "ee8155b99c",
+  "en": "forget... I must forget... everything..."
+ },
+ "s627:139": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s627:140": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s627:141": {
+  "src": "4d7ec3fdbb",
+  "en": "{c19}...I... see. I am... the last one that remains..."
+ },
+ "s627:142": {
+  "src": "626db82c98",
+  "en": "{c23.k32}, are you okay? Does it hurt anywhere?"
+ },
+ "s627:143": {
+  "src": "839d538387",
+  "en": "{c18}No. I am... all right."
+ },
+ "s627:144": {
+  "src": "c78414d795",
+  "en": "--Ngh, {c23.k21}, are you unhurt?"
+ },
+ "s627:145": {
+  "src": "d71f1009d7",
+  "en": "Yeah, I'm--"
+ },
+ "s627:146": {
+  "src": "5087a09125",
+  "en": "I think I'm all right now."
+ },
+ "s627:147": {
+  "src": "5be3b87f6b",
+  "en": "Then... I am glad."
+ },
+ "s627:148": {
+  "src": "19ace409c1",
+  "en": "{c23.k32}?"
+ },
+ "s627:149": {
+  "src": "1360ffcae9",
+  "en": "{c23.k21}, please go back to {w530}."
+ },
+ "s627:150": {
+  "src": "a4506cbb2d",
+  "en": "There will be battle tomorrow. You must not harm your health."
+ },
+ "s627:151": {
+  "src": "1dd334404a",
+  "en": "Yeah, all right. Will you come with me, too, {c23.k32}?"
+ },
+ "s627:152": {
+  "src": "334804d305",
+  "en": "Maybe you should have {c23.k25} take a look at you..."
+ },
+ "s627:153": {
+  "src": "c1738b0d5a",
+  "en": "I... I am very sorry. I cannot go with {c23.k21}."
+ },
+ "s627:154": {
+  "src": "4b9bd5783a",
+  "en": "{c23.k32}..."
+ },
+ "s627:155": {
+  "src": "2de62a0153",
+  "en": "Please go back by yourself."
+ },
+ "s627:156": {
+  "src": "ed7b47f1ad",
+  "en": "Today, I cannot... take you home."
+ },
+ "s627:157": {
+  "src": "980362c592",
+  "en": "{c23.k32}, are you... all right?"
+ },
+ "s627:158": {
+  "src": "f09ec56036",
+  "en": "Yes. Please do not worry about me."
+ },
+ "s627:159": {
+  "src": "7a23503f9e",
+  "en": "Tomorrow, the war with Kamakura will surely begin."
+ },
+ "s627:160": {
+  "src": "6986d82571",
+  "en": "Then I will join {c23.k21}'s ranks, too."
+ },
+ "s627:161": {
+  "src": "4b9bd5783a",
+  "en": "{c23.k32}..."
+ },
+ "s627:162": {
+  "src": "81540fb695",
+  "en": "...It looks like the {w47} army's finally on the move."
+ },
+ "s627:163": {
+  "src": "dbc32a23fa",
+  "en": "They're closing in on {w537} from the {w538}, huh? By the book, so far."
+ },
+ "s627:164": {
+  "src": "7e951799f0",
+  "en": "We're going out as reinforcements, too. Move out!"
+ },
+ "s627:165": {
+  "src": "cc8e42e779",
+  "en": "Wait, {c23.k32} isn't here yet."
+ },
+ "s627:166": {
+  "src": "7cc382059a",
+  "en": "Every moment counts now. I'm sorry, but we can't afford to wait for him."
+ },
+ "s627:167": {
+  "src": "66ae11e5dd",
+  "en": "No..."
+ },
+ "s627:168": {
+  "src": "cf74082a8f",
+  "en": "({c23.k32}, what's wrong? Did something happen to you after that?)"
+ },
+ "s627:169": {
+  "src": "1a42080c38",
+  "en": "Do not hesitate. Now is the time to move."
+ },
+ "s627:170": {
+  "src": "f0f458ff37",
+  "en": "If your bond with {c23.k32} is a sure one, you will be able to join him on the battlefield."
+ },
+ "s627:171": {
+  "src": "8d471da619",
+  "en": "Yes... {c23.k29}."
+ },
+ "s627:172": {
+  "src": "f7fdd30dfb",
+  "en": "Let's go to {w537} now. We have to fight the {w47} forces there..."
+ }
+}

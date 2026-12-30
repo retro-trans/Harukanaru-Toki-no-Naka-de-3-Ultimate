@@ -1,0 +1,810 @@
+{
+ "s255:0": {
+  "src": "1d9fe4551c",
+  "en": "I wonder what they do. I'd like to see it."
+ },
+ "s255:1": {
+  "src": "8272493563",
+  "en": "Oh, well. I'll take the day off today."
+ },
+ "s255:2": {
+  "src": "c2859093d3",
+  "en": "I have to work hard, too. I'll ask {c23.k29} to train me."
+ },
+ "s255:3": {
+  "src": "cb4c775b8f",
+  "en": "I might be in the way, but is that all right?"
+ },
+ "s255:4": {
+  "src": "ae4e203ee2",
+  "en": "(But I can't really say that I'll go, the way things are.)"
+ },
+ "s255:5": {
+  "src": "7e1153fc71",
+  "en": "{c23.k28}, what should we do?"
+ },
+ "s255:6": {
+  "src": "b5f78f766a",
+  "en": "Yeah, that sounds fun. I'd like to go."
+ },
+ "s255:7": {
+  "src": "52b3710a16",
+  "en": "Then I'm all right, too."
+ },
+ "s255:8": {
+  "src": "1d4c6075e0",
+  "en": "Is it all right if I go?"
+ },
+ "s255:9": {
+  "src": "915b4d49c1",
+  "en": "I'm not that amazing."
+ },
+ "s255:10": {
+  "src": "a3fc02127f",
+  "en": "Thank you. I'll be counting on you."
+ },
+ "s255:11": {
+  "src": "6cc70e1ec7",
+  "en": "Oh, no! You don't have to risk your life."
+ },
+ "s255:12": {
+  "src": "14f13b8feb",
+  "en": "You can't. Don't say that you'll risk your life so easily."
+ },
+ "s255:13": {
+  "src": "ca5441e3c5",
+  "en": "What nice weather... The breeze is cool, too..."
+ },
+ "s255:14": {
+  "src": "98da3493a1",
+  "en": "{c23.k21}? Is something the matter? You are lying down in a place like that..."
+ },
+ "s255:15": {
+  "src": "566b09bd06",
+  "en": "Oh, {c23.k28}?!"
+ },
+ "s255:16": {
+  "src": "3dad49beca",
+  "en": "No, it's nothing! The breeze just felt so good..."
+ },
+ "s255:17": {
+  "src": "0832dce5ac",
+  "en": "I see. No, if you are not feeling unwell, that is fine."
+ },
+ "s255:18": {
+  "src": "e831fc5829",
+  "en": "...Is it because we are up on a mountain? The breeze is pleasant indeed."
+ },
+ "s255:19": {
+  "src": "c183eb0068",
+  "en": "Come to think of it, {c23.k28}, did you go out somewhere?"
+ },
+ "s255:20": {
+  "src": "79db73eb3e",
+  "en": "Yes. I went down to the town of {w528}."
+ },
+ "s255:21": {
+  "src": "09f1e87625",
+  "en": "The head of my staff had come loose, so I had {c23.k32} take me to a smith."
+ },
+ "s255:22": {
+  "src": "deae506c7d",
+  "en": "You were with {c23.k32}? Huh? But where is {c23.k32}?"
+ },
+ "s255:23": {
+  "src": "7e75ab7cd1",
+  "en": "He said that he was going to {w536}."
+ },
+ "s255:24": {
+  "src": "f523340d0c",
+  "en": "{w536}... That's across the river, isn't it?"
+ },
+ "s255:25": {
+  "src": "50a1e84c78",
+  "en": "Yes. Even in {w528}, it is a place where the fields spread wide."
+ },
+ "s255:26": {
+  "src": "a8bb7544e5",
+  "en": "I hear that the warriors of {w528} train there in horsemanship, among other things."
+ },
+ "s255:27": {
+  "src": "1cbdf3425d",
+  "en": "{c23.k32} must have gone for the same reason."
+ },
+ "s255:28": {
+  "src": "15678ec314",
+  "en": "I see. So they're training to be ready for war, after all."
+ },
+ "s255:29": {
+  "src": "eaf2ffc439",
+  "en": "Yes. You have been using your power to cleanse curses, {c23.k21}."
+ },
+ "s255:30": {
+  "src": "19eb5740b2",
+  "en": "You need to rest your body, too."
+ },
+ "s255:31": {
+  "src": "d54b51ef1e",
+  "en": "Mmm... It feels like my first Sunday in ages."
+ },
+ "s255:32": {
+  "src": "7d83cd9fd7",
+  "en": "I see. You work hard, {c23.k21}."
+ },
+ "s255:33": {
+  "src": "2c67a822dc",
+  "en": "Since we're at it, why don't you ask him with me, {c23.k28}?"
+ },
+ "s255:34": {
+  "src": "da6e8d8499",
+  "en": "Me?"
+ },
+ "s255:35": {
+  "src": "a679891f28",
+  "en": "Yes. {c23.k29} doesn't only teach me how to use a sword, but all kinds of things."
+ },
+ "s255:36": {
+  "src": "758905bb98",
+  "en": "Yes, let us."
+ },
+ "s255:37": {
+  "src": "c45a5f7786",
+  "en": "To {w536}?"
+ },
+ "s255:38": {
+  "src": "62be1828d8",
+  "en": "But... {c23.k21}, if you are going out, you had best take one of the {w480} with you."
+ },
+ "s255:39": {
+  "src": "affc47989a",
+  "en": "Nothing must happen to you, {c23.k21}."
+ },
+ "s255:40": {
+  "src": "69853d5e7a",
+  "en": "{c23.k28}, won't you come with me?"
+ },
+ "s255:41": {
+  "src": "da6e8d8499",
+  "en": "Me?"
+ },
+ "s255:42": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s255:43": {
+  "src": "6fea3ad6c3",
+  "en": "...You are right. Very well. Let us go, {c23.k21}."
+ },
+ "s255:44": {
+  "src": "edff0b5f0d",
+  "en": "You're right. It really is wide."
+ },
+ "s255:45": {
+  "src": "8f97f630f7",
+  "en": "...? But what is that crowd...?"
+ },
+ "s255:46": {
+  "src": "2a63f5e1d4",
+  "en": "Over here, over here!"
+ },
+ "s255:47": {
+  "src": "2be63a1753",
+  "en": "Heehee, I can't wait."
+ },
+ "s255:48": {
+  "src": "0a080b28fb",
+  "en": "They're all women. They are training here, aren't they?"
+ },
+ "s255:49": {
+  "src": "865e584f5b",
+  "en": "Haah!"
+ },
+ "s255:50": {
+  "src": "5a5530ed4e",
+  "en": "Teyaaaah!"
+ },
+ "s255:51": {
+  "src": "63ecdc5768",
+  "en": "Kyaaah, he's wonderful..."
+ },
+ "s255:52": {
+  "src": "6766e7f93d",
+  "en": "Um, excuse me."
+ },
+ "s255:53": {
+  "src": "c17f3997e6",
+  "en": "What is it? It's just getting to the good part! Oh!"
+ },
+ "s255:54": {
+  "src": "4abd11a6e2",
+  "en": "Hah!"
+ },
+ "s255:55": {
+  "src": "a58052a4fb",
+  "en": "Teyaah!"
+ },
+ "s255:56": {
+  "src": "868742b41e",
+  "en": "Huh? Is that {c23.k32} over there?"
+ },
+ "s255:57": {
+  "src": "1358333ae5",
+  "en": "That's right! You came to see him, too, didn't you?"
+ },
+ "s255:58": {
+  "src": "c2ffb1b905",
+  "en": "(Grrr! Me, too! I'll show them what I can do!)"
+ },
+ "s255:59": {
+  "src": "c960595be6",
+  "en": "Take that, and that, and that!!"
+ },
+ "s255:60": {
+  "src": "c605311de7",
+  "en": "What?!"
+ },
+ "s255:61": {
+  "src": "cd86f38de1",
+  "en": "Haaah!"
+ },
+ "s255:62": {
+  "src": "017c4f0d0b",
+  "en": "Kyaaah! He's wonderful!"
+ },
+ "s255:63": {
+  "src": "e899eed7da",
+  "en": "Kyaaaah! Did you see that? Did you see it, too?!"
+ },
+ "s255:64": {
+  "src": "eef30d3fcf",
+  "en": "Y-Yes."
+ },
+ "s255:65": {
+  "src": "2265dd6396",
+  "en": "(Ow, ow, ow... Girls are so strong at times like this.)"
+ },
+ "s255:66": {
+  "src": "3190a4c3a6",
+  "en": "Splendid. As I would expect, his skill has not faded."
+ },
+ "s255:67": {
+  "src": "a31e2f8107",
+  "en": "Huh?"
+ },
+ "s255:68": {
+  "src": "c1ac3f156b",
+  "en": "No... When I watch him like this, {c23.k32}'s way of fighting seems unlike any other."
+ },
+ "s255:69": {
+  "src": "45d9821b45",
+  "en": "You're right. He doesn't move like the other people from {w395}."
+ },
+ "s255:70": {
+  "src": "a3dfe30e81",
+  "en": "I wonder if it's a different school of swordsmanship..."
+ },
+ "s255:71": {
+  "src": "8309fe85ae",
+  "en": "What are you talking about? He's completely different!"
+ },
+ "s255:72": {
+  "src": "1d3ccc7865",
+  "en": "Would you call it courtly?"
+ },
+ "s255:73": {
+  "src": "03acbc23b8",
+  "en": "Out here in the country, there was hardly anyone like him."
+ },
+ "s255:74": {
+  "src": "c1564be304",
+  "en": "That's true..."
+ },
+ "s255:75": {
+  "src": "ce33047bfc",
+  "en": "(And he seems more alive than usual.)"
+ },
+ "s255:76": {
+  "src": "7f01e3018c",
+  "en": "(He looks so gentle, but I guess {w693} is a warrior, too, after all.)"
+ },
+ "s255:77": {
+  "src": "189bf742a2",
+  "en": "He likes... to fight?"
+ },
+ "s255:78": {
+  "src": "5a40519b03",
+  "en": "You're going to... amuse me, aren't you...?"
+ },
+ "s255:79": {
+  "src": "d48ba88f8c",
+  "en": "No, that's not it... It can't be. There's no way that it could be."
+ },
+ "s255:80": {
+  "src": "4398eb4739",
+  "en": "Lord Yasuhira brought him to {w528} just a little while ago. Everyone's been talking about him lately."
+ },
+ "s255:81": {
+  "src": "5d2ab8e6ac",
+  "en": "A little while ago..."
+ },
+ "s255:82": {
+  "src": "000063c4ff",
+  "en": "Well, I've been a fan of his ever since he got here."
+ },
+ "s255:83": {
+  "src": "9eed860159",
+  "en": "Honestly! It doesn't matter how long you've liked him, does it?"
+ },
+ "s255:84": {
+  "src": "85b178dfed",
+  "en": "That will be all! Everyone, take a rest."
+ },
+ "s255:85": {
+  "src": "882395686e",
+  "en": "Thank you very much."
+ },
+ "s255:86": {
+  "src": "19f9a69439",
+  "en": "...Oh..."
+ },
+ "s255:87": {
+  "src": "7ab945e17e",
+  "en": "Huh? Oh, no, what should I do? He's coming this way!"
+ },
+ "s255:88": {
+  "src": "dfda06c75b",
+  "en": "H-H-Hello..."
+ },
+ "s255:89": {
+  "src": "0569735848",
+  "en": "Hello."
+ },
+ "s255:90": {
+  "src": "0f61da89a3",
+  "en": "Aaah... I could cry..."
+ },
+ "s255:91": {
+  "src": "95e293e1c7",
+  "en": "{c23.k21}, I never thought that you would come here... Is there something that you need of me?"
+ },
+ "s255:92": {
+  "src": "a329f71826",
+  "en": "\"Priestess\"...? Who are you...?"
+ },
+ "s255:93": {
+  "src": "1d35a61f86",
+  "en": "Huh? No, it's not really that I need anything."
+ },
+ "s255:94": {
+  "src": "c54e15c4e5",
+  "en": "{c23.k28} told me that you were here... so I just... came to see you."
+ },
+ "s255:95": {
+  "src": "a193d97be3",
+  "en": "Is that so?"
+ },
+ "s255:96": {
+  "src": "5986840396",
+  "en": "Psst, psst, psst..."
+ },
+ "s255:97": {
+  "src": "5986840396",
+  "en": "Psst, psst, psst..."
+ },
+ "s255:98": {
+  "src": "c83ad5d451",
+  "en": "(Uh-oh, what should I do...?)"
+ },
+ "s255:99": {
+  "src": "9e9d1a830e",
+  "en": "{c23.k21}, I was thinking of going for a short ride now."
+ },
+ "s255:100": {
+  "src": "dd804d7dd9",
+  "en": "If you like, {c23.k21}, would you and {c23.k28} care to join me?"
+ },
+ "s255:101": {
+  "src": "06fe584c52",
+  "en": "You mean riding a horse across this field?"
+ },
+ "s255:102": {
+  "src": "7a97a1b69e",
+  "en": "{c23.k21}. There is no need for you to be so considerate."
+ },
+ "s255:103": {
+  "src": "6fb50bc1d2",
+  "en": "I have no duty more important than to accompany you, {c23.k21}."
+ },
+ "s255:104": {
+  "src": "e1eda6d8ee",
+  "en": "It's all right. Sorry to bother you."
+ },
+ "s255:105": {
+  "src": "4c0b1d2eb0",
+  "en": "I only wanted to see how you train, so I'll go home."
+ },
+ "s255:106": {
+  "src": "6d89cbb1c1",
+  "en": "Then I will see you home."
+ },
+ "s255:107": {
+  "src": "b26d699538",
+  "en": "Oh, that's all right, too! I can get home by myself. Let's go, {c23.k28}."
+ },
+ "s255:108": {
+  "src": "2a13d20db4",
+  "en": "Huh? Y-Yes..."
+ },
+ "s255:109": {
+  "src": "53be14a82a",
+  "en": "No... I do not need to go."
+ },
+ "s255:110": {
+  "src": "7d57ee2225",
+  "en": "{c18}The horses are afraid of me."
+ },
+ "s255:111": {
+  "src": "a868f93ae4",
+  "en": "You will not go very far, will you? I will wait here."
+ },
+ "s255:112": {
+  "src": "37f7582c7c",
+  "en": "So {c23.k28} isn't going..."
+ },
+ "s255:113": {
+  "src": "135b5ee96c",
+  "en": "Certainly. Then I will take you as far as {w530}."
+ },
+ "s255:114": {
+  "src": "a1d6b282f6",
+  "en": "Huh? But is that all right?"
+ },
+ "s255:115": {
+  "src": "d934e91541",
+  "en": "Yes. It is my duty to protect you, {c23.k21}."
+ },
+ "s255:116": {
+  "src": "4b19997ebe",
+  "en": "Yes. {c23.k32}, please take good care of the {w479}."
+ },
+ "s255:117": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s255:118": {
+  "src": "617ce9fbdc",
+  "en": "The breeze is pleasant today, so I believe that you will enjoy being on horseback, too."
+ },
+ "s255:119": {
+  "src": "7196d0caee",
+  "en": "I am sorry, but may I wait here?"
+ },
+ "s255:120": {
+  "src": "405b56ce81",
+  "en": "Huh? You're not coming?"
+ },
+ "s255:121": {
+  "src": "bee1378b4b",
+  "en": "No."
+ },
+ "s255:122": {
+  "src": "88e4375630",
+  "en": "It seems that the horses are afraid of me."
+ },
+ "s255:123": {
+  "src": "2c59b78e98",
+  "en": "I do not suppose that you will go very far."
+ },
+ "s255:124": {
+  "src": "debc68f325",
+  "en": "And there is something... that I want to think about alone for a while."
+ },
+ "s255:125": {
+  "src": "9bc1c0b683",
+  "en": "Do not mind me. Please go."
+ },
+ "s255:126": {
+  "src": "6a3f584483",
+  "en": "{c23.k21}, please take my hand."
+ },
+ "s255:127": {
+  "src": "d678b6dae2",
+  "en": "Thank you."
+ },
+ "s255:128": {
+  "src": "42d4828971",
+  "en": "Are you giving the horse some water?"
+ },
+ "s255:129": {
+  "src": "cbb85f1a78",
+  "en": "Yes. It has been running, so it must be thirsty."
+ },
+ "s255:130": {
+  "src": "8316c72c80",
+  "en": "You are quite used to horses, {c23.k21}."
+ },
+ "s255:131": {
+  "src": "783e7ea613",
+  "en": "Yeah, I've been to all kinds of places. It'd be a problem if I couldn't ride."
+ },
+ "s255:132": {
+  "src": "d70b16a306",
+  "en": "I'm thirsty, too. Um..."
+ },
+ "s255:133": {
+  "src": "40671078db",
+  "en": "Please wait. Do you mean to drink the water of the river?"
+ },
+ "s255:134": {
+  "src": "ee04edf6e7",
+  "en": "Huh? Yeah."
+ },
+ "s255:135": {
+  "src": "516644719a",
+  "en": "The river water may not be good for you."
+ },
+ "s255:136": {
+  "src": "13fe223053",
+  "en": "I have a flask. Please drink this water."
+ },
+ "s255:137": {
+  "src": "deb2febcfc",
+  "en": "Huh? Th... Thank you."
+ },
+ "s255:138": {
+  "src": "54927d50e0",
+  "en": "(I think it'd be fine, with a river this clean...)"
+ },
+ "s255:139": {
+  "src": "6e0dc9eb7a",
+  "en": "(On the battlefield, there are times when we have to drink much worse.)"
+ },
+ "s255:140": {
+  "src": "9b3c860a9a",
+  "en": "Is something the matter?"
+ },
+ "s255:141": {
+  "src": "6ecbe00d88",
+  "en": "No, it's nothing. Thank you."
+ },
+ "s255:142": {
+  "src": "cc0cae1319",
+  "en": "Mm. It's good."
+ },
+ "s255:143": {
+  "src": "049250ceea",
+  "en": "--Hey, I drank it, but what about you, {c23.k32}?"
+ },
+ "s255:144": {
+  "src": "a854124bf5",
+  "en": "Let me see... Then I will have some, too."
+ },
+ "s255:145": {
+  "src": "bae55adca4",
+  "en": "Huh?"
+ },
+ "s255:146": {
+  "src": "cc433341c0",
+  "en": "{c18}...Phew..."
+ },
+ "s255:147": {
+  "src": "bca77e7155",
+  "en": "Oh..."
+ },
+ "s255:148": {
+  "src": "49dcfc9561",
+  "en": "(Th-This is... that thing, isn't it? An indirect...)"
+ },
+ "s255:149": {
+  "src": "3638b6cbd0",
+  "en": "{c19}Hm? What is it?"
+ },
+ "s255:150": {
+  "src": "00bb85da79",
+  "en": "N-No. It's nothing."
+ },
+ "s255:151": {
+  "src": "cf1331c7ba",
+  "en": "Oh, I was still drinking that. Did you drink it?"
+ },
+ "s255:152": {
+  "src": "8936d6b5d7",
+  "en": "Heh... Don't get so worked up. Here... I'll give you back the rest."
+ },
+ "s255:153": {
+  "src": "e5e82b748c",
+  "en": "I only enjoyed the taste... of your lips."
+ },
+ "s255:154": {
+  "src": "f37528301f",
+  "en": "Geez, that's not it. Apologize a little."
+ },
+ "s255:155": {
+  "src": "ded81ebaff",
+  "en": "({c23.k33}...?)"
+ },
+ "s255:156": {
+  "src": "7af6cfbb07",
+  "en": "(I wonder if it's normal for people in this world.)"
+ },
+ "s255:157": {
+  "src": "66577d42dd",
+  "en": "Shall we go back soon?"
+ },
+ "s255:158": {
+  "src": "7364a0205a",
+  "en": "Yeah, you're right. I interrupted your training, so we should go back."
+ },
+ "s255:159": {
+  "src": "3a58338cbf",
+  "en": "{c23.k21}, I have been ordered to look after you, {c23.k21}."
+ },
+ "s255:160": {
+  "src": "ff986e21e4",
+  "en": "You need not be so considerate of me."
+ },
+ "s255:161": {
+  "src": "97322fd13d",
+  "en": "To serve you is the precious duty that I have been given, {c23.k21}."
+ },
+ "s255:162": {
+  "src": "4e81640b88",
+  "en": "Shirogane..."
+ },
+ "s255:163": {
+  "src": "d81827ad0f",
+  "en": "Unlike the {w480}, I have no proof of any special bond with you, {c23.k21}..."
+ },
+ "s255:164": {
+  "src": "8cf2c09024",
+  "en": "but it is my duty to see to it that you want for nothing in {w528}, {c23.k21}."
+ },
+ "s255:165": {
+  "src": "a793a385f2",
+  "en": "I am yours now, {c23.k21}."
+ },
+ "s255:166": {
+  "src": "5ebaf7c324",
+  "en": "Please, use me as you like."
+ },
+ "s255:167": {
+  "src": "6947beb8b6",
+  "en": "I will carry out my duty to protect you, {c23.k21}, even at the cost of my life."
+ },
+ "s255:168": {
+  "src": "b9e9cf81a2",
+  "en": "Risk your life? Are you serious?"
+ },
+ "s255:169": {
+  "src": "02952525e3",
+  "en": "No, {c23.k21}, there is no one as noble as you."
+ },
+ "s255:170": {
+  "src": "588256be9d",
+  "en": "With your pure hands, you cleanse all things, and keep the world pure."
+ },
+ "s255:171": {
+  "src": "2cda414088",
+  "en": "I have been ordered not to be rude to you, because you are so important."
+ },
+ "s255:172": {
+  "src": "f1dbf3de9f",
+  "en": "O-Oh..."
+ },
+ "s255:173": {
+  "src": "fadce3d771",
+  "en": "Did I say something mistaken?"
+ },
+ "s255:174": {
+  "src": "bdb3ee1c3e",
+  "en": "Not mistaken, but... it's embarrassing."
+ },
+ "s255:175": {
+  "src": "c542f0cdf8",
+  "en": "Is that so? This is only my own opinion, but..."
+ },
+ "s255:176": {
+  "src": "19872afe9f",
+  "en": "you are not only pure. There is a very sweet side to you, too."
+ },
+ "s255:177": {
+  "src": "17ff4c4cf0",
+  "en": "It might come to a fight with {w47}, too..."
+ },
+ "s255:178": {
+  "src": "bbbfbf749b",
+  "en": "If it does, please help me."
+ },
+ "s255:179": {
+  "src": "fe49a8de7a",
+  "en": "Yes. If my arms can be of use to you, nothing could make me happier."
+ },
+ "s255:180": {
+  "src": "6a77772c51",
+  "en": "I'll protect myself."
+ },
+ "s255:181": {
+  "src": "d78e8d469b",
+  "en": "I don't want anyone... to disappear like that anymore."
+ },
+ "s255:182": {
+  "src": "8770cb1567",
+  "en": "I'm going to survive, too, so don't say that you'll risk your life."
+ },
+ "s255:183": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s255:184": {
+  "src": "b097c29d80",
+  "en": "In this world as it is now, things like that really do happen."
+ },
+ "s255:185": {
+  "src": "ebc15697f2",
+  "en": "So don't start out thinking that you'll give up your life."
+ },
+ "s255:186": {
+  "src": "074fc6a78e",
+  "en": "If you're going to protect me, fight like you mean to survive."
+ },
+ "s255:187": {
+  "src": "064521d929",
+  "en": "Yes. ...I am sorry."
+ },
+ "s255:188": {
+  "src": "f87d48704a",
+  "en": "...? This is..."
+ },
+ "s255:189": {
+  "src": "6b13f9bdaa",
+  "en": "What's wrong?"
+ },
+ "s255:191": {
+  "src": "0de12e99fc",
+  "en": "Aah... It is burning... All of it..."
+ },
+ "s255:192": {
+  "src": "3934baa847",
+  "en": "{c23.k32}? Hey, what's wrong?"
+ },
+ "s255:193": {
+  "src": "23c431a024",
+  "en": "No... it is nothing."
+ },
+ "s255:194": {
+  "src": "1a9a356147",
+  "en": "{c36}(What was... that? A vision? Or... am I...?)"
+ },
+ "s255:195": {
+  "src": "84fea7079e",
+  "en": "{c23.k32}?"
+ },
+ "s255:196": {
+  "src": "85f974f318",
+  "en": "...We are keeping {c23.k28} waiting."
+ },
+ "s255:197": {
+  "src": "bc3fc88f42",
+  "en": "I will ride a little faster, so please hold on."
+ },
+ "s255:198": {
+  "src": "94693aca94",
+  "en": "Then, {w479}, thank you for joining me today."
+ },
+ "s255:199": {
+  "src": "aa354449dd",
+  "en": "I will come here again tomorrow."
+ },
+ "s255:200": {
+  "src": "6f32cbfdd5",
+  "en": "Okay. Thank you for bringing me back."
+ },
+ "s255:201": {
+  "src": "a19b9440da",
+  "en": "Then... good night."
+ },
+ "s255:202": {
+  "src": "4b9bd5783a",
+  "en": "{c23.k32}..."
+ }
+}

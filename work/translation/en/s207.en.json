@@ -1,0 +1,470 @@
+{
+ "s207:0": {
+  "src": "12a7a9a7a2",
+  "en": "Okay. It's a promise."
+ },
+ "s207:1": {
+  "src": "0af4db8801",
+  "en": "I can tell when you're lying, {c23.k27}."
+ },
+ "s207:2": {
+  "src": "6e5913f46b",
+  "en": "Phew. We've finally gotten away to {w126}."
+ },
+ "s207:3": {
+  "src": "e9a5ac4e7b",
+  "en": "But what do we do now?"
+ },
+ "s207:4": {
+  "src": "13e4f5c433",
+  "en": "You know what I think? I think we have to give up this battle."
+ },
+ "s207:5": {
+  "src": "76e0bb18fb",
+  "en": "Give it up? What do you mean?"
+ },
+ "s207:6": {
+  "src": "521f34ff9a",
+  "en": "I mean that we've got no choice but to fall back."
+ },
+ "s207:7": {
+  "src": "f23666036f",
+  "en": "The {w244} are on a roll now, right?"
+ },
+ "s207:8": {
+  "src": "a745bd54fe",
+  "en": "Even if we could regroup the army--"
+ },
+ "s207:9": {
+  "src": "a3a018c933",
+  "en": "if we fight like this, our chances of winning are less than even."
+ },
+ "s207:10": {
+  "src": "4101f8d49d",
+  "en": "I think it'd be best to pull out for now, and start over."
+ },
+ "s207:11": {
+  "src": "fe0de9e099",
+  "en": "Nonsense! If we did something that shameful, the {w244} would really be on a roll!"
+ },
+ "s207:12": {
+  "src": "81a3ba80ea",
+  "en": "B-But, you know..."
+ },
+ "s207:13": {
+  "src": "d7c302d1a2",
+  "en": "it's better than having the {w245} wiped out here."
+ },
+ "s207:14": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s207:15": {
+  "src": "c448e2e599",
+  "en": "I don't seem to be calm enough right now."
+ },
+ "s207:16": {
+  "src": "036de957c6",
+  "en": "I leave the decision to you, {c23.k27}."
+ },
+ "s207:17": {
+  "src": "2d493a2188",
+  "en": "Luckily, my ships have reverse oars on them."
+ },
+ "s207:18": {
+  "src": "119bcd8fbf",
+  "en": "With these ships, it shouldn't take long to pull out of here."
+ },
+ "s207:19": {
+  "src": "dd35098540",
+  "en": "Come on, get on board, quick."
+ },
+ "s207:20": {
+  "src": "773dd464c0",
+  "en": "Everyone's on board, aren't they?"
+ },
+ "s207:21": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s207:22": {
+  "src": "817ea6e54f",
+  "en": "Please don't be so downcast."
+ },
+ "s207:23": {
+  "src": "d1d083cc22",
+  "en": "There will be another chance to attack {w54}. As long as we're alive."
+ },
+ "s207:24": {
+  "src": "52140e5234",
+  "en": "Um... Have you seen {c23.k27}?"
+ },
+ "s207:25": {
+  "src": "8f080ab501",
+  "en": "No, wasn't he with you?"
+ },
+ "s207:26": {
+  "src": "4d1b12c114",
+  "en": "{c23.k21}, he doesn't seem to be on the other ships, either."
+ },
+ "s207:27": {
+  "src": "8e0355d7cf",
+  "en": "Where on earth did he go...?"
+ },
+ "s207:28": {
+  "src": "7331935609",
+  "en": "...It is a {w244} pursuit force. They are almost upon us."
+ },
+ "s207:29": {
+  "src": "d34ac1f533",
+  "en": "Ngh..."
+ },
+ "s207:30": {
+  "src": "70b83998d4",
+  "en": "Put out the ships! Once we're offshore, they can't come after us."
+ },
+ "s207:31": {
+  "src": "5dada969a8",
+  "en": "...The enemy is fast. They will catch up."
+ },
+ "s207:32": {
+  "src": "9c0f18276b",
+  "en": "The {w245} whelps are running away!"
+ },
+ "s207:33": {
+  "src": "b3570c10be",
+  "en": "Let us teach them a painful lesson, so that they never think to attack {w54} again."
+ },
+ "s207:34": {
+  "src": "0eccd2d191",
+  "en": "Aaaaagh!!"
+ },
+ "s207:35": {
+  "src": "85733b3140",
+  "en": "Senpai! Get behind me."
+ },
+ "s207:36": {
+  "src": "279cd9aea2",
+  "en": "(So many arrows...)"
+ },
+ "s207:37": {
+  "src": "0d45aa2dd3",
+  "en": "(If those enemies attack us... I'm sure we won't make it!)"
+ },
+ "s207:38": {
+  "src": "440120f836",
+  "en": "It's useless to fight back!"
+ },
+ "s207:39": {
+  "src": "4a42356d5b",
+  "en": "Just think about getting the ships offshore!"
+ },
+ "s207:40": {
+  "src": "8a363745de",
+  "en": "(All we can do now is run...)"
+ },
+ "s207:41": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s207:42": {
+  "src": "bf0aa8512a",
+  "en": "{c23.k27} isn't on board!"
+ },
+ "s207:43": {
+  "src": "95ee54cb95",
+  "en": "No, Senpai! It's dangerous at the side of the ship!!"
+ },
+ "s207:44": {
+  "src": "15829d4e15",
+  "en": "But... But {c23.k27} is...!"
+ },
+ "s207:45": {
+  "src": "b4a84e55dd",
+  "en": "Hmph... Thrown into confusion by a few arrows. The {w396}s are a spineless lot, too."
+ },
+ "s207:46": {
+  "src": "64e373c483",
+  "en": "They put up no fight at all. After them! The ships--"
+ },
+ "s207:47": {
+  "src": "bcb4802595",
+  "en": "Lord Tadanori! A lone {w245} warrior is charging at us!"
+ },
+ "s207:48": {
+  "src": "8032a9aae0",
+  "en": "I am {w377}, {w296} of the {w245}. General, I'd ask you for a match."
+ },
+ "s207:49": {
+  "src": "f23a2ae02b",
+  "en": "I am {w16}, {w283}."
+ },
+ "s207:50": {
+  "src": "ec331ff877",
+  "en": "Kagetoki, you said. I like your spirit, staying behind alone. I shall be your opponent."
+ },
+ "s207:51": {
+  "src": "5f1c0d71e0",
+  "en": "The {w296} of the {w245}... Does he mean to guard the rear all alone...?"
+ },
+ "s207:52": {
+  "src": "759d097781",
+  "en": "To tell the truth, I'm no good at stuffy things like single combat."
+ },
+ "s207:53": {
+  "src": "d415587e6d",
+  "en": "But I guess this is no time... to be saying that."
+ },
+ "s207:54": {
+  "src": "67705dbe80",
+  "en": "{c23.k27}! ...Why are you on the beach...? The enemy's there..."
+ },
+ "s207:55": {
+  "src": "14fd61d418",
+  "en": "The enemy's attack has stopped. Let's put out the ships."
+ },
+ "s207:56": {
+  "src": "5ecada5c36",
+  "en": "Put out the ships...? You don't mean...!"
+ },
+ "s207:57": {
+  "src": "8f475e9187",
+  "en": "It's okay, I'll do something about things here."
+ },
+ "s207:58": {
+  "src": "bba52fdbb6",
+  "en": "All of you, make sure you get away."
+ },
+ "s207:59": {
+  "src": "392a566dab",
+  "en": "{c19}Oh, it's not that big of a loss. You'll win in the end."
+ },
+ "s207:60": {
+  "src": "d0049c677b",
+  "en": "Don't worry about me. I'll get out of here once everyone's away."
+ },
+ "s207:61": {
+  "src": "27aa4ad56c",
+  "en": "You know me, right? Running and hiding are what I'm good at."
+ },
+ "s207:62": {
+  "src": "9f202cb0be",
+  "en": "Besides, even if they catch me, I think it'll work out somehow."
+ },
+ "s207:63": {
+  "src": "8b81cf3157",
+  "en": "I was one of the {w265} to begin with, remember?"
+ },
+ "s207:64": {
+  "src": "ff7bd6cc36",
+  "en": "So... you can just go and leave me here."
+ },
+ "s207:65": {
+  "src": "0de8fc5d58",
+  "en": "Get safely away, and live..."
+ },
+ "s207:66": {
+  "src": "2520c125da",
+  "en": "({c23.k27}...)"
+ },
+ "s207:67": {
+  "src": "4f270496f7",
+  "en": "Please! Turn back!!"
+ },
+ "s207:68": {
+  "src": "9912611264",
+  "en": "We can't."
+ },
+ "s207:69": {
+  "src": "695c7470f8",
+  "en": "Why can't we?!"
+ },
+ "s207:70": {
+  "src": "7fa1c2519c",
+  "en": "{c23.k27} is still there! Over there!"
+ },
+ "s207:71": {
+  "src": "31c29cb8aa",
+  "en": "{c23.k27} has resolved to do this."
+ },
+ "s207:72": {
+  "src": "8cc519604d",
+  "en": "--Resolved?!"
+ },
+ "s207:73": {
+  "src": "e72fc715be",
+  "en": "If we turn back here, we'd be trampling on {c23.k27}'s resolve."
+ },
+ "s207:74": {
+  "src": "1d0dbeaeda",
+  "en": "That is the one thing I can't do, even if the {w479} asks it."
+ },
+ "s207:75": {
+  "src": "953431c42b",
+  "en": "...No!! I don't want that!"
+ },
+ "s207:76": {
+  "src": "7c78534af4",
+  "en": "Are you all fine with sacrificing {c23.k27}?!"
+ },
+ "s207:77": {
+  "src": "91b086d26d",
+  "en": "Do you think that any of us is fine with it?!!"
+ },
+ "s207:78": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s207:79": {
+  "src": "a15f6e22c1",
+  "en": "...Understand. Please, understand! There's... no other way..."
+ },
+ "s207:80": {
+  "src": "d63218118d",
+  "en": "The main force of the {w245} left {w126}, and was able to return safely to {w46}."
+ },
+ "s207:81": {
+  "src": "8b4c7f5976",
+  "en": "But... {c23.k27} never came back."
+ },
+ "s207:82": {
+  "src": "10f1ee86f1",
+  "en": "If {c23.k27} hadn't guarded the rear, I'm sure we could never have gotten away..."
+ },
+ "s207:83": {
+  "src": "dd88c2c153",
+  "en": "Back in {w46}, the {w245} prepared to strike back at the {w244}... and held a grand funeral to mourn {c23.k27}."
+ },
+ "s207:84": {
+  "src": "828e38b059",
+  "en": "{c23.k27} was held up as the hero who had saved the {w245} all by himself-- as the ideal warrior."
+ },
+ "s207:85": {
+  "src": "f03d56a41b",
+  "en": "After that, I left the {w245} army with {c23.k30}, and went to live in a nunnery outside {w46}."
+ },
+ "s207:86": {
+  "src": "4c7dd122b4",
+  "en": "...I think that {c23.k27} was satisfied."
+ },
+ "s207:87": {
+  "src": "f77d92b24e",
+  "en": "{c23.k27}, at the end, standing in {w126}..."
+ },
+ "s207:88": {
+  "src": "8c1b529a7e",
+  "en": "It wasn't his usual forced smile. He was truly smiling, so peacefully."
+ },
+ "s207:89": {
+  "src": "c56f4424d0",
+  "en": "He'd always felt inferior as a warrior, you know."
+ },
+ "s207:90": {
+  "src": "29d7c068f4",
+  "en": "He'd say that with bow, sword or horse, he was worse than anyone."
+ },
+ "s207:91": {
+  "src": "bccb677af8",
+  "en": "And now {c23.k27} has left a warrior's name behind him, and the {w33}s look up to him..."
+ },
+ "s207:92": {
+  "src": "7b03cb2ef2",
+  "en": "I think that {c23.k27} had no regrets."
+ },
+ "s207:93": {
+  "src": "6a7a1dfd19",
+  "en": "No, that's what I want to think."
+ },
+ "s207:94": {
+  "src": "75edbb8627",
+  "en": "{c23.k21}... I've lost someone dear to me, too."
+ },
+ "s207:95": {
+  "src": "4e737df6ff",
+  "en": "{c18}I know that it hurts, but..."
+ },
+ "s207:96": {
+  "src": "c2a7f67964",
+  "en": "you mustn't be a prisoner of your grief."
+ },
+ "s207:97": {
+  "src": "3eafd06f12",
+  "en": "(I wonder if {c23.k27} was satisfied to leave a warrior's name behind him...)"
+ },
+ "s207:98": {
+  "src": "84ee74e453",
+  "en": "(I wonder if he really had no regrets...)"
+ },
+ "s207:99": {
+  "src": "6dcbd4fbc2",
+  "en": "I... don't know. But it can't be right... for it to end like this."
+ },
+ "s207:100": {
+  "src": "a7c16bff65",
+  "en": "(Maybe I'm just being selfish, but...)"
+ },
+ "s207:101": {
+  "src": "613b088b9c",
+  "en": "(If I could do {w126} over again...)"
+ },
+ "s207:102": {
+  "src": "d73df12e71",
+  "en": "(If I could meet {c23.k27} once more, knowing that it would come to this...)"
+ },
+ "s207:103": {
+  "src": "fa28d9e661",
+  "en": "I'm sure I could stop him. I could-- save him."
+ },
+ "s207:104": {
+  "src": "e0c187c273",
+  "en": "If I could meet him once more, without forgetting this pain."
+ },
+ "s207:105": {
+  "src": "d1e8907b0f",
+  "en": "{c23.k27}. You mean to put us on the ships, and fight all by yourself, don't you?"
+ },
+ "s207:106": {
+  "src": "26c3d4f044",
+  "en": "Huh? Me, fight by myself?"
+ },
+ "s207:107": {
+  "src": "10d94d2a15",
+  "en": "Oh, come on. There's no way I'd do something that reckless."
+ },
+ "s207:108": {
+  "src": "fea5a3e489",
+  "en": "Is that true? Do you promise that you'll run away with us?"
+ },
+ "s207:109": {
+  "src": "dbee652ed6",
+  "en": "Yep. I promise, I promise."
+ },
+ "s207:110": {
+  "src": "014c8acd20",
+  "en": "...I mean, I can hardly wait to get away from here, even now."
+ },
+ "s207:111": {
+  "src": "c67e63a1eb",
+  "en": "Please hurry and get on the ship."
+ },
+ "s207:112": {
+  "src": "d6c9a2f40e",
+  "en": "I know, I know..."
+ },
+ "s207:113": {
+  "src": "f82b802d19",
+  "en": "Sorry... But I... want you to..."
+ },
+ "s207:114": {
+  "src": "d7bf669b8e",
+  "en": "Did you say something?"
+ },
+ "s207:115": {
+  "src": "30aa9dad03",
+  "en": "N-No. Nothing. Maybe you're hearing things?"
+ },
+ "s207:116": {
+  "src": "072f8fa89f",
+  "en": "{c23.k27} says that he wants to run away..."
+ }
+}

@@ -1,0 +1,3094 @@
+{
+ "t1": {
+  "src": "d6198f082d",
+  "en": "Masaomi Arikawa"
+ },
+ "t2": {
+  "src": "c047daeb59",
+  "en": "Minamoto no Kurou Yoshitsune"
+ },
+ "t3": {
+  "src": "f6738b3e16",
+  "en": "Hinoe"
+ },
+ "t4": {
+  "src": "70e4f2cdc1",
+  "en": "Musashibou Benkei"
+ },
+ "t5": {
+  "src": "2ebb479676",
+  "en": "Yuzuru Arikawa"
+ },
+ "t6": {
+  "src": "4153ca821c",
+  "en": "Kajiwara Kagetoki"
+ },
+ "t7": {
+  "src": "d03fa8c01e",
+  "en": "Taira no Atsumori"
+ },
+ "t8": {
+  "src": "0df8565e68",
+  "en": "Ridvan"
+ },
+ "t9": {
+  "src": "1c627a378c",
+  "en": "Kajiwara Saku"
+ },
+ "t10": {
+  "src": "651c2cf4ee",
+  "en": "Hakuryuu"
+ },
+ "t11": {
+  "src": "3a1e0e96f6",
+  "en": "Minamoto no Yoritomo"
+ },
+ "t12": {
+  "src": "702c709d59",
+  "en": "Houjou Masako"
+ },
+ "t13": {
+  "src": "f18cc274cf",
+  "en": "Taira no Kiyomori"
+ },
+ "t14": {
+  "src": "05906acadc",
+  "en": "Taira no Tomomori"
+ },
+ "t15": {
+  "src": "8f6bdcae65",
+  "en": "Taira no Tsunemasa"
+ },
+ "t16": {
+  "src": "a93438d3d2",
+  "en": "Taira no Tadanori"
+ },
+ "t17": {
+  "src": "ec33d54aba",
+  "en": "Taira no Koremori"
+ },
+ "t18": {
+  "src": "f091fc9f56",
+  "en": "Nii no Ama"
+ },
+ "t19": {
+  "src": "1bd66bcd28",
+  "en": "Emperor Antoku"
+ },
+ "t20": {
+  "src": "87b128e021",
+  "en": "Cloistered Emperor Go-Shirakawa"
+ },
+ "t21": {
+  "src": "9c053555b2",
+  "en": "noble"
+ },
+ "t22": {
+  "src": "72d7b9d081",
+  "en": "Kagetoki's mother"
+ },
+ "t23": {
+  "src": "fa960f164b",
+  "en": "Fujiwara no Tankai"
+ },
+ "t24": {
+  "src": "32e6b1de51",
+  "en": "Onryou warrior"
+ },
+ "t25": {
+  "src": "c288944e20",
+  "en": "Kokuryuu"
+ },
+ "t26": {
+  "src": "f34c42bd8f",
+  "en": "navy man"
+ },
+ "t27": {
+  "src": "77f3730ec6",
+  "en": "water tiger"
+ },
+ "t28": {
+  "src": "9be3677d3a",
+  "en": "Heike warrior"
+ },
+ "t29": {
+  "src": "b910aded85",
+  "en": "Kamakura vassal"
+ },
+ "t30": {
+  "src": "c3dbb4af08",
+  "en": "Onryou"
+ },
+ "t31": {
+  "src": "48b49f6cdf",
+  "en": "kaburo"
+ },
+ "t32": {
+  "src": "e9569b0e5b",
+  "en": "Onryou handler"
+ },
+ "t33": {
+  "src": "701a9bd80e",
+  "en": "Genji warrior"
+ },
+ "t34": {
+  "src": "a23d43cd85",
+  "en": "navy men"
+ },
+ "t35": {
+  "src": "ca7b341c9b",
+  "en": "foot soldier"
+ },
+ "t36": {
+  "src": "385fbd8de2",
+  "en": "pirate"
+ },
+ "t37": {
+  "src": "c2685d4029",
+  "en": "old man"
+ },
+ "t38": {
+  "src": "af5025c5bb",
+  "en": "peddler"
+ },
+ "t39": {
+  "src": "44b3d19dec",
+  "en": "shirabyoushi"
+ },
+ "t40": {
+  "src": "9af1ad1db4",
+  "en": "monk"
+ },
+ "t41": {
+  "src": "eef0b58b39",
+  "en": "lady-in-waiting"
+ },
+ "t42": {
+  "src": "04681a29be",
+  "en": "old man"
+ },
+ "t43": {
+  "src": "5b0e57cff5",
+  "en": "little girl"
+ },
+ "t44": {
+  "src": "11a969aa06",
+  "en": "attendant"
+ },
+ "t45": {
+  "src": "dc17bc2bfd",
+  "en": "Oni boy"
+ },
+ "t46": {
+  "src": "812aba4f00",
+  "en": "Kyou"
+ },
+ "t47": {
+  "src": "9142ea45c1",
+  "en": "Kamakura"
+ },
+ "t48": {
+  "src": "929972ab7f",
+  "en": "Kumano"
+ },
+ "t49": {
+  "src": "1512fabc08",
+  "en": "Kinokawa River"
+ },
+ "t50": {
+  "src": "a7e6ae41e4",
+  "en": "Kurikara"
+ },
+ "t51": {
+  "src": "8491554bf7",
+  "en": "Uji River"
+ },
+ "t52": {
+  "src": "62a03802b1",
+  "en": "Mount Mikusa"
+ },
+ "t53": {
+  "src": "6fe567f806",
+  "en": "Fukuhara"
+ },
+ "t54": {
+  "src": "82df07a470",
+  "en": "Yashima"
+ },
+ "t55": {
+  "src": "fecb49fa94",
+  "en": "Dan-no-ura"
+ },
+ "t56": {
+  "src": "5f00d14e7c",
+  "en": "Itsukushima"
+ },
+ "t57": {
+  "src": "6339064e1d",
+  "en": "Arashiyama"
+ },
+ "t58": {
+  "src": "e6cad5071c",
+  "en": "Ninna-ji"
+ },
+ "t59": {
+  "src": "d5160748df",
+  "en": "Shinsen-en"
+ },
+ "t60": {
+  "src": "5ad153f163",
+  "en": "Shimogamo Shrine"
+ },
+ "t61": {
+  "src": "95099844ce",
+  "en": "Kurama"
+ },
+ "t62": {
+  "src": "4455ebe7d9",
+  "en": "Oohara"
+ },
+ "t63": {
+  "src": "5c6dd89221",
+  "en": "Mount Hiei"
+ },
+ "t64": {
+  "src": "af5148aed3",
+  "en": "Gojou Bridge"
+ },
+ "t65": {
+  "src": "9d6a85fdb2",
+  "en": "Kyou residence"
+ },
+ "t66": {
+  "src": "00c1a03468",
+  "en": "Rokuhara"
+ },
+ "t67": {
+  "src": "f491c57a87",
+  "en": "Kiyomizu-dera"
+ },
+ "t68": {
+  "src": "5621c2f950",
+  "en": "Houjuu-ji"
+ },
+ "t69": {
+  "src": "902d1d2911",
+  "en": "Toba Palace"
+ },
+ "t70": {
+  "src": "25a8f5bb8c",
+  "en": "Saigoku Road"
+ },
+ "t71": {
+  "src": "679e7e3b27",
+  "en": "Nagaoka Tenmanguu"
+ },
+ "t72": {
+  "src": "3eb45adba1",
+  "en": "Koshigoe"
+ },
+ "t73": {
+  "src": "7ea4ff2b90",
+  "en": "Enoshima"
+ },
+ "t74": {
+  "src": "6da1e135db",
+  "en": "Hoshizukiyo Well"
+ },
+ "t75": {
+  "src": "a19c69a2fa",
+  "en": "Shichirigahama"
+ },
+ "t76": {
+  "src": "c912d73fd1",
+  "en": "Wakamiya Avenue"
+ },
+ "t77": {
+  "src": "e3649a3ee7",
+  "en": "Hidden Village Inari"
+ },
+ "t78": {
+  "src": "aab8bd8c95",
+  "en": "Tsurugaoka Hachimanguu"
+ },
+ "t79": {
+  "src": "102d20c24a",
+  "en": "Ookura Palace"
+ },
+ "t80": {
+  "src": "ca04f61960",
+  "en": "Kajiwara residence"
+ },
+ "t81": {
+  "src": "43f1bcf990",
+  "en": "Asahina"
+ },
+ "t82": {
+  "src": "70448be190",
+  "en": "Ryuujin Onsen"
+ },
+ "t83": {
+  "src": "3d19770a05",
+  "en": "Imakumano Gongen"
+ },
+ "t84": {
+  "src": "d7c95a0335",
+  "en": "Sandanbeki"
+ },
+ "t85": {
+  "src": "847f3b66bd",
+  "en": "Hiki River Gorge"
+ },
+ "t86": {
+  "src": "0ac7a9b78f",
+  "en": "Kumano Road"
+ },
+ "t87": {
+  "src": "f193fc0acc",
+  "en": "Hongu Taisha"
+ },
+ "t88": {
+  "src": "6222eb7c97",
+  "en": "Kumano River"
+ },
+ "t89": {
+  "src": "dc44088eb2",
+  "en": "Dorohacchou"
+ },
+ "t90": {
+  "src": "010678bd7f",
+  "en": "Hana no Iwaya"
+ },
+ "t91": {
+  "src": "ef26aa6bb8",
+  "en": "Mihama"
+ },
+ "t92": {
+  "src": "0678cc2626",
+  "en": "Hayatama Taisha"
+ },
+ "t93": {
+  "src": "6237a7dada",
+  "en": "Nachi Falls"
+ },
+ "t94": {
+  "src": "764a6e7296",
+  "en": "Nachi Taisha"
+ },
+ "t95": {
+  "src": "4ec6caf7ba",
+  "en": "Katsuura"
+ },
+ "t96": {
+  "src": "e5cf5847b2",
+  "en": "Cape Shionomisaki"
+ },
+ "t97": {
+  "src": "db4391bc2b",
+  "en": "Kii Harbor"
+ },
+ "t98": {
+  "src": "3ecbb2e018",
+  "en": "Mount Imose"
+ },
+ "t99": {
+  "src": "9566db9b0f",
+  "en": "Mount Kouya"
+ },
+ "t100": {
+  "src": "3f0a9fa636",
+  "en": "Mount Sodefuri"
+ },
+ "t101": {
+  "src": "c47915f121",
+  "en": "Yoshino village"
+ },
+ "t102": {
+  "src": "5db7369cb9",
+  "en": "Fudou Hall"
+ },
+ "t103": {
+  "src": "a6576c000b",
+  "en": "Kurikara Pass"
+ },
+ "t104": {
+  "src": "0444b0e001",
+  "en": "Sarugababa"
+ },
+ "t105": {
+  "src": "857621f171",
+  "en": "Jigokudani"
+ },
+ "t106": {
+  "src": "0b80fd4803",
+  "en": "Aoizuka"
+ },
+ "t107": {
+  "src": "ad24b44828",
+  "en": "Uji Bridge ruins"
+ },
+ "t108": {
+  "src": "93934911f8",
+  "en": "Hashihime Shrine"
+ },
+ "t109": {
+  "src": "a9c57d3a7b",
+  "en": "Byoudou-in"
+ },
+ "t110": {
+  "src": "ac20a4b075",
+  "en": "Ujigami Shrine"
+ },
+ "t111": {
+  "src": "16b58de65d",
+  "en": "Tanba Road"
+ },
+ "t112": {
+  "src": "aa2e28e5ac",
+  "en": "Umaze"
+ },
+ "t113": {
+  "src": "cfd67102e4",
+  "en": "Mikusa River"
+ },
+ "t114": {
+  "src": "1fb89a0575",
+  "en": "Yamanokuchi"
+ },
+ "t115": {
+  "src": "942332162e",
+  "en": "Mount Mikusa summit"
+ },
+ "t116": {
+  "src": "671535278e",
+  "en": "Shikanoguchi"
+ },
+ "t117": {
+  "src": "5be5b55041",
+  "en": "Arima"
+ },
+ "t118": {
+  "src": "e7f3252820",
+  "en": "Mount Takao"
+ },
+ "t119": {
+  "src": "9111344677",
+  "en": "Ikuta Shrine"
+ },
+ "t120": {
+  "src": "8492bac84c",
+  "en": "Oowada Harbor"
+ },
+ "t121": {
+  "src": "b9271bc1a9",
+  "en": "Ichi-no-Tani"
+ },
+ "t122": {
+  "src": "ec59bac28e",
+  "en": "temporary palace"
+ },
+ "t123": {
+  "src": "22a6ae7e59",
+  "en": "Mure Beach"
+ },
+ "t124": {
+  "src": "0f2aa0e366",
+  "en": "Soumon"
+ },
+ "t125": {
+  "src": "08797503e8",
+  "en": "Mount Tateishi"
+ },
+ "t126": {
+  "src": "aec6c3127f",
+  "en": "Shido Bay"
+ },
+ "t127": {
+  "src": "cc7f54df75",
+  "en": "Manju Island"
+ },
+ "t128": {
+  "src": "0cdf134884",
+  "en": "Tanoura"
+ },
+ "t129": {
+  "src": "e3f56e1107",
+  "en": "Akamagaseki"
+ },
+ "t130": {
+  "src": "5fb3f18b7f",
+  "en": "Funashima"
+ },
+ "t131": {
+  "src": "dcdd20f1cb",
+  "en": "Hikoshima"
+ },
+ "t132": {
+  "src": "d6692321a5",
+  "en": "Mount Misen"
+ },
+ "t133": {
+  "src": "2e8b89b455",
+  "en": "Momijidani"
+ },
+ "t134": {
+  "src": "4296d66fc1",
+  "en": "corridor"
+ },
+ "t135": {
+  "src": "9c9d0fd9c2",
+  "en": "stage"
+ },
+ "t136": {
+  "src": "51124ec921",
+  "en": "Mikasa Beach"
+ },
+ "t137": {
+  "src": "e66e63b019",
+  "en": "Still Forest Whirl"
+ },
+ "t138": {
+  "src": "e37a306707",
+  "en": "Raging Flame Array"
+ },
+ "t139": {
+  "src": "0be7fe08dd",
+  "en": "Earthrending Quake"
+ },
+ "t140": {
+  "src": "835400eb18",
+  "en": "Vajra Strike"
+ },
+ "t141": {
+  "src": "26f16e2120",
+  "en": "Rushing Water Thrust"
+ },
+ "t142": {
+  "src": "07a19ca9ab",
+  "en": "Leaf-Shade Finale"
+ },
+ "t143": {
+  "src": "5232cbfcaf",
+  "en": "Rising Flame Inferno"
+ },
+ "t144": {
+  "src": "54c3aaf536",
+  "en": "Netherworld Breaker"
+ },
+ "t145": {
+  "src": "91a0771ee3",
+  "en": "Evil-Smiting Blade"
+ },
+ "t146": {
+  "src": "b7beaf463f",
+  "en": "Heavenflow Falls"
+ },
+ "t147": {
+  "src": "8169c32393",
+  "en": "Twin Gale Storm"
+ },
+ "t148": {
+  "src": "9dc5c835d9",
+  "en": "Skypiercing Thunder"
+ },
+ "t149": {
+  "src": "8a4c6dd2d8",
+  "en": "Blazing Wings"
+ },
+ "t150": {
+  "src": "6711a3be38",
+  "en": "Eternal Earth Crush"
+ },
+ "t151": {
+  "src": "250bb76f56",
+  "en": "Heavenwheel Lotus"
+ },
+ "t152": {
+  "src": "3246444cfa",
+  "en": "Sonjouou's Summons"
+ },
+ "t153": {
+  "src": "b266fe28eb",
+  "en": "Four Seas Torrent"
+ },
+ "t154": {
+  "src": "55a2e654ce",
+  "en": "Black Rift Flash"
+ },
+ "t155": {
+  "src": "f0ecb1c547",
+  "en": "Moonshadow Ice Blade"
+ },
+ "t156": {
+  "src": "b0f4ae5304",
+  "en": "Ryuujin's Roar"
+ },
+ "t157": {
+  "src": "e2f1174267",
+  "en": "Hakuryuu's Awakening"
+ },
+ "t158": {
+  "src": "2e244f0eb5",
+  "en": "Seiryuu Summoning"
+ },
+ "t159": {
+  "src": "ed01d436fe",
+  "en": "Suzaku Summoning"
+ },
+ "t160": {
+  "src": "52879307ce",
+  "en": "Byakko Summoning"
+ },
+ "t161": {
+  "src": "c70e73732b",
+  "en": "Genbu Summoning"
+ },
+ "t162": {
+  "src": "d7781ae6a5",
+  "en": "Gouzanze Myouou Mantra"
+ },
+ "t163": {
+  "src": "82206e9f15",
+  "en": "Gundari Myouou Mantra"
+ },
+ "t164": {
+  "src": "38f8cf6d08",
+  "en": "Daiitoku Myouou Mantra"
+ },
+ "t165": {
+  "src": "f50d9ce6d4",
+  "en": "Kongou Yasha Myouou Mantra"
+ },
+ "t166": {
+  "src": "4e4f7022c5",
+  "en": "Ouryuu Taikyoku Array"
+ },
+ "t167": {
+  "src": "08b8fdb816",
+  "en": "Max Vigor Up"
+ },
+ "t168": {
+  "src": "f6e3171c5d",
+  "en": "Max Focus Up"
+ },
+ "t169": {
+  "src": "e8194fb408",
+  "en": "Attack Up"
+ },
+ "t170": {
+  "src": "9c9660b30b",
+  "en": "Endurance Up"
+ },
+ "t171": {
+  "src": "1707f8e8a0",
+  "en": "Spirit Up"
+ },
+ "t172": {
+  "src": "b6c460b7c2",
+  "en": "Heal"
+ },
+ "t173": {
+  "src": "6b9d6ed4f2",
+  "en": "Heal All"
+ },
+ "t174": {
+  "src": "78c3575edb",
+  "en": "Vigor Drain"
+ },
+ "t175": {
+  "src": "80d61251b6",
+  "en": "Cheer"
+ },
+ "t176": {
+  "src": "c68f17df3d",
+  "en": "Purify"
+ },
+ "t177": {
+  "src": "888089f7b5",
+  "en": "Revive"
+ },
+ "t178": {
+  "src": "acdac3d08f",
+  "en": "Mental Focus"
+ },
+ "t179": {
+  "src": "1bf779eb91",
+  "en": "Hidden Power"
+ },
+ "t180": {
+  "src": "3f9a37536a",
+  "en": "Counterattack"
+ },
+ "t181": {
+  "src": "44b8060fa2",
+  "en": "Magic Bullet"
+ },
+ "t182": {
+  "src": "80a577d7ff",
+  "en": "Power Attack"
+ },
+ "t183": {
+  "src": "07ec3b434f",
+  "en": "Guard"
+ },
+ "t184": {
+  "src": "9df541ea4b",
+  "en": "Concealment"
+ },
+ "t185": {
+  "src": "0c30791ea4",
+  "en": "Charm"
+ },
+ "t186": {
+  "src": "32c3079677",
+  "en": "Lure"
+ },
+ "t187": {
+  "src": "4dd9294514",
+  "en": "Shield"
+ },
+ "t188": {
+  "src": "1fec021fcc",
+  "en": "Phantom"
+ },
+ "t189": {
+  "src": "e9d40d09f6",
+  "en": "Requiem"
+ },
+ "t190": {
+  "src": "c321b9bd7e",
+  "en": "Boxed Lunch"
+ },
+ "t191": {
+  "src": "583e21e633",
+  "en": "Tonkou"
+ },
+ "t192": {
+  "src": "4ba00fd99d",
+  "en": "Time Leap"
+ },
+ "t193": {
+  "src": "f469f4ab79",
+  "en": "Flute"
+ },
+ "t194": {
+  "src": "ed7d29e66a",
+  "en": "Whisper"
+ },
+ "t195": {
+  "src": "ee9a6ad5d5",
+  "en": "Kokuryuu's Blessing"
+ },
+ "t196": {
+  "src": "96ab190acb",
+  "en": "Hakuryuu's Blessing"
+ },
+ "t197": {
+  "src": "399bcd31e4",
+  "en": "Fortitude"
+ },
+ "t198": {
+  "src": "6e88a2e198",
+  "en": "Inflict Miasma"
+ },
+ "t199": {
+  "src": "ccadbfeaee",
+  "en": "Inflict Bind"
+ },
+ "t200": {
+  "src": "26b782c0fc",
+  "en": "Inflict Silence"
+ },
+ "t201": {
+  "src": "b45ec9c92a",
+  "en": "Inflict Confusion"
+ },
+ "t202": {
+  "src": "402eab3804",
+  "en": "Critical Hit"
+ },
+ "t203": {
+  "src": "de0f391398",
+  "en": "Rear Attack"
+ },
+ "t204": {
+  "src": "873c531428",
+  "en": "Dance"
+ },
+ "t205": {
+  "src": "9fae44c8a4",
+  "en": "Sword Dance"
+ },
+ "t206": {
+  "src": "f6244ec395",
+  "en": "Flower-Cutting"
+ },
+ "t207": {
+  "src": "4fc35e5261",
+  "en": "Fighting Spirit"
+ },
+ "t208": {
+  "src": "5cbb81f0eb",
+  "en": "Formation Attack"
+ },
+ "t209": {
+  "src": "a34bb2146e",
+  "en": "Four Gods Chain"
+ },
+ "t210": {
+  "src": "9c711c9d06",
+  "en": "Riposte"
+ },
+ "t211": {
+  "src": "efd950dc96",
+  "en": "Evasion"
+ },
+ "t212": {
+  "src": "0eb0238adb",
+  "en": "Element Resistance"
+ },
+ "t213": {
+  "src": "3e07b16955",
+  "en": "Formation Defense"
+ },
+ "t214": {
+  "src": "4f2eca596b",
+  "en": "Perseverance"
+ },
+ "t215": {
+  "src": "3f7438597c",
+  "en": "Resist Miasma"
+ },
+ "t216": {
+  "src": "7a1bc6d1e4",
+  "en": "Resist Bind"
+ },
+ "t217": {
+  "src": "1cc5a64f27",
+  "en": "Resist Silence"
+ },
+ "t218": {
+  "src": "da85de4ec3",
+  "en": "Resist Confusion"
+ },
+ "t219": {
+  "src": "a241bce31e",
+  "en": "Headlong Charge"
+ },
+ "t220": {
+  "src": "3247bed84e",
+  "en": "Vanish in the Clouds"
+ },
+ "t221": {
+  "src": "1dbc5a60d4",
+  "en": "benevolence"
+ },
+ "t222": {
+  "src": "28df5015c9",
+  "en": "righteousness"
+ },
+ "t223": {
+  "src": "851671ccfb",
+  "en": "propriety"
+ },
+ "t224": {
+  "src": "edb1a50908",
+  "en": "wisdom"
+ },
+ "t225": {
+  "src": "a425032645",
+  "en": "fidelity"
+ },
+ "t226": {
+  "src": "e4b168f8fe",
+  "en": "Hakuryuu's reverse scale"
+ },
+ "t227": {
+  "src": "b1d8030fd5",
+  "en": "Yasakani no Magatama fragment"
+ },
+ "t228": {
+  "src": "3aba105547",
+  "en": "Kusanagi no Tsurugi"
+ },
+ "t229": {
+  "src": "102ee8c6ee",
+  "en": "Yata no Kagami fragment"
+ },
+ "t230": {
+  "src": "39903ee505",
+  "en": "pocket watch"
+ },
+ "t231": {
+  "src": "9ee97865b6",
+  "en": "Hakuryuu's flower"
+ },
+ "t232": {
+  "src": "ef4582a37b",
+  "en": "Koshigoe letter"
+ },
+ "t233": {
+  "src": "7682452a68",
+  "en": "Aoba flute"
+ },
+ "t234": {
+  "src": "308a056e04",
+  "en": "pearl earrings"
+ },
+ "t235": {
+  "src": "dac2e73e22",
+  "en": "little clay bell"
+ },
+ "t236": {
+  "src": "665851f9ff",
+  "en": "Kamakura charm"
+ },
+ "t237": {
+  "src": "4a3925042f",
+  "en": "broken bracelet"
+ },
+ "t238": {
+  "src": "32429763ea",
+  "en": "Kagetoki's writings"
+ },
+ "t239": {
+  "src": "7dc09efdb1",
+  "en": "dancing fan"
+ },
+ "t240": {
+  "src": "cb07c6a11c",
+  "en": "shattered reverse scale"
+ },
+ "t241": {
+  "src": "358d98d4a6",
+  "en": "Kokuryuu's reverse scale"
+ },
+ "t242": {
+  "src": "7daa2c52e3",
+  "en": "curse doll"
+ },
+ "t243": {
+  "src": "3b0a1b6aa4",
+  "en": "artificial flower of purification"
+ },
+ "t244": {
+  "src": "eab0943206",
+  "en": "Heike"
+ },
+ "t245": {
+  "src": "eb3526e1c4",
+  "en": "Genji"
+ },
+ "t246": {
+  "src": "1162f253d4",
+  "en": "principle"
+ },
+ "t247": {
+  "src": "1487a19e9d",
+  "en": "onmyouji"
+ },
+ "t248": {
+  "src": "434c85bd27",
+  "en": "trigram virtue"
+ },
+ "t249": {
+  "src": "79368a6bb4",
+  "en": "Kaeri Naifu"
+ },
+ "t250": {
+  "src": "7154b487d1",
+  "en": "eldest grandson"
+ },
+ "t251": {
+  "src": "bbcfcc4620",
+  "en": "navy"
+ },
+ "t252": {
+  "src": "1e983ebb67",
+  "en": "chief"
+ },
+ "t253": {
+  "src": "052e8a117a",
+  "en": "Bettou"
+ },
+ "t254": {
+  "src": "3ce6cc0c96",
+  "en": "Honguu"
+ },
+ "t255": {
+  "src": "afb9bca361",
+  "en": "Midai-sama"
+ },
+ "t256": {
+  "src": "2bda8245de",
+  "en": "Shin-Chuunagon"
+ },
+ "t257": {
+  "src": "a1708369c7",
+  "en": "Fujiwara no Tanzou"
+ },
+ "t258": {
+  "src": "654d855f66",
+  "en": "palace"
+ },
+ "t259": {
+  "src": "7f6fa0955e",
+  "en": "peace talks"
+ },
+ "t260": {
+  "src": "da0e0db4b6",
+  "en": "lawful wife"
+ },
+ "t261": {
+  "src": "e76ebd6cea",
+  "en": "dethronement"
+ },
+ "t262": {
+  "src": "40176e9d7f",
+  "en": "Three Mountains of Kumano"
+ },
+ "t263": {
+  "src": "5121b055bf",
+  "en": "Three Sacred Treasures"
+ },
+ "t264": {
+  "src": "8590e8f2f8",
+  "en": "Awa navy"
+ },
+ "t265": {
+  "src": "6fee0c2a15",
+  "en": "Heishi"
+ },
+ "t266": {
+  "src": "85f138559b",
+  "en": "deputy"
+ },
+ "t267": {
+  "src": "c5768c0634",
+  "en": "imperial edict"
+ },
+ "t268": {
+  "src": "14fc5f3e9e",
+  "en": "Cloistered Emperor"
+ },
+ "t269": {
+  "src": "6f3b827a06",
+  "en": "Ikuta"
+ },
+ "t270": {
+  "src": "3c7bc25a3c",
+  "en": "clan head"
+ },
+ "t271": {
+  "src": "d56bc815eb",
+  "en": "Yukimi Palace"
+ },
+ "t272": {
+  "src": "f340de9d74",
+  "en": "nun"
+ },
+ "t273": {
+  "src": "fffac8b0b0",
+  "en": "right hand"
+ },
+ "t274": {
+  "src": "67bcb72ee7",
+  "en": "exorcism"
+ },
+ "t275": {
+  "src": "1461fb410f",
+  "en": "Ousaka Barrier"
+ },
+ "t276": {
+  "src": "bf81b23ccd",
+  "en": "eastern provinces"
+ },
+ "t277": {
+  "src": "1ee0af6cd7",
+  "en": "Hokuriku Road"
+ },
+ "t278": {
+  "src": "33cf103c63",
+  "en": "Kamakura-dono"
+ },
+ "t279": {
+  "src": "620908e10c",
+  "en": "Kaga"
+ },
+ "t280": {
+  "src": "3fa95ea1ab",
+  "en": "Ecchuu"
+ },
+ "t281": {
+  "src": "16bc87a6e1",
+  "en": "Kiso Yoshinaka"
+ },
+ "t282": {
+  "src": "4099e00d01",
+  "en": "good health"
+ },
+ "t283": {
+  "src": "79e57443cb",
+  "en": "Governor of Satsuma"
+ },
+ "t284": {
+  "src": "9d37ec80d5",
+  "en": "Yasakani no Magatama"
+ },
+ "t285": {
+  "src": "7bb648009f",
+  "en": "imperial ship"
+ },
+ "t286": {
+  "src": "c67273117c",
+  "en": "Yoshino"
+ },
+ "t287": {
+  "src": "90c39a2925",
+  "en": "Kohechi"
+ },
+ "t288": {
+  "src": "4a52879136",
+  "en": "Mount Oomine"
+ },
+ "t289": {
+  "src": "d631979ec5",
+  "en": "Okugake Trail"
+ },
+ "t290": {
+  "src": "e3e2cc284b",
+  "en": "sapphire"
+ },
+ "t291": {
+  "src": "ff6fa687b0",
+  "en": "topaz"
+ },
+ "t292": {
+  "src": "7249e8bb5a",
+  "en": "Kenji Miyazawa"
+ },
+ "t293": {
+  "src": "c5c1144efc",
+  "en": "Kii Province"
+ },
+ "t294": {
+  "src": "02495d93a5",
+  "en": "Setouchi"
+ },
+ "t295": {
+  "src": "25e85bc2f8",
+  "en": "inquiry"
+ },
+ "t296": {
+  "src": "50714e5c6c",
+  "en": "war magistrate"
+ },
+ "t297": {
+  "src": "f45b046087",
+  "en": "Yoshitomo"
+ },
+ "t298": {
+  "src": "7e0bd7a761",
+  "en": "abatis"
+ },
+ "t299": {
+  "src": "a62af2660d",
+  "en": "Miura navy"
+ },
+ "t300": {
+  "src": "50ef29476a",
+  "en": "Tanzou"
+ },
+ "t301": {
+  "src": "317359e1cf",
+  "en": "Sanuki Province"
+ },
+ "t302": {
+  "src": "33f26a4884",
+  "en": "Awa"
+ },
+ "t303": {
+  "src": "2df1faded5",
+  "en": "Settsu"
+ },
+ "t304": {
+  "src": "60ec2b695d",
+  "en": "Iyo navy"
+ },
+ "t305": {
+  "src": "eb3526e1c4",
+  "en": "Genji"
+ },
+ "t306": {
+  "src": "a15e966c82",
+  "en": "Aki Province"
+ },
+ "t307": {
+  "src": "3dd26ca77c",
+  "en": "Nagato Province"
+ },
+ "t308": {
+  "src": "0652bd40e2",
+  "en": "Kanmon Strait"
+ },
+ "t309": {
+  "src": "8b4ef5d417",
+  "en": "Seiganto-ji"
+ },
+ "t310": {
+  "src": "8af2b0cd2f",
+  "en": "Ama Gozen"
+ },
+ "t311": {
+  "src": "8285203117",
+  "en": "Emperor Antoku"
+ },
+ "t312": {
+  "src": "2e33173cd4",
+  "en": "western provinces"
+ },
+ "t313": {
+  "src": "ec5ca4aad9",
+  "en": "Ki no Matsushima"
+ },
+ "t314": {
+  "src": "d23fbcfca2",
+  "en": "proprietary province"
+ },
+ "t315": {
+  "src": "c47901bbb9",
+  "en": "Chinese ship"
+ },
+ "t316": {
+  "src": "f9db359922",
+  "en": "Song China"
+ },
+ "t317": {
+  "src": "d2c008ef8e",
+  "en": "Tsutsumigaura"
+ },
+ "t318": {
+  "src": "763c893c23",
+  "en": "leader"
+ },
+ "t319": {
+  "src": "705a064cff",
+  "en": "Hougen Rebellion"
+ },
+ "t320": {
+  "src": "ef737ad63a",
+  "en": "yin and yang"
+ },
+ "t321": {
+  "src": "c168bf2c58",
+  "en": "Sakyou no Daibu Akisuke"
+ },
+ "t322": {
+  "src": "d4ca91e879",
+  "en": "enemy within"
+ },
+ "t323": {
+  "src": "cba4367139",
+  "en": "shikigami"
+ },
+ "t324": {
+  "src": "ccbb1bf794",
+  "en": "Kumano Hongu"
+ },
+ "t325": {
+  "src": "88c0aebb90",
+  "en": "Mukan no Taifu"
+ },
+ "t326": {
+  "src": "0ef0cd7dca",
+  "en": "provisions"
+ },
+ "t327": {
+  "src": "eab524033b",
+  "en": "Ama-no-Iwato"
+ },
+ "t328": {
+  "src": "aa4657cefd",
+  "en": "cycle of rebirth"
+ },
+ "t329": {
+  "src": "a2b8dc0540",
+  "en": "first clue"
+ },
+ "t330": {
+  "src": "fb05281498",
+  "en": "Hiei"
+ },
+ "t331": {
+  "src": "cf9293d006",
+  "en": "Mount Kurama"
+ },
+ "t332": {
+  "src": "219b570d4e",
+  "en": "tengu"
+ },
+ "t333": {
+  "src": "adefef9729",
+  "en": "Kifune Shrine"
+ },
+ "t334": {
+  "src": "a5d263e9bc",
+  "en": "Rokujou Kushigekouji"
+ },
+ "t335": {
+  "src": "adc6d82e27",
+  "en": "cherry blossom spirit"
+ },
+ "t336": {
+  "src": "23d2e3e463",
+  "en": "Kurama-dera"
+ },
+ "t337": {
+  "src": "986953b0bf",
+  "en": "Rokujou Horikawa"
+ },
+ "t338": {
+  "src": "e50a19cc63",
+  "en": "Utsuho"
+ },
+ "t339": {
+  "src": "edd9f48b5a",
+  "en": "Abe"
+ },
+ "t340": {
+  "src": "d544f949cb",
+  "en": "physical strength"
+ },
+ "t343": {
+  "src": "6a9ef04b93",
+  "en": "Governor of Tajima"
+ },
+ "t348": {
+  "src": "408497833f",
+  "en": "Sanuki"
+ },
+ "t350": {
+  "src": "a8cd4da0c3",
+  "en": "Eight Provinces of Kantou"
+ },
+ "t351": {
+  "src": "31074e3347",
+  "en": "Bandou"
+ },
+ "t352": {
+  "src": "d3ed78fea5",
+  "en": "people of the capital"
+ },
+ "t353": {
+  "src": "539ce419da",
+  "en": "warrior monk"
+ },
+ "t354": {
+  "src": "c4e2713334",
+  "en": "Makarukaeshi"
+ },
+ "t355": {
+  "src": "aa3f9c447d",
+  "en": "gentian"
+ },
+ "t356": {
+  "src": "11faec04fd",
+  "en": "small shrine"
+ },
+ "t357": {
+  "src": "280acfa79f",
+  "en": "Inari"
+ },
+ "t358": {
+  "src": "7d79851d07",
+  "en": "guardian deity"
+ },
+ "t359": {
+  "src": "c1897deca1",
+  "en": "Hachiman"
+ },
+ "t360": {
+  "src": "a492fddc16",
+  "en": "Tesso"
+ },
+ "t361": {
+  "src": "a257405671",
+  "en": "high-collar"
+ },
+ "t362": {
+  "src": "6e8497278c",
+  "en": "Rengeou-in"
+ },
+ "t363": {
+  "src": "2c2f5d5e49",
+  "en": "five-story pagoda"
+ },
+ "t364": {
+  "src": "670abcd904",
+  "en": "Rakutou"
+ },
+ "t365": {
+  "src": "34e8d008f3",
+  "en": "Tadasu Forest"
+ },
+ "t366": {
+  "src": "aacc4538ad",
+  "en": "Aoi Gozen"
+ },
+ "t367": {
+  "src": "f44f8ac911",
+  "en": "Emperor Kanmu"
+ },
+ "t368": {
+  "src": "a99bb2f633",
+  "en": "Prince Takamochi"
+ },
+ "t369": {
+  "src": "47da6d9a00",
+  "en": "Minamoto no Yoshitomo"
+ },
+ "t370": {
+  "src": "66873c1dbc",
+  "en": "Kurou Yoshitsune"
+ },
+ "t371": {
+  "src": "2a3f78264f",
+  "en": "rakshasi"
+ },
+ "t372": {
+  "src": "85b3dce484",
+  "en": "Echigo"
+ },
+ "t373": {
+  "src": "95da2c012e",
+  "en": "Great Bodhisattva Hachiman"
+ },
+ "t375": {
+  "src": "62ae1ea649",
+  "en": "ship cove"
+ },
+ "t376": {
+  "src": "8da7631de5",
+  "en": "Kamakura shogunate"
+ },
+ "t377": {
+  "src": "15343beee4",
+  "en": "Kajiwara Heiza Kagetoki"
+ },
+ "t378": {
+  "src": "8c0c2f7f58",
+  "en": "noble scion"
+ },
+ "t379": {
+  "src": "0409d022c3",
+  "en": "Oni"
+ },
+ "t380": {
+  "src": "04cec19b9a",
+  "en": "sacred object"
+ },
+ "t381": {
+  "src": "e73aa2943a",
+  "en": "Takiyasha"
+ },
+ "t382": {
+  "src": "004043f3d2",
+  "en": "Kumano navy"
+ },
+ "t383": {
+  "src": "08c60b3e24",
+  "en": "ringed staff"
+ },
+ "t384": {
+  "src": "2ebd9f152a",
+  "en": "Ushiwakamaru"
+ },
+ "t385": {
+  "src": "64f3e06a2c",
+  "en": "courtier"
+ },
+ "t386": {
+  "src": "2cf2dae712",
+  "en": "Kumano Bettou"
+ },
+ "t387": {
+  "src": "0fe8700f9b",
+  "en": "tactician"
+ },
+ "t388": {
+  "src": "c7599daeb8",
+  "en": "Himegami"
+ },
+ "t389": {
+  "src": "5d9c97d7bc",
+  "en": "court rank"
+ },
+ "t390": {
+  "src": "085f9cde74",
+  "en": "Kebiishi no Jou"
+ },
+ "t391": {
+  "src": "e2dacce02f",
+  "en": "Tayuu no Hougan"
+ },
+ "t392": {
+  "src": "917237e1fe",
+  "en": "Junior Fifth Rank"
+ },
+ "t394": {
+  "src": "60da548229",
+  "en": "Saemon Shoujou"
+ },
+ "t395": {
+  "src": "ebe18023d3",
+  "en": "Oushuu"
+ },
+ "t396": {
+  "src": "f885a5dcd3",
+  "en": "warrior of Bandou"
+ },
+ "t398": {
+  "src": "c03b2b1d26",
+  "en": "Mount Ishibashi"
+ },
+ "t399": {
+  "src": "2206a9538c",
+  "en": "Tanabe"
+ },
+ "t400": {
+  "src": "5f07b363c7",
+  "en": "Princess Sotoori"
+ },
+ "t401": {
+  "src": "44c118f668",
+  "en": "crossing to Fudaraku"
+ },
+ "t402": {
+  "src": "3e0a5b2455",
+  "en": "Tang China"
+ },
+ "t403": {
+  "src": "c49ff858b2",
+  "en": "India"
+ },
+ "t405": {
+  "src": "47996ad413",
+  "en": "Awaji Island"
+ },
+ "t406": {
+  "src": "1854158f2b",
+  "en": "Suma Bay"
+ },
+ "t407": {
+  "src": "cf0fd66246",
+  "en": "Komatsu Naifu"
+ },
+ "t408": {
+  "src": "8c365d9171",
+  "en": "Shigemori"
+ },
+ "t409": {
+  "src": "cb99e77150",
+  "en": "Taira no Shigemori"
+ },
+ "t410": {
+  "src": "0881803414",
+  "en": "underworld"
+ },
+ "t411": {
+  "src": "578440f787",
+  "en": "Gojou riverbank"
+ },
+ "t412": {
+  "src": "2784eaba38",
+  "en": "Kamo River"
+ },
+ "t414": {
+  "src": "70104b3fe7",
+  "en": "sutra"
+ },
+ "t415": {
+  "src": "a24539d01c",
+  "en": "Tora no Maki"
+ },
+ "t416": {
+  "src": "99cb7c4f73",
+  "en": "Yata no Kagami"
+ },
+ "t417": {
+  "src": "371464f0df",
+  "en": "Great Goddess"
+ },
+ "t418": {
+  "src": "fc68f39316",
+  "en": "Go-Shirakawa-in"
+ },
+ "t419": {
+  "src": "1f29554c77",
+  "en": "Tankai"
+ },
+ "t420": {
+  "src": "e5cacfde8d",
+  "en": "dream reading"
+ },
+ "t421": {
+  "src": "9caf9a3b45",
+  "en": "Sanjuusangen-dou"
+ },
+ "t422": {
+  "src": "af67b8630b",
+  "en": "Nasu no Yoichi"
+ },
+ "t423": {
+  "src": "a53272ee35",
+  "en": "Kenchou-ji"
+ },
+ "t426": {
+  "src": "56207a7fe7",
+  "en": "Hiyodorigoe"
+ },
+ "t427": {
+  "src": "357b15b9bf",
+  "en": "Governor of Kazusa"
+ },
+ "t428": {
+  "src": "5ded5551ce",
+  "en": "Kamakura Gongorou Kagemasa"
+ },
+ "t429": {
+  "src": "1db4494dbc",
+  "en": "Kajiwara Kagekiyo"
+ },
+ "t430": {
+  "src": "fe4e99f8a9",
+  "en": "Suruga"
+ },
+ "t431": {
+  "src": "5e86a80c48",
+  "en": "deputy military governor of Kyou"
+ },
+ "t432": {
+  "src": "3d1bf829b8",
+  "en": "Danjou no Shouhitsu"
+ },
+ "t433": {
+  "src": "b2f9cbae83",
+  "en": "Seizan"
+ },
+ "t434": {
+  "src": "d9c3fa4ed6",
+  "en": "biwa"
+ },
+ "t435": {
+  "src": "9f082465d5",
+  "en": "imperial priest-prince"
+ },
+ "t437": {
+  "src": "2426842e6c",
+  "en": "magatama"
+ },
+ "t439": {
+  "src": "abd8f7b759",
+  "en": "diamond"
+ },
+ "t440": {
+  "src": "33d66c4311",
+  "en": "Taira no Tsunemori"
+ },
+ "t441": {
+  "src": "0754414af1",
+  "en": "evil spirits"
+ },
+ "t442": {
+  "src": "65556612a5",
+  "en": "Chinese sweets"
+ },
+ "t444": {
+  "src": "2b27b9963a",
+  "en": "shield wall"
+ },
+ "t445": {
+  "src": "55a67b63a1",
+  "en": "Daishi-sama"
+ },
+ "t446": {
+  "src": "3d0be2905f",
+  "en": "enlightenment"
+ },
+ "t447": {
+  "src": "a4ee3f6c17",
+  "en": "lay priest"
+ },
+ "t448": {
+  "src": "44bc4cbec4",
+  "en": "Lay Priest Chancellor"
+ },
+ "t449": {
+  "src": "fc61526083",
+  "en": "Taiitsu"
+ },
+ "t450": {
+  "src": "ed77cd535f",
+  "en": "unlucky direction"
+ },
+ "t453": {
+  "src": "40405e4338",
+  "en": "Tokiwa"
+ },
+ "t454": {
+  "src": "03f5bfefcf",
+  "en": "chance to reply"
+ },
+ "t455": {
+  "src": "c84601fff7",
+  "en": "the god's presence"
+ },
+ "t456": {
+  "src": "a041654925",
+  "en": "Board of Inquiry"
+ },
+ "t457": {
+  "src": "9d36df9cab",
+  "en": "court officer"
+ },
+ "t458": {
+  "src": "568838b4c7",
+  "en": "matching contest"
+ },
+ "t459": {
+  "src": "5f27b9408e",
+  "en": "visit of thanks"
+ },
+ "t463": {
+  "src": "ca9826858d",
+  "en": "Four Gods"
+ },
+ "t464": {
+  "src": "83452ed9df",
+  "en": "Star Clan"
+ },
+ "t465": {
+  "src": "260e603085",
+  "en": "Five Great Myouou"
+ },
+ "t466": {
+  "src": "bcb76f0eae",
+  "en": "Fudou Myouou"
+ },
+ "t467": {
+  "src": "f90d7eb94d",
+  "en": "Gouzanze Myouou"
+ },
+ "t468": {
+  "src": "b668395268",
+  "en": "Gundari Myouou"
+ },
+ "t469": {
+  "src": "7f08e53a30",
+  "en": "Daiitoku Myouou"
+ },
+ "t470": {
+  "src": "2a32fa4c6d",
+  "en": "Kongou Yasha Myouou"
+ },
+ "t471": {
+  "src": "910d5d1274",
+  "en": "Five Elements"
+ },
+ "t472": {
+  "src": "5ff20b8bd3",
+  "en": "jewel"
+ },
+ "t473": {
+  "src": "3f10ebbb29",
+  "en": "Ryuujin"
+ },
+ "t474": {
+  "src": "1a6253217b",
+  "en": "Ouryuu"
+ },
+ "t475": {
+  "src": "55abd2c6d1",
+  "en": "dragon vein"
+ },
+ "t476": {
+  "src": "4866cb3861",
+  "en": "Priestess of Ryuujin"
+ },
+ "t477": {
+  "src": "2fd6c90424",
+  "en": "Priestess of the White Dragon"
+ },
+ "t478": {
+  "src": "18bf96a1d6",
+  "en": "Priestess of the Black Dragon"
+ },
+ "t479": {
+  "src": "67f79ce371",
+  "en": "Priestess"
+ },
+ "t480": {
+  "src": "6aa1446da0",
+  "en": "Hachiyou"
+ },
+ "t481": {
+  "src": "20476fecfd",
+  "en": "wood energy"
+ },
+ "t482": {
+  "src": "c9769611f7",
+  "en": "fire energy"
+ },
+ "t483": {
+  "src": "eb638982a4",
+  "en": "earth energy"
+ },
+ "t484": {
+  "src": "5444e765d0",
+  "en": "metal energy"
+ },
+ "t485": {
+  "src": "c0f2994405",
+  "en": "water energy"
+ },
+ "t486": {
+  "src": "0edb03a3fc",
+  "en": "trigram"
+ },
+ "t487": {
+  "src": "79cc2f45d7",
+  "en": "Eight Trigrams"
+ },
+ "t488": {
+  "src": "7f10671bd5",
+  "en": "Heaven Trigram"
+ },
+ "t489": {
+  "src": "5fd9159abc",
+  "en": "Lake Trigram"
+ },
+ "t490": {
+  "src": "f935534b42",
+  "en": "Fire Trigram"
+ },
+ "t491": {
+  "src": "b41ec586c3",
+  "en": "Thunder Trigram"
+ },
+ "t492": {
+  "src": "1c23f5d646",
+  "en": "Wind Trigram"
+ },
+ "t493": {
+  "src": "09a966c83b",
+  "en": "Water Trigram"
+ },
+ "t494": {
+  "src": "27463f4e04",
+  "en": "Mountain Trigram"
+ },
+ "t495": {
+  "src": "cd1ff1df04",
+  "en": "Earth Trigram"
+ },
+ "t496": {
+  "src": "9e3818bab3",
+  "en": "Seiryuu"
+ },
+ "t497": {
+  "src": "d654b96eac",
+  "en": "Suzaku"
+ },
+ "t498": {
+  "src": "9068428f5d",
+  "en": "Byakko"
+ },
+ "t499": {
+  "src": "74375028a5",
+  "en": "Genbu"
+ },
+ "t500": {
+  "src": "ba7866f296",
+  "en": "Seiryuu of Heaven"
+ },
+ "t501": {
+  "src": "183af19466",
+  "en": "Seiryuu of Earth"
+ },
+ "t502": {
+  "src": "a1704ad4e8",
+  "en": "Suzaku of Heaven"
+ },
+ "t503": {
+  "src": "1c4757e82d",
+  "en": "Suzaku of Earth"
+ },
+ "t504": {
+  "src": "c8e72ac89f",
+  "en": "Byakko of Heaven"
+ },
+ "t505": {
+  "src": "d336147d2b",
+  "en": "Byakko of Earth"
+ },
+ "t506": {
+  "src": "2e09c2dfdc",
+  "en": "Genbu of Heaven"
+ },
+ "t507": {
+  "src": "0e235b5604",
+  "en": "Genbu of Earth"
+ },
+ "t508": {
+  "src": "423ba57e31",
+  "en": "Seiryuu of Heaven and Earth"
+ },
+ "t509": {
+  "src": "d24a2f4efa",
+  "en": "Suzaku of Heaven and Earth"
+ },
+ "t510": {
+  "src": "7ebd923775",
+  "en": "Byakko of Heaven and Earth"
+ },
+ "t511": {
+  "src": "0baba29a6e",
+  "en": "Genbu of Heaven and Earth"
+ },
+ "t512": {
+  "src": "4bbe13a163",
+  "en": "Boys of Kumano"
+ },
+ "t513": {
+  "src": "f5ee7d65d9",
+  "en": "Bond of Gojou"
+ },
+ "t514": {
+  "src": "de30a16fea",
+  "en": "Master and Pupil of the Mists"
+ },
+ "t515": {
+  "src": "5967293bdf",
+  "en": "Divine Oracle"
+ },
+ "t516": {
+  "src": "5a28019e3a",
+  "en": "Kajiwara Siblings"
+ },
+ "t517": {
+  "src": "cabc67d4fe",
+  "en": "Warriors Above the Clouds"
+ },
+ "t518": {
+  "src": "363acbde6a",
+  "en": "Bloodline of the Stars"
+ },
+ "t519": {
+  "src": "9952643e06",
+  "en": "Swallowtail"
+ },
+ "t520": {
+  "src": "8b7fe1c594",
+  "en": "East Wind"
+ },
+ "t521": {
+  "src": "4bacafedcd",
+  "en": "Southern Flower"
+ },
+ "t522": {
+  "src": "bc8e7c7fa1",
+  "en": "Western Sky"
+ },
+ "t523": {
+  "src": "357efea9e4",
+  "en": "North Star"
+ },
+ "t524": {
+  "src": "c7d9efe31d",
+  "en": "Young Rivals"
+ },
+ "t525": {
+  "src": "e626782a59",
+  "en": "Bond of Comrades"
+ },
+ "t526": {
+  "src": "651fff3bfd",
+  "en": "Eight-Petaled Lotus"
+ },
+ "t527": {
+  "src": "6227e7a22a",
+  "en": "Rebirth of No-Thought"
+ },
+ "t528": {
+  "src": "4ff2baa8ef",
+  "en": "Hiraizumi"
+ },
+ "t529": {
+  "src": "6e587002bf",
+  "en": "Katsuura inn"
+ },
+ "t530": {
+  "src": "bf4ad13c8d",
+  "en": "Takadachi"
+ },
+ "t531": {
+  "src": "41e6f81619",
+  "en": "Kyara Palace"
+ },
+ "t532": {
+  "src": "59464ef6d0",
+  "en": "Muryoukou-in"
+ },
+ "t533": {
+  "src": "d8948e408c",
+  "en": "river port"
+ },
+ "t534": {
+  "src": "62a2795c3f",
+  "en": "Chuuson-ji"
+ },
+ "t535": {
+  "src": "edf2f6f670",
+  "en": "Mount Kinkei"
+ },
+ "t536": {
+  "src": "0bc3394189",
+  "en": "Satono"
+ },
+ "t537": {
+  "src": "ed711cd6ce",
+  "en": "Moutsuu-ji"
+ },
+ "t538": {
+  "src": "05be3e0eb5",
+  "en": "Oku Road"
+ },
+ "t539": {
+  "src": "62f8e1b4d6",
+  "en": "Ooyashiro"
+ },
+ "t540": {
+  "src": "3c72816d97",
+  "en": "Masakado"
+ },
+ "t541": {
+  "src": "81659ef110",
+  "en": "severed head"
+ },
+ "t542": {
+  "src": "551276768d",
+  "en": "Shirakawa Barrier"
+ },
+ "t543": {
+  "src": "fffac8b0b0",
+  "en": "dagger"
+ },
+ "t544": {
+  "src": "48de3678f7",
+  "en": "Midaidokoro"
+ },
+ "t545": {
+  "src": "e9a15387f6",
+  "en": "Komachi Avenue"
+ },
+ "t546": {
+  "src": "7c35a458d3",
+  "en": "Shinguu Juurou"
+ },
+ "t547": {
+  "src": "c598a9f7ac",
+  "en": "Minamoto no Yukiie"
+ },
+ "t548": {
+  "src": "76af884fe6",
+  "en": "shogun"
+ },
+ "t549": {
+  "src": "dc2e94ef1c",
+  "en": "regent houses"
+ },
+ "t550": {
+  "src": "b8927b17c5",
+  "en": "Katsura River"
+ },
+ "t551": {
+  "src": "c4256759ea",
+  "en": "magnificent view"
+ },
+ "t552": {
+  "src": "9d98fdcafb",
+  "en": "reserve"
+ },
+ "t553": {
+  "src": "39552d97b3",
+  "en": "marimba"
+ },
+ "t554": {
+  "src": "175a54c990",
+  "en": "fugitive warrior"
+ },
+ "t555": {
+  "src": "92315b3bbc",
+  "en": "char"
+ },
+ "t556": {
+  "src": "5d68ae2683",
+  "en": "bizarre"
+ },
+ "t557": {
+  "src": "e44f657cb6",
+  "en": "humanity"
+ },
+ "t558": {
+  "src": "f0a1512c5e",
+  "en": "Watanabe no Tsuna"
+ },
+ "t559": {
+  "src": "2e53a5a45a",
+  "en": "fur robe"
+ },
+ "t560": {
+  "src": "75ea5801a2",
+  "en": "Yui no Yashiro"
+ },
+ "t561": {
+  "src": "ca7c51ca36",
+  "en": "Tsutsuizutsu"
+ },
+ "t562": {
+  "src": "352e14f630",
+  "en": "Mount Tabashine"
+ },
+ "t563": {
+  "src": "4a7e00d9a8",
+  "en": "Koromogawa"
+ },
+ "t564": {
+  "src": "c5768c0634",
+  "en": "imperial edict"
+ },
+ "t565": {
+  "src": "f93a69f4a1",
+  "en": "splendid"
+ },
+ "t566": {
+  "src": "2acb5c620c",
+  "en": "Kisshouten"
+ },
+ "t567": {
+  "src": "7a0bca6b02",
+  "en": "advance notice"
+ },
+ "t570": {
+  "src": "ba93587530",
+  "en": "Shirogane"
+ },
+ "t571": {
+  "src": "1b13c7341d",
+  "en": "Fujiwara no Yasuhira"
+ },
+ "t572": {
+  "src": "9e25055c6b",
+  "en": "Fujiwara no Hidehira"
+ },
+ "t573": {
+  "src": "7e4947d81a",
+  "en": "Taira no Shigehira"
+ },
+ "t574": {
+  "src": "488dd39df0",
+  "en": "Oushuu warrior"
+ },
+ "t575": {
+  "src": "b59df8c44a",
+  "en": "Kugane"
+ },
+ "t576": {
+  "src": "0e7615743c",
+  "en": "village girl"
+ },
+ "t580": {
+  "src": "8555eaa369",
+  "en": "sanctuary guard"
+ },
+ "t588": {
+  "src": "e595660402",
+  "en": "coral"
+ },
+ "t589": {
+  "src": "b80d0e7483",
+  "en": "spiral shell"
+ },
+ "t590": {
+  "src": "cbeefb9b99",
+  "en": "plum blossom sachet"
+ },
+ "t591": {
+  "src": "89b53af80c",
+  "en": "seed of the curse"
+ },
+ "t592": {
+  "src": "b592847b64",
+  "en": "pink blossom"
+ },
+ "t593": {
+  "src": "ecbd31fe70",
+  "en": "jewel of Byakko of Earth"
+ },
+ "t594": {
+  "src": "ee4b8455d2",
+  "en": "agarwood"
+ },
+ "t598": {
+  "src": "0d43a791ff",
+  "en": "White Blade Slash"
+ },
+ "t599": {
+  "src": "2c37524bdb",
+  "en": "Crimson Slash"
+ },
+ "t600": {
+  "src": "ef1e1dd6a8",
+  "en": "Sweeping Strike"
+ },
+ "t601": {
+  "src": "664f40e845",
+  "en": "Miracle"
+ },
+ "t609": {
+  "src": "b1b944c0cd",
+  "en": "Izanami"
+ },
+ "t610": {
+  "src": "eb36b173ed",
+  "en": "Izanagi"
+ },
+ "t611": {
+  "src": "efde88dab1",
+  "en": "Amaterasu"
+ },
+ "t612": {
+  "src": "fc0f0d5307",
+  "en": "Shinguu"
+ },
+ "t613": {
+  "src": "731c848560",
+  "en": "Matsura clan"
+ },
+ "t614": {
+  "src": "eef4e5de9c",
+  "en": "Hirado"
+ },
+ "t615": {
+  "src": "a18d7fc139",
+  "en": "Governor of Mutsu"
+ },
+ "t616": {
+  "src": "abd423efbc",
+  "en": "Kanezawa Stockade"
+ },
+ "t617": {
+  "src": "f61c35a084",
+  "en": "estate"
+ },
+ "t618": {
+  "src": "5c4d32f24b",
+  "en": "Daikoku"
+ },
+ "t619": {
+  "src": "de3efd52f0",
+  "en": "Shingon"
+ },
+ "t620": {
+  "src": "b360e2377d",
+  "en": "Kitakami River"
+ },
+ "t621": {
+  "src": "4c25d7a442",
+  "en": "Imperial Palace"
+ },
+ "t622": {
+  "src": "a14b6c5b74",
+  "en": "warrior monk"
+ },
+ "t623": {
+  "src": "03cb02c445",
+  "en": "Nanto"
+ },
+ "t624": {
+  "src": "5eee7d8f20",
+  "en": "Koufuku-ji"
+ },
+ "t625": {
+  "src": "977dda23f6",
+  "en": "Toudai-ji"
+ },
+ "t626": {
+  "src": "4f14c95674",
+  "en": "Taira Councilor"
+ },
+ "t627": {
+  "src": "1f037fd800",
+  "en": "Hiki"
+ },
+ "t628": {
+  "src": "26278d2885",
+  "en": "Chiba"
+ },
+ "t629": {
+  "src": "ef814bd90c",
+  "en": "Rakuhoku"
+ },
+ "t630": {
+  "src": "381652b8bf",
+  "en": "Rakuchuu"
+ },
+ "t631": {
+  "src": "5fe1773c77",
+  "en": "Kii Channel"
+ },
+ "t632": {
+  "src": "67bcd81052",
+  "en": "Ise"
+ },
+ "t633": {
+  "src": "715b76e3e1",
+  "en": "Yanagi Palace"
+ },
+ "t634": {
+  "src": "612f9d95ed",
+  "en": "rice gruel"
+ },
+ "t635": {
+  "src": "4418b47e4b",
+  "en": "imperial visit"
+ },
+ "t636": {
+  "src": "389e757893",
+  "en": "Jikaku Daishi"
+ },
+ "t637": {
+  "src": "ecdddebfec",
+  "en": "head abbot of Tendai"
+ },
+ "t638": {
+  "src": "e0eda2a932",
+  "en": "Fujiwara no Kiyohira"
+ },
+ "t639": {
+  "src": "2656714017",
+  "en": "treasure pagoda"
+ },
+ "t641": {
+  "src": "67b151a838",
+  "en": "gold lacquer"
+ },
+ "t642": {
+  "src": "289cb25a43",
+  "en": "mother-of-pearl inlay"
+ },
+ "t643": {
+  "src": "ab5427efd3",
+  "en": "turban shell"
+ },
+ "t644": {
+  "src": "1292c44e53",
+  "en": "Amida Buddha"
+ },
+ "t645": {
+  "src": "7cebc086bd",
+  "en": "Oushuu Fujiwara"
+ },
+ "t646": {
+  "src": "230e53de46",
+  "en": "Surusumi"
+ },
+ "t647": {
+  "src": "3d0b60d642",
+  "en": "powerful clan"
+ },
+ "t648": {
+  "src": "c4771d3a6c",
+  "en": "Tarou"
+ },
+ "t649": {
+  "src": "d1ff57b39a",
+  "en": "Satou"
+ },
+ "t650": {
+  "src": "3be60a8c5a",
+  "en": "Nonomiya"
+ },
+ "t651": {
+  "src": "f85509424d",
+  "en": "Mahakala"
+ },
+ "t652": {
+  "src": "863070a870",
+  "en": "kalavinka"
+ },
+ "t653": {
+  "src": "6c44304337",
+  "en": "Yamaga"
+ },
+ "t654": {
+  "src": "bee94b7abe",
+  "en": "Imperial Court"
+ },
+ "t655": {
+  "src": "d3c0742422",
+  "en": "Motohira"
+ },
+ "t656": {
+  "src": "25719d8f71",
+  "en": "Eizan"
+ },
+ "t657": {
+  "src": "acfd50eb69",
+  "en": "Daikokuten"
+ },
+ "t658": {
+  "src": "5c16ea6fb9",
+  "en": "storeroom"
+ },
+ "t659": {
+  "src": "4bd58b8e80",
+  "en": "Uji"
+ },
+ "t660": {
+  "src": "532da12cd7",
+  "en": "dwarf lilyturf"
+ },
+ "t661": {
+  "src": "90c92b475d",
+  "en": "Konohana Sakuyahime"
+ },
+ "t662": {
+  "src": "3407917941",
+  "en": "Hase"
+ },
+ "t663": {
+  "src": "030f6d32e7",
+  "en": "awamori"
+ },
+ "t664": {
+  "src": "4369953b01",
+  "en": "murex shell"
+ },
+ "t665": {
+  "src": "31215ce333",
+  "en": "third torii"
+ },
+ "t666": {
+  "src": "f7f1c83c90",
+  "en": "Yuigahama"
+ },
+ "t667": {
+  "src": "2e05cc2e65",
+  "en": "Zaimokuza Beach"
+ },
+ "t668": {
+  "src": "42c5beda85",
+  "en": "Enoden"
+ },
+ "t669": {
+  "src": "e22736b940",
+  "en": "Omuro cherry"
+ },
+ "t670": {
+  "src": "4e458089e7",
+  "en": "kebiishi"
+ },
+ "t671": {
+  "src": "f30b174f5a",
+  "en": "Persia"
+ },
+ "t672": {
+  "src": "12d38389c6",
+  "en": "Xu Fu"
+ },
+ "t673": {
+  "src": "3ba39a91cf",
+  "en": "Mount Penglai"
+ },
+ "t674": {
+  "src": "9e173875fc",
+  "en": "mandala"
+ },
+ "t675": {
+  "src": "f75810a8a9",
+  "en": "Onchi"
+ },
+ "t676": {
+  "src": "f9d18152db",
+  "en": "kalavinka"
+ },
+ "t677": {
+  "src": "a9cfba6089",
+  "en": "sandalwood"
+ },
+ "t678": {
+  "src": "942e74b301",
+  "en": "iron mortar"
+ },
+ "t679": {
+  "src": "c6fa45e4d5",
+  "en": "agarwood"
+ },
+ "t680": {
+  "src": "beaf0f4fd7",
+  "en": "musk"
+ },
+ "t681": {
+  "src": "e2b3a6888a",
+  "en": "refined sugar"
+ },
+ "t682": {
+  "src": "c03f87aac9",
+  "en": "Benten"
+ },
+ "t683": {
+  "src": "fce4dac208",
+  "en": "Ryuuren Bell"
+ },
+ "t684": {
+  "src": "4dcb2c1b41",
+  "en": "Hachimanguu"
+ },
+ "t685": {
+  "src": "de91ec477e",
+  "en": "fire mountain journey"
+ },
+ "t686": {
+  "src": "cbe03449c3",
+  "en": "Wakamiya"
+ },
+ "t687": {
+  "src": "e43a524f7a",
+  "en": "temple dedication"
+ },
+ "t688": {
+  "src": "5e20e93b89",
+  "en": "paradise"
+ },
+ "t689": {
+  "src": "877a9c32ba",
+  "en": "Western Pure Land"
+ },
+ "t690": {
+  "src": "7e2f11e32e",
+  "en": "Three Shrines of Kumano"
+ },
+ "t691": {
+  "src": "e2fb23dcb9",
+  "en": "Kumano Gongen"
+ },
+ "t692": {
+  "src": "3cd3f422d4",
+  "en": "Middle Counselor"
+ },
+ "t693": {
+  "src": "5cc57b66f3",
+  "en": "Shigehira"
+ },
+ "t694": {
+  "src": "d2df2b7e9a",
+  "en": "avatar"
+ },
+ "t696": {
+  "src": "ff8ba22715",
+  "en": "plum blossom"
+ },
+ "t697": {
+  "src": "1c13f83ab0",
+  "en": "incense blend"
+ },
+ "t698": {
+  "src": "a9ee93dad4",
+  "en": "Suke-dono"
+ },
+ "t699": {
+  "src": "44bb6751d0",
+  "en": "Uhyoue no Suke"
+ },
+ "t700": {
+  "src": "192c7ebca1",
+  "en": "white porcelain"
+ },
+ "t701": {
+  "src": "0e382142fa",
+  "en": "tea leaves"
+ },
+ "t702": {
+  "src": "b9648281e3",
+  "en": "mint leaves"
+ },
+ "t703": {
+  "src": "454a35bc48",
+  "en": "Awa"
+ },
+ "t704": {
+  "src": "b41d47818c",
+  "en": "Golden Hall"
+ },
+ "t705": {
+  "src": "87d06551a3",
+  "en": "Minase River"
+ },
+ "t706": {
+  "src": "abb25425d0",
+  "en": "Kamo River"
+ },
+ "t707": {
+  "src": "c5c9fc2f35",
+  "en": "Izanagi"
+ },
+ "t708": {
+  "src": "f4b4f52056",
+  "en": "Bureau of Onmyou"
+ },
+ "t709": {
+  "src": "2d74937ad2",
+  "en": "Kongoubu-ji"
+ },
+ "t710": {
+  "src": "02a014b78e",
+  "en": "Katte Shrine"
+ },
+ "t711": {
+  "src": "dfca13099c",
+  "en": "Phoenix Hall"
+ },
+ "t712": {
+  "src": "7bf11d515c",
+  "en": "Rokkou"
+ },
+ "t713": {
+  "src": "c7d7c49e76",
+  "en": "Aji Peninsula"
+ },
+ "t714": {
+  "src": "d00eab2a45",
+  "en": "Kanju Island"
+ },
+ "t715": {
+  "src": "466e596431",
+  "en": "Ganryuu Island"
+ },
+ "t716": {
+  "src": "e119576051",
+  "en": "Ooi River"
+ },
+ "t717": {
+  "src": "53bacf88f8",
+  "en": "imperial garden"
+ },
+ "t718": {
+  "src": "ba367862bb",
+  "en": "Otowa Falls"
+ },
+ "t719": {
+  "src": "b3cbec9b8e",
+  "en": "land-tied island"
+ },
+ "t720": {
+  "src": "76b9942653",
+  "en": "Yamato Province"
+ },
+ "t721": {
+  "src": "ed49bf1cce",
+  "en": "Seto Inland Sea"
+ },
+ "t722": {
+  "src": "e7648baeaa",
+  "en": "Hiburi Island"
+ },
+ "t723": {
+  "src": "ca01ebfde3",
+  "en": "Rinzai school"
+ },
+ "t724": {
+  "src": "7202383b44",
+  "en": "Kazusa"
+ },
+ "t725": {
+  "src": "243095a2be",
+  "en": "Chiba Hirotsune"
+ },
+ "t726": {
+  "src": "c4df0b08d1",
+  "en": "Ashigara Pass"
+ },
+ "t727": {
+  "src": "3a57c27d6f",
+  "en": "Usui Pass"
+ },
+ "t728": {
+  "src": "943a56a6e0",
+  "en": "Mutsu Province"
+ },
+ "t729": {
+  "src": "a92f4b2177",
+  "en": "Awa Province"
+ },
+ "t730": {
+  "src": "a52dda2046",
+  "en": "Fudaraku Pure Land"
+ },
+ "t731": {
+  "src": "2c0d33b4c8",
+  "en": "billions of lands"
+ },
+ "t732": {
+  "src": "bee93a9817",
+  "en": "Saika estate"
+ },
+ "t733": {
+  "src": "1083ee5e52",
+  "en": "keen insight"
+ },
+ "t734": {
+  "src": "267db537bc",
+  "en": "Mount Yoshino"
+ },
+ "t735": {
+  "src": "65867f280c",
+  "en": "spirit soul"
+ },
+ "t736": {
+  "src": "2037a385ba",
+  "en": "body soul"
+ },
+ "t737": {
+  "src": "c888e4bfe5",
+  "en": "imayou song"
+ },
+ "t738": {
+  "src": "34a9345a38",
+  "en": "gauze"
+ },
+ "t739": {
+  "src": "9c4af88c43",
+  "en": "living beings"
+ },
+ "t740": {
+  "src": "859d12b59e",
+  "en": "mint oil"
+ },
+ "t741": {
+  "src": "24e54bf273",
+  "en": "Hirou Shrine"
+ },
+ "t742": {
+  "src": "4ce589c8d1",
+  "en": "Vega"
+ },
+ "t743": {
+  "src": "90c8af545f",
+  "en": "Altair"
+ },
+ "t744": {
+  "src": "a6b51590a9",
+  "en": "Tale of the Heike"
+ },
+ "t745": {
+  "src": "f8447c7389",
+  "en": "man of the east"
+ },
+ "t746": {
+  "src": "3611c168b3",
+  "en": "enemy of the court"
+ },
+ "t747": {
+  "src": "e4fe8c17ca",
+  "en": "navy-laced armor"
+ },
+ "t748": {
+  "src": "3c9bd1ffa5",
+  "en": "road to the underworld"
+ },
+ "t749": {
+  "src": "74320b5db1",
+  "en": "whale oil"
+ },
+ "t750": {
+  "src": "82913ab9ba",
+  "en": "Ryuukaen"
+ },
+ "t751": {
+  "src": "108b777467",
+  "en": "Tou no Kimi"
+ },
+ "t752": {
+  "src": "d8385c902f",
+  "en": "fish-scale formation"
+ },
+ "t753": {
+  "src": "0730b19ac4",
+  "en": "cumin"
+ },
+ "t754": {
+  "src": "fdfe8313f5",
+  "en": "cuckoo"
+ },
+ "t755": {
+  "src": "40ced0af72",
+  "en": "night duty"
+ },
+ "t756": {
+  "src": "d48afc8535",
+  "en": "hour of the tiger"
+ },
+ "t757": {
+  "src": "0d91949031",
+  "en": "veranda"
+ },
+ "t758": {
+  "src": "1882869763",
+  "en": "camphor"
+ },
+ "t759": {
+  "src": "a76edfa7f5",
+  "en": "pine resin"
+ },
+ "t760": {
+  "src": "4c5159284d",
+  "en": "Western Pure Land"
+ },
+ "t761": {
+  "src": "4baf13695b",
+  "en": "Pure Land"
+ },
+ "t762": {
+  "src": "2a185d1194",
+  "en": "Shimousa"
+ },
+ "t763": {
+  "src": "07e4b3cade",
+  "en": "temple complex"
+ },
+ "t764": {
+  "src": "20041f943d",
+  "en": "chili pepper"
+ },
+ "t765": {
+  "src": "b7e824a902",
+  "en": "envoy to Tang China"
+ },
+ "t766": {
+  "src": "681ab2760c",
+  "en": "visit to the palace"
+ },
+ "t767": {
+  "src": "098025c850",
+  "en": "Abe no Seimei"
+ },
+ "t768": {
+  "src": "f7f2d2ebdf",
+  "en": "Miura"
+ },
+ "t770": {
+  "src": "af4570d567",
+  "en": "Taira no Rokudai"
+ },
+ "t771": {
+  "src": "af67b8630b",
+  "en": "Nasu no Yoichi"
+ },
+ "t772": {
+  "src": "31d0789f05",
+  "en": "goat"
+ },
+ "t773": {
+  "src": "ccba2d1a68",
+  "en": "warrior"
+ },
+ "t774": {
+  "src": "940da71491",
+  "en": "Kiso-dono"
+ },
+ "t775": {
+  "src": "4d0322733d",
+  "en": "chief physician"
+ },
+ "t776": {
+  "src": "7f2f3a5605",
+  "en": "love"
+ },
+ "t777": {
+  "src": "93b0e41089",
+  "en": "management"
+ },
+ "t778": {
+  "src": "7119057af9",
+  "en": "unwavering"
+ },
+ "t779": {
+  "src": "6513e29481",
+  "en": "mountain cutting"
+ },
+ "t780": {
+  "src": "ce2fad36ca",
+  "en": "aquarium ticket"
+ },
+ "t781": {
+  "src": "e56f11211f",
+  "en": "crimson robe"
+ },
+ "t782": {
+  "src": "1df231d8b7",
+  "en": "muffin"
+ },
+ "t783": {
+  "src": "bcec1ffea9",
+  "en": "block of ice"
+ },
+ "t784": {
+  "src": "d55ea74492",
+  "en": "moonstone ring"
+ },
+ "t785": {
+  "src": "e9320ab7eb",
+  "en": "dragon jewel"
+ },
+ "t786": {
+  "src": "bff1016baa",
+  "en": "cappuccino"
+ },
+ "t787": {
+  "src": "a88f679771",
+  "en": "Yasuhira's robe"
+ },
+ "t788": {
+  "src": "a27ed044b7",
+  "en": "protective dagger"
+ },
+ "t789": {
+  "src": "bf4589d6b0",
+  "en": "Shigehira's halberd"
+ },
+ "t790": {
+  "src": "b37f7576ae",
+  "en": "Daishi"
+ },
+ "t791": {
+  "src": "f194187b5d",
+  "en": "head of the Board of Retainers"
+ },
+ "t792": {
+  "src": "c7617aec3a",
+  "en": "petition"
+ },
+ "t793": {
+  "src": "cdc9f08bcd",
+  "en": "Imakumano Shrine"
+ },
+ "t794": {
+  "src": "9d55af39af",
+  "en": "ice house"
+ },
+ "t795": {
+  "src": "769b371e3a",
+  "en": "criminal inquiry"
+ },
+ "t796": {
+  "src": "e888e1c8f2",
+  "en": "Tanba"
+ },
+ "t797": {
+  "src": "dd210031fe",
+  "en": "poetry gathering"
+ },
+ "t798": {
+  "src": "7d6081a4e1",
+  "en": "Minister of Popular Affairs"
+ },
+ "t799": {
+  "src": "8f35cb9866",
+  "en": "Izayoiki"
+ },
+ "t800": {
+  "src": "9e3818bab3",
+  "en": "Seiryuu"
+ },
+ "t801": {
+  "src": "d654b96eac",
+  "en": "Suzaku"
+ },
+ "t802": {
+  "src": "9068428f5d",
+  "en": "Byakko"
+ },
+ "t803": {
+  "src": "74375028a5",
+  "en": "Genbu"
+ },
+ "t804": {
+  "src": "f90d7eb94d",
+  "en": "Gouzanze Myouou"
+ },
+ "t805": {
+  "src": "b668395268",
+  "en": "Gundari Myouou"
+ },
+ "t806": {
+  "src": "7f08e53a30",
+  "en": "Daiitoku Myouou"
+ },
+ "t807": {
+  "src": "2a32fa4c6d",
+  "en": "Kongou Yasha Myouou"
+ },
+ "t808": {
+  "src": "48c3ebada2",
+  "en": "classmate"
+ },
+ "t809": {
+  "src": "3e5b741313",
+  "en": "television"
+ },
+ "t810": {
+  "src": "c2685d4029",
+  "en": "man"
+ },
+ "t811": {
+  "src": "afd029cc4d",
+  "en": "shop clerk"
+ },
+ "t812": {
+  "src": "704e2885fd",
+  "en": "female customer"
+ },
+ "t813": {
+  "src": "4324a77ec6",
+  "en": "recorded guide"
+ },
+ "t814": {
+  "src": "a17c81a3c1",
+  "en": "male customer"
+ },
+ "t815": {
+  "src": "a5686da371",
+  "en": "everyone"
+ },
+ "t816": {
+  "src": "bc37e2fe2c",
+  "en": "Onryou lady"
+ },
+ "t817": {
+  "src": "b2a1a2d8c7",
+  "en": "puppy"
+ },
+ "t818": {
+  "src": "12eb59b340",
+  "en": "male student"
+ },
+ "t819": {
+  "src": "0193d21d5e",
+  "en": "onmyou shikigami"
+ },
+ "t820": {
+  "src": "463956d9e9",
+  "en": "Yasuhira's fan"
+ }
+}

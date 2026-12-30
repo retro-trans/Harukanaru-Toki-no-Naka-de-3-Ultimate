@@ -1,0 +1,414 @@
+{
+ "s177:0": {
+  "src": "67cf5968f4",
+  "en": "Maybe I'd better ask other people, too?"
+ },
+ "s177:1": {
+  "src": "033dea8965",
+  "en": "Let's see if there's anything buried in the ground."
+ },
+ "s177:2": {
+  "src": "fec62f844e",
+  "en": "I think we'd better look at the plants."
+ },
+ "s177:3": {
+  "src": "68adb4621d",
+  "en": "So we've come to {w81}... It doesn't look like there's anything unusual."
+ },
+ "s177:4": {
+  "src": "5257f8e37e",
+  "en": "True..."
+ },
+ "s177:5": {
+  "src": "51e1eb5a52",
+  "en": "Anyway, we have to look for anything strange."
+ },
+ "s177:6": {
+  "src": "83658189e0",
+  "en": "Hm...? Hey, a lot of the flowers have withered."
+ },
+ "s177:7": {
+  "src": "8cca6243ca",
+  "en": "Huh? Really?"
+ },
+ "s177:8": {
+  "src": "a5ed2da1b0",
+  "en": "These flowers are... {w355}."
+ },
+ "s177:9": {
+  "src": "00c50a6f3a",
+  "en": "{w355} are autumn flowers, aren't they?"
+ },
+ "s177:10": {
+  "src": "9167c3cd68",
+  "en": "For them to wither at this time of year..."
+ },
+ "s177:11": {
+  "src": "0645379998",
+  "en": "That's not all. The crest of the {w245} is bamboo leaves and {w355}. ...For these flowers to wither..."
+ },
+ "s177:12": {
+  "src": "23e7b86184",
+  "en": "Hey, what are you doing?"
+ },
+ "s177:13": {
+  "src": "b312838560",
+  "en": "Oh, um, the flowers had withered, so I was wondering what happened to them."
+ },
+ "s177:14": {
+  "src": "341f60d000",
+  "en": "Oh... You mean those flowers? They all withered in one night."
+ },
+ "s177:15": {
+  "src": "b72c72bf59",
+  "en": "And they'd only just bloomed..."
+ },
+ "s177:16": {
+  "src": "47bbaffc3d",
+  "en": "In just one night?"
+ },
+ "s177:17": {
+  "src": "d18a761766",
+  "en": "Yeah. And the other trees don't look very well, either. It's like they can't breathe."
+ },
+ "s177:18": {
+  "src": "67570502e4",
+  "en": "What's happening to them? I'm worried..."
+ },
+ "s177:19": {
+  "src": "cb22402a43",
+  "en": "I see... So there is something in this place."
+ },
+ "s177:20": {
+  "src": "0992c70889",
+  "en": "We'd better look into it."
+ },
+ "s177:21": {
+  "src": "910182b27a",
+  "en": "We didn't find anything last time, but let's do our best this time."
+ },
+ "s177:22": {
+  "src": "39741f1437",
+  "en": "There's more and more of them about to wither."
+ },
+ "s177:23": {
+  "src": "3dfe1e6b3b",
+  "en": "Oh, you came again?"
+ },
+ "s177:24": {
+  "src": "b8b4fcf6c2",
+  "en": "Yeah. I couldn't stop thinking about the withered flowers."
+ },
+ "s177:25": {
+  "src": "6164964828",
+  "en": "Hey, are all the trees and flowers here going to wither?"
+ },
+ "s177:26": {
+  "src": "c3d39f502d",
+  "en": "...No, they won't."
+ },
+ "s177:27": {
+  "src": "455eb34884",
+  "en": "There has to be a way to make them better. I'm sure we'll find it."
+ },
+ "s177:28": {
+  "src": "d549a7298f",
+  "en": "Yes, that's right. We have to find it as soon as we possibly can."
+ },
+ "s177:29": {
+  "src": "b07a3c77c4",
+  "en": "Then how should we look into it?"
+ },
+ "s177:30": {
+  "src": "dc0f55b67c",
+  "en": "Let me see. Maybe we should ask other people, too."
+ },
+ "s177:31": {
+  "src": "d670e89a78",
+  "en": "There's nobody passing by."
+ },
+ "s177:32": {
+  "src": "4c9fda2883",
+  "en": "...No."
+ },
+ "s177:33": {
+  "src": "e5ca78717f",
+  "en": "Maybe we'd have done better to search somewhere."
+ },
+ "s177:34": {
+  "src": "9766f19380",
+  "en": "Hmm, you might be right. There's no helping it. Let's come back another time."
+ },
+ "s177:35": {
+  "src": "29c7524b11",
+  "en": "The ground, huh...? It'd be a pain to dig up every bit of it."
+ },
+ "s177:36": {
+  "src": "27eb80a569",
+  "en": "For now, let's see if there's any sign that somebody dug here."
+ },
+ "s177:37": {
+  "src": "4fea59fd03",
+  "en": "Phew... We looked around quite a bit, but there's no sign of it anywhere."
+ },
+ "s177:38": {
+  "src": "fc7d674166",
+  "en": "Yeah... It doesn't look like searching any more will help."
+ },
+ "s177:39": {
+  "src": "84dd24103b",
+  "en": "Next time we come, let's look at something else."
+ },
+ "s177:40": {
+  "src": "f38f14ed83",
+  "en": "You're right. There's no helping it. Shall we come back another time?"
+ },
+ "s177:41": {
+  "src": "8ead4e4d46",
+  "en": "I mean, something strange is happening to the flowers and trees, right?"
+ },
+ "s177:42": {
+  "src": "d875682eac",
+  "en": "...That's true. Let's look."
+ },
+ "s177:43": {
+  "src": "7fd3d76681",
+  "en": "Phew... We've searched quite a lot. How about the hollow in this tree?"
+ },
+ "s177:44": {
+  "src": "7c9f0989af",
+  "en": "Hey, are you going into the thicket?"
+ },
+ "s177:45": {
+  "src": "6897606731",
+  "en": "Yeah, it might be in here, right?"
+ },
+ "s177:46": {
+  "src": "73fdcc3c30",
+  "en": "Idiot, tell me if that's what you want. I'll do it."
+ },
+ "s177:47": {
+  "src": "cf5e1a633b",
+  "en": "It'd be a nuisance if you hurt yourself on the leaves and branches."
+ },
+ "s177:48": {
+  "src": "1a39ab2311",
+  "en": "(I guess he's being... kind, but he could put it a little better...)"
+ },
+ "s177:49": {
+  "src": "6de4bd95e9",
+  "en": "Hm? Is this it?"
+ },
+ "s177:50": {
+  "src": "5299f93591",
+  "en": "Ah?!"
+ },
+ "s177:51": {
+  "src": "a755b85db6",
+  "en": "A doll..."
+ },
+ "s177:52": {
+  "src": "ebeb265df1",
+  "en": "You can't. I found that doll first!"
+ },
+ "s177:53": {
+  "src": "0e7917fdb0",
+  "en": "But... I think you'd better not keep this doll, okay?"
+ },
+ "s177:54": {
+  "src": "48371dcad3",
+  "en": "I don't care what you say, you can't have it."
+ },
+ "s177:55": {
+  "src": "b6a782ba8a",
+  "en": "It's my doll. I picked it up."
+ },
+ "s177:56": {
+  "src": "f68804d732",
+  "en": "I saw you coming, so I hid it."
+ },
+ "s177:57": {
+  "src": "92306ab5e9",
+  "en": "This is a problem... What should we do...?"
+ },
+ "s177:58": {
+  "src": "970c98f57b",
+  "en": "Let's see..."
+ },
+ "s177:59": {
+  "src": "eb69e54307",
+  "en": "Sorry, but that's her doll. Right, {c23.k21}?"
+ },
+ "s177:60": {
+  "src": "28b72594fe",
+  "en": "Huh? Y-Yeah."
+ },
+ "s177:61": {
+  "src": "d919206e9d",
+  "en": "It's hers...? --No, you can't! I found it."
+ },
+ "s177:62": {
+  "src": "c6212a6eb9",
+  "en": "There've been {w30} in {w47} lately... and I'm scared... So I wanted a charm..."
+ },
+ "s177:63": {
+  "src": "13656c2c39",
+  "en": "No, this doll is mine!"
+ },
+ "s177:64": {
+  "src": "139cef7552",
+  "en": "I get it. I know, how about a doll that I make for you?"
+ },
+ "s177:65": {
+  "src": "405cb31ec2",
+  "en": "Huh? You'll make one?"
+ },
+ "s177:66": {
+  "src": "19b26299c9",
+  "en": "Yeah, I'll make a doll just for you, right now."
+ },
+ "s177:67": {
+  "src": "0c177b0281",
+  "en": "It'll protect you."
+ },
+ "s177:68": {
+  "src": "8a7c8174cf",
+  "en": "Huh? Really?!"
+ },
+ "s177:69": {
+  "src": "ed71b790f2",
+  "en": "Yeah, leave it to me."
+ },
+ "s177:70": {
+  "src": "a432467aa6",
+  "en": "(Oh, {c23.k22} is going to make an origami doll...)"
+ },
+ "s177:71": {
+  "src": "c79a4a21cc",
+  "en": "(He's so good with his hands... I wonder when he learned to fold like that.)"
+ },
+ "s177:72": {
+  "src": "f4cf27519a",
+  "en": "--Here, it's done."
+ },
+ "s177:73": {
+  "src": "e7bd3fe3c3",
+  "en": "Wow, a pure white doll! Thank you, mister!"
+ },
+ "s177:74": {
+  "src": "029e705cd0",
+  "en": "Yeah, take good care of it."
+ },
+ "s177:75": {
+  "src": "3371021450",
+  "en": "I'll go show my mother! Here! You can have this one."
+ },
+ "s177:76": {
+  "src": "c902bb63e8",
+  "en": "...This doll gives me a really bad feeling..."
+ },
+ "s177:77": {
+  "src": "120d10114a",
+  "en": "I think that to get rid of a curse... all I had to do was touch it."
+ },
+ "s177:78": {
+  "src": "ef9712ae38",
+  "en": "There--"
+ },
+ "s177:79": {
+  "src": "c6744614c5",
+  "en": "{c23.k21}, touch it. If {c23.k21} touches it, the curse will vanish."
+ },
+ "s177:80": {
+  "src": "e14e7fcdb1",
+  "en": "All I have to do is touch it?"
+ },
+ "s177:81": {
+  "src": "388551b1a6",
+  "en": "Yes, because my {c23.k21} is pure. Pure energy drives away a curse."
+ },
+ "s177:82": {
+  "src": "113f796a61",
+  "en": "Oh, come on... Is that really true?"
+ },
+ "s177:83": {
+  "src": "e312f3dfb9",
+  "en": "Then I'll just touch it. Like this?"
+ },
+ "s177:84": {
+  "src": "dd0509e1e9",
+  "en": "Oh, the doll's vanishing..."
+ },
+ "s177:85": {
+  "src": "2e61ccd262",
+  "en": "...It's gone... Is that the end of it?"
+ },
+ "s177:86": {
+  "src": "c6726e7e86",
+  "en": "Man... {c23.k39} sure went to a lot of trouble for this."
+ },
+ "s177:87": {
+  "src": "d3c82b44ea",
+  "en": "Well, I'm just glad it's settled."
+ },
+ "s177:88": {
+  "src": "a0b83d796e",
+  "en": "So you really are the {w479}. Removing a curse is quite something."
+ },
+ "s177:89": {
+  "src": "a2c796a48b",
+  "en": "Hehe, thank you."
+ },
+ "s177:90": {
+  "src": "3526fe8570",
+  "en": "Come to think of it, {c23.k22}, you're good with children. I was surprised."
+ },
+ "s177:91": {
+  "src": "70fbb3fbcb",
+  "en": "Yeah. I've had plenty of chances to look after kids since I came here."
+ },
+ "s177:92": {
+  "src": "9ea5f6cac9",
+  "en": "I've got a little brother, too, so I'm used to handling them."
+ },
+ "s177:93": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s177:94": {
+  "src": "392bd15f63",
+  "en": "Now, we have to keep this up and look for the other places, too."
+ },
+ "s177:95": {
+  "src": "e904aed2ee",
+  "en": "That's all three of the apparitions from the rumors solved, but..."
+ },
+ "s177:96": {
+  "src": "1908ffde75",
+  "en": "So? What does this have to do with {c23.k39} in the end?"
+ },
+ "s177:97": {
+  "src": "d45dc3afca",
+  "en": "What was hidden will come to light."
+ },
+ "s177:98": {
+  "src": "4a63840e34",
+  "en": "...? What do you mean?"
+ },
+ "s177:99": {
+  "src": "2f85e09387",
+  "en": "All of these were meant to deceive our eyes."
+ },
+ "s177:100": {
+  "src": "c4f686e96d",
+  "en": "They are nothing more than a sham to hide the true intent."
+ },
+ "s177:101": {
+  "src": "3bb65591ac",
+  "en": "Then..."
+ },
+ "s177:102": {
+  "src": "4a7d609a91",
+  "en": "Let us go. We should learn where {c23.k39} is."
+ }
+}

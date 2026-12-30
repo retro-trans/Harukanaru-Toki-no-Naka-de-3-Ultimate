@@ -1,0 +1,290 @@
+{
+ "s744:0": {
+  "src": "20fa84cc0e",
+  "en": "What do I do...?"
+ },
+ "s744:1": {
+  "src": "3d8895223f",
+  "en": "Shirogane, don't let it bother you."
+ },
+ "s744:2": {
+  "src": "3dfb3864a4",
+  "en": "Shall we do it over with another flower?"
+ },
+ "s744:3": {
+  "src": "676ae5f4b2",
+  "en": "Good morning, {c23.k21}."
+ },
+ "s744:4": {
+  "src": "f369b01f70",
+  "en": "Good morning, {c23.k32}."
+ },
+ "s744:5": {
+  "src": "54df4d7949",
+  "en": "That bouquet..."
+ },
+ "s744:6": {
+  "src": "c19b06c2b4",
+  "en": "Yes, I picked these, because I wished to give them to you, {c23.k21}."
+ },
+ "s744:7": {
+  "src": "715a766650",
+  "en": "Will you not accept them?"
+ },
+ "s744:8": {
+  "src": "fdc2bbe715",
+  "en": "Th-Thank you, {c23.k32}. But you know..."
+ },
+ "s744:9": {
+  "src": "53bcb41559",
+  "en": "you don't have to bring me this many every day, okay?"
+ },
+ "s744:10": {
+  "src": "90bf8da29a",
+  "en": "But..."
+ },
+ "s744:11": {
+  "src": "52efdb6843",
+  "en": "{c23.k21}, please take this."
+ },
+ "s744:12": {
+  "src": "6f93b30dfc",
+  "en": "What a cute flower! Thank you, {c23.k32}!"
+ },
+ "s744:13": {
+  "src": "99f6c4ae1e",
+  "en": "Not at all..."
+ },
+ "s744:14": {
+  "src": "f1b533f8d8",
+  "en": "I cannot forget how you smiled that time, {c23.k21}... Did it trouble you?"
+ },
+ "s744:15": {
+  "src": "ab2c6cda2f",
+  "en": "No, I'm happy."
+ },
+ "s744:16": {
+  "src": "ac0879e40a",
+  "en": "It's just that I don't have any more room to put them."
+ },
+ "s744:17": {
+  "src": "bebecf174a",
+  "en": "Is that so?"
+ },
+ "s744:18": {
+  "src": "58f0b2dbed",
+  "en": "I wish that we could use them for something besides decoration, but..."
+ },
+ "s744:19": {
+  "src": "c41e9a2637",
+  "en": "when it comes to using flowers, all I can think of is flower fortune-telling."
+ },
+ "s744:20": {
+  "src": "eff5e71f7d",
+  "en": "Flower fortune-telling?"
+ },
+ "s744:21": {
+  "src": "6f09550d5a",
+  "en": "You don't know it? Then I'll teach you, so let's try it together."
+ },
+ "s744:22": {
+  "src": "05b181f0b2",
+  "en": "You hold a flower, and think of someone that you love..."
+ },
+ "s744:23": {
+  "src": "eb966cc654",
+  "en": "Are you thinking of them?"
+ },
+ "s744:24": {
+  "src": "7236959f2f",
+  "en": "Yes. Of you, {c23.k21}."
+ },
+ "s744:25": {
+  "src": "d1521f81d3",
+  "en": "Ugh... A-Anyway, let's go on."
+ },
+ "s744:26": {
+  "src": "256eec9206",
+  "en": "You say \"loves me\" and \"loves me not\" by turns,"
+ },
+ "s744:27": {
+  "src": "4193b3758c",
+  "en": "and pull off the petals one by one..."
+ },
+ "s744:28": {
+  "src": "b8bdf4fe0a",
+  "en": "I understand. Loves me, loves me not, loves me..."
+ },
+ "s744:29": {
+  "src": "f5994baad0",
+  "en": "(Huh? What if this...)"
+ },
+ "s744:30": {
+  "src": "b2c30da87b",
+  "en": "(What happens if it ends on \"loves me not\"...?)"
+ },
+ "s744:31": {
+  "src": "8ad58caca9",
+  "en": "Loves me, loves me not..."
+ },
+ "s744:32": {
+  "src": "8b1a552534",
+  "en": "(Oh, please let it end on \"loves me\"...!)"
+ },
+ "s744:33": {
+  "src": "d9825ceda3",
+  "en": "...Loves me not, loves me. The petals are all gone."
+ },
+ "s744:34": {
+  "src": "9130fbe9cc",
+  "en": "{c23.k21}, is this all right?"
+ },
+ "s744:35": {
+  "src": "5e5aab8543",
+  "en": "S-Sure."
+ },
+ "s744:36": {
+  "src": "3c48106ac1",
+  "en": "(I'm glad... It ended on \"loves me.\")"
+ },
+ "s744:37": {
+  "src": "7af6de8ced",
+  "en": "It is accurate, is it not?"
+ },
+ "s744:38": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s744:39": {
+  "src": "4c2035f4ac",
+  "en": "For you do love me, do you not, {c23.k21}?"
+ },
+ "s744:40": {
+  "src": "55efa1d85a",
+  "en": "W-Well... Yes."
+ },
+ "s744:41": {
+  "src": "4bb58dd4ba",
+  "en": "Then it is your turn next, {c23.k21}."
+ },
+ "s744:42": {
+  "src": "728b43c57b",
+  "en": "Huh, I'm doing it, too?"
+ },
+ "s744:43": {
+  "src": "ea8e996c0d",
+  "en": "Yes. Please test my heart with this flower, too, {c23.k21}."
+ },
+ "s744:44": {
+  "src": "f4682c327a",
+  "en": "...We don't know how it'll turn out, you know?"
+ },
+ "s744:45": {
+  "src": "f59072f46a",
+  "en": "I am aware of that."
+ },
+ "s744:46": {
+  "src": "04334b2ca9",
+  "en": "It might end on \"loves me not,\" you know?"
+ },
+ "s744:47": {
+  "src": "ff0eee5e9e",
+  "en": "You need not worry. Now, {c23.k21}."
+ },
+ "s744:48": {
+  "src": "aa23e05425",
+  "en": "All right. Then here I go."
+ },
+ "s744:49": {
+  "src": "7f7fa0d941",
+  "en": "Loves me, loves me not, loves me..."
+ },
+ "s744:50": {
+  "src": "b712ffd538",
+  "en": "Loves me, loves me not..."
+ },
+ "s744:51": {
+  "src": "4111270d39",
+  "en": "(Hm? With this many left, it'll end on \"loves me not\"...)"
+ },
+ "s744:52": {
+  "src": "9b3c860a9a",
+  "en": "Is something the matter?"
+ },
+ "s744:53": {
+  "src": "7e8c0b1c4f",
+  "en": "Um... Shall we stop the fortune-telling about now?"
+ },
+ "s744:54": {
+  "src": "f6c703dd01",
+  "en": "No. Please go on to the end."
+ },
+ "s744:55": {
+  "src": "aa9c1b3acb",
+  "en": "Huh, but then..."
+ },
+ "s744:56": {
+  "src": "5032fc79b0",
+  "en": "It is all right. Please believe in my love."
+ },
+ "s744:57": {
+  "src": "b4dbf151dc",
+  "en": "...All right."
+ },
+ "s744:58": {
+  "src": "f26bf15d69",
+  "en": "Let what bother me?"
+ },
+ "s744:59": {
+  "src": "b3b8e0338e",
+  "en": "However this fortune-telling turns out."
+ },
+ "s744:60": {
+  "src": "40e761fb3c",
+  "en": "Yes. I am aware of that."
+ },
+ "s744:61": {
+  "src": "5d8f728d87",
+  "en": "Can you not believe in my heart, {c23.k21}?"
+ },
+ "s744:62": {
+  "src": "a41d8f9798",
+  "en": "Huh? That's not it... but..."
+ },
+ "s744:63": {
+  "src": "eecd377364",
+  "en": "Then please go on to the very end."
+ },
+ "s744:64": {
+  "src": "b4dbf151dc",
+  "en": "...All right."
+ },
+ "s744:65": {
+  "src": "35ce00c6d0",
+  "en": "Then I'll go on, okay--?"
+ },
+ "s744:66": {
+  "src": "ae91af247f",
+  "en": "Loves me, loves me not, loves me... Loves me not. Oh..."
+ },
+ "s744:67": {
+  "src": "829246ac77",
+  "en": "The petals... are all gone."
+ },
+ "s744:68": {
+  "src": "37ff50bd5b",
+  "en": "No, {c23.k21}. There is still... one petal left."
+ },
+ "s744:69": {
+  "src": "076e48d4dd",
+  "en": "Huh, where...?"
+ },
+ "s744:70": {
+  "src": "e00897d875",
+  "en": "Here."
+ },
+ "s744:71": {
+  "src": "b9a66f47ce",
+  "en": "You see...? My heart belongs to you, {c23.k21}. Surely you know that already?"
+ }
+}

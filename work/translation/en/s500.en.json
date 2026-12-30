@@ -1,0 +1,98 @@
+{
+ "s500:0": {
+  "src": "9e645702dd",
+  "en": "Wait a minute. It should be around here..."
+ },
+ "s500:1": {
+  "src": "152802c2ff",
+  "en": "What's the matter? Weren't we in a hurry to get away?"
+ },
+ "s500:2": {
+  "src": "161cad990c",
+  "en": "{c23.k21}!"
+ },
+ "s500:3": {
+  "src": "d16cf16632",
+  "en": "{c23.k21}, you're safe. I'm so glad."
+ },
+ "s500:4": {
+  "src": "b09d3eff14",
+  "en": "You too, {c23.k30}! Everyone, you came for me."
+ },
+ "s500:5": {
+  "src": "87f7e209cd",
+  "en": "We were waiting for you to come."
+ },
+ "s500:6": {
+  "src": "fc69b5e900",
+  "en": "I can't believe that he really got you out alone, with all those guards."
+ },
+ "s500:7": {
+  "src": "cd86c18066",
+  "en": "To be honest, when I heard about it, I thought that he'd given up all hope..."
+ },
+ "s500:8": {
+  "src": "3c8f86c040",
+  "en": "Me too... I couldn't believe my eyes. I wondered what he was going to do."
+ },
+ "s500:9": {
+  "src": "8aedf6027b",
+  "en": "Even if we'd all gone, we'd only have lost if it came to a fight."
+ },
+ "s500:10": {
+  "src": "8fd0929efd",
+  "en": "You're the one who did something reckless without a plan. That was a close call."
+ },
+ "s500:11": {
+  "src": "c888d72418",
+  "en": "W-Well, that's..."
+ },
+ "s500:12": {
+  "src": "7db38ea27c",
+  "en": "I had my hands full, too!"
+ },
+ "s500:13": {
+  "src": "0c5679c2dc",
+  "en": "Good grief... It's fine that you two get along so well,"
+ },
+ "s500:14": {
+  "src": "ffaa4da389",
+  "en": "but please leave the quarreling at that."
+ },
+ "s500:15": {
+  "src": "abd6b2386a",
+  "en": "You're right. We've finally gotten to see everyone--"
+ },
+ "s500:16": {
+  "src": "60dcb81a96",
+  "en": "Huh, there are only four of you? Where are the others?"
+ },
+ "s500:17": {
+  "src": "2c44969473",
+  "en": "We'll meet up with the rest of them a little further on."
+ },
+ "s500:18": {
+  "src": "429c102d45",
+  "en": "They are throwing {w47} into confusion, so that the {w29}s cannot come after us."
+ },
+ "s500:19": {
+  "src": "11ff22fc4d",
+  "en": "Oh... Then the ones who shot the arrows were..."
+ },
+ "s500:20": {
+  "src": "4cb8f61c03",
+  "en": "That was us. Everyone was surprised, were they not?"
+ },
+ "s500:21": {
+  "src": "b023234e6c",
+  "en": "You saved us. Thank you, everyone."
+ },
+ "s500:22": {
+  "src": "5dc1f8540c",
+  "en": "It's too early to celebrate. Wait until we're all safely out of {w47}."
+ },
+ "s500:23": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ }
+}

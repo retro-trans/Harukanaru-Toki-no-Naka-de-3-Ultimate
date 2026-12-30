@@ -1,0 +1,302 @@
+{
+ "s333:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s333:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s333:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s333:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s333:4": {
+  "src": "2010862579",
+  "en": "Masaomi B, Chapter 6"
+ },
+ "s333:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s333:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s333:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s333:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s333:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s333:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s333:11": {
+  "src": "382983652c",
+  "en": "(Whatever it takes, I'll make the {w259} come true!)"
+ },
+ "s333:12": {
+  "src": "025e4f63ab",
+  "en": "(I'll persuade {c23.k35}.)"
+ },
+ "s333:13": {
+  "src": "1d24e58055",
+  "en": "(If I say that the surprise attack will fail, maybe she'll change her mind.)"
+ },
+ "s333:14": {
+  "src": "025e4f63ab",
+  "en": "(I'll persuade {c23.k35}.)"
+ },
+ "s333:15": {
+  "src": "1d24e58055",
+  "en": "(If I say that the surprise attack will fail, maybe she'll change her mind.)"
+ },
+ "s333:16": {
+  "src": "fad7515dac",
+  "en": "I can't change fate, whatever I do here."
+ },
+ "s333:17": {
+  "src": "ffaf6fadcf",
+  "en": "(Now I have to stop her, even if I have to threaten her.)"
+ },
+ "s333:18": {
+  "src": "377bdece12",
+  "en": "(Is this all that I can do?)"
+ },
+ "s333:19": {
+  "src": "ab4fa338e0",
+  "en": "When we came back to {w46}, we were to march on {w117}, near {w53}, the {w244} stronghold."
+ },
+ "s333:20": {
+  "src": "9fb84d2400",
+  "en": "...Once again."
+ },
+ "s333:21": {
+  "src": "7869e4f8d5",
+  "en": "Now, everyone. Please attack the {w244} while they are off their guard, and destroy them."
+ },
+ "s333:22": {
+  "src": "1fe8f6f384",
+  "en": "What do you mean?! --Don't tell me that these {w259} were a lie from the start."
+ },
+ "s333:23": {
+  "src": "21be0ea653",
+  "en": "(If the battle starts here... I'll have to fight {c23.k22} again...)"
+ },
+ "s333:24": {
+  "src": "437d54374e",
+  "en": "{c23.k35}, the surprise attack will fail. Are you still going to do it?"
+ },
+ "s333:25": {
+  "src": "8657beb949",
+  "en": "Oh... And who is {c23.k21}?"
+ },
+ "s333:26": {
+  "src": "18cfd78128",
+  "en": "{c23.k21}, what do you mean, the surprise attack will fail?"
+ },
+ "s333:27": {
+  "src": "ad5c6b7f34",
+  "en": "{c21}... Then {c23.k21} is the {w477}, is she not?"
+ },
+ "s333:28": {
+  "src": "49c485be33",
+  "en": "I heard that you did so well at {w52}, and yet you are quite faint of heart."
+ },
+ "s333:29": {
+  "src": "c00b06d820",
+  "en": "It isn't that I'm faint of heart or anything. This surprise attack is going to fail."
+ },
+ "s333:30": {
+  "src": "bf98de3c5a",
+  "en": "Would it not fail because you think that it will?"
+ },
+ "s333:31": {
+  "src": "c9e8031e2c",
+  "en": "And if the enemy is so strong that a surprise attack fails, we can hardly fight them head-on."
+ },
+ "s333:32": {
+  "src": "7a10beb0f3",
+  "en": "So let's make peace, so that we don't have to fight.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s333:33": {
+  "src": "a556db39b4",
+  "en": "Heeheehee. It is a pity for you, but it is already too late, {c23.k21}."
+ },
+ "s333:34": {
+  "src": "af2836eb51",
+  "en": "(I'm sorry, I'm so sorry... {c23.k22}...)"
+ },
+ "s333:35": {
+  "src": "00332b4a97",
+  "en": "I can't do something that cowardly."
+ },
+ "s333:36": {
+  "src": "43cc9a6f92",
+  "en": "{c23.k23}, even if they are {c23.k34}'s orders?"
+ },
+ "s333:37": {
+  "src": "d0bf07922d",
+  "en": "--{c23.k34}'s..."
+ },
+ "s333:38": {
+  "src": "ac41ed9799",
+  "en": "That is right. And it is already too late."
+ },
+ "s333:39": {
+  "src": "3025053469",
+  "en": "{c23.k35}, please make peace.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s333:40": {
+  "src": "77636af229",
+  "en": "Oh, my, what a glare... What a frightening girl."
+ },
+ "s333:41": {
+  "src": "0b246ea272",
+  "en": "{c23.k21}, peace between the {w245} and the {w244} is only a dream. You have no choice but to fight.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s333:42": {
+  "src": "dc5ad607ef",
+  "en": "So you won't listen to what I say..."
+ },
+ "s333:43": {
+  "src": "368b649106",
+  "en": "(I'm sorry, {c23.k22}... There's nothing that I can do.)"
+ },
+ "s333:44": {
+  "src": "04113a3685",
+  "en": "({c23.k22} is betting on these {w259}. I can't be picky about how I do it!)"
+ },
+ "s333:45": {
+  "src": "80d5a1840d",
+  "en": "{c23.k35}, stop tricking the {w244}! Please make peace.",
+  "drop": [
+   "{w259}"
+  ]
+ },
+ "s333:46": {
+  "src": "36ffaa4ebd",
+  "en": "--{c23.k21}! What are you...?!"
+ },
+ "s333:47": {
+  "src": "bc40ef7ad6",
+  "en": "Oh, my... Are you not pointing your sword at the wrong person?"
+ },
+ "s333:48": {
+  "src": "fa888b1029",
+  "en": "And it is pointless to threaten me."
+ },
+ "s333:49": {
+  "src": "1c6076301e",
+  "en": "{c23.k34}'s orders are absolute. They will not change now. Whatever you do."
+ },
+ "s333:50": {
+  "src": "05f53c993b",
+  "en": "(She... There's a sword pointed at her, and she isn't shaken at all...)"
+ },
+ "s333:51": {
+  "src": "298189e5a9",
+  "en": "Now, please put away that dangerous thing."
+ },
+ "s333:52": {
+  "src": "9ad008a5d0",
+  "en": "If you do it now, I shall overlook this little madness."
+ },
+ "s333:53": {
+  "src": "669c673ac9",
+  "en": "Happily, only your friends seem to be here... Is that not so?"
+ },
+ "s333:54": {
+  "src": "3f44fd0b03",
+  "en": "{c23.k21}!! Put away your sword, now."
+ },
+ "s333:55": {
+  "src": "06cb714e4e",
+  "en": "(Even if I go this far, I can't stop the battle?)"
+ },
+ "s333:56": {
+  "src": "40c2f95fe2",
+  "en": "{c23.k35}, I beg your pardon. I'll take the blame for this..."
+ },
+ "s333:57": {
+  "src": "397437d98b",
+  "en": "It is all right, {c23.k23}. Whatever happens now, it is too late."
+ },
+ "s333:58": {
+  "src": "144f1079c7",
+  "en": "The {w259} must have broken down by now. Heeheehee."
+ },
+ "s333:59": {
+  "src": "0ceb21dd4b",
+  "en": "What do you mean...?"
+ },
+ "s333:60": {
+  "src": "fa46d0ae69",
+  "en": "I have already sent a false me to {w53} as an envoy."
+ },
+ "s333:61": {
+  "src": "211b74ed89",
+  "en": "I could hardly go to such a dangerous place myself."
+ },
+ "s333:62": {
+  "src": "a381bae971",
+  "en": "Was all of that on {c23.k34}'s orders, too...?"
+ },
+ "s333:63": {
+  "src": "31f43eedba",
+  "en": "Yes. Of course."
+ },
+ "s333:64": {
+  "src": "751a9c4ec0",
+  "en": "{w255}, Lord Kurou! I have a report!"
+ },
+ "s333:65": {
+  "src": "58610d481a",
+  "en": "Lord Kajiwara has just begun the attack on the {w269} woods."
+ },
+ "s333:66": {
+  "src": "377c6c6310",
+  "en": "Thank you for your report. --Now... the battle has already begun."
+ },
+ "s333:67": {
+  "src": "b0a92328d6",
+  "en": "If you do not attack here, what will become of {c23.k27}?"
+ },
+ "s333:68": {
+  "src": "a8be323a66",
+  "en": "If you abandoned {c23.k27}, {c23.k34} would surely be furious."
+ },
+ "s333:69": {
+  "src": "4530c0ce0b",
+  "en": "{c18}Is there no other way...?"
+ },
+ "s333:70": {
+  "src": "d028f5fbd4",
+  "en": "We'll strike {w121}, behind {w53}, and support {c23.k27}!"
+ },
+ "s333:71": {
+  "src": "3926b6e193",
+  "en": "To {w121}... And then... I'll..."
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "s180:0": {
+  "src": "558f48c4a6",
+  "en": "It's toward {w78}! Hurry!"
+ },
+ "s180:1": {
+  "src": "4abd11a6e2",
+  "en": "Yes, sir!"
+ },
+ "s180:2": {
+  "src": "b45c244b1d",
+  "en": "What's going on? Everyone's running that way in a panic..."
+ },
+ "s180:3": {
+  "src": "73b482e340",
+  "en": "Hey, wait! What happened?"
+ },
+ "s180:4": {
+  "src": "10932e7184",
+  "en": "Lord Kurou! It's a comet! A huge comet has appeared."
+ },
+ "s180:5": {
+  "src": "4b7734f0e8",
+  "en": "A comet... An ill omen."
+ },
+ "s180:6": {
+  "src": "f31868a001",
+  "en": "The comet's appearance may be an effect of our breaking the three curses."
+ },
+ "s180:7": {
+  "src": "322372d69f",
+  "en": "I think they said {w78}. Let's go and see, anyway."
+ },
+ "s180:8": {
+  "src": "c3b8e7d403",
+  "en": "Let's go to {w78} and find out what's happening."
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "s176:0": {
+  "src": "965b95475c",
+  "en": "We've come back, after all. Let's get some rest."
+ },
+ "s176:1": {
+  "src": "fe18b94c40",
+  "en": "You're right, we have to hurry and find {c23.k39}."
+ },
+ "s176:2": {
+  "src": "7986202930",
+  "en": "Don't blame only {c23.k27}."
+ },
+ "s176:3": {
+  "src": "6db355acbc",
+  "en": "(These people scare me, too...)"
+ },
+ "s176:4": {
+  "src": "e31ef710b0",
+  "en": "But we did seal that {w30} just now."
+ },
+ "s176:5": {
+  "src": "3d79718605",
+  "en": "{c23.k27}, your home is... pretty impressive, isn't it?"
+ },
+ "s176:6": {
+  "src": "af22c41213",
+  "en": "You think so? Well, it's big enough for everyone to stay without any trouble."
+ },
+ "s176:7": {
+  "src": "c4efaa82c8",
+  "en": "But it's not all that spacious, right?"
+ },
+ "s176:8": {
+  "src": "fd0a7cc79d",
+  "en": "(Not counting {c23.k27} and {c23.k30}...)"
+ },
+ "s176:9": {
+  "src": "abbdedd404",
+  "en": "(a house that's fine with nine people dropping in... has to be really big.)"
+ },
+ "s176:10": {
+  "src": "4bd7e52d1c",
+  "en": "Hm? Is something giving you trouble after all?"
+ },
+ "s176:11": {
+  "src": "95bb3f3f92",
+  "en": "N-No, nothing like that."
+ },
+ "s176:12": {
+  "src": "a64cf9cf40",
+  "en": "I was just thinking that the housing situation's pretty different from our world."
+ },
+ "s176:13": {
+  "src": "285eaeb3d7",
+  "en": "Housing situation?"
+ },
+ "s176:14": {
+  "src": "68a118e4dc",
+  "en": "In the world where we lived, a house of this size would easily count as a mansion."
+ },
+ "s176:15": {
+  "src": "e3fc994253",
+  "en": "Huh. This, a mansion... So does that mean I own a mansion, too?"
+ },
+ "s176:16": {
+  "src": "eab350ce32",
+  "en": "{c23.k27}, don't talk nonsense in front of the house."
+ },
+ "s176:17": {
+  "src": "1ce138f2f1",
+  "en": "Yes, yes."
+ },
+ "s176:18": {
+  "src": "5bc935ea3e",
+  "en": "Since we've come all the way back here..."
+ },
+ "s176:19": {
+  "src": "3e0b13314e",
+  "en": "shall we call it a day for the search?"
+ },
+ "s176:20": {
+  "src": "ef73cdfd66",
+  "en": "Taking a break already? There are {w30} around, you know. Hurry it up a little."
+ },
+ "s176:21": {
+  "src": "ef0022ac7c",
+  "en": "We've come back to {c23.k27}'s home, but what should we do?"
+ },
+ "s176:22": {
+  "src": "630b3855f4",
+  "en": "Right? It'll be too late once there's trouble."
+ },
+ "s176:23": {
+  "src": "13619af3e9",
+  "en": "Then it's settled."
+ },
+ "s176:24": {
+  "src": "ef662c87a2",
+  "en": "Got it. Then I'm heading out for a bit."
+ },
+ "s176:25": {
+  "src": "f5b843ffec",
+  "en": "You're going to keep investigating?"
+ },
+ "s176:26": {
+  "src": "2dddbcc4ee",
+  "en": "Yeah, I might be late, too. Don't bother with supper for me today."
+ },
+ "s176:27": {
+  "src": "0641b5c7e6",
+  "en": "{c23.k22}, may I go with you?"
+ },
+ "s176:28": {
+  "src": "612f6299e0",
+  "en": "Hm?"
+ },
+ "s176:29": {
+  "src": "bff40bfe30",
+  "en": "This is... the {w244}'s... It is my clan's problem."
+ },
+ "s176:30": {
+  "src": "506b48d6bc",
+  "en": "I see. Well, I can't tell much about {w30} and defilement by myself."
+ },
+ "s176:31": {
+  "src": "5c803f4f9f",
+  "en": "Thanks. I'm counting on you, {c23.k28}."
+ },
+ "s176:32": {
+  "src": "b66c825aa2",
+  "en": "Yes. I am in your hands."
+ },
+ "s176:33": {
+  "src": "22ad51e069",
+  "en": "They both left."
+ },
+ "s176:34": {
+  "src": "e0cae4413c",
+  "en": "And he never does any work normally. What's gotten into {c23.k22} lately?"
+ },
+ "s176:35": {
+  "src": "ccdaa28d27",
+  "en": "It's a good thing, isn't it? It's a help to have someone who's motivated."
+ },
+ "s176:36": {
+  "src": "dc79f3a02d",
+  "en": "Well, we decided to rest, so let's get a good rest."
+ },
+ "s176:37": {
+  "src": "cd4b779483",
+  "en": "I'm home. Now we can finally relax."
+ },
+ "s176:38": {
+  "src": "7a78376883",
+  "en": "Yes. You must all be tired. Shall we have some tea?"
+ },
+ "s176:39": {
+  "src": "c11cc4d096",
+  "en": "That sounds nice. Shall I get it ready?"
+ },
+ "s176:40": {
+  "src": "16f5f7c9d0",
+  "en": "...What is this...?"
+ },
+ "s176:41": {
+  "src": "8932f79b7d",
+  "en": "{c23.k31}, is something wrong?"
+ },
+ "s176:42": {
+  "src": "6807853bb7",
+  "en": "...I have a bad feeling."
+ },
+ "s176:43": {
+  "src": "20de48a028",
+  "en": "A bad feeling?"
+ },
+ "s176:44": {
+  "src": "8a2f89de55",
+  "en": "Yes, something is watching. --{c23.k21}, {c23.k26}, gather the {w480}."
+ },
+ "s176:45": {
+  "src": "81f2dab03b",
+  "en": "Hey, what's the matter? What's watching?"
+ },
+ "s176:46": {
+  "src": "e32dd9c7bd",
+  "en": "It is here. It is coming straight for us."
+ },
+ "s176:47": {
+  "src": "5a9a8f0da0",
+  "en": "{c23.k21}, let's go. --Hurry!"
+ },
+ "s176:48": {
+  "src": "990bbe561a",
+  "en": "What was that?!"
+ },
+ "s176:49": {
+  "src": "92aee520c6",
+  "en": "It is close. In front of the house."
+ },
+ "s176:50": {
+  "src": "51341949d3",
+  "en": "Graaaaaah!"
+ },
+ "s176:51": {
+  "src": "0417971b79",
+  "en": "It must have a lot of time on its hands, to come all the way out here."
+ },
+ "s176:52": {
+  "src": "ca77c215bc",
+  "en": "Why would this {w30}...?"
+ },
+ "s176:53": {
+  "src": "128f8344e7",
+  "en": "Who cares what an {w30} wants? Let's just take it down!"
+ },
+ "s176:54": {
+  "src": "4321ae5d45",
+  "en": "Phew... That was sudden, but we managed to protect your home, {c23.k27}."
+ },
+ "s176:55": {
+  "src": "b005121c16",
+  "en": "Y-Yeah... Thank you, {c23.k21}."
+ },
+ "s176:56": {
+  "src": "6f568f3c83",
+  "en": "What is this noise?"
+ },
+ "s176:57": {
+  "src": "a0f9c686b9",
+  "en": "{c23.k34}?!"
+ },
+ "s176:58": {
+  "src": "f0af0d07fd",
+  "en": "{c23.k34}, why are you here?"
+ },
+ "s176:59": {
+  "src": "6ebd14503a",
+  "en": "I had an uneasy feeling, so I urged him to come and see how you were."
+ },
+ "s176:60": {
+  "src": "4762226228",
+  "en": "Though it seems there was no need for {c23.k34} to come himself."
+ },
+ "s176:61": {
+  "src": "0cd8d47c13",
+  "en": "It appears that this young lady-- the {w477}, sealed it for us."
+ },
+ "s176:62": {
+  "src": "633895d8db",
+  "en": "So you are the {w477}."
+ },
+ "s176:63": {
+  "src": "924d2a1abe",
+  "en": "...Okay."
+ },
+ "s176:64": {
+  "src": "804df38733",
+  "en": "({w11}... The one who threatened {c23.k27}...)"
+ },
+ "s176:65": {
+  "src": "311c581141",
+  "en": "It seems that the tale of your divine power to seal {w30} is no falsehood."
+ },
+ "s176:66": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s176:67": {
+  "src": "7640483bb5",
+  "en": "{c23.k27}."
+ },
+ "s176:68": {
+  "src": "096ac61e5a",
+  "en": "Y-Yes, my lord..."
+ },
+ "s176:69": {
+  "src": "0a1ea8dcd0",
+  "en": "I hear that you did well at {w53}."
+ },
+ "s176:70": {
+  "src": "34468476f1",
+  "en": "No, I only followed your orders..."
+ },
+ "s176:71": {
+  "src": "4b26056530",
+  "en": "But you seem to be making no progress in hunting down the {w244} who slipped into {w47}."
+ },
+ "s176:72": {
+  "src": "a783b4f3c9",
+  "en": "{c18}F-Forgive me, my lord!"
+ },
+ "s176:73": {
+  "src": "0d224c3768",
+  "en": "You shouldn't have much time to relax at home, should you?"
+ },
+ "s176:74": {
+  "src": "562f7b5f9c",
+  "en": "{c18}Y-Yes, my lady...{c19}"
+ },
+ "s176:75": {
+  "src": "891f0e5294",
+  "en": "({c23.k27} is so tense...)"
+ },
+ "s176:76": {
+  "src": "8debcbe20b",
+  "en": "All of us are hunting the {w244}."
+ },
+ "s176:77": {
+  "src": "4427c67851",
+  "en": "If we haven't been able to stop the {w244}'s plan yet, all of us are responsible."
+ },
+ "s176:78": {
+  "src": "747345acf2",
+  "en": "That's right, {c23.k34}. The fault isn't {c23.k27}'s, but mine--"
+ },
+ "s176:79": {
+  "src": "b4e03dcf77",
+  "en": "Enough, {c23.k23}."
+ },
+ "s176:80": {
+  "src": "5cf43a9736",
+  "en": "{c23.k34}. I'm well aware that you are angry."
+ },
+ "s176:81": {
+  "src": "1a0619abd9",
+  "en": "But this is a search that takes time. Might I ask for your understanding?"
+ },
+ "s176:82": {
+  "src": "7ec3b4ab0e",
+  "en": "My, {c23.k34} isn't angry, you know."
+ },
+ "s176:83": {
+  "src": "28fc0b1813",
+  "en": "If anything, we were entertained... weren't we?"
+ },
+ "s176:84": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s176:85": {
+  "src": "849b24852a",
+  "en": "(...I'm scared... Is he glaring at me?)"
+ },
+ "s176:86": {
+  "src": "13f88c2f1f",
+  "en": "That means there's at least one less {w30} in {w47}, right?"
+ },
+ "s176:87": {
+  "src": "283cd4bd16",
+  "en": "Hehehe. So there is."
+ },
+ "s176:88": {
+  "src": "63753b16ec",
+  "en": "{w479}, you showed me something amusing today."
+ },
+ "s176:89": {
+  "src": "f5e1406090",
+  "en": "Phew! That was a shock. {c23.k34}, just showing up like that."
+ },
+ "s176:90": {
+  "src": "29f057c04f",
+  "en": "He was somehow... an incredible person."
+ },
+ "s176:91": {
+  "src": "5ee5aa4d21",
+  "en": "Just his being here changed the whole atmosphere..."
+ },
+ "s176:92": {
+  "src": "53b02f5bd4",
+  "en": "That is the stature of the {w318} of the {w245}."
+ },
+ "s176:93": {
+  "src": "0a0ab82dbd",
+  "en": "Thanks for just now. You all stood up for me."
+ },
+ "s176:94": {
+  "src": "76b126b826",
+  "en": "Oh... Of course we did."
+ },
+ "s176:95": {
+  "src": "dee77b3e1d",
+  "en": "I'm so sorry. You got scared because I was being scolded."
+ },
+ "s176:96": {
+  "src": "736dba84e5",
+  "en": "It's fine. It wasn't your fault, {c23.k27}."
+ },
+ "s176:97": {
+  "src": "0c0aab7455",
+  "en": "Thank you, {c23.k21}!"
+ },
+ "s176:98": {
+  "src": "807b5e78d4",
+  "en": "If you hadn't been so quick-witted, I'd have been in trouble!"
+ },
+ "s176:99": {
+  "src": "58aa5151c6",
+  "en": "Oh, come on... You're exaggerating, {c23.k27}."
+ },
+ "s176:100": {
+  "src": "f438ebaad2",
+  "en": "In any case... {c23.k34} has reprimanded us."
+ },
+ "s176:101": {
+  "src": "ee7df3b555",
+  "en": "{w30} are appearing even in a place like this. We have to hurry and solve these apparitions."
+ },
+ "s176:102": {
+  "src": "0975529707",
+  "en": "So an {w30} showed up here?"
+ },
+ "s176:103": {
+  "src": "0c05d3d668",
+  "en": "Oh, {c23.k22}, {c23.k28}. You're back."
+ },
+ "s176:104": {
+  "src": "cec8534d3d",
+  "en": "...Forgive me. I was away from {c23.k21}'s side at a crucial time."
+ },
+ "s176:105": {
+  "src": "166943d270",
+  "en": "No... I can't lose to an {w30} like this!"
+ },
+ "s176:106": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s176:107": {
+  "src": "e9f318ad64",
+  "en": "The {w30} ran away? Why?!"
+ },
+ "s176:108": {
+  "src": "2fb66bcb9e",
+  "en": "Was it an {w30} that the {w244} control, perhaps?"
+ },
+ "s176:109": {
+  "src": "35f31a082f",
+  "en": "But then it would have no reason to leave the {w479} and flee..."
+ },
+ "s176:110": {
+  "src": "cd42215afc",
+  "en": "...I don't think it was the {w244}'s."
+ },
+ "s176:111": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s176:112": {
+  "src": "8cabf47ece",
+  "en": "W-Well, anyway, it's good that everyone's safe, right?"
+ },
+ "s176:113": {
+  "src": "d0ad9f0cc3",
+  "en": "You are right. We are safe, even though some of the {w480} were missing."
+ },
+ "s176:114": {
+  "src": "40da2ad542",
+  "en": "When {c23.k22} and the others come back, I am sure that we can win next time."
+ },
+ "s176:115": {
+  "src": "acbda192c7",
+  "en": "Oh, look. They are just coming back."
+ },
+ "s176:116": {
+  "src": "de5b5b5e49",
+  "en": "Did... something happen?"
+ },
+ "s176:117": {
+  "src": "4a9d2250cf",
+  "en": "An {w30} showed up out of nowhere. It ran away all of a sudden, though."
+ },
+ "s176:118": {
+  "src": "4acb326cb9",
+  "en": "I see. So staying home was the right call. Man, just my luck."
+ }
+}

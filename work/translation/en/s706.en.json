@@ -1,0 +1,854 @@
+{
+ "s706:0": {
+  "src": "e365bb42c3",
+  "en": "Someone might be there..."
+ },
+ "s706:1": {
+  "src": "557730ffd3",
+  "en": "But never mind. I'll hurry up and go to bed."
+ },
+ "s706:2": {
+  "src": "133f9fd931",
+  "en": "...! Something's here."
+ },
+ "s706:3": {
+  "src": "bcd70bbb37",
+  "en": "What strong power..."
+ },
+ "s706:4": {
+  "src": "679d6406cf",
+  "en": "So these are the Onryou that Hakuryuu talked about, the ones that will destroy Kyou."
+ },
+ "s706:5": {
+  "src": "da5d48eb9d",
+  "en": "Here it comes. Be careful, everyone!"
+ },
+ "s706:6": {
+  "src": "9ef6dba774",
+  "en": "...Ngh... It's no good. We're not strong enough to beat it."
+ },
+ "s706:7": {
+  "src": "5d3467f2d3",
+  "en": "We... did it."
+ },
+ "s706:8": {
+  "src": "290545eb45",
+  "en": "We beat it!"
+ },
+ "s706:9": {
+  "src": "95911fa249",
+  "en": "Haha, I was on edge at first, wondering how it'd turn out, though."
+ },
+ "s706:10": {
+  "src": "0c356f3888",
+  "en": "Not bad at all. I'm impressed."
+ },
+ "s706:11": {
+  "src": "88f713249f",
+  "en": "Did we beat it...? I can't believe it..."
+ },
+ "s706:12": {
+  "src": "92f1ae7dd4",
+  "en": "My hands are still shaking. I think I could only fight to the end because I was with you."
+ },
+ "s706:13": {
+  "src": "1f693e5dbc",
+  "en": "Not bad. You were really something."
+ },
+ "s706:14": {
+  "src": "c50c6ca06f",
+  "en": "I can't help but fall for you all over again."
+ },
+ "s706:15": {
+  "src": "fedff33d3e",
+  "en": "That's Ryuujin's Priestess for you. This will add to your fame as a warrior, too."
+ },
+ "s706:16": {
+  "src": "df931d93c7",
+  "en": "Even I couldn't help but be fascinated by the way that you wield your sword."
+ },
+ "s706:17": {
+  "src": "66c31a82e8",
+  "en": "I'm glad. I thought that we were done for, but we managed to survive somehow."
+ },
+ "s706:18": {
+  "src": "c65c401f4c",
+  "en": "Good grief... It's way too reckless to take on an enemy that strong."
+ },
+ "s706:19": {
+  "src": "31bafcb4d1",
+  "en": "We did it! We did it! It's our great victory!"
+ },
+ "s706:20": {
+  "src": "5c7a6a54f2",
+  "en": "Isn't it amazing? Won't this turn into a legend?"
+ },
+ "s706:21": {
+  "src": "37eee5ddb1",
+  "en": "...Now the disturbance of the energies is set right, and the poor souls are saved, too."
+ },
+ "s706:22": {
+  "src": "bc40033246",
+  "en": "It is thanks to you, {c23.k21}."
+ },
+ "s706:23": {
+  "src": "020c7a43f0",
+  "en": "So you have grasped the future. You did well, {c23.k21}."
+ },
+ "s706:24": {
+  "src": "61ae62cc89",
+  "en": "It is proof that there is no doubt in your sword."
+ },
+ "s706:25": {
+  "src": "b5c8a37a60",
+  "en": "That's amazing. You really did it."
+ },
+ "s706:26": {
+  "src": "1e3ff971b8",
+  "en": "When I'm with you, I don't feel like I could lose to anyone."
+ },
+ "s706:27": {
+  "src": "0aeef1c2f1",
+  "en": "My Priestess really does shine."
+ },
+ "s706:28": {
+  "src": "09ff908b72",
+  "en": "My heart was pounding."
+ },
+ "s706:29": {
+  "src": "6086a9cc91",
+  "en": "You really are wonderful. My Priestess shines."
+ },
+ "s706:30": {
+  "src": "480b7c50d9",
+  "en": "I cannot help but be captivated."
+ },
+ "s706:31": {
+  "src": "91873a1f7e",
+  "en": "The disturbance of the {w475} has calmed down."
+ },
+ "s706:32": {
+  "src": "712f502e48",
+  "en": "The disturbance of the {w475} has calmed down."
+ },
+ "s706:33": {
+  "src": "1b7305d9f9",
+  "en": "Phew, that was really hard, wasn't it? I'm worn out."
+ },
+ "s706:34": {
+  "src": "99203d607d",
+  "en": "I want to go home and take it easy."
+ },
+ "s706:35": {
+  "src": "089c93ca28",
+  "en": "The sun's still high. You're going home already?"
+ },
+ "s706:36": {
+  "src": "a7bc175cda",
+  "en": "Do not push yourselves. You must not make light of resting your bodies."
+ },
+ "s706:37": {
+  "src": "6ae1347b44",
+  "en": "That's {c23.k29} for you! See, he agrees with me."
+ },
+ "s706:38": {
+  "src": "d9de32aa05",
+  "en": "When you say it, {c23.k27}, it only sounds like you want to take it easy."
+ },
+ "s706:39": {
+  "src": "2abb9aa3b1",
+  "en": "Well, why not? We'll go home, and have a big banquet."
+ },
+ "s706:40": {
+  "src": "b72953f243",
+  "en": "A banquet?"
+ },
+ "s706:41": {
+  "src": "6a726e72cf",
+  "en": "When you've pulled something off, you celebrate it in style, right?"
+ },
+ "s706:42": {
+  "src": "5e78567c42",
+  "en": "Oh, that's nice! We'll eat good food, and all celebrate together."
+ },
+ "s706:43": {
+  "src": "9978127613",
+  "en": "Weren't you tired, and wanting to get a good rest?"
+ },
+ "s706:44": {
+  "src": "08880601c7",
+  "en": "It's a rest for the heart. We can't go on without some fun, too, right?"
+ },
+ "s706:45": {
+  "src": "f1acbe871d",
+  "en": "That's true. I'm looking forward to it, {c23.k26}."
+ },
+ "s706:46": {
+  "src": "66af1221bf",
+  "en": "Huh...? To what?"
+ },
+ "s706:47": {
+  "src": "f39473bce6",
+  "en": "A party's worth showing off your skills for, right?"
+ },
+ "s706:48": {
+  "src": "8bdb948c40",
+  "en": "What are you saying? Don't be so irresponsible--"
+ },
+ "s706:49": {
+  "src": "a7fad77233",
+  "en": "Wow, I'm really looking forward to it."
+ },
+ "s706:50": {
+  "src": "f666fd56a0",
+  "en": "You, too, Senpai...?"
+ },
+ "s706:51": {
+  "src": "238c56457a",
+  "en": "It can't be helped, {c23.k26}. I'll help you, too."
+ },
+ "s706:52": {
+  "src": "cfd43e5b18",
+  "en": "Mmm, a feast after we've done our best is the greatest!"
+ },
+ "s706:53": {
+  "src": "6424439b7d",
+  "en": "Geez... You mustn't get too carried away."
+ },
+ "s706:54": {
+  "src": "fe92ea0686",
+  "en": "And then the celebration for beating the strong enemy went on until late at night..."
+ },
+ "s706:55": {
+  "src": "bc9c566d19",
+  "en": "Phew, that was fun."
+ },
+ "s706:56": {
+  "src": "3d76b80e4a",
+  "en": "Maybe I ate too much. I think I'll go out into the garden for a bit."
+ },
+ "s706:57": {
+  "src": "c41d9c7abb",
+  "en": "What, you came out? I thought that you'd be asleep by now."
+ },
+ "s706:58": {
+  "src": "7b911e20b8",
+  "en": "I just felt like getting some air."
+ },
+ "s706:59": {
+  "src": "f55fac1293",
+  "en": "I see. Me, too."
+ },
+ "s706:60": {
+  "src": "98a741d20f",
+  "en": "Good work today. For once, I acted like one of the {w480}, too, right?"
+ },
+ "s706:61": {
+  "src": "69a8a5feaa",
+  "en": "It isn't bad to have times like this, either. It's so quiet that I can't believe it."
+ },
+ "s706:62": {
+  "src": "c7abcae3e4",
+  "en": "Come on, come closer."
+ },
+ "s706:63": {
+  "src": "6a5ee8d9b5",
+  "en": "You don't have to go back"
+ },
+ "s706:64": {
+  "src": "82d7e1a7f8",
+  "en": "for a while yet, right?"
+ },
+ "s706:65": {
+  "src": "adddab1aef",
+  "en": "Since we have the chance, let's do some moon-viewing, just the two of us."
+ },
+ "s706:66": {
+  "src": "3712e43579",
+  "en": "Yeah, the night breeze feels good."
+ },
+ "s706:67": {
+  "src": "e585307d49",
+  "en": "Hey, where do you think you're going at this time of night?"
+ },
+ "s706:68": {
+  "src": "41d2eb170d",
+  "en": "I just thought I'd walk around the garden a bit."
+ },
+ "s706:69": {
+  "src": "f47540780b",
+  "en": "A stroll, huh? Don't stay out too late."
+ },
+ "s706:70": {
+  "src": "01063660bc",
+  "en": "Look, the moon's already up so high."
+ },
+ "s706:71": {
+  "src": "9918c21b05",
+  "en": "It really is. It's beautiful."
+ },
+ "s706:72": {
+  "src": "4399de0f5f",
+  "en": "...You did well today. Against an enemy that tough."
+ },
+ "s706:73": {
+  "src": "f6e7f01ed4",
+  "en": "I guess it's proof of your daily training. I'm impressed."
+ },
+ "s706:74": {
+  "src": "0ded510568",
+  "en": "Huh...?"
+ },
+ "s706:75": {
+  "src": "2e30bf0591",
+  "en": "I won't say it twice. We've got an early start tomorrow, too. Hurry up and go to bed."
+ },
+ "s706:76": {
+  "src": "605b5b00b9",
+  "en": "Aww, I want to hear it at least one more time."
+ },
+ "s706:77": {
+  "src": "f9c543d939",
+  "en": "Idiot, just hurry back to your room. Good night."
+ },
+ "s706:78": {
+  "src": "7d7cb0c43b",
+  "en": "Hinoe!"
+ },
+ "s706:79": {
+  "src": "d939cc71cb",
+  "en": "I guess he isn't over here..."
+ },
+ "s706:80": {
+  "src": "3c93e315de",
+  "en": "That won't do. If you walk around this late at night, a bad guy will carry you off."
+ },
+ "s706:81": {
+  "src": "1be1d4df4e",
+  "en": "There are a lot of guys after the princess. Like me, for example... you know?"
+ },
+ "s706:82": {
+  "src": "5eae01e70d",
+  "en": "Hinoe!"
+ },
+ "s706:83": {
+  "src": "076daa9c48",
+  "en": "I came out because I thought that you might be here."
+ },
+ "s706:84": {
+  "src": "e9f344bbdd",
+  "en": "Oh...? Now that's a passionate line."
+ },
+ "s706:85": {
+  "src": "2bfb7a89be",
+  "en": "I meant to win you over, but it looks like I'll be won over first."
+ },
+ "s706:86": {
+  "src": "89a1967b54",
+  "en": "And the way you shone in today's battle is burned into my eyes as it is."
+ },
+ "s706:87": {
+  "src": "79e974d79b",
+  "en": "I didn't think that I could sleep, either. Stay here for a while."
+ },
+ "s706:88": {
+  "src": "d934f6ff80",
+  "en": "It's such a fine moonlit night. It wouldn't be bad to sleep with my arm for a pillow tonight, right?"
+ },
+ "s706:89": {
+  "src": "fc52c596f1",
+  "en": "Wow, so it was a full moon today."
+ },
+ "s706:90": {
+  "src": "5d3f0c064f",
+  "en": "What a beautiful moon."
+ },
+ "s706:91": {
+  "src": "b1d18ce5a1",
+  "en": "Benkei."
+ },
+ "s706:92": {
+  "src": "4205cd3afa",
+  "en": "Hehe, I'm sorry if I surprised you."
+ },
+ "s706:93": {
+  "src": "16b325ec4c",
+  "en": "I saw you from behind, so I couldn't help but follow you."
+ },
+ "s706:94": {
+  "src": "bad14a66c0",
+  "en": "The banquet is nice, but I do want some time for just the two of us, too."
+ },
+ "s706:95": {
+  "src": "30ac3b7c45",
+  "en": "Huh..."
+ },
+ "s706:96": {
+  "src": "2bd0ea6d54",
+  "en": "Is it wrong of me to wish for something like that?"
+ },
+ "s706:97": {
+  "src": "f92b3a1438",
+  "en": "N-No, it isn't, but..."
+ },
+ "s706:98": {
+  "src": "9c2e1f28f8",
+  "en": "I'm glad, then. Please let me have you to myself, just for a little while."
+ },
+ "s706:99": {
+  "src": "6bbf29a8e8",
+  "en": "If you show anyone how you blush like that, who knows how many rivals I'll have."
+ },
+ "s706:100": {
+  "src": "adcdf64389",
+  "en": "You'll let me keep that cute look all to myself, won't you?"
+ },
+ "s706:101": {
+  "src": "61d5410973",
+  "en": "It's so quiet... The moon looks so big..."
+ },
+ "s706:102": {
+  "src": "18ecb515c7",
+  "en": "The night breeze is cold, you know."
+ },
+ "s706:103": {
+  "src": "a0c38946aa",
+  "en": "Yuzuru."
+ },
+ "s706:104": {
+  "src": "07485a1063",
+  "en": "I'm sorry to disturb you. Were you thinking about something?"
+ },
+ "s706:105": {
+  "src": "1b28bb700e",
+  "en": "No, I was just looking at the moon, and spacing out."
+ },
+ "s706:106": {
+  "src": "cd4078efd5",
+  "en": "Oh, is that all...?"
+ },
+ "s706:107": {
+  "src": "d2675d9b14",
+  "en": "Were you worried?"
+ },
+ "s706:108": {
+  "src": "1ee73ff25e",
+  "en": "Well, I guess... I was."
+ },
+ "s706:109": {
+  "src": "936f5e33d0",
+  "en": "Hehe, I knew it."
+ },
+ "s706:110": {
+  "src": "725e900207",
+  "en": "I'm sorry that I'm such a worrier."
+ },
+ "s706:111": {
+  "src": "f770e07648",
+  "en": "It's your fault that I ended up like this. Because you're so reckless."
+ },
+ "s706:112": {
+  "src": "0d909822c3",
+  "en": "{c18}You never give in, whoever you're up against. You're strong, and free..."
+ },
+ "s706:113": {
+  "src": "0ee24072fa",
+  "en": "All that I can do is guard your back."
+ },
+ "s706:114": {
+  "src": "bb8c02c0db",
+  "en": "At least let me worry about you."
+ },
+ "s706:115": {
+  "src": "3be57197f6",
+  "en": "Wow, what a beautiful full moon."
+ },
+ "s706:116": {
+  "src": "0a32b8b25e",
+  "en": "Are you moon-viewing? If you like, how about some company?"
+ },
+ "s706:117": {
+  "src": "705cfde9e0",
+  "en": "Kagetoki."
+ },
+ "s706:118": {
+  "src": "0ceeb50f0d",
+  "en": "Right now, I'll throw in a plate of skewers, too! See, don't they look good?"
+ },
+ "s706:119": {
+  "src": "68bb1a3645",
+  "en": "Hehe, then I'll take you up on that."
+ },
+ "s706:120": {
+  "src": "4bca562afc",
+  "en": "Then, excuse me... There."
+ },
+ "s706:121": {
+  "src": "251c05c82a",
+  "en": "Haah... It's nice to be able to take it easy like this."
+ },
+ "s706:122": {
+  "src": "8abf004c84",
+  "en": "It's hard to believe that we took on something so amazing today that I didn't feel alive."
+ },
+ "s706:123": {
+  "src": "9424e55c50",
+  "en": "I'm sorry. I was a bit reckless, wasn't I?"
+ },
+ "s706:124": {
+  "src": "97789bfbc4",
+  "en": "Let me see... It was scary, but... I guess I was kind of happy, too."
+ },
+ "s706:125": {
+  "src": "85d6a3c960",
+  "en": "When I do my best together with you, I feel like I can like myself a little more than usual."
+ },
+ "s706:126": {
+  "src": "a3d708f38f",
+  "en": "Just kidding... Haha, sorry, sorry. And here we are, moon-viewing."
+ },
+ "s706:127": {
+  "src": "29cc079beb",
+  "en": "Now, shall we eat? Let's dig in while they're hot!"
+ },
+ "s706:128": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s706:129": {
+  "src": "4b67f37465",
+  "en": "Oh, Atsumori."
+ },
+ "s706:130": {
+  "src": "818c970a42",
+  "en": "I knew it. I thought that you might be around here."
+ },
+ "s706:131": {
+  "src": "1268e234d7",
+  "en": "Do you have some business with me?"
+ },
+ "s706:132": {
+  "src": "60cb7d5e87",
+  "en": "No, it isn't really business, I just, um..."
+ },
+ "s706:133": {
+  "src": "2f083d5e17",
+  "en": "thought that it'd be nice if we could be together..."
+ },
+ "s706:134": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s706:135": {
+  "src": "62d2269ee4",
+  "en": "The moon's beautiful, so I thought that it might be nice to do some moon-viewing together..."
+ },
+ "s706:136": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s706:137": {
+  "src": "ce41867806",
+  "en": "(This silence is heavy...)"
+ },
+ "s706:138": {
+  "src": "30ca2bdb8e",
+  "en": "I'm sorry. It looks like I'm disturbing you, somehow."
+ },
+ "s706:139": {
+  "src": "54c9f0fa97",
+  "en": "I would like to, too."
+ },
+ "s706:140": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s706:141": {
+  "src": "47ba85f35e",
+  "en": "The moon... I would like it if I could look at it with you."
+ },
+ "s706:142": {
+  "src": "6d5abbbfff",
+  "en": "Atsumori..."
+ },
+ "s706:143": {
+  "src": "9bef2b2549",
+  "en": "I may be a little worked up because of today's battle."
+ },
+ "s706:144": {
+  "src": "e2287b7e7c",
+  "en": "There are many who need you. So... only a little while is enough."
+ },
+ "s706:145": {
+  "src": "c1b692dbb0",
+  "en": "If you would stay by my side... I would be happy."
+ },
+ "s706:146": {
+  "src": "2bfd5d423f",
+  "en": "Oh, Sensei. I'm glad, you were here after all."
+ },
+ "s706:147": {
+  "src": "d4de4b550d",
+  "en": "Priestess, what is the matter? Are you done with the banquet?"
+ },
+ "s706:148": {
+  "src": "33f3898b29",
+  "en": "I thought that I'd like to be with you, Sensei. I slipped out of the banquet."
+ },
+ "s706:149": {
+  "src": "0ed7f98763",
+  "en": "With me?"
+ },
+ "s706:150": {
+  "src": "e0b6f99430",
+  "en": "Yes. Is that no good?"
+ },
+ "s706:151": {
+  "src": "a64551109a",
+  "en": "No, I do not mind. If that is what you wish."
+ },
+ "s706:152": {
+  "src": "9a147726a8",
+  "en": "The moon... is beautiful."
+ },
+ "s706:153": {
+  "src": "510c7d9517",
+  "en": "Hehe, it's hard to believe that we fought such a strong enemy today."
+ },
+ "s706:154": {
+  "src": "d3798a64f6",
+  "en": "It was a strong enemy, such as one rarely sees, but... you fought well."
+ },
+ "s706:155": {
+  "src": "cd3b7c98bd",
+  "en": "There was no doubt in your sword, and your command was brilliant."
+ },
+ "s706:156": {
+  "src": "29162a7b71",
+  "en": "Thank you very much."
+ },
+ "s706:157": {
+  "src": "42470c4929",
+  "en": "(Ugh, I let my guard down... The night wind's pretty cold... I might be a bit chilly.)"
+ },
+ "s706:158": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s706:159": {
+  "src": "eca2b02732",
+  "en": "Priestess, come here."
+ },
+ "s706:160": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s706:161": {
+  "src": "770cc2bcdf",
+  "en": "(Huh? Huh...? Am I inside Sensei's cloak...?)"
+ },
+ "s706:162": {
+  "src": "de7b911469",
+  "en": "(...It's warm.)"
+ },
+ "s706:163": {
+  "src": "01104ee2a9",
+  "en": "The night is cold. If you are chilly, you may stay here."
+ },
+ "s706:164": {
+  "src": "d4deaff40a",
+  "en": "Y-Yes..."
+ },
+ "s706:165": {
+  "src": "3687a7436a",
+  "en": "Um, Sensei. May I snuggle up a little closer?"
+ },
+ "s706:166": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s706:167": {
+  "src": "6128b98b4a",
+  "en": "Um... I'm still a little cold."
+ },
+ "s706:168": {
+  "src": "39527068eb",
+  "en": "Yes, just as you wish."
+ },
+ "s706:169": {
+  "src": "d53b8f0d4f",
+  "en": "Whether it is a time of battle, or a time of rest..."
+ },
+ "s706:170": {
+  "src": "d55624f899",
+  "en": "to grant your wish is my joy."
+ },
+ "s706:171": {
+  "src": "b0850c7f18",
+  "en": "Saku! Huh? She isn't here."
+ },
+ "s706:172": {
+  "src": "ccf4f00f8d",
+  "en": "I was sure that she'd come out to the garden, but... It looks like I was wrong."
+ },
+ "s706:173": {
+  "src": "6cdde75b5b",
+  "en": "{c23.k21}?"
+ },
+ "s706:174": {
+  "src": "f06fa72e6f",
+  "en": "What are you doing out in the garden?"
+ },
+ "s706:175": {
+  "src": "d35a4700cd",
+  "en": "Oh, Saku! I was looking for you."
+ },
+ "s706:176": {
+  "src": "e122f85b84",
+  "en": "I thought that I'd like to talk with you."
+ },
+ "s706:177": {
+  "src": "a1fa37bc9a",
+  "en": "Hehe, is that so? We were thinking the same thing."
+ },
+ "s706:178": {
+  "src": "e692803732",
+  "en": "What do you mean?"
+ },
+ "s706:179": {
+  "src": "3e65f38dc6",
+  "en": "I was looking for you, too."
+ },
+ "s706:180": {
+  "src": "1b41fa000e",
+  "en": "I thought that we could eat these together."
+ },
+ "s706:181": {
+  "src": "ef48d28376",
+  "en": "Oh, are these sesame dumplings? Can I have some?"
+ },
+ "s706:182": {
+  "src": "ee3e23440f",
+  "en": "Keep it a secret from the men, okay? When you're tired, you want something sweet, don't you?"
+ },
+ "s706:183": {
+  "src": "b50858b3b9",
+  "en": "I thought that you must be tired from today's battle, too."
+ },
+ "s706:184": {
+  "src": "d3003f53e5",
+  "en": "Thank you, Saku! I love you!"
+ },
+ "s706:185": {
+  "src": "0a0fc05356",
+  "en": "Thank you. To be your counterpart is my pride... and my joy."
+ },
+ "s706:186": {
+  "src": "3cb10382b7",
+  "en": "{c23.k21}... My one and only counterpart. I... love you, too."
+ },
+ "s706:187": {
+  "src": "b4b0b44e8a",
+  "en": "Priestess! I was waiting for you."
+ },
+ "s706:188": {
+  "src": "2f76902893",
+  "en": "Huh, did you know that I'd come?"
+ },
+ "s706:189": {
+  "src": "30a0ac88a0",
+  "en": "Of course. I was hoping that you would come."
+ },
+ "s706:190": {
+  "src": "290e6ef075",
+  "en": "Priestess was shining so much today."
+ },
+ "s706:191": {
+  "src": "6aea12d594",
+  "en": "The moonlight is more beautiful than usual because it reflects Priestess's light, too."
+ },
+ "s706:192": {
+  "src": "021adebd95",
+  "en": "It is sparkling. I want to look at it forever."
+ },
+ "s706:193": {
+  "src": "13e2f04363",
+  "en": "Like this, forever..."
+ },
+ "s706:194": {
+  "src": "197048e133",
+  "en": "Hakuryuu, aren't you getting sleepy?"
+ },
+ "s706:195": {
+  "src": "5b8f977f98",
+  "en": "I am not... sleepy. It is such a nice night... and yet..."
+ },
+ "s706:196": {
+  "src": "71634c1752",
+  "en": "Hehe, you mustn't push yourself to stay up late."
+ },
+ "s706:197": {
+  "src": "e0553b168e",
+  "en": "Let's go back to our room. I'll sleep beside you."
+ },
+ "s706:198": {
+  "src": "b13514e0dd",
+  "en": "Yes. Then we will be together in our dreams, too."
+ },
+ "s706:199": {
+  "src": "fca91a3b43",
+  "en": "Priestess, I was waiting for you."
+ },
+ "s706:200": {
+  "src": "83c015cbff",
+  "en": "Huh? Did you know that I'd come?"
+ },
+ "s706:201": {
+  "src": "f54536c020",
+  "en": "Half of me did. The other half was hoping."
+ },
+ "s706:202": {
+  "src": "d7755d77f6",
+  "en": "I wanted to spend tonight with you, just the two of us, Priestess."
+ },
+ "s706:203": {
+  "src": "a812e4e204",
+  "en": "You were shining so much today, Priestess."
+ },
+ "s706:204": {
+  "src": "cf96d713d7",
+  "en": "See, the light of the moon tonight reflects your radiance, too."
+ },
+ "s706:205": {
+  "src": "3efe0c54da",
+  "en": "It rests on your hair, so bright that it almost dazzles me."
+ },
+ "s706:206": {
+  "src": "dbc7eb7936",
+  "en": "H-Hakuryuu..."
+ },
+ "s706:207": {
+  "src": "5614d547ea",
+  "en": "May I not touch you like this?"
+ },
+ "s706:208": {
+  "src": "15d642aa1d",
+  "en": "No... It isn't that, but..."
+ },
+ "s706:209": {
+  "src": "2f04b92c55",
+  "en": "I am glad, then. I do not want to let you go back to your room yet."
+ },
+ "s706:210": {
+  "src": "a8f3a8ae8e",
+  "en": "Until the moon sinks a little lower..."
+ },
+ "s706:211": {
+  "src": "2a8624c880",
+  "en": "I want you to be my Priestess alone until then."
+ },
+ "s706:212": {
+  "src": "36c28bb331",
+  "en": "Good night."
+ }
+}

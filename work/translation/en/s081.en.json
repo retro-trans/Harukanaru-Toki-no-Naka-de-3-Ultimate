@@ -1,0 +1,494 @@
+{
+ "s081:0": {
+  "src": "12a7e6219f",
+  "en": "This path might be too hard for {c23.k31}. Should we go another way?"
+ },
+ "s081:1": {
+  "src": "4a33124ce6",
+  "en": "I'm tired, too."
+ },
+ "s081:2": {
+  "src": "0082f1d5a3",
+  "en": "{c23.k31}, it's dangerous, so let's hold hands."
+ },
+ "s081:3": {
+  "src": "12a7e6219f",
+  "en": "This path might be too hard for {c23.k31}. Should we go another way?"
+ },
+ "s081:4": {
+  "src": "4a33124ce6",
+  "en": "I'm tired, too."
+ },
+ "s081:5": {
+  "src": "0082f1d5a3",
+  "en": "{c23.k31}, it's dangerous, so let's hold hands."
+ },
+ "s081:6": {
+  "src": "ddead0e960",
+  "en": "(Huh...? Come to think of it, this path is...)"
+ },
+ "s081:7": {
+  "src": "ff940292c2",
+  "en": "You're right. I'll trust you, {c23.k31}."
+ },
+ "s081:8": {
+  "src": "9d2442112e",
+  "en": "Hmm, I still want to avoid this path."
+ },
+ "s081:9": {
+  "src": "5ba854916a",
+  "en": "Thank you... for saving me, {c23.k31}."
+ },
+ "s081:10": {
+  "src": "44e9993163",
+  "en": "Did you get your power back? That's great!"
+ },
+ "s081:11": {
+  "src": "375df817f5",
+  "en": "But you surprised me. That was a close call."
+ },
+ "s081:12": {
+  "src": "c426b28fe4",
+  "en": "Is it really you... {c23.k31}?"
+ },
+ "s081:13": {
+  "src": "44e9993163",
+  "en": "Did you get your power back? That's great!"
+ },
+ "s081:14": {
+  "src": "375df817f5",
+  "en": "But you surprised me. That was a close call."
+ },
+ "s081:15": {
+  "src": "c426b28fe4",
+  "en": "Is it really you... {c23.k31}?"
+ },
+ "s081:16": {
+  "src": "374796e344",
+  "en": "This path is brutal... And the sun's so hot. Is everyone okay?"
+ },
+ "s081:17": {
+  "src": "c0e781b425",
+  "en": "Hey, does it go on like this for much longer?"
+ },
+ "s081:18": {
+  "src": "a29dc7a7b9",
+  "en": "Yes, please bear with it for a little while longer."
+ },
+ "s081:19": {
+  "src": "839405a3f2",
+  "en": "Haah..."
+ },
+ "s081:20": {
+  "src": "7e2df40d82",
+  "en": "{c23.k27}, don't be so pathetic over something like this."
+ },
+ "s081:21": {
+  "src": "608f6ed4dd",
+  "en": "No, no, I'm perfectly fine. It's just that we've got a little one with us."
+ },
+ "s081:22": {
+  "src": "452c6b0ead",
+  "en": "Yeah, but it really is hard. There are cliffs, too..."
+ },
+ "s081:23": {
+  "src": "7abeaa0265",
+  "en": "I am all right. Even without my power, I can walk along a path."
+ },
+ "s081:24": {
+  "src": "b9525e8f47",
+  "en": "...Wah!"
+ },
+ "s081:25": {
+  "src": "5c878ceda7",
+  "en": "...The rock wobbled..."
+ },
+ "s081:26": {
+  "src": "b3c68ed2bc",
+  "en": "Be careful. You have to watch where you walk."
+ },
+ "s081:27": {
+  "src": "10195779c6",
+  "en": "Yes, I will be careful."
+ },
+ "s081:28": {
+  "src": "fc8effdabc",
+  "en": "See, I knew it."
+ },
+ "s081:29": {
+  "src": "ae42565c98",
+  "en": "Then shall we take a break?"
+ },
+ "s081:30": {
+  "src": "f445df0084",
+  "en": "No."
+ },
+ "s081:31": {
+  "src": "e295e61d9f",
+  "en": "{c23.k29}, is this maybe some kind of training, too?"
+ },
+ "s081:32": {
+  "src": "662e390c80",
+  "en": "The footing is bad here. If you want to rest, wait until we are over this mountain."
+ },
+ "s081:33": {
+  "src": "946a56c54f",
+  "en": "{c23.k21}, if it becomes truly hard for you, I will carry you on my back."
+ },
+ "s081:34": {
+  "src": "195a4d09d1",
+  "en": "Oh, no. You don't have to go that far...!"
+ },
+ "s081:35": {
+  "src": "a1c09e69c2",
+  "en": "(I just have to hold out until we're over this mountain...)"
+ },
+ "s081:36": {
+  "src": "14d810f34d",
+  "en": "Yes, {c23.k21}. I am happy."
+ },
+ "s081:37": {
+  "src": "1d40411810",
+  "en": "If we hold hands, it will be all right."
+ },
+ "s081:38": {
+  "src": "c8f44e7e59",
+  "en": "I will protect you, {c23.k21}, no matter what."
+ },
+ "s081:39": {
+  "src": "62eefee8e6",
+  "en": "Huh? You mean I'm the one in danger?"
+ },
+ "s081:40": {
+  "src": "d41cd1495e",
+  "en": "What is it, {c23.k21}? Are you scared?"
+ },
+ "s081:41": {
+  "src": "05a3c37df3",
+  "en": "It's all right. I am holding {c23.k21}'s hand. Now it is not scary."
+ },
+ "s081:42": {
+  "src": "49c941906a",
+  "en": "Okay, thank you. I'm not really scared, though..."
+ },
+ "s081:43": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s081:44": {
+  "src": "5bf515e5a6",
+  "en": "Then I'm counting on you, {c23.k31}."
+ },
+ "s081:45": {
+  "src": "05ba1d3a83",
+  "en": "Yes!!"
+ },
+ "s081:46": {
+  "src": "38039d1547",
+  "en": "{c23.k21}..."
+ },
+ "s081:47": {
+  "src": "7a3dd4c764",
+  "en": "Yes. If you say so, {c23.k21}, I think this is an {w450}."
+ },
+ "s081:48": {
+  "src": "9c63c03a64",
+  "en": "Let's take the {w86} after all."
+ },
+ "s081:49": {
+  "src": "9907cc6215",
+  "en": "You're right. It's best not to take dangerous paths!"
+ },
+ "s081:50": {
+  "src": "97a9fe79ac",
+  "en": "Yes. Let's go by the {w86}."
+ },
+ "s081:51": {
+  "src": "0db88d3a2a",
+  "en": "If we don't go this way, we'll have to take the {w86}."
+ },
+ "s081:52": {
+  "src": "83758108b6",
+  "en": "Hey, that noble is blocking the {w86}. How are we supposed to get through?"
+ },
+ "s081:53": {
+  "src": "9727615788",
+  "en": "But that's the only other road... Why don't we try to persuade him somehow?"
+ },
+ "s081:54": {
+  "src": "4907d84471",
+  "en": "I'm sure there was one more road to {w254}."
+ },
+ "s081:55": {
+  "src": "6b26893829",
+  "en": "You mean the one that branches off from {w83}."
+ },
+ "s081:56": {
+  "src": "bf776a9c9d",
+  "en": "All right, shall we try going that way?"
+ },
+ "s081:57": {
+  "src": "b6a1696e57",
+  "en": "Yes. I think that road is safer."
+ },
+ "s081:59": {
+  "src": "8ce8d556a7",
+  "en": "...{w479}..."
+ },
+ "s081:60": {
+  "src": "c78f7bc723",
+  "en": "(Huh, did I just hear something...?)"
+ },
+ "s081:61": {
+  "src": "fb0118f7e4",
+  "en": "Whoa!!"
+ },
+ "s081:62": {
+  "src": "c180e817e3",
+  "en": "The energies... are being disturbed!!"
+ },
+ "s081:64": {
+  "src": "40a5b56389",
+  "en": "Heheheh..."
+ },
+ "s081:65": {
+  "src": "ad74264715",
+  "en": "I just heard... a voice--"
+ },
+ "s081:66": {
+  "src": "bd970b67d2",
+  "en": "This wind is..."
+ },
+ "s081:68": {
+  "src": "b46bf7c38e",
+  "en": "Die, --{w479}!!"
+ },
+ "s081:69": {
+  "src": "459e84e189",
+  "en": "Aaaaah!!"
+ },
+ "s081:70": {
+  "src": "c4a77f42eb",
+  "en": "(Oh no, the cliff--)"
+ },
+ "s081:71": {
+  "src": "8cb72723c5",
+  "en": "(--I'm falling!!)"
+ },
+ "s081:72": {
+  "src": "55756a919a",
+  "en": "(Oh no, the cliff again--)"
+ },
+ "s081:73": {
+  "src": "8cb72723c5",
+  "en": "(--I'm falling!!)"
+ },
+ "s081:74": {
+  "src": "bfe59ccf39",
+  "en": "Senpai--!!"
+ },
+ "s081:75": {
+  "src": "b408144081",
+  "en": "{c23.k21}!!"
+ },
+ "s081:76": {
+  "src": "6ada060188",
+  "en": "{c18}{c23.k21}...!!"
+ },
+ "s081:77": {
+  "src": "ea5047c563",
+  "en": "My {c23.k21}... I will protect her...!"
+ },
+ "s081:78": {
+  "src": "d5dd1bec35",
+  "en": "{c23.k31}! You can't just jump off, that's crazy!!"
+ },
+ "s081:79": {
+  "src": "30864cfe4d",
+  "en": "--No, that's...?!"
+ },
+ "s081:80": {
+  "src": "281ce06bf1",
+  "en": "(Everyone's voices sound so far away...)"
+ },
+ "s081:81": {
+  "src": "96f9f8a23c",
+  "en": "(Am I going to die like this?)"
+ },
+ "s081:82": {
+  "src": "a376936cc6",
+  "en": "(No, I... I... I don't want to die in a place like this!!)"
+ },
+ "s081:83": {
+  "src": "607a3eb2e8",
+  "en": "(No, someone-- help me!!)"
+ },
+ "s081:85": {
+  "src": "b6b5276fab",
+  "en": "It's all right, {c23.k21}. It's all right... now. I will protect you."
+ },
+ "s081:86": {
+  "src": "5859500fb8",
+  "en": "(What...? Someone's voice...?)"
+ },
+ "s081:88": {
+  "src": "41a834f3f3",
+  "en": "The {w471} that flow through the {w475} make me. My form is being made."
+ },
+ "s081:89": {
+  "src": "cef8286d84",
+  "en": "{c23.k21}, you gave me back my power."
+ },
+ "s081:90": {
+  "src": "9ae4aebbff",
+  "en": "I always wanted the power to protect you."
+ },
+ "s081:91": {
+  "src": "43b8d7b828",
+  "en": "With this power, I can protect {c23.k21}."
+ },
+ "s081:92": {
+  "src": "4f7efd1318",
+  "en": "From now on, I will always protect {c23.k21}."
+ },
+ "s081:94": {
+  "src": "737c0d0e41",
+  "en": "{c23.k21}, it's all right. There is nothing to be scared of anymore."
+ },
+ "s081:95": {
+  "src": "fbfaec3eb8",
+  "en": "Huh? Who are you? You can't be--"
+ },
+ "s081:96": {
+  "src": "2fc1062d98",
+  "en": "You're..."
+ },
+ "s081:98": {
+  "src": "77f780458b",
+  "en": "Did I surprise you? It feels strange to look down at you, {c23.k21}."
+ },
+ "s081:99": {
+  "src": "119d42c0ff",
+  "en": "...Ah, heaven is so close. Much closer than when I was small. Thank you, {c23.k21}."
+ },
+ "s081:100": {
+  "src": "a2a1a4c343",
+  "en": "Huh, what do you mean?"
+ },
+ "s081:102": {
+  "src": "2194d45756",
+  "en": "Because you brought the {w471} back to the {w475}, {c23.k21}."
+ },
+ "s081:103": {
+  "src": "9cc11afaf9",
+  "en": "The {w471} flowing through the {w475} have changed my form."
+ },
+ "s081:104": {
+  "src": "f50902d0e0",
+  "en": "The {w471}... of the {w475}...?"
+ },
+ "s081:105": {
+  "src": "3613304d51",
+  "en": "What?! Are you {c23.k31}?!"
+ },
+ "s081:106": {
+  "src": "7ed6c189e7",
+  "en": "Yes. Of course."
+ },
+ "s081:107": {
+  "src": "c16d0c6a84",
+  "en": "I wanted to stop the {w479}'s life from running out."
+ },
+ "s081:108": {
+  "src": "6606eaf216",
+  "en": "When I jumped, I could fly, just a little."
+ },
+ "s081:109": {
+  "src": "a3ab4cb1fe",
+  "en": "When more of my power comes back, I'm sure I can even cross time and space."
+ },
+ "s081:110": {
+  "src": "c9a5a21ee3",
+  "en": "({c23.k31} got big again.)"
+ },
+ "s081:111": {
+  "src": "381ee45701",
+  "en": "(It's true, the clothes and the way of talking are like {c23.k31}, but...)"
+ },
+ "s081:112": {
+  "src": "db799be19e",
+  "en": "Yes. No matter when, I will protect you."
+ },
+ "s081:113": {
+  "src": "cf3279f036",
+  "en": "You can believe it. I am not a powerless dragon anymore."
+ },
+ "s081:114": {
+  "src": "0504429231",
+  "en": "Are you happy too, {c23.k21}?"
+ },
+ "s081:115": {
+  "src": "c23e41f4a6",
+  "en": "Of course I'm happy."
+ },
+ "s081:116": {
+  "src": "2553420be5",
+  "en": "You were always working so hard to get your power back, {c23.k31}."
+ },
+ "s081:117": {
+  "src": "9112a6dce1",
+  "en": "Yes, I wanted power. Even if it was not enough to protect the world..."
+ },
+ "s081:118": {
+  "src": "12e0225392",
+  "en": "I always wanted at least the power to protect the one dear to me."
+ },
+ "s081:119": {
+  "src": "6f8eb131e0",
+  "en": "Yes, I was surprised, too. I did not think I could fly yet."
+ },
+ "s081:120": {
+  "src": "c6d4ca27b8",
+  "en": "What?! Then what were you going to do?!"
+ },
+ "s081:121": {
+  "src": "347752614c",
+  "en": "...Um, well, I..."
+ },
+ "s081:122": {
+  "src": "82d03cb11f",
+  "en": "You jumped without thinking about anything? That's dangerous!"
+ },
+ "s081:123": {
+  "src": "a6b769b5cc",
+  "en": "I'm sorry, {c23.k21}... From now on, I will think first."
+ },
+ "s081:124": {
+  "src": "d01d1b810e",
+  "en": "I will be especially careful when I jump off a cliff. Is that all right?"
+ },
+ "s081:125": {
+  "src": "7194e22ff6",
+  "en": "Y-Yeah. I'm not sure that's really the point, though..."
+ },
+ "s081:126": {
+  "src": "bbc8b9aeda",
+  "en": "Well, I think even I can tell that you've grown stronger, {c23.k31}."
+ },
+ "s081:127": {
+  "src": "005edb699e",
+  "en": "Why?"
+ },
+ "s081:128": {
+  "src": "af1be07686",
+  "en": "I mean, you suddenly look like that. I can't believe you're {c23.k31}."
+ },
+ "s081:129": {
+  "src": "8e864adba7",
+  "en": "This form is only a passing thing. I do not change."
+ },
+ "s081:130": {
+  "src": "ab09b073d4",
+  "en": "I love you, my {c23.k21}."
+ }
+}

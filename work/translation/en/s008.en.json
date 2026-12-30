@@ -1,0 +1,1042 @@
+{
+ "s008:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the chapter opening?"
+ },
+ "s008:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter opening"
+ },
+ "s008:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor controls"
+ },
+ "s008:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s008:4": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s008:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s008:6": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s008:7": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s008:8": {
+  "src": "8c0354f00b",
+  "en": "Wh-What am I supposed to do?!"
+ },
+ "s008:9": {
+  "src": "1ff8f28f7e",
+  "en": "{c23.k30}, {c23.k31}! Hang on, I'll help you!"
+ },
+ "s008:10": {
+  "src": "a7f3743439",
+  "en": "I can't just run away and leave you!"
+ },
+ "s008:11": {
+  "src": "7e2390054e",
+  "en": "Will you be all right?"
+ },
+ "s008:12": {
+  "src": "b74fed28e7",
+  "en": "If I could run away, I would..."
+ },
+ "s008:13": {
+  "src": "e393164b69",
+  "en": "I wonder if that child from before is all right."
+ },
+ "s008:14": {
+  "src": "5df104e27e",
+  "en": "We're safe now, right?"
+ },
+ "s008:15": {
+  "src": "a578ce0a6b",
+  "en": "I'm going to seal the {w30}. {c23.k30}, help me!"
+ },
+ "s008:16": {
+  "src": "e8765b5839",
+  "en": "Nice to meet you, {c23.k30}. I'm {c21} {c20}."
+ },
+ "s008:17": {
+  "src": "a72178a88d",
+  "en": "I'm {c21} {c20}. It's nice to meet you."
+ },
+ "s008:18": {
+  "src": "38c26c56ad",
+  "en": "Hey, could you tell me your name, too?"
+ },
+ "s008:19": {
+  "src": "db632aee5f",
+  "en": "(But I already know that this is {c23.k31}... so never mind.)"
+ },
+ "s008:20": {
+  "src": "4c8baa0a1b",
+  "en": "You must have me mixed up with someone else."
+ },
+ "s008:21": {
+  "src": "179bf6a0e6",
+  "en": "Is it because I did that \"sealing\" thing?"
+ },
+ "s008:22": {
+  "src": "92502fef45",
+  "en": "--So, I'm thinking of going with the shop in front of the station."
+ },
+ "s008:23": {
+  "src": "1a6fc32352",
+  "en": "It'd be the same as last year, but their decorations were cute."
+ },
+ "s008:24": {
+  "src": "d473de5c46",
+  "en": "Sure, why not? Whatever works."
+ },
+ "s008:25": {
+  "src": "b988102cdb",
+  "en": "Come on, {c23.k22}, listen to me for real."
+ },
+ "s008:26": {
+  "src": "76c70700e2",
+  "en": "There's no point asking me where to buy a cake."
+ },
+ "s008:27": {
+  "src": "6708db5bde",
+  "en": "There's a better man for the job-- Look, there he is."
+ },
+ "s008:29": {
+  "src": "f230e7ea39",
+  "en": "I'm going to get called on next period. Please, Arikawa, help me out."
+ },
+ "s008:30": {
+  "src": "0d30bc1088",
+  "en": "Doesn't it defeat the purpose if you don't do it yourself?"
+ },
+ "s008:32": {
+  "src": "32d8e4783f",
+  "en": "I tried. I tried, and I still don't get it. So please!"
+ },
+ "s008:33": {
+  "src": "8ba32b3b42",
+  "en": "I suppose I have no choice..."
+ },
+ "s008:34": {
+  "src": "1ec60eab47",
+  "en": "{c23.k26}!"
+ },
+ "s008:35": {
+  "src": "2627eaf78a",
+  "en": "{c23.k21}."
+ },
+ "s008:36": {
+  "src": "d123e7ba70",
+  "en": "Perfect timing. I wanted to ask you about the Christmas cake."
+ },
+ "s008:37": {
+  "src": "fce5925d73",
+  "en": "{c23.k22} won't take it seriously at all."
+ },
+ "s008:38": {
+  "src": "d1ddebed81",
+  "en": "I'm sure he won't. This is {c23.k22} we're talking about."
+ },
+ "s008:39": {
+  "src": "65d36df11f",
+  "en": "As long as you listen to her, it all balances out."
+ },
+ "s008:40": {
+  "src": "474ebebaa1",
+  "en": "Man, it's a real lifesaver having such a reliable little brother."
+ },
+ "s008:41": {
+  "src": "7d660d6b0d",
+  "en": "Look who's talking."
+ },
+ "s008:42": {
+  "src": "f249a5f676",
+  "en": "Do you have time after school? Like after your club?"
+ },
+ "s008:43": {
+  "src": "35713be625",
+  "en": "Well... I don't mind."
+ },
+ "s008:45": {
+  "src": "712be043df",
+  "en": "Hey, Yuzuru! You're gonna be late."
+ },
+ "s008:46": {
+  "src": "27491f97be",
+  "en": "I'm coming."
+ },
+ "s008:47": {
+  "src": "273d328888",
+  "en": "Oh, sorry. I didn't mean to hold you up."
+ },
+ "s008:48": {
+  "src": "b5742b6a72",
+  "en": "Not at all."
+ },
+ "s008:49": {
+  "src": "88313163db",
+  "en": "...?"
+ },
+ "s008:50": {
+  "src": "160d59972a",
+  "en": "Senpai?"
+ },
+ "s008:51": {
+  "src": "8995b4c31b",
+  "en": "There it is again. That sound, like a bell..."
+ },
+ "s008:52": {
+  "src": "1d0528516d",
+  "en": "A bell?"
+ },
+ "s008:53": {
+  "src": "1ed953e5ac",
+  "en": "Come to think of it, you said something like that earlier, too."
+ },
+ "s008:54": {
+  "src": "481deb0ac8",
+  "en": "I'm not imagining it. That sound."
+ },
+ "s008:55": {
+  "src": "0c5079fa9c",
+  "en": "Where in the world is it--"
+ },
+ "s008:56": {
+  "src": "44d4d643da",
+  "en": "Huh...?"
+ },
+ "s008:57": {
+  "src": "64acfb5b0a",
+  "en": "(That child... How long have they been standing there? In this rain, too.)"
+ },
+ "s008:58": {
+  "src": "79de79d5a9",
+  "en": "(In grade school, maybe? And those clothes are kind of strange.)"
+ },
+ "s008:59": {
+  "src": "32481b2810",
+  "en": "Hey, what's wrong? Are you lost?"
+ },
+ "s008:60": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s008:61": {
+  "src": "72ec3033e4",
+  "en": "Maybe they can't hear me."
+ },
+ "s008:62": {
+  "src": "53785fdb33",
+  "en": "Hey, {c23.k21}?"
+ },
+ "s008:63": {
+  "src": "b751dfe531",
+  "en": "They'll get soaked to the bone standing out there."
+ },
+ "s008:64": {
+  "src": "48377e3c6d",
+  "en": "Hey, you should come over here, out of the rain."
+ },
+ "s008:65": {
+  "src": "0ded510568",
+  "en": "Huh...?"
+ },
+ "s008:66": {
+  "src": "ef18284cac",
+  "en": "(That bell... Is it coming from this child?)"
+ },
+ "s008:67": {
+  "src": "e53630564f",
+  "en": "{w479}."
+ },
+ "s008:68": {
+  "src": "88313163db",
+  "en": "...?"
+ },
+ "s008:69": {
+  "src": "e8db244298",
+  "en": "You are my... {w479}."
+ },
+ "s008:70": {
+  "src": "17240871a5",
+  "en": "Waaaaah!"
+ },
+ "s008:71": {
+  "src": "e8bb0acaad",
+  "en": "What is this...?!"
+ },
+ "s008:72": {
+  "src": "a41229e40a",
+  "en": "Senpai!"
+ },
+ "s008:73": {
+  "src": "b408144081",
+  "en": "{c23.k21}!!"
+ },
+ "s008:74": {
+  "src": "7a06eb9205",
+  "en": "{c23.k22}!"
+ },
+ "s008:75": {
+  "src": "8333269a17",
+  "en": "Ngh--!"
+ },
+ "s008:76": {
+  "src": "6ee971e330",
+  "en": "Ah...! My hand--!"
+ },
+ "s008:77": {
+  "src": "91184ddd34",
+  "en": "{c23.k22}!!"
+ },
+ "s008:78": {
+  "src": "1ec60eab47",
+  "en": "{c23.k26}!"
+ },
+ "s008:79": {
+  "src": "7b4f64d54a",
+  "en": "(I'm scared. It just keeps sweeping me away.)"
+ },
+ "s008:80": {
+  "src": "d26f660e5c",
+  "en": "Stop it! Somebody, make it stop!!"
+ },
+ "s008:81": {
+  "src": "d980c2a83a",
+  "en": "Priestess...!"
+ },
+ "s008:82": {
+  "src": "7f8b629dfd",
+  "en": "(It's no use... I'm... blacking out...)"
+ },
+ "s008:83": {
+  "src": "534ba94018",
+  "en": "Kih... Kih-hih-hih..."
+ },
+ "s008:84": {
+  "src": "e94c6f5851",
+  "en": "Ngh!"
+ },
+ "s008:85": {
+  "src": "c2ace58541",
+  "en": "(It's so strong!)"
+ },
+ "s008:86": {
+  "src": "92137ae392",
+  "en": "(I can't... I can't hold on...!!)"
+ },
+ "s008:87": {
+  "src": "bc82874e84",
+  "en": "Is this... {w51}?"
+ },
+ "s008:88": {
+  "src": "c3a83b7782",
+  "en": "Fshuuu...!"
+ },
+ "s008:89": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s008:90": {
+  "src": "fa63386a49",
+  "en": "{c23.k30}, {c23.k31}!! That's right, back then, we were surrounded by {w30}!"
+ },
+ "s008:91": {
+  "src": "a9f955abec",
+  "en": "Whoa!"
+ },
+ "s008:92": {
+  "src": "c6b2f1febd",
+  "en": "Who are you...? Do you know something about me?"
+ },
+ "s008:93": {
+  "src": "f8f062ab9b",
+  "en": "We'll talk later. Right now--"
+ },
+ "s008:94": {
+  "src": "95c914982f",
+  "en": "Yes. Right now, let's quiet the {w30}."
+ },
+ "s008:95": {
+  "src": "ecb50dc109",
+  "en": "{w30}, I'm the one you should be facing."
+ },
+ "s008:96": {
+  "src": "2fa5d5fd82",
+  "en": "You there, run. I'll... I'll handle this."
+ },
+ "s008:97": {
+  "src": "731db9ad0d",
+  "en": "Run? You can't expect me to just do that..."
+ },
+ "s008:98": {
+  "src": "728780e9a3",
+  "en": "You're... not afraid?"
+ },
+ "s008:99": {
+  "src": "11a4f2f942",
+  "en": "Of course I'm scared. That's exactly why..."
+ },
+ "s008:100": {
+  "src": "124a3df2c0",
+  "en": "I can't leave a girl all alone in a place like this."
+ },
+ "s008:101": {
+  "src": "826da340d8",
+  "en": "Let's go. Together."
+ },
+ "s008:102": {
+  "src": "877c781014",
+  "en": "...Yes."
+ },
+ "s008:103": {
+  "src": "f49b0dc095",
+  "en": "Kshaaaah!"
+ },
+ "s008:104": {
+  "src": "9dcb40d8e0",
+  "en": "Ngh! So we really do have to fight?!"
+ },
+ "s008:105": {
+  "src": "d3e125bcc0",
+  "en": "I can speak to the {w30} and quiet them."
+ },
+ "s008:106": {
+  "src": "c76af8e9ba",
+  "en": "My power has grown weak, but even so..."
+ },
+ "s008:107": {
+  "src": "336ef06972",
+  "en": "{c18}Please... be at peace..."
+ },
+ "s008:108": {
+  "src": "d02b85fbb0",
+  "en": "This won't work! At this rate...!"
+ },
+ "s008:109": {
+  "src": "13223006ba",
+  "en": "I can't! I'm so scared, my legs... won't move."
+ },
+ "s008:110": {
+  "src": "08e36e067c",
+  "en": "--You are hopeless. This is a battlefield."
+ },
+ "s008:111": {
+  "src": "c6825afc21",
+  "en": "You came here of your own accord, didn't you?"
+ },
+ "s008:112": {
+  "src": "d076601d76",
+  "en": "I don't know! I just came to, and I was here."
+ },
+ "s008:113": {
+  "src": "92decbcbc3",
+  "en": "I don't even know which way to run!"
+ },
+ "s008:114": {
+  "src": "4480b07e4b",
+  "en": "Honestly, you really are hopeless."
+ },
+ "s008:115": {
+  "src": "ef59bbc44d",
+  "en": "It's all right. I'll help you. Let's escape together."
+ },
+ "s008:116": {
+  "src": "9b20da62d2",
+  "en": "Okay!"
+ },
+ "s008:117": {
+  "src": "f49b0dc095",
+  "en": "Kshaaaah!"
+ },
+ "s008:118": {
+  "src": "44ac6c59b2",
+  "en": "Waah! There's one over here, too!"
+ },
+ "s008:119": {
+  "src": "191798d8e0",
+  "en": "You got knocked away... all the way over there!"
+ },
+ "s008:120": {
+  "src": "fe2e1abba3",
+  "en": "No, you must run, even if it's only you. My power isn't...!"
+ },
+ "s008:121": {
+  "src": "98749fa370",
+  "en": "But you helped me! That's how you ended up like this...!"
+ },
+ "s008:122": {
+  "src": "967151aae5",
+  "en": "{c23.k21}...?"
+ },
+ "s008:123": {
+  "src": "b8fef5576c",
+  "en": "Thank goodness... I was so worried."
+ },
+ "s008:124": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s008:125": {
+  "src": "dde6649d20",
+  "en": "Oh, no... My power can't hold it back...!"
+ },
+ "s008:126": {
+  "src": "a2a53c5e60",
+  "en": "That is an {w30}. A being made of sorrow and pain and grief, piled up over time."
+ },
+ "s008:127": {
+  "src": "69bdcf87e9",
+  "en": "{w30}..."
+ },
+ "s008:128": {
+  "src": "32c0c7adcc",
+  "en": "It's all right. I can still fight. I'll protect you."
+ },
+ "s008:129": {
+  "src": "507dd33b24",
+  "en": "{c23.k21}, may the dragon's blessing be with you... I give you the power to fight."
+ },
+ "s008:130": {
+  "src": "f7a2e412a3",
+  "en": "We did it...! We beat it!"
+ },
+ "s008:131": {
+  "src": "f7a2e412a3",
+  "en": "We did it...! We beat it!"
+ },
+ "s008:132": {
+  "src": "7d52bb6b89",
+  "en": "Seal it? You're... It can't be..."
+ },
+ "s008:133": {
+  "src": "3e5367a663",
+  "en": "No, it must be. {c18}You are, aren't you--"
+ },
+ "s008:134": {
+  "src": "7550c80fa6",
+  "en": "{c23.k31}, lend me your power. I want to seal that {w30}!"
+ },
+ "s008:135": {
+  "src": "0843de78a8",
+  "en": "Come around, voice of Heaven!"
+ },
+ "s008:136": {
+  "src": "49d191c212",
+  "en": "--Resound, voice of Earth!"
+ },
+ "s008:137": {
+  "src": "263373c24e",
+  "en": "Seal this being!"
+ },
+ "s008:138": {
+  "src": "263373c24e",
+  "en": "Seal this being!"
+ },
+ "s008:139": {
+  "src": "b2d80d1325",
+  "en": "Ngh... I can't lose in a place like this!"
+ },
+ "s008:140": {
+  "src": "e08c8c1735",
+  "en": "{c23.k21}, will you fight?"
+ },
+ "s008:141": {
+  "src": "6effdd79c3",
+  "en": "Kih... Kih-hih-hih..."
+ },
+ "s008:142": {
+  "src": "31b53c6d0a",
+  "en": "What? It's back. Why?! We already beat it!!"
+ },
+ "s008:143": {
+  "src": "e77e2d1dd0",
+  "en": "So it's no use after all... Not without the power to seal them."
+ },
+ "s008:144": {
+  "src": "d7ec611f3d",
+  "en": "Beating them doesn't even work... There's no end to this! Come on, let's run!"
+ },
+ "s008:145": {
+  "src": "ebdfbc633d",
+  "en": "{c23.k21}! Seal it, with your power!"
+ },
+ "s008:146": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s008:147": {
+  "src": "1eaa37d6b8",
+  "en": "You're the {w479}? You're my counterpart, the {w477}?"
+ },
+ "s008:148": {
+  "src": "bd9e759f05",
+  "en": "Me? I-I don't know. I have no idea what you mean."
+ },
+ "s008:149": {
+  "src": "4710cf9ec0",
+  "en": "I don't understand a word of this."
+ },
+ "s008:150": {
+  "src": "32bad06d0e",
+  "en": "{c23.k21}, say your wish aloud! Wish for the power to seal."
+ },
+ "s008:151": {
+  "src": "b3afec550d",
+  "en": "What are you even talking about? Y-You tell me to \"seal\" it, but..."
+ },
+ "s008:152": {
+  "src": "4ccb861e24",
+  "en": "I have no idea what I'm supposed to do!"
+ },
+ "s008:153": {
+  "src": "ab1a59c48d",
+  "en": "Waah!"
+ },
+ "s008:154": {
+  "src": "ef2e8f2e12",
+  "en": "(This is bad. They'll surround us at this rate.)"
+ },
+ "s008:155": {
+  "src": "64f418398a",
+  "en": "Let us seal it. If you are the {w477}, you have the power to seal."
+ },
+ "s008:156": {
+  "src": "ecf3928377",
+  "en": "I'll help you, too. I'll quiet the power of the {w30}."
+ },
+ "s008:157": {
+  "src": "d9639d5485",
+  "en": "Even if you say that..."
+ },
+ "s008:158": {
+  "src": "fc21a3671d",
+  "en": "(I don't understand any of this.)"
+ },
+ "s008:159": {
+  "src": "405d182130",
+  "en": "(But if I'm going to be killed by a monster like that...)"
+ },
+ "s008:160": {
+  "src": "023b32f87b",
+  "en": "(I've got nothing to lose.)"
+ },
+ "s008:161": {
+  "src": "c105d4e27f",
+  "en": "(I'll just have to give it everything I've got!)"
+ },
+ "s008:162": {
+  "src": "1f97185119",
+  "en": "{c18}Please, {w25}. Lend me your strength..."
+ },
+ "s008:163": {
+  "src": "4200f340e3",
+  "en": "{c23.k21}, make your wish. Wish for the power to seal."
+ },
+ "s008:164": {
+  "src": "53e00e2481",
+  "en": "--I wish..."
+ },
+ "s008:165": {
+  "src": "dbfd108edc",
+  "en": "I wish for the power to seal that {w30}!"
+ },
+ "s008:166": {
+  "src": "ec87031299",
+  "en": "{c19}Come around, voice of Heaven!"
+ },
+ "s008:167": {
+  "src": "49d191c212",
+  "en": "--Resound, voice of Earth!"
+ },
+ "s008:168": {
+  "src": "263373c24e",
+  "en": "Seal this being!"
+ },
+ "s008:169": {
+  "src": "610f8fa329",
+  "en": "Seal this being!!"
+ },
+ "s008:170": {
+  "src": "d71a1a3d03",
+  "en": "It's... gone...?"
+ },
+ "s008:171": {
+  "src": "0b929037bf",
+  "en": "Does this mean that {w30} isn't here anymore?"
+ },
+ "s008:172": {
+  "src": "1539cdc2ff",
+  "en": "Yes, the {w30} has been sealed. Thank goodness. It's all thanks to you."
+ },
+ "s008:173": {
+  "src": "149ba8ad9a",
+  "en": "It... is? It doesn't feel real at all..."
+ },
+ "s008:174": {
+  "src": "17ec682b81",
+  "en": "I didn't really do anything."
+ },
+ "s008:175": {
+  "src": "602f88ace7",
+  "en": "You're the one who protected me in the first place."
+ },
+ "s008:176": {
+  "src": "b028f4e4f4",
+  "en": "And this little one helped me, too."
+ },
+ "s008:177": {
+  "src": "bdad84440a",
+  "en": "Yes. I lend {c23.k21} my aid."
+ },
+ "s008:178": {
+  "src": "4a9fa2cdc7",
+  "en": "Say, may I ask your name?"
+ },
+ "s008:179": {
+  "src": "29c28a5c26",
+  "en": "I'm Saku. {w9}."
+ },
+ "s008:180": {
+  "src": "f5ea0ff796",
+  "en": "I'm {c21} {c20}. Um, Saku..."
+ },
+ "s008:181": {
+  "src": "a411bc85f0",
+  "en": "{c23.k21}! That was amazing!! You sealed it."
+ },
+ "s008:182": {
+  "src": "32fb2d433d",
+  "en": "The power of sealing... The power to seal {w30}. A purifying power that frees them from their karma..."
+ },
+ "s008:183": {
+  "src": "7f04f7b1b7",
+  "en": "Are you the {w477}? --Are you my counterpart?"
+ },
+ "s008:184": {
+  "src": "8e742569ab",
+  "en": "Yes, I am. {w10} is lending me his power. I'm his {w479}."
+ },
+ "s008:185": {
+  "src": "ea2bf68833",
+  "en": "I'm so glad. I was sure you must be."
+ },
+ "s008:186": {
+  "src": "f79ad7ef40",
+  "en": "I'm Saku. {w9}. I am your counterpart, the {w478}."
+ },
+ "s008:187": {
+  "src": "5c58b16d2c",
+  "en": "(Introducing ourselves... It feels a little strange, though.)"
+ },
+ "s008:188": {
+  "src": "d12c41fa0e",
+  "en": "Your name is like the full moon. The name of a beautiful light that shines in the darkness."
+ },
+ "s008:189": {
+  "src": "1d3bf7a5c3",
+  "en": "{c23.k21}... What a lovely name. It has a gentle sound."
+ },
+ "s008:190": {
+  "src": "a5b9159af2",
+  "en": "The truth is... I didn't want to come here."
+ },
+ "s008:191": {
+  "src": "a84ea552a3",
+  "en": "I can speak with {w30}, but I cannot seal them."
+ },
+ "s008:192": {
+  "src": "45282a8a21",
+  "en": "{c23.k34} commanded me to quiet the {w30}, but I haven't even the strength for that..."
+ },
+ "s008:193": {
+  "src": "27f63a9643",
+  "en": "Nothing but the voices of the {w30}, echoing... and there was nothing I could do..."
+ },
+ "s008:194": {
+  "src": "ddeda4173f",
+  "en": "I am truly glad that you came."
+ },
+ "s008:195": {
+  "src": "9e233f4e41",
+  "en": "{c23.k30}..."
+ },
+ "s008:196": {
+  "src": "e6ad1daf6b",
+  "en": "There are bound to be more {w30} here. {c23.k30}, {c23.k31}, it's dangerous, so let's head back."
+ },
+ "s008:197": {
+  "src": "7e176753ba",
+  "en": "We should meet up with the others."
+ },
+ "s008:198": {
+  "src": "823c5fdd40",
+  "en": "You're right. Let's make for {w108}."
+ },
+ "s008:199": {
+  "src": "706c9c30e5",
+  "en": "Once we're back there, it won't take us long to reach the camp."
+ },
+ "s008:200": {
+  "src": "36a904f435",
+  "en": "So we just need to go to {w108} for now, right?"
+ },
+ "s008:201": {
+  "src": "ec1625b4cb",
+  "en": "Hehe. Please, there's no need to be so formal with me."
+ },
+ "s008:202": {
+  "src": "5ef35f2dc6",
+  "en": "I'd be happy if you simply called me Saku."
+ },
+ "s008:203": {
+  "src": "b8fe5771ba",
+  "en": "I'll call you by your name, too."
+ },
+ "s008:204": {
+  "src": "6a85f9a1a5",
+  "en": "So I can just call you {c23.k30}?"
+ },
+ "s008:205": {
+  "src": "068c3b85aa",
+  "en": "Yes, of course."
+ },
+ "s008:206": {
+  "src": "7030cbaa58",
+  "en": "Okay. Then that's what I'll do."
+ },
+ "s008:207": {
+  "src": "5fabb3b9db",
+  "en": "Hey, will you tell me your name, too?"
+ },
+ "s008:208": {
+  "src": "2bfaeb1d72",
+  "en": "(Maybe I should ask this child's name, too.)"
+ },
+ "s008:209": {
+  "src": "fc14567fa4",
+  "en": "It was only one {w30}, but I'm glad we could seal it."
+ },
+ "s008:210": {
+  "src": "1e5a001460",
+  "en": "Yes, so am I. It's all thanks to you."
+ },
+ "s008:211": {
+  "src": "7790cec024",
+  "en": "My name? Which... of my names?"
+ },
+ "s008:212": {
+  "src": "07cec6a1cf",
+  "en": "...What...?"
+ },
+ "s008:213": {
+  "src": "b0863ae6e1",
+  "en": "I have many names. Different people call me by different ones."
+ },
+ "s008:214": {
+  "src": "8f442977ab",
+  "en": "In this land, I am most often called {w10}."
+ },
+ "s008:215": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s008:216": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s008:217": {
+  "src": "b045971840",
+  "en": "That is the name of {w473}. The god who grants you your power, {w477}."
+ },
+ "s008:218": {
+  "src": "aa3defac76",
+  "en": "Oh, that's right. I've been wondering about something this whole time."
+ },
+ "s008:219": {
+  "src": "c7356a8561",
+  "en": "You keep calling me the \"{w477},\" don't you?"
+ },
+ "s008:220": {
+  "src": "d96677eb7d",
+  "en": "I don't know anything about that."
+ },
+ "s008:221": {
+  "src": "7a6d95432a",
+  "en": "I think you've got me confused with someone else."
+ },
+ "s008:222": {
+  "src": "5376e5d8d7",
+  "en": "I am not confused. Time and space chose you, {c23.k21}."
+ },
+ "s008:223": {
+  "src": "146fcfc053",
+  "en": "Because you heard the sound of the bell that echoes between the ages."
+ },
+ "s008:224": {
+  "src": "d0a29de0a6",
+  "en": "{c23.k21}, it is decided. You are my {w479}."
+ },
+ "s008:225": {
+  "src": "451019c279",
+  "en": "It's true. Sealing is a power that belongs to the {w477}."
+ },
+ "s008:226": {
+  "src": "43e94f17d9",
+  "en": "The power to free the {w30} from their karma and purify them. A power I do not have."
+ },
+ "s008:227": {
+  "src": "9b8bb48b25",
+  "en": "I don't know what to do with that."
+ },
+ "s008:228": {
+  "src": "9272fd0f2e",
+  "en": "Even that \"sealing\" just now... I don't really know what it was I did."
+ },
+ "s008:229": {
+  "src": "4d6695fd62",
+  "en": "It isn't something just anyone can do."
+ },
+ "s008:230": {
+  "src": "4d6aa76546",
+  "en": "Sealing is a rare power, bestowed on the {w477}."
+ },
+ "s008:231": {
+  "src": "213745d121",
+  "en": "{c23.k34} commanded me to come, saying that even the {w478} could quiet the {w30}..."
+ },
+ "s008:232": {
+  "src": "fca0a81b99",
+  "en": "But with the {w478}'s power... I cannot seal the {w30}."
+ },
+ "s008:233": {
+  "src": "67b46f96f4",
+  "en": "{c18}The voices of the {w30} just kept echoing... I couldn't move... and before I knew it, I was alone..."
+ },
+ "s008:234": {
+  "src": "076a6117f5",
+  "en": "{c19}All I could do was wander, lost, on this {w51} battlefield."
+ },
+ "s008:235": {
+  "src": "4040f90f78",
+  "en": "But if I'm with you, I..."
+ },
+ "s008:236": {
+  "src": "8b1df7ba19",
+  "en": "But... I have no idea what's going on."
+ },
+ "s008:237": {
+  "src": "8a9855a897",
+  "en": "I mean, where even is this place? What do you mean, the {w51} battlefield?!"
+ },
+ "s008:238": {
+  "src": "ca6aa0cff2",
+  "en": "How did I end up in a place like this?!"
+ },
+ "s008:239": {
+  "src": "fb8c792364",
+  "en": "{c23.k21}, wait. Calm down."
+ },
+ "s008:240": {
+  "src": "3c5e7514c3",
+  "en": "How am I supposed to calm down?!"
+ },
+ "s008:241": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s008:242": {
+  "src": "d5cb2d065d",
+  "en": "Ah..."
+ },
+ "s008:243": {
+  "src": "44a5bffe8f",
+  "en": "{c23.k21}, are you uneasy?"
+ },
+ "s008:244": {
+  "src": "7e84ca44e9",
+  "en": "N-No. I'm fine. Sorry, sorry."
+ },
+ "s008:245": {
+  "src": "5923d700f8",
+  "en": "(What am I doing, making a scene in front of such a little kid?)"
+ },
+ "s008:246": {
+  "src": "a2d9613c64",
+  "en": "(Okay. First, let's do what I can do right now. I'll think about the rest after that.)"
+ },
+ "s008:247": {
+  "src": "39575e5544",
+  "en": "...!"
+ },
+ "s008:248": {
+  "src": "5a761ce44d",
+  "en": "{c23.k21}, let's leave this place first."
+ },
+ "s008:249": {
+  "src": "2e4dcf1bca",
+  "en": "More {w30} like that one will appear here."
+ },
+ "s008:250": {
+  "src": "9d26ef641a",
+  "en": "What? I don't want that."
+ },
+ "s008:251": {
+  "src": "94f19c853f",
+  "en": "Let's head for the lower reaches of the {w51}."
+ },
+ "s008:252": {
+  "src": "30148ce179",
+  "en": "If we can get to {w108}, I'm sure we'll find someone."
+ },
+ "s008:253": {
+  "src": "c7f1d2af2f",
+  "en": "Let's go there first."
+ },
+ "s008:254": {
+  "src": "aace814274",
+  "en": "Okay, got it."
+ },
+ "s008:255": {
+  "src": "14e459b805",
+  "en": "...May I come with you?"
+ },
+ "s008:256": {
+  "src": "531a862cb1",
+  "en": "Of course."
+ },
+ "s008:257": {
+  "src": "bebb6d209e",
+  "en": "It's dangerous, so make sure you don't leave our side, okay?"
+ },
+ "s008:258": {
+  "src": "beda1cb619",
+  "en": "(This is a place with \"{w30}\" like that one from before, after all...)"
+ },
+ "s008:259": {
+  "src": "ec1bebbf6e",
+  "en": "(It's like I'm having a bad dream.)"
+ },
+ "s008:260": {
+  "src": "a159b4eeeb",
+  "en": "(I wonder what happened to {c23.k22} and {c23.k26}.)"
+ },
+ "s008:261": {
+  "src": "fcf5a23990",
+  "en": "(Please be safe...!)"
+ },
+ "s008:262": {
+  "src": "36a904f435",
+  "en": "So we just need to go to {w108} for now, right?"
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "s667:0": {
+  "src": "93f1979958",
+  "en": "What is it, I wonder? I feel a chill. It's as if something bad were hanging in the air."
+ },
+ "s667:1": {
+  "src": "bd3b25bca4",
+  "en": "It looks like {w30} are gathering."
+ },
+ "s667:2": {
+  "src": "b21364d036",
+  "en": "You can tell, {c23.k24}?"
+ },
+ "s667:3": {
+  "src": "a773d00503",
+  "en": "Hehe, I'm a priest of {w48}, too, you know? Of course I can tell that much."
+ },
+ "s667:4": {
+  "src": "2d630d95b2",
+  "en": "Enemy ships sighted ahead! It's a horde of {w30}!"
+ },
+ "s667:5": {
+  "src": "5b4d913185",
+  "en": "See, here they come. Who's their general?"
+ },
+ "s667:6": {
+  "src": "1687ad43a6",
+  "en": "It's {w14}!"
+ },
+ "s667:7": {
+  "src": "459c897a77",
+  "en": "Him, huh? That's just fine. I'll settle it with him here."
+ },
+ "s667:8": {
+  "src": "c25c71c1bc",
+  "en": "So you came, {c23.k21}..."
+ },
+ "s667:9": {
+  "src": "09a5f73e3e",
+  "en": "What's wrong? Hurry up and draw your sword."
+ },
+ "s667:10": {
+  "src": "7e53e4447d",
+  "en": "...I was waiting here to fight you, you know?"
+ },
+ "s667:11": {
+  "src": "4a5f0129e2",
+  "en": "At {w54}... and at {w56}... my blood stirred each time I met you..."
+ },
+ "s667:12": {
+  "src": "de168ac4a8",
+  "en": "I've been longing for the day when I could cross swords with you again..."
+ },
+ "s667:13": {
+  "src": "6d43706a33",
+  "en": "Hold it right there. Would you mind not talking so freely to my princess?"
+ },
+ "s667:14": {
+  "src": "5a2cae2edb",
+  "en": "{c23.k21}, leave him alone."
+ },
+ "s667:15": {
+  "src": "75a2247f5f",
+  "en": "A guy who knows nothing but war can't understand even half of your charm."
+ },
+ "s667:16": {
+  "src": "be8cbf32de",
+  "en": "You only say that because you've never crossed swords with {c23.k21}..."
+ },
+ "s667:17": {
+  "src": "fa5080d758",
+  "en": "You don't know how this woman tastes when she's your enemy, do you?"
+ },
+ "s667:18": {
+  "src": "f3def8c11b",
+  "en": "I haven't seen you since {w53}... You seem to have gotten stronger again..."
+ },
+ "s667:19": {
+  "src": "296f857295",
+  "en": "...However many words we exchange, they don't amount to much."
+ },
+ "s667:20": {
+  "src": "7d4d1aa1db",
+  "en": "If we're to exchange something, I'd rather have it be swords..."
+ },
+ "s667:21": {
+  "src": "6013e69757",
+  "en": "...Now, give me a good time."
+ },
+ "s667:22": {
+  "src": "0247042fb1",
+  "en": "What, is this the end...?"
+ },
+ "s667:23": {
+  "src": "575c5ad4d4",
+  "en": "You should've been a woman who'd give me a better time than this..."
+ },
+ "s667:24": {
+  "src": "685d2b1fde",
+  "en": "You were better than I'd hoped, {c23.k21}..."
+ },
+ "s667:25": {
+  "src": "428a60c6d3",
+  "en": "I couldn't ask for more than to have you as the last enemy I fight."
+ },
+ "s667:26": {
+  "src": "6cc75e9255",
+  "en": "...Everything ends. The fighting, too, will be over."
+ },
+ "s667:27": {
+  "src": "5ac5105101",
+  "en": "The fun banquet's over, too..."
+ },
+ "s667:28": {
+  "src": "738fa9d326",
+  "en": "There's nothing more here... that's worth seeing."
+ },
+ "s667:29": {
+  "src": "22ed45eca3",
+  "en": "You were a good woman, {c23.k21}..."
+ },
+ "s667:30": {
+  "src": "250a8b4951",
+  "en": "You gave me a good time. I thank you."
+ },
+ "s667:31": {
+  "src": "e8f427c065",
+  "en": "{c23.k33}?! Where are you going?!"
+ },
+ "s667:32": {
+  "src": "34c996bd47",
+  "en": "I'm not going anywhere... This is my last battlefield..."
+ },
+ "s667:33": {
+  "src": "cd265b9ad0",
+  "en": "...Did you know? There's a capital under the waves, too. The capital of the {w244}'s dreams..."
+ },
+ "s667:34": {
+  "src": "acfeb47793",
+  "en": "See you..."
+ },
+ "s667:35": {
+  "src": "8dd8f1eb8a",
+  "en": "{c23.k33}!!"
+ },
+ "s667:36": {
+  "src": "fa7a8dc68b",
+  "en": "Look for him! Pull him out, and bring him here!"
+ },
+ "s667:37": {
+  "src": "9b31e3bdc9",
+  "en": "But we searched in vain. {c23.k33} was never found."
+ },
+ "s667:38": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s667:39": {
+  "src": "1782f8b21b",
+  "en": "Geez, that guy... He came here prepared for it from the start."
+ },
+ "s667:40": {
+  "src": "fffe9e77b5",
+  "en": "I can't stand that sort of thing."
+ },
+ "s667:41": {
+  "src": "dfe5efaf7b",
+  "en": "And we couldn't get anything out of him, either."
+ },
+ "s667:42": {
+  "src": "a8fec971ce",
+  "en": "Yeah..."
+ },
+ "s667:43": {
+  "src": "7100138257",
+  "en": "It leaves a bad taste, but this is no time to be down about it."
+ },
+ "s667:44": {
+  "src": "d5a8f6ce9e",
+  "en": "There are still things that we have to do, right?"
+ },
+ "s667:45": {
+  "src": "7440fe30f2",
+  "en": "You're right."
+ },
+ "s667:46": {
+  "src": "c7fe7c6160",
+  "en": "...! It looks like the big boss is here. Don't let your guard down."
+ },
+ "s667:47": {
+  "src": "ab83560c1a",
+  "en": "Was I too late?!"
+ },
+ "s667:48": {
+  "src": "c9d4026323",
+  "en": "{c18}{c23.k33}... {c23.k22}... Why do all of my sons go, and leave me behind...?"
+ },
+ "s667:49": {
+  "src": "d69c72900a",
+  "en": "{c23.k36}..."
+ },
+ "s667:50": {
+  "src": "3191a57fa8",
+  "en": "Welcome to {w48}'s ship. We're glad to have you, {w318} of the {w244}."
+ },
+ "s667:51": {
+  "src": "4e68305de3",
+  "en": "{c19}...Ngh! It was you! It was you who took my son from me!"
+ },
+ "s667:52": {
+  "src": "99e536fc96",
+  "en": "Why are you so upset?"
+ },
+ "s667:53": {
+  "src": "0b87598ebc",
+  "en": "You'll only turn him into one of the {w30}, too, right?"
+ },
+ "s667:54": {
+  "src": "65ff01e5dc",
+  "en": "Silence!!"
+ },
+ "s667:55": {
+  "src": "e94c6f5851",
+  "en": "Ngh!"
+ },
+ "s667:56": {
+  "src": "c4492399f6",
+  "en": "What, {w241} again?"
+ },
+ "s667:57": {
+  "src": "835bf913f6",
+  "en": "There's no art in that. Once you've used it, we know what's up your sleeve."
+ },
+ "s667:58": {
+  "src": "f770bf5ea6",
+  "en": "Do not think that what you know is everything, {c23.k24}!"
+ },
+ "s667:59": {
+  "src": "bb2cb4e406",
+  "en": "The power of {w241} that you tasted at {w56} was but a tiny part of its true power."
+ },
+ "s667:60": {
+  "src": "c5d74ec160",
+  "en": "Now you shall have a good taste of the power that {w241} hides!"
+ },
+ "s667:61": {
+  "src": "944bffa58e",
+  "en": "Hahaha! As long as I have {w241}, I am invincible!"
+ },
+ "s667:62": {
+  "src": "0c4b956fe5",
+  "en": "Behold my power!"
+ },
+ "s667:64": {
+  "src": "d20e15d011",
+  "en": "Uwaaah! The ship!"
+ },
+ "s667:66": {
+  "src": "a894111757",
+  "en": "Row! Row! It'll swallow us up!"
+ },
+ "s667:67": {
+  "src": "b8bca11a5d",
+  "en": "(So my old man-- fought this guy, and lost...)"
+ },
+ "s667:68": {
+  "src": "06387d1171",
+  "en": "Hehehe, ahahaha! What is wrong? Can you do nothing at all?"
+ },
+ "s667:69": {
+  "src": "e6bc013903",
+  "en": "Fools, who do not learn from failure!"
+ },
+ "s667:70": {
+  "src": "adfe280e98",
+  "en": "Now, {c23.k21}!"
+ },
+ "s667:71": {
+  "src": "ce1338c0e3",
+  "en": "Okay!"
+ },
+ "s667:72": {
+  "src": "fb72bb5218",
+  "en": "I'll give you those same words right back, {c23.k36}!"
+ },
+ "s667:73": {
+  "src": "fa3dd65905",
+  "en": "{w228}, give me power!"
+ },
+ "s667:74": {
+  "src": "e2b141f839",
+  "en": "Gwaaaah!"
+ },
+ "s667:75": {
+  "src": "beff0993f3",
+  "en": "Curse you, how impudent. Without that sword, you are nothing but..."
+ },
+ "s667:76": {
+  "src": "11dd6d0ba4",
+  "en": "Gh, my {w320}... are disturbed--"
+ },
+ "s667:77": {
+  "src": "081f09b14e",
+  "en": "So I must do something... about that sword--"
+ },
+ "s667:78": {
+  "src": "e320eff043",
+  "en": "Wait!"
+ },
+ "s667:79": {
+  "src": "018281cfa5",
+  "en": "--He ran away. {c23.k24}, let's go right after him!"
+ },
+ "s667:80": {
+  "src": "2bb282e846",
+  "en": "--No, hold on."
+ },
+ "s667:81": {
+  "src": "46a2c6e60a",
+  "en": "If we go now, we'd be jumping right into a trap, you know?"
+ },
+ "s667:82": {
+  "src": "cb44781b01",
+  "en": "What worked this time won't always work the next time, too."
+ },
+ "s667:83": {
+  "src": "b68d721254",
+  "en": "I'm sure that he'll find the weak point of the {w228}."
+ },
+ "s667:84": {
+  "src": "158c17c864",
+  "en": "I'll go and see how things are. You come later."
+ },
+ "s667:85": {
+  "src": "20f6293daa",
+  "en": "But in war, speed is everything. Isn't that right, {c23.k24}?"
+ },
+ "s667:86": {
+  "src": "183f168012",
+  "en": "--Yeah. Maybe so, but..."
+ },
+ "s667:87": {
+  "src": "88c0601ad0",
+  "en": "Then I'm going, too. I'm the only one who can seal {c23.k36}, after all."
+ },
+ "s667:88": {
+  "src": "cef98dec75",
+  "en": "Let's go together, {c23.k24}."
+ },
+ "s667:89": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s667:90": {
+  "src": "26eba1ac47",
+  "en": "{c23.k24}, you really meant to go alone, didn't you?"
+ },
+ "s667:91": {
+  "src": "3d11839630",
+  "en": "And you were ready not to come back."
+ },
+ "s667:92": {
+  "src": "856b057baf",
+  "en": "...Good grief, you win. But only our one ship will go."
+ },
+ "s667:93": {
+  "src": "2e732a1720",
+  "en": "I can't drag the others into such a dangerous gamble."
+ },
+ "s667:94": {
+  "src": "31ba49d830",
+  "en": "Will you still say that you're coming with me?"
+ },
+ "s667:95": {
+  "src": "531a862cb1",
+  "en": "Of course."
+ },
+ "s667:96": {
+  "src": "5c01c3f08a",
+  "en": "Don't get it wrong, {c23.k24}. We're going into this battle to win, and to go home."
+ },
+ "s667:97": {
+  "src": "1c510141c7",
+  "en": "Yeah-- you're right. There's a lot in this world that I'm not ready to leave."
+ },
+ "s667:98": {
+  "src": "5f42c7e6d8",
+  "en": "I'm going to live, and have fun with you. Ready to die? Don't make me laugh."
+ },
+ "s667:99": {
+  "src": "5995879780",
+  "en": "Let's beat Kiyomori, and go home as winners."
+ },
+ "s667:100": {
+  "src": "d4cc31963a",
+  "en": "All right, take us out!"
+ },
+ "s667:101": {
+  "src": "2e86af038e",
+  "en": "{w252}, there are ships from our side coming after us."
+ },
+ "s667:102": {
+  "src": "89dfdb67b4",
+  "en": "What?! Those idiots--!!"
+ },
+ "s667:103": {
+  "src": "b00797d1e1",
+  "en": "You idiots! Why did you tag along?!"
+ },
+ "s667:104": {
+  "src": "fc2b4b1bdf",
+  "en": "I told you to turn back, didn't I?"
+ },
+ "s667:106": {
+  "src": "5b37ec7e9b",
+  "en": "You're the idiot, {w252}!"
+ },
+ "s667:107": {
+  "src": "c2948f3667",
+  "en": "How are you going to fight without us?"
+ },
+ "s667:109": {
+  "src": "a0b8a3cec7",
+  "en": "We live and die with you, {w252}. We'll follow you to the bottom of hell!"
+ },
+ "s667:110": {
+  "src": "57fa55e9ef",
+  "en": "...Those guys..."
+ },
+ "s667:111": {
+  "src": "99427b57a6",
+  "en": "{c23.k24}, let's have them come with us."
+ },
+ "s667:112": {
+  "src": "7429c5f2cc",
+  "en": "Everyone in the {w251} wants to fight together with you, {c23.k24}."
+ },
+ "s667:113": {
+  "src": "9cda452687",
+  "en": "I understand how they feel. Because I feel the same way."
+ },
+ "s667:114": {
+  "src": "61c6748ed0",
+  "en": "...Geez, every last one of you is a hopeless, great big idiot."
+ },
+ "s667:115": {
+  "src": "b2dbf69b9c",
+  "en": "Then I don't care. Come along, boys!"
+ },
+ "s667:116": {
+  "src": "7be22d7a23",
+  "en": "Watch with your own eyes how I take Kiyomori down, and brag about it to your women."
+ },
+ "s667:118": {
+  "src": "745fbd95bb",
+  "en": "All right! That's the {w476} for you! Thanks for putting in a word for us!"
+ },
+ "s667:119": {
+  "src": "f05021c670",
+  "en": "I should be the one to thank you, everyone!"
+ },
+ "s667:120": {
+  "src": "36df876ec5",
+  "en": "It's all right, I'm sure that we'll win. You're the strongest {w382} under heaven."
+ },
+ "s667:121": {
+  "src": "d6c07ffca5",
+  "en": "--Aren't they, {c23.k24}?"
+ },
+ "s667:122": {
+  "src": "ef0176879a",
+  "en": "Hehe, if a princess says so, I can't very well let her down."
+ },
+ "s667:123": {
+  "src": "a90081fe90",
+  "en": "{c19}All right, tell every ship. Our course is northwest. We're headed for {w129}!"
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "s024:0": {
+  "src": "d676ba148e",
+  "en": "Are you sure you don't want to say hello to them?"
+ },
+ "s024:1": {
+  "src": "8826424b05",
+  "en": "I'd like to hear about the old days."
+ },
+ "s024:2": {
+  "src": "1b7b236c85",
+  "en": "Come on, we should hurry along for now."
+ },
+ "s024:3": {
+  "src": "bf51196b22",
+  "en": "Friends you've had since you were little are special, aren't they?"
+ },
+ "s024:4": {
+  "src": "b470925559",
+  "en": "Do you have to fight to become good friends?"
+ },
+ "s024:5": {
+  "src": "6d4bb835a0",
+  "en": "{c23.k22}, I guess..."
+ },
+ "s024:6": {
+  "src": "ecd654e3f0",
+  "en": "{c23.k26}, I guess..."
+ },
+ "s024:7": {
+  "src": "512072281c",
+  "en": "{c23.k22} and {c23.k26}, I guess..."
+ },
+ "s024:8": {
+  "src": "5860d502d1",
+  "en": "This place alone hasn't changed at all."
+ },
+ "s024:9": {
+  "src": "34916ae773",
+  "en": "{c23.k25}, you trained here, didn't you?"
+ },
+ "s024:10": {
+  "src": "32a41096b5",
+  "en": "Yes. I was sent to {w63} when I was only a child, and I grew up here."
+ },
+ "s024:11": {
+  "src": "d2e0bcfea9",
+  "en": "So this is your home, {c23.k25}."
+ },
+ "s024:12": {
+  "src": "b7d43f24e1",
+  "en": "You should let your teachers and friends see you."
+ },
+ "s024:13": {
+  "src": "538dd6d483",
+  "en": "It's kind of you to think of that, but..."
+ },
+ "s024:14": {
+  "src": "d159b8e395",
+  "en": "I think it's better if I don't."
+ },
+ "s024:15": {
+  "src": "ce8bbdbef7",
+  "en": "All right. I'm honored that you'd take an interest in me."
+ },
+ "s024:16": {
+  "src": "381808baf9",
+  "en": "You may not think it, but I was once quite notorious as a wild monk."
+ },
+ "s024:17": {
+  "src": "cb049fd33b",
+  "en": "A wild monk...?"
+ },
+ "s024:18": {
+  "src": "31ac2dfb0f",
+  "en": "Taken literally, it would mean a rough, violent priest, but..."
+ },
+ "s024:19": {
+  "src": "a9d94584cb",
+  "en": "You don't believe me? I'm glad to hear you say that."
+ },
+ "s024:20": {
+  "src": "c4f6022eea",
+  "en": "But it's true."
+ },
+ "s024:21": {
+  "src": "fff95dd1fa",
+  "en": "Here I was taught not only the {w414}, but medicine, pharmacy and other worthwhile studies."
+ },
+ "s024:22": {
+  "src": "f09fedf8ca",
+  "en": "Even so, I was shut up deep in the mountains with nothing but study, day after day."
+ },
+ "s024:23": {
+  "src": "418a543c60",
+  "en": "I suppose I couldn't have stood it without some way to let off steam."
+ },
+ "s024:24": {
+  "src": "c85d9d2bd7",
+  "en": "I used to band together with my friends and run riot in {w46}."
+ },
+ "s024:25": {
+  "src": "75be238c05",
+  "en": "{c23.k25}, running riot with a gang... I can't picture it."
+ },
+ "s024:26": {
+  "src": "8a2048e97f",
+  "en": "Looking back, I'm thoroughly ashamed of it."
+ },
+ "s024:27": {
+  "src": "8fa7e0ebb3",
+  "en": "Come to think of it, that was also when I first met {c23.k23}."
+ },
+ "s024:28": {
+  "src": "cbf9c9fa62",
+  "en": "You don't mean... you fought a duel on {w64}?"
+ },
+ "s024:29": {
+  "src": "338d8319a5",
+  "en": "Let me see. In those days--"
+ },
+ "s024:30": {
+  "src": "fcc899adc3",
+  "en": "It wasn't only on Gojou, but we played at war any number of times."
+ },
+ "s024:31": {
+  "src": "c6b17dece4",
+  "en": "{c23.k23} had a gang of his own back then, and we clashed in town more than once."
+ },
+ "s024:32": {
+  "src": "3702e1af0c",
+  "en": "You wouldn't know it to look at him, but this guy used to be famous as a wild monk."
+ },
+ "s024:33": {
+  "src": "cb049fd33b",
+  "en": "A wild monk...?"
+ },
+ "s024:34": {
+  "src": "5dc401dd39",
+  "en": "Heh. It means just what it says: a rough, violent priest."
+ },
+ "s024:35": {
+  "src": "46d6c5c070",
+  "en": "--{c23.k25} was?!"
+ },
+ "s024:36": {
+  "src": "a9d94584cb",
+  "en": "You don't believe me? I'm glad to hear you say that."
+ },
+ "s024:37": {
+  "src": "c4f6022eea",
+  "en": "But it's true."
+ },
+ "s024:38": {
+  "src": "fff95dd1fa",
+  "en": "Here I was taught not only the {w414}, but medicine, pharmacy and other worthwhile studies."
+ },
+ "s024:39": {
+  "src": "f09fedf8ca",
+  "en": "Even so, I was shut up deep in the mountains with nothing but study, day after day."
+ },
+ "s024:40": {
+  "src": "418a543c60",
+  "en": "I suppose I couldn't have stood it without some way to let off steam."
+ },
+ "s024:41": {
+  "src": "c85d9d2bd7",
+  "en": "I used to band together with my friends and run riot in {w46}."
+ },
+ "s024:42": {
+  "src": "f4920c51dd",
+  "en": "Huh. I'd have liked to see you run riot, just once."
+ },
+ "s024:43": {
+  "src": "6aae11cc33",
+  "en": "Heh. Call it the folly of youth."
+ },
+ "s024:44": {
+  "src": "009a3e7f1a",
+  "en": "Looking back, I'm thoroughly ashamed of it."
+ },
+ "s024:45": {
+  "src": "28447206c1",
+  "en": "Come to think of it, that was also when I first met {c23.k23}."
+ },
+ "s024:46": {
+  "src": "a8ad81ca01",
+  "en": "Hmm. So in other words, you two got into a fight somewhere."
+ },
+ "s024:47": {
+  "src": "46d68cfc7f",
+  "en": "Yes, that's right. In those days--"
+ },
+ "s024:48": {
+  "src": "413719a857",
+  "en": "We played at war any number of times."
+ },
+ "s024:49": {
+  "src": "c6b17dece4",
+  "en": "{c23.k23} had a gang of his own back then, and we clashed in town more than once."
+ },
+ "s024:50": {
+  "src": "4b4e143e97",
+  "en": "Well, I suppose I was young, too."
+ },
+ "s024:51": {
+  "src": "fd58647a82",
+  "en": "It seems {c23.k23} still sees me the way I was then."
+ },
+ "s024:52": {
+  "src": "b0a1d16af6",
+  "en": "It's embarrassing, so I wish he would stop."
+ },
+ "s024:53": {
+  "src": "9c8e97d68e",
+  "en": "So you and {c23.k23} have been friends for a long time."
+ },
+ "s024:54": {
+  "src": "ec39ca33da",
+  "en": "You have childhood friends like that too, don't you?"
+ },
+ "s024:55": {
+  "src": "fa20003997",
+  "en": "My childhood friend is..."
+ },
+ "s024:56": {
+  "src": "cf7d4fb2d5",
+  "en": "He's {c23.k26}'s big brother, and he's the same age as me!"
+ },
+ "s024:57": {
+  "src": "c5a7d55b77",
+  "en": "I see. And who else?"
+ },
+ "s024:58": {
+  "src": "a30904460d",
+  "en": "Huh? What do you mean?"
+ },
+ "s024:59": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s024:60": {
+  "src": "ba9d4437e6",
+  "en": "You have a hard time of it, don't you?"
+ },
+ "s024:61": {
+  "src": "dd1cb47c40",
+  "en": "...There's no need for your concern. I'm used to it."
+ },
+ "s024:62": {
+  "src": "c06eea47cf",
+  "en": "We've been together ever since we were little."
+ },
+ "s024:63": {
+  "src": "dcf15c8c18",
+  "en": "Well, our houses are right next to each other."
+ },
+ "s024:64": {
+  "src": "419be3438c",
+  "en": "That sounds nice. I wish I'd had a childhood friend like you."
+ },
+ "s024:65": {
+  "src": "7bc92a3daf",
+  "en": "Oh, {c23.k22} is {c23.k26}'s big brother. The three of us were always together."
+ },
+ "s024:66": {
+  "src": "2ebd08f2a2",
+  "en": "Right now {c23.k22} is the only one who isn't with us..."
+ },
+ "s024:67": {
+  "src": "b2f6427771",
+  "en": "It will be all right. I'm sure you'll meet again."
+ },
+ "s024:68": {
+  "src": "117b473402",
+  "en": "Do you want to be good friends with me?"
+ },
+ "s024:69": {
+  "src": "671f748090",
+  "en": "Huh? Well... maybe I do..."
+ },
+ "s024:70": {
+  "src": "2f7479b669",
+  "en": "I'm so glad. You're most welcome."
+ },
+ "s024:71": {
+  "src": "019afc98da",
+  "en": "We can grow closer without any fighting. You and I, that is."
+ },
+ "s024:72": {
+  "src": "4369be3ccb",
+  "en": "(H-How much of that is he serious about? Oh, Benkei...)"
+ },
+ "s024:73": {
+  "src": "567daa8a8e",
+  "en": "You're right. Time is precious."
+ }
+}

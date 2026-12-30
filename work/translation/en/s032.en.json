@@ -1,0 +1,857 @@
+{
+ "s032:0": {
+  "src": "5e7dc981c4",
+  "en": "(I'm dreaming again.)"
+ },
+ "s032:1": {
+  "src": "ce21aa3e99",
+  "en": "Did I come back to my own world?!"
+ },
+ "s032:2": {
+  "src": "40248906ba",
+  "en": "(This is a dream, isn't it? I just want to sleep soundly right now...)"
+ },
+ "s032:3": {
+  "src": "ce21aa3e99",
+  "en": "Did I come back to my own world?!"
+ },
+ "s032:4": {
+  "src": "6046e777d6",
+  "en": "Am I... dreaming...?"
+ },
+ "s032:5": {
+  "src": "aef599a681",
+  "en": "(I can't get lost in old memories. I'm worried about {c23.k22} as he is now...)"
+ },
+ "s032:6": {
+  "src": "e25a8c44ee",
+  "en": "Just for now... I want to lose myself in those old memories."
+ },
+ "s032:7": {
+  "src": "29cdad2707",
+  "en": "I missed you..."
+ },
+ "s032:8": {
+  "src": "b383c8c169",
+  "en": "Thank goodness. You're all right..."
+ },
+ "s032:9": {
+  "src": "62676286cb",
+  "en": "Thank you!"
+ },
+ "s032:10": {
+  "src": "cee6d396bf",
+  "en": "I'll take good care of it..."
+ },
+ "s032:11": {
+  "src": "bb465cb11b",
+  "en": "Yeah, I'll tell {c23.k26} about it."
+ },
+ "s032:12": {
+  "src": "078dabbb40",
+  "en": "But it was only a dream, so maybe I don't need to tell anyone."
+ },
+ "s032:13": {
+  "src": "5c156f99b2",
+  "en": "(No, I'll treasure it... and keep it to myself.)"
+ },
+ "s032:14": {
+  "src": "88a5455581",
+  "en": "But why are you... dressed like that?"
+ },
+ "s032:15": {
+  "src": "ff7a155ee7",
+  "en": "Huh? How long have you been there?"
+ },
+ "s032:16": {
+  "src": "46d22fbb68",
+  "en": "There's a full moon tonight..."
+ },
+ "s032:17": {
+  "src": "40befd16bd",
+  "en": "Even in a different world, the moon is still the same."
+ },
+ "s032:18": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s032:19": {
+  "src": "792c08e81a",
+  "en": "No, no, no."
+ },
+ "s032:20": {
+  "src": "d7f356cf2e",
+  "en": "Getting all gloomy out here won't do me any good."
+ },
+ "s032:21": {
+  "src": "c2cf81de4f",
+  "en": "...I'd better hurry up and go to sleep."
+ },
+ "s032:22": {
+  "src": "9e7262daac",
+  "en": "Mmm..."
+ },
+ "s032:23": {
+  "src": "ca3f0e5607",
+  "en": "...Huh...? This is... my classroom? Could it be...?"
+ },
+ "s032:24": {
+  "src": "8db997f633",
+  "en": "If I wait here... I'm sure I'll... again..."
+ },
+ "s032:25": {
+  "src": "600b61437f",
+  "en": "I'm... I'm... I'm back!"
+ },
+ "s032:26": {
+  "src": "24971a2c84",
+  "en": "Or... was that world I was in until just now the dream?"
+ },
+ "s032:27": {
+  "src": "e25a9b5d57",
+  "en": "...Anyway, I have to find out where I am."
+ },
+ "s032:28": {
+  "src": "50250bd645",
+  "en": "I hurried through the school, looking around."
+ },
+ "s032:29": {
+  "src": "6626f98b2d",
+  "en": "Classrooms, hallways, schoolyard, clubrooms, the hall-- all just as I knew them."
+ },
+ "s032:30": {
+  "src": "3abef0f72c",
+  "en": "...But one thing was different."
+ },
+ "s032:31": {
+  "src": "09a87c9dd1",
+  "en": "There was no one here... not a single person. None of my friends, no teachers, not even the lady at the school store..."
+ },
+ "s032:32": {
+  "src": "91869a1fa4",
+  "en": "And that wasn't all. There was no sense of any human presence here at all."
+ },
+ "s032:33": {
+  "src": "4398392545",
+  "en": "Hey! Is anybody here? {c23.k26}, {c23.k26}!"
+ },
+ "s032:34": {
+  "src": "1589622fda",
+  "en": "...Did I come back all by myself...? Or else..."
+ },
+ "s032:35": {
+  "src": "43d0f6dd45",
+  "en": "{c23.k31}, {c23.k30}?!"
+ },
+ "s032:36": {
+  "src": "33e70e0ef6",
+  "en": "No matter how many times I called or shouted... there was no answer."
+ },
+ "s032:37": {
+  "src": "79716e4455",
+  "en": "By the time I was worn out from shouting, I finally realized that this wasn't real."
+ },
+ "s032:38": {
+  "src": "264d45f721",
+  "en": "It doesn't make sense for a school to be empty..."
+ },
+ "s032:39": {
+  "src": "0c67f8eb9a",
+  "en": "...So this is a dream after all. Like that other time..."
+ },
+ "s032:40": {
+  "src": "008e8cd2c2",
+  "en": "And it doesn't look like I've crossed time again by myself, either..."
+ },
+ "s032:41": {
+  "src": "02bcd51518",
+  "en": "I wonder if this is a dream..."
+ },
+ "s032:42": {
+  "src": "37efc5b183",
+  "en": "Hm...? What's up? What are you doing here?"
+ },
+ "s032:43": {
+  "src": "bdda8a9efd",
+  "en": "({c23.k22}'s... voice... I've come back to that dream.)"
+ },
+ "s032:44": {
+  "src": "e39ce455d6",
+  "en": "(Just for now... I'll forget about that other world...)"
+ },
+ "s032:45": {
+  "src": "fd3a44a4cf",
+  "en": "(And about everything that's still to come...)"
+ },
+ "s032:46": {
+  "src": "b5a538d683",
+  "en": "{c23.k22}...?"
+ },
+ "s032:47": {
+  "src": "d21497f77e",
+  "en": "What, you forgot my face?"
+ },
+ "s032:48": {
+  "src": "497db000a0",
+  "en": "{c23.k22}..."
+ },
+ "s032:49": {
+  "src": "9403b85ed2",
+  "en": "Same here. Feels like I haven't seen you in ages."
+ },
+ "s032:50": {
+  "src": "21d363aba4",
+  "en": "...Yeah."
+ },
+ "s032:51": {
+  "src": "b93c2cf67c",
+  "en": "We used to see each other just about every day."
+ },
+ "s032:52": {
+  "src": "62b843a405",
+  "en": "I bet this is the longest we've ever gone without seeing each other's faces."
+ },
+ "s032:53": {
+  "src": "692f9673fe",
+  "en": "Yeah. So much has happened..."
+ },
+ "s032:54": {
+  "src": "836e721391",
+  "en": "It feels like I haven't seen you in forever, {c23.k22}."
+ },
+ "s032:55": {
+  "src": "c4a029696f",
+  "en": "Of course I am. You think I'd kick the bucket that easily?"
+ },
+ "s032:56": {
+  "src": "d2d8b89359",
+  "en": "{c23.k22}... You're strong, aren't you?"
+ },
+ "s032:57": {
+  "src": "d16286868d",
+  "en": "--Is something bothering you?"
+ },
+ "s032:58": {
+  "src": "36c3f58be2",
+  "en": "Huh? Why?"
+ },
+ "s032:59": {
+  "src": "91fd3dfce3",
+  "en": "Just a feeling. When it comes to you, I can usually tell."
+ },
+ "s032:60": {
+  "src": "6feebf4622",
+  "en": "We go way back, after all."
+ },
+ "s032:61": {
+  "src": "dcea1566cd",
+  "en": "You're amazing, {c23.k22}."
+ },
+ "s032:62": {
+  "src": "452d631d41",
+  "en": "You think? Anyone could tell."
+ },
+ "s032:63": {
+  "src": "613d7beac2",
+  "en": "You've got nothing to gain by keeping it from me. I'm already on to you."
+ },
+ "s032:64": {
+  "src": "8a9063b564",
+  "en": "If it's something you can talk about, tell me. It might make you feel a little better."
+ },
+ "s032:65": {
+  "src": "63561838e4",
+  "en": "...Yeah. How do I put this...?"
+ },
+ "s032:66": {
+  "src": "460dbd6290",
+  "en": "A lot's been going on, and I've been trying my best, but..."
+ },
+ "s032:67": {
+  "src": "d522ba7133",
+  "en": "It's not working out at all."
+ },
+ "s032:68": {
+  "src": "129aca4e2f",
+  "en": "Someone even told me I should give up..."
+ },
+ "s032:69": {
+  "src": "e123e3331c",
+  "en": "Sometimes I think... maybe I'm just no good at this."
+ },
+ "s032:70": {
+  "src": "3ba9665628",
+  "en": "I thought... there were things only I could do..."
+ },
+ "s032:71": {
+  "src": "228b0b3693",
+  "en": "And I made up my mind to do them."
+ },
+ "s032:72": {
+  "src": "56b6816643",
+  "en": "But whether I'm really doing it right..."
+ },
+ "s032:73": {
+  "src": "a9e236d086",
+  "en": "Whether this is really the right thing... I don't know."
+ },
+ "s032:74": {
+  "src": "50695c3d52",
+  "en": "I think maybe someone like me can't do it."
+ },
+ "s032:75": {
+  "src": "b7168398c3",
+  "en": "And sometimes I get scared..."
+ },
+ "s032:76": {
+  "src": "d91cc882c8",
+  "en": "You're not no good."
+ },
+ "s032:77": {
+  "src": "b11e704ec5",
+  "en": "Really...? It doesn't feel like I'm getting anywhere, and I've got no confidence."
+ },
+ "s032:78": {
+  "src": "7a4186a04c",
+  "en": "So what? You're taking it too seriously."
+ },
+ "s032:79": {
+  "src": "eed5b7d940",
+  "en": "If you're anxious because you feel rushed, that just means you're moving forward."
+ },
+ "s032:80": {
+  "src": "5413a05a83",
+  "en": "Is that... how it is?"
+ },
+ "s032:81": {
+  "src": "0dac981fb2",
+  "en": "I've known you since way back. And that's what I'm telling you."
+ },
+ "s032:82": {
+  "src": "d74813c728",
+  "en": "Have a little faith."
+ },
+ "s032:83": {
+  "src": "c4b0d46fc2",
+  "en": "...Okay. I'll believe in you, {c23.k22}."
+ },
+ "s032:84": {
+  "src": "8f80133bda",
+  "en": "That doesn't fill me with confidence..."
+ },
+ "s032:85": {
+  "src": "cde943c2a1",
+  "en": "That's where you're supposed to say you'll believe in yourself, not me."
+ },
+ "s032:86": {
+  "src": "d1f2bd6131",
+  "en": "Come to think of it... Since this is a dream, it might be here."
+ },
+ "s032:87": {
+  "src": "7e8f73295b",
+  "en": "What might be here?"
+ },
+ "s032:88": {
+  "src": "136f8729df",
+  "en": "Hold on a sec... Yep, here it is. This."
+ },
+ "s032:89": {
+  "src": "dd30467aec",
+  "en": "A music box...? It looks like a {w230}, though..."
+ },
+ "s032:90": {
+  "src": "e2e01149c2",
+  "en": "I found it in the storehouse at my place."
+ },
+ "s032:91": {
+  "src": "d7c22511c1",
+  "en": "It's kind of old, but it's got character."
+ },
+ "s032:92": {
+  "src": "163808bf4c",
+  "en": "A bit of an antique, right?"
+ },
+ "s032:93": {
+  "src": "7440fe30f2",
+  "en": "Yeah, it is."
+ },
+ "s032:94": {
+  "src": "fc6125f322",
+  "en": "It's yours."
+ },
+ "s032:95": {
+  "src": "1c40f8f190",
+  "en": "...Huh...?"
+ },
+ "s032:96": {
+  "src": "41a9d4d301",
+  "en": "I meant to give it to you in the first place."
+ },
+ "s032:97": {
+  "src": "ea147708d7",
+  "en": "Christmas was coming up, after all."
+ },
+ "s032:98": {
+  "src": "e815e3331c",
+  "en": "I picked out something that'd do and brought it along as your present."
+ },
+ "s032:99": {
+  "src": "76d7c5b084",
+  "en": "I'm always forgetting that stuff, so, well, I got it ready ahead of time."
+ },
+ "s032:100": {
+  "src": "5bba0fef0b",
+  "en": "...Hm? That's weird... I'm sure I put it in here..."
+ },
+ "s032:101": {
+  "src": "85a18ab422",
+  "en": "Do you mean this?"
+ },
+ "s032:102": {
+  "src": "4f284e309f",
+  "en": "Hm? Is that the {w230}...?"
+ },
+ "s032:103": {
+  "src": "5050185fe0",
+  "en": "Hey, hey, when did you go digging through my desk?"
+ },
+ "s032:104": {
+  "src": "f68dbcd552",
+  "en": "What?! I'd never do that..."
+ },
+ "s032:105": {
+  "src": "963621cb4b",
+  "en": "I don't mind. It was going to be your Christmas present anyway."
+ },
+ "s032:106": {
+  "src": "26d1e083c7",
+  "en": "If all that hadn't happened that day, I'd have given it to you at school."
+ },
+ "s032:107": {
+  "src": "065d38c9cc",
+  "en": "So it's yours. Hang on to it."
+ },
+ "s032:108": {
+  "src": "f8097526a9",
+  "en": "Yeah. It's a Christmas present from you, {c23.k22}."
+ },
+ "s032:109": {
+  "src": "9d2a17ef97",
+  "en": "You're too easy to please. You know that didn't cost me a thing, right?"
+ },
+ "s032:110": {
+  "src": "bee1378b4b",
+  "en": "Good."
+ },
+ "s032:111": {
+  "src": "130f57194a",
+  "en": "Oh, this is..."
+ },
+ "s032:112": {
+  "src": "12acdbdc97",
+  "en": "Looks like it's about time to say goodbye."
+ },
+ "s032:113": {
+  "src": "c1a68cf12a",
+  "en": "Hey, we'll see each other again anyway."
+ },
+ "s032:114": {
+  "src": "f444e7616f",
+  "en": "{c23.k21}, don't get too serious about things, okay?"
+ },
+ "s032:115": {
+  "src": "ded1ec41e5",
+  "en": "Where am I...?!"
+ },
+ "s032:116": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s032:117": {
+  "src": "cf11c45911",
+  "en": "Maybe I should tell {c23.k26} about the dream where I met {c23.k22}..."
+ },
+ "s032:118": {
+  "src": "9cd5e49f70",
+  "en": "But I don't even understand what happened myself..."
+ },
+ "s032:119": {
+  "src": "d865d4df9b",
+  "en": "There's no way I could explain it to someone else."
+ },
+ "s032:120": {
+  "src": "87b7cf345e",
+  "en": "Hey, {c23.k21}. Can't you hear me?"
+ },
+ "s032:121": {
+  "src": "1247f26fe8",
+  "en": "No, I can hear you fine."
+ },
+ "s032:122": {
+  "src": "771b688f5c",
+  "en": "(I got to see {c23.k22} after all.)"
+ },
+ "s032:123": {
+  "src": "4078e90612",
+  "en": "Did I surprise you? Well, it's been years since I got thrown into that weird world."
+ },
+ "s032:124": {
+  "src": "28b5fdb5f7",
+  "en": "I'm just going along with their style. ...Do I look that strange?"
+ },
+ "s032:125": {
+  "src": "916da5b6ec",
+  "en": "Not strange, but... it doesn't really suit a school."
+ },
+ "s032:126": {
+  "src": "554ffe3368",
+  "en": "You said it. Dream or not, who'd wear this at school?"
+ },
+ "s032:127": {
+  "src": "e05eaf33de",
+  "en": "It's not like it's the culture festival."
+ },
+ "s032:128": {
+  "src": "9a87586ff2",
+  "en": "Hehe. I guess I'm no different."
+ },
+ "s032:129": {
+  "src": "9762a99d94",
+  "en": "...Hm? You haven't changed."
+ },
+ "s032:130": {
+  "src": "0b184c4841",
+  "en": "You're in your uniform, same as always."
+ },
+ "s032:131": {
+  "src": "d6acc60163",
+  "en": "Who knows? Next thing I knew, I was here."
+ },
+ "s032:132": {
+  "src": "77e74d5e56",
+  "en": "Isn't it the same for you?"
+ },
+ "s032:133": {
+  "src": "3c62ac3f7b",
+  "en": "Yeah, it is. The next thing I knew, I was standing here..."
+ },
+ "s032:134": {
+  "src": "a7cdf05299",
+  "en": "It feels kinda weird, but it's only a dream anyway. I guess anything goes."
+ },
+ "s032:135": {
+  "src": "40885c1363",
+  "en": "So this is... a dream after all."
+ },
+ "s032:136": {
+  "src": "a0384bda79",
+  "en": "Probably, anyway."
+ },
+ "s032:137": {
+  "src": "8982607aa0",
+  "en": "I can't really explain it, but I can tell it's a dream."
+ },
+ "s032:138": {
+  "src": "71d4de818f",
+  "en": "It wouldn't make sense if it weren't one, right?"
+ },
+ "s032:139": {
+  "src": "21a42a44c8",
+  "en": "Going to sleep and finding yourself back at school-- no way that happens."
+ },
+ "s032:140": {
+  "src": "01d0e06a75",
+  "en": "And getting to see you just the way you used to be is a little too convenient."
+ },
+ "s032:141": {
+  "src": "043791b575",
+  "en": "(The way... I used to be?)"
+ },
+ "s032:142": {
+  "src": "5e7a54377b",
+  "en": "(Maybe to {c23.k22}, I look the way I did back at school.)"
+ },
+ "s032:143": {
+  "src": "08ba335b7a",
+  "en": "(Last time I met {c23.k22} here, he looked the way he used to...)"
+ },
+ "s032:144": {
+  "src": "2034d2f80c",
+  "en": "(Was that because I didn't know what he's like now?)",
+  "drop": [
+   "{c23.k22}"
+  ]
+ },
+ "s032:145": {
+  "src": "3856f1bf88",
+  "en": "(Does that mean our dreams really are connected?)"
+ },
+ "s032:146": {
+  "src": "43e6e583db",
+  "en": "You've got a scary look on your face. Getting all serious in a dream won't do you any good."
+ },
+ "s032:147": {
+  "src": "a7ac576cd0",
+  "en": "...Maybe you're right. When I wake up I'll be back in {w46} anyway--"
+ },
+ "s032:148": {
+  "src": "075f97ff1f",
+  "en": "There's no use puzzling over a dream."
+ },
+ "s032:149": {
+  "src": "ae6161f847",
+  "en": "{w46}...? You're in {w46}, too?"
+ },
+ "s032:150": {
+  "src": "139b1bf664",
+  "en": "Too? You mean... you are, {c23.k22}?"
+ },
+ "s032:151": {
+  "src": "e3e2f20370",
+  "en": "Yeah, I'm at a place in {w46} called {w68}."
+ },
+ "s032:152": {
+  "src": "b706d828df",
+  "en": "I've got all kinds of annoying business to take care of, too."
+ },
+ "s032:153": {
+  "src": "f91a84615f",
+  "en": "If you're in {w46} right now, could we meet?"
+ },
+ "s032:154": {
+  "src": "ce7506ecae",
+  "en": "Let's see... I'm planning to stop by {w60} before I leave {w46}."
+ },
+ "s032:155": {
+  "src": "e39a2108b0",
+  "en": "We might be able to meet there."
+ },
+ "s032:156": {
+  "src": "a4e34304fb",
+  "en": "{w60}, right? It's a promise."
+ },
+ "s032:157": {
+  "src": "6db207ebb0",
+  "en": "Yeah, got it. But don't keep me waiting too long, okay?"
+ },
+ "s032:158": {
+  "src": "7c04bec56e",
+  "en": "I know, I know."
+ },
+ "s032:159": {
+  "src": "5ddb7a13c0",
+  "en": "--Oh, right. Since this is a dream, it might be here."
+ },
+ "s032:160": {
+  "src": "b9fbbcd2d9",
+  "en": "Yeah, it's gone, of course."
+ },
+ "s032:161": {
+  "src": "763940e69d",
+  "en": "I guess even dreams aren't that convenient."
+ },
+ "s032:162": {
+  "src": "bfe074634c",
+  "en": "{c23.k22}, do you mean this?"
+ },
+ "s032:163": {
+  "src": "4932123f9d",
+  "en": "Oh, you've already got it. That's fine, then."
+ },
+ "s032:164": {
+  "src": "c7c0208c10",
+  "en": "{c23.k22}... This is--"
+ },
+ "s032:165": {
+  "src": "d79c59c185",
+  "en": "Whatever it is, I don't mind. It was going to be your Christmas present anyway."
+ },
+ "s032:166": {
+  "src": "1068604856",
+  "en": "I bet it's happy, now that it's really yours."
+ },
+ "s032:167": {
+  "src": "b16ae13749",
+  "en": "But man... that sound takes me back."
+ },
+ "s032:168": {
+  "src": "cc78bf3c50",
+  "en": "It's been over three years since I found it."
+ },
+ "s032:169": {
+  "src": "08b4f733a5",
+  "en": "({c23.k22} has been in this world by himself for over three years...)"
+ },
+ "s032:170": {
+  "src": "ef7bb17fe4",
+  "en": "Funny how well you remember the sound of something."
+ },
+ "s032:171": {
+  "src": "1584518470",
+  "en": "I'd completely forgotten what it looked like and everything."
+ },
+ "s032:172": {
+  "src": "741464ec49",
+  "en": "It's exactly the same as when I first heard it in the storehouse..."
+ },
+ "s032:173": {
+  "src": "162d32d806",
+  "en": "Can I listen to it a little longer?"
+ },
+ "s032:174": {
+  "src": "8365c74c78",
+  "en": "Yeah... Sure."
+ },
+ "s032:175": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s032:176": {
+  "src": "ab843ddd7a",
+  "en": "It stopped..."
+ },
+ "s032:177": {
+  "src": "4513064c8c",
+  "en": "{c19}Can't stay lost in memories forever."
+ },
+ "s032:178": {
+  "src": "bbcf2a8769",
+  "en": "Still... thanks."
+ },
+ "s032:179": {
+  "src": "0788ec031d",
+  "en": "--What's this?"
+ },
+ "s032:180": {
+  "src": "4265022810",
+  "en": "I guess it's about time to wake up."
+ },
+ "s032:181": {
+  "src": "5ec905a287",
+  "en": "It's okay. We'll see each other soon, right? I'll be waiting at {w60}."
+ },
+ "s032:182": {
+  "src": "bf4d903c09",
+  "en": "Sorry. I have to leave {w46} tomorrow."
+ },
+ "s032:183": {
+  "src": "f0fc52daff",
+  "en": "Seems like someone's got something on {c23.k42}..."
+ },
+ "s032:184": {
+  "src": "c3dc55d7ca",
+  "en": "{w418}? Who's that...?"
+ },
+ "s032:185": {
+  "src": "62e44226ff",
+  "en": "The {w268} at {w68}."
+ },
+ "s032:186": {
+  "src": "a9bd672b56",
+  "en": "I came here to run an errand, but it's turned into a bad time. Sorry."
+ },
+ "s032:187": {
+  "src": "0ec0d96a15",
+  "en": "...Oh, it's morning..."
+ },
+ "s032:188": {
+  "src": "6b73103cf4",
+  "en": "Why do you always wake up from dreams so suddenly...?"
+ },
+ "s032:189": {
+  "src": "628f992c08",
+  "en": "Good morning, {c23.k21}. You're awake, I see."
+ },
+ "s032:190": {
+  "src": "91c3f6bc50",
+  "en": "{c23.k30}... Then this is the {w65}..."
+ },
+ "s032:191": {
+  "src": "ace9b5892f",
+  "en": "(So that... was a dream after all.)"
+ },
+ "s032:192": {
+  "src": "aa0e91265d",
+  "en": "Are you all right...? Your eyes are red."
+ },
+ "s032:193": {
+  "src": "95d0feea58",
+  "en": "Y-Yeah. It's nothing. I just had a dream..."
+ },
+ "s032:194": {
+  "src": "3e0a6744c3",
+  "en": "Oh... This is..."
+ },
+ "s032:195": {
+  "src": "bf0d9a9c05",
+  "en": "(The {w230} I got in the dream is here...)"
+ },
+ "s032:196": {
+  "src": "fb6cd262c9",
+  "en": "What a beautiful sound... Is it yours?"
+ },
+ "s032:197": {
+  "src": "ba94309827",
+  "en": "Yeah..."
+ },
+ "s032:198": {
+  "src": "9a3f26957d",
+  "en": "(Was seeing {c23.k22}... a dream? Or... I don't know...)"
+ },
+ "s032:199": {
+  "src": "964c2f6cb8",
+  "en": "(But...)"
+ },
+ "s032:200": {
+  "src": "702f99e172",
+  "en": "...Heh. Were you dreaming about someone you care for?"
+ },
+ "s032:201": {
+  "src": "04ff968699",
+  "en": "Take your time. I'll call you again when the meal is ready."
+ },
+ "s032:202": {
+  "src": "628f992c08",
+  "en": "Good morning, {c23.k21}. You're awake, I see."
+ },
+ "s032:203": {
+  "src": "558ebe277a",
+  "en": "(The time for dreaming... is over.)"
+ },
+ "s032:204": {
+  "src": "aa0e91265d",
+  "en": "Are you all right...? Your eyes are red."
+ },
+ "s032:205": {
+  "src": "95d0feea58",
+  "en": "Y-Yeah. It's nothing. I just had a dream..."
+ },
+ "s032:206": {
+  "src": "fb6cd262c9",
+  "en": "What a beautiful sound... Is it yours?"
+ },
+ "s032:207": {
+  "src": "ba94309827",
+  "en": "Yeah..."
+ },
+ "s032:208": {
+  "src": "057bd85556",
+  "en": "(In my dream... I'm glad I got to see {c23.k22} again...)"
+ },
+ "s032:209": {
+  "src": "702f99e172",
+  "en": "...Heh. Were you dreaming about someone you care for?"
+ },
+ "s032:210": {
+  "src": "04ff968699",
+  "en": "Take your time. I'll call you again when the meal is ready."
+ },
+ "s032:211": {
+  "src": "7a6988bac8",
+  "en": "It's weird to sleep inside a dream, but... I'm just so sleepy right now..."
+ },
+ "s032:212": {
+  "src": "bc386af7ab",
+  "en": "Mmm, I slept so well. Let's do our best again today."
+ }
+}

@@ -1,0 +1,442 @@
+{
+ "s053:0": {
+  "src": "1273d1e1c3",
+  "en": "All right. Thank you for doing this."
+ },
+ "s053:1": {
+  "src": "1820eecc39",
+  "en": "Do I have to draw my sword?"
+ },
+ "s053:2": {
+  "src": "9a70ae6a25",
+  "en": "Is it really necessary?"
+ },
+ "s053:3": {
+  "src": "fca6e61c85",
+  "en": "...{c23.k21}, someone is here."
+ },
+ "s053:4": {
+  "src": "615bb2f401",
+  "en": "{c23.k21}, over there. It's {c23.k29}."
+ },
+ "s053:5": {
+  "src": "ac12f344d6",
+  "en": "--{c23.k29}!"
+ },
+ "s053:6": {
+  "src": "4e173cd95f",
+  "en": "Oh, wait, {c23.k23}!"
+ },
+ "s053:7": {
+  "src": "3325e134e5",
+  "en": "{c23.k29}, it has been far too long."
+ },
+ "s053:8": {
+  "src": "d010b4caf6",
+  "en": "...You seem to be in {w282}."
+ },
+ "s053:9": {
+  "src": "91b9b751b2",
+  "en": "Yes, and you haven't changed either, {c23.k29}..."
+ },
+ "s053:10": {
+  "src": "40ca319e68",
+  "en": "{c23.k29}?! On your cheek, is that...?"
+ },
+ "s053:11": {
+  "src": "7c6508c706",
+  "en": "The {w472} on his cheek is the mark of the {w480}... Isn't it?"
+ },
+ "s053:12": {
+  "src": "686b4ef765",
+  "en": "Of course."
+ },
+ "s053:13": {
+  "src": "398ebb581c",
+  "en": "It would be a great relief to have you fighting with us, {c23.k29}."
+ },
+ "s053:14": {
+  "src": "9139d45c35",
+  "en": "For the coming war with the {w244}, too, please lend the {w245} your strength."
+ },
+ "s053:15": {
+  "src": "1834adb6c5",
+  "en": "What does {c23.k21} say?"
+ },
+ "s053:16": {
+  "src": "402d281c9d",
+  "en": "I'm asking you, too. We need your strength, {c23.k29}."
+ },
+ "s053:17": {
+  "src": "66afff6efd",
+  "en": "You wish me to lend my strength to the {w245}."
+ },
+ "s053:18": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s053:19": {
+  "src": "b3c72bbf3e",
+  "en": "The {w480} exist for the {w479}."
+ },
+ "s053:20": {
+  "src": "6d01331353",
+  "en": "If the {w479} fights alongside the {w245}, then I will follow."
+ },
+ "s053:21": {
+  "src": "a8ec77f2c8",
+  "en": "Thank you very much!"
+ },
+ "s053:22": {
+  "src": "e397c4f279",
+  "en": "I'll be counting on you from now on, {c23.k29}."
+ },
+ "s053:23": {
+  "src": "f1ead25ffd",
+  "en": "Then draw your sword."
+ },
+ "s053:24": {
+  "src": "20ed8a5629",
+  "en": "Huh? My sword?"
+ },
+ "s053:25": {
+  "src": "12744c97f1",
+  "en": "{c23.k29}, why so suddenly...?"
+ },
+ "s053:26": {
+  "src": "5028da6b78",
+  "en": "I said, draw your sword."
+ },
+ "s053:27": {
+  "src": "0fcffc9a5b",
+  "en": "If we are to fight together, I will see your strength."
+ },
+ "s053:28": {
+  "src": "3496cd4c74",
+  "en": "What is this? You're one of her {w480}, aren't you?"
+ },
+ "s053:29": {
+  "src": "e03ef003b7",
+  "en": "There are times when you cannot gain what you seek without showing your strength."
+ },
+ "s053:30": {
+  "src": "293f2ae693",
+  "en": "I can't gain what I seek without showing my strength. --With my own sword..."
+ },
+ "s053:31": {
+  "src": "5e3c7cc967",
+  "en": "That is well, {c23.k21}."
+ },
+ "s053:32": {
+  "src": "40d9cfb387",
+  "en": "You always make your decision. That is one of the reasons you are the {w479}."
+ },
+ "s053:33": {
+  "src": "c4e7737987",
+  "en": "Do you doubt? Then-- all the more must you cut that doubt away here."
+ },
+ "s053:34": {
+  "src": "9a3405e162",
+  "en": "You need resolve. You are not one who fails to understand that."
+ },
+ "s053:35": {
+  "src": "c676836854",
+  "en": "To cut the blossom-- show me here and now your resolve to cut yourself."
+ },
+ "s053:36": {
+  "src": "62edd1c5a5",
+  "en": "This isn't right. For one of the {w480} to turn his sword on the {w477}..."
+ },
+ "s053:37": {
+  "src": "19ff4d3342",
+  "en": "{c23.k30}, please don't interfere. I agree with {c23.k29}."
+ },
+ "s053:38": {
+  "src": "6645a1457a",
+  "en": "But..."
+ },
+ "s053:39": {
+  "src": "948827ff86",
+  "en": "There are times when you must show your strength to reach your goal."
+ },
+ "s053:40": {
+  "src": "63e3f9968f",
+  "en": "The sword is a way to do that. To polish your swordsmanship is to polish your own heart."
+ },
+ "s053:41": {
+  "src": "a4677bdd8d",
+  "en": "That's what I was taught, and I believe it's right."
+ },
+ "s053:42": {
+  "src": "8527007a7f",
+  "en": "I have to show my strength... with everything I have--"
+ },
+ "s053:43": {
+  "src": "cdeae2bc22",
+  "en": "Please begin!"
+ },
+ "s053:44": {
+  "src": "25af7c6149",
+  "en": "I will take the measure of your sword. --Come and strike at me."
+ },
+ "s053:45": {
+  "src": "22a2ab7adf",
+  "en": "Yes.{c17.i10} --Yaah!"
+ },
+ "s053:46": {
+  "src": "5e758ca782",
+  "en": "Ah...!"
+ },
+ "s053:47": {
+  "src": "5d3fe59f35",
+  "en": "My sword..."
+ },
+ "s053:48": {
+  "src": "076391ae4b",
+  "en": "You do not step in far enough. You waste too many movements."
+ },
+ "s053:49": {
+  "src": "08582fdedf",
+  "en": "It is proof that your heart is not yet settled."
+ },
+ "s053:50": {
+  "src": "68120dd45c",
+  "en": "It seems you cannot yet be said to have fully mastered {c29.k436}."
+ },
+ "s053:51": {
+  "src": "fe07f395e7",
+  "en": "You're right..."
+ },
+ "s053:52": {
+  "src": "9095999c5c",
+  "en": "{c23.k23}. I will need some time."
+ },
+ "s053:53": {
+  "src": "e77213f02f",
+  "en": "I understand. Everyone, let's leave them for a while."
+ },
+ "s053:54": {
+  "src": "5e31fe58ca",
+  "en": "Why?"
+ },
+ "s053:55": {
+  "src": "ff5f925dac",
+  "en": "{c23.k29} is going to train her."
+ },
+ "s053:56": {
+  "src": "0b6844f35d",
+  "en": "{c23.k21}. There's no need to be discouraged."
+ },
+ "s053:57": {
+  "src": "8057da7571",
+  "en": "If {c23.k29} is willing to train you, it means you show promise."
+ },
+ "s053:58": {
+  "src": "1d67a750dc",
+  "en": "Let him train you well."
+ },
+ "s053:59": {
+  "src": "836d92eeef",
+  "en": "Haah, haah..."
+ },
+ "s053:60": {
+  "src": "5b269595a7",
+  "en": "(I'm still... nowhere near strong enough...)"
+ },
+ "s053:61": {
+  "src": "ddaa27dd87",
+  "en": "...That is enough for today. Think well on what it is your sword cuts."
+ },
+ "s053:62": {
+  "src": "69f6a595dc",
+  "en": "Y... Yes! Thank you very much, {c23.k29}."
+ },
+ "s053:63": {
+  "src": "86e08df695",
+  "en": "{c23.k21}!"
+ },
+ "s053:64": {
+  "src": "d78256022e",
+  "en": "{c23.k31}."
+ },
+ "s053:65": {
+  "src": "2ee660c0fb",
+  "en": "Are you all right, {c23.k21}? You look out of breath."
+ },
+ "s053:66": {
+  "src": "860af0e643",
+  "en": "No, I'm fine. I still haven't trained nearly enough, though..."
+ },
+ "s053:67": {
+  "src": "4c98371aa4",
+  "en": "I have to keep on working hard."
+ },
+ "s053:68": {
+  "src": "c5bdcdf82f",
+  "en": "Senpai, I brought you some water. Would you like it?"
+ },
+ "s053:69": {
+  "src": "26b786d3be",
+  "en": "Oh, yeah. Thank you."
+ },
+ "s053:70": {
+  "src": "32c92c1712",
+  "en": "Not at all. I can't help you with your sword practice, after all."
+ },
+ "s053:71": {
+  "src": "da587b9aff",
+  "en": "{c23.k26}... Thank you..."
+ },
+ "s053:72": {
+  "src": "419cf6da55",
+  "en": "But does the training really have to be this harsh?"
+ },
+ "s053:73": {
+  "src": "ee58c7b928",
+  "en": "{c23.k21} has chosen to go to the battlefield, has she not?"
+ },
+ "s053:74": {
+  "src": "41ad0a6d00",
+  "en": "{c23.k21} needs this if she is to survive."
+ },
+ "s053:75": {
+  "src": "b35f3efa18",
+  "en": "...I suppose... you're right."
+ },
+ "s053:76": {
+  "src": "6934350400",
+  "en": "Then I will be in your care from now on."
+ },
+ "s053:77": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s053:78": {
+  "src": "0268e77306",
+  "en": "{c23.k29} is one of the {w480}."
+ },
+ "s053:79": {
+  "src": "fbe31eab84",
+  "en": "He will stay with the {w479} from now on, too."
+ },
+ "s053:80": {
+  "src": "686b4ef765",
+  "en": "Of course."
+ },
+ "s053:81": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s053:82": {
+  "src": "0e3286d0a4",
+  "en": "Ah...!! Wh-What do I do?! I hurt you!"
+ },
+ "s053:83": {
+  "src": "e4b65631e3",
+  "en": "(--No, those are burn scars...? Such big ones...)"
+ },
+ "s053:84": {
+  "src": "fce872a1a7",
+  "en": "I-I'm so sorry..."
+ },
+ "s053:85": {
+  "src": "0ea0dbeb53",
+  "en": "...Do not mind it."
+ },
+ "s053:86": {
+  "src": "07c0c95bc7",
+  "en": "(Oh no! I messed up again...)"
+ },
+ "s053:87": {
+  "src": "e472ec22fa",
+  "en": "I'm sorry, {c23.k29}. You're... not hurt, are you?"
+ },
+ "s053:88": {
+  "src": "5d2274afc8",
+  "en": "I am all right. There is no need to worry."
+ },
+ "s053:89": {
+  "src": "8977c904aa",
+  "en": "(Those terrible burn scars... The secret {c23.k29} is hiding...)"
+ },
+ "s053:90": {
+  "src": "2c3ca7b8e7",
+  "en": "{c23.k21}... {c23.k29}..."
+ },
+ "s053:91": {
+  "src": "5725198966",
+  "en": "Do not panic. It only grazed me."
+ },
+ "s053:92": {
+  "src": "780e31e3b9",
+  "en": "I knew that this would happen."
+ },
+ "s053:93": {
+  "src": "436d62955f",
+  "en": "I have shown you something unsightly. Forgive me. If I cover it like this..."
+ },
+ "s053:94": {
+  "src": "d9b5c1acb0",
+  "en": "It should be a little better."
+ },
+ "s053:95": {
+  "src": "20584df96a",
+  "en": "Your step just now was good, {c23.k21}."
+ },
+ "s053:96": {
+  "src": "cccf4a45c5",
+  "en": "You have trained yourself well to come this far. I will answer that heart of yours."
+ },
+ "s053:97": {
+  "src": "bccdbf8711",
+  "en": "Huh? Oh, um... Does that mean you'll fight with us?"
+ },
+ "s053:98": {
+  "src": "686b4ef765",
+  "en": "Of course."
+ },
+ "s053:99": {
+  "src": "d035161c9a",
+  "en": "(I'm so glad... {c23.k29} will fight beside us again.)"
+ },
+ "s053:100": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s053:101": {
+  "src": "6a9694d6e1",
+  "en": "Thank you very much, {c23.k29}."
+ },
+ "s053:102": {
+  "src": "d20b6703d1",
+  "en": "There is no need for thanks. It was you who showed your strength."
+ },
+ "s053:103": {
+  "src": "e8526f8d75",
+  "en": "I am one of the {w480}. I exist to protect you."
+ },
+ "s053:104": {
+  "src": "b771580c83",
+  "en": "I'm glad, {c23.k21}. Another of the {w480} has joined us."
+ },
+ "s053:105": {
+  "src": "4a9a3f8ca5",
+  "en": "Yeah, really. I'm happy to have one more friend we can count on, too."
+ },
+ "s053:106": {
+  "src": "bcf3d7ad08",
+  "en": "{c23.k29}, I look forward to fighting beside you."
+ },
+ "s053:107": {
+  "src": "2af0c98770",
+  "en": "Mm."
+ },
+ "s053:108": {
+  "src": "6f644f8ad5",
+  "en": "{c23.k29}. I'm going to keep working hard at the sword. So..."
+ },
+ "s053:109": {
+  "src": "0f069c2cbc",
+  "en": "I understand. If that is what you wish, I will guide your sword."
+ }
+}

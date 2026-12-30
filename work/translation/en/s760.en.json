@@ -1,0 +1,46 @@
+{
+ "s760:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s760:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s760:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s760:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s760:4": {
+  "src": "9fb7cb7688",
+  "en": "Masaomi A, Chapter 6"
+ },
+ "s760:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s760:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s760:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s760:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s760:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s760:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ }
+}

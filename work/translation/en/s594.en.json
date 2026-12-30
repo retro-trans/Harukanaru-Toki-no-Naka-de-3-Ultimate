@@ -1,0 +1,302 @@
+{
+ "s594:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s594:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s594:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s594:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s594:4": {
+  "src": "884f629ccc",
+  "en": "Atsumori, Chapter 8"
+ },
+ "s594:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s594:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s594:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s594:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s594:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s594:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s594:11": {
+  "src": "cd1a1538d5",
+  "en": "{c23.k23}'s right. If it hurts, don't force yourself."
+ },
+ "s594:12": {
+  "src": "4fa64d7f8a",
+  "en": "{c23.k23}, he won't understand you if you say it like that."
+ },
+ "s594:13": {
+  "src": "b37ef34a0c",
+  "en": "I think that what matters is how {c23.k28} feels."
+ },
+ "s594:14": {
+  "src": "2bcc986ebe",
+  "en": "I have to find out what sort of battle it'll be."
+ },
+ "s594:15": {
+  "src": "6dd2ddb20b",
+  "en": "I'll just have them tell me the result."
+ },
+ "s594:16": {
+  "src": "2c8822f710",
+  "en": "Choice 3-1."
+ },
+ "s594:17": {
+  "src": "ebb484234e",
+  "en": "Choice 3-2."
+ },
+ "s594:18": {
+  "src": "d215d91280",
+  "en": "Choice 3-3."
+ },
+ "s594:19": {
+  "src": "a8d0c695ff",
+  "en": "Driven out in the battle at {w53}, the {w244} had moved their base to {w54}, in Shikoku."
+ },
+ "s594:20": {
+  "src": "db6de4fa62",
+  "en": "There were more than a few warriors in Shikoku who meant to join the {w244}."
+ },
+ "s594:21": {
+  "src": "629c61f2b9",
+  "en": "Before the {w244} could regain their power, the army of the {w245} was to attack the {w122} at {w54}."
+ },
+ "s594:22": {
+  "src": "91a24175ca",
+  "en": "We'd arrived at {w126}, near {w54}, and were getting ready for the battle."
+ },
+ "s594:23": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s594:24": {
+  "src": "ab83e5c203",
+  "en": "{c23.k28}, so you were here."
+ },
+ "s594:25": {
+  "src": "2b14634fa8",
+  "en": "{c23.k21}... I was looking out at the view of {w126}."
+ },
+ "s594:26": {
+  "src": "50caf8b112",
+  "en": "You're right. It's a beautiful view."
+ },
+ "s594:27": {
+  "src": "317920ef74",
+  "en": "...At {w126}, there is a legend that a man who had died once came back from the next world."
+ },
+ "s594:28": {
+  "src": "67ad462387",
+  "en": "They say that he came back because he had a duty to fulfill in this world."
+ },
+ "s594:29": {
+  "src": "03035be94f",
+  "en": "...The duty that I must fulfill must be to become one of your {w480}."
+ },
+ "s594:30": {
+  "src": "47275d7966",
+  "en": "One of my {w480}...?"
+ },
+ "s594:31": {
+  "src": "0c357a3733",
+  "en": "All that I can do is fight for {c23.k21}."
+ },
+ "s594:32": {
+  "src": "0baf57cb9f",
+  "en": "You say you'll fight for me, but..."
+ },
+ "s594:33": {
+  "src": "34630f731e",
+  "en": "(There are lots of {w244} people gathered at {w54}.)"
+ },
+ "s594:34": {
+  "src": "6ce6eb54c6",
+  "en": "(Doesn't it hurt {c23.k28} to fight the people of the {w244}?)"
+ },
+ "s594:35": {
+  "src": "0368034f26",
+  "en": "{c23.k21}, {c23.k28}, so this is where you were."
+ },
+ "s594:36": {
+  "src": "96ab633ae8",
+  "en": "{c23.k23}. Is the war council about to begin?"
+ },
+ "s594:37": {
+  "src": "cd7fac7933",
+  "en": "Yes. {c23.k28}, you can stay behind for this battle at {w54}."
+ },
+ "s594:38": {
+  "src": "0d4e144a10",
+  "en": "...Because I would have to fight my clan?"
+ },
+ "s594:39": {
+  "src": "a8bb71924c",
+  "en": "There is no need for such consideration. ...I am prepared."
+ },
+ "s594:40": {
+  "src": "cce4dbbf59",
+  "en": "How are you \"prepared,\" with a gloomy face like that?"
+ },
+ "s594:41": {
+  "src": "58070c5f92",
+  "en": "I have no intention of taking someone along who can't fight."
+ },
+ "s594:42": {
+  "src": "51fbba2fc9",
+  "en": "You won't take him along...? You mean you won't let him fight?"
+ },
+ "s594:43": {
+  "src": "6a31ac41c4",
+  "en": "({c23.k23}'s worried about {c23.k28} having to fight his own clan.)"
+ },
+ "s594:44": {
+  "src": "193e614548",
+  "en": "Huh? Oh, well... If you put it that way, I guess that's what it comes to."
+ },
+ "s594:45": {
+  "src": "f42a67c4be",
+  "en": "I am grateful for your concern, but... I knew that this day would come sometime."
+ },
+ "s594:46": {
+  "src": "9f7e00f5d6",
+  "en": "What's wrong with that? I'm no good with words anyway."
+ },
+ "s594:47": {
+  "src": "f2eddedd80",
+  "en": "{c23.k28}. {c23.k23} is saying it because he cares about you, {c23.k28}."
+ },
+ "s594:48": {
+  "src": "fd9498002f",
+  "en": "Is that... so?"
+ },
+ "s594:49": {
+  "src": "fe49ce83ac",
+  "en": "Forgive me."
+ },
+ "s594:50": {
+  "src": "a4ddd1c8d4",
+  "en": "If {c23.k28} wants to stand by his decision, I think that's best."
+ },
+ "s594:51": {
+  "src": "9df54b2e0e",
+  "en": "Even if he's decided, he'll be fighting his own clan!"
+ },
+ "s594:52": {
+  "src": "45d44d3419",
+  "en": "I... If it were me, I wouldn't want to fight {c23.k34}!"
+ },
+ "s594:53": {
+  "src": "5dd27058ed",
+  "en": "Even if your head accepts it, your heart can't."
+ },
+ "s594:54": {
+  "src": "bb518aec51",
+  "en": "...Well, fine. The war council's about to start. You two come, too, for now."
+ },
+ "s594:55": {
+  "src": "e9822b0330",
+  "en": "Should I go to the war council?"
+ },
+ "s594:56": {
+  "src": "04fa31d3fd",
+  "en": "There are more than a few in the {w647}s of Shikoku whose hearts are with the {w244}."
+ },
+ "s594:57": {
+  "src": "10a72e3988",
+  "en": "If this battle drags on, they'll attack us from behind."
+ },
+ "s594:58": {
+  "src": "000a5db70d",
+  "en": "We came here by ship, after all. If they surround us, it'll be hard just to run away."
+ },
+ "s594:59": {
+  "src": "57d4be1a5f",
+  "en": "{c23.k27}, don't say such ominous things."
+ },
+ "s594:60": {
+  "src": "de1f63f554",
+  "en": "So we just have to take the {w122} before the reinforcements get here, right? Can you do it, {c23.k23}?"
+ },
+ "s594:61": {
+  "src": "9fa76f35c8",
+  "en": "Of course. That's why we landed at {w126}, close to the {w122}."
+ },
+ "s594:62": {
+  "src": "cdcb31f7c7",
+  "en": "We'll finish it before the {w647}s of Shikoku come to reinforce them."
+ },
+ "s594:63": {
+  "src": "0e53204683",
+  "en": "But we've landed this close. What we're doing must be..."
+ },
+ "s594:64": {
+  "src": "c9a9db8a6b",
+  "en": "The {w244} must know of it already."
+ },
+ "s594:65": {
+  "src": "af681086b0",
+  "en": "The {w244}-- will not run away, will they?"
+ },
+ "s594:66": {
+  "src": "a55d187ff8",
+  "en": "...I do not know."
+ },
+ "s594:67": {
+  "src": "d39ae4e72f",
+  "en": "If they mean to run, we'll just catch up with them before they do."
+ },
+ "s594:68": {
+  "src": "39cceea200",
+  "en": "We have to settle things with {w249}, too."
+ },
+ "s594:69": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s594:70": {
+  "src": "c4fc9644e5",
+  "en": "First, we have to take {w124}, which blocks the way to the {w122}."
+ },
+ "s594:71": {
+  "src": "64f8882268",
+  "en": "And then we make for the {w122}, where the Emperor of the {w244} is. Is that all right?"
+ },
+ "s594:72": {
+  "src": "749872de27",
+  "en": "I understand. {c23.k21}, I am counting on you."
+ },
+ "s594:73": {
+  "src": "54d2a8e81a",
+  "en": "Yes, {c23.k28}."
+ },
+ "s594:74": {
+  "src": "ce078bd173",
+  "en": "First... let's head for {w124}."
+ }
+}

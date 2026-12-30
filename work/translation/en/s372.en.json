@@ -1,0 +1,382 @@
+{
+ "s372:0": {
+  "src": "9d36bebb39",
+  "en": "Cut-in 00, horizontal, middle"
+ },
+ "s372:1": {
+  "src": "4526da4fcd",
+  "en": "Cut-in 01, horizontal, middle"
+ },
+ "s372:2": {
+  "src": "b0e94b7be4",
+  "en": "Cut-in 02, horizontal, middle"
+ },
+ "s372:3": {
+  "src": "4c50c5f32b",
+  "en": "Cut-in 03, horizontal, middle"
+ },
+ "s372:4": {
+  "src": "f1998b718d",
+  "en": "Cut-in 04, horizontal, middle"
+ },
+ "s372:5": {
+  "src": "0952294d56",
+  "en": "Cut-in 05, horizontal, middle"
+ },
+ "s372:6": {
+  "src": "b880a2f1b4",
+  "en": "Cut-in 06, vertical, middle"
+ },
+ "s372:7": {
+  "src": "c82213aafe",
+  "en": "Cut-in 07, horizontal, middle"
+ },
+ "s372:8": {
+  "src": "96eacdb38c",
+  "en": "Cut-in 08, horizontal, middle"
+ },
+ "s372:9": {
+  "src": "2412975808",
+  "en": "Cut-in 09, horizontal, middle"
+ },
+ "s372:10": {
+  "src": "bb1f693c3f",
+  "en": "Cut-in 10, horizontal, middle"
+ },
+ "s372:11": {
+  "src": "b38c6933ba",
+  "en": "Cut-in 11, horizontal, middle"
+ },
+ "s372:12": {
+  "src": "2471cd5025",
+  "en": "Cut-in 12, vertical, middle"
+ },
+ "s372:13": {
+  "src": "cbf048abbb",
+  "en": "Cut-in 13, horizontal, middle"
+ },
+ "s372:14": {
+  "src": "a49c582f78",
+  "en": "Cut-in 14, horizontal, middle"
+ },
+ "s372:15": {
+  "src": "8142f02e14",
+  "en": "Cut-in 15, horizontal, middle"
+ },
+ "s372:16": {
+  "src": "d355d5b9a9",
+  "en": "Cut-in 16, horizontal, middle"
+ },
+ "s372:17": {
+  "src": "758b9a533d",
+  "en": "Cut-in 17, horizontal, middle"
+ },
+ "s372:18": {
+  "src": "5b4d6f308a",
+  "en": "Cut-in 18, horizontal, middle"
+ },
+ "s372:19": {
+  "src": "ea242b6b46",
+  "en": "Cut-in 19, horizontal, middle"
+ },
+ "s372:20": {
+  "src": "2faf3152d7",
+  "en": "Cut-in 20, horizontal, middle"
+ },
+ "s372:21": {
+  "src": "1406e30055",
+  "en": "Cut-in 21, horizontal, middle"
+ },
+ "s372:22": {
+  "src": "986f491eca",
+  "en": "Cut-in 22, horizontal, middle"
+ },
+ "s372:23": {
+  "src": "5b82097660",
+  "en": "Cut-in 23, horizontal, middle"
+ },
+ "s372:24": {
+  "src": "e53e507d09",
+  "en": "Cut-in 24, vertical, middle"
+ },
+ "s372:25": {
+  "src": "57034fd17d",
+  "en": "Cut-in 25, vertical, middle"
+ },
+ "s372:26": {
+  "src": "153b0b317c",
+  "en": "Cut-in 26, horizontal, middle"
+ },
+ "s372:27": {
+  "src": "1cfb65af9e",
+  "en": "Cut-in 27, horizontal, middle"
+ },
+ "s372:28": {
+  "src": "45a7d7a697",
+  "en": "Cut-in 28, horizontal, middle"
+ },
+ "s372:29": {
+  "src": "c733902a72",
+  "en": "Cut-in 29, horizontal, middle"
+ },
+ "s372:30": {
+  "src": "61436e7cd3",
+  "en": "Cut-in 30, horizontal, middle"
+ },
+ "s372:31": {
+  "src": "4c6fbd0942",
+  "en": "Cut-in 31, horizontal, middle"
+ },
+ "s372:32": {
+  "src": "4c6b3176df",
+  "en": "Cut-in 32, horizontal, middle"
+ },
+ "s372:33": {
+  "src": "2037a8edf1",
+  "en": "Cut-in 33, horizontal, middle"
+ },
+ "s372:34": {
+  "src": "9258bc8bf1",
+  "en": "Cut-in 34, horizontal, middle"
+ },
+ "s372:35": {
+  "src": "0b6b699d31",
+  "en": "Cut-in 35, horizontal, middle"
+ },
+ "s372:36": {
+  "src": "73ba61e889",
+  "en": "Cut-in 36, vertical, middle"
+ },
+ "s372:37": {
+  "src": "a82b6e232c",
+  "en": "Cut-in 37, horizontal, middle"
+ },
+ "s372:38": {
+  "src": "bccc07a7bc",
+  "en": "Cut-in 38, horizontal, middle"
+ },
+ "s372:39": {
+  "src": "d684b3ea49",
+  "en": "Cut-in 39, horizontal, middle"
+ },
+ "s372:40": {
+  "src": "d1756647e4",
+  "en": "Cut-in 40, horizontal, middle"
+ },
+ "s372:41": {
+  "src": "e74707aadd",
+  "en": "Cut-in 41, horizontal, middle"
+ },
+ "s372:42": {
+  "src": "9d36bebb39",
+  "en": "Cut-in 00, horizontal, middle"
+ },
+ "s372:43": {
+  "src": "4526da4fcd",
+  "en": "Cut-in 01, horizontal, middle"
+ },
+ "s372:44": {
+  "src": "b0e94b7be4",
+  "en": "Cut-in 02, horizontal, middle"
+ },
+ "s372:45": {
+  "src": "4c50c5f32b",
+  "en": "Cut-in 03, horizontal, middle"
+ },
+ "s372:46": {
+  "src": "f1998b718d",
+  "en": "Cut-in 04, horizontal, middle"
+ },
+ "s372:47": {
+  "src": "0952294d56",
+  "en": "Cut-in 05, horizontal, middle"
+ },
+ "s372:48": {
+  "src": "b880a2f1b4",
+  "en": "Cut-in 06, vertical, middle"
+ },
+ "s372:49": {
+  "src": "c82213aafe",
+  "en": "Cut-in 07, horizontal, middle"
+ },
+ "s372:50": {
+  "src": "96eacdb38c",
+  "en": "Cut-in 08, horizontal, middle"
+ },
+ "s372:51": {
+  "src": "2412975808",
+  "en": "Cut-in 09, horizontal, middle"
+ },
+ "s372:52": {
+  "src": "bb1f693c3f",
+  "en": "Cut-in 10, horizontal, middle"
+ },
+ "s372:53": {
+  "src": "b38c6933ba",
+  "en": "Cut-in 11, horizontal, middle"
+ },
+ "s372:54": {
+  "src": "2471cd5025",
+  "en": "Cut-in 12, vertical, middle"
+ },
+ "s372:55": {
+  "src": "cbf048abbb",
+  "en": "Cut-in 13, horizontal, middle"
+ },
+ "s372:56": {
+  "src": "a49c582f78",
+  "en": "Cut-in 14, horizontal, middle"
+ },
+ "s372:57": {
+  "src": "8142f02e14",
+  "en": "Cut-in 15, horizontal, middle"
+ },
+ "s372:58": {
+  "src": "d355d5b9a9",
+  "en": "Cut-in 16, horizontal, middle"
+ },
+ "s372:59": {
+  "src": "758b9a533d",
+  "en": "Cut-in 17, horizontal, middle"
+ },
+ "s372:60": {
+  "src": "5b4d6f308a",
+  "en": "Cut-in 18, horizontal, middle"
+ },
+ "s372:61": {
+  "src": "ea242b6b46",
+  "en": "Cut-in 19, horizontal, middle"
+ },
+ "s372:62": {
+  "src": "2faf3152d7",
+  "en": "Cut-in 20, horizontal, middle"
+ },
+ "s372:63": {
+  "src": "1406e30055",
+  "en": "Cut-in 21, horizontal, middle"
+ },
+ "s372:64": {
+  "src": "986f491eca",
+  "en": "Cut-in 22, horizontal, middle"
+ },
+ "s372:65": {
+  "src": "5b82097660",
+  "en": "Cut-in 23, horizontal, middle"
+ },
+ "s372:66": {
+  "src": "e53e507d09",
+  "en": "Cut-in 24, vertical, middle"
+ },
+ "s372:67": {
+  "src": "57034fd17d",
+  "en": "Cut-in 25, vertical, middle"
+ },
+ "s372:68": {
+  "src": "153b0b317c",
+  "en": "Cut-in 26, horizontal, middle"
+ },
+ "s372:69": {
+  "src": "1cfb65af9e",
+  "en": "Cut-in 27, horizontal, middle"
+ },
+ "s372:70": {
+  "src": "45a7d7a697",
+  "en": "Cut-in 28, horizontal, middle"
+ },
+ "s372:71": {
+  "src": "c733902a72",
+  "en": "Cut-in 29, horizontal, middle"
+ },
+ "s372:72": {
+  "src": "61436e7cd3",
+  "en": "Cut-in 30, horizontal, middle"
+ },
+ "s372:73": {
+  "src": "4c6fbd0942",
+  "en": "Cut-in 31, horizontal, middle"
+ },
+ "s372:74": {
+  "src": "4c6b3176df",
+  "en": "Cut-in 32, horizontal, middle"
+ },
+ "s372:75": {
+  "src": "2037a8edf1",
+  "en": "Cut-in 33, horizontal, middle"
+ },
+ "s372:76": {
+  "src": "9258bc8bf1",
+  "en": "Cut-in 34, horizontal, middle"
+ },
+ "s372:77": {
+  "src": "0b6b699d31",
+  "en": "Cut-in 35, horizontal, middle"
+ },
+ "s372:78": {
+  "src": "73ba61e889",
+  "en": "Cut-in 36, vertical, middle"
+ },
+ "s372:79": {
+  "src": "a82b6e232c",
+  "en": "Cut-in 37, horizontal, middle"
+ },
+ "s372:80": {
+  "src": "bccc07a7bc",
+  "en": "Cut-in 38, horizontal, middle"
+ },
+ "s372:81": {
+  "src": "d684b3ea49",
+  "en": "Cut-in 39, horizontal, middle"
+ },
+ "s372:82": {
+  "src": "d1756647e4",
+  "en": "Cut-in 40, horizontal, middle"
+ },
+ "s372:83": {
+  "src": "e74707aadd",
+  "en": "Cut-in 41, horizontal, middle"
+ },
+ "s372:84": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s372:85": {
+  "src": "1062bc00ed",
+  "en": "Hehe."
+ },
+ "s372:86": {
+  "src": "5b0135a10f",
+  "en": "Hm? What?"
+ },
+ "s372:87": {
+  "src": "a9085861c8",
+  "en": "That's a habit of yours, {c23.k22}. You touch your ear when you're thinking."
+ },
+ "s372:88": {
+  "src": "71ce243cb5",
+  "en": "Oh, yeah. I just do it without noticing."
+ },
+ "s372:89": {
+  "src": "f0dce28e49",
+  "en": "It puts me at ease when I find things like that, that haven't changed."
+ },
+ "s372:90": {
+  "src": "c312a24e1b",
+  "en": "Hey, now, have I changed that much?"
+ },
+ "s372:91": {
+  "src": "6096b0d52b",
+  "en": "Not at all. When we met again, I knew it was you at a glance."
+ },
+ "s372:92": {
+  "src": "57f6bc2494",
+  "en": "...Though I was a little surprised."
+ },
+ "s372:93": {
+  "src": "8a524d1617",
+  "en": "Don't worry, I haven't changed inside."
+ },
+ "s372:94": {
+  "src": "cbdc7a2065",
+  "en": "--I'm me. However different I may look on the outside."
+ }
+}

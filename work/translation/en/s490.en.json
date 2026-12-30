@@ -1,0 +1,582 @@
+{
+ "s490:0": {
+  "src": "3da4783641",
+  "en": "That's right. Anyway, I have to see him, and talk."
+ },
+ "s490:1": {
+  "src": "fd921bf62d",
+  "en": "...Wouldn't it only be awkward if I saw him now?"
+ },
+ "s490:2": {
+  "src": "cc927cf5a6",
+  "en": "It's already over, so I have nothing to say..."
+ },
+ "s490:3": {
+  "src": "880754b90c",
+  "en": "... I might regret it..."
+ },
+ "s490:4": {
+  "src": "659abf6c0b",
+  "en": "I won't... regret it."
+ },
+ "s490:5": {
+  "src": "b070863b4f",
+  "en": "You said that you'd help me to go home, right?"
+ },
+ "s490:6": {
+  "src": "acc9646212",
+  "en": "...I'm sorry, what was it again?"
+ },
+ "s490:7": {
+  "src": "aecdead045",
+  "en": "You mean that you'd show me around {w47}...?"
+ },
+ "s490:8": {
+  "src": "88bec81cf9",
+  "en": "That I'm your betrothed?"
+ },
+ "s490:9": {
+  "src": "b494456e89",
+  "en": "Are there any {w244} left?"
+ },
+ "s490:10": {
+  "src": "d9a7ef983d",
+  "en": "The {w122} seems to be completely empty."
+ },
+ "s490:11": {
+  "src": "e0d697e24f",
+  "en": "Take a look out at sea. They're already long gone, on their ships."
+ },
+ "s490:12": {
+  "src": "1ee1fd0ff5",
+  "en": "{c23.k40}. Where are we going this time, on the ship again?"
+ },
+ "s490:13": {
+  "src": "6ed2435be0",
+  "en": "To a place called {w55}, in the west."
+ },
+ "s490:14": {
+  "src": "2cef9f228d",
+  "en": "Where do we go after that? We are always traveling by ship."
+ },
+ "s490:15": {
+  "src": "2431f75274",
+  "en": "..."
+ },
+ "s490:16": {
+  "src": "638f41165a",
+  "en": "I am sure that {c23.k22} will find us a place where we can live in peace. Be patient until then."
+ },
+ "s490:17": {
+  "src": "587a18b61e",
+  "en": "I understand."
+ },
+ "s490:18": {
+  "src": "babe2eac17",
+  "en": "{c23.k41} got away from us."
+ },
+ "s490:19": {
+  "src": "9871cc6d1a",
+  "en": "Did they take the {w263} with them, too?"
+ },
+ "s490:20": {
+  "src": "d00fe9326b",
+  "en": "Probably."
+ },
+ "s490:21": {
+  "src": "e1ad8ef1d9",
+  "en": "According to the soldiers we captured, {w249} had arranged their escape."
+ },
+ "s490:22": {
+  "src": "5a6d04e84b",
+  "en": "We took too much time at {w124}..."
+ },
+ "s490:23": {
+  "src": "4f5f57f5cd",
+  "en": "{c23.k23}. Do not regret the past."
+ },
+ "s490:24": {
+  "src": "09b843034f",
+  "en": "Yes, {c23.k29}."
+ },
+ "s490:25": {
+  "src": "36266579f0",
+  "en": "We couldn't get the {w263}, but the war is flowing the {w245}'s way."
+ },
+ "s490:26": {
+  "src": "a9315e9a81",
+  "en": "We'll get ready to go after them at once."
+ },
+ "s490:27": {
+  "src": "08bf7febb3",
+  "en": "Go after them? Where... to next?"
+ },
+ "s490:28": {
+  "src": "fcc7434acb",
+  "en": "{w55}."
+ },
+ "s490:29": {
+  "src": "ada9da2ff1",
+  "en": "They say that the {w244} are building a fort on {w131}."
+ },
+ "s490:30": {
+  "src": "6d1a3f85d0",
+  "en": "If the {w244} are fleeing anywhere, it must be there."
+ },
+ "s490:31": {
+  "src": "b50277bdea",
+  "en": "{c23.k21}, is this where you were?"
+ },
+ "s490:32": {
+  "src": "31124f7586",
+  "en": "Everyone is celebrating today's victory."
+ },
+ "s490:33": {
+  "src": "d5281ae171",
+  "en": "I just didn't feel like it, somehow."
+ },
+ "s490:34": {
+  "src": "4368b4d10a",
+  "en": "What about you, {c23.k30}?"
+ },
+ "s490:35": {
+  "src": "9473270445",
+  "en": "I have no reason to celebrate a victory, either. Besides, I wanted to talk."
+ },
+ "s490:36": {
+  "src": "0ed7f98763",
+  "en": "With me?"
+ },
+ "s490:37": {
+  "src": "825cf0aefb",
+  "en": "You weren't your usual self today."
+ },
+ "s490:38": {
+  "src": "2b8cc05d9a",
+  "en": "You were distracted, even though it was before a battle--"
+ },
+ "s490:39": {
+  "src": "82ad1ee82e",
+  "en": "and it looked to me as if... you were avoiding {c23.k23}."
+ },
+ "s490:40": {
+  "src": "d000d4c527",
+  "en": "I'm sorry if I'm wrong. It only bothered me a little."
+ },
+ "s490:41": {
+  "src": "b047fa1fde",
+  "en": "Yeah, sure."
+ },
+ "s490:42": {
+  "src": "ebbd9ac6aa",
+  "en": "I can't hide anything from you, {c23.k30}. I..."
+ },
+ "s490:43": {
+  "src": "769f64179d",
+  "en": "I think that I'm in love with {c23.k23}."
+ },
+ "s490:44": {
+  "src": "9c317256fc",
+  "en": "But it looks like there's someone precious to {c23.k23}."
+ },
+ "s490:45": {
+  "src": "1612a5e7eb",
+  "en": "Once I heard that, I just couldn't talk to him very well."
+ },
+ "s490:46": {
+  "src": "41e6c7520f",
+  "en": "That's all."
+ },
+ "s490:47": {
+  "src": "27f6ce3818",
+  "en": "Wait a moment. Who is it that's precious to {c23.k23}?"
+ },
+ "s490:48": {
+  "src": "1e59a77089",
+  "en": "I don't really know, but..."
+ },
+ "s490:49": {
+  "src": "41a9a6257c",
+  "en": "When {c23.k34} sent for {c23.k27}, in {w47}..."
+ },
+ "s490:50": {
+  "src": "cea0c88ff8",
+  "en": "there was that day that we took off, right?"
+ },
+ "s490:51": {
+  "src": "6a14ef0fcc",
+  "en": "The day that {c23.k23} promised to go out with you."
+ },
+ "s490:52": {
+  "src": "b33e3df2cc",
+  "en": "Yeah, that day... That day, {c23.k23} was meeting a woman."
+ },
+ "s490:53": {
+  "src": "10c3cda70e",
+  "en": "Someone that {c23.k23} gave a message to saw them."
+ },
+ "s490:54": {
+  "src": "f4616f8755",
+  "en": "They said that {c23.k23} was with his sweetheart, a lady of a good family..."
+ },
+ "s490:55": {
+  "src": "4f4cd88c40",
+  "en": "Yeah, {c23.k23} would be a perfect match even for a lovely lady like that!"
+ },
+ "s490:56": {
+  "src": "b9df809d60",
+  "en": "{c23.k21}, calm down a little. Isn't there some kind of mistake?"
+ },
+ "s490:57": {
+  "src": "8643e615ed",
+  "en": "There's no way that {c23.k23} would meet a sweetheart in {w47}."
+ },
+ "s490:58": {
+  "src": "afeefd90ef",
+  "en": "Huh?"
+ },
+ "s490:59": {
+  "src": "d0991b5dbd",
+  "en": "{c23.k23} is a {w245} general."
+ },
+ "s490:60": {
+  "src": "5cf60caa36",
+  "en": "He would never take a sweetheart without {c23.k34}'s leave."
+ },
+ "s490:61": {
+  "src": "7542b4fa40",
+  "en": "But maybe he's seeing her in secret from his brother..."
+ },
+ "s490:62": {
+  "src": "d84192b3e2",
+  "en": "That can't be, either."
+ },
+ "s490:63": {
+  "src": "a2d26afdb1",
+  "en": "{c23.k23} grew up in {w46}, and he was in {w395}."
+ },
+ "s490:64": {
+  "src": "bba676244c",
+  "en": "All the time that he's spent in {w47} adds up to a few months at best."
+ },
+ "s490:65": {
+  "src": "e9781537d9",
+  "en": "But time doesn't..."
+ },
+ "s490:66": {
+  "src": "3842941d27",
+  "en": "...Do you want {c23.k23} to have a sweetheart?"
+ },
+ "s490:67": {
+  "src": "64aa8bb336",
+  "en": "--No, I don't, but..."
+ },
+ "s490:68": {
+  "src": "f887c23cbe",
+  "en": "The one that {c23.k23} was meeting that day was {c23.k35}."
+ },
+ "s490:69": {
+  "src": "9266cf1feb",
+  "en": "\"Lady Masako\"... {c23.k34}'s wife...?"
+ },
+ "s490:70": {
+  "src": "5ca7aa4cd3",
+  "en": "Yes, {c23.k23}'s sister-in-law. I think that she had something to discuss with him, about a matter that concerns {w47}."
+ },
+ "s490:71": {
+  "src": "e6830cce78",
+  "en": "The person who took {c23.k23}'s message must have been hasty, and gotten it wrong."
+ },
+ "s490:72": {
+  "src": "3cafaa78a0",
+  "en": "There's no mistake that {c23.k23} was meeting {c23.k35}."
+ },
+ "s490:73": {
+  "src": "eabf0442a6",
+  "en": "I saw them with my own eyes, too."
+ },
+ "s490:74": {
+  "src": "993caa5b5f",
+  "en": "--R-Really...? Then... it was all a misunderstanding of mine..."
+ },
+ "s490:75": {
+  "src": "81d50dacef",
+  "en": "Wh-What should I do?!"
+ },
+ "s490:76": {
+  "src": "1639cd0100",
+  "en": "You don't have to do anything. It's all right."
+ },
+ "s490:77": {
+  "src": "8753cb01e1",
+  "en": "You've made up with {c23.k23}, haven't you?"
+ },
+ "s490:78": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s490:79": {
+  "src": "ff9ba43454",
+  "en": "I see."
+ },
+ "s490:80": {
+  "src": "fb4ef13f95",
+  "en": "If you have something that you want to say, it's better to say it to him properly."
+ },
+ "s490:81": {
+  "src": "499b472b57",
+  "en": "To {c23.k23} himself... What should I say?"
+ },
+ "s490:82": {
+  "src": "c2f2611712",
+  "en": "Won't you regret it if you don't see him?"
+ },
+ "s490:83": {
+  "src": "c9deb9a174",
+  "en": "If you ask me whether I'll regret it... I wonder."
+ },
+ "s490:84": {
+  "src": "cb38cd8890",
+  "en": "I mean, I'm the only one who feels this way."
+ },
+ "s490:85": {
+  "src": "cded6fc066",
+  "en": "I see... If that's what you've decided, then I think that it's for the best."
+ },
+ "s490:86": {
+  "src": "a396bcba86",
+  "en": "Come, shall we go back to the feast? I'm sure that everyone's worried about you."
+ },
+ "s490:87": {
+  "src": "e65f96c665",
+  "en": "I'm going to see {c23.k23}. Thank you, {c23.k30}."
+ },
+ "s490:88": {
+  "src": "e97cb8b780",
+  "en": "{c23.k23}..."
+ },
+ "s490:89": {
+  "src": "4af92ed017",
+  "en": "What's wrong? You're out of breath. Did something happen?"
+ },
+ "s490:90": {
+  "src": "4d769ba338",
+  "en": "U-Um... I-I..."
+ },
+ "s490:91": {
+  "src": "d0d124af93",
+  "en": "(Wh-What should I do...?)"
+ },
+ "s490:92": {
+  "src": "a5c2fe4bd2",
+  "en": "(I avoided you because I thought that you had a sweetheart... I can't say that!)"
+ },
+ "s490:93": {
+  "src": "4a9fcb6e05",
+  "en": "Calm down, and talk."
+ },
+ "s490:94": {
+  "src": "80827a09a9",
+  "en": "When you talk in a panic, I can't tell what you're saying."
+ },
+ "s490:95": {
+  "src": "04c7ffceb0",
+  "en": "We can take it easy, for tonight at least. I'll wait."
+ },
+ "s490:96": {
+  "src": "5c803d56b7",
+  "en": "{c23.k23}... Today, I..."
+ },
+ "s490:97": {
+  "src": "ffc01e4cfc",
+  "en": "No, for all this time... I'm sorry."
+ },
+ "s490:98": {
+  "src": "e6d54c9e19",
+  "en": "I'd misunderstood you a little, {c23.k23}."
+ },
+ "s490:99": {
+  "src": "5b12c72e23",
+  "en": "Is that all? I'm not bothered by it anymore."
+ },
+ "s490:100": {
+  "src": "5b31dc5426",
+  "en": "You don't have to let it bother you, either."
+ },
+ "s490:101": {
+  "src": "81b12a87c2",
+  "en": "Um... Aren't you going to ask me... what sort of misunderstanding it was?"
+ },
+ "s490:102": {
+  "src": "fae7aa2745",
+  "en": "It's hard to say, isn't it? I haven't got such bad taste that I'd force it out of you."
+ },
+ "s490:103": {
+  "src": "ff55b07c54",
+  "en": "I don't know what it was, but if it's cleared up, that's all I need."
+ },
+ "s490:104": {
+  "src": "cbaf12f067",
+  "en": "It's like {c23.k29} says. There's no use dwelling on what's past."
+ },
+ "s490:105": {
+  "src": "fd4abf980c",
+  "en": "I want to look at what's ahead... at the future."
+ },
+ "s490:106": {
+  "src": "29c4bf4b66",
+  "en": "The future, huh...?"
+ },
+ "s490:107": {
+  "src": "78d6df100b",
+  "en": "What sort of future are you looking at, {c23.k23}?"
+ },
+ "s490:108": {
+  "src": "90597894c5",
+  "en": "Like after this war's over?"
+ },
+ "s490:109": {
+  "src": "879e2f52c7",
+  "en": "After this war's over..."
+ },
+ "s490:110": {
+  "src": "6afcc5fe9a",
+  "en": "That reminds me, I made you a promise once. Do you remember?"
+ },
+ "s490:111": {
+  "src": "99f5eaef62",
+  "en": "A promise with {c23.k23}... Now that he mentions it..."
+ },
+ "s490:112": {
+  "src": "02a3e91aba",
+  "en": "Yeah, that was the promise."
+ },
+ "s490:113": {
+  "src": "1d678510ef",
+  "en": "It's you, after all. I thought it'd be something like that."
+ },
+ "s490:114": {
+  "src": "7b7fd2f48b",
+  "en": "It was quite a long time ago, but we talked about it in {w286}."
+ },
+ "s490:115": {
+  "src": "c10e2d6ce1",
+  "en": "That I'd help you to go home to your own world."
+ },
+ "s490:116": {
+  "src": "890be3cf66",
+  "en": "Maybe we did talk about that, and maybe we didn't..."
+ },
+ "s490:117": {
+  "src": "fff2eafc86",
+  "en": "So I was the only one thinking about it? Well, it may not be much of a promise."
+ },
+ "s490:118": {
+  "src": "594eed4757",
+  "en": "I was really in the wrong that time. My talk with {c23.k35} dragged on."
+ },
+ "s490:119": {
+  "src": "bcc0402719",
+  "en": "Don't tell me you're still angry?"
+ },
+ "s490:120": {
+  "src": "6631fac341",
+  "en": "Not at all. Um, then what could it be...?"
+ },
+ "s490:121": {
+  "src": "3f259c2e70",
+  "en": "H...Hey!"
+ },
+ "s490:122": {
+  "src": "02ab079220",
+  "en": "You do know that I didn't mean it that time, don't you?"
+ },
+ "s490:123": {
+  "src": "553ec5ce7a",
+  "en": "Yeah, it was \"just an excuse,\" right?"
+ },
+ "s490:124": {
+  "src": "047670471e",
+  "en": "Don't tease me about something so long ago."
+ },
+ "s490:125": {
+  "src": "0641fca08c",
+  "en": "If you keep bringing it up, I'll get angry!"
+ },
+ "s490:126": {
+  "src": "b001d7112f",
+  "en": "Oh, I'm sorry."
+ },
+ "s490:127": {
+  "src": "ea53f109da",
+  "en": "I promised that I'd help you to go home to your own world, didn't I?"
+ },
+ "s490:128": {
+  "src": "15b92659f7",
+  "en": "Can I add one more thing to that promise?"
+ },
+ "s490:129": {
+  "src": "93eef07491",
+  "en": "It's more a wish... of mine than a promise."
+ },
+ "s490:130": {
+  "src": "bb856b6989",
+  "en": "When it's all over, and we know how to send you home, I'd like to see it, too."
+ },
+ "s490:131": {
+  "src": "cb4846c632",
+  "en": "The world where you were born and raised."
+ },
+ "s490:132": {
+  "src": "cc16d77a85",
+  "en": "Huh? My world?"
+ },
+ "s490:133": {
+  "src": "3274f4d389",
+  "en": "Until now, I've thought about nothing but the {w245} clan."
+ },
+ "s490:134": {
+  "src": "d2dcd1683f",
+  "en": "About winning the war with the {w244}, and making a land that {c23.k34} rules."
+ },
+ "s490:135": {
+  "src": "d5e68b619b",
+  "en": "I'd never even thought about what comes after that."
+ },
+ "s490:136": {
+  "src": "66845ba0e2",
+  "en": "But when I heard about your world, I wanted to see it with my own eyes, just once."
+ },
+ "s490:137": {
+  "src": "a26c0840c5",
+  "en": "I want to see the land where you were born and raised, that you say is rich, and at peace."
+ },
+ "s490:138": {
+  "src": "5994e034bd",
+  "en": "It's a strange thing."
+ },
+ "s490:139": {
+  "src": "123f986eb6",
+  "en": "I'm doing all that I can to make this land new, and yet--"
+ },
+ "s490:140": {
+  "src": "fbcfd0c8ed",
+  "en": "what I picture in my heart is a land that I've never seen, that I heard about from you."
+ },
+ "s490:141": {
+  "src": "3a3081d993",
+  "en": "Well, even if I want to go, I don't know whether I can."
+ },
+ "s490:142": {
+  "src": "d5824f5ec0",
+  "en": "It's only idle talk."
+ },
+ "s490:143": {
+  "src": "a89d8ebd0f",
+  "en": "Let's go together."
+ },
+ "s490:144": {
+  "src": "06b4cd2bb3",
+  "en": "You're right. If I can, I will, without fail."
+ }
+}

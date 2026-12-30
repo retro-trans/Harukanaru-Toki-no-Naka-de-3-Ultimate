@@ -1,0 +1,86 @@
+{
+ "s421:0": {
+  "src": "42ec2baf03",
+  "en": "What foods do you like, {c23.k29}?"
+ },
+ "s421:1": {
+  "src": "62bbd6eb62",
+  "en": "Nothing in particular. One cannot be picky when one lives in the mountains."
+ },
+ "s421:2": {
+  "src": "06e15cac3a",
+  "en": "I have no choice but to eat what I can get."
+ },
+ "s421:3": {
+  "src": "bb31746750",
+  "en": "You live in the hermitage deep in {w331}, don't you, {c23.k29}?"
+ },
+ "s421:4": {
+  "src": "9dd8962a7d",
+  "en": "When I am at {w331}, I live there."
+ },
+ "s421:5": {
+  "src": "40f51382c8",
+  "en": "Huh? Then you aren't always there?"
+ },
+ "s421:6": {
+  "src": "a3c9182184",
+  "en": "I travel around many provinces."
+ },
+ "s421:7": {
+  "src": "c031f9e594",
+  "en": "Um, is that to train as a swordsman?"
+ },
+ "s421:8": {
+  "src": "f933e47b9c",
+  "en": "Something like that. ...You have been asking me nothing but questions."
+ },
+ "s421:9": {
+  "src": "9b9fcbe639",
+  "en": "What is the matter?"
+ },
+ "s421:10": {
+  "src": "3fbbe73947",
+  "en": "I'm running a \"get to know {c23.k29}\" campaign right now."
+ },
+ "s421:11": {
+  "src": "374eb78cb4",
+  "en": "...What is that?"
+ },
+ "s421:12": {
+  "src": "0a6c6da1d0",
+  "en": "I'm your student, {c23.k29}, but I noticed that I don't know anything about you."
+ },
+ "s421:13": {
+  "src": "2bb6916f15",
+  "en": "So..."
+ },
+ "s421:14": {
+  "src": "c8dfe924e4",
+  "en": "Oh, I don't mean that I want to pry into things that you don't want to talk about!"
+ },
+ "s421:15": {
+  "src": "27f98c3150",
+  "en": "Um, I'd just like you to tell me whatever you don't mind telling."
+ },
+ "s421:16": {
+  "src": "c709a1a962",
+  "en": "...Hm. There is nothing in particular to tell."
+ },
+ "s421:17": {
+  "src": "d540f47eaf",
+  "en": "I-I see..."
+ },
+ "s421:18": {
+  "src": "1140500b8c",
+  "en": "But if there is something that you want to know, ask me anything."
+ },
+ "s421:19": {
+  "src": "e06c868600",
+  "en": "If I can answer it, I will."
+ },
+ "s421:20": {
+  "src": "a8ec77f2c8",
+  "en": "Thank you very much!"
+ }
+}

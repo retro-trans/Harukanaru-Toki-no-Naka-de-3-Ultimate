@@ -1,0 +1,233 @@
+{
+ "s213:0": {
+  "src": "deb0169b30",
+  "en": "In the next battle, we'll settle things with {w249}, no matter what."
+ },
+ "s213:1": {
+  "src": "ece77ae070",
+  "en": "Let's do our best, so that the war doesn't drag on any longer."
+ },
+ "s213:2": {
+  "src": "7f57fb38bb",
+  "en": "Anyway, we have to go around and seal the {w30} that are left."
+ },
+ "s213:3": {
+  "src": "a94c7ddf35",
+  "en": "But I'm sure that the {w244} have their own reasons.",
+  "drop": [
+   "{w244}"
+  ]
+ },
+ "s213:4": {
+  "src": "e0a0cf2b6f",
+  "en": "I can't... go on..."
+ },
+ "s213:5": {
+  "src": "461a6d6d2f",
+  "en": "I can't lose. I'll fight once more!"
+ },
+ "s213:6": {
+  "src": "ad36b18b29",
+  "en": "Aaaaaah!"
+ },
+ "s213:7": {
+  "src": "a1dba3cdb4",
+  "en": "Hahahaha! Run for your lives, {w245} scum!"
+ },
+ "s213:8": {
+  "src": "d869ec0041",
+  "en": "H-Help me!"
+ },
+ "s213:9": {
+  "src": "1a90208e6a",
+  "en": "Everyone, we've come to help!"
+ },
+ "s213:10": {
+  "src": "f3eff94254",
+  "en": "Lady {w479}! It's the {w476}!"
+ },
+ "s213:11": {
+  "src": "b8673b6048",
+  "en": "The {w476} has come for us! We're saved!"
+ },
+ "s213:12": {
+  "src": "2b163a70f1",
+  "en": "Tch!"
+ },
+ "s213:13": {
+  "src": "92bace3488",
+  "en": "Everyone, get back! We'll take care of this one."
+ },
+ "s213:14": {
+  "src": "e975d1973f",
+  "en": "This {w30} is strong. The enemy is serious, too... What should I do?"
+ },
+ "s213:15": {
+  "src": "81f7f81f3c",
+  "en": "I understand. I will answer the {w479}'s wish."
+ },
+ "s213:16": {
+  "src": "2d299324f1",
+  "en": "The {w244} who was controlling the {w30} is--"
+ },
+ "s213:17": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s213:18": {
+  "src": "c71d43259b",
+  "en": "{c19}It is no use, {c23.k21}. They are no longer on this beach."
+ },
+ "s213:19": {
+  "src": "6e386836bb",
+  "en": "It seems that they escaped while we were fighting."
+ },
+ "s213:20": {
+  "src": "bcc75d55a6",
+  "en": "So the {w30} at {w123} were {w249}'s means of holding us back."
+ },
+ "s213:21": {
+  "src": "b3a9b09a52",
+  "en": "It looks as though it'll be hard to end this war without settling things with him."
+ },
+ "s213:22": {
+  "src": "3255fb6922",
+  "en": "Man, the war would be over if we'd just gotten the {w263} back..."
+ },
+ "s213:23": {
+  "src": "ec6b9a0764",
+  "en": "{w249} sure is putting up a pointless struggle."
+ },
+ "s213:24": {
+  "src": "53b7d3c93e",
+  "en": "You're right..."
+ },
+ "s213:25": {
+  "src": "7f9452fed4",
+  "en": "You're right. I won't let them do as they please any longer."
+ },
+ "s213:26": {
+  "src": "b0870c9bb7",
+  "en": "The tide's turning toward the {w245}, too. I think we can win."
+ },
+ "s213:27": {
+  "src": "46588aa637",
+  "en": "We were so close today, too. Let's end it with the next one."
+ },
+ "s213:28": {
+  "src": "846d0baeb5",
+  "en": "You're right. Everyone is hoping that the war will end."
+ },
+ "s213:29": {
+  "src": "96bc46ebbf",
+  "en": "And then we can take it easy, too."
+ },
+ "s213:30": {
+  "src": "758905bb98",
+  "en": "Yes, let us."
+ },
+ "s213:31": {
+  "src": "673e093209",
+  "en": "Even if the war ends, people will not have peace while {w30} remain."
+ },
+ "s213:32": {
+  "src": "300c6f8f20",
+  "en": "First, we must cut off the source that gives birth to the {w30}."
+ },
+ "s213:33": {
+  "src": "36b536d503",
+  "en": "Could be. So, are you going to go easy on them?"
+ },
+ "s213:34": {
+  "src": "077297c56a",
+  "en": "I don't think it's as simple as that..."
+ },
+ "s213:35": {
+  "src": "9ebacce320",
+  "en": "Don't go worrying about the enemy's reasons. We're in the middle of a war."
+ },
+ "s213:36": {
+  "src": "165be2dee7",
+  "en": "Please don't put it like that."
+ },
+ "s213:37": {
+  "src": "edd53812d9",
+  "en": "Fighting without a second thought isn't always the right thing to do."
+ },
+ "s213:38": {
+  "src": "9c9aaf9931",
+  "en": "{c23.k21} is kind. That is important."
+ },
+ "s213:39": {
+  "src": "7f13c01e79",
+  "en": "Kindness alone won't end the war."
+ },
+ "s213:40": {
+  "src": "1e86f8d35e",
+  "en": "In any case, all we can do is go after the {w244}, however far they go."
+ },
+ "s213:41": {
+  "src": "687b1f9485",
+  "en": "There is nowhere left for the {w244} to flee... but {w131}."
+ },
+ "s213:42": {
+  "src": "9087ba1ffa",
+  "en": "You mean {w55}? The currents are swift there."
+ },
+ "s213:43": {
+  "src": "b5dcec00cb",
+  "en": "It may be hard for the {w245}, who aren't used to battles at sea."
+ },
+ "s213:44": {
+  "src": "3e25007e8a",
+  "en": "But everything should be settled there."
+ },
+ "s213:45": {
+  "src": "629963b0b7",
+  "en": "If it ends the way it did in our world... that is."
+ },
+ "s213:46": {
+  "src": "629b53b27a",
+  "en": "Yeah, let's go. To end the war."
+ },
+ "s213:47": {
+  "src": "706e3a552f",
+  "en": "\"No comfort but to wait\"... is it?"
+ },
+ "s213:48": {
+  "src": "35182343c8",
+  "en": "Has {c23.k38} still not come?!"
+ },
+ "s213:49": {
+  "src": "a0524b8d91",
+  "en": "Y... Yes, my lord. Lord Tadanori has..."
+ },
+ "s213:51": {
+  "src": "a45902cd32",
+  "en": "{c23.k38} was... captured by the {w245}."
+ },
+ "s213:52": {
+  "src": "b8a001846f",
+  "en": "--They say that he's been sent to {w47}."
+ },
+ "s213:53": {
+  "src": "94fbc2233d",
+  "en": "...What?! Is that... true, {c23.k22}?!"
+ },
+ "s213:54": {
+  "src": "d31b233112",
+  "en": "{c23.k38}... Impossible, impossible, impossible!!"
+ },
+ "s213:55": {
+  "src": "54d47d412c",
+  "en": "{c18}Ngh! That fool!!"
+ },
+ "s213:56": {
+  "src": "4c0a2dadc9",
+  "en": "Even if he died, his brother could have brought him back to life!"
+ },
+ "s213:57": {
+  "src": "b25c9ac2a5",
+  "en": "{c23.k21}... Prepare yourself for the battle at {w55}!"
+ }
+}

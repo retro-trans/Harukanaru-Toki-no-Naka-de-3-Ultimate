@@ -1,0 +1,46 @@
+{
+ "s684:0": {
+  "src": "a415f58b2f",
+  "en": "Your weapon's a little unusual, {c23.k24}."
+ },
+ "s684:1": {
+  "src": "f44a04789d",
+  "en": "Which one do you mean? I've got a sword, a dagger, a bow, and hidden weapons..."
+ },
+ "s684:2": {
+  "src": "f32ad84f7e",
+  "en": "I use all sorts of things. Whichever one I take, I won't lose to the guys around here."
+ },
+ "s684:3": {
+  "src": "cd6fa1a897",
+  "en": "Um, the one that you always use... It's shaped like a dagger, but the hilt's an odd shape."
+ },
+ "s684:4": {
+  "src": "762eab0b70",
+  "en": "Oh, you mean the katar. I got it when I was trading with people from other lands."
+ },
+ "s684:5": {
+  "src": "0beff1aa9d",
+  "en": "It's an interesting shape, isn't it? The guard's long and narrow, and the grip's long, too."
+ },
+ "s684:6": {
+  "src": "b77595ba95",
+  "en": "They say that it's a dagger that's used even farther west than Southern {w316}."
+ },
+ "s684:7": {
+  "src": "5923d5728c",
+  "en": "It looks hard to handle, but when you use it, {c23.k24}, it looks easy."
+ },
+ "s684:8": {
+  "src": "4c3c56649d",
+  "en": "It was easy for me."
+ },
+ "s684:9": {
+  "src": "7e8c8a2164",
+  "en": "I've used all sorts of things, but this one feels the best in my hand."
+ },
+ "s684:10": {
+  "src": "381d306409",
+  "en": "Well, it's got too many quirks, so I don't recommend it to others, though."
+ }
+}

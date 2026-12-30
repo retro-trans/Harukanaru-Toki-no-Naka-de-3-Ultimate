@@ -1,0 +1,494 @@
+{
+ "s273:0": {
+  "src": "ad78e9dd1b",
+  "en": "I think it was one of the {w463}, wasn't it?"
+ },
+ "s273:1": {
+  "src": "e097ce1d0c",
+  "en": "What was that again?"
+ },
+ "s273:2": {
+  "src": "a10103d9da",
+  "en": "I hope it's easy..."
+ },
+ "s273:3": {
+  "src": "75d13e599f",
+  "en": "It might be dangerous."
+ },
+ "s273:4": {
+  "src": "d4723b21ef",
+  "en": "All right. Let's get {w498} back together."
+ },
+ "s273:5": {
+  "src": "04f63ef0b3",
+  "en": "It might be dangerous to fight now..."
+ },
+ "s273:6": {
+  "src": "6fe55c5a2f",
+  "en": "How do you know that it's not a tiger, {c23.k26}?"
+ },
+ "s273:7": {
+  "src": "4420f7efe9",
+  "en": "It'd be dangerous if we didn't make sure, wouldn't it, {c23.k27}?"
+ },
+ "s273:8": {
+  "src": "4e8a5130a8",
+  "en": "It'd be terrible if a tiger attacked us! We have to run, quick!"
+ },
+ "s273:9": {
+  "src": "90e8aaf192",
+  "en": "I hear it... Something big is close by."
+ },
+ "s273:10": {
+  "src": "4b47d48dbf",
+  "en": "You mean an enemy?"
+ },
+ "s273:11": {
+  "src": "d62c525e59",
+  "en": "Whaaat?! The {w244} are here, too?"
+ },
+ "s273:12": {
+  "src": "0a0a1b1c02",
+  "en": "Please calm down. It doesn't look like it."
+ },
+ "s273:13": {
+  "src": "403e8f5d31",
+  "en": "Yes. It is not a person, and it is not an {w30}, either."
+ },
+ "s273:14": {
+  "src": "9cab0c0e68",
+  "en": "This is a feeling that I know. I am sure that it is {w498}."
+ },
+ "s273:15": {
+  "src": "3c5b3eb158",
+  "en": "It can feel the bond of {c23.k21} and the {w480}, the {w510}."
+ },
+ "s273:16": {
+  "src": "cf07e28424",
+  "en": "What's {w498}? Is it different from an {w30}?"
+ },
+ "s273:17": {
+  "src": "0facf1e8ec",
+  "en": "It is one of the {w463}. It served me. It will be {c23.k21}'s strength."
+ },
+ "s273:18": {
+  "src": "f1b6eb1be0",
+  "en": "The {w463}? I feel like I've heard of them, or maybe not..."
+ },
+ "s273:19": {
+  "src": "6d9abdfda8",
+  "en": "It looks as if we'd better explain it properly."
+ },
+ "s273:20": {
+  "src": "1ca3e96715",
+  "en": "The {w463} are four sacred beasts: {w496}, {w497}, {w498}, and {w499}."
+ },
+ "s273:21": {
+  "src": "4c046fc181",
+  "en": "Each of them rules over a direction."
+ },
+ "s273:22": {
+  "src": "81f7f4a639",
+  "en": "{w496} is the east, {w497} is the south, {w498} is the west, and {w499} is the north."
+ },
+ "s273:23": {
+  "src": "0dbec69e5c",
+  "en": "They used to serve {w473}, and protect {w46}, but..."
+ },
+ "s273:24": {
+  "src": "6d8e5d050e",
+  "en": "Because I lost my power... they all went away."
+ },
+ "s273:25": {
+  "src": "ba2792b5bc",
+  "en": "{w474}-- {w473} as it should be, lost its power, so it could no longer keep the {w463} at its side."
+ },
+ "s273:26": {
+  "src": "0a42a0c7e5",
+  "en": "But it isn't as if the {w463} are completely gone."
+ },
+ "s273:27": {
+  "src": "c5fe65fe3c",
+  "en": "It's the {w463} who grant us {w480} the power to protect the {w479}."
+ },
+ "s273:28": {
+  "src": "6a4e5d7281",
+  "en": "Each of the {w463} has two of us. The {w480} of Heaven and of Earth receive its protection."
+ },
+ "s273:29": {
+  "src": "95bc4fc59b",
+  "en": "They have not all come back, though..."
+ },
+ "s273:30": {
+  "src": "b9cccc7f4c",
+  "en": "What happens if they come back? Does something amazing happen?"
+ },
+ "s273:31": {
+  "src": "7e0edf19f1",
+  "en": "Yes. We'll be able to borrow the power of the {w463} when we fight {w30}."
+ },
+ "s273:32": {
+  "src": "2e83310503",
+  "en": "I hear that the {w476} of old faced the crisis of {w46} with the help of the {w463}, too."
+ },
+ "s273:33": {
+  "src": "e2a9373854",
+  "en": "So they'll lend us their power when we fight {w30}."
+ },
+ "s273:34": {
+  "src": "8767c0326e",
+  "en": "If it'd make the fighting easier for everyone, I want the {w463} to come back."
+ },
+ "s273:35": {
+  "src": "6313f1eeaa",
+  "en": "When you say {w498}..."
+ },
+ "s273:36": {
+  "src": "e6ec48c5a3",
+  "en": "It is one of the {w463}. It is the sacred beast that rules over the west."
+ },
+ "s273:37": {
+  "src": "f1b6eb1be0",
+  "en": "The {w463}? I feel like I've heard of them, or maybe not..."
+ },
+ "s273:38": {
+  "src": "41de4cd2b9",
+  "en": "Yep, that's right. They're the gods who grant us {w480} the power to protect the {w479}."
+ },
+ "s273:39": {
+  "src": "20039eda77",
+  "en": "If the {w463} come back, the {w480} should get even stronger than we are now."
+ },
+ "s273:40": {
+  "src": "46e7d04ce0",
+  "en": "If it'll make us stronger, I'd really like to have it."
+ },
+ "s273:41": {
+  "src": "5e842e8a5b",
+  "en": "But... would {w498} come back that easily?"
+ },
+ "s273:42": {
+  "src": "e9a3e08ceb",
+  "en": "I hear it... I am sure that this voice is {w498}."
+ },
+ "s273:43": {
+  "src": "639e5f478a",
+  "en": "I see. This is where we got {w498} to acknowledge us before."
+ },
+ "s273:44": {
+  "src": "2b3ba0224a",
+  "en": "{c23.k21}, let us get {w498} to acknowledge our strength."
+ },
+ "s273:45": {
+  "src": "3eb14d671f",
+  "en": "It looks like {c23.k31} wants {w498} to come back... But I'm sure that it'll come to a fight again."
+ },
+ "s273:46": {
+  "src": "44ca26d30a",
+  "en": "Thank you, {c23.k21}. Let us show {w498} our strength together."
+ },
+ "s273:47": {
+  "src": "f48de8f3f1",
+  "en": "I think... {w498} was up ahead, wasn't it?"
+ },
+ "s273:48": {
+  "src": "8938e1ca2b",
+  "en": "Huh? You mean you're going to get {w498} back? Isn't that dangerous?"
+ },
+ "s273:49": {
+  "src": "96e917bb3f",
+  "en": "I don't really know what's going on, but let's try it, {c23.k27}."
+ },
+ "s273:50": {
+  "src": "dfc1a03c19",
+  "en": "It's something that we need, isn't it, {c23.k21}?"
+ },
+ "s273:51": {
+  "src": "da7bf03db0",
+  "en": "I don't think we need to force it to come back right now."
+ },
+ "s273:52": {
+  "src": "e36c57c4e0",
+  "en": "All right, {c23.k21}. I will try not to think about {w498}."
+ },
+ "s273:53": {
+  "src": "0ac1bdb67e",
+  "en": "Uh... yep. You're right. But I don't think that it'll go that easily."
+ },
+ "s273:54": {
+  "src": "11e2e00a52",
+  "en": "I hear that the {w479} and the {w480} of old had a hard time getting the {w463} back, too."
+ },
+ "s273:55": {
+  "src": "f7beed1a22",
+  "en": "Fighting the defiled {w463}, going around breaking curses... You need a lot of power for it."
+ },
+ "s273:56": {
+  "src": "ba94309827",
+  "en": "Yes..."
+ },
+ "s273:57": {
+  "src": "f736e09373",
+  "en": "But the {w480} of old still gained the power of the {w463}, didn't they?"
+ },
+ "s273:58": {
+  "src": "9c8242aecf",
+  "en": "I'm sure that we can do it, too."
+ },
+ "s273:59": {
+  "src": "01bf118b8a",
+  "en": "Even if you say so, we're in the middle of a war. We can't take any detours."
+ },
+ "s273:60": {
+  "src": "5660b2061f",
+  "en": "It's terrible! In the woods over there, there's a big beast like a tiger...!"
+ },
+ "s273:61": {
+  "src": "a8a60a5565",
+  "en": "Whaaat?! There's a tiger in a place like this?"
+ },
+ "s273:62": {
+  "src": "884cf040d1",
+  "en": "Couldn't that be {w498}?"
+ },
+ "s273:63": {
+  "src": "caacce5303",
+  "en": "{c23.k26} says that it's {w498}, but..."
+ },
+ "s273:64": {
+  "src": "7fee121406",
+  "en": "In the world we live in, there are no tigers in Japan."
+ },
+ "s273:65": {
+  "src": "45df46c37f",
+  "en": "The plants and animals here seem to be almost the same."
+ },
+ "s273:66": {
+  "src": "d96ca8e02b",
+  "en": "You're right, there are only tigers on the continent."
+ },
+ "s273:67": {
+  "src": "c91c7fcabd",
+  "en": "I was so surprised just now that I let you see me looking uncool..."
+ },
+ "s273:68": {
+  "src": "6d93b363b9",
+  "en": "Huh? If there are no tigers, why did he think that it was a beast like a tiger?"
+ },
+ "s273:69": {
+  "src": "f067f7f4a2",
+  "en": "You'd expect him to think that it was an animal he'd never seen before."
+ },
+ "s273:70": {
+  "src": "0bde6fc4e2",
+  "en": "I think he knew about tigers from books or works of art from the continent. Am I wrong?"
+ },
+ "s273:71": {
+  "src": "aae140d3c5",
+  "en": "Y-Yes, sir... It's as you say. I've only seen a picture of a tiger in {w46}."
+ },
+ "s273:72": {
+  "src": "a6c39b7517",
+  "en": "Even if you've never seen a tiger, you know them from the zodiac, and proverbs, and all that."
+ },
+ "s273:73": {
+  "src": "70f1782ef5",
+  "en": "You just end up feeling like you know them."
+ },
+ "s273:74": {
+  "src": "275a4b6f89",
+  "en": "Haha, that can't be helped."
+ },
+ "s273:75": {
+  "src": "890b720393",
+  "en": "Thank goodness... It's all thanks to you, Yuzuru!"
+ },
+ "s273:76": {
+  "src": "dbfe05f4b8",
+  "en": "N-No... It's nothing special."
+ },
+ "s273:77": {
+  "src": "fc320dc566",
+  "en": "Whether it's a tiger in the woods, or {w498}..."
+ },
+ "s273:78": {
+  "src": "7f44051cdb",
+  "en": "it'd be terrible if it attacked us while we were fighting the {w244}."
+ },
+ "s273:79": {
+  "src": "e4dd109207",
+  "en": "Th-That's true. That'd be the scariest thing of all."
+ },
+ "s273:80": {
+  "src": "75d236b880",
+  "en": "Then let's look into it, so that we've got nothing to worry about behind us."
+ },
+ "s273:81": {
+  "src": "5ea4ff89ea",
+  "en": "{c23.k27}'s gotten motivated, too."
+ },
+ "s273:82": {
+  "src": "a4793025cf",
+  "en": "Yep, yep. \"A wise man keeps away from danger,\" you know. Let's put safety first."
+ },
+ "s273:83": {
+  "src": "e46d86e557",
+  "en": "You're going to run away?"
+ },
+ "s273:84": {
+  "src": "428c7262ef",
+  "en": "They also say, \"You can't get a tiger's cub without going into the tiger's den.\""
+ },
+ "s273:85": {
+  "src": "9d58bf8684",
+  "en": "Whoa. You're even harder on me than usual today, {c23.k26}."
+ },
+ "s273:86": {
+  "src": "a73eacbd90",
+  "en": "...{w498}'s presence is gone. I cannot sense it anymore."
+ },
+ "s273:87": {
+  "src": "1bb7e2b12d",
+  "en": "Maybe it was {w498}, and not a tiger... Did we fail?"
+ },
+ "s273:88": {
+  "src": "4bfb788042",
+  "en": "{w498} is deep in these woods."
+ },
+ "s273:89": {
+  "src": "d181ab2a74",
+  "en": "It looks like it really was {w498} that the soldier saw just now."
+ },
+ "s273:90": {
+  "src": "ffa07201d1",
+  "en": "{c23.k26}, {c23.k27}. Let's get {w498} back."
+ },
+ "s273:91": {
+  "src": "3622aadc2b",
+  "en": "Sigh... All right. Now that it's come to this, I'm ready for it, too."
+ },
+ "s273:92": {
+  "src": "62677ddbe1",
+  "en": "{c23.k21}, {w498} is this way."
+ },
+ "s273:93": {
+  "src": "00c25cbadc",
+  "en": "We've been looking for a while, but we can't find {w498}."
+ },
+ "s273:94": {
+  "src": "d9635275d9",
+  "en": "I am sorry... All of a sudden, I cannot sense {w498} anymore."
+ },
+ "s273:95": {
+  "src": "c332b46535",
+  "en": "We can't see very far. It'd be trouble if it attacked us in the woods..."
+ },
+ "s273:96": {
+  "src": "0b992fb75c",
+  "en": "Oh, there's a cave here. Maybe it's the tiger's den?"
+ },
+ "s273:97": {
+  "src": "9d1995080d",
+  "en": "I sense {w498} deep inside. I am sure that it is hiding here."
+ },
+ "s273:98": {
+  "src": "d4920eab76",
+  "en": "All right, we got it!"
+ },
+ "s273:99": {
+  "src": "f810ac2320",
+  "en": "And {c23.k27} was the most cautious about getting {w498} back..."
+ },
+ "s273:100": {
+  "src": "b62bc6fb1a",
+  "en": "He's the one who's having the most fun looking for {w498}."
+ },
+ "s273:101": {
+  "src": "d4b72fcd56",
+  "en": "Come on, come on, everyone, let's go and get it back!"
+ },
+ "s273:102": {
+  "src": "2d203408da",
+  "en": "{w498}. Come back to my side."
+ },
+ "s273:103": {
+  "src": "25c6f876f2",
+  "en": "...It is no use... {w498} says that we must show our strength."
+ },
+ "s273:104": {
+  "src": "3ae4401970",
+  "en": "Huh? What?! We have to fight?"
+ },
+ "s273:105": {
+  "src": "536bd7d764",
+  "en": "What happened to all that spirit of yours? --Here it comes."
+ },
+ "s273:106": {
+  "src": "c0a2e09a51",
+  "en": "Lend me your strength... We will get {w498} back."
+ },
+ "s273:107": {
+  "src": "796eeb9e34",
+  "en": "Yeah. Let's do our best."
+ },
+ "s273:108": {
+  "src": "a7cfed4334",
+  "en": "We could not get {w498} to acknowledge us. Because my power is not enough..."
+ },
+ "s273:109": {
+  "src": "e2ee4e49f5",
+  "en": "I'm sorry. If only I were stronger..."
+ },
+ "s273:110": {
+  "src": "a7b55664e2",
+  "en": "You can feel down later. Let's hurry up and run."
+ },
+ "s273:111": {
+  "src": "5a1adba080",
+  "en": "Hooray, we won! You really are amazing, {c23.k21}."
+ },
+ "s273:112": {
+  "src": "38ca2c860f",
+  "en": "I'm not the one who's amazing. It was everyone's strength."
+ },
+ "s273:113": {
+  "src": "077d640d24",
+  "en": "What draws out the power of the {w480} is their bond with the {w479}."
+ },
+ "s273:114": {
+  "src": "a87595ff86",
+  "en": "{w498} has acknowledged the {w479} and the {w480}, too."
+ },
+ "s273:115": {
+  "src": "c1e1c0ae3c",
+  "en": "I'm glad for you, Senpai."
+ },
+ "s273:116": {
+  "src": "4798681cb7",
+  "en": "We got {w498} back! I'm glad for you, {c23.k31}."
+ },
+ "s273:117": {
+  "src": "8b808fe5ba",
+  "en": "Yes. Thank you, {c23.k21}. {c23.k21} is truly wonderful."
+ },
+ "s273:118": {
+  "src": "1c3e6698bf",
+  "en": "From now on, {w498} will lend us its power."
+ },
+ "s273:119": {
+  "src": "432ded07fa",
+  "en": "{c23.k26} or {c23.k27}. Together with either of the {w510}, you can call {w498}."
+ },
+ "s273:120": {
+  "src": "18e2f0fa55",
+  "en": "I guess this means that we're perfect as {w480} now, too?"
+ },
+ "s273:121": {
+  "src": "f82f71780a",
+  "en": "It was a detour we didn't expect, but it was worth it."
+ },
+ "s273:122": {
+  "src": "6617fee4c3",
+  "en": "Yes, it's reassuring that we can borrow the power of {w498}."
+ }
+}

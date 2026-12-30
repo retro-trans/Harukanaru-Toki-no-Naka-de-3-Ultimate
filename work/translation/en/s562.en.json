@@ -1,0 +1,386 @@
+{
+ "s562:0": {
+  "src": "0fc1bfca14",
+  "en": "They say that they use the natural cave behind here as a prison."
+ },
+ "s562:1": {
+  "src": "d914705ca9",
+  "en": "Shh! Someone's coming. We have to hide."
+ },
+ "s562:2": {
+  "src": "335064e993",
+  "en": "Was there someone here just now?"
+ },
+ "s562:3": {
+  "src": "a3ccbeb410",
+  "en": "Oh, I-I wonder. It doesn't look like anybody's here to me."
+ },
+ "s562:4": {
+  "src": "680a460fcc",
+  "en": "We are holding the traitor {w370} and his party. We must not let our guard down."
+ },
+ "s562:5": {
+  "src": "d98cd7fc77",
+  "en": "Then I'll go and have a look at the sandbar."
+ },
+ "s562:6": {
+  "src": "6797bab368",
+  "en": "It looks like it was true that they're being held here."
+ },
+ "s562:7": {
+  "src": "0534a3a4c6",
+  "en": "Let's look into how it's guarded, and see if we can get them out."
+ },
+ "s562:8": {
+  "src": "2139af86d6",
+  "en": "(I don't have {w226} now...)"
+ },
+ "s562:9": {
+  "src": "9ac01e5732",
+  "en": "(I can't afford to fail. I have to be careful.)"
+ },
+ "s562:10": {
+  "src": "83e85a049f",
+  "en": "How many... guards are there?"
+ },
+ "s562:11": {
+  "src": "3cdbd84ce3",
+  "en": "Two in front of the cave, and..."
+ },
+ "s562:12": {
+  "src": "c550925fbd",
+  "en": "one more, a servant who carries messages."
+ },
+ "s562:13": {
+  "src": "5fbbe36417",
+  "en": "Um, there's no one... else... right...?"
+ },
+ "s562:14": {
+  "src": "64eb11fd31",
+  "en": "There are awfully few of them. It isn't a trap, is it?"
+ },
+ "s562:15": {
+  "src": "1bbae131ae",
+  "en": "Let me see..."
+ },
+ "s562:16": {
+  "src": "22289d913d",
+  "en": "...But {c23.k23} has already been caught, too..."
+ },
+ "s562:17": {
+  "src": "27d5f54f2f",
+  "en": "I don't think that there's anyone left who would defy {c23.k34}."
+ },
+ "s562:18": {
+  "src": "25b5c8abb7",
+  "en": "That may be why it's so lightly guarded."
+ },
+ "s562:19": {
+  "src": "5fc1d71be3",
+  "en": "Maybe we could sneak in now?"
+ },
+ "s562:20": {
+  "src": "a86ff54766",
+  "en": "You're right... Let's wait until the messenger leaves, and try it."
+ },
+ "s562:22": {
+  "src": "63cb1c747c",
+  "en": "Wh-What? Who are you?!"
+ },
+ "s562:23": {
+  "src": "710af8a81e",
+  "en": "(He found us--)"
+ },
+ "s562:25": {
+  "src": "9b8cdaadb3",
+  "en": "This girl, I feel as if I have seen her somewhere...?"
+ },
+ "s562:27": {
+  "src": "5e6086c1ff",
+  "en": "O-Oh, yes. She is the {w477}, who was fighting together with Lord Kurou!"
+ },
+ "s562:29": {
+  "src": "5bbf0b23a7",
+  "en": "Impossible. Lord Kagetoki was supposed to have killed the {w477} at {w55}."
+ },
+ "s562:30": {
+  "src": "0e4034692b",
+  "en": "{c23.k27} would never kill someone precious to him."
+ },
+ "s562:31": {
+  "src": "da778dd93e",
+  "en": "He isn't as heartless as that."
+ },
+ "s562:33": {
+  "src": "86d8de0a2a",
+  "en": "And Lord Kajiwara's sister is with her..."
+ },
+ "s562:34": {
+  "src": "c25b5e4dfe",
+  "en": "Was Lord Kajiwara deceiving {w278}?!"
+ },
+ "s562:35": {
+  "src": "819b087f0f",
+  "en": "Curse youuuu!"
+ },
+ "s562:37": {
+  "src": "350aa9bb94",
+  "en": "Gaaaaaah..."
+ },
+ "s562:38": {
+  "src": "cc11fa557a",
+  "en": "Haah... To knock out grown men so easily..."
+ },
+ "s562:39": {
+  "src": "73f0c1cd16",
+  "en": "Going to the battlefield has changed us, hasn't it?"
+ },
+ "s562:40": {
+  "src": "5f55fa77ff",
+  "en": "We need that strength now."
+ },
+ "s562:41": {
+  "src": "7bb0015583",
+  "en": "We have to be glad of it."
+ },
+ "s562:42": {
+  "src": "4f30ff13de",
+  "en": "Now, let's take the keys, and go and save everyone."
+ },
+ "s562:43": {
+  "src": "5ee86d34b3",
+  "en": "Everyone, we've come to save you!"
+ },
+ "s562:44": {
+  "src": "2037d97adc",
+  "en": "Senpai...! You were... all right."
+ },
+ "s562:45": {
+  "src": "ff5839aba7",
+  "en": "{c23.k21}! I was waiting for you."
+ },
+ "s562:46": {
+  "src": "6ca99fa78b",
+  "en": "I'm sorry that I worried you. But it was all {c23.k27}'s plan."
+ },
+ "s562:47": {
+  "src": "c0285c2530",
+  "en": "I see..."
+ },
+ "s562:48": {
+  "src": "98cd4ebc78",
+  "en": "Even so, for just the two of you to really come and save us..."
+ },
+ "s562:49": {
+  "src": "1b313849b5",
+  "en": "\"Really\"...? What do you mean?"
+ },
+ "s562:50": {
+  "src": "be7f64d22f",
+  "en": "{c23.k31} was saying that {c23.k21} would surely come to save us."
+ },
+ "s562:51": {
+  "src": "689307ecc4",
+  "en": "Because the energies of {c23.k30} and {c23.k21} were coming closer."
+ },
+ "s562:52": {
+  "src": "85b9d45369",
+  "en": "Well, I did think that we could get away on our own, too."
+ },
+ "s562:53": {
+  "src": "676419cce0",
+  "en": "But if you're going to come and save us, it'd be rude not to wait."
+ },
+ "s562:54": {
+  "src": "02f4682531",
+  "en": "If you can joke like that, I don't think I have to worry about your health."
+ },
+ "s562:55": {
+  "src": "f399675e5b",
+  "en": "Let us hurry."
+ },
+ "s562:56": {
+  "src": "507a1f7b98",
+  "en": "Um, where are the others... {c23.k23} and {c23.k25}?"
+ },
+ "s562:57": {
+  "src": "3d058e4b2f",
+  "en": "The two of them were taken somewhere else."
+ },
+ "s562:58": {
+  "src": "4ebb5e68af",
+  "en": "Because they commanded the {w245} army... They will probably be put through an {w295}."
+ },
+ "s562:59": {
+  "src": "d2d93299c6",
+  "en": "{c23.k21}, what do you mean to do now? Will you look for the two of them first?"
+ },
+ "s562:60": {
+  "src": "50060c96c4",
+  "en": "(We have to save {c23.k23} and {c23.k25}, too.)"
+ },
+ "s562:61": {
+  "src": "5266ac25f8",
+  "en": "(But if we look for where they are now, I don't know how long it'll take...)"
+ },
+ "s562:62": {
+  "src": "f2430972a7",
+  "en": "{c23.k29}, for now, I want to go and save {c23.k27}'s mother."
+ },
+ "s562:63": {
+  "src": "93a7790ac3",
+  "en": "Is that all right?"
+ },
+ "s562:64": {
+  "src": "2b44919e35",
+  "en": "Yes. We head for the {w80}."
+ },
+ "s562:65": {
+  "src": "58aa4598ed",
+  "en": "{w377}, returning to you."
+ },
+ "s562:66": {
+  "src": "72f92ca817",
+  "en": "...Mm."
+ },
+ "s562:67": {
+  "src": "f1aa191a37",
+  "en": "We will now hold the {w295} into the rebellion of {w370} and his party."
+ },
+ "s562:69": {
+  "src": "691306cf76",
+  "en": "While Lord Kurou was staying in {w46}, he often met with the nobles of {w46}, they say."
+ },
+ "s562:70": {
+  "src": "98b94b5426",
+  "en": "And they say that he was on friendly terms with {w418}, too."
+ },
+ "s562:71": {
+  "src": "031b8ae3d8",
+  "en": "He must have been trying to join hands with the powers in {w46}."
+ },
+ "s562:73": {
+  "src": "ddab96eb25",
+  "en": "In the last battle, Lord Kurou was entrusted with the army of the {w245}."
+ },
+ "s562:74": {
+  "src": "5dacbe0121",
+  "en": "In spite of that, he decided on a reckless attack at {w54}."
+ },
+ "s562:75": {
+  "src": "75bd225ebe",
+  "en": "As a result, he brought needless losses upon the soldiers."
+ },
+ "s562:76": {
+  "src": "d72886e9d5",
+  "en": "What is more, at {w55}, he let {w311} escape from {w131}."
+ },
+ "s562:77": {
+  "src": "1483d521bd",
+  "en": "Could one not say that this was an act against the orders of {w278}?"
+ },
+ "s562:79": {
+  "src": "f1199ca076",
+  "en": "One could also think that he let the Emperor escape so that his command would not be taken from him."
+ },
+ "s562:80": {
+  "src": "10d1ffdb81",
+  "en": "This is more and more suspicious."
+ },
+ "s562:81": {
+  "src": "09ecb3a30c",
+  "en": "{c36}(What's suspicious about it? They're making it all up out of nothing.)"
+ },
+ "s562:82": {
+  "src": "0b5457f6e2",
+  "en": "{c36}(They mean to make {c23.k23} out to be a criminal...)"
+ },
+ "s562:83": {
+  "src": "3bf94fa307",
+  "en": "{c23.k27}, you were at {c23.k23}'s side as {w296}. How do you see it?"
+ },
+ "s562:84": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s562:85": {
+  "src": "639aacb322",
+  "en": "What is it? Speak just as you saw it."
+ },
+ "s562:86": {
+  "src": "55080798b0",
+  "en": "{c36}({c23.k34} means to have me take part in this farce, too...)"
+ },
+ "s562:87": {
+  "src": "d24f5ca6e3",
+  "en": "With all due respect--"
+ },
+ "s562:88": {
+  "src": "733244554d",
+  "en": "as {w296}, and as one who fought beside him, I will speak just as I saw it."
+ },
+ "s562:89": {
+  "src": "1a8c54945d",
+  "en": "Lord Kurou deeply admires {c23.k34}, his older brother."
+ },
+ "s562:90": {
+  "src": "2dcdcb31c9",
+  "en": "His heart is loyal. I cannot imagine that he would join hands with the nobles of {w46}."
+ },
+ "s562:91": {
+  "src": "cb6595d31a",
+  "en": "... Oh...?"
+ },
+ "s562:92": {
+  "src": "ed1acf603b",
+  "en": "What is more, it is clear to me, as {w296}, that we won this war through Lord Kurou's deeds."
+ },
+ "s562:93": {
+  "src": "2aae879667",
+  "en": "As for the hard battle at {w54}, half of the blame is mine."
+ },
+ "s562:94": {
+  "src": "3cea3bc2ce",
+  "en": "At {w55}, too, {w311} escaped after Lord Kurou had been arrested."
+ },
+ "s562:95": {
+  "src": "f214654c7b",
+  "en": "The one to be blamed for that should be the one who was in command then."
+ },
+ "s562:97": {
+  "src": "505c6603b2",
+  "en": "L-Lord Kajiwara... Whom do you mean by that...?"
+ },
+ "s562:99": {
+  "src": "781200b6bb",
+  "en": "D-Do you know what you are saying?"
+ },
+ "s562:100": {
+  "src": "56c7b4e823",
+  "en": "Lord Kajiwara!"
+ },
+ "s562:101": {
+  "src": "6d43471ed0",
+  "en": "You are noisy."
+ },
+ "s562:102": {
+  "src": "8f87346463",
+  "en": "As {w296}, I only spoke just as I saw it."
+ },
+ "s562:103": {
+  "src": "32685d271d",
+  "en": "{c23.k27}, come closer. I want to hear your story in detail."
+ },
+ "s562:104": {
+  "src": "d856a3859d",
+  "en": "...Yes, my lord."
+ },
+ "s562:105": {
+  "src": "8231441de2",
+  "en": "Let's hurry to the {w80}. To save Kagetoki's mother."
+ },
+ "s562:106": {
+  "src": "307d23ed4f",
+  "en": "No... To lose in a place like this..."
+ }
+}

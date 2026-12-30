@@ -1,0 +1,177 @@
+{
+ "s352:0": {
+  "src": "dcb936af84",
+  "en": "The {w244} were beaten at {w55}. But that didn't mean that the war was over."
+ },
+ "s352:1": {
+  "src": "0f2c29990e",
+  "en": "No one knew what had become of the {w263} or {c23.k41}, and {w249}, too, had escaped from {w55}."
+ },
+ "s352:2": {
+  "src": "498eaf1074",
+  "en": "It was some time after the battle of {w55} that new information came to the {w245} army."
+ },
+ "s352:3": {
+  "src": "88d7ca25e7",
+  "en": "A great many {w30}, it said, were gathering at {w56}, in the middle of the {w721}."
+ },
+ "s352:4": {
+  "src": "09e43e729b",
+  "en": "{c23.k34} believed that the {w244} who had fled {w55} were gathering at {w56}, and attacked it with his whole army.",
+  "drop": [
+   "{w56}"
+  ]
+ },
+ "s352:5": {
+  "src": "07208c88a9",
+  "en": "Heheheh... So they have finally gathered. Those dullards of the {w245}."
+ },
+ "s352:7": {
+  "src": "f16f4a973a",
+  "en": "Don't underestimate {c23.k34}. He's dangerous."
+ },
+ "s352:8": {
+  "src": "e35fe0e95d",
+  "en": "Heheh... Do you mean Dakiniten? That is nothing to fear."
+ },
+ "s352:9": {
+  "src": "73de9af5f2",
+  "en": "I have scraped together {w30} from old battlefields, too. They now match the {w244} armies of old."
+ },
+ "s352:10": {
+  "src": "d4de110cba",
+  "en": "Whatever this Dakiniten may be, it could never devour them all."
+ },
+ "s352:12": {
+  "src": "a224cecd9c",
+  "en": "{c36}(Well... How far will the {w30} get...? Against that power...)"
+ },
+ "s352:13": {
+  "src": "7b330f46ff",
+  "en": "Today will be the day of a memorable victory for the {w244}."
+ },
+ "s352:14": {
+  "src": "1cc37dee92",
+  "en": "Shall I, too... enjoy the battlefield, for the first time in a long while?"
+ },
+ "s352:16": {
+  "src": "8b2b517fe8",
+  "en": "You're going to the front?"
+ },
+ "s352:17": {
+  "src": "6ad1d603b5",
+  "en": "--Did you not expect it?"
+ },
+ "s352:18": {
+  "src": "00acbc08cd",
+  "en": "In this war, I have left all the fighting to you, after all."
+ },
+ "s352:19": {
+  "src": "a253a324aa",
+  "en": "Let your father be of use to the clan once in a while, too."
+ },
+ "s352:20": {
+  "src": "2fa77afecc",
+  "en": "Besides, that {c23.k34} is here, is he not? I must keep him company..."
+ },
+ "s352:21": {
+  "src": "ea29668a85",
+  "en": "{c23.k22}. I want you to guard this place in your father's stead."
+ },
+ "s352:23": {
+  "src": "d6da864ee7",
+  "en": "This place...? You mean this {w135}?"
+ },
+ "s352:24": {
+  "src": "be2c59b2ea",
+  "en": "To welcome the {w245}, {w241} must be enshrined here."
+ },
+ "s352:25": {
+  "src": "54771d6899",
+  "en": "I can leave this to no one but you, {c23.k22}."
+ },
+ "s352:27": {
+  "src": "02b1e09a86",
+  "en": "...All right."
+ },
+ "s352:28": {
+  "src": "6b0a23c8cf",
+  "en": "I leave the rest to you. It is because you are here that I can fight with an easy mind."
+ },
+ "s352:30": {
+  "src": "f3d1373e66",
+  "en": "The {w245} are almost here."
+ },
+ "s352:31": {
+  "src": "97a8ff201a",
+  "en": "Will you make it in time if you go now?"
+ },
+ "s352:32": {
+  "src": "34105b7c61",
+  "en": "You truly are a worrier, {c23.k22}."
+ },
+ "s352:33": {
+  "src": "ab6c47f1f3",
+  "en": "There is no need to worry. {c23.k33} will buy us time."
+ },
+ "s352:34": {
+  "src": "a6e86727f9",
+  "en": "The battle's already begun..."
+ },
+ "s352:35": {
+  "src": "4905d936ba",
+  "en": "They've still got quite a lot of ships. Not bad."
+ },
+ "s352:36": {
+  "src": "80bf7b017f",
+  "en": "It looks as if it'll be hard enough just to land on {w56}."
+ },
+ "s352:37": {
+  "src": "29081d4296",
+  "en": "So this is all that is left of the {w244}. Then--"
+ },
+ "s352:38": {
+  "src": "2d66931fcc",
+  "en": "this is a convenient place to root out the {w244}."
+ },
+ "s352:39": {
+  "src": "2cf6867bf9",
+  "en": "Please don't say something like that so easily."
+ },
+ "s352:40": {
+  "src": "949a06bda4",
+  "en": "Is there any other way to end this war?"
+ },
+ "s352:41": {
+  "src": "7b390c698e",
+  "en": "I think it'd be hard to strike down every last one of the {w244}."
+ },
+ "s352:42": {
+  "src": "f87add6478",
+  "en": "Even if we beat them once, they might come back as {w30} over and over."
+ },
+ "s352:43": {
+  "src": "9c4da98edd",
+  "en": "There's a limit to how many the {w479} can go around and seal, too."
+ },
+ "s352:44": {
+  "src": "6b8608cc6c",
+  "en": "The {w30} can be dealt with."
+ },
+ "s352:45": {
+  "src": "6ab80a3de4",
+  "en": "Is there... some special way?"
+ },
+ "s352:46": {
+  "src": "e2b86a9969",
+  "en": "...You have no need to know."
+ },
+ "s352:47": {
+  "src": "8014665b00",
+  "en": "Was {c23.k34}... smiling just now?"
+ },
+ "s352:48": {
+  "src": "3f4007d466",
+  "en": "--He's got it easy. It doesn't look like that's only the dignity of the {w318} who leads the {w245}."
+ }
+}

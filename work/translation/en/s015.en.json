@@ -1,0 +1,458 @@
+{
+ "s015:0": {
+  "src": "8b3e3d8159",
+  "en": "I think he needs it to control the power of the {w30}."
+ },
+ "s015:1": {
+  "src": "4119009d1f",
+  "en": "I think we should hold on to it, just in case."
+ },
+ "s015:2": {
+  "src": "f216bbb73e",
+  "en": "It's kind of creepy..."
+ },
+ "s015:3": {
+  "src": "e247a25555",
+  "en": "Then is it okay if we keep traveling together?"
+ },
+ "s015:4": {
+  "src": "df0638273f",
+  "en": "It was no big deal."
+ },
+ "s015:5": {
+  "src": "433b46ca15",
+  "en": "Oh, you're giving me too much credit."
+ },
+ "s015:6": {
+  "src": "99b09cd87a",
+  "en": "Sure, I'd be glad to."
+ },
+ "s015:7": {
+  "src": "8f0c69c256",
+  "en": "Hmm... I'm not sure."
+ },
+ "s015:8": {
+  "src": "4dc40b892a",
+  "en": "{c23.k21}... Something is here."
+ },
+ "s015:9": {
+  "src": "3ad40e5e5e",
+  "en": "This is the {w244} camp, after all. ...What kind of opponent is he, this {w17}?"
+ },
+ "s015:10": {
+  "src": "338caf03a8",
+  "en": "I haven't heard good things. They say he's weak-willed, and not much of a warrior."
+ },
+ "s015:11": {
+  "src": "319e55b347",
+  "en": "But if he's leading an attack himself, then I doubt the rumors are true."
+ },
+ "s015:12": {
+  "src": "3325c5e34f",
+  "en": "...It's not just {c23.k39} himself. He's got a whole bunch of followers with him."
+ },
+ "s015:13": {
+  "src": "b4cfe8fb66",
+  "en": "{w30}, you mean. Should we be more wary of them than of {c23.k39}?"
+ },
+ "s015:14": {
+  "src": "25c9fe34a5",
+  "en": "{c23.k26}, something is coming!"
+ },
+ "s015:15": {
+  "src": "655eed85f6",
+  "en": "Have a few insects crawled in?"
+ },
+ "s015:16": {
+  "src": "68e358071b",
+  "en": "Are you... {w17}?"
+ },
+ "s015:17": {
+  "src": "b9efc9d4f5",
+  "en": "I have no name to give to gnats. {w30}, dispose of them."
+ },
+ "s015:18": {
+  "src": "1755d8f63e",
+  "en": "What?! Just like that?!"
+ },
+ "s015:19": {
+  "src": "01edfe6b90",
+  "en": "What?! What was that light just now?!"
+ },
+ "s015:20": {
+  "src": "6526435ebb",
+  "en": "The {w30}... were blown away?! So this is a sealing?"
+ },
+ "s015:21": {
+  "src": "60bd2ffdee",
+  "en": "{w17}! Call off your troops!"
+ },
+ "s015:22": {
+  "src": "5527e43083",
+  "en": "If you don't, we'll have to fight you, too."
+ },
+ "s015:23": {
+  "src": "8fa8d78394",
+  "en": "What is the meaning of this? My... My {w30}, the ones I brought with me..."
+ },
+ "s015:24": {
+  "src": "2759326737",
+  "en": "Beaten by this slip of a girl... By these provincial samurai..."
+ },
+ "s015:25": {
+  "src": "8ba69ff67e",
+  "en": "You don't seem... to have any intention of retreating."
+ },
+ "s015:26": {
+  "src": "00d831c289",
+  "en": "I am {w2}, {w266} of {w278}! Give me your name as well."
+ },
+ "s015:27": {
+  "src": "130470c540",
+  "en": "Hehe. So you marched in here of your own accord. You have courage, I'll grant you that."
+ },
+ "s015:28": {
+  "src": "07c6458b08",
+  "en": "You are not even permitted in the imperial halls. My name is wasted on the likes of you, but..."
+ },
+ "s015:29": {
+  "src": "5b84073235",
+  "en": "I am {w17}, Middle Captain of the Third Rank. Very well, {w370}, and all your lackeys..."
+ },
+ "s015:30": {
+  "src": "65e4f55b91",
+  "en": "You shall die here."
+ },
+ "s015:31": {
+  "src": "7654a64aa4",
+  "en": "How could we... lose like this...?"
+ },
+ "s015:32": {
+  "src": "d47794899c",
+  "en": "We can't give up. This fate..."
+ },
+ "s015:33": {
+  "src": "2e18648447",
+  "en": "Th-This cannot be... Ngh... How could I..."
+ },
+ "s015:34": {
+  "src": "4c49bf61cd",
+  "en": "I have gained the power of immortality! How could I fall in a place like this?!"
+ },
+ "s015:35": {
+  "src": "ee20cddd68",
+  "en": "This is your doing, isn't it? That yang energy pouring from your body... How loathsome!"
+ },
+ "s015:36": {
+  "src": "e94c6f5851",
+  "en": "Ngh!"
+ },
+ "s015:37": {
+  "src": "13b958ff2f",
+  "en": "Th-The stone...! The stone that holds my body together!"
+ },
+ "s015:38": {
+  "src": "aa24f27dc3",
+  "en": "Ugh... Uwaaaah!"
+ },
+ "s015:39": {
+  "src": "2b7ed52510",
+  "en": "GRAAAAAGH!!"
+ },
+ "s015:40": {
+  "src": "5daf88f88d",
+  "en": "I... I cannot... let it end like this..."
+ },
+ "s015:41": {
+  "src": "b5c38b3be6",
+  "en": "Wait!"
+ },
+ "s015:42": {
+  "src": "a997df918f",
+  "en": "You mustn't, {c23.k23}! It's dangerous to chase him too far."
+ },
+ "s015:43": {
+  "src": "be0795570e",
+  "en": "Our goal is {w46}. We have no reason to go after him now."
+ },
+ "s015:44": {
+  "src": "1f777a6222",
+  "en": "...Understood."
+ },
+ "s015:45": {
+  "src": "5c7a73ae23",
+  "en": "{c23.k39} dropped this just now."
+ },
+ "s015:46": {
+  "src": "def3bf8af5",
+  "en": "I wonder if it's something very important to him."
+ },
+ "s015:47": {
+  "src": "dcf6afd9d8",
+  "en": "{c23.k26}, let me see."
+ },
+ "s015:48": {
+  "src": "5ac440c873",
+  "en": "Are you interested in it?"
+ },
+ "s015:49": {
+  "src": "0e3a52531a",
+  "en": "Yes. The yin energy is strong."
+ },
+ "s015:50": {
+  "src": "41f77bb110",
+  "en": "...Is this a {w437}?"
+ },
+ "s015:51": {
+  "src": "e2b5250850",
+  "en": "A {w437}... that {c23.k39} dropped... I feel like I've heard about this somewhere."
+ },
+ "s015:52": {
+  "src": "0332a4f8a1",
+  "en": "(That's right! Could this be the {w284} that {c23.k28} was talking about?)"
+ },
+ "s015:53": {
+  "src": "74d0039b59",
+  "en": "I had thought that {w30} couldn't restrain their own power..."
+ },
+ "s015:54": {
+  "src": "33f0e9a176",
+  "en": "That they would go on lashing out forever, driven by their sorrow."
+ },
+ "s015:55": {
+  "src": "0eaa518dbb",
+  "en": "Yeah, but... it looks like this stone can keep them from running wild."
+ },
+ "s015:56": {
+  "src": "a52147f2b2",
+  "en": "Running wild, huh? I wonder if that's what we saw just now, too."
+ },
+ "s015:57": {
+  "src": "cfca2ab176",
+  "en": "And to think {c23.k39} was once called the Captain of Cherry and Plum."
+ },
+ "s015:58": {
+  "src": "5a198620c8",
+  "en": "I'll cleanse the defilement, so let's hang on to it, just in case."
+ },
+ "s015:59": {
+  "src": "e73996cafb",
+  "en": "Hi, fu, mi... Yo, i, mu, na, ya... Ko, to, mo, chi, ro, ra, ne..."
+ },
+ "s015:60": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s015:61": {
+  "src": "1b6254bca5",
+  "en": "It does seem to be something important. Let's take it back with us."
+ },
+ "s015:62": {
+  "src": "dce0f44ace",
+  "en": "Is it safe to carry around something that belonged to an {w30}?"
+ },
+ "s015:63": {
+  "src": "0af55da0bd",
+  "en": "Oh, right. It'd be bad if there were any defilement on it. I'll cleanse it."
+ },
+ "s015:64": {
+  "src": "e73996cafb",
+  "en": "Hi, fu, mi... Yo, i, mu, na, ya... Ko, to, mo, chi, ro, ra, ne..."
+ },
+ "s015:65": {
+  "src": "f4a72a8b25",
+  "en": "..."
+ },
+ "s015:66": {
+  "src": "26a8d029f6",
+  "en": "There, all disinfected."
+ },
+ "s015:67": {
+  "src": "18fedfa181",
+  "en": "Was that one of your onmyou arts?"
+ },
+ "s015:68": {
+  "src": "872b9c9f7f",
+  "en": "Yeah, I guess so. That was just a little trick, though."
+ },
+ "s015:69": {
+  "src": "640e5bfdf9",
+  "en": "You're right. We'd better not touch it carelessly."
+ },
+ "s015:70": {
+  "src": "2cf08238f3",
+  "en": "But an enemy general dropped it, even if he is an {w30}."
+ },
+ "s015:71": {
+  "src": "0c30187b80",
+  "en": "We can't very well just leave it here."
+ },
+ "s015:72": {
+  "src": "fc10076e5e",
+  "en": "How about we leave it in {c23.k34}'s hands?"
+ },
+ "s015:73": {
+  "src": "db457e67aa",
+  "en": "It'd be bad if we got rid of it on our own, right?"
+ },
+ "s015:74": {
+  "src": "fe63f91531",
+  "en": "True. Let us ask for {c23.k34}'s judgment."
+ },
+ "s015:75": {
+  "src": "26f96af556",
+  "en": "Ngh... I shall withdraw for now."
+ },
+ "s015:76": {
+  "src": "85a59d551a",
+  "en": "I'm sure we will be seeing each other again."
+ },
+ "s015:77": {
+  "src": "0fad815b08",
+  "en": "Hehehe. Look forward to that day!"
+ },
+ "s015:78": {
+  "src": "6020201dbc",
+  "en": "Wait!"
+ },
+ "s015:79": {
+  "src": "c5fe486bb6",
+  "en": "{c23.k23}! Better not go after him."
+ },
+ "s015:80": {
+  "src": "dba6a29aeb",
+  "en": "He's a young lord of the {w244}, you know. It wouldn't be good to make him get serious."
+ },
+ "s015:81": {
+  "src": "2b0f120398",
+  "en": "...{c23.k34}'s orders were to \"take control of {w46},\" right?"
+ },
+ "s015:82": {
+  "src": "e0d773498f",
+  "en": "That's right. We also hadn't counted on the {w244} being here."
+ },
+ "s015:83": {
+  "src": "14d99d79e5",
+  "en": "Let's go to {w46} first."
+ },
+ "s015:84": {
+  "src": "d9f9d84218",
+  "en": "Ngh. You're telling me to just let him get away...?"
+ },
+ "s015:85": {
+  "src": "3de3e04ccc",
+  "en": "We made them retreat. That is victory enough."
+ },
+ "s015:86": {
+  "src": "86dbbe903a",
+  "en": "{w17} is gone... Does that mean this battle is over?"
+ },
+ "s015:87": {
+  "src": "84caba5de4",
+  "en": "For now, yeah. It looked like they were only here to test the waters, too."
+ },
+ "s015:88": {
+  "src": "c0f94196ae",
+  "en": "Whether it's Kiso or {w47} that takes {w46} matters a lot to the {w244}, too."
+ },
+ "s015:89": {
+  "src": "8fa86a2529",
+  "en": "We have the {w479}es to thank for giving us the upper hand in this battle."
+ },
+ "s015:90": {
+  "src": "2fa4f008e0",
+  "en": "I think it would have been hard going for us alone."
+ },
+ "s015:91": {
+  "src": "5257f8e37e",
+  "en": "True..."
+ },
+ "s015:92": {
+  "src": "b5a8b3c73d",
+  "en": "When you said you were coming along, to be honest, I wondered what would become of us."
+ },
+ "s015:93": {
+  "src": "0f53ad34f2",
+  "en": "It isn't only your power to seal. You fought splendidly."
+ },
+ "s015:94": {
+  "src": "733f4be2ef",
+  "en": "It seems I misjudged your strength."
+ },
+ "s015:95": {
+  "src": "9a9fb0d75c",
+  "en": "{c23.k23}, giving me his approval...?"
+ },
+ "s015:96": {
+  "src": "9cd0147bc8",
+  "en": "Of course. I was going to ask you myself."
+ },
+ "s015:97": {
+  "src": "0bd34ec258",
+  "en": "Lend me your strength."
+ },
+ "s015:98": {
+  "src": "abb5a127f4",
+  "en": "Bold words."
+ },
+ "s015:99": {
+  "src": "807de9bdef",
+  "en": "But without at least that much nerve, you won't survive on a battlefield."
+ },
+ "s015:100": {
+  "src": "f03341005c",
+  "en": "Don't be modest. It was your strength that won us the day."
+ },
+ "s015:101": {
+  "src": "bb19c52032",
+  "en": "You have real skill, so hold your head high."
+ },
+ "s015:102": {
+  "src": "cd552e7a36",
+  "en": "{c23.k21}, will you go on lending your strength to the {w245}?"
+ },
+ "s015:103": {
+  "src": "96e4c2677e",
+  "en": "You mean fight alongside the {w245}?"
+ },
+ "s015:104": {
+  "src": "d9c3529246",
+  "en": "There's no guarantee that it'll go this well next time. Anything dangerous is..."
+ },
+ "s015:105": {
+  "src": "0f419574c1",
+  "en": "You're right."
+ },
+ "s015:106": {
+  "src": "207a762de0",
+  "en": "We can't force you, but we'll do our best to keep you both safe as well."
+ },
+ "s015:107": {
+  "src": "e2ec4e2d12",
+  "en": "{c23.k21}, {c23.k26}, won't you come with us?"
+ },
+ "s015:108": {
+  "src": "44d6ad190f",
+  "en": "What should we do, {c23.k26}?"
+ },
+ "s015:109": {
+  "src": "45b017258a",
+  "en": "Let's see..."
+ },
+ "s015:110": {
+  "src": "dd296262b1",
+  "en": "{c18}{c36}(Parting ways with these people would be dangerous, too...){c19}"
+ },
+ "s015:111": {
+  "src": "e4996b3caa",
+  "en": "We'd be glad to come with you."
+ },
+ "s015:112": {
+  "src": "e12eff264d",
+  "en": "Then it's settled."
+ },
+ "s015:113": {
+  "src": "ceee65b3ff",
+  "en": "I'm counting on you from here on."
+ }
+}

@@ -1,0 +1,390 @@
+{
+ "s071:0": {
+  "src": "88fe4da6c3",
+  "en": "I want the {w244} to stop making {w30}!"
+ },
+ "s071:1": {
+  "src": "2547174fce",
+  "en": "Can't we come to understand each other?"
+ },
+ "s071:2": {
+  "src": "9c678df604",
+  "en": "Stop trying to take {w46}!"
+ },
+ "s071:3": {
+  "src": "ea895dc5e8",
+  "en": "{c23.k23}, can't we withdraw?"
+ },
+ "s071:4": {
+  "src": "5861be6192",
+  "en": "Can I really trust you?"
+ },
+ "s071:5": {
+  "src": "be0092bce2",
+  "en": "I can't believe that!"
+ },
+ "s071:6": {
+  "src": "85ac6e180a",
+  "en": "I believe you."
+ },
+ "s071:7": {
+  "src": "1cf5a0ab68",
+  "en": "I can't believe you that easily."
+ },
+ "s071:8": {
+  "src": "b0ecb36df7",
+  "en": "So that's the {w244} camp."
+ },
+ "s071:9": {
+  "src": "18c8d34550",
+  "en": "Why have you come?"
+ },
+ "s071:10": {
+  "src": "e113428800",
+  "en": "I had hoped that you would turn back..."
+ },
+ "s071:11": {
+  "src": "8f2d9249a3",
+  "en": "Are you {w249}?"
+ },
+ "s071:12": {
+  "src": "3faea484d7",
+  "en": "No. I am the {w343}, {w15}, son of {w440}."
+ },
+ "s071:13": {
+  "src": "6b91c7714a",
+  "en": "I cannot allow you to cross beyond {w52}."
+ },
+ "s071:14": {
+  "src": "ccb26fb0cc",
+  "en": "{c23.k22} entrusted this camp to me."
+ },
+ "s071:15": {
+  "src": "e9e3d108aa",
+  "en": "It is not what I wish, but it seems we must fight here."
+ },
+ "s071:16": {
+  "src": "2aabcc8915",
+  "en": "You say we must fight, but..."
+ },
+ "s071:17": {
+  "src": "d36883e464",
+  "en": "If you did that, we wouldn't have to fight like this!"
+ },
+ "s071:18": {
+  "src": "60b112bd08",
+  "en": "Yes, that is so. ...It may be just as you say."
+ },
+ "s071:19": {
+  "src": "96a187124b",
+  "en": "But... the {w244}, as they are now, cannot give up the power of the {w30}."
+ },
+ "s071:20": {
+  "src": "aa5a251253",
+  "en": "Perhaps it is some turning of karma."
+ },
+ "s071:21": {
+  "src": "cc4a1cc04a",
+  "en": "It may be that the {w245} and the {w244} can never stand side by side."
+ },
+ "s071:22": {
+  "src": "a71fb6a7f5",
+  "en": "\"Karma,\" you say...?"
+ },
+ "s071:23": {
+  "src": "ab0a60b65a",
+  "en": "It was you, the {w244}, who first broke the balance between our houses!"
+ },
+ "s071:24": {
+  "src": "70a5cd389c",
+  "en": "There is war precisely because each of us sees things differently."
+ },
+ "s071:25": {
+  "src": "92c1978582",
+  "en": "From where you stand, that may be so."
+ },
+ "s071:26": {
+  "src": "e06baa2280",
+  "en": "But is it not rather the {w245} who stole {w46}?"
+ },
+ "s071:27": {
+  "src": "531ee5eddb",
+  "en": "When {w46} is the home of us, the {w244}..."
+ },
+ "s071:28": {
+  "src": "97e0d3abcf",
+  "en": "To return to {w46} is our dearest wish. The {w245} of Kiso drove us from it.",
+  "drop": [
+   "{w46}",
+   "{w244}"
+  ]
+ },
+ "s071:29": {
+  "src": "6901ee2ada",
+  "en": "We cannot let {c23.k34} of {w47} do as he pleases with {w46}."
+ },
+ "s071:30": {
+  "src": "8c06646cab",
+  "en": "Beyond here lies {w53}. It is the new capital of the {w244}."
+ },
+ "s071:31": {
+  "src": "d38cff9b38",
+  "en": "If you will not turn back here, then we have no choice but to fight after all."
+ },
+ "s071:32": {
+  "src": "c8ddbae64d",
+  "en": "If the {w245} pull back here, will you pull back, too?"
+ },
+ "s071:33": {
+  "src": "b7af2e71e6",
+  "en": "What are you saying?! The enemy is right in front of us. Of course we fight!"
+ },
+ "s071:34": {
+  "src": "7fe4fee596",
+  "en": "No, {c23.k23}. Pulling back is one way, too."
+ },
+ "s071:35": {
+  "src": "6f61104715",
+  "en": "We fought this battle to keep the {w244} from marching on {w46} in the first place."
+ },
+ "s071:36": {
+  "src": "9198465bdc",
+  "en": "If both sides pull back, we achieve our goal."
+ },
+ "s071:37": {
+  "src": "dec3e04cdc",
+  "en": "We've lost soldiers to the fire. If we can avoid a fight, so much the better."
+ },
+ "s071:38": {
+  "src": "6cbc457e87",
+  "en": "...But..."
+ },
+ "s071:39": {
+  "src": "b861fb9509",
+  "en": "If the {w245} will withdraw from here, I promise you the {w244} will withdraw as well."
+ },
+ "s071:40": {
+  "src": "1bd21cd171",
+  "en": "We do not wish to fight for no reason, either."
+ },
+ "s071:41": {
+  "src": "c84c065d7c",
+  "en": "I am telling you no lie."
+ },
+ "s071:42": {
+  "src": "7122ec4ef9",
+  "en": "Whether to believe is for you yourself to decide."
+ },
+ "s071:43": {
+  "src": "d6b181a182",
+  "en": "...Tsunemasa, if the {w244} will go home..."
+ },
+ "s071:44": {
+  "src": "3b2898bd85",
+  "en": "We'll go back to {w46}, too. Can you promise me you'll withdraw?"
+ },
+ "s071:45": {
+  "src": "e34fdc40d7",
+  "en": "What are you saying?! Here, with the enemy right in front of us..."
+ },
+ "s071:46": {
+  "src": "72a0f3f2bb",
+  "en": "Now, now, {c23.k23}, calm down."
+ },
+ "s071:47": {
+  "src": "982182b400",
+  "en": "We've taken losses from the fire, too. I don't think it's a bad idea to pull back."
+ },
+ "s071:48": {
+  "src": "fc353da843",
+  "en": "...But..."
+ },
+ "s071:49": {
+  "src": "9549273deb",
+  "en": "{c23.k37}, I..."
+ },
+ "s071:50": {
+  "src": "aa85e39ea4",
+  "en": "{c23.k23}, let's withdraw. I'm sure we don't have to fight him."
+ },
+ "s071:51": {
+  "src": "8d92e66214",
+  "en": "So there are those among the {w245}, too, who will choose not to fight."
+ },
+ "s071:52": {
+  "src": "adf6308678",
+  "en": "I need not fight you, either. That is... what I wish to believe."
+ },
+ "s071:53": {
+  "src": "02fda7cc61",
+  "en": "Then I shall take my leave."
+ },
+ "s071:54": {
+  "src": "fe491da3e7",
+  "en": "Perhaps we shall meet again someday, somewhere."
+ },
+ "s071:55": {
+  "src": "822afaabf0",
+  "en": "...Please take great care on your way."
+ },
+ "s071:56": {
+  "src": "0b560536fa",
+  "en": "For there is one among the {w244} who has set {w30} loose."
+ },
+ "s071:57": {
+  "src": "9de6d8fa11",
+  "en": "{c23.k37}... I understand. Thank you very much."
+ },
+ "s071:58": {
+  "src": "32b9ee556b",
+  "en": "Because I can't put the people of {w46} in danger."
+ },
+ "s071:59": {
+  "src": "be9c88de85",
+  "en": "I see... It is the same for me."
+ },
+ "s071:60": {
+  "src": "63a55887cc",
+  "en": "I cannot put the town of {w53}, beyond here, in danger."
+ },
+ "s071:61": {
+  "src": "af05a64fa8",
+  "en": "...Then we must fight after all."
+ },
+ "s071:62": {
+  "src": "f8eadde73a",
+  "en": "That's right. Even if we don't fight here, as long as the {w244} are after {w46}--"
+ },
+ "s071:63": {
+  "src": "7adcf3975e",
+  "en": "There's no avoiding it. Let's go, everyone!"
+ },
+ "s071:64": {
+  "src": "9772a527ed",
+  "en": "I can't believe we lost in a place like this..."
+ },
+ "s071:65": {
+  "src": "a89a731e14",
+  "en": "Am I not able to hold this camp...?"
+ },
+ "s071:66": {
+  "src": "556af094e6",
+  "en": "{c18}{c23.k22}, please forgive me."
+ },
+ "s071:67": {
+  "src": "1c03dcb2c3",
+  "en": "Lord Tsunemasa. To {w53}! Please flee to {w53}."
+ },
+ "s071:68": {
+  "src": "4b6ff60a0f",
+  "en": "All of you..."
+ },
+ "s071:69": {
+  "src": "58927745c7",
+  "en": "{c18}--I understand. A defeated general, too, has a defeated general's duty."
+ },
+ "s071:70": {
+  "src": "62f2007320",
+  "en": "{c19}Now I must escape with as many of the soldiers as I can..."
+ },
+ "s071:71": {
+  "src": "ce497d6174",
+  "en": "Oh, {c23.k37}!"
+ },
+ "s071:72": {
+  "src": "4191dd1ffe",
+  "en": "After him!"
+ },
+ "s071:74": {
+  "src": "d5d1616eb7",
+  "en": "We will not let you, Lord {w370}."
+ },
+ "s071:76": {
+  "src": "d1fa631bed",
+  "en": "We will never let you pass!"
+ },
+ "s071:77": {
+  "src": "db0abff62f",
+  "en": "What's with these soldiers...?! Don't they mean to run?"
+ },
+ "s071:78": {
+  "src": "3c669eef4e",
+  "en": "They seem ready to fall into {w245} hands so that {c23.k37} can escape."
+ },
+ "s071:79": {
+  "src": "0a1bc4cfcf",
+  "en": "So the {w244} still have generals who inspire that kind of devotion..."
+ },
+ "s071:80": {
+  "src": "95043df5d3",
+  "en": "I don't think we have anything to gain by chasing him, {c23.k23}."
+ },
+ "s071:81": {
+  "src": "bc9c4bc662",
+  "en": "But!"
+ },
+ "s071:82": {
+  "src": "32652d63bb",
+  "en": "If the {w244} are pulling back, the troops caught in the fire should be safe, too..."
+ },
+ "s071:83": {
+  "src": "c2d379a9de",
+  "en": "As {w296}, I request that we retreat. ...You'll listen to me, won't you?"
+ },
+ "s071:84": {
+  "src": "75a6388505",
+  "en": "...{c23.k27}... There's no helping it... We'll pull back here, too."
+ },
+ "s071:85": {
+  "src": "f75c6da4c6",
+  "en": "The {w244} have withdrawn from {w52}, so we did what we set out to do, right?"
+ },
+ "s071:86": {
+  "src": "9fcffc4b8b",
+  "en": "...Maybe so."
+ },
+ "s071:87": {
+  "src": "3b2a9d2af1",
+  "en": "We'll pick up our men left on {w52}, and first go back as far as the {w113}."
+ },
+ "s071:88": {
+  "src": "6bb44fc6e9",
+  "en": "It's already over, but it seems there was fighting here at the {w113}, too."
+ },
+ "s071:89": {
+  "src": "68c98dd319",
+  "en": "Yes, sir. According to the wounded, a huge {w30} was rampaging."
+ },
+ "s071:90": {
+  "src": "18cd8124a4",
+  "en": "What happened to that {w30}?! Is it still nearby?"
+ },
+ "s071:91": {
+  "src": "86ddc99c41",
+  "en": "...It does not seem to be near here."
+ },
+ "s071:92": {
+  "src": "1302654bbc",
+  "en": "Well, it suddenly ran off... and vanished."
+ },
+ "s071:93": {
+  "src": "e8122f9de5",
+  "en": "This place... is still full of defilement. {c23.k21}, be careful."
+ },
+ "s071:94": {
+  "src": "97697c9e70",
+  "en": "Yeah. We can't let our guard down until we get back to {w46}."
+ },
+ "s071:95": {
+  "src": "fa5c66bd00",
+  "en": "So there was fighting at the {w113}, too... Maybe we were right to pull back at {w116}."
+ },
+ "s071:96": {
+  "src": "aafff909ce",
+  "en": "Anyway, we withdraw now. We're going back to {w46} by the {w111}."
+ },
+ "s071:97": {
+  "src": "ba7a10c5dc",
+  "en": "The battle's over. Let's go back to the {w111} and return to {w46}."
+ }
+}

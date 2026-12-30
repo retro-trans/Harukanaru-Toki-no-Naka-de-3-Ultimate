@@ -1,0 +1,618 @@
+{
+ "s450:0": {
+  "src": "9bdce07c62",
+  "en": "It was my first time on a pleasure boat, but it was fun."
+ },
+ "s450:1": {
+  "src": "e3769c8dcd",
+  "en": "The sea at Katsuura is really powerful when you see it from a ship."
+ },
+ "s450:2": {
+  "src": "f920aba210",
+  "en": "If you like it, then it was worth getting the ship."
+ },
+ "s450:3": {
+  "src": "d2ee10e924",
+  "en": "--Achoo!"
+ },
+ "s450:4": {
+  "src": "f197bee228",
+  "en": "{c23.k25}, are you all right?"
+ },
+ "s450:5": {
+  "src": "ada416034a",
+  "en": "It may be summer, but the wind was cold on the ship, wasn't it?"
+ },
+ "s450:6": {
+  "src": "74ce489993",
+  "en": "I'm sorry to worry you."
+ },
+ "s450:7": {
+  "src": "e7f5658430",
+  "en": "Maybe I got a little too carried away, at my age."
+ },
+ "s450:8": {
+  "src": "7ecbce9d72",
+  "en": "I'll go to bed early today."
+ },
+ "s450:9": {
+  "src": "ae23d92e91",
+  "en": "Back then-- after the battle at {w52}, we had come to Kumano."
+ },
+ "s450:10": {
+  "src": "7210f071e4",
+  "en": "I hadn't visited Kumano since my brother and I tried to raise an army against the Heike."
+ },
+ "s450:11": {
+  "src": "a413102e8a",
+  "en": "This time, we were supposed to be visiting Kumano to ask them to help the Genji, but..."
+ },
+ "s450:12": {
+  "src": "36f01330aa",
+  "en": "it was clear that {w278} was looking for a chance to bring Kumano under his control in time."
+ },
+ "s450:13": {
+  "src": "af186d0a21",
+  "en": "I couldn't say at all that it was a carefree journey."
+ },
+ "s450:14": {
+  "src": "710e8a3044",
+  "en": "Even so, in the fresh sea wind, the tension faded, and it even felt as if my heart were set free."
+ },
+ "s450:15": {
+  "src": "f401431621",
+  "en": "I almost forgot that we were even in the middle of a war..."
+ },
+ "s450:16": {
+  "src": "1512ffa915",
+  "en": "Good morning, {c23.k21}. Hehe, you look sleepy."
+ },
+ "s450:17": {
+  "src": "b42398cede",
+  "en": "My muscles were so sore last night that I could hardly sleep."
+ },
+ "s450:18": {
+  "src": "3fcc7bf6be",
+  "en": "I tried rowing the boat, too, and had too much fun."
+ },
+ "s450:19": {
+  "src": "ae1a02ab50",
+  "en": "Is everyone else up already?"
+ },
+ "s450:20": {
+  "src": "a7eec668ca",
+  "en": "{c23.k25} doesn't seem to be up yet."
+ },
+ "s450:21": {
+  "src": "dfca9eb8c1",
+  "en": "{c23.k25} isn't? That's rare."
+ },
+ "s450:22": {
+  "src": "ca335cb293",
+  "en": "Did he oversleep?"
+ },
+ "s450:23": {
+  "src": "049f1053ea",
+  "en": "Don't lump him in with you, {c23.k22}."
+ },
+ "s450:24": {
+  "src": "b75dc407e1",
+  "en": "That's strange. {c23.k25} isn't usually this late..."
+ },
+ "s450:25": {
+  "src": "b54e0a03a2",
+  "en": "Breakfast will get cold, too. Okay, I'll go and get him."
+ },
+ "s450:26": {
+  "src": "ad26d5b638",
+  "en": "(That's what I said when I came here, but...)"
+ },
+ "s450:27": {
+  "src": "8e17a8bdd9",
+  "en": "(What if {c23.k25}'s still sleeping?)"
+ },
+ "s450:28": {
+  "src": "dea23cdb0e",
+  "en": "(Wh-What am I so nervous about?)"
+ },
+ "s450:29": {
+  "src": "3aad621274",
+  "en": "(I only came to wake him up.)"
+ },
+ "s450:30": {
+  "src": "4e51395b84",
+  "en": "(There's nothing embarrassing about it at all.)"
+ },
+ "s450:31": {
+  "src": "b40f116a0a",
+  "en": "--{c23.k25}? Are you awake? It's morning."
+ },
+ "s450:32": {
+  "src": "27e0cdc2ee",
+  "en": "Ye...s..."
+ },
+ "s450:33": {
+  "src": "54a5e50218",
+  "en": "? It sounds like he's awake, but..."
+ },
+ "s450:34": {
+  "src": "2407310bb0",
+  "en": "What's the matter? Your voice is hoarse."
+ },
+ "s450:35": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s450:36": {
+  "src": "0d065cd961",
+  "en": "(I wonder what's the matter...)"
+ },
+ "s450:37": {
+  "src": "781baed27a",
+  "en": "(Something's wrong. Maybe I should go in.)"
+ },
+ "s450:38": {
+  "src": "23742ce047",
+  "en": "Good... morning... {c23.k21}..."
+ },
+ "s450:39": {
+  "src": "8d477d608a",
+  "en": "{c23.k25}? You're deathly pale."
+ },
+ "s450:40": {
+  "src": "e32ed57b2e",
+  "en": "...Haha... When I woke up this morning, I was... like this..."
+ },
+ "s450:41": {
+  "src": "4f3bcd1951",
+  "en": "...How pathetic. Maybe I'd grown... a little tired..."
+ },
+ "s450:42": {
+  "src": "2b46dc56cc",
+  "en": "...They'd laugh at me, wouldn't they? A doctor... who can't look after his own health..."
+ },
+ "s450:43": {
+  "src": "2a079010b0",
+  "en": "It's no laughing matter."
+ },
+ "s450:44": {
+  "src": "693d124744",
+  "en": "You have a terrible fever... Some medicine--"
+ },
+ "s450:45": {
+  "src": "7a958bc14a",
+  "en": "Oh... right... We can't make it unless {c23.k25} mixes it."
+ },
+ "s450:46": {
+  "src": "a27c1bdf31",
+  "en": "You two, it's about time you got up--"
+ },
+ "s450:47": {
+  "src": "51e1de0db2",
+  "en": "What's wrong?"
+ },
+ "s450:48": {
+  "src": "6a199973ac",
+  "en": "{c23.k23}, {c23.k25}'s..."
+ },
+ "s450:49": {
+  "src": "48a9777fd7",
+  "en": "...He's got a fever."
+ },
+ "s450:50": {
+  "src": "c0989e6861",
+  "en": "It's because you went along with that boating, when you already looked unwell yesterday."
+ },
+ "s450:51": {
+  "src": "2cb5e2cdaa",
+  "en": "You're... right. ...It seems that I was careless."
+ },
+ "s450:52": {
+  "src": "2accc16126",
+  "en": "You don't have to talk. Where's the medicine?"
+ },
+ "s450:53": {
+  "src": "36d29d1f31",
+  "en": "If you tell me the amounts, even I can get it ready, at least."
+ },
+ "s450:54": {
+  "src": "cb6f10cc95",
+  "en": "...If I sleep for a day, I'll soon be better. I'm... fine."
+ },
+ "s450:55": {
+  "src": "81377fb2e8",
+  "en": "Don't hold back for no reason. It's a commander's duty to look after the health of those with him, too."
+ },
+ "s450:56": {
+  "src": "b93cf7de81",
+  "en": "You're always looking after the people around you, and neglect yourself too much."
+ },
+ "s450:57": {
+  "src": "5dbf6e5dbf",
+  "en": "{c23.k23}, let's not lecture him now."
+ },
+ "s450:58": {
+  "src": "bca7c511d9",
+  "en": "I'll bring something that's easy to eat, even with a fever."
+ },
+ "s450:59": {
+  "src": "978c181985",
+  "en": "And I have to ask {c23.k26} to make some egg sake."
+ },
+ "s450:60": {
+  "src": "12f426d1a8",
+  "en": "...Thank you."
+ },
+ "s450:61": {
+  "src": "225c8781c0",
+  "en": "It felt strange to be in bed in the middle of the day."
+ },
+ "s450:62": {
+  "src": "60854e59dd",
+  "en": "When I close my eyes, a cool breeze blows in."
+ },
+ "s450:63": {
+  "src": "00b559946c",
+  "en": "I hear the cicadas, from trees somewhere far away. It was like a memory from when I was a child."
+ },
+ "s450:64": {
+  "src": "84fe9c5be9",
+  "en": "Hm...?"
+ },
+ "s450:65": {
+  "src": "c91d182365",
+  "en": "Suddenly, I feel a cold cloth on my forehead."
+ },
+ "s450:66": {
+  "src": "15656f85ac",
+  "en": "Did I wake you up? I'm sorry."
+ },
+ "s450:67": {
+  "src": "d20eefa370",
+  "en": "The mountain water's cold, so I thought it might feel good, and wet a cloth with it."
+ },
+ "s450:68": {
+  "src": "8f53b630b7",
+  "en": "I... see. ...Thank y--"
+ },
+ "s450:69": {
+  "src": "5d09bd9d1d",
+  "en": "Shhh... You don't have to talk. Your throat sounds sore."
+ },
+ "s450:70": {
+  "src": "341d2d7ad6",
+  "en": "Please go back to sleep."
+ },
+ "s450:71": {
+  "src": "8a266f6f0a",
+  "en": "(Hehe, I'm not even allowed to say thank you...)"
+ },
+ "s450:72": {
+  "src": "ec618d8bd3",
+  "en": "(...It feels nice to be spoiled, too.)"
+ },
+ "s450:73": {
+  "src": "de1e871636",
+  "en": "His fever seems higher than I thought. When I use water, it warms up right away."
+ },
+ "s450:74": {
+  "src": "677faff923",
+  "en": "If only we had some ice..."
+ },
+ "s450:75": {
+  "src": "88acfc994e",
+  "en": "Please wait a little while."
+ },
+ "s450:76": {
+  "src": "5661057df7",
+  "en": "Ice... I think that it would be hard to get some."
+ },
+ "s450:77": {
+  "src": "bf60294af3",
+  "en": "Is it really, really expensive in this world?"
+ },
+ "s450:78": {
+  "src": "64652f197c",
+  "en": "Before we even speak of the price, I don't know whether there's any nearby."
+ },
+ "s450:79": {
+  "src": "8d016e083c",
+  "en": "In this weather, it would melt right away if they took it out of the {w794}..."
+ },
+ "s450:80": {
+  "src": "33e4f00f4e",
+  "en": "You're right... There aren't any freezers or anything."
+ },
+ "s450:81": {
+  "src": "2266e22991",
+  "en": "I wish there were something else that I could do for him... but I don't know what."
+ },
+ "s450:82": {
+  "src": "dab3c236c3",
+  "en": "You're right... It's hard to just watch over him, isn't it?"
+ },
+ "s450:83": {
+  "src": "e0aa6a68bc",
+  "en": "I don't know if we'll find any, but shall we try going to the town of {w95}?"
+ },
+ "s450:84": {
+  "src": "1f188b8a78",
+  "en": "Can we?"
+ },
+ "s450:85": {
+  "src": "12efa63d0d",
+  "en": "We can't really look into the apparition at the river today, anyway."
+ },
+ "s450:86": {
+  "src": "33723d148f",
+  "en": "Even if there's no ice, we can buy some nourishing food at the market."
+ },
+ "s450:87": {
+  "src": "2363e1c60d",
+  "en": "Okay! Thank you very much."
+ },
+ "s450:88": {
+  "src": "d75c860daf",
+  "en": "Ice, huh...? That's nothing that we could ever deal in."
+ },
+ "s450:89": {
+  "src": "60cdb8ddec",
+  "en": "Sorry, miss."
+ },
+ "s450:90": {
+  "src": "6969972e38",
+  "en": "No, I'm sorry for asking so much."
+ },
+ "s450:91": {
+  "src": "69daa29105",
+  "en": "It really is hard to find, isn't it...?"
+ },
+ "s450:92": {
+  "src": "f2d41438e0",
+  "en": "Now we've asked at every house on this street..."
+ },
+ "s450:93": {
+  "src": "fb348894aa",
+  "en": "Maybe it really is impossible to find ice."
+ },
+ "s450:94": {
+  "src": "dc478c62c0",
+  "en": "You're looking gloomy. Something the matter?"
+ },
+ "s450:95": {
+  "src": "c2e03d4a03",
+  "en": "You're--"
+ },
+ "s450:96": {
+  "src": "06d8c48f43",
+  "en": "You're the young lady who was with Benkei the other day, right?"
+ },
+ "s450:97": {
+  "src": "48e7cdb35e",
+  "en": "To meet you again must be some strange twist of fate."
+ },
+ "s450:98": {
+  "src": "3d7556bb43",
+  "en": "They get good fish in at the port of Katsuura. How about I pick one out for you?"
+ },
+ "s450:99": {
+  "src": "eaaf336dd0",
+  "en": "{c23.k21}...? Uh, um, who's this?"
+ },
+ "s450:100": {
+  "src": "2be0ed94f5",
+  "en": "He's {c23.k25}'s brother."
+ },
+ "s450:101": {
+  "src": "30f15aa5b5",
+  "en": "We met the other day at {w94}--"
+ },
+ "s450:102": {
+  "src": "5d43ede6e7",
+  "en": "That's right! Maybe someone who lives in Kumano would--!"
+ },
+ "s450:103": {
+  "src": "678a2acadf",
+  "en": "Hm?"
+ },
+ "s450:104": {
+  "src": "f89efd480d",
+  "en": "Um... To tell the truth, {c23.k25} caught a cold, and he's in bed with a fever."
+ },
+ "s450:105": {
+  "src": "4c7e8cb565",
+  "en": "So we were looking for ice, but we can't find any."
+ },
+ "s450:106": {
+  "src": "41a4eb124a",
+  "en": "If you know where they sell it, could you please tell us?"
+ },
+ "s450:107": {
+  "src": "648b3a773c",
+  "en": "Huh... I see. So that's why you were looking so hard, young lady."
+ },
+ "s450:108": {
+  "src": "0907308c14",
+  "en": "If a sweet girl like you worries about him that much, he couldn't ask for more."
+ },
+ "s450:109": {
+  "src": "a52e8b459d",
+  "en": "Please don't tease me."
+ },
+ "s450:110": {
+  "src": "a64681f49e",
+  "en": "His throat really sounds sore, and he's all hoarse."
+ },
+ "s450:111": {
+  "src": "3c712d2536",
+  "en": "Aw, it's good medicine for him once in a while."
+ },
+ "s450:112": {
+  "src": "738c44cf25",
+  "en": "If you leave him alone, he never thinks about his own limits."
+ },
+ "s450:113": {
+  "src": "88c05a1dd7",
+  "en": "...Well, even so, it's no good to have you walking around under the blazing sun, either."
+ },
+ "s450:114": {
+  "src": "9d4587c9e0",
+  "en": "All right, if it's only ice, I'll go and find some for you."
+ },
+ "s450:115": {
+  "src": "bb51ec2d2c",
+  "en": "Really?! Thank you very much."
+ },
+ "s450:116": {
+  "src": "200e727e96",
+  "en": "He may have left and never come back, but he's my little brother. I'm the one who should thank you."
+ },
+ "s450:117": {
+  "src": "20e312e53b",
+  "en": "Besides, if it makes a young lady happy, it's worth finding."
+ },
+ "s450:118": {
+  "src": "053b239182",
+  "en": "Rest in the shade of a tree somewhere, and wait a bit."
+ },
+ "s450:119": {
+  "src": "de29ae7f76",
+  "en": "...Haah..."
+ },
+ "s450:120": {
+  "src": "2a71757b93",
+  "en": "(It's evening... Has my fever gone up?)"
+ },
+ "s450:121": {
+  "src": "6074679724",
+  "en": "(I'm hot... As if I were burning... So hot...)"
+ },
+ "s450:122": {
+  "src": "4b1a65088d",
+  "en": "(Come to think of it, {c23.k36} lost his life to a high fever.)"
+ },
+ "s450:123": {
+  "src": "406b9d3df0",
+  "en": "(...Why do I remember that, at a time like this...?)"
+ },
+ "s450:124": {
+  "src": "0e587cdc4a",
+  "en": "Ah..."
+ },
+ "s450:125": {
+  "src": "a7da66c8f1",
+  "en": "I'm sorry that I'm late."
+ },
+ "s450:126": {
+  "src": "8b543dd400",
+  "en": "You still have a terrible fever."
+ },
+ "s450:127": {
+  "src": "20b8c6496a",
+  "en": "I put some ice in this leather bag, so let's cool your neck, too."
+ },
+ "s450:128": {
+  "src": "c1109ed7c6",
+  "en": "...{c23.k21}... Ice...? How did you...?"
+ },
+ "s450:129": {
+  "src": "34320db05a",
+  "en": "I'll tell you when you're better."
+ },
+ "s450:130": {
+  "src": "3348386292",
+  "en": "It means that there are lots of people who worry about you, {c23.k25}."
+ },
+ "s450:131": {
+  "src": "046792e1fe",
+  "en": "...Ah..."
+ },
+ "s450:132": {
+  "src": "c0151a0caa",
+  "en": "...{c23.k21}, you carried the ice all that way, didn't you?"
+ },
+ "s450:133": {
+  "src": "a01e0ef8b1",
+  "en": "Your hands... are cold."
+ },
+ "s450:134": {
+  "src": "8067c1d21f",
+  "en": "Huh? Oh, I'm sorry."
+ },
+ "s450:135": {
+  "src": "1441d94bd3",
+  "en": "...I don't mean that in a bad way. They're cold, and..."
+ },
+ "s450:136": {
+  "src": "9c160a6ef0",
+  "en": "your hands feel better."
+ },
+ "s450:137": {
+  "src": "63d3dedeb5",
+  "en": "{c23.k25}..."
+ },
+ "s450:138": {
+  "src": "eea4658814",
+  "en": "Please stay like that."
+ },
+ "s450:139": {
+  "src": "73456a9af7",
+  "en": "I want you to go on... touching me, just like that."
+ },
+ "s450:140": {
+  "src": "3e0b24fcda",
+  "en": "They're cold, and yet so kind. Your hands--"
+ },
+ "s450:141": {
+  "src": "b28395e763",
+  "en": "Sir, what is the matter?"
+ },
+ "s450:142": {
+  "src": "67bdd5a6a5",
+  "en": "You are gazing at the snowy sky."
+ },
+ "s450:143": {
+  "src": "7fc18e25f7",
+  "en": "Oh... {c18}I'm sorry. I was lost in thought."
+ },
+ "s450:144": {
+  "src": "ca35107daf",
+  "en": "{c18}When I felt how cold the snow was, I remembered something from long ago. {c19}"
+ },
+ "s450:145": {
+  "src": "30b2750a4c",
+  "en": "Does it snow in Kyou in winter, too, as it does here in Hiraizumi?"
+ },
+ "s450:146": {
+  "src": "2ddd05d54b",
+  "en": "No... It's a memory of summer. Of midsummer, when the cicadas were singing."
+ },
+ "s450:147": {
+  "src": "67107d3514",
+  "en": "Summer? That is--"
+ },
+ "s450:148": {
+  "src": "def10bf6ca",
+  "en": "I mustn't be like this, with the decisive battle so near."
+ },
+ "s450:149": {
+  "src": "bab36d1ac7",
+  "en": "Shall we go?"
+ },
+ "s450:150": {
+  "src": "50e0625a04",
+  "en": "Even in my memory, your hands were kind and soft."
+ },
+ "s450:151": {
+  "src": "17f57339f0",
+  "en": "I'll never speak of this memory to anyone, even from now on."
+ },
+ "s450:152": {
+  "src": "bad6dafb3b",
+  "en": "Because it's a memory like light snow, that might melt away if I spoke of it."
+ },
+ "s450:153": {
+  "src": "7a064004a7",
+  "en": "I'll keep the faint touch that your hands left on me in my own heart alone, always--"
+ }
+}

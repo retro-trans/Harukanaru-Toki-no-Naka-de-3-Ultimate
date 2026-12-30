@@ -1,0 +1,626 @@
+{
+ "s245:0": {
+  "src": "99069d2985",
+  "en": "All right. Everyone, we're getting out of here!"
+ },
+ "s245:1": {
+  "src": "8f18ad8fe7",
+  "en": "But where will we go? We have nowhere to go!"
+ },
+ "s245:2": {
+  "src": "874ebcad2c",
+  "en": "It'd be faster to scatter them than to go back to the ship."
+ },
+ "s245:3": {
+  "src": "d719e45cdb",
+  "en": "But I... don't know what we should do, either."
+ },
+ "s245:4": {
+  "src": "fa0a2c5808",
+  "en": "Everyone, you have to pull yourselves together."
+ },
+ "s245:5": {
+  "src": "3741d1b914",
+  "en": "It's all right. There has to be some way."
+ },
+ "s245:6": {
+  "src": "cbf3ab5163",
+  "en": "So? What are you going to do now?"
+ },
+ "s245:7": {
+  "src": "c89134bdb1",
+  "en": "We got away from the {w245} fleet, but we can't just stay on the waves forever."
+ },
+ "s245:8": {
+  "src": "32ea6c8fb0",
+  "en": "...If we're talking about somewhere that {c23.k34} can't reach yet, there's northern Kyushu."
+ },
+ "s245:9": {
+  "src": "57fdc869f1",
+  "en": "There must still be people there who are friendly to the {w244}."
+ },
+ "s245:10": {
+  "src": "439d7396c5",
+  "en": "{w245} today, {w244} tomorrow. I'm used to going where the wind blows, but..."
+ },
+ "s245:11": {
+  "src": "c0b7780ee7",
+  "en": "will those people take in {w370}, who's been chased out by the {w245}?"
+ },
+ "s245:12": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s245:13": {
+  "src": "6390100489",
+  "en": "{c23.k24}. It does no good to put it like that."
+ },
+ "s245:14": {
+  "src": "d3603a7939",
+  "en": "Which of the powers in Kyushu might take us in?"
+ },
+ "s245:15": {
+  "src": "53be265987",
+  "en": "...Let's see. {c23.k34} will get to the {w653} domain in no time..."
+ },
+ "s245:16": {
+  "src": "4035ed1244",
+  "en": "If we're going to rely on anyone now, it's {w614}, I guess. The {w613} are sharp, so you can't let your guard down, but..."
+ },
+ "s245:17": {
+  "src": "a4cbf55dc3",
+  "en": "--Still, {c23.k25}, you're not surprised, are you?"
+ },
+ "s245:18": {
+  "src": "196821e699",
+  "en": "At what?"
+ },
+ "s245:19": {
+  "src": "bee2be72bb",
+  "en": "You know that I'm a {w244} general, and you don't look bothered at all."
+ },
+ "s245:20": {
+  "src": "a48283bfcd",
+  "en": "Oh, that."
+ },
+ "s245:21": {
+  "src": "c7ece0e956",
+  "en": "As things stand, there's no {w245} or {w244} anymore."
+ },
+ "s245:22": {
+  "src": "ba5992e4b7",
+  "en": "The war between the {w245} and the {w244} is over. Isn't it?"
+ },
+ "s245:23": {
+  "src": "c6fc1b70db",
+  "en": "That's true, but... Most people couldn't just let it go like that."
+ },
+ "s245:24": {
+  "src": "7bbabb6092",
+  "en": "Being quick to change my way of thinking is my strong point."
+ },
+ "s245:25": {
+  "src": "5627f88738",
+  "en": "Besides, I had a feeling that you were with the {w244}."
+ },
+ "s245:26": {
+  "src": "9ae00cabb3",
+  "en": "I never thought that you'd be {w249} himself, though."
+ },
+ "s245:27": {
+  "src": "8fe43ebbd7",
+  "en": "In fact, as things stand now, I even think it's convenient, what you really are."
+ },
+ "s245:28": {
+  "src": "be259436bf",
+  "en": "What's convenient about it?! We've been fighting the {w244} as our enemies all this time!"
+ },
+ "s245:29": {
+  "src": "31fbf52948",
+  "en": "{c23.k22}! If I'd known that you were {w249}... I'd..."
+ },
+ "s245:30": {
+  "src": "65e5236f45",
+  "en": "{c23.k23}... Please... calm yourself for now--"
+ },
+ "s245:31": {
+  "src": "4bac13d73f",
+  "en": "There's no helping it. If I'd known that you were {w370}, things would've been different for me, too."
+ },
+ "s245:32": {
+  "src": "ab7e432b1d",
+  "en": "...In a lot of ways."
+ },
+ "s245:33": {
+  "src": "597c75f449",
+  "en": "{c23.k22}, you as well..."
+ },
+ "s245:34": {
+  "src": "47e7b6a91d",
+  "en": "Enemies in the same boat, literally."
+ },
+ "s245:35": {
+  "src": "ebba7c4e84",
+  "en": "If you're going to settle things, would you do it after the storm has passed?"
+ },
+ "s245:36": {
+  "src": "7abc2b359e",
+  "en": "If there's anywhere we can land now, we've got no choice but to go."
+ },
+ "s245:37": {
+  "src": "6af556508e",
+  "en": "{c23.k24} sailed the ship west, and headed for {w614} in Kyushu."
+ },
+ "s245:38": {
+  "src": "c5661442dd",
+  "en": "It seemed that there was a port there that belonged to the {w613}, who had sided with the {w244}."
+ },
+ "s245:39": {
+  "src": "5ffec8d923",
+  "en": "Our ship reached the port of {w614} on the evening of the next day."
+ },
+ "s245:40": {
+  "src": "4c26a708af",
+  "en": "Phew... It feels like it's been ages since we were on land."
+ },
+ "s245:41": {
+  "src": "05f9d0eb86",
+  "en": "We've been on the ship ever since the day before yesterday, after all."
+ },
+ "s245:42": {
+  "src": "e406dc235b",
+  "en": "This is the western edge of Kyushu. It should be some time before {c23.k34} can reach us here."
+ },
+ "s245:43": {
+  "src": "7e2fc7aa56",
+  "en": "I hope so."
+ },
+ "s245:44": {
+  "src": "b4e85f99e6",
+  "en": "It's awfully quiet..."
+ },
+ "s245:45": {
+  "src": "6d861cf7a9",
+  "en": "{c23.k21}. This place is not good. Let us go back to the ship."
+ },
+ "s245:46": {
+  "src": "0b634c63bc",
+  "en": "Even if we go back to the ship now, we've got nowhere to go."
+ },
+ "s245:47": {
+  "src": "bb940caf5a",
+  "en": "Anyway, we've got to find out how things are with the people here--"
+ },
+ "s245:49": {
+  "src": "0e7654083d",
+  "en": "They're here!! It's {w370}!"
+ },
+ "s245:51": {
+  "src": "179bbf8795",
+  "en": "Don't let them get away! If we hand him over to {w47}, we'll be safe!"
+ },
+ "s245:52": {
+  "src": "7f7b1e45c8",
+  "en": "--Tch. So {w47}'s already gotten its hands on this place, too."
+ },
+ "s245:53": {
+  "src": "cbb38612ff",
+  "en": "There's no sign of any {w29} of {w47} leading them."
+ },
+ "s245:54": {
+  "src": "5411b83760",
+  "en": "If they've been won over... then {c23.k27} was at work?"
+ },
+ "s245:55": {
+  "src": "0d97d4b63a",
+  "en": "I should have expected it, when {c23.k27} stayed behind with {c23.k34}."
+ },
+ "s245:56": {
+  "src": "71e1bf75b2",
+  "en": "It doesn't matter whose plan it is. All we can do now is brush off the sparks that fall on us."
+ },
+ "s245:57": {
+  "src": "ef87ce5fd0",
+  "en": "All right! Seize them!"
+ },
+ "s245:58": {
+  "src": "a42bf840d4",
+  "en": "Oh, no! Not here..."
+ },
+ "s245:59": {
+  "src": "2c4067835e",
+  "en": "We managed to win, but..."
+ },
+ "s245:61": {
+  "src": "dfc59c3596",
+  "en": "They're tough, all right... Let's weaken them some more, and then hit them all at once."
+ },
+ "s245:62": {
+  "src": "1cd7868bd0",
+  "en": "It looks like there are plenty more enemies to come. I guess there's no room for talking."
+ },
+ "s245:63": {
+  "src": "3a97b57688",
+  "en": "What should we do? There's no end to them!"
+ },
+ "s245:64": {
+  "src": "59458aebe4",
+  "en": "Please calm down. The enemy's flinching. Now's our chance--"
+ },
+ "s245:65": {
+  "src": "c18033d41c",
+  "en": "Yeah. Let's retreat before they get their nerve back."
+ },
+ "s245:66": {
+  "src": "e528d65453",
+  "en": "Get back to the ship! They won't chase us offshore now."
+ },
+ "s245:67": {
+  "src": "b26055c002",
+  "en": "So we have to run away... again."
+ },
+ "s245:68": {
+  "src": "f75cee218a",
+  "en": "Y... Yes. All right."
+ },
+ "s245:69": {
+  "src": "5349e79b64",
+  "en": "That is good. The time you spend hesitating takes away the paths that you could choose."
+ },
+ "s245:70": {
+  "src": "087f1ee280",
+  "en": "Now is the time to decide at once."
+ },
+ "s245:71": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s245:72": {
+  "src": "14d5cb82f4",
+  "en": "Not right now. ...But do you want to be caught here?"
+ },
+ "s245:73": {
+  "src": "69a1c578d8",
+  "en": "Anyway, first we have to get away from here now. All right?"
+ },
+ "s245:74": {
+  "src": "53e3140853",
+  "en": "Okay..."
+ },
+ "s245:75": {
+  "src": "30d755f60c",
+  "en": "Everyone, follow me!"
+ },
+ "s245:76": {
+  "src": "66500c0696",
+  "en": "You fool! What do you think you're doing, all by yourself?"
+ },
+ "s245:77": {
+  "src": "64d3d72867",
+  "en": "Don't be reckless, when we don't even know how many of them there are!"
+ },
+ "s245:78": {
+  "src": "ba4bda8190",
+  "en": "But we have nowhere to run, either."
+ },
+ "s245:80": {
+  "src": "1818c7aa0a",
+  "en": "All right, they're falling out of step... Aim for the ship!"
+ },
+ "s245:81": {
+  "src": "7830d9b607",
+  "en": "Whoa! I didn't know that there were still this many..."
+ },
+ "s245:82": {
+  "src": "dee9081d23",
+  "en": "What did I tell you?!"
+ },
+ "s245:83": {
+  "src": "0fb57dab84",
+  "en": "We've got nowhere to run, but not getting caught comes first."
+ },
+ "s245:84": {
+  "src": "bd03453d4b",
+  "en": "{c23.k21}! You get on the ship first. I'll stay here with--"
+ },
+ "s245:85": {
+  "src": "f9499180ec",
+  "en": "Leave it to me. Now, go!"
+ },
+ "s245:86": {
+  "src": "98392f382c",
+  "en": "O-Okay..."
+ },
+ "s245:87": {
+  "src": "a169d3ac6a",
+  "en": "Everyone is on the ship."
+ },
+ "s245:88": {
+  "src": "108e5b16a0",
+  "en": "I cannot let them chase {c23.k21}... and everyone any further."
+ },
+ "s245:90": {
+  "src": "332df17c4c",
+  "en": "U-Uwaaah! What is this light...?"
+ },
+ "s245:91": {
+  "src": "07d7182ca4",
+  "en": "Because {c23.k31} held off our pursuers, we were able to get away safely from the port of {w614}."
+ },
+ "s245:92": {
+  "src": "b216d4b000",
+  "en": "But... none of us had an answer as to where we should go from there."
+ },
+ "s245:93": {
+  "src": "5a08866823",
+  "en": "To think that {c23.k34}'s reach goes as far as {w614}..."
+ },
+ "s245:94": {
+  "src": "37e22c5520",
+  "en": "I guess we have to assume that all the main powers in Kyushu have sided with {w47}."
+ },
+ "s245:95": {
+  "src": "ad4c27245c",
+  "en": "Sorry. ...It looks like I was too optimistic."
+ },
+ "s245:96": {
+  "src": "484ffc72f8",
+  "en": "{c36}(I hope {c23.k37} and the others got away, too.)"
+ },
+ "s245:97": {
+  "src": "68b3b8f036",
+  "en": "{c36}(All I can do now is believe in him...)"
+ },
+ "s245:98": {
+  "src": "a3eeadd193",
+  "en": "No, I was the one who was too optimistic."
+ },
+ "s245:99": {
+  "src": "79f37c9bad",
+  "en": "Negotiating is what {c23.k27} is good at, as {w296}."
+ },
+ "s245:100": {
+  "src": "538363efd8",
+  "en": "He must have talked to the powers on the {w244} side since before the battle of {w55}."
+ },
+ "s245:101": {
+  "src": "298cbf9a49",
+  "en": "Using how they'd be treated if the {w245} won as bait..."
+ },
+ "s245:102": {
+  "src": "d3afa9b5dc",
+  "en": "So they had even prepared pursuers in case we escaped from {w55}..."
+ },
+ "s245:103": {
+  "src": "40ccbc376f",
+  "en": "Oh, no... {c23.k27}..."
+ },
+ "s245:104": {
+  "src": "9a435e2bc7",
+  "en": "(Everyone's completely down...)"
+ },
+ "s245:105": {
+  "src": "01a90f81ef",
+  "en": "(This is no good. We can't go on like this...)"
+ },
+ "s245:106": {
+  "src": "f9774738f5",
+  "en": "...You're right. If they've taken even Kyushu, we have nowhere left to go..."
+ },
+ "s245:107": {
+  "src": "27c34f653f",
+  "en": "I guess we really don't..."
+ },
+ "s245:108": {
+  "src": "65b9b94841",
+  "en": "Please wait. I didn't expect {w47} to move this quickly, but..."
+ },
+ "s245:109": {
+  "src": "170813319b",
+  "en": "it's not as if we have no plan at all. So don't give up."
+ },
+ "s245:110": {
+  "src": "8890e15d33",
+  "en": "I... don't know what we can do, either."
+ },
+ "s245:111": {
+  "src": "2b2b66f1f9",
+  "en": "I'm even starting to lose track of who's a friend, and who's an enemy."
+ },
+ "s245:112": {
+  "src": "c64f3c2092",
+  "en": "But it won't do any good to sit here feeling down."
+ },
+ "s245:113": {
+  "src": "cd1fea72bf",
+  "en": "We can't change anything unless we choose which way to go."
+ },
+ "s245:114": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s245:115": {
+  "src": "00c27c5171",
+  "en": "Let's calm down and think. About what we should do to save ourselves."
+ },
+ "s245:116": {
+  "src": "966f4e392a",
+  "en": "That's my {w479} for you."
+ },
+ "s245:117": {
+  "src": "a40dcddbe7",
+  "en": "We can save our regrets for after we've gotten away safely."
+ },
+ "s245:118": {
+  "src": "b40e7731a4",
+  "en": "It's true that we're in a terrible situation, and we might not have any room to spare at all."
+ },
+ "s245:119": {
+  "src": "3a449569b5",
+  "en": "But we're not alone. And we have time, too."
+ },
+ "s245:120": {
+  "src": "2c51face3e",
+  "en": "So let's all think. About where we should go, and what we should do."
+ },
+ "s245:121": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s245:122": {
+  "src": "e908e58c48",
+  "en": "It isn't all over yet."
+ },
+ "s245:123": {
+  "src": "7c0f93826b",
+  "en": "Yes... It is as you say."
+ },
+ "s245:124": {
+  "src": "d0b0ecf76f",
+  "en": "Yes. Before we give up, let's go over everything that we can do."
+ },
+ "s245:125": {
+  "src": "e43c65a4af",
+  "en": "Anyway, let's think about where we could go, other than Kyushu."
+ },
+ "s245:126": {
+  "src": "fd3b787bcd",
+  "en": "What of Shikoku?"
+ },
+ "s245:127": {
+  "src": "0529f11e2b",
+  "en": "It must be the same there as in Kyushu. We can't count on those who were on the {w244} side."
+ },
+ "s245:128": {
+  "src": "a67a205054",
+  "en": "Could we not also make for the southern seas, or the continent?"
+ },
+ "s245:129": {
+  "src": "ebc40d1ba6",
+  "en": "I won't say it's impossible, but I can't recommend it with this ship."
+ },
+ "s245:130": {
+  "src": "b928139fe7",
+  "en": "It's not an oceangoing ship, after all. If a big wave hit us, we might capsize..."
+ },
+ "s245:131": {
+  "src": "1e7967c7f7",
+  "en": "That's right."
+ },
+ "s245:132": {
+  "src": "3ae2e8040a",
+  "en": "Anyway, I guess we've got no choice for now but to land at {w48}."
+ },
+ "s245:133": {
+  "src": "13cccfa59a",
+  "en": "I don't want to bring trouble to {w48}, but it doesn't look like we can afford to say that."
+ },
+ "s245:134": {
+  "src": "d46efcc3ad",
+  "en": "But... isn't {w48} too close to {w46}?"
+ },
+ "s245:135": {
+  "src": "92ddedafd6",
+  "en": "Wouldn't word that we've landed get out right away?"
+ },
+ "s245:136": {
+  "src": "449cd6859d",
+  "en": "And {w48} alone does not have the soldiers to fight {w47}. Am I wrong?"
+ },
+ "s245:137": {
+  "src": "a95c69d22a",
+  "en": "You sure don't mince words. Not that I'll deny it."
+ },
+ "s245:138": {
+  "src": "082ed8c797",
+  "en": "We'll only land at {w48}. From there, let's make for {w528}."
+ },
+ "s245:139": {
+  "src": "d2cce11b94",
+  "en": "...{w528}?"
+ },
+ "s245:140": {
+  "src": "65601c506a",
+  "en": "I was worried about what {c23.k34} would do, so I'd spoken to {w528} in secret."
+ },
+ "s245:141": {
+  "src": "0795b4c894",
+  "en": "If we were ever to be at odds with {c23.k34}, there'd be no other power for us to rely on."
+ },
+ "s245:142": {
+  "src": "a327a79e2d",
+  "en": "Um, {w528} is...?"
+ },
+ "s245:143": {
+  "src": "37cb3c6bcf",
+  "en": "It's even farther north than Kanto. It's the heart of {w395}."
+ },
+ "s245:144": {
+  "src": "d9bbedb896",
+  "en": "{c23.k25} and I used to live there, long ago."
+ },
+ "s245:145": {
+  "src": "9332e39c56",
+  "en": "{w395} is an unusual land, half independent, partly because it's so far from {w46}."
+ },
+ "s245:146": {
+  "src": "33fc5ac54f",
+  "en": "In this war, too, they joined neither side, and just looked on."
+ },
+ "s245:147": {
+  "src": "0240a56202",
+  "en": "So they must still have all of their might and their wealth."
+ },
+ "s245:148": {
+  "src": "49e1d493d5",
+  "en": "There can be no one now but {w528} who could stand up to {c23.k34}."
+ },
+ "s245:149": {
+  "src": "85cbb2e3fa",
+  "en": "But when did you talk to them...?"
+ },
+ "s245:150": {
+  "src": "5e6c14b897",
+  "en": "{w528} is a land that has deep ties with {w48}, too."
+ },
+ "s245:151": {
+  "src": "a69567711e",
+  "en": "It's a good thing to have many people you can rely on when the time comes."
+ },
+ "s245:152": {
+  "src": "8f3ea96a56",
+  "en": "And I thought that you'd cut your own ties with {w48}."
+ },
+ "s245:153": {
+  "src": "571c168bec",
+  "en": "You only make use of them at times like this. I can't let my guard down around you."
+ },
+ "s245:154": {
+  "src": "479ee0e7e2",
+  "en": "Well, if it's to protect my princess, I guess I can't stop you. {w528} isn't a bad place to go."
+ },
+ "s245:155": {
+  "src": "558464d08a",
+  "en": "Do you know a lot about {w528} too, {c23.k24}?"
+ },
+ "s245:156": {
+  "src": "3ab12fd7c5",
+  "en": "Yeah. My old man's on good terms with {w572}, the {w615} who rules {w528}."
+ },
+ "s245:157": {
+  "src": "4b7ed62c8f",
+  "en": "And my old man's the guardian of {c23.k43}, the {w270}, too."
+ },
+ "s245:158": {
+  "src": "78e033a61f",
+  "en": "Huh... So {w48} has dealings with places that far away, too."
+ },
+ "s245:159": {
+  "src": "7242f46f5e",
+  "en": "Hehe, do you think better of me now?"
+ },
+ "s245:160": {
+  "src": "ec26541eb1",
+  "en": "The sea routes stretch out without end. The crows of {w48} show up anywhere."
+ }
+}

@@ -1,0 +1,569 @@
+{
+ "s098:0": {
+  "src": "aa48d92a20",
+  "en": "O-Okay... Sure."
+ },
+ "s098:1": {
+  "src": "a290275d0b",
+  "en": "The rocks are bumpy, so it's dangerous."
+ },
+ "s098:2": {
+  "src": "ad345b61bf",
+  "en": "Let's do it some other time. We can see the sea anytime."
+ },
+ "s098:3": {
+  "src": "32bc81abcf",
+  "en": "So nature and people are closely connected?"
+ },
+ "s098:4": {
+  "src": "058ef65389",
+  "en": "I have no idea what you're talking about."
+ },
+ "s098:5": {
+  "src": "94c2062526",
+  "en": "{c23.k31}, you really are a god, aren't you?"
+ },
+ "s098:6": {
+  "src": "f1fb328694",
+  "en": "(I mustn't think about it. It's just treatment!)"
+ },
+ "s098:7": {
+  "src": "0c27755341",
+  "en": "(Wh-Wh-Wh-What do I do?!)"
+ },
+ "s098:8": {
+  "src": "97c5d35c8e",
+  "en": "I told you to stop!"
+ },
+ "s098:9": {
+  "src": "cafa0ac449",
+  "en": "I think you're fine... the way you are now."
+ },
+ "s098:10": {
+  "src": "c417004979",
+  "en": "Yeah, maybe you were better before..."
+ },
+ "s098:11": {
+  "src": "53179f42c5",
+  "en": "Oh, I smell the sea."
+ },
+ "s098:12": {
+  "src": "cf5c30b04d",
+  "en": "It brings back memories, somehow..."
+ },
+ "s098:13": {
+  "src": "ce2af0fd1e",
+  "en": "Oh, I smell the sea. The sea breeze feels so good."
+ },
+ "s098:14": {
+  "src": "32bc7eb55f",
+  "en": "{c23.k21}, you should watch your step."
+ },
+ "s098:15": {
+  "src": "addf125b5c",
+  "en": "Give me your hand. Let's walk together."
+ },
+ "s098:16": {
+  "src": "2ec8cfae0f",
+  "en": "My hand...? We're going to walk hand in hand? You and me, {c23.k31}?"
+ },
+ "s098:17": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s098:18": {
+  "src": "8669c3bb41",
+  "en": "Wah... You don't have to hold it so tight..."
+ },
+ "s098:19": {
+  "src": "6b13f9bdaa",
+  "en": "What is it?"
+ },
+ "s098:20": {
+  "src": "f5a647d18c",
+  "en": "No, it's nothing, it's nothing."
+ },
+ "s098:21": {
+  "src": "4f1957c6c9",
+  "en": "(It really isn't the same as holding hands with little {c23.k31}...)"
+ },
+ "s098:22": {
+  "src": "c49f0eafb5",
+  "en": "{c23.k21}, you are acting strange after all. Did I do something?"
+ },
+ "s098:23": {
+  "src": "e0766ad408",
+  "en": "Y-You're imagining it!"
+ },
+ "s098:24": {
+  "src": "bac8300441",
+  "en": "(I'm just too self-conscious. {c23.k31} is still {c23.k31}, after all.)"
+ },
+ "s098:25": {
+  "src": "27a3797060",
+  "en": "Come on, {c23.k31}! Let's go!"
+ },
+ "s098:26": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s098:27": {
+  "src": "e0d43a342f",
+  "en": "Wow, your hands really are big."
+ },
+ "s098:28": {
+  "src": "47597014a7",
+  "en": "Big? Are they?"
+ },
+ "s098:29": {
+  "src": "f77ad418f2",
+  "en": "Yeah, compared with when you were a child, they are."
+ },
+ "s098:30": {
+  "src": "1adf9d8e73",
+  "en": "Of course they are. All of my body has grown big."
+ },
+ "s098:31": {
+  "src": "e53c0a33a5",
+  "en": "Come, {c23.k21}, let's go."
+ },
+ "s098:32": {
+  "src": "cbbf2b6e64",
+  "en": "You are right... Very well."
+ },
+ "s098:33": {
+  "src": "5da9f8df34",
+  "en": "We can come again someday, when we have time."
+ },
+ "s098:34": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s098:35": {
+  "src": "a6d98a0be6",
+  "en": "{c18}...Yes..."
+ },
+ "s098:36": {
+  "src": "20043f3169",
+  "en": "Wow, the waves are crashing on the rocks and scattering."
+ },
+ "s098:37": {
+  "src": "443dc4e098",
+  "en": "It's amazing..."
+ },
+ "s098:38": {
+  "src": "24091294dc",
+  "en": "It is power, rolling in from far across the sea."
+ },
+ "s098:39": {
+  "src": "3feb0ca225",
+  "en": "This land is deep and strong, in its mountains, its forests and its sea."
+ },
+ "s098:40": {
+  "src": "459f2d83c9",
+  "en": "Here you will gain great power too, {c23.k21}."
+ },
+ "s098:41": {
+  "src": "25a003baa2",
+  "en": "My power has something to do with the sea and the mountains?"
+ },
+ "s098:42": {
+  "src": "f0bdf3202c",
+  "en": "{c23.k21}, you are especially touched by the flow of energies."
+ },
+ "s098:43": {
+  "src": "f60d59d01b",
+  "en": "The flow... of energies?"
+ },
+ "s098:44": {
+  "src": "24b94800e6",
+  "en": "Nature belongs to heaven. If heaven is strong, people can be strong, too."
+ },
+ "s098:45": {
+  "src": "fb8580d877",
+  "en": "(This sounds kind of difficult...)"
+ },
+ "s098:46": {
+  "src": "e1bcf0954e",
+  "en": "Yes. This land gives strong energy to those who visit it."
+ },
+ "s098:47": {
+  "src": "03d626689a",
+  "en": "To you too, {c23.k21}. See?"
+ },
+ "s098:48": {
+  "src": "01f9b443d1",
+  "en": "I wonder..."
+ },
+ "s098:49": {
+  "src": "a25e90debc",
+  "en": "..."
+ },
+ "s098:50": {
+  "src": "8e7a9aa9dc",
+  "en": "You're right, when I listen to the waves, I feel like I'm getting my energy back."
+ },
+ "s098:51": {
+  "src": "4f3ed1a91e",
+  "en": "Yes. It is as if they share their power with you."
+ },
+ "s098:52": {
+  "src": "3c41f930a8",
+  "en": "The waves and the rustling of the trees are all welcoming you, {c23.k21}."
+ },
+ "s098:53": {
+  "src": "a86ed043ca",
+  "en": "That is why I wanted you to come here."
+ },
+ "s098:54": {
+  "src": "047fab6457",
+  "en": "I see. Maybe the words I choose are not good ones."
+ },
+ "s098:55": {
+  "src": "ebfe82bdd1",
+  "en": "After I met you, {c23.k21}, I was always with people..."
+ },
+ "s098:56": {
+  "src": "8306a6eb2e",
+  "en": "I learned about people, and I thought I had become much closer to being one."
+ },
+ "s098:57": {
+  "src": "ea049c02bf",
+  "en": "Really? But I didn't quite get what you said just now."
+ },
+ "s098:58": {
+  "src": "afda57bef6",
+  "en": "I'm sure it is still not enough."
+ },
+ "s098:59": {
+  "src": "40d595cac8",
+  "en": "{c23.k21}, let's go. I will try to learn more about people, too."
+ },
+ "s098:60": {
+  "src": "0e4c01c4a9",
+  "en": "You say things like that so easily. And you know such difficult things."
+ },
+ "s098:61": {
+  "src": "da6e8d8499",
+  "en": "I do?"
+ },
+ "s098:62": {
+  "src": "9dc63652a0",
+  "en": "I know nothing. I can only feel."
+ },
+ "s098:63": {
+  "src": "57687b740d",
+  "en": "Even the memories the last white dragon gathered have turned into fragments."
+ },
+ "s098:64": {
+  "src": "9d1439efcc",
+  "en": "{c18}You know many more things, {c23.k21}. Important things."
+ },
+ "s098:65": {
+  "src": "cb7bb86528",
+  "en": "Really? But I don't know this world all that well."
+ },
+ "s098:66": {
+  "src": "4721f6f56e",
+  "en": "That is different from the {w246}s of the world."
+ },
+ "s098:67": {
+  "src": "bbcbde2927",
+  "en": "What is inside you, {c23.k21}, must be something warmer."
+ },
+ "s098:68": {
+  "src": "8248071e09",
+  "en": "Something even the white dragon before me did not know."
+ },
+ "s098:69": {
+  "src": "b10b0545e8",
+  "en": "Then, {c23.k21}, shall we go?"
+ },
+ "s098:70": {
+  "src": "0d8b2dff9e",
+  "en": "Oh, yeah. Wait."
+ },
+ "s098:71": {
+  "src": "5b1fdefcf3",
+  "en": "Whoa!"
+ },
+ "s098:72": {
+  "src": "92172d1f06",
+  "en": "{c23.k21}...!!"
+ },
+ "s098:73": {
+  "src": "68f1f9ce42",
+  "en": "Ow..."
+ },
+ "s098:74": {
+  "src": "ea63b63771",
+  "en": "Oh, there's a rock sticking out in a place like this. I tripped on it."
+ },
+ "s098:75": {
+  "src": "1f9c40a350",
+  "en": "{c23.k21}, you are hurt."
+ },
+ "s098:76": {
+  "src": "08b724c309",
+  "en": "Huh, really?"
+ },
+ "s098:77": {
+  "src": "ae690c2eee",
+  "en": "It is because I let go of your hand, {c23.k21}."
+ },
+ "s098:78": {
+  "src": "73c6ef8abe",
+  "en": "{c18}I said I would protect you, and I broke my promise."
+ },
+ "s098:79": {
+  "src": "d69cc8def7",
+  "en": "--Keep still."
+ },
+ "s098:80": {
+  "src": "15a2757c0a",
+  "en": "(What...?!)"
+ },
+ "s098:81": {
+  "src": "fe4934a074",
+  "en": "It will be better soon."
+ },
+ "s098:82": {
+  "src": "f8350d06b7",
+  "en": "Wah, w-wait, stop!"
+ },
+ "s098:83": {
+  "src": "8ff882ae4c",
+  "en": "Wait a minute!"
+ },
+ "s098:84": {
+  "src": "b947e8fd67",
+  "en": "Don't move, {c23.k21}. I cannot heal the wound."
+ },
+ "s098:85": {
+  "src": "243ff135ad",
+  "en": "I will not hurt you. It is not scary."
+ },
+ "s098:86": {
+  "src": "a40d83a1bb",
+  "en": "(Y-You can say that, but it's still a problem!)"
+ },
+ "s098:87": {
+  "src": "4b6196ae9f",
+  "en": "(...A state of perfect nothingness...!)"
+ },
+ "s098:88": {
+  "src": "bbaa3ef7e9",
+  "en": "(Easier said than done... What do I do?)"
+ },
+ "s098:89": {
+  "src": "af16339e32",
+  "en": "(If somebody saw us like this...)"
+ },
+ "s098:90": {
+  "src": "7e3ab7abab",
+  "en": "Um. I'm okay now, {c23.k31}."
+ },
+ "s098:91": {
+  "src": "941c723727",
+  "en": "Oh, is it healed? Then I am glad."
+ },
+ "s098:92": {
+  "src": "d93fdb91c8",
+  "en": "(From the look of it... there's no ill will in it at all.)"
+ },
+ "s098:93": {
+  "src": "d74dcc7d7a",
+  "en": "(But it'd be a problem if this happened with just anyone.)"
+ },
+ "s098:94": {
+  "src": "8ed90bdb3e",
+  "en": "(Maybe I should say something after all.)"
+ },
+ "s098:95": {
+  "src": "ff3635c76a",
+  "en": "Is something wrong? Does it still hurt?"
+ },
+ "s098:96": {
+  "src": "9df0446093",
+  "en": "Huh? No, it's all right now."
+ },
+ "s098:97": {
+  "src": "31809c7bf8",
+  "en": "(Ugh, what do I do?!)"
+ },
+ "s098:98": {
+  "src": "57ecf8dc23",
+  "en": "There, {c23.k21}. Now it is all right."
+ },
+ "s098:99": {
+  "src": "5c4b25b7c5",
+  "en": "...Y-Yeah."
+ },
+ "s098:100": {
+  "src": "ff3635c76a",
+  "en": "Is something wrong? Does it still hurt?"
+ },
+ "s098:101": {
+  "src": "4106765466",
+  "en": "Huh?! No, I'm fine!"
+ },
+ "s098:102": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s098:103": {
+  "src": "87bc6e9ba8",
+  "en": "Come on! You mustn't do things like this!"
+ },
+ "s098:104": {
+  "src": "a6383225cd",
+  "en": "If I say stop, then stop!!"
+ },
+ "s098:105": {
+  "src": "5f9c5c2fea",
+  "en": "Oh..."
+ },
+ "s098:106": {
+  "src": "0e56400bdf",
+  "en": "...I'm sorry."
+ },
+ "s098:107": {
+  "src": "22d73b5c5a",
+  "en": "People only do things like this... with certain people."
+ },
+ "s098:108": {
+  "src": "8a8cf6fe2c",
+  "en": "You can't do it unless they say it's all right. Do you understand?"
+ },
+ "s098:109": {
+  "src": "587a18b61e",
+  "en": "I understand."
+ },
+ "s098:110": {
+  "src": "93144378d9",
+  "en": "...I'm sorry, {c23.k21}."
+ },
+ "s098:111": {
+  "src": "7b2beeedd1",
+  "en": "...There's no helping it, I guess. If you understand, then it's fine."
+ },
+ "s098:112": {
+  "src": "8357be4065",
+  "en": "Be careful from now on, okay?"
+ },
+ "s098:113": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s098:114": {
+  "src": "e2c6bc65ef",
+  "en": "Then shall we go back to the others?"
+ },
+ "s098:115": {
+  "src": "cb0304f479",
+  "en": "But, {c23.k21}... you have been acting strange for a while now."
+ },
+ "s098:116": {
+  "src": "e22ead50f3",
+  "en": "...H-Have I?"
+ },
+ "s098:117": {
+  "src": "1f92a1e8ce",
+  "en": "No, I haven't. I'm the same as always."
+ },
+ "s098:118": {
+  "src": "f453fbd392",
+  "en": "No. It is different from before."
+ },
+ "s098:119": {
+  "src": "fe11477ce4",
+  "en": "It was different when my form was small."
+ },
+ "s098:120": {
+  "src": "ffdeb48d6e",
+  "en": "{c23.k21}, did you like my form from before better? Do you hate me as I am now?"
+ },
+ "s098:121": {
+  "src": "3553fd6601",
+  "en": "It's not that I hate you as you are now, {c23.k31}..."
+ },
+ "s098:122": {
+  "src": "b7a9f1f2bc",
+  "en": "Oh, I am glad. I do not want you to hate me, {c23.k21}."
+ },
+ "s098:123": {
+  "src": "ab1de99b57",
+  "en": "I think that this form is better, too."
+ },
+ "s098:124": {
+  "src": "65a2fe738e",
+  "en": "This form is proof that you gathered power for me, {c23.k21}."
+ },
+ "s098:125": {
+  "src": "437e62b1da",
+  "en": "With these hands, I have the power to protect you.",
+  "drop": [
+   "{c23.k21}"
+  ]
+ },
+ "s098:126": {
+  "src": "c22b93ece5",
+  "en": "I will grow stronger still. I will do my best to be of use to you, {c23.k21}."
+ },
+ "s098:127": {
+  "src": "a2e37ac2e6",
+  "en": "(This part hasn't changed from when they were little.)"
+ },
+ "s098:128": {
+  "src": "160b045921",
+  "en": "Yeah. I'm counting on you from now on, too, {c23.k31}."
+ },
+ "s098:129": {
+  "src": "96dbdfb57a",
+  "en": "Is that so?"
+ },
+ "s098:130": {
+  "src": "dbf018590e",
+  "en": "I see..."
+ },
+ "s098:131": {
+  "src": "53bddc2897",
+  "en": "I don't hate you now!"
+ },
+ "s098:132": {
+  "src": "d553feda83",
+  "en": "You were just so cute when you were little."
+ },
+ "s098:133": {
+  "src": "29a2cb24d1",
+  "en": "Did you like me when my form was small, {c23.k21}?"
+ },
+ "s098:134": {
+  "src": "0db2249608",
+  "en": "Yeah... I guess. You were little when we first met, too."
+ },
+ "s098:135": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s098:136": {
+  "src": "d776bdb8fb",
+  "en": "I am glad. As long as you don't hate me, it is all right."
+ },
+ "s098:137": {
+  "src": "f93efbceeb",
+  "en": "If you liked me when I was small, {c23.k21}, that makes me happy, too."
+ },
+ "s098:138": {
+  "src": "a4e06d2109",
+  "en": "Y-Yeah..."
+ },
+ "s098:139": {
+  "src": "dfe3f19cf5",
+  "en": "(That's the kind of child I met in the first place, I guess.)"
+ },
+ "s098:140": {
+  "src": "f2180ce0cd",
+  "en": "Oh no, I've kept everyone waiting! We have to hurry back."
+ }
+}

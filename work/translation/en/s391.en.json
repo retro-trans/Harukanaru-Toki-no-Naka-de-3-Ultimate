@@ -1,0 +1,894 @@
+{
+ "s391:0": {
+  "src": "c647b14a6f",
+  "en": "You and {c23.k36} strike each other down... into the sea..."
+ },
+ "s391:1": {
+  "src": "7822465a98",
+  "en": "I-I took the {w244}'s side, and fought you, {c23.k29}."
+ },
+ "s391:2": {
+  "src": "325469d388",
+  "en": "{c23.k29}, you took the {w244}'s side, and fought us."
+ },
+ "s391:3": {
+  "src": "86542208fa",
+  "en": "You don't have to be scared anymore."
+ },
+ "s391:4": {
+  "src": "3d4566eeda",
+  "en": "Pull yourself together! Don't just sit there trembling."
+ },
+ "s391:5": {
+  "src": "898a82bc32",
+  "en": "(But... what could I say to him at a time like this?)"
+ },
+ "s391:6": {
+  "src": "2a64b4309b",
+  "en": "Sensei, did you know that I'd come here?"
+ },
+ "s391:7": {
+  "src": "76922287f2",
+  "en": "I have to go and look for that boy!"
+ },
+ "s391:8": {
+  "src": "3765fd89df",
+  "en": "He disappeared, together with {w226}?!"
+ },
+ "s391:9": {
+  "src": "66ea2fa1f9",
+  "en": "To the time where {c23.k29} was, to change fate--"
+ },
+ "s391:10": {
+  "src": "08eba0d6af",
+  "en": "--!"
+ },
+ "s391:11": {
+  "src": "bcae3bad20",
+  "en": "Huh? This is..."
+ },
+ "s391:12": {
+  "src": "b7bd9533f8",
+  "en": "Oh, {c23.k21}, what's the matter?"
+ },
+ "s391:13": {
+  "src": "d1900ce8bb",
+  "en": "Weren't you looking for {c23.k29} and {c23.k23}?"
+ },
+ "s391:14": {
+  "src": "f18695265d",
+  "en": "Huh? Oh... Was I...?"
+ },
+ "s391:15": {
+  "src": "a4fc19346f",
+  "en": "If you mean those two, {c23.k29} said that he had something to talk about."
+ },
+ "s391:16": {
+  "src": "276beeda30",
+  "en": "They seem to have gone deep into the forest."
+ },
+ "s391:17": {
+  "src": "66049abeea",
+  "en": "(I see... I came back...)"
+ },
+ "s391:18": {
+  "src": "4c8600cd13",
+  "en": "(To when {c23.k29} was asking {c23.k23} to look after me.)"
+ },
+ "s391:19": {
+  "src": "d65f142cb0",
+  "en": "I'll go and see how they're doing. I'll be right back."
+ },
+ "s391:20": {
+  "src": "bb433420ca",
+  "en": "{c23.k21}...?"
+ },
+ "s391:21": {
+  "src": "f78362faad",
+  "en": "...{c23.k29} and {c23.k23} should be talking up ahead."
+ },
+ "s391:22": {
+  "src": "c79ca12927",
+  "en": "But that's--"
+ },
+ "s391:23": {
+  "src": "14113f477a",
+  "en": "--Quiet."
+ },
+ "s391:24": {
+  "src": "7e3c55ef5a",
+  "en": "{c23.k21}. So you did come looking."
+ },
+ "s391:25": {
+  "src": "5ac7fd0069",
+  "en": "...You..."
+ },
+ "s391:26": {
+  "src": "eb1dabd5bf",
+  "en": "{c23.k29}, I have something to talk to you about, {c23.k29}."
+ },
+ "s391:27": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s391:28": {
+  "src": "5ddad1a98b",
+  "en": "{c23.k23}, that is all I had to say. Would you leave us for a while?"
+ },
+ "s391:29": {
+  "src": "731afb2a1a",
+  "en": "All right."
+ },
+ "s391:30": {
+  "src": "216c64f22c",
+  "en": "...{c23.k29}, I'll do as you asked just now. If you'll excuse me."
+ },
+ "s391:31": {
+  "src": "a004155d97",
+  "en": "I'm sorry for interrupting you."
+ },
+ "s391:32": {
+  "src": "3d3f761e40",
+  "en": "No. We were already finished."
+ },
+ "s391:33": {
+  "src": "39d098c9bc",
+  "en": "Yes, I know."
+ },
+ "s391:34": {
+  "src": "7cc530b1e9",
+  "en": "What were you talking about?"
+ },
+ "s391:35": {
+  "src": "8eb7be230e",
+  "en": "Did you ask {c23.k23} for something?"
+ },
+ "s391:36": {
+  "src": "afa5097564",
+  "en": "I cannot answer."
+ },
+ "s391:37": {
+  "src": "b6550c13c8",
+  "en": "I thought that you'd say that. No... I knew."
+ },
+ "s391:38": {
+  "src": "152c2c7db7",
+  "en": "(I should've asked him properly back then.)"
+ },
+ "s391:39": {
+  "src": "28a26f408f",
+  "en": "Maybe it's better not to ask anything... That's what I thought."
+ },
+ "s391:40": {
+  "src": "190c4f3c3f",
+  "en": "Yes. Your choices are--"
+ },
+ "s391:41": {
+  "src": "28cb9afb41",
+  "en": "No, they aren't right at all."
+ },
+ "s391:42": {
+  "src": "86e14711a6",
+  "en": "--You can't. Please don't go, {c23.k29}."
+ },
+ "s391:43": {
+  "src": "0b332bda16",
+  "en": "I never want to sacrifice you, {c23.k29}."
+ },
+ "s391:44": {
+  "src": "1cae69a76c",
+  "en": "What do you mean?"
+ },
+ "s391:45": {
+  "src": "4f11d791d3",
+  "en": "You'd make surprise attacks on the {w244} by yourself, and put only yourself in danger..."
+ },
+ "s391:46": {
+  "src": "868a9a8979",
+  "en": "Even if the {w245} won that way, it'd be no good."
+ },
+ "s391:47": {
+  "src": "b008f1ad92",
+  "en": "--{c23.k21}, you are..."
+ },
+ "s391:48": {
+  "src": "74272f76a2",
+  "en": "Even if you don't tell me anything, {c23.k29}, I already know."
+ },
+ "s391:49": {
+  "src": "ed53089bea",
+  "en": "What you're trying to do, Sensei..."
+ },
+ "s391:50": {
+  "src": "1d68440822",
+  "en": "No, {c23.k21}. You must not say any more."
+ },
+ "s391:51": {
+  "src": "d0f385c894",
+  "en": "I won't stop!"
+ },
+ "s391:52": {
+  "src": "a35d851f9b",
+  "en": "I'm not going to do as you say, Sensei."
+ },
+ "s391:53": {
+  "src": "028a63739b",
+  "en": "I won't let you go alone, and I'll catch up with you, wherever you go."
+ },
+ "s391:54": {
+  "src": "f445df0084",
+  "en": "No."
+ },
+ "s391:55": {
+  "src": "410a819744",
+  "en": "--You must not, {c23.k21}..."
+ },
+ "s391:56": {
+  "src": "80a3342b08",
+  "en": "I must not be there in your fate."
+ },
+ "s391:57": {
+  "src": "5eae26a8b9",
+  "en": "This time, I will see fate through. I must go..."
+ },
+ "s391:58": {
+  "src": "b35e415c4b",
+  "en": "It's a lie that you'll see fate through."
+ },
+ "s391:59": {
+  "src": "97dd9e2f5a",
+  "en": "It isn't you who'll see it through, {c23.k29}. It's me."
+ },
+ "s391:60": {
+  "src": "f95dd6edea",
+  "en": "Are you telling me to accept... a fate... like that?"
+ },
+ "s391:61": {
+  "src": "b011940223",
+  "en": "In that fate, what became of me?"
+ },
+ "s391:62": {
+  "src": "0ded510568",
+  "en": "Huh...?"
+ },
+ "s391:63": {
+  "src": "a471ef5775",
+  "en": "I do not know the fate that you saw."
+ },
+ "s391:64": {
+  "src": "60b4ece9a6",
+  "en": "What became of me in that world?"
+ },
+ "s391:65": {
+  "src": "db3ea15cd4",
+  "en": "In that fate, {c23.k29}, you..."
+ },
+ "s391:66": {
+  "src": "54a74411ff",
+  "en": "I see. So I died there. That is why I do not know of it."
+ },
+ "s391:67": {
+  "src": "081a114edb",
+  "en": "A fate beyond my own death..."
+ },
+ "s391:68": {
+  "src": "633cea1ba7",
+  "en": "You and I fought... Then which of us won?"
+ },
+ "s391:69": {
+  "src": "38f8425078",
+  "en": "Huh...? Um..."
+ },
+ "s391:70": {
+  "src": "208645c271",
+  "en": "It must have been you. And if you won, I must have died."
+ },
+ "s391:71": {
+  "src": "6da4f3f67f",
+  "en": "No! I'd never let you die, {c23.k29}!"
+ },
+ "s391:72": {
+  "src": "47a7ecdea2",
+  "en": "...Then what you told me is a lie."
+ },
+ "s391:73": {
+  "src": "82c90ee430",
+  "en": "I'm sorry..."
+ },
+ "s391:74": {
+  "src": "68395672bc",
+  "en": "The truth is, {c23.k29}, you and {c23.k36} strike each other down, and fall into the sea..."
+ },
+ "s391:75": {
+  "src": "f386768924",
+  "en": "{c18}I see. So I died. A fate that I do not know..."
+ },
+ "s391:76": {
+  "src": "b4084ae0e5",
+  "en": "Please don't accept it so easily!"
+ },
+ "s391:77": {
+  "src": "3cde05fed7",
+  "en": "{c19}No, it is fine. ...I must go now."
+ },
+ "s391:78": {
+  "src": "91b5c0911c",
+  "en": "Do you understand, {c23.k21}? You must not follow me."
+ },
+ "s391:79": {
+  "src": "9fbe212d37",
+  "en": "Wait, {c23.k29}!"
+ },
+ "s391:80": {
+  "src": "1544f6a5b5",
+  "en": "Do not come!"
+ },
+ "s391:81": {
+  "src": "6507d84fd1",
+  "en": "You must not follow me."
+ },
+ "s391:82": {
+  "src": "d282f8d3cc",
+  "en": "No, don't go!"
+ },
+ "s391:83": {
+  "src": "e1c551a9a7",
+  "en": "Do not follow me. You should be able to go home."
+ },
+ "s391:84": {
+  "src": "ebd2f96167",
+  "en": "Go home. To the place where you belong."
+ },
+ "s391:85": {
+  "src": "2d190d7703",
+  "en": "Sensei!!"
+ },
+ "s391:86": {
+  "src": "150bba14d2",
+  "en": "--What was that sound...?"
+ },
+ "s391:87": {
+  "src": "f20c09003c",
+  "en": "Come to think of it... I heard it before, too. From over there..."
+ },
+ "s391:88": {
+  "src": "896d759184",
+  "en": "...{c23.k29}'s bracelet... Why is it ringing?"
+ },
+ "s391:89": {
+  "src": "b394762127",
+  "en": "It really does make a sound when I point it this way."
+ },
+ "s391:90": {
+  "src": "5a8aae04f9",
+  "en": "(I can't see anything. But this is--)"
+ },
+ "s391:91": {
+  "src": "bfa51e28a8",
+  "en": "(There's a wall. It's like the path to the hermitage at {w61}.)"
+ },
+ "s391:92": {
+  "src": "d458e1657b",
+  "en": "Are you guiding me? To where {c23.k29} went...?"
+ },
+ "s391:93": {
+  "src": "a0a72a553e",
+  "en": "--I went through the barrier...?!"
+ },
+ "s391:94": {
+  "src": "74ad2388fe",
+  "en": "The smell of fire, and something burning...? There was nothing at all until now."
+ },
+ "s391:95": {
+  "src": "0f51b2f829",
+  "en": "Was the barrier blocking it? This sound... this smell... I have a bad feeling."
+ },
+ "s391:96": {
+  "src": "b018dbd048",
+  "en": "There's a village where people live-- so close by?!"
+ },
+ "s391:97": {
+  "src": "fb6bbedebb",
+  "en": "I never noticed it at all when I came here before."
+ },
+ "s391:98": {
+  "src": "e7cfb7b4be",
+  "en": "--Oh, no, I have to help put out the fire!"
+ },
+ "s391:99": {
+  "src": "5e81d9b990",
+  "en": "I ran to help put out the fire, and what I saw..."
+ },
+ "s391:100": {
+  "src": "11a1cd0c79",
+  "en": "was the people of the village, being attacked by {w30}."
+ },
+ "s391:101": {
+  "src": "08b56fa9f0",
+  "en": "Golden hair and blue eyes, lit by the flames-- the people who lived in this village were {w379}, like Sensei."
+ },
+ "s391:102": {
+  "src": "2a195c5deb",
+  "en": "{w30} welled up one after another, and attacked the villagers..."
+ },
+ "s391:103": {
+  "src": "24e83a3689",
+  "en": "The villagers who were trying desperately to put out the fire... became {w30}, one by one--"
+ },
+ "s391:104": {
+  "src": "92b5bc9da3",
+  "en": "No!! --Hyah!"
+ },
+ "s391:105": {
+  "src": "c363e8cc5f",
+  "en": "In the village, wrapped in flames, I fought desperately... I cut down as many {w30} as I could, all by myself... But--"
+ },
+ "s391:106": {
+  "src": "e7ac190b14",
+  "en": "Gugah... Uoooogh...!"
+ },
+ "s391:107": {
+  "src": "3480797b70",
+  "en": "Yaah!"
+ },
+ "s391:108": {
+  "src": "b5ac56591c",
+  "en": "Agagaaah!!"
+ },
+ "s391:109": {
+  "src": "a1264149c9",
+  "en": "Haah... haah..."
+ },
+ "s391:110": {
+  "src": "54156a2628",
+  "en": "Since I came here... how many {w30} have I sealed...?"
+ },
+ "s391:111": {
+  "src": "018b8cb5ac",
+  "en": "--It's no use! There's no end to them!!"
+ },
+ "s391:112": {
+  "src": "86815e5335",
+  "en": "Gh... Gih-gih..."
+ },
+ "s391:113": {
+  "src": "2e868d578d",
+  "en": "Waaaaaah!"
+ },
+ "s391:114": {
+  "src": "eca1f22355",
+  "en": "...A child? Where?!"
+ },
+ "s391:115": {
+  "src": "86815e5335",
+  "en": "Gh... Gih-gih..."
+ },
+ "s391:116": {
+  "src": "b3fce8edb1",
+  "en": "Ngh... Get out of my way!"
+ },
+ "s391:117": {
+  "src": "9f1550c0df",
+  "en": "Gh... Gugaaaah!!"
+ },
+ "s391:118": {
+  "src": "11b78a694c",
+  "en": "Come on, this way! Run!"
+ },
+ "s391:119": {
+  "src": "04aa36b811",
+  "en": "O-Okay...!"
+ },
+ "s391:120": {
+  "src": "ce410e5be0",
+  "en": "He had a big burn on his neck... The fire must have caught him."
+ },
+ "s391:121": {
+  "src": "19aacefcca",
+  "en": "I held up the stumbling child, and we fled into the forest."
+ },
+ "s391:122": {
+  "src": "1d109f943b",
+  "en": "I have to protect him..."
+ },
+ "s391:123": {
+  "src": "ffa34c4a48",
+  "en": "--That was all that I could think of."
+ },
+ "s391:124": {
+  "src": "9d02455b76",
+  "en": "Without knowing where or how we'd run, we came to the bank of a stream, deep in the forest."
+ },
+ "s391:125": {
+  "src": "e96cffdef3",
+  "en": "I cooled his burn with water, but..."
+ },
+ "s391:126": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s391:127": {
+  "src": "1e7b98bd7b",
+  "en": "Does your wound hurt?"
+ },
+ "s391:128": {
+  "src": "eafc5e0dd2",
+  "en": "...! Something... made a sound. There's something there."
+ },
+ "s391:129": {
+  "src": "57c811bd7f",
+  "en": "Huh...?"
+ },
+ "s391:130": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s391:131": {
+  "src": "f48822667f",
+  "en": "...It's all right. There's nothing there."
+ },
+ "s391:132": {
+  "src": "baf2adedbc",
+  "en": "I'm sure it was only the wind."
+ },
+ "s391:133": {
+  "src": "f9410cc537",
+  "en": "It must have been such a shock for him..."
+ },
+ "s391:134": {
+  "src": "da5d5b5da3",
+  "en": "Miss... But..."
+ },
+ "s391:135": {
+  "src": "5c00ef6991",
+  "en": "You're all right now. I'm here with you."
+ },
+ "s391:136": {
+  "src": "34636685c5",
+  "en": "Uh... ngh..."
+ },
+ "s391:137": {
+  "src": "e10383b8b8",
+  "en": "You can't just cry. Look, you're all right now."
+ },
+ "s391:138": {
+  "src": "d34bf3b2fe",
+  "en": "...I'm sorry, Miss..."
+ },
+ "s391:139": {
+  "src": "3afbebffbb",
+  "en": "It's okay."
+ },
+ "s391:140": {
+  "src": "f64046af24",
+  "en": "Are you... scared, too, Miss?"
+ },
+ "s391:141": {
+  "src": "c6eb0456ea",
+  "en": "I'm all right..."
+ },
+ "s391:142": {
+  "src": "14a91a8f69",
+  "en": "It hurts, doesn't it? I'm sorry..."
+ },
+ "s391:143": {
+  "src": "bf04e83596",
+  "en": "Why are you saying sorry, Miss?"
+ },
+ "s391:144": {
+  "src": "cf1228c6be",
+  "en": "You were so strong... and you saved me."
+ },
+ "s391:145": {
+  "src": "363fe7fca2",
+  "en": "I'm not strong at all. If I were really strong... I could've saved everyone."
+ },
+ "s391:146": {
+  "src": "732e5a6734",
+  "en": "No... You are. You're strong, and kind."
+ },
+ "s391:147": {
+  "src": "46cb20402a",
+  "en": "I hope that I can be like you, too, when I grow up."
+ },
+ "s391:148": {
+  "src": "1109451a6f",
+  "en": "I'm sure you can. I couldn't do anything at first, either."
+ },
+ "s391:149": {
+  "src": "9aedb6f3c6",
+  "en": "Really?"
+ },
+ "s391:150": {
+  "src": "d864de6047",
+  "en": "Yeah. If you keep on going forward even so, the way will open."
+ },
+ "s391:151": {
+  "src": "c1b622c372",
+  "en": "Is that a charm?"
+ },
+ "s391:152": {
+  "src": "b99dcb24e0",
+  "en": "Maybe it is. It gives me courage."
+ },
+ "s391:153": {
+  "src": "e86d328953",
+  "en": "It tells me to go forward, and that I mustn't give up..."
+ },
+ "s391:154": {
+  "src": "72ab4d1483",
+  "en": "Can I touch it?"
+ },
+ "s391:155": {
+  "src": "d357e9e0ee",
+  "en": "Sure."
+ },
+ "s391:156": {
+  "src": "6dc3a99ae1",
+  "en": "Huh...?"
+ },
+ "s391:157": {
+  "src": "1ef19be3d9",
+  "en": "The scale-- glowed."
+ },
+ "s391:158": {
+  "src": "901a8e7f5a",
+  "en": "What's happening? --Ah!"
+ },
+ "s391:159": {
+  "src": "1053bfcd19",
+  "en": "...Fshuu... uuugh..."
+ },
+ "s391:160": {
+  "src": "72902ac0b7",
+  "en": "Miss, behind you!"
+ },
+ "s391:161": {
+  "src": "3846e61d24",
+  "en": "What?!"
+ },
+ "s391:162": {
+  "src": "79bc922dbb",
+  "en": "(It's no use, I can't dodge it--)"
+ },
+ "s391:163": {
+  "src": "465d408bec",
+  "en": "...!"
+ },
+ "s391:164": {
+  "src": "f0fbb9434c",
+  "en": "......Huh...?"
+ },
+ "s391:165": {
+  "src": "192ac44ec4",
+  "en": "..."
+ },
+ "s391:166": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s391:167": {
+  "src": "6d4b023df5",
+  "en": "However many times fate comes around-- I cannot forget it. I never will..."
+ },
+ "s391:168": {
+  "src": "b3c8ae5216",
+  "en": "This day."
+ },
+ "s391:169": {
+  "src": "d7d858d2b4",
+  "en": "However often I tell you not to follow me... my words have no power, do they?"
+ },
+ "s391:170": {
+  "src": "a3dd21481b",
+  "en": "What do you... mean? Where in the world did that boy--?"
+ },
+ "s391:171": {
+  "src": "d718968a50",
+  "en": "I had hoped that you would not come."
+ },
+ "s391:172": {
+  "src": "a6893231d2",
+  "en": "He will be all right. So you need not look for him."
+ },
+ "s391:173": {
+  "src": "c71d874dea",
+  "en": "It is fine. There is such a fate, too."
+ },
+ "s391:174": {
+  "src": "8cdb2aaf87",
+  "en": "Just as there are fates that change, there are fates that cannot be changed."
+ },
+ "s391:175": {
+  "src": "2792b87c80",
+  "en": "That child is saved by you, and takes your scale from you..."
+ },
+ "s391:176": {
+  "src": "1d086a4248",
+  "en": "But if I had the scale, I might be able to save that village!"
+ },
+ "s391:177": {
+  "src": "303b41a18d",
+  "en": "I told you. There are fates that cannot be changed."
+ },
+ "s391:178": {
+  "src": "cd79af44b8",
+  "en": "There are fates that cannot be written over, even with that power."
+ },
+ "s391:179": {
+  "src": "81ba10928e",
+  "en": "Even so..."
+ },
+ "s391:180": {
+  "src": "74723eed76",
+  "en": "...Sensei...?"
+ },
+ "s391:181": {
+  "src": "74d7f7a0bc",
+  "en": "If you have come to this fate..."
+ },
+ "s391:182": {
+  "src": "836d231ed0",
+  "en": "you must never try to gain {w226}."
+ },
+ "s391:183": {
+  "src": "3321b4f57f",
+  "en": "--Wait, until the power to cross time and space comes back to your hand of its own accord."
+ },
+ "s391:184": {
+  "src": "9027bb455c",
+  "en": "{c23.k29}, why do you say that?!"
+ },
+ "s391:185": {
+  "src": "fd2d294dcb",
+  "en": "Do not ask. I cannot answer."
+ },
+ "s391:186": {
+  "src": "c8c9e35eca",
+  "en": "Please, tell me. What happened... and what's happening now..."
+ },
+ "s391:187": {
+  "src": "0aa12e707c",
+  "en": "Like when I was given this bracelet--"
+ },
+ "s391:188": {
+  "src": "a1564b32a5",
+  "en": "I don't want to find out after it's all over, when I can't do anything!"
+ },
+ "s391:189": {
+  "src": "7d3ec0b578",
+  "en": "That is-- Do you have my bracelet?"
+ },
+ "s391:190": {
+  "src": "278b0e1d33",
+  "en": "So that is how you could enter this village..."
+ },
+ "s391:191": {
+  "src": "ace13e8c81",
+  "en": "Huh...? Y-Yes."
+ },
+ "s391:192": {
+  "src": "a547563fa6",
+  "en": "How did you come by that bracelet?"
+ },
+ "s391:193": {
+  "src": "d63d380a99",
+  "en": "It's..."
+ },
+ "s391:194": {
+  "src": "3c78a06c81",
+  "en": "(I'm afraid to say it. That it's to remember Sensei by. I don't want to answer.)"
+ },
+ "s391:195": {
+  "src": "d590379e85",
+  "en": "I can't... answer. Because--"
+ },
+ "s391:196": {
+  "src": "cc7e303c82",
+  "en": "I see... In the fate where you were before, I died."
+ },
+ "s391:197": {
+  "src": "5e09e40494",
+  "en": "And someone gave you the bracelet, and you gained the means to cross the barrier."
+ },
+ "s391:198": {
+  "src": "64d84954d1",
+  "en": "...If I had not died, you would not have been here."
+ },
+ "s391:199": {
+  "src": "826703460e",
+  "en": "If you were not here, I would not be here, either."
+ },
+ "s391:200": {
+  "src": "8af65d572c",
+  "en": "Why did I not notice it until now?"
+ },
+ "s391:201": {
+  "src": "0b27c0d744",
+  "en": "If I died, and you had {w226}, it is no wonder that it came to be like this."
+ },
+ "s391:202": {
+  "src": "25add340bc",
+  "en": "{c23.k29}, what are you saying?"
+ },
+ "s391:203": {
+  "src": "b5f264b55b",
+  "en": "What saved me was my own death..."
+ },
+ "s391:204": {
+  "src": "08e85ed4fb",
+  "en": "{c18}...That me, which of all of me was it? I no longer know that, either."
+ },
+ "s391:205": {
+  "src": "0c542ca2b6",
+  "en": "{c23.k29}. What do you know, {c23.k29}?"
+ },
+ "s391:206": {
+  "src": "e091dbcb97",
+  "en": "What I know is next to nothing."
+ },
+ "s391:207": {
+  "src": "688f20f54d",
+  "en": "The death of mine that you saw was one that could not be avoided."
+ },
+ "s391:208": {
+  "src": "ec98b7967b",
+  "en": "So that you would give me the power to cross time and space... So that I would be here..."
+ },
+ "s391:209": {
+  "src": "fca5703311",
+  "en": "{c23.k29}...?"
+ },
+ "s391:210": {
+  "src": "6d8e4583f2",
+  "en": "There is no more need to waver. It is a simple thing. Why did I not notice it until now?"
+ },
+ "s391:211": {
+  "src": "c7b7460087",
+  "en": "{c18}{c23.k21}, forget the power of {w226}."
+ },
+ "s391:212": {
+  "src": "26d0130c5c",
+  "en": "And think of surviving."
+ },
+ "s391:213": {
+  "src": "aeed28660f",
+  "en": "You must not follow me. Go back to the place where you belong. That is my wish."
+ },
+ "s391:214": {
+  "src": "31a24f4933",
+  "en": "Your life is my happiness."
+ },
+ "s391:215": {
+  "src": "36b0f2f056",
+  "en": "{c23.k29}!"
+ },
+ "s391:216": {
+  "src": "2e7ecd71bf",
+  "en": "If {c23.k29} doesn't die, I can't get the power to go through the barrier."
+ },
+ "s391:217": {
+  "src": "567db51953",
+  "en": "--If I don't come here, {c23.k29} isn't here, either."
+ },
+ "s391:218": {
+  "src": "d6bc47b042",
+  "en": "{c23.k29} was here... because I gave him the power to cross time and space...?"
+ },
+ "s391:219": {
+  "src": "2cbe846dce",
+  "en": "I don't understand... What did you notice, Sensei...?"
+ },
+ "s391:220": {
+  "src": "177ec75bba",
+  "en": "Even if I don't understand... I've made up my mind."
+ },
+ "s391:221": {
+  "src": "2683f3c53a",
+  "en": "The place where I belong is the same place as {c23.k29}. So--"
+ },
+ "s391:222": {
+  "src": "24d010e957",
+  "en": "I'm going to find you, {c23.k29}, and catch up with you. No matter what."
+ }
+}

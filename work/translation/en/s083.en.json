@@ -1,0 +1,596 @@
+{
+ "s083:0": {
+  "src": "f17a409437",
+  "en": "What did you come here for?"
+ },
+ "s083:1": {
+  "src": "751583efc0",
+  "en": "{c23.k24}, you really do turn up out of nowhere."
+ },
+ "s083:2": {
+  "src": "c8a82de723",
+  "en": "{c23.k24}, you're a mystery."
+ },
+ "s083:3": {
+  "src": "5feccb66d1",
+  "en": "The {w480} really should all be together!"
+ },
+ "s083:4": {
+  "src": "b0bccc2d48",
+  "en": "I hope we can all be together forever."
+ },
+ "s083:5": {
+  "src": "2ad6961218",
+  "en": "I hope we can all get along."
+ },
+ "s083:6": {
+  "src": "c44f88eacd",
+  "en": "Is there another {w477} besides me?"
+ },
+ "s083:7": {
+  "src": "44a9dd1ae6",
+  "en": "I wonder how it turned into that kind of story."
+ },
+ "s083:8": {
+  "src": "7ca54e2040",
+  "en": "I'm kind of embarrassed."
+ },
+ "s083:9": {
+  "src": "de2e9904ec",
+  "en": "{w95} is a bigger town than I thought. It must be because of the harbor."
+ },
+ "s083:10": {
+  "src": "0a95c78eba",
+  "en": "Harbor towns are nice. They're so lively."
+ },
+ "s083:11": {
+  "src": "80bca48228",
+  "en": "It's a nice, bustling town, isn't it? I know my way around it."
+ },
+ "s083:12": {
+  "src": "10dc0d4e11",
+  "en": "I'll take you somewhere good, princesses."
+ },
+ "s083:13": {
+  "src": "d3f8669b6c",
+  "en": "Okay. But first we have to find a place to stay tonight."
+ },
+ "s083:14": {
+  "src": "4494b836f1",
+  "en": "In that case, I know just the place. Follow me."
+ },
+ "s083:15": {
+  "src": "d0f639e85a",
+  "en": "Oh, {c23.k24}, we meet again."
+ },
+ "s083:16": {
+  "src": "fdf49bbd22",
+  "en": "I've got no business here. I came to see you, princess."
+ },
+ "s083:17": {
+  "src": "8539d08939",
+  "en": "Heh, I couldn't stop thinking about you, princess."
+ },
+ "s083:18": {
+  "src": "d6845432f7",
+  "en": "I just had to come and see you."
+ },
+ "s083:19": {
+  "src": "709f4c2f55",
+  "en": "Really? In what way?"
+ },
+ "s083:20": {
+  "src": "39d776a457",
+  "en": "You have so many secrets... And {w3} isn't even your real name, is it?"
+ },
+ "s083:21": {
+  "src": "765504ee1c",
+  "en": "Why do you call yourself \"{w3}\"?"
+ },
+ "s083:22": {
+  "src": "01363238cb",
+  "en": "That's a secret."
+ },
+ "s083:23": {
+  "src": "64bfbec7bf",
+  "en": "See, I knew it."
+ },
+ "s083:24": {
+  "src": "d6dd481086",
+  "en": "{c23.k21}, we should get going."
+ },
+ "s083:25": {
+  "src": "f311dd0f2f",
+  "en": "Oh, you're right."
+ },
+ "s083:26": {
+  "src": "f2af8a69c1",
+  "en": "I'm sorry, but we're busy."
+ },
+ "s083:27": {
+  "src": "a9e0f2722c",
+  "en": "Yeah. First we have to find a place to stay tonight."
+ },
+ "s083:28": {
+  "src": "36ec5e51f7",
+  "en": "Then come to the inn where I'm staying."
+ },
+ "s083:29": {
+  "src": "b5821eaa29",
+  "en": "It's where I always stay when I'm in {w95}. I really do recommend it."
+ },
+ "s083:30": {
+  "src": "5ba6fd8580",
+  "en": "Really? Then maybe we'll stay there."
+ },
+ "s083:31": {
+  "src": "e7ead251f4",
+  "en": "Let's go, everyone."
+ },
+ "s083:32": {
+  "src": "e71c672e9e",
+  "en": "Yes, let's go."
+ },
+ "s083:33": {
+  "src": "a9cac5e510",
+  "en": "Yes! Let's go, {c23.k21}."
+ },
+ "s083:34": {
+  "src": "bbb003ab8c",
+  "en": "Huh? What, all these extras are tagging along, too?"
+ },
+ "s083:35": {
+  "src": "5c96ae67d5",
+  "en": "Of course we are. You didn't think this through, {c23.k24}."
+ },
+ "s083:36": {
+  "src": "c93271d155",
+  "en": "...Well, I guess there's no helping it."
+ },
+ "s083:37": {
+  "src": "82e46d72f1",
+  "en": "--So, now that we're close to the sea, why don't we go to the beach for a swim?"
+ },
+ "s083:38": {
+  "src": "745c2addae",
+  "en": "Isn't it a pain to go to the beach in this heat?"
+ },
+ "s083:39": {
+  "src": "0f0b1c3ce1",
+  "en": "I will not go, either."
+ },
+ "s083:40": {
+  "src": "b3ed35fb5f",
+  "en": "...I wasn't asking the men."
+ },
+ "s083:41": {
+  "src": "eae9c940b7",
+  "en": "All joking aside, I'd like to know what the {w262} are up to."
+ },
+ "s083:42": {
+  "src": "0e60d7319e",
+  "en": "I'm going out into town for a while."
+ },
+ "s083:43": {
+  "src": "a5636b19a6",
+  "en": "I may hear something interesting."
+ },
+ "s083:44": {
+  "src": "53747ef304",
+  "en": "...Yes, this is nice."
+ },
+ "s083:45": {
+  "src": "05f7cab0dc",
+  "en": "...Heh."
+ },
+ "s083:46": {
+  "src": "af80bce3b5",
+  "en": "What is it? You look happy, {c23.k31}."
+ },
+ "s083:47": {
+  "src": "167c9cbed3",
+  "en": "All of the {w480} are together. It is good that no one is missing."
+ },
+ "s083:48": {
+  "src": "dddc6a3a30",
+  "en": "Yes, all of the {w480} are together."
+ },
+ "s083:49": {
+  "src": "9091b089da",
+  "en": "You're right. It's lively with this many friends."
+ },
+ "s083:50": {
+  "src": "69ac865fc8",
+  "en": "It... is."
+ },
+ "s083:51": {
+  "src": "51e91c0759",
+  "en": "The {w480} are in harmony when they are all together. All of heaven and earth is here."
+ },
+ "s083:52": {
+  "src": "51e91c0759",
+  "en": "The {w480} are in harmony when they are all together. All of heaven and earth is here."
+ },
+ "s083:53": {
+  "src": "ab9e7b5ac6",
+  "en": "The {w471} are in balance. It is to our advantage against the enemy, too."
+ },
+ "s083:54": {
+  "src": "dd1cdf843e",
+  "en": "Yes. And it's fun, too."
+ },
+ "s083:55": {
+  "src": "6ce24f21bc",
+  "en": "You're right. It's better when it's lively, after all!"
+ },
+ "s083:56": {
+  "src": "90a4f28fa4",
+  "en": "You're lively enough on your own, {c23.k27}."
+ },
+ "s083:57": {
+  "src": "0c1e20b9bd",
+  "en": "Maybe so."
+ },
+ "s083:58": {
+  "src": "2db8035ca7",
+  "en": "Oh, you're both so mean."
+ },
+ "s083:59": {
+  "src": "ea8d37dd60",
+  "en": "...Indeed, it is a good thing..."
+ },
+ "s083:60": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s083:61": {
+  "src": "8474874624",
+  "en": "N-No... It is nothing important. ...That I, too... like this..."
+ },
+ "s083:62": {
+  "src": "bc0b00ca7a",
+  "en": "I thought it is good that we can all... be here."
+ },
+ "s083:63": {
+  "src": "e93d49d68f",
+  "en": "Hahahaha! You worry like a kindergarten teacher, you know that?"
+ },
+ "s083:64": {
+  "src": "995116685c",
+  "en": "There are this many of us. It's only natural to worry about that."
+ },
+ "s083:65": {
+  "src": "c457e7d3b0",
+  "en": "We're not kids. It doesn't matter if we don't all get along."
+ },
+ "s083:66": {
+  "src": "ccab250f20",
+  "en": "See?! You're fighting already! That's why I'm worried."
+ },
+ "s083:67": {
+  "src": "a311443dbf",
+  "en": "...Hey, {c23.k22}, you're {c23.k26}'s older brother, aren't you?"
+ },
+ "s083:68": {
+  "src": "1fa5205e2e",
+  "en": "In your world, do you talk back to your older brother that easily?"
+ },
+ "s083:69": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s083:70": {
+  "src": "8fade9ac0d",
+  "en": "Well, I've never once argued with {c23.k34}..."
+ },
+ "s083:71": {
+  "src": "8c60d1dbc6",
+  "en": "If you don't fight, isn't that better?"
+ },
+ "s083:72": {
+  "src": "98630b9f65",
+  "en": "If you think so, then stop fighting."
+ },
+ "s083:73": {
+  "src": "79526a3345",
+  "en": "{c23.k21}, if you wish for harmony among the {w480}, one day it will be a sign to guide you."
+ },
+ "s083:74": {
+  "src": "dea40f98f4",
+  "en": "Oh, good. You were all still in your rooms."
+ },
+ "s083:75": {
+  "src": "3efa401a44",
+  "en": "That was quick. Did you pick up any interesting stories?"
+ },
+ "s083:76": {
+  "src": "658982e44d",
+  "en": "Unfortunately, it's bad news."
+ },
+ "s083:77": {
+  "src": "55519eda7f",
+  "en": "They say the {w88} is flooded, and the road to {w254} is impassable right now."
+ },
+ "s083:78": {
+  "src": "8ba077db74",
+  "en": "What?! We've come all this way, and we can't go on? This is no joke."
+ },
+ "s083:79": {
+  "src": "b0398f90ac",
+  "en": "That's the first I've heard of it. Is that true?"
+ },
+ "s083:80": {
+  "src": "489253e43e",
+  "en": "But even if we can't cross the river, it'll only be for two or three days, won't it?"
+ },
+ "s083:81": {
+  "src": "5422790255",
+  "en": "Then let's wait in {w95} for a while until the water goes down."
+ },
+ "s083:82": {
+  "src": "1951abc789",
+  "en": "For the next few days, we waited at the inn in {w95} for the {w88} to go down."
+ },
+ "s083:83": {
+  "src": "82f31a1c39",
+  "en": "--But the flooding of the {w88} didn't stop."
+ },
+ "s083:84": {
+  "src": "70591a0d5f",
+  "en": "Hasn't the river gone down yet?"
+ },
+ "s083:85": {
+  "src": "be55c30520",
+  "en": "How many days are we supposed to wait here?!"
+ },
+ "s083:86": {
+  "src": "698325a11a",
+  "en": "There's no use getting impatient, {c23.k23}."
+ },
+ "s083:87": {
+  "src": "98ef5a44c2",
+  "en": "But still, it is a little strange."
+ },
+ "s083:88": {
+  "src": "201bff9af0",
+  "en": "Yes, the flow of the water around {w48} is not right. It may not go down even if we wait."
+ },
+ "s083:89": {
+  "src": "568cb3cc21",
+  "en": "Yes. The flow of the water around {w48} is not right."
+ },
+ "s083:90": {
+  "src": "286a9522aa",
+  "en": "Shall we go into town and ask people?"
+ },
+ "s083:91": {
+  "src": "e2f1024930",
+  "en": "In the end, we didn't find out much."
+ },
+ "s083:92": {
+  "src": "69fe38fd6d",
+  "en": "We won't get anywhere like this. Why don't we just go and see for ourselves?"
+ },
+ "s083:93": {
+  "src": "ce84710c3d",
+  "en": "If we go there, at least we'll find out what's happening."
+ },
+ "s083:94": {
+  "src": "71e9dd14c8",
+  "en": "Yeah, but how do we get there?"
+ },
+ "s083:95": {
+  "src": "bf57bc761f",
+  "en": "The {w88} is flooded, so I suppose no boats can go out."
+ },
+ "s083:96": {
+  "src": "9f24d6941a",
+  "en": "If we go north along the Kumano coast, and then follow the road west...",
+  "drop": [
+   "{w48}"
+  ]
+ },
+ "s083:97": {
+  "src": "dd61d8f331",
+  "en": "we will come out midway along the {w88}."
+ },
+ "s083:98": {
+  "src": "a2bcbf3eb4",
+  "en": "Oh, I see. You know a lot about {w48}, {c23.k28}."
+ },
+ "s083:99": {
+  "src": "2493573e01",
+  "en": "Y-Yes... I grew up in {w48}..."
+ },
+ "s083:100": {
+  "src": "c73a2fe9de",
+  "en": "{w48} has strong ties to {w46}, too."
+ },
+ "s083:101": {
+  "src": "ea6f74eb56",
+  "en": "It seems that many people come here from {w46}, just as we did."
+ },
+ "s083:102": {
+  "src": "10507f731c",
+  "en": "After we've had a breather, shall we go into town, too?"
+ },
+ "s083:103": {
+  "src": "ee59caf3a7",
+  "en": "Good idea. {w95} seems to be quite a big town."
+ },
+ "s083:104": {
+  "src": "d8e315af94",
+  "en": "It is a good chance. All of you, make ready for the journey here before we go."
+ },
+ "s083:105": {
+  "src": "ac7db64e1c",
+  "en": "You've come all the way to {w95}. Why don't we go somewhere, just the two of us?"
+ },
+ "s083:106": {
+  "src": "56c718bd63",
+  "en": "We could see the waterfall from {w309}, or go around {w313}."
+ },
+ "s083:107": {
+  "src": "08f7cbeb7d",
+  "en": "Okay. Once we're ready for the journey."
+ },
+ "s083:108": {
+  "src": "9874360cd4",
+  "en": "You're so serious. You came all the way from {w46}, so enjoy {w48} more."
+ },
+ "s083:109": {
+  "src": "e6702c3f84",
+  "en": "Oh, you people came from {w46}?"
+ },
+ "s083:110": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s083:111": {
+  "src": "6c06b26d81",
+  "en": "Then have you ever seen that {w477} everyone in {w46} is talking about?"
+ },
+ "s083:112": {
+  "src": "5b8d798295",
+  "en": "Huh?"
+ },
+ "s083:113": {
+  "src": "5c2eedbdaf",
+  "en": "What about the {w477}?"
+ },
+ "s083:114": {
+  "src": "d48bb29d8b",
+  "en": "They say the {w252} of {w48} fell in love at first sight with this princess, the {w477}."
+ },
+ "s083:115": {
+  "src": "edbe0fc195",
+  "en": "What a beauty she must be! I bet she's a graceful, elegant princess."
+ },
+ "s083:116": {
+  "src": "c6e06d457f",
+  "en": "Oh my, heh. Won't you tell us more about that?"
+ },
+ "s083:117": {
+  "src": "5c0d00aef8",
+  "en": "Sorry, I don't know the details, either."
+ },
+ "s083:118": {
+  "src": "1270531e9e",
+  "en": "If you hear anything, let me know, too. See you."
+ },
+ "s083:119": {
+  "src": "58ec458599",
+  "en": "The {w477}... an elegant princess?"
+ },
+ "s083:120": {
+  "src": "0bb873c9d2",
+  "en": "No, my {w479} is you. There is no other."
+ },
+ "s083:121": {
+  "src": "ac1594caee",
+  "en": "But the one in the rumor is a graceful, beautiful princess."
+ },
+ "s083:122": {
+  "src": "007900e1ed",
+  "en": "See? It is about {c23.k21}."
+ },
+ "s083:123": {
+  "src": "bdbe01cb31",
+  "en": "What?"
+ },
+ "s083:124": {
+  "src": "d1cc9c1faf",
+  "en": "No. My {w479} is you, {c23.k21}. There is no other."
+ },
+ "s083:125": {
+  "src": "3384d371d4",
+  "en": "But the one in the rumor is a graceful, beautiful princess, right?"
+ },
+ "s083:126": {
+  "src": "4dbdca9da4",
+  "en": "See? It is about {c23.k21}."
+ },
+ "s083:127": {
+  "src": "bdbe01cb31",
+  "en": "What?"
+ },
+ "s083:128": {
+  "src": "44bb44d20f",
+  "en": "Many people come to {w48} from {w46}, but it is still far away."
+ },
+ "s083:129": {
+  "src": "8204cbb265",
+  "en": "As the tale spread by word of mouth, it must have become a rumor that {c23.k21} is a princess."
+ },
+ "s083:130": {
+  "src": "c16e02cf81",
+  "en": "Good for you. You're famous."
+ },
+ "s083:131": {
+  "src": "13cee2553e",
+  "en": "Hey, don't tease me! It's a completely groundless rumor."
+ },
+ "s083:132": {
+  "src": "16836ab867",
+  "en": "Is it? I think it's quite accurate."
+ },
+ "s083:133": {
+  "src": "522d971625",
+  "en": "So the {w252} of {w48} thinks well of you, more or less."
+ },
+ "s083:134": {
+  "src": "f44efe6e59",
+  "en": "Then..."
+ },
+ "s083:135": {
+  "src": "40a62b1291",
+  "en": "Huh? What is it, {c23.k23}?"
+ },
+ "s083:136": {
+  "src": "5d894718dd",
+  "en": "When we get to {w254} and meet the {w252}, act like a graceful princess."
+ },
+ "s083:137": {
+  "src": "2188fdc83a",
+  "en": "Behave yourself for the time being."
+ },
+ "s083:138": {
+  "src": "29bafe6029",
+  "en": "What...?!"
+ },
+ "s083:139": {
+  "src": "11e79f7aa0",
+  "en": "({c23.k24} knows, and he's not saying anything...)"
+ },
+ "s083:140": {
+  "src": "f5be65e471",
+  "en": "The {w252} wouldn't be swayed by his taste in women, would he, {c23.k24}?"
+ },
+ "s083:141": {
+  "src": "44737d7ff4",
+  "en": "No, I think one look at you as a princess would knock him right off his feet.",
+  "drop": [
+   "{w252}"
+  ]
+ },
+ "s083:142": {
+  "src": "6abcc8624e",
+  "en": "I'd love to see it for myself."
+ },
+ "s083:143": {
+  "src": "64ec9fd56d",
+  "en": "Come on, won't you do it, just to amuse me?"
+ },
+ "s083:144": {
+  "src": "1b2f30d297",
+  "en": "I hope the {w386} will let himself be fooled."
+ },
+ "s083:145": {
+  "src": "a24ee0602d",
+  "en": "What on earth is that supposed to mean?!"
+ },
+ "s083:146": {
+  "src": "4c3d2fc647",
+  "en": "Let's go and look into the flooding of the {w88}."
+ }
+}

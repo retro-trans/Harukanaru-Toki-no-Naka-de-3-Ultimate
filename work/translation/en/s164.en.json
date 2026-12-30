@@ -1,0 +1,362 @@
+{
+ "s164:0": {
+  "src": "7b061a2bb8",
+  "en": "I left everyone behind, all alone..."
+ },
+ "s164:1": {
+  "src": "ffcbc0a393",
+  "en": "Still apart from {c23.k22}..."
+ },
+ "s164:2": {
+  "src": "294ebcc675",
+  "en": "Will I... never see {c23.k23} again?"
+ },
+ "s164:3": {
+  "src": "15e58548d7",
+  "en": "What about him...?"
+ },
+ "s164:4": {
+  "src": "6d5421473c",
+  "en": "I wonder what happened to {c23.k24}."
+ },
+ "s164:5": {
+  "src": "048630d4a2",
+  "en": "I can't believe that {c23.k25} is dead."
+ },
+ "s164:6": {
+  "src": "ddbdf7fc23",
+  "en": "To be separated from {c23.k26}..."
+ },
+ "s164:7": {
+  "src": "29376af671",
+  "en": "I left him behind..."
+ },
+ "s164:8": {
+  "src": "b1e9427f84",
+  "en": "I'll never see {c23.k27}'s smile..."
+ },
+ "s164:9": {
+  "src": "68e4e844ee",
+  "en": "And I meant to protect {c23.k28}..."
+ },
+ "s164:10": {
+  "src": "f202a329ff",
+  "en": "...I've still lost {c23.k29}."
+ },
+ "s164:11": {
+  "src": "15e58548d7",
+  "en": "What about him...?"
+ },
+ "s164:12": {
+  "src": "b72769a7e0",
+  "en": "{c23.k30}... She's my dear friend."
+ },
+ "s164:13": {
+  "src": "06a9b89b07",
+  "en": "{c23.k31}... vanished... and isn't anywhere anymore?"
+ },
+ "s164:14": {
+  "src": "29376af671",
+  "en": "I left him behind..."
+ },
+ "s164:15": {
+  "src": "27fedc449e",
+  "en": "I'll go to that world. To save the ones who are dear to me."
+ },
+ "s164:16": {
+  "src": "c6bb530c09",
+  "en": "But I don't want to be that scared, ever again."
+ },
+ "s164:17": {
+  "src": "fe5167e421",
+  "en": "Where am I...? Where--?"
+ },
+ "s164:19": {
+  "src": "91adcb35e9",
+  "en": "{c21}! Hey, what's wrong?"
+ },
+ "s164:20": {
+  "src": "2c02e414ac",
+  "en": "Won't you get wet in the rain, standing there?"
+ },
+ "s164:21": {
+  "src": "495c616a4b",
+  "en": "Yeah... You're right."
+ },
+ "s164:22": {
+  "src": "bd421d3931",
+  "en": "I'm back in my own world."
+ },
+ "s164:23": {
+  "src": "3781274c21",
+  "en": "In a place that isn't {w46}, or {w48}... or the world where he is..."
+ },
+ "s164:25": {
+  "src": "daa380e4de",
+  "en": "Class has started. You'd better hurry, too!"
+ },
+ "s164:26": {
+  "src": "b7399af43a",
+  "en": "(The reverse scale... There's only one now.)"
+ },
+ "s164:27": {
+  "src": "6b672f787e",
+  "en": "I crossed time and space..."
+ },
+ "s164:28": {
+  "src": "8c09e066e8",
+  "en": "I'm in a different world..."
+ },
+ "s164:29": {
+  "src": "74a0723614",
+  "en": "I've crossed time and space all alone..."
+ },
+ "s164:30": {
+  "src": "714535554e",
+  "en": "I'm in a different place from there... in a different world."
+ },
+ "s164:31": {
+  "src": "dc8c3c0643",
+  "en": "All alone, I came to a different world..."
+ },
+ "s164:32": {
+  "src": "881f54d7df",
+  "en": "I never thought I'd get to see you."
+ },
+ "s164:33": {
+  "src": "8d98ec53a7",
+  "en": "You're better than I thought."
+ },
+ "s164:34": {
+  "src": "b87125cfc1",
+  "en": "So you're my counterpart."
+ },
+ "s164:35": {
+  "src": "8d98ec53a7",
+  "en": "You're better than I thought."
+ },
+ "s164:36": {
+  "src": "881f54d7df",
+  "en": "I never thought I'd get to see you."
+ },
+ "s164:37": {
+  "src": "6a0bbf90b0",
+  "en": "{c23.k21}-- Live."
+ },
+ "s164:38": {
+  "src": "20a04a2db7",
+  "en": "You're so cute, my princess."
+ },
+ "s164:39": {
+  "src": "98d8cdbfab",
+  "en": "Won't you lend us your strength?"
+ },
+ "s164:40": {
+  "src": "b87125cfc1",
+  "en": "So you're my counterpart."
+ },
+ "s164:41": {
+  "src": "98d8cdbfab",
+  "en": "Won't you lend us your strength?"
+ },
+ "s164:42": {
+  "src": "20a04a2db7",
+  "en": "You're so cute, my princess."
+ },
+ "s164:43": {
+  "src": "6a0bbf90b0",
+  "en": "{c23.k21}-- Live."
+ },
+ "s164:44": {
+  "src": "3c64e00dc6",
+  "en": "I'll protect you, {c23.k21}."
+ },
+ "s164:45": {
+  "src": "5f5324f59f",
+  "en": "It's okay, it's okay. It'll all work out."
+ },
+ "s164:46": {
+  "src": "b87125cfc1",
+  "en": "So you're my counterpart."
+ },
+ "s164:47": {
+  "src": "5f5324f59f",
+  "en": "It's okay, it's okay. It'll all work out."
+ },
+ "s164:48": {
+  "src": "3c64e00dc6",
+  "en": "I'll protect you, {c23.k21}."
+ },
+ "s164:49": {
+  "src": "6a0bbf90b0",
+  "en": "{c23.k21}-- Live."
+ },
+ "s164:50": {
+  "src": "f96f0e3aa9",
+  "en": "{c23.k21}... You are far too pure."
+ },
+ "s164:51": {
+  "src": "1e03542839",
+  "en": "You will be able to see it. The flow of the wind."
+ },
+ "s164:52": {
+  "src": "b87125cfc1",
+  "en": "So you're my counterpart."
+ },
+ "s164:53": {
+  "src": "1e03542839",
+  "en": "You will be able to see it. The flow of the wind."
+ },
+ "s164:54": {
+  "src": "ff6dabeb97",
+  "en": "{w479}... You are far too pure."
+ },
+ "s164:55": {
+  "src": "6a0bbf90b0",
+  "en": "{c23.k21}-- Live."
+ },
+ "s164:56": {
+  "src": "0cfadd1527",
+  "en": "So you're my counterpart."
+ },
+ "s164:57": {
+  "src": "6a0bbf90b0",
+  "en": "{c23.k21}-- Live."
+ },
+ "s164:58": {
+  "src": "6a0bbf90b0",
+  "en": "{c23.k21}-- Live."
+ },
+ "s164:59": {
+  "src": "0cfadd1527",
+  "en": "So you're my counterpart."
+ },
+ "s164:60": {
+  "src": "5d11889553",
+  "en": "I ran away across time and space, all by myself."
+ },
+ "s164:61": {
+  "src": "d75950ca75",
+  "en": "Everyone got hurt in that world, every one of them... and I..."
+ },
+ "s164:62": {
+  "src": "db3d7c0641",
+  "en": "I'm the only one who came back, to the school as it was before I went to that world."
+ },
+ "s164:63": {
+  "src": "5812e692f2",
+  "en": "...I've come back to the very beginning!"
+ },
+ "s164:64": {
+  "src": "cc47f5a117",
+  "en": "--...The beginning...?"
+ },
+ "s164:65": {
+  "src": "4191c9dcc5",
+  "en": "The reverse scale here, at my throat."
+ },
+ "s164:66": {
+  "src": "01d1ef5007",
+  "en": "A dragon's scale has the power to cross time and space."
+ },
+ "s164:67": {
+  "src": "92100015fe",
+  "en": "With the reverse scale, {c23.k21} can fly through time and space."
+ },
+ "s164:68": {
+  "src": "ca4f52baeb",
+  "en": "The power of the reverse scale crosses time and space. I came here with this reverse scale."
+ },
+ "s164:69": {
+  "src": "db123cae9c",
+  "en": "Then could I cross time and space one more time?"
+ },
+ "s164:70": {
+  "src": "1f0fbfba1b",
+  "en": "If I could... go to that world once more--"
+ },
+ "s164:71": {
+  "src": "fce709c1fa",
+  "en": "Unlike the first time I crossed time and space, I have the strength to fight with a sword."
+ },
+ "s164:72": {
+  "src": "479076b23a",
+  "en": "If I-- can cross time and space..."
+ },
+ "s164:73": {
+  "src": "d5ec97c26b",
+  "en": "As I am now, I can save everyone."
+ },
+ "s164:74": {
+  "src": "7c2ca71a14",
+  "en": "I'm sure I can save him."
+ },
+ "s164:75": {
+  "src": "43d4eddcdb",
+  "en": "Please, {w226}. Let me cross time and space--!!"
+ },
+ "s164:76": {
+  "src": "98d1130a85",
+  "en": "It's no good? I can't cross time and space?!"
+ },
+ "s164:77": {
+  "src": "972f7025db",
+  "en": "No, I can't give up! I--!"
+ },
+ "s164:78": {
+  "src": "e12d7642d7",
+  "en": "I will cross time and space!"
+ },
+ "s164:79": {
+  "src": "049caf5bb5",
+  "en": "This is..."
+ },
+ "s164:80": {
+  "src": "37e4a8987d",
+  "en": "Is this-- the gap between the ages...?"
+ },
+ "s164:81": {
+  "src": "b3f23524a3",
+  "en": "Aaaah! Ngh, this is nothing...!"
+ },
+ "s164:82": {
+  "src": "682c33383f",
+  "en": "I won't be swept away! The place I'm going to is..."
+ },
+ "s164:83": {
+  "src": "8d114b62a6",
+  "en": "where he is!!"
+ },
+ "s164:84": {
+  "src": "ee60e37025",
+  "en": "This is as far as you can play in the trial version."
+ },
+ "s164:85": {
+  "src": "9efd5b6737",
+  "en": "Please enjoy the rest in the full version."
+ },
+ "s164:86": {
+  "src": "79536ad5eb",
+  "en": "Save data from the trial version can also be used in the full version."
+ },
+ "s164:87": {
+  "src": "890e112047",
+  "en": "It's not a place where I should be. Even if I went, I'd only get in the way."
+ },
+ "s164:88": {
+  "src": "9345267063",
+  "en": "I'm sure it's better if I don't go."
+ },
+ "s164:89": {
+  "src": "4bdfb74123",
+  "en": "That world must have been something like a bad dream--"
+ },
+ "s164:90": {
+  "src": "01b4becc32",
+  "en": "I'll forget it."
+ },
+ "s164:91": {
+  "src": "179e1bc632",
+  "en": "--Goodbye, to the other world where I spent my days."
+ }
+}

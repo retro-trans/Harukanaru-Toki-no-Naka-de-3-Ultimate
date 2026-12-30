@@ -1,0 +1,5795 @@
+{
+ "s008:28": {
+  "src": "3ab865fb9e",
+  "en": "Student A"
+ },
+ "s008:31": {
+  "src": "3ab865fb9e",
+  "en": "Student A"
+ },
+ "s008:44": {
+  "src": "48b3d26aa3",
+  "en": "Student B"
+ },
+ "s022:11": {
+  "src": "bdec4a796b",
+  "en": "Punk"
+ },
+ "s022:14": {
+  "src": "bdec4a796b",
+  "en": "Punk"
+ },
+ "s022:18": {
+  "src": "bdec4a796b",
+  "en": "Punk"
+ },
+ "s022:23": {
+  "src": "bdec4a796b",
+  "en": "Punk"
+ },
+ "s027:9": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s027:11": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s027:13": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s027:15": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s027:21": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s027:33": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s027:35": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s027:38": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s027:40": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s027:42": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s027:46": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s027:49": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s029:55": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s029:58": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s029:64": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:7": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:13": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:17": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:21": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:26": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:29": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:33": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:41": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:44": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:54": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:57": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:63": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:65": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:68": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:76": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:78": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:80": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:84": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:88": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:93": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:100": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s030:103": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s035:17": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s050:19": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:23": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:27": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:33": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:42": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:45": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:50": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:54": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:59": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:64": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:74": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:77": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:85": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:89": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:99": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:105": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:112": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:121": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:124": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:132": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:140": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:152": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:162": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:165": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s050:170": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s052:15": {
+  "src": "00f0a6f317",
+  "en": "Fugitive A"
+ },
+ "s052:19": {
+  "src": "28e9693976",
+  "en": "Fugitive B"
+ },
+ "s052:22": {
+  "src": "00f0a6f317",
+  "en": "Fugitive A"
+ },
+ "s052:26": {
+  "src": "28e9693976",
+  "en": "Fugitive B"
+ },
+ "s052:35": {
+  "src": "00f0a6f317",
+  "en": "Fugitive A"
+ },
+ "s052:38": {
+  "src": "00f0a6f317",
+  "en": "Fugitive A"
+ },
+ "s055:39": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s055:41": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s055:43": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s055:46": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s060:14": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s060:16": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s068:25": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s068:36": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s068:43": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s068:45": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s068:48": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s068:51": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s068:58": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s068:63": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s068:234": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s069:13": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s069:15": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s069:23": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s069:26": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s069:31": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:34": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:38": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:44": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:48": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:52": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:55": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:61": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:69": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:72": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:77": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s069:82": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s071:73": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s071:75": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s074:0": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:3": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:7": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:12": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:18": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:23": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:27": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:31": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:52": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s074:55": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:57": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s074:61": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:64": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:68": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:72": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:79": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s074:83": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s075:9": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s075:13": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s075:32": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s075:44": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s075:56": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s076:0": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s076:4": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s076:9": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s076:14": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s076:21": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s076:27": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s076:30": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s076:34": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s076:38": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s078:11": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s078:14": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s078:32": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s081:58": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s081:63": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s081:67": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s081:84": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s081:87": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s081:93": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s081:97": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s081:101": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s093:39": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s093:42": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s093:44": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s093:46": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s093:48": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s093:50": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s093:52": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s107:13": {
+  "src": "f34c42bd8f",
+  "en": "Navy Man"
+ },
+ "s107:20": {
+  "src": "f34c42bd8f",
+  "en": "Navy Man"
+ },
+ "s107:24": {
+  "src": "f34c42bd8f",
+  "en": "Navy Man"
+ },
+ "s107:37": {
+  "src": "f34c42bd8f",
+  "en": "Navy Man"
+ },
+ "s107:42": {
+  "src": "f34c42bd8f",
+  "en": "Navy Man"
+ },
+ "s107:47": {
+  "src": "f34c42bd8f",
+  "en": "Navy Man"
+ },
+ "s111:86": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:89": {
+  "src": "cca72ef943",
+  "en": "Pirate B"
+ },
+ "s111:93": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:97": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:101": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:104": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:107": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:110": {
+  "src": "cca72ef943",
+  "en": "Pirate B"
+ },
+ "s111:115": {
+  "src": "cca72ef943",
+  "en": "Pirate B"
+ },
+ "s111:119": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:124": {
+  "src": "cca72ef943",
+  "en": "Pirate B"
+ },
+ "s111:127": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:132": {
+  "src": "cca72ef943",
+  "en": "Pirate B"
+ },
+ "s111:136": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:141": {
+  "src": "cca72ef943",
+  "en": "Pirate B"
+ },
+ "s111:145": {
+  "src": "cca72ef943",
+  "en": "Pirate B"
+ },
+ "s111:147": {
+  "src": "d67503f06a",
+  "en": "Pirate A"
+ },
+ "s111:149": {
+  "src": "cca72ef943",
+  "en": "Pirate B"
+ },
+ "s111:154": {
+  "src": "cca72ef943",
+  "en": "Pirate B"
+ },
+ "s112:30": {
+  "src": "6fa22f8367",
+  "en": "Visitor A"
+ },
+ "s112:32": {
+  "src": "453bd1a936",
+  "en": "Visitor B"
+ },
+ "s112:35": {
+  "src": "6fa22f8367",
+  "en": "Visitor A"
+ },
+ "s112:37": {
+  "src": "453bd1a936",
+  "en": "Visitor B"
+ },
+ "s112:40": {
+  "src": "6fa22f8367",
+  "en": "Visitor A"
+ },
+ "s112:43": {
+  "src": "453bd1a936",
+  "en": "Visitor B"
+ },
+ "s112:45": {
+  "src": "6fa22f8367",
+  "en": "Visitor A"
+ },
+ "s112:47": {
+  "src": "453bd1a936",
+  "en": "Visitor B"
+ },
+ "s113:3": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s113:11": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s113:13": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s113:15": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s113:17": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s113:32": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s113:36": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s113:39": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s113:44": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s113:46": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s118:79": {
+  "src": "a42f8de80e",
+  "en": "Bandit",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s118:88": {
+  "src": "a42f8de80e",
+  "en": "Bandit",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s118:101": {
+  "src": "a42f8de80e",
+  "en": "Bandit",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s121:84": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s121:87": {
+  "src": "00f0a6f317",
+  "en": "Fugitive A"
+ },
+ "s121:89": {
+  "src": "28e9693976",
+  "en": "Fugitive B"
+ },
+ "s121:93": {
+  "src": "00f0a6f317",
+  "en": "Fugitive A"
+ },
+ "s121:95": {
+  "src": "28e9693976",
+  "en": "Fugitive B"
+ },
+ "s121:101": {
+  "src": "dcf7482cfc",
+  "en": "Fugitives"
+ },
+ "s124:33": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s124:36": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s124:45": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s124:51": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s124:53": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s124:56": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s124:59": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s126:94": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s126:101": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s126:103": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s126:108": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s126:111": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s126:117": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s126:122": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s126:126": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s126:130": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s129:51": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s129:54": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s129:56": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s129:58": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s129:65": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s129:69": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s129:71": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s129:74": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s129:77": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s129:89": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s129:92": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s131:20": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s133:42": {
+  "src": "af7648cec3",
+  "en": "Young Yuzuru"
+ },
+ "s133:45": {
+  "src": "af7648cec3",
+  "en": "Young Yuzuru"
+ },
+ "s133:48": {
+  "src": "af7648cec3",
+  "en": "Young Yuzuru"
+ },
+ "s133:52": {
+  "src": "af7648cec3",
+  "en": "Young Yuzuru"
+ },
+ "s137:45": {
+  "src": "ef98ea49ba",
+  "en": "Heike Soldier"
+ },
+ "s137:52": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s141:53": {
+  "src": "ef98ea49ba",
+  "en": "Heike Soldier"
+ },
+ "s141:57": {
+  "src": "ef98ea49ba",
+  "en": "Heike Soldier"
+ },
+ "s142:3": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:6": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:9": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:13": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:18": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:28": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:32": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:37": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:40": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:43": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:46": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:49": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:53": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s142:58": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s148:7": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s148:10": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s148:13": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s148:16": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s148:20": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s148:22": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s148:24": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s148:26": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s148:31": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s148:33": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s148:35": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s148:42": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s148:45": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s149:7": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:11": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:15": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:19": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:26": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:31": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:36": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:45": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:49": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:53": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:57": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:63": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s149:67": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s156:7": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s156:10": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s156:12": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s156:15": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s156:18": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s156:21": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s156:24": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s156:27": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s159:7": {
+  "src": "c3dbb4af08",
+  "en": "Onryou"
+ },
+ "s159:11": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s164:18": {
+  "src": "1348266fcb",
+  "en": "Classmate A"
+ },
+ "s164:24": {
+  "src": "1348266fcb",
+  "en": "Classmate A"
+ },
+ "s172:51": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s172:54": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s172:57": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s172:66": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s183:2": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s183:8": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s183:13": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s183:19": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s183:25": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s183:33": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s183:38": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s183:43": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s183:46": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s183:57": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s191:4": {
+  "src": "318f81171f",
+  "en": "Attendant A"
+ },
+ "s191:6": {
+  "src": "d1e5cd8677",
+  "en": "Attendant B"
+ },
+ "s191:12": {
+  "src": "318f81171f",
+  "en": "Attendant A"
+ },
+ "s191:14": {
+  "src": "d1e5cd8677",
+  "en": "Attendant B"
+ },
+ "s191:17": {
+  "src": "318f81171f",
+  "en": "Attendant A"
+ },
+ "s191:21": {
+  "src": "318f81171f",
+  "en": "Attendant A"
+ },
+ "s191:24": {
+  "src": "d1e5cd8677",
+  "en": "Attendant B"
+ },
+ "s191:27": {
+  "src": "318f81171f",
+  "en": "Attendant A"
+ },
+ "s194:2": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s194:8": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s194:13": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s194:19": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s194:25": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s194:33": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s194:38": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s194:43": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s194:46": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s194:57": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:2": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:8": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:13": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:19": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:25": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:33": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:38": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:43": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:46": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s203:57": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s204:34": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s204:39": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s204:41": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s204:46": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s204:49": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s204:54": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s204:56": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s204:61": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s212:5": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s212:9": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s212:14": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s212:19": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s213:50": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s216:30": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s216:34": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s216:39": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s216:42": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s216:55": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s216:60": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s216:67": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s217:50": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s217:52": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s221:365": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:372": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:378": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:382": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:385": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:389": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:393": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:401": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:473": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:478": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:482": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s221:487": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s223:6": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s223:10": {
+  "src": "a6e6883ec3",
+  "en": "Genji Soldier"
+ },
+ "s223:42": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s224:11": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s224:15": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s224:22": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s224:26": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s224:30": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s224:36": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s224:42": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s224:45": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s225:68": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s227:30": {
+  "src": "43f934316e",
+  "en": "Sailor"
+ },
+ "s227:115": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:118": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:123": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:127": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:129": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:133": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:135": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:145": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s227:155": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:157": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:160": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:163": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:165": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:170": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:173": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:184": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:186": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:192": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:195": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:198": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:206": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:208": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:230": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:234": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:236": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:239": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:241": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:244": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:249": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:251": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:255": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:258": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:265": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:267": {
+  "src": "b946df810d",
+  "en": "Young Man B"
+ },
+ "s227:269": {
+  "src": "b0afa6853d",
+  "en": "Young Man A"
+ },
+ "s227:282": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s229:33": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s234:77": {
+  "src": "43f934316e",
+  "en": "Sailor"
+ },
+ "s242:5": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:10": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:35": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:38": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:43": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:47": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:52": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:59": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:65": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:70": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:74": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:78": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:81": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:87": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:92": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:98": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s242:102": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:7": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:10": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:13": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:19": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:23": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:26": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:29": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:35": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:38": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:42": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:65": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:78": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:112": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:114": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:116": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:119": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:129": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:133": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s244:169": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s245:48": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s245:50": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s245:60": {
+  "src": "ee2771e82d",
+  "en": "Soldier C"
+ },
+ "s245:79": {
+  "src": "ee2771e82d",
+  "en": "Soldier C"
+ },
+ "s245:89": {
+  "src": "ee2771e82d",
+  "en": "Soldier C"
+ },
+ "s255:190": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s258:35": {
+  "src": "b2a1a2d8c7",
+  "en": "Puppy"
+ },
+ "s258:46": {
+  "src": "b2a1a2d8c7",
+  "en": "Puppy"
+ },
+ "s258:51": {
+  "src": "b2a1a2d8c7",
+  "en": "Puppy"
+ },
+ "s260:27": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s260:66": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:70": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:74": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:78": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:82": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:86": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:97": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:100": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:149": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:152": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:157": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:161": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:186": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:189": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:197": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:205": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:210": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:217": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:222": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:226": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s260:230": {
+  "src": "3e91b38533",
+  "en": "Shopkeeper"
+ },
+ "s261:95": {
+  "src": "d2c9e6d3d3",
+  "en": "Oushuu Warrior A"
+ },
+ "s261:126": {
+  "src": "d2c9e6d3d3",
+  "en": "Oushuu Warrior A"
+ },
+ "s261:143": {
+  "src": "d2c9e6d3d3",
+  "en": "Oushuu Warrior A"
+ },
+ "s261:178": {
+  "src": "63ae1b1ca4",
+  "en": "Oushuu Warrior B"
+ },
+ "s261:195": {
+  "src": "63ae1b1ca4",
+  "en": "Oushuu Warrior B"
+ },
+ "s261:216": {
+  "src": "5bcb85d3d4",
+  "en": "Monk A"
+ },
+ "s261:219": {
+  "src": "5bcb85d3d4",
+  "en": "Monk A"
+ },
+ "s261:223": {
+  "src": "5bcb85d3d4",
+  "en": "Monk A"
+ },
+ "s261:230": {
+  "src": "6ecb0ce4ba",
+  "en": "Monk B"
+ },
+ "s262:16": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s266:25": {
+  "src": "13b47eef77",
+  "en": "Oushuu Warrior A",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s266:28": {
+  "src": "410b157b7f",
+  "en": "Oushuu Warrior B",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s269:5": {
+  "src": "e31d4e4e9e",
+  "en": "Oushuu Warrior A",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s269:7": {
+  "src": "a2fcbe187c",
+  "en": "Oushuu Warrior B",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s269:19": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s269:22": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s269:121": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s269:124": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s269:160": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s275:63": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s275:65": {
+  "src": "5120df7fab",
+  "en": "Gouzanze Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s275:69": {
+  "src": "5120df7fab",
+  "en": "Gouzanze Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s275:74": {
+  "src": "5120df7fab",
+  "en": "Gouzanze Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s275:80": {
+  "src": "5120df7fab",
+  "en": "Gouzanze Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s276:7": {
+  "src": "65bfc9b373",
+  "en": "Young Man"
+ },
+ "s276:21": {
+  "src": "65bfc9b373",
+  "en": "Young Man"
+ },
+ "s276:25": {
+  "src": "65bfc9b373",
+  "en": "Young Man"
+ },
+ "s276:31": {
+  "src": "65bfc9b373",
+  "en": "Young Man"
+ },
+ "s276:38": {
+  "src": "65bfc9b373",
+  "en": "Young Man"
+ },
+ "s276:44": {
+  "src": "65bfc9b373",
+  "en": "Young Man"
+ },
+ "s276:48": {
+  "src": "65bfc9b373",
+  "en": "Young Man"
+ },
+ "s276:51": {
+  "src": "65bfc9b373",
+  "en": "Young Man"
+ },
+ "s276:70": {
+  "src": "65bfc9b373",
+  "en": "Young Man"
+ },
+ "s276:73": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s276:75": {
+  "src": "f4aed94644",
+  "en": "Gundari Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s276:79": {
+  "src": "f4aed94644",
+  "en": "Gundari Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s276:84": {
+  "src": "f4aed94644",
+  "en": "Gundari Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s276:89": {
+  "src": "f4aed94644",
+  "en": "Gundari Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s277:70": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s277:72": {
+  "src": "e4bca33a28",
+  "en": "Daiitoku Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s277:76": {
+  "src": "e4bca33a28",
+  "en": "Daiitoku Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s277:81": {
+  "src": "e4bca33a28",
+  "en": "Daiitoku Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s277:86": {
+  "src": "e4bca33a28",
+  "en": "Daiitoku Myouou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s278:51": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s278:53": {
+  "src": "d6c13206f5",
+  "en": "Kongou Yasha",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s278:57": {
+  "src": "d6c13206f5",
+  "en": "Kongou Yasha",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s278:62": {
+  "src": "d6c13206f5",
+  "en": "Kongou Yasha",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s278:67": {
+  "src": "d6c13206f5",
+  "en": "Kongou Yasha",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s286:5": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s286:7": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s286:11": {
+  "src": "64241be1df",
+  "en": "Heike Warrior C"
+ },
+ "s286:13": {
+  "src": "d9080de38f",
+  "en": "Heike Warrior D"
+ },
+ "s288:3": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s288:7": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s288:9": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s288:11": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s288:50": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s288:52": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s288:55": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s288:58": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s289:0": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s289:22": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s294:80": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s294:84": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s294:88": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s294:94": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s294:98": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s296:1": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s296:6": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s296:11": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s296:16": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s296:22": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s296:29": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s296:36": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s296:45": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s298:28": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s298:32": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s298:36": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s298:38": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s298:40": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s298:42": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s298:44": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s298:47": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s298:52": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s298:56": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s298:60": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s298:66": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s298:71": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s299:9": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s299:25": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s299:30": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s299:36": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s299:46": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s299:51": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s301:28": {
+  "src": "3ab865fb9e",
+  "en": "Student A"
+ },
+ "s301:31": {
+  "src": "48b3d26aa3",
+  "en": "Student B"
+ },
+ "s301:35": {
+  "src": "3ab865fb9e",
+  "en": "Student A"
+ },
+ "s301:51": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s304:57": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s308:43": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:45": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:58": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:62": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:76": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:80": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:84": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:100": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:103": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:109": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:112": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s308:115": {
+  "src": "c2685d4029",
+  "en": "Old Man"
+ },
+ "s314:0": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s321:2": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s321:6": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s321:16": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s321:21": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s321:23": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s321:29": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s321:33": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s321:39": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s325:5": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s325:9": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s325:12": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s325:15": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s325:19": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s325:22": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s325:25": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s325:30": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s326:33": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s326:37": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s326:40": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s326:44": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s326:48": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s326:54": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s326:66": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s335:4": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s335:12": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s335:17": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s335:20": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s335:22": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s335:24": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:5": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:25": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:28": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:31": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:35": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:38": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:45": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:50": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:53": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s336:57": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s341:13": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s341:31": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s341:36": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s341:42": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s344:21": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s344:26": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s344:28": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s344:30": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s345:47": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s345:50": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s345:66": {
+  "src": "709cb0544a",
+  "en": "Tesso",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s345:69": {
+  "src": "709cb0544a",
+  "en": "Tesso",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s345:75": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s345:79": {
+  "src": "cb74e4d277",
+  "en": "Heike Warrior A"
+ },
+ "s345:81": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s345:83": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s345:88": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s345:92": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s345:95": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s346:63": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s346:68": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s348:37": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s348:42": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s348:51": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s348:58": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:6": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:8": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:12": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:16": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:20": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:22": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:30": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:33": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:36": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:39": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:44": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s350:70": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s350:72": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s350:74": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s350:77": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s350:80": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s350:82": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s350:84": {
+  "src": "8d475fc79d",
+  "en": "Soldier A"
+ },
+ "s350:89": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s350:93": {
+  "src": "1f7408001f",
+  "en": "Soldier B"
+ },
+ "s352:6": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s352:11": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s352:15": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s352:22": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s352:26": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s352:29": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s354:18": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s356:7": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:10": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:16": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:19": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:23": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:26": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:29": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:34": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:37": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:42": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:49": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:56": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:60": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:64": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s356:67": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s357:11": {
+  "src": "e28ec8cf41",
+  "en": "Giant Onryou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s357:17": {
+  "src": "e28ec8cf41",
+  "en": "Giant Onryou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s357:32": {
+  "src": "e28ec8cf41",
+  "en": "Giant Onryou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s357:35": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s358:4": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s358:6": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s358:14": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s358:31": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s358:33": {
+  "src": "8ef69bfd7f",
+  "en": "Dakiniten",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s364:81": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s365:0": {
+  "src": "bae487a062",
+  "en": "Schoolgirl"
+ },
+ "s367:3": {
+  "src": "48c3ebada2",
+  "en": "Classmate"
+ },
+ "s367:63": {
+  "src": "3e5b741313",
+  "en": "Television"
+ },
+ "s367:84": {
+  "src": "3e5b741313",
+  "en": "Television"
+ },
+ "s367:104": {
+  "src": "48c3ebada2",
+  "en": "Classmate"
+ },
+ "s367:106": {
+  "src": "5f71d3f9d6",
+  "en": "Classmate B"
+ },
+ "s367:108": {
+  "src": "48c3ebada2",
+  "en": "Classmate"
+ },
+ "s410:32": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:35": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:41": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:44": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:59": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:61": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:64": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:67": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:79": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:86": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:91": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:94": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:99": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:120": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:129": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:136": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:141": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s410:145": {
+  "src": "49eaa8cad5",
+  "en": "Star Clan Woman",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s412:139": {
+  "src": "ccba2d1a68",
+  "en": "Warrior"
+ },
+ "s414:47": {
+  "src": "afd029cc4d",
+  "en": "Clerk"
+ },
+ "s414:50": {
+  "src": "afd029cc4d",
+  "en": "Clerk"
+ },
+ "s414:53": {
+  "src": "afd029cc4d",
+  "en": "Clerk"
+ },
+ "s414:95": {
+  "src": "4324a77ec6",
+  "en": "Recorded Guide"
+ },
+ "s435:21": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s435:25": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s435:29": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s435:37": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s435:40": {
+  "src": "82a9a7a0b1",
+  "en": "Taira no Kiyomori",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s435:45": {
+  "src": "82a9a7a0b1",
+  "en": "Taira no Kiyomori",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s435:48": {
+  "src": "82a9a7a0b1",
+  "en": "Taira no Kiyomori",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s435:51": {
+  "src": "82a9a7a0b1",
+  "en": "Taira no Kiyomori",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s473:0": {
+  "src": "5b70b0d3e3",
+  "en": "Youth"
+ },
+ "s473:4": {
+  "src": "5b70b0d3e3",
+  "en": "Youth"
+ },
+ "s473:8": {
+  "src": "5b70b0d3e3",
+  "en": "Youth"
+ },
+ "s473:13": {
+  "src": "a0c5fa2d9f",
+  "en": "Young Man"
+ },
+ "s473:16": {
+  "src": "5b70b0d3e3",
+  "en": "Youth"
+ },
+ "s473:23": {
+  "src": "5b70b0d3e3",
+  "en": "Youth"
+ },
+ "s473:25": {
+  "src": "a0c5fa2d9f",
+  "en": "Young Man"
+ },
+ "s473:31": {
+  "src": "5b70b0d3e3",
+  "en": "Youth"
+ },
+ "s473:33": {
+  "src": "a0c5fa2d9f",
+  "en": "Young Man"
+ },
+ "s488:59": {
+  "src": "49f5b73ac2",
+  "en": "Heike Warrior B"
+ },
+ "s488:98": {
+  "src": "e78254a293",
+  "en": "Heike Soldier A"
+ },
+ "s488:100": {
+  "src": "09e4246582",
+  "en": "Heike Soldier B"
+ },
+ "s488:109": {
+  "src": "e78254a293",
+  "en": "Heike Soldier A"
+ },
+ "s488:115": {
+  "src": "e78254a293",
+  "en": "Heike Soldier A"
+ },
+ "s494:6": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:11": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:14": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:18": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:23": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:27": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:31": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:34": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:37": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:40": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s494:43": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s495:1": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s495:8": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s495:20": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s497:3": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:5": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s497:8": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:17": {
+  "src": "3fd5c62964",
+  "en": "Vassal C"
+ },
+ "s497:19": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:45": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:52": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s497:64": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:69": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:71": {
+  "src": "3fd5c62964",
+  "en": "Vassal C"
+ },
+ "s497:74": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:95": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:100": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:107": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s497:110": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s509:132": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:55": {
+  "src": "3f05f17c4d",
+  "en": "Seiryuu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:59": {
+  "src": "9b39db6b59",
+  "en": "Suzaku",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:64": {
+  "src": "fe6ff739e2",
+  "en": "Byakko",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:70": {
+  "src": "c25c9f490c",
+  "en": "Genbu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:81": {
+  "src": "3f05f17c4d",
+  "en": "Seiryuu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:93": {
+  "src": "3f05f17c4d",
+  "en": "Seiryuu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:96": {
+  "src": "3f05f17c4d",
+  "en": "Seiryuu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:106": {
+  "src": "9b39db6b59",
+  "en": "Suzaku",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:118": {
+  "src": "9b39db6b59",
+  "en": "Suzaku",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:121": {
+  "src": "9b39db6b59",
+  "en": "Suzaku",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:131": {
+  "src": "fe6ff739e2",
+  "en": "Byakko",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:137": {
+  "src": "fe6ff739e2",
+  "en": "Byakko",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:143": {
+  "src": "fe6ff739e2",
+  "en": "Byakko",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:147": {
+  "src": "fe6ff739e2",
+  "en": "Byakko",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:157": {
+  "src": "c25c9f490c",
+  "en": "Genbu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:168": {
+  "src": "c25c9f490c",
+  "en": "Genbu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:171": {
+  "src": "c25c9f490c",
+  "en": "Genbu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:174": {
+  "src": "c25c9f490c",
+  "en": "Genbu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:176": {
+  "src": "fe6ff739e2",
+  "en": "Byakko",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:178": {
+  "src": "9b39db6b59",
+  "en": "Suzaku",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:180": {
+  "src": "3f05f17c4d",
+  "en": "Seiryuu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:183": {
+  "src": "3f05f17c4d",
+  "en": "Seiryuu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:217": {
+  "src": "3f05f17c4d",
+  "en": "Seiryuu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:219": {
+  "src": "9b39db6b59",
+  "en": "Suzaku",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:221": {
+  "src": "fe6ff739e2",
+  "en": "Byakko",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s524:223": {
+  "src": "c25c9f490c",
+  "en": "Genbu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s531:8": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s531:13": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s531:17": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s531:21": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s531:35": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s532:12": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s532:14": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s532:77": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s533:16": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s533:20": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s533:25": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s533:28": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s533:42": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s533:47": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s533:54": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s534:51": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s534:53": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s535:136": {
+  "src": "f7c72f764a",
+  "en": "Hakuryuu?"
+ },
+ "s535:145": {
+  "src": "73ac48be4d",
+  "en": "Human Hakuryuu"
+ },
+ "s535:147": {
+  "src": "73ac48be4d",
+  "en": "Human Hakuryuu"
+ },
+ "s537:89": {
+  "src": "1348266fcb",
+  "en": "Classmate A"
+ },
+ "s537:91": {
+  "src": "5f71d3f9d6",
+  "en": "Classmate B"
+ },
+ "s537:95": {
+  "src": "1348266fcb",
+  "en": "Classmate A"
+ },
+ "s537:97": {
+  "src": "5f71d3f9d6",
+  "en": "Classmate B"
+ },
+ "s537:100": {
+  "src": "1348266fcb",
+  "en": "Classmate A"
+ },
+ "s537:102": {
+  "src": "5f71d3f9d6",
+  "en": "Classmate B"
+ },
+ "s537:105": {
+  "src": "1348266fcb",
+  "en": "Classmate A"
+ },
+ "s537:108": {
+  "src": "1348266fcb",
+  "en": "Classmate A"
+ },
+ "s537:110": {
+  "src": "5f71d3f9d6",
+  "en": "Classmate B"
+ },
+ "s537:113": {
+  "src": "1348266fcb",
+  "en": "Classmate A"
+ },
+ "s537:117": {
+  "src": "1348266fcb",
+  "en": "Classmate A"
+ },
+ "s537:121": {
+  "src": "5f71d3f9d6",
+  "en": "Classmate B"
+ },
+ "s537:123": {
+  "src": "5f71d3f9d6",
+  "en": "Classmate B"
+ },
+ "s537:237": {
+  "src": "84cffbb6f7",
+  "en": "Lady Customer A"
+ },
+ "s537:246": {
+  "src": "84cffbb6f7",
+  "en": "Lady Customer A"
+ },
+ "s537:250": {
+  "src": "a17c81a3c1",
+  "en": "Male Customer"
+ },
+ "s562:21": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s562:24": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s562:26": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s562:28": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s562:32": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s562:36": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s562:68": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s562:72": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s562:78": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s562:96": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s562:98": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s568:51": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s568:56": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s568:59": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s568:104": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s568:106": {
+  "src": "b5832ef6f9",
+  "en": "Vassal B"
+ },
+ "s568:123": {
+  "src": "3fd5c62964",
+  "en": "Vassal C"
+ },
+ "s569:104": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s569:107": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s569:114": {
+  "src": "339e2a69a0",
+  "en": "Vassal A"
+ },
+ "s571:18": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s571:21": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s571:24": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s581:216": {
+  "src": "b910aded85",
+  "en": "Vassal"
+ },
+ "s582:38": {
+  "src": "b910aded85",
+  "en": "Vassal"
+ },
+ "s582:40": {
+  "src": "b910aded85",
+  "en": "Vassal"
+ },
+ "s582:48": {
+  "src": "b910aded85",
+  "en": "Vassal"
+ },
+ "s582:55": {
+  "src": "b910aded85",
+  "en": "Vassal"
+ },
+ "s582:71": {
+  "src": "b910aded85",
+  "en": "Vassal"
+ },
+ "s582:78": {
+  "src": "b910aded85",
+  "en": "Vassal"
+ },
+ "s582:103": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s582:105": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:107": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:111": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:116": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:120": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:124": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:126": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:128": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:130": {
+  "src": "71fa8d8f3d",
+  "en": "Ruffian B"
+ },
+ "s582:133": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:136": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s582:142": {
+  "src": "fc8e3b9f70",
+  "en": "Ruffian"
+ },
+ "s595:0": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:5": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:9": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:14": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:18": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:25": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:30": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:34": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:41": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:46": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:48": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s595:52": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s605:107": {
+  "src": "e28ec8cf41",
+  "en": "Giant Onryou",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s606:27": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s606:30": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s626:312": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s626:315": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s627:130": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s627:133": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s629:5": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s629:7": {
+  "src": "d2c9e6d3d3",
+  "en": "Oushuu Warrior A"
+ },
+ "s629:9": {
+  "src": "63ae1b1ca4",
+  "en": "Oushuu Warrior B"
+ },
+ "s629:12": {
+  "src": "e30036c6e6",
+  "en": "Oushuu Warrior B"
+ },
+ "s629:18": {
+  "src": "d2c9e6d3d3",
+  "en": "Oushuu Warrior A"
+ },
+ "s629:21": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s629:25": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s629:28": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s630:5": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s630:9": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s630:17": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:20": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:24": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:31": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:33": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:37": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:42": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:45": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:49": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:55": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:61": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:70": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:76": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:79": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:83": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:86": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:90": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:95": {
+  "src": "1a8f5ef53f",
+  "en": "Shirogane?"
+ },
+ "s630:111": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s630:114": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s630:118": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:24": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:27": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:29": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:33": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:36": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:39": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:42": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:48": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:55": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:57": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:61": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:63": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:66": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:68": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:72": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:77": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:81": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:85": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:88": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s631:92": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s633:45": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s634:4": {
+  "src": "469689d91e",
+  "en": "Oushuu Soldier"
+ },
+ "s634:143": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s634:146": {
+  "src": "b7488b6cb7",
+  "en": "???"
+ },
+ "s635:49": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:54": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:61": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:65": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:70": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:74": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:92": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:99": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:104": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:109": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:112": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:117": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s635:123": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s637:83": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s643:104": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s643:113": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s643:117": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s643:121": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s643:127": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s643:135": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:0": {
+  "src": "a5686da371",
+  "en": "Everyone"
+ },
+ "s646:43": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:47": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:51": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:55": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:59": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:62": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:65": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:70": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:88": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:92": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s646:102": {
+  "src": "a117e0425d",
+  "en": "Taira no Shigehira",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s648:19": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s648:28": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s648:35": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s653:49": {
+  "src": "52cd09b06d",
+  "en": "Genji Warrior A"
+ },
+ "s653:51": {
+  "src": "e3a91a1814",
+  "en": "Genji Warrior B"
+ },
+ "s653:108": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s653:111": {
+  "src": "67b518854a",
+  "en": "Kaeri Naifu",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s654:38": {
+  "src": "8590e8f2f8",
+  "en": "Awa Navy Man"
+ },
+ "s654:41": {
+  "src": "8590e8f2f8",
+  "en": "Awa Navy Man"
+ },
+ "s654:47": {
+  "src": "8590e8f2f8",
+  "en": "Awa Navy Man"
+ },
+ "s654:52": {
+  "src": "8590e8f2f8",
+  "en": "Awa Navy Man"
+ },
+ "s654:58": {
+  "src": "8590e8f2f8",
+  "en": "Awa Navy Man"
+ },
+ "s658:28": {
+  "src": "13e2e7503f",
+  "en": "Messenger"
+ },
+ "s660:124": {
+  "src": "542af5341c",
+  "en": "Awa Navy Man A"
+ },
+ "s660:129": {
+  "src": "542af5341c",
+  "en": "Awa Navy Man A"
+ },
+ "s660:133": {
+  "src": "542af5341c",
+  "en": "Awa Navy Man A"
+ },
+ "s660:138": {
+  "src": "542af5341c",
+  "en": "Awa Navy Man A"
+ },
+ "s660:141": {
+  "src": "542af5341c",
+  "en": "Awa Navy Man A"
+ },
+ "s660:145": {
+  "src": "542af5341c",
+  "en": "Awa Navy Man A"
+ },
+ "s660:147": {
+  "src": "42b340cea7",
+  "en": "Awa Navy Man B"
+ },
+ "s660:152": {
+  "src": "42b340cea7",
+  "en": "Awa Navy Man B"
+ },
+ "s660:159": {
+  "src": "542af5341c",
+  "en": "Awa Navy Man A"
+ },
+ "s660:162": {
+  "src": "542af5341c",
+  "en": "Awa Navy Man A"
+ },
+ "s660:165": {
+  "src": "42b340cea7",
+  "en": "Awa Navy Man B"
+ },
+ "s660:167": {
+  "src": "542af5341c",
+  "en": "Awa Navy Man A"
+ },
+ "s667:63": {
+  "src": "5b8dbb2c76",
+  "en": "Navy Man A"
+ },
+ "s667:65": {
+  "src": "e66784c947",
+  "en": "Navy Man B"
+ },
+ "s667:105": {
+  "src": "5b8dbb2c76",
+  "en": "Navy Man A"
+ },
+ "s667:108": {
+  "src": "e66784c947",
+  "en": "Navy Man B"
+ },
+ "s667:117": {
+  "src": "5b8dbb2c76",
+  "en": "Navy Man A"
+ },
+ "s669:35": {
+  "src": "c1b66eb5d8",
+  "en": "Navy Men"
+ },
+ "s672:139": {
+  "src": "8ac77158e4",
+  "en": "Navy Man A"
+ },
+ "s672:141": {
+  "src": "8dfe6c8b84",
+  "en": "Navy Man B"
+ },
+ "s672:154": {
+  "src": "4adb608c8f",
+  "en": "Navy Man C"
+ },
+ "s676:158": {
+  "src": "bae487a062",
+  "en": "Schoolgirl"
+ },
+ "s676:161": {
+  "src": "bae487a062",
+  "en": "Schoolgirl"
+ },
+ "s678:90": {
+  "src": "a23d43cd85",
+  "en": "Navy Men"
+ },
+ "s758:44": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:49": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:54": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:56": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:62": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:66": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:86": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:94": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:96": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:101": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:104": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s758:109": {
+  "src": "34bce33011",
+  "en": "Dakiniten"
+ },
+ "s899:66": {
+  "src": "0b1db5ac2a",
+  "en": "Musashibou Benkei",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s899:69": {
+  "src": "0b1db5ac2a",
+  "en": "Musashibou Benkei",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s899:77": {
+  "src": "c3bd455041",
+  "en": "Masaomi",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s899:80": {
+  "src": "d26cd2ae82",
+  "en": "Yoritomo",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s899:83": {
+  "src": "7a549a2f89",
+  "en": "Shirabyoushi",
+  "drop": [
+   "{c11}"
+  ]
+ },
+ "s899:86": {
+  "src": "4f12197ad0",
+  "en": "Monk",
+  "drop": [
+   "{c11}"
+  ]
+ }
+}

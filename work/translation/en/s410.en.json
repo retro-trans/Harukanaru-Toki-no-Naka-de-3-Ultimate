@@ -1,0 +1,625 @@
+{
+ "s410:0": {
+  "src": "5e4c73f3b5",
+  "en": "It'd be a bother to visit so suddenly. We'd better not."
+ },
+ "s410:1": {
+  "src": "a55c7c74f2",
+  "en": "Let's go and see them."
+ },
+ "s410:2": {
+  "src": "af72b66c76",
+  "en": "I can't forgive this! We don't need to listen to someone like her!"
+ },
+ "s410:3": {
+  "src": "4f2908cf00",
+  "en": "That's impossible. {c23.k29} is different from the {w379} of old."
+ },
+ "s410:4": {
+  "src": "48cbba09fb",
+  "en": "So the people of {w46} hate the {w379} clan that much."
+ },
+ "s410:5": {
+  "src": "8883a2448e",
+  "en": "{c23.k29} would never do that. Please apologize."
+ },
+ "s410:6": {
+  "src": "721dbdbdaa",
+  "en": "The autumn leaves on the mountain are beautiful, aren't they?"
+ },
+ "s410:7": {
+  "src": "24c4756e94",
+  "en": "{w57} is famous for its autumn leaves, too."
+ },
+ "s410:8": {
+  "src": "0b35375b9c",
+  "en": "It has a different charm from when we visited the {w464} in the spring."
+ },
+ "s410:9": {
+  "src": "a5fc4835ae",
+  "en": "The {w464}... I wanted to ask them about the {w379} clan, but..."
+ },
+ "s410:10": {
+  "src": "30b412715a",
+  "en": "What should I do? Maybe we should visit them again."
+ },
+ "s410:11": {
+  "src": "d7fd6a36c5",
+  "en": "Is that all right, Senpai? You looked like you had something to ask them..."
+ },
+ "s410:12": {
+  "src": "b047fa1fde",
+  "en": "Yeah, sure."
+ },
+ "s410:13": {
+  "src": "14de22cf1f",
+  "en": "That sounds lovely, too."
+ },
+ "s410:14": {
+  "src": "5c60fca244",
+  "en": "Hmm... The {w464} are nobles, after all."
+ },
+ "s410:15": {
+  "src": "c9b26d76ad",
+  "en": "If we visit out of the blue, they might not see us."
+ },
+ "s410:16": {
+  "src": "d055c3b0a5",
+  "en": "I see... It was such a bother last time, too, with the letter of introduction and everything."
+ },
+ "s410:17": {
+  "src": "8f8930ebfe",
+  "en": "It is all right. The {w464} serve the {w479}."
+ },
+ "s410:18": {
+  "src": "745d69798a",
+  "en": "They will never turn you away, {c23.k21}."
+ },
+ "s410:19": {
+  "src": "e1fc7e8c3a",
+  "en": "If it's no good, we can just go home."
+ },
+ "s410:20": {
+  "src": "6a9d235cb6",
+  "en": "We've come this close, so let's go and see."
+ },
+ "s410:21": {
+  "src": "65bb809f83",
+  "en": "Yes, I am coming."
+ },
+ "s410:22": {
+  "src": "86450ab67f",
+  "en": "(...I'm a little nervous.)"
+ },
+ "s410:23": {
+  "src": "86864564a4",
+  "en": "(I hope that they don't turn us away...)"
+ },
+ "s410:24": {
+  "src": "fbbc44484d",
+  "en": "Oh! Well, well. If it is not the Lady {w479}, and everyone of the {w480}!"
+ },
+ "s410:25": {
+  "src": "64060ecd58",
+  "en": "I am so glad that you have come. Please come in."
+ },
+ "s410:26": {
+  "src": "8b62c3ddfd",
+  "en": "You remember us."
+ },
+ "s410:27": {
+  "src": "45c99efbb6",
+  "en": "But of course."
+ },
+ "s410:28": {
+  "src": "69d1308b8a",
+  "en": "My lady has told me to see that you want for nothing."
+ },
+ "s410:29": {
+  "src": "2c54da6007",
+  "en": "Now, please."
+ },
+ "s410:30": {
+  "src": "2dbf369b9c",
+  "en": "See? The {w464} always welcome {c23.k21}."
+ },
+ "s410:31": {
+  "src": "13e1b905f7",
+  "en": "It's just like you said, {c23.k31}."
+ },
+ "s410:33": {
+  "src": "f297ea822b",
+  "en": "Lady {w476}. You are most welcome here."
+ },
+ "s410:34": {
+  "src": "12dbb7ddf1",
+  "en": "Hello. I'm sorry for coming so suddenly."
+ },
+ "s410:36": {
+  "src": "7584fa5e90",
+  "en": "No, please do not trouble yourself about that."
+ },
+ "s410:37": {
+  "src": "1a4426dd62",
+  "en": "We always welcome a visit from the {w476}."
+ },
+ "s410:38": {
+  "src": "8eecbf2bed",
+  "en": "I am very happy that you have come."
+ },
+ "s410:39": {
+  "src": "959380b4e9",
+  "en": "And it seems that all eight... of the {w480}... have--"
+ },
+ "s410:40": {
+  "src": "c5c41d5d23",
+  "en": "Yes. Everyone's together right now."
+ },
+ "s410:42": {
+  "src": "c48b75b475",
+  "en": "O... O... Oh..."
+ },
+ "s410:43": {
+  "src": "7eba9c08aa",
+  "en": "\"Oh\"? Um... are you all right?"
+ },
+ "s410:45": {
+  "src": "e5faf8116d",
+  "en": "O... O... {w379}!! Lady {w479}, you are in danger!"
+ },
+ "s410:46": {
+  "src": "5940c8d21c",
+  "en": "There is one of the {w379} clan over there--"
+ },
+ "s410:47": {
+  "src": "5ab8798c38",
+  "en": "When you say {w379}... do you mean {c23.k29}?!"
+ },
+ "s410:48": {
+  "src": "99ce8db121",
+  "en": "How dare you say that to {c23.k29}--"
+ },
+ "s410:49": {
+  "src": "ed47126867",
+  "en": "{c23.k23}, please hold back."
+ },
+ "s410:50": {
+  "src": "29c9d9e05a",
+  "en": "But--"
+ },
+ "s410:51": {
+  "src": "9a959a544f",
+  "en": "{c23.k23}, it is fine. It is true that I am an {w379}."
+ },
+ "s410:52": {
+  "src": "0b4e665d1c",
+  "en": "{c23.k29}... With all due respect--"
+ },
+ "s410:53": {
+  "src": "d04598254c",
+  "en": "{c23.k23}. You do not seem able to talk calmly now."
+ },
+ "s410:54": {
+  "src": "7a1a694355",
+  "en": "This sounds like a bit of a pain. {c23.k23}, let's go outside for now."
+ },
+ "s410:55": {
+  "src": "ee8992ba92",
+  "en": "There's no point in getting in their way."
+ },
+ "s410:56": {
+  "src": "6a6427ab90",
+  "en": "{c23.k23}, will you do that?"
+ },
+ "s410:57": {
+  "src": "451e8c9b39",
+  "en": "... ...All right."
+ },
+ "s410:58": {
+  "src": "d0e4764bd6",
+  "en": "I'm sorry, but we'll be waiting outside."
+ },
+ "s410:60": {
+  "src": "9c07b93dfd",
+  "en": "Y-Yes..."
+ },
+ "s410:62": {
+  "src": "acf21de608",
+  "en": "But... that {w379} over there is..."
+ },
+ "s410:63": {
+  "src": "30720425e2",
+  "en": "{c23.k29} is my teacher of the sword. And he's one of the {w480}, too."
+ },
+ "s410:65": {
+  "src": "51af82be00",
+  "en": "No... For an {w379} to be chosen as one of the {w480}... That such a thing should..."
+ },
+ "s410:66": {
+  "src": "ef4129d33d",
+  "en": "You're so shaken... Is there some deep feud between you?"
+ },
+ "s410:68": {
+  "src": "e4ac186d4b",
+  "en": "Oh, yes-- The {w379} clan are what one should call the sworn enemies of the {w476}."
+ },
+ "s410:69": {
+  "src": "759cff7c85",
+  "en": "In the distant past, it was also the {w379} clan who defiled {w46}, and tried to make it theirs."
+ },
+ "s410:70": {
+  "src": "91480dcd4e",
+  "en": "It was the {w379} clan who schemed to destroy {w46}, and lost to the last {w479}."
+ },
+ "s410:71": {
+  "src": "a463f4865a",
+  "en": "For these several hundred years, the {w476} has been chosen--"
+ },
+ "s410:72": {
+  "src": "94aa1f6eef",
+  "en": "to protect {w46} from the {w379} clan, and has fought them."
+ },
+ "s410:73": {
+  "src": "986628e92d",
+  "en": "Well, now-- that's a grand feud, worthy of the name of a legend."
+ },
+ "s410:74": {
+  "src": "32b39c4fed",
+  "en": "{c23.k24}, this is no time to be joking."
+ },
+ "s410:75": {
+  "src": "dd4f2736a2",
+  "en": "{c23.k31}. Is that true? Is it not just an old tale?"
+ },
+ "s410:76": {
+  "src": "fa43cac60e",
+  "en": "Yes... It is the truth."
+ },
+ "s410:77": {
+  "src": "3d65d3b10a",
+  "en": "With the last {w479}, and the one before... it was the {w379} clan who fought the {w479}."
+ },
+ "s410:78": {
+  "src": "af7147eb80",
+  "en": "So it's true..."
+ },
+ "s410:80": {
+  "src": "16f7bf74ba",
+  "en": "I believed that you, too, had been chosen to protect {w46} from the {w379}...",
+  "drop": [
+   "{w479}"
+  ]
+ },
+ "s410:81": {
+  "src": "ef0edf7aa6",
+  "en": "I never dreamed that an {w379} had been chosen as one of your {w480}, Lady {w479}..."
+ },
+ "s410:82": {
+  "src": "ad229470b8",
+  "en": "Lady {w479}, is that {w379} truly one of the {w480}?"
+ },
+ "s410:83": {
+  "src": "3179ce24eb",
+  "en": "Could it be that he is deceiving you, Lady {w479}, and trying to defile you--?"
+ },
+ "s410:84": {
+  "src": "41923e5630",
+  "en": "{c23.k29}, deceive and defile me?!"
+ },
+ "s410:85": {
+  "src": "13251a006d",
+  "en": "I'm leaving!"
+ },
+ "s410:87": {
+  "src": "6bb065f93c",
+  "en": "Oh! Lady {w479}..."
+ },
+ "s410:88": {
+  "src": "38f9a271d0",
+  "en": "Forgive me. It is only natural that you fear that."
+ },
+ "s410:89": {
+  "src": "e10168ac11",
+  "en": "But I am one of the {w480}. Now, I support the {w479} as one of the {w480}."
+ },
+ "s410:90": {
+  "src": "eef4f4a2f8",
+  "en": "In this resolve, I am second to none of the other {w480}."
+ },
+ "s410:92": {
+  "src": "9a61d59157",
+  "en": "You say that even as an {w379}... you wish to help the {w479} as one of the {w480} just as much?"
+ },
+ "s410:93": {
+  "src": "1eaddbf339",
+  "en": "Yes."
+ },
+ "s410:95": {
+  "src": "0cd8879941",
+  "en": "...What am I to believe?"
+ },
+ "s410:96": {
+  "src": "6fafdf2bbe",
+  "en": "To hear such words from an {w379}, who should be the {w479}'s enemy..."
+ },
+ "s410:97": {
+  "src": "b00c2162ea",
+  "en": "If you cannot believe it now, there is no helping it."
+ },
+ "s410:98": {
+  "src": "77956fdc03",
+  "en": "Only, I am by {c23.k21}'s side as one of the {w480}. That will not change."
+ },
+ "s410:100": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s410:101": {
+  "src": "989223e378",
+  "en": "I do not yet know if I can believe in you, an {w379}..."
+ },
+ "s410:102": {
+  "src": "f5a811561c",
+  "en": "But what I said just now was terribly rude. Please forgive me."
+ },
+ "s410:103": {
+  "src": "1f5698775d",
+  "en": "I do not mind. ...Excuse me."
+ },
+ "s410:104": {
+  "src": "24655cb7fd",
+  "en": "She said something that rude to {c23.k29}?!"
+ },
+ "s410:105": {
+  "src": "5beb44db94",
+  "en": "You can't forgive it, can you?!"
+ },
+ "s410:106": {
+  "src": "fc3b292b46",
+  "en": "What good does it do for you two to get all worked up...?"
+ },
+ "s410:107": {
+  "src": "3543dd2243",
+  "en": "I know how you both feel, but please calm down."
+ },
+ "s410:108": {
+  "src": "16b1a3a342",
+  "en": "I have kept you waiting."
+ },
+ "s410:109": {
+  "src": "36b0f2f056",
+  "en": "{c23.k29}!"
+ },
+ "s410:110": {
+  "src": "36b0f2f056",
+  "en": "{c23.k29}!"
+ },
+ "s410:111": {
+  "src": "be7e53c777",
+  "en": "It seems that you both lack patience."
+ },
+ "s410:112": {
+  "src": "8a0f8dbab0",
+  "en": "...I'm deeply sorry."
+ },
+ "s410:113": {
+  "src": "6877fc2334",
+  "en": "...I'm sorry."
+ },
+ "s410:114": {
+  "src": "cafa6f50ea",
+  "en": "Be careful from now on. Let us go."
+ },
+ "s410:115": {
+  "src": "e1ee98c2b2",
+  "en": "Oh, {c23.k29}..."
+ },
+ "s410:116": {
+  "src": "37039bf2f0",
+  "en": "...Come to think of it, I wonder what happened after that."
+ },
+ "s410:117": {
+  "src": "f917ffbaba",
+  "en": "The lady of the {w464} apologized to {c23.k29}. For having said something rude."
+ },
+ "s410:118": {
+  "src": "b84c3d026a",
+  "en": "Whaaat?! She doubted him so much!"
+ },
+ "s410:119": {
+  "src": "45a987e998",
+  "en": "(Just like {c23.k29} said, maybe I didn't have enough patience...)"
+ },
+ "s410:121": {
+  "src": "2429abbed8",
+  "en": "B-But... even so, he is an {w379}, after all--"
+ },
+ "s410:122": {
+  "src": "976a04de73",
+  "en": "I'm not being deceived."
+ },
+ "s410:123": {
+  "src": "d6b5ce198f",
+  "en": "Everyone here knows that."
+ },
+ "s410:124": {
+  "src": "b1d167b742",
+  "en": "{c23.k21}..."
+ },
+ "s410:125": {
+  "src": "69bbe468c7",
+  "en": "But it is true that the {w379} clan were the enemies of the {w476}."
+ },
+ "s410:126": {
+  "src": "65efae2fe8",
+  "en": "Once, the {w379} clan gave the people of {w46} that much fear."
+ },
+ "s410:127": {
+  "src": "30a448f0ea",
+  "en": "There is no helping it if we are loathed."
+ },
+ "s410:128": {
+  "src": "f58fab3f8c",
+  "en": "Even you, Sensei... You don't deny it."
+ },
+ "s410:130": {
+  "src": "b36bada213",
+  "en": "You say that I should apologize... to this {w379}...?"
+ },
+ "s410:131": {
+  "src": "ecdd79fd9d",
+  "en": "Before he's an {w379}, {c23.k29} is one of the {w480}, and my precious teacher."
+ },
+ "s410:132": {
+  "src": "609ce3d846",
+  "en": "--No, {w479}. I do not mind."
+ },
+ "s410:133": {
+  "src": "657a756569",
+  "en": "It is true that the {w379} clan were the enemies of the {w476}."
+ },
+ "s410:134": {
+  "src": "4ca00976db",
+  "en": "The truth cannot be denied. And it is also true that I was chosen as one of the {w480}."
+ },
+ "s410:135": {
+  "src": "311f7615ff",
+  "en": "Yes. {c23.k29} is one of the {w480}, without a doubt."
+ },
+ "s410:137": {
+  "src": "224b90639d",
+  "en": "This man, an Oni... is one of the {w480}..."
+ },
+ "s410:138": {
+  "src": "1eaddbf339",
+  "en": "Yes."
+ },
+ "s410:139": {
+  "src": "c16ced9cfa",
+  "en": "But it is only natural that the people of {w46} cannot easily believe in an {w379}."
+ },
+ "s410:140": {
+  "src": "3a792467cd",
+  "en": "The {w379} bewilder people, and lead them astray. They should not, by rights, mix with people."
+ },
+ "s410:142": {
+  "src": "bf0190cc18",
+  "en": "...If you know that, then why are you at the {w479}'s side?"
+ },
+ "s410:143": {
+  "src": "9cac931185",
+  "en": "If I am not at the {w479}'s side, I cannot fulfill my role."
+ },
+ "s410:144": {
+  "src": "c2ddde1854",
+  "en": "Please... won't you believe him?"
+ },
+ "s410:146": {
+  "src": "07d851e0ab",
+  "en": "...Lady {w479}."
+ },
+ "s410:147": {
+  "src": "0d98d6cd93",
+  "en": "I do not yet know if I can believe in an {w379}..."
+ },
+ "s410:148": {
+  "src": "33797e3d91",
+  "en": "But what I said just now, without knowing him, was terribly rude."
+ },
+ "s410:149": {
+  "src": "a765e6442c",
+  "en": "Please forgive me. Both you, Lady {w479}, and you... {w8}."
+ },
+ "s410:150": {
+  "src": "3801397075",
+  "en": "I do not mind."
+ },
+ "s410:151": {
+  "src": "a935d2e4b6",
+  "en": "{c23.k21}, do you still have something to ask the {w464}?"
+ },
+ "s410:152": {
+  "src": "74acfb6260",
+  "en": "No..."
+ },
+ "s410:153": {
+  "src": "1a52460305",
+  "en": "Then let us go home. Excuse us."
+ },
+ "s410:154": {
+  "src": "ff475d0d5e",
+  "en": "Everyone has gone to the gate to go home. Is there something else?"
+ },
+ "s410:155": {
+  "src": "e264becf92",
+  "en": "{c23.k29}, are you really all right...?"
+ },
+ "s410:156": {
+  "src": "301796e5db",
+  "en": "All sorts of people say terrible things about you, only because you're of the {w379} clan."
+ },
+ "s410:157": {
+  "src": "f2fe159931",
+  "en": "Even the {w464} doubt you--"
+ },
+ "s410:158": {
+  "src": "19c09296c6",
+  "en": "It makes me sad just to hear it by your side..."
+ },
+ "s410:159": {
+  "src": "fe49ce83ac",
+  "en": "Forgive me."
+ },
+ "s410:160": {
+  "src": "03a9072868",
+  "en": "{c23.k29}, why are you apologizing to me?"
+ },
+ "s410:161": {
+  "src": "cc55187996",
+  "en": "You are sad because I am an {w379}."
+ },
+ "s410:162": {
+  "src": "736c3e00f8",
+  "en": "No... You're the one who's sad, Sensei."
+ },
+ "s410:163": {
+  "src": "8b1a9eea3f",
+  "en": "I am...?"
+ },
+ "s410:164": {
+  "src": "313e976a50",
+  "en": "No. I am... fulfilled."
+ },
+ "s410:165": {
+  "src": "b11e635ade",
+  "en": "I am more than happy enough."
+ },
+ "s410:166": {
+  "src": "5d6c46edc9",
+  "en": "Why... How... can you say that you're happy?"
+ },
+ "s410:167": {
+  "src": "7df16e6c88",
+  "en": "After that, I don't remember how we left the mansion of the {w464}."
+ },
+ "s410:168": {
+  "src": "a87d7c9643",
+  "en": "I only-- didn't understand Sensei."
+ },
+ "s410:169": {
+  "src": "adc4d8ad5e",
+  "en": "What does {c23.k29} think-- about the {w379} clan, and {w46}, and the {w476}?"
+ },
+ "s410:170": {
+  "src": "e6ac66eb58",
+  "en": "I don't understand..."
+ },
+ "s410:171": {
+  "src": "083e7aaad8",
+  "en": "If it were some other place and time, not here, could I ask him?"
+ },
+ "s410:172": {
+  "src": "4121596a6a",
+  "en": "I'm sure there must be a place where I can hear what {c23.k29} feels about his clan--"
+ }
+}

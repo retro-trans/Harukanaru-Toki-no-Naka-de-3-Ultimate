@@ -1,0 +1,374 @@
+{
+ "s665:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s665:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s665:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s665:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s665:4": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s665:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s665:6": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s665:7": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s665:8": {
+  "src": "a60739f6e3",
+  "en": "It's strange that there's a power like that in me."
+ },
+ "s665:9": {
+  "src": "cbb7879abb",
+  "en": "With this power, we can seal even strong {w30}."
+ },
+ "s665:10": {
+  "src": "9577b21ca6",
+  "en": "Even if you say so, it doesn't really feel real to me."
+ },
+ "s665:11": {
+  "src": "5ece47d39a",
+  "en": "What, you've only noticed now?"
+ },
+ "s665:12": {
+  "src": "082a08af78",
+  "en": "No way, I'm not like you, {c23.k24}."
+ },
+ "s665:13": {
+  "src": "64173fc0aa",
+  "en": "No way, you always have me wrapped around your finger, {c23.k24}."
+ },
+ "s665:14": {
+  "src": "58901969b5",
+  "en": "Yeah, I feel sort of calm when you're here, {c23.k24}."
+ },
+ "s665:15": {
+  "src": "5d1b4abd50",
+  "en": "I guess so. I'm a \"veteran of many battles,\" too, after all."
+ },
+ "s665:16": {
+  "src": "f0fc518d06",
+  "en": "I guess my heart's always pounding when I head for a battlefield."
+ },
+ "s665:17": {
+  "src": "7ca06e208e",
+  "en": "Just as {c23.k36} had said at {w56}, the {w244} were starting to gather at {w55}."
+ },
+ "s665:18": {
+  "src": "1caedafa99",
+  "en": "It seemed that they would make their base on {w131} at {w55}, and meet the {w245} there."
+ },
+ "s665:19": {
+  "src": "8e0dde5158",
+  "en": "We were to go west-- to {w55}, together with the {w245} army."
+ },
+ "s665:20": {
+  "src": "742e226c7d",
+  "en": "I'm sure that {c23.k33} and {c23.k36} will be at {w55}."
+ },
+ "s665:21": {
+  "src": "1144e4e9d3",
+  "en": "I think that it'll be a hard battle. But I'm sure... that it'll be the last one."
+ },
+ "s665:22": {
+  "src": "25340600a9",
+  "en": "So it's the battle of {w55} at last..."
+ },
+ "s665:23": {
+  "src": "f894201aea",
+  "en": "{c23.k21}, what's wrong? Why are you up this late at night?"
+ },
+ "s665:24": {
+  "src": "87b75fd719",
+  "en": "Mm... I can't sleep, somehow. What about you, {c23.k24}?"
+ },
+ "s665:25": {
+  "src": "2c23cb8887",
+  "en": "I was just looking into this thing here."
+ },
+ "s665:26": {
+  "src": "f25423ee03",
+  "en": "Oh, the {w228}."
+ },
+ "s665:27": {
+  "src": "eb4094bd5c",
+  "en": "They say that the {w228} is a mass of yang energy, but it only looks like an old sword."
+ },
+ "s665:28": {
+  "src": "a199f30e0d",
+  "en": "I tried all sorts of things with it, but--"
+ },
+ "s665:29": {
+  "src": "cc5f00e3f3",
+  "en": "it doesn't seem to show much power unless you hold it."
+ },
+ "s665:30": {
+  "src": "96368d518b",
+  "en": "That power--"
+ },
+ "s665:31": {
+  "src": "725eba5fa0",
+  "en": "only comes out when the energy of the {w477} resonates with the energy of this sword, doesn't it?"
+ },
+ "s665:32": {
+  "src": "93fa5dec2a",
+  "en": "That's right. There's no point to this thing unless you have it."
+ },
+ "s665:33": {
+  "src": "b945a559f4",
+  "en": "So I'll give it to you."
+ },
+ "s665:34": {
+  "src": "607209654b",
+  "en": "The yang energy of the {w477}, huh...?"
+ },
+ "s665:35": {
+  "src": "dfe5a33813",
+  "en": "It's true that beautiful things have power."
+ },
+ "s665:36": {
+  "src": "a2e541de74",
+  "en": "I think that you're a master at using that power, though."
+ },
+ "s665:37": {
+  "src": "14df58a342",
+  "en": "You think so?"
+ },
+ "s665:38": {
+  "src": "27ba9839bc",
+  "en": "At the very least, you have the power to draw me to you."
+ },
+ "s665:39": {
+  "src": "17fde92709",
+  "en": "Just as the moon draws the tide."
+ },
+ "s665:40": {
+  "src": "f33a5ef9aa",
+  "en": "Oh, how reassuring. That's our {w477} princess."
+ },
+ "s665:41": {
+  "src": "75c52341cd",
+  "en": "But be careful. This sword's a sacred treasure."
+ },
+ "s665:42": {
+  "src": "ee4b35d2ec",
+  "en": "You may be the {w479}, but it's a bit too powerful for a flesh-and-blood human to have."
+ },
+ "s665:43": {
+  "src": "24f259ce08",
+  "en": "Okay, I won't use it unless I have to."
+ },
+ "s665:44": {
+  "src": "25c64a7d75",
+  "en": "Really? I always feel your power."
+ },
+ "s665:45": {
+  "src": "d26bd5a9dd",
+  "en": "The power of the {w477} is the power to go forward, the power to change, right?"
+ },
+ "s665:46": {
+  "src": "14d588bf68",
+  "en": "You changed where this world was going."
+ },
+ "s665:47": {
+  "src": "0b6b35057c",
+  "en": "And-- my fate, too, changed when I met you."
+ },
+ "s665:48": {
+  "src": "63349ea59f",
+  "en": "...By the way, there's one thing that I want to ask of you. Will you hear me out?"
+ },
+ "s665:49": {
+  "src": "199bb73228",
+  "en": "What is it?"
+ },
+ "s665:50": {
+  "src": "c0f0f07ab3",
+  "en": "Will you be by my side in the battle tomorrow?"
+ },
+ "s665:51": {
+  "src": "41658d43e0",
+  "en": "I always want to fight with my eyes on my lovely princess, you see."
+ },
+ "s665:52": {
+  "src": "4d941497cb",
+  "en": "Of course I don't mind, but..."
+ },
+ "s665:53": {
+  "src": "092f16325d",
+  "en": "Why do you say that all of a sudden? What's the matter?"
+ },
+ "s665:54": {
+  "src": "bb2dc638e4",
+  "en": "Hehe, so I really can't convince you just with sweet talk."
+ },
+ "s665:55": {
+  "src": "a09b25bf98",
+  "en": "The enemy knows what happens when you hold the {w228} by now, too."
+ },
+ "s665:56": {
+  "src": "607e400c64",
+  "en": "If so, what'll they do?"
+ },
+ "s665:57": {
+  "src": "e64fd11f1c",
+  "en": "I'm sure that they'll all go for me."
+ },
+ "s665:58": {
+  "src": "0c2a4d2936",
+  "en": "...So you want me to be where I'm easy to protect?"
+ },
+ "s665:59": {
+  "src": "7baea1039d",
+  "en": "Right. It helps that your instincts are good."
+ },
+ "s665:60": {
+  "src": "f75f250db4",
+  "en": "I'd go to your door three times, and beg you to be my very own {w387}."
+ },
+ "s665:61": {
+  "src": "25a4f3c97f",
+  "en": "If I let my guard down, it looks like you'll be tricking me, too, before long."
+ },
+ "s665:62": {
+  "src": "1179dc1ebb",
+  "en": "Geez, {c23.k24}..."
+ },
+ "s665:63": {
+  "src": "98dcf980fb",
+  "en": "I'd be glad to be fooled, if it's by you."
+ },
+ "s665:64": {
+  "src": "3e41a3faa6",
+  "en": "But I'll be the one who laughs last, I think."
+ },
+ "s665:65": {
+  "src": "d59a07a47c",
+  "en": "Hehe, do you still not know yourself that well?"
+ },
+ "s665:66": {
+  "src": "238c3f752f",
+  "en": "You're a dangerous woman."
+ },
+ "s665:67": {
+  "src": "d81f462dde",
+  "en": "See, that's how you make me let my guard down."
+ },
+ "s665:68": {
+  "src": "8153a2e2c2",
+  "en": "You've got me right where you want me. How dangerous you are."
+ },
+ "s665:69": {
+  "src": "1817c63b4b",
+  "en": "There you go again."
+ },
+ "s665:70": {
+  "src": "3878568585",
+  "en": "You really never learn, {c23.k24}."
+ },
+ "s665:71": {
+  "src": "a7dd9101fd",
+  "en": "Yeah, you smiled at last. I wanted to see that smile, like a flower."
+ },
+ "s665:72": {
+  "src": "af13f12ba7",
+  "en": "...It's a nice moonlit night."
+ },
+ "s665:73": {
+  "src": "a7ec1ae630",
+  "en": "\"At Nikitatsu we waited for the moon to board our ships. Now the tide, too, is with us. Come, let us row out.\""
+ },
+ "s665:74": {
+  "src": "dfdb503bc6",
+  "en": "What's that poem?"
+ },
+ "s665:75": {
+  "src": "332498c63f",
+  "en": "A princess of long ago wrote it, to pray for the victory of a fleet that was off to war."
+ },
+ "s665:76": {
+  "src": "aa35c2ec74",
+  "en": "A beautiful princess prayed for their victory. I bet that it raised their spirits."
+ },
+ "s665:77": {
+  "src": "5e3e4a04b8",
+  "en": "Tomorrow-- I want you to pray for our victory... my {w479} princess."
+ },
+ "s665:78": {
+  "src": "7ee6cfda53",
+  "en": "{c18}I'd like to stay like this forever, but..."
+ },
+ "s665:79": {
+  "src": "f5a6c9f08f",
+  "en": "{c19}it's late. I'll take you back. Get plenty of rest tonight, and be ready for tomorrow."
+ },
+ "s665:80": {
+  "src": "a335ba7968",
+  "en": "It's the last battle at last. How about it? Are you calm?"
+ },
+ "s665:81": {
+  "src": "45378205fd",
+  "en": "I wonder. Do I look calm?"
+ },
+ "s665:82": {
+  "src": "19f206a21f",
+  "en": "Calm? Now that's a problem."
+ },
+ "s665:83": {
+  "src": "f15de9b48d",
+  "en": "When you're with me, your heart should be pounding too hard for you to be calm."
+ },
+ "s665:84": {
+  "src": "883a6e44b0",
+  "en": "Wow, I could fall for you when you're like that."
+ },
+ "s665:85": {
+  "src": "5955d10531",
+  "en": "That's only natural. It's a lot better than being too eager for battle."
+ },
+ "s665:86": {
+  "src": "d75ac7a256",
+  "en": "All right, we set sail! Raise the anchor!"
+ },
+ "s665:87": {
+  "src": "afaf3c1637",
+  "en": "Aye!"
+ },
+ "s665:88": {
+  "src": "1f203075e2",
+  "en": "Cast off the ropes! The wind's with us! Steady as she goes!"
+ },
+ "s665:89": {
+  "src": "f97fe7c620",
+  "en": "(Everything will be settled in this battle...)"
+ },
+ "s665:90": {
+  "src": "8c54b3df19",
+  "en": "We're headed for {w55}!"
+ },
+ "s665:91": {
+  "src": "eb215be70d",
+  "en": "With what we do today, we'll make the name of the {w382} ring out!"
+ },
+ "s665:92": {
+  "src": "b2563a96a4",
+  "en": "Let's go to {w129}. I'll end this war, together with {w3}."
+ }
+}

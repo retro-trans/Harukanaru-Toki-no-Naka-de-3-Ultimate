@@ -1,0 +1,394 @@
+{
+ "s294:0": {
+  "src": "aa1c0bab42",
+  "en": "Do you know about the shooting of the fan?"
+ },
+ "s294:1": {
+  "src": "4f5e0642a3",
+  "en": "But it's a trap."
+ },
+ "s294:2": {
+  "src": "042c70eaea",
+  "en": "Don't you believe me, {c23.k22}?"
+ },
+ "s294:3": {
+  "src": "9dcdfe94f7",
+  "en": "Don't you believe me, {c23.k26}?"
+ },
+ "s294:4": {
+  "src": "d3490bdc0b",
+  "en": "What's the matter? You said that you wanted to talk to us."
+ },
+ "s294:5": {
+  "src": "f853ce94fb",
+  "en": "You look pale. Is it that serious?"
+ },
+ "s294:6": {
+  "src": "f5137ae6e4",
+  "en": "Yeah, there's something that I have to tell you both, no matter what."
+ },
+ "s294:7": {
+  "src": "471f49252d",
+  "en": "(If {c23.k22} is at {w54}--)"
+ },
+ "s294:8": {
+  "src": "0357c38da3",
+  "en": "(I'm sure that he'll help me when {c23.k26} is in danger.)"
+ },
+ "s294:9": {
+  "src": "cb32dd2936",
+  "en": "It's about the war between the {w245} and the {w244}."
+ },
+ "s294:10": {
+  "src": "499da79f73",
+  "en": "The next battle will be at {w54}, the {w244} stronghold in Shikoku."
+ },
+ "s294:11": {
+  "src": "6f982a3b4d",
+  "en": "...What? How in the world do you...?"
+ },
+ "s294:12": {
+  "src": "3e1d26f404",
+  "en": "And then the \"shooting of the fan\" is going to happen there."
+ },
+ "s294:13": {
+  "src": "d895cc0c2b",
+  "en": "Yes, it's the story where a {w245} warrior takes up the {w244}'s challenge, and shoots down the fan."
+ },
+ "s294:14": {
+  "src": "26973ccfe5",
+  "en": "In our world, it's the scene where {w422} shows what he can do, but..."
+ },
+ "s294:15": {
+  "src": "ec4fccbf96",
+  "en": "he was badly wounded in the last battle, and he still can't move."
+ },
+ "s294:16": {
+  "src": "4998f2933a",
+  "en": "Yeah, it looks that way..."
+ },
+ "s294:17": {
+  "src": "d9b7971def",
+  "en": "The shooting of the fan happens in this world, too, but it's a trap."
+ },
+ "s294:18": {
+  "src": "aa51470e31",
+  "en": "They're using the fan to catch the eye of all the warriors who gather there."
+ },
+ "s294:19": {
+  "src": "9fc17fb0f2",
+  "en": "{c18}--Why... would they do that?"
+ },
+ "s294:20": {
+  "src": "d15447aa79",
+  "en": "From a ship out at sea, they'll aim at the {w477}... at me..."
+ },
+ "s294:21": {
+  "src": "82445061b9",
+  "en": "They mean to kill me."
+ },
+ "s294:22": {
+  "src": "f90d759aab",
+  "en": "What did you say?!"
+ },
+ "s294:23": {
+  "src": "d1aa2fc0e9",
+  "en": "Is that true?!"
+ },
+ "s294:24": {
+  "src": "0dacf6de3c",
+  "en": "({c23.k22} and {c23.k26} both look really surprised.)"
+ },
+ "s294:25": {
+  "src": "d4356ee2ff",
+  "en": "Well... of course I am. Wait... You're going to {w54}?"
+ },
+ "s294:26": {
+  "src": "3c57657a38",
+  "en": "Yeah. I think I will be."
+ },
+ "s294:27": {
+  "src": "dbf018590e",
+  "en": "I see..."
+ },
+ "s294:28": {
+  "src": "5c92a0b1e6",
+  "en": "{c36}(So you really are... \"the {w479} of the {w245}\"...)"
+ },
+ "s294:29": {
+  "src": "3e7b6a2030",
+  "en": "Don't you believe me, {c23.k26}?"
+ },
+ "s294:30": {
+  "src": "dad82da87e",
+  "en": "It's hard to, all of a sudden... Who in the world is plotting something like that?"
+ },
+ "s294:31": {
+  "src": "3adbe134b6",
+  "en": "{w13}. {c23.k36} has come back as an {w30}."
+ },
+ "s294:32": {
+  "src": "876d3ddd34",
+  "en": "It's true, there are that many {w30}, so..."
+ },
+ "s294:33": {
+  "src": "ba56eff28c",
+  "en": "it wouldn't be strange if {c23.k36} were one, but..."
+ },
+ "s294:34": {
+  "src": "c7141acc9e",
+  "en": "Don't you believe me, {c23.k22}?"
+ },
+ "s294:35": {
+  "src": "d2eaa16ace",
+  "en": "Maybe you can't believe me when I say something like this all of a sudden."
+ },
+ "s294:36": {
+  "src": "f99ad5fb3c",
+  "en": "But please, just this once. Just for now, believe me."
+ },
+ "s294:37": {
+  "src": "491cdb8b95",
+  "en": "All right. It's fine, I believe you."
+ },
+ "s294:38": {
+  "src": "3fd79efc71",
+  "en": "Yeah. Thank you, {c23.k26}."
+ },
+ "s294:39": {
+  "src": "ce0f0874a5",
+  "en": "And this is the most important part."
+ },
+ "s294:40": {
+  "src": "70ebb27eb0",
+  "en": "When {c23.k36} aims at me, you must never shield me, {c23.k26}."
+ },
+ "s294:41": {
+  "src": "e6752cb6d6",
+  "en": "Never!"
+ },
+ "s294:42": {
+  "src": "643cc26023",
+  "en": "I can't... do that. Not even if you're the one asking, Senpai."
+ },
+ "s294:43": {
+  "src": "bedc2c25b3",
+  "en": "If you do, your life will be in danger, {c23.k26}!"
+ },
+ "s294:44": {
+  "src": "16b4ab7496",
+  "en": "But in that dream, if I don't shield you, you'll--"
+ },
+ "s294:45": {
+  "src": "6642889c01",
+  "en": "...Ngh!"
+ },
+ "s294:46": {
+  "src": "8f7b44c137",
+  "en": "No, it's nothing."
+ },
+ "s294:47": {
+  "src": "fbcd6b7bfb",
+  "en": "(So the dream that Yuzuru kept having really was...)"
+ },
+ "s294:48": {
+  "src": "ad1f99f155",
+  "en": "(It isn't just a dream where he dies. It's a dream where I die if he doesn't.)"
+ },
+ "s294:49": {
+  "src": "16fe5fdac8",
+  "en": "(It was a dream where he shields me, and dies...)"
+ },
+ "s294:50": {
+  "src": "a3898eb60e",
+  "en": "But if that's how it is, aren't you the one who's in danger?"
+ },
+ "s294:51": {
+  "src": "dbec874dad",
+  "en": "I'll be all right. I already know what's going to happen."
+ },
+ "s294:52": {
+  "src": "d72c1f24f5",
+  "en": "So please, just this once, do as I say!"
+ },
+ "s294:53": {
+  "src": "c21fac8619",
+  "en": "...All right. If you say it that strongly."
+ },
+ "s294:54": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s294:55": {
+  "src": "6748e62b73",
+  "en": "{c23.k22}, what's wrong? You've gone quiet."
+ },
+ "s294:56": {
+  "src": "520c9520db",
+  "en": "Nah, I just didn't expect you to listen to this kind of prophecy without a fuss."
+ },
+ "s294:57": {
+  "src": "782033aaf3",
+  "en": "I was only thinking that there's a first time for everything."
+ },
+ "s294:58": {
+  "src": "6e37913609",
+  "en": "I'm not that suspicious."
+ },
+ "s294:59": {
+  "src": "9aedb6f3c6",
+  "en": "Really?"
+ },
+ "s294:60": {
+  "src": "52610c2a35",
+  "en": "Well... there are times when I am, but..."
+ },
+ "s294:61": {
+  "src": "2ad24bd6a1",
+  "en": "if you say it this strongly, Senpai, I won't doubt it."
+ },
+ "s294:62": {
+  "src": "1387e294e0",
+  "en": "I see. Well, that's fine."
+ },
+ "s294:63": {
+  "src": "3ed43dbc71",
+  "en": "{c23.k21}, {c23.k26}. Let me give you one piece of advice."
+ },
+ "s294:64": {
+  "src": "1b33d36f3b",
+  "en": "Sometimes \"the best defense is a good offense.\""
+ },
+ "s294:65": {
+  "src": "43966a6a7f",
+  "en": "It's fine to shore up your defenses, but don't get too stuck on it."
+ },
+ "s294:66": {
+  "src": "805bd8bb9e",
+  "en": "\"The best defense is a good offense\"... All right, I'll remember that, {c23.k22}."
+ },
+ "s294:67": {
+  "src": "57ffc2d6ae",
+  "en": "...I hope that you never need that advice."
+ },
+ "s294:68": {
+  "src": "c3d9c3b2b7",
+  "en": "{c23.k22}, where are you going so early in the morning?"
+ },
+ "s294:69": {
+  "src": "6dd78d4d1a",
+  "en": "Sorry, but I can't stay with you guys any longer."
+ },
+ "s294:70": {
+  "src": "7c06600306",
+  "en": "(He's going back to the {w244} camp. I really want him to fight with us.)"
+ },
+ "s294:71": {
+  "src": "e5a28ceee3",
+  "en": "(But just as we have something to protect--)"
+ },
+ "s294:72": {
+  "src": "0e76e1441a",
+  "en": "({c23.k22} has something that {c23.k22} has to protect.)"
+ },
+ "s294:73": {
+  "src": "708ccd3c38",
+  "en": "I'd be lying if I said that I'm not worried about you."
+ },
+ "s294:74": {
+  "src": "f84132800e",
+  "en": "But you've got {c23.k26}. I'm sure that you'll be all right."
+ },
+ "s294:75": {
+  "src": "09d4e73884",
+  "en": "Did something urgent come up?"
+ },
+ "s294:76": {
+  "src": "dbf9997dbb",
+  "en": "Well, something like that."
+ },
+ "s294:77": {
+  "src": "5270ff3ae7",
+  "en": "I don't know when I'll see you next, but... take care."
+ },
+ "s294:78": {
+  "src": "08f04a3f8f",
+  "en": "Okay, you take care, too, {c23.k22}. Let's meet again."
+ },
+ "s294:79": {
+  "src": "ceae69a8b5",
+  "en": "Lord {w249} has returned."
+ },
+ "s294:81": {
+  "src": "b99ddf8f48",
+  "en": "I'm back."
+ },
+ "s294:82": {
+  "src": "77f47104bf",
+  "en": "Oh... I am so glad that you have returned."
+ },
+ "s294:83": {
+  "src": "ba6c10525b",
+  "en": "Welcome back! Listen, listen."
+ },
+ "s294:85": {
+  "src": "ac9355967f",
+  "en": "Sorry, but we've got something important to talk about."
+ },
+ "s294:86": {
+  "src": "8c64f528e2",
+  "en": "Very well. {c23.k41}, let us go."
+ },
+ "s294:87": {
+  "src": "5c2bae6de2",
+  "en": "Oh, {c23.k22}. I have been waiting for you."
+ },
+ "s294:89": {
+  "src": "8945a506c4",
+  "en": "...At {w47}, I struck down {c23.k39}. I wish that I could've brought him back, but..."
+ },
+ "s294:90": {
+  "src": "518c1a4901",
+  "en": "... ...There is no helping it."
+ },
+ "s294:91": {
+  "src": "79250a304f",
+  "en": "We could not keep order if he would not obey the commands of the {w270}."
+ },
+ "s294:92": {
+  "src": "993d9e61dd",
+  "en": "But do not tell {c23.k40}. Even I am weak against her tears."
+ },
+ "s294:93": {
+  "src": "c0943e4e8c",
+  "en": "What else is {w47} up to?"
+ },
+ "s294:95": {
+  "src": "1b245800ff",
+  "en": "It looks like the {w245} think that the next battle will be at {w54}."
+ },
+ "s294:96": {
+  "src": "27ce68e982",
+  "en": "Heh... So there are some with a little wit among the {w245}. The next battle is indeed at {w54}."
+ },
+ "s294:97": {
+  "src": "5ef7159a92",
+  "en": "I shall give them something to remember there. For I have thought of a fine amusement."
+ },
+ "s294:99": {
+  "src": "43227992ce",
+  "en": "{c18}{c36}(So it really is just like she said...?)"
+ },
+ "s294:100": {
+  "src": "6aad3e443f",
+  "en": "I'll go to {w54}, too."
+ },
+ "s294:101": {
+  "src": "1724dd315e",
+  "en": "I see, {c23.k22}. You will come to {w54} with me, too?"
+ },
+ "s294:102": {
+  "src": "8727435ce1",
+  "en": "Enjoy the amusement to the full, in the best seat, right beside me."
+ }
+}

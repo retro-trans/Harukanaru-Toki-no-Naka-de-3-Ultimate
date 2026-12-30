@@ -1,0 +1,294 @@
+{
+ "s268:0": {
+  "src": "1409ef1539",
+  "en": "You need our strength, too, to fight them, don't you?"
+ },
+ "s268:1": {
+  "src": "91cca5842d",
+  "en": "Are you worried about us?"
+ },
+ "s268:2": {
+  "src": "994a76a5ad",
+  "en": "There's no way that I could think it has nothing to do with us."
+ },
+ "s268:3": {
+  "src": "5e5b5599c4",
+  "en": "We can't be the only ones who don't fight."
+ },
+ "s268:4": {
+  "src": "1409ef1539",
+  "en": "You need our strength, too, to fight them, don't you?"
+ },
+ "s268:5": {
+  "src": "91cca5842d",
+  "en": "Are you worried about us?"
+ },
+ "s268:6": {
+  "src": "1318d8dd55",
+  "en": "{w47} has broken through {w537}, and they're headed for this {w539}."
+ },
+ "s268:7": {
+  "src": "3c5d7e124c",
+  "en": "...Ngh, the warriors of {w47} really are used to war."
+ },
+ "s268:8": {
+  "src": "d5dea7908c",
+  "en": "But we will defend {w528} to the death, whatever it takes!"
+ },
+ "s268:9": {
+  "src": "4aebe619d6",
+  "en": "Th-That's right!! I swore that I'd fight to the end with Lord Yasuhira!"
+ },
+ "s268:10": {
+  "src": "67925e1204",
+  "en": "For Lord Hidehira! For Lord Yasuhira! We will fight to the last!"
+ },
+ "s268:11": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s268:12": {
+  "src": "0645663ea7",
+  "en": "{w47} is closing in, but our men's morale has not faded yet."
+ },
+ "s268:13": {
+  "src": "38bb2624d7",
+  "en": "...I should think not. {c23.k32}, lead a unit, and meet {w47}'s army."
+ },
+ "s268:14": {
+  "src": "3966a74b52",
+  "en": "The soldiers of {w47} may be better trained, but our morale is higher."
+ },
+ "s268:15": {
+  "src": "5b7a5d2cdc",
+  "en": "I do not care how great our losses are. Deal {w47} a crushing blow, without fail."
+ },
+ "s268:16": {
+  "src": "6720da1eb6",
+  "en": "The true battle comes after {w47} has crumbled. I will be ready at the {w539}."
+ },
+ "s268:17": {
+  "src": "a7e10da026",
+  "en": "Yes. As you command."
+ },
+ "s268:18": {
+  "src": "7dd860d39b",
+  "en": "We heard that the battle with {w47} has started--"
+ },
+ "s268:19": {
+  "src": "ea495538db",
+  "en": "The {w479}...? Why did you come? This has nothing to do with you."
+ },
+ "s268:20": {
+  "src": "18446c7c62",
+  "en": "{w528} has not fallen so low as to have its guests fight its battles."
+ },
+ "s268:21": {
+  "src": "8c2f50a975",
+  "en": "Would you please withdraw to {w530}, and wait?"
+ },
+ "s268:22": {
+  "src": "6333f4587f",
+  "en": "You're telling us to wait somewhere safe?"
+ },
+ "s268:23": {
+  "src": "d4c492bc21",
+  "en": "However renowned you and {c23.k23} may be as generals, {w479}, you cannot fight without soldiers."
+ },
+ "s268:24": {
+  "src": "2973e13b8d",
+  "en": "These are the soldiers of the Fujiwara of {w395}."
+ },
+ "s268:25": {
+  "src": "db347febf2",
+  "en": "If you want to fight for your own satisfaction, I cannot stop you, but do not get in my way."
+ },
+ "s268:26": {
+  "src": "b1c1800831",
+  "en": "Heh... So you will make {w47} retreat with your power, {w479}?"
+ },
+ "s268:27": {
+  "src": "2a3db1391c",
+  "en": "If you have that much power, I would dearly like to ask you to."
+ },
+ "s268:28": {
+  "src": "3f40f13436",
+  "en": "It's not that, but..."
+ },
+ "s268:29": {
+  "src": "ada6c0f812",
+  "en": "I would ask you not to come out here without a plan. You are in the way."
+ },
+ "s268:30": {
+  "src": "aface1ad93",
+  "en": "Heh... Yes, I am worried."
+ },
+ "s268:31": {
+  "src": "ee9ccb0074",
+  "en": "I could not bear it if you moved in some way I had not planned for, and threw the battle into confusion."
+ },
+ "s268:32": {
+  "src": "cfc9b817b5",
+  "en": "You're saying that we're in the way--?"
+ },
+ "s268:33": {
+  "src": "3ccd63292d",
+  "en": "Calm down, {c23.k21}."
+ },
+ "s268:34": {
+  "src": "66b1b8f637",
+  "en": "{c23.k43}, this battle isn't something that has nothing to do with me."
+ },
+ "s268:35": {
+  "src": "bef2344d21",
+  "en": "The enemy is {w278}-- my brother, and I'm the one who started this war, too."
+ },
+ "s268:36": {
+  "src": "e97e8913d4",
+  "en": "...True, it does have something to do with you."
+ },
+ "s268:37": {
+  "src": "f61cbe78d2",
+  "en": "And {w528} is the place that saved us when we were being chased."
+ },
+ "s268:38": {
+  "src": "711985faff",
+  "en": "We can't just watch while you fight to protect {w528}."
+ },
+ "s268:39": {
+  "src": "4286351b15",
+  "en": "That is {c23.k23} and the {w479} for you, who defeated the {w244}."
+ },
+ "s268:40": {
+  "src": "51e02e10f1",
+  "en": "Should I say that your spirit is admirable?"
+ },
+ "s268:41": {
+  "src": "0bc74e633e",
+  "en": "But I need no help. You will watch me fight my battle here."
+ },
+ "s268:42": {
+  "src": "3c2c568c7a",
+  "en": "Do not fall back. If you fall back here, we cannot protect the town."
+ },
+ "s268:43": {
+  "src": "501c652ae1",
+  "en": "Uoooooh! This is for Lord Hidehira!"
+ },
+ "s268:44": {
+  "src": "222ccf133d",
+  "en": "Uwaaah!"
+ },
+ "s268:45": {
+  "src": "05e29b39c0",
+  "en": "{w47} is showing signs of fatigue. Know that this is the time to attack."
+ },
+ "s268:46": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s268:47": {
+  "src": "82651cdb42",
+  "en": "Oh, {w528} is holding out better than I expected."
+ },
+ "s268:48": {
+  "src": "d0fc5e5558",
+  "en": "And I thought that our side was more used to war."
+ },
+ "s268:49": {
+  "src": "ed6369d100",
+  "en": "It doesn't seem to be only that they're desperate to protect their homes."
+ },
+ "s268:50": {
+  "src": "e55ee5e2a5",
+  "en": "A calm general must be leading soldiers whose morale is high."
+ },
+ "s268:51": {
+  "src": "4921328fa4",
+  "en": "This battle may give us some trouble."
+ },
+ "s268:52": {
+  "src": "a7921d0d1c",
+  "en": "Lord Yasuhira. A report from Lord {w570}."
+ },
+ "s268:53": {
+  "src": "09a369301f",
+  "en": "{w47} has suffered heavy losses. We're pushing them back."
+ },
+ "s268:54": {
+  "src": "d602d96e4f",
+  "en": "Oh, that's Lord {w570} for you! If we keep this up, we can win!"
+ },
+ "s268:55": {
+  "src": "7345ebe3b6",
+  "en": "So {w47} is starting to lose."
+ },
+ "s268:56": {
+  "src": "e9460e62d8",
+  "en": "Then... it will come at last."
+ },
+ "s268:57": {
+  "src": "279b50db81",
+  "en": "Where are you going?"
+ },
+ "s268:58": {
+  "src": "01212c4679",
+  "en": "What I do has nothing to do with you."
+ },
+ "s268:59": {
+  "src": "a594b81913",
+  "en": "I will only do what I have to do."
+ },
+ "s268:60": {
+  "src": "72468c3f50",
+  "en": "{c36}(We've got more men, and they're better trained, and we still can't break through...?)"
+ },
+ "s268:61": {
+  "src": "78698ad805",
+  "en": "{c36}(At this rate, we'll only take more losses for nothing...)"
+ },
+ "s268:62": {
+  "src": "fc76cfe818",
+  "en": "{c18}{c36}(If what holds {w528}'s soldiers together is protecting the town--)"
+ },
+ "s268:63": {
+  "src": "89b622b592",
+  "en": "There aren't many of them. Swallow them up with the whole army, and storm the town in one go."
+ },
+ "s268:64": {
+  "src": "8ea2be8294",
+  "en": "Yes, sir. I will tell them at once."
+ },
+ "s268:65": {
+  "src": "0985aff7bd",
+  "en": "{c18}{c36}(There'll be losses, but we've got no other choice now...)"
+ },
+ "s268:66": {
+  "src": "f668679309",
+  "en": "That sound... It's close. Is {w47} closing in?"
+ },
+ "s268:67": {
+  "src": "673e86584a",
+  "en": "Yeah. The sound of battle is getting closer."
+ },
+ "s268:68": {
+  "src": "edf377cbb5",
+  "en": "It isn't like {c23.k27} to storm in and count on numbers, but..."
+ },
+ "s268:69": {
+  "src": "1a0942e686",
+  "en": "he must have judged that it was better than a battle of attrition."
+ },
+ "s268:70": {
+  "src": "3e91e1ec13",
+  "en": "We have to go."
+ },
+ "s268:71": {
+  "src": "fa877105da",
+  "en": "You're right. Even if {c23.k43} told us not to, we have to go."
+ },
+ "s268:72": {
+  "src": "43bdc1070d",
+  "en": "{w47} is closing in. We have to join the battle to protect the town."
+ }
+}

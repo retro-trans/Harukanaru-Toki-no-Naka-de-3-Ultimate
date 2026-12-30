@@ -1,0 +1,349 @@
+{
+ "s388:0": {
+  "src": "aefdaf76d8",
+  "en": "This is where they say that someone saw {c23.k29}, right, {c23.k22}?"
+ },
+ "s388:1": {
+  "src": "e4126011b7",
+  "en": "Though what I heard was only a rumor."
+ },
+ "s388:2": {
+  "src": "39fdfd7feb",
+  "en": "We've got to gather some information around here. Do we split up, {c23.k23}?"
+ },
+ "s388:3": {
+  "src": "7fe5287259",
+  "en": "Yeah. I hope that someone can tell us something."
+ },
+ "s388:4": {
+  "src": "31845d7993",
+  "en": "I asked quite a lot of people, but they all say that they don't know of any {w379}."
+ },
+ "s388:5": {
+  "src": "5bf1ef6d21",
+  "en": "Was it only a rumor, after all...?"
+ },
+ "s388:6": {
+  "src": "752f635f03",
+  "en": "You mustn't give up. {c23.k27} isn't back yet."
+ },
+ "s388:7": {
+  "src": "e4b0253e8e",
+  "en": "Well, he's an unreliable brother, so I understand if you don't want to count on him."
+ },
+ "s388:8": {
+  "src": "0ed89f712d",
+  "en": "Is {c23.k27} unreliable?"
+ },
+ "s388:9": {
+  "src": "840028aeb1",
+  "en": "N-Not at all, {c23.k31}."
+ },
+ "s388:10": {
+  "src": "93442caa1e",
+  "en": "{c23.k30}, {c23.k31} will believe you."
+ },
+ "s388:11": {
+  "src": "dfcd20b877",
+  "en": "Oh, but isn't it true?"
+ },
+ "s388:12": {
+  "src": "b7060680d8",
+  "en": "Hehe... {c23.k30}, you're trying to take my mind off it, aren't you?"
+ },
+ "s388:13": {
+  "src": "b9cc124269",
+  "en": "...You saw through me so easily. I still have a lot to learn."
+ },
+ "s388:14": {
+  "src": "547b50572d",
+  "en": "Oh, {c23.k27} is back."
+ },
+ "s388:15": {
+  "src": "5b8886a051",
+  "en": "Huh? Am I the last one? Sorry to keep you waiting!"
+ },
+ "s388:16": {
+  "src": "87a607fed3",
+  "en": "{c23.k27}, {c23.k21} and {c23.k30} were both waiting for you.",
+  "drop": [
+   "{c23.k27}"
+  ]
+ },
+ "s388:17": {
+  "src": "eaac2946dd",
+  "en": "They said that they are relying on you."
+ },
+ "s388:18": {
+  "src": "39712b3e96",
+  "en": "I didn't say that."
+ },
+ "s388:19": {
+  "src": "4035867b52",
+  "en": "Never mind, {c23.k27}. You took a long time, but did anything come of it?"
+ },
+ "s388:20": {
+  "src": "c700c94dbe",
+  "en": "Well, you see... I did my best, but there's nothing."
+ },
+ "s388:21": {
+  "src": "c03f026e1d",
+  "en": "Hmm, I wanted to show you my good side. How about everyone else?"
+ },
+ "s388:22": {
+  "src": "b68e1086ef",
+  "en": "Oh... Sorry... It looks like I shouldn't have asked."
+ },
+ "s388:23": {
+  "src": "47a5eac1b0",
+  "en": "So we got nothing... We're back where we started."
+ },
+ "s388:24": {
+  "src": "a88b789238",
+  "en": "Sorry, {c23.k21}. I got your hopes up for nothing."
+ },
+ "s388:25": {
+  "src": "b5e38cf1fb",
+  "en": "No, there's no helping it. These things happen."
+ },
+ "s388:26": {
+  "src": "6a881dab11",
+  "en": "These things... do happen."
+ },
+ "s388:27": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s388:28": {
+  "src": "1bfff3794d",
+  "en": "Never mind that, we have to think about what to do now."
+ },
+ "s388:29": {
+  "src": "9de01b704e",
+  "en": "For now, we'll take a rest here. We've been walking all this time."
+ },
+ "s388:30": {
+  "src": "22f98f7ae8",
+  "en": "You're right. Ahh, I'm really worn out."
+ },
+ "s388:31": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s388:32": {
+  "src": "9f47e11b08",
+  "en": "Can I go for a little walk?"
+ },
+ "s388:33": {
+  "src": "b24b29229a",
+  "en": "...Are you going to look for {c23.k29}?"
+ },
+ "s388:34": {
+  "src": "aa3959dd3b",
+  "en": "...! U-Um..."
+ },
+ "s388:35": {
+  "src": "8e93c650ea",
+  "en": "You don't listen once you've said something, either... Just don't do anything reckless."
+ },
+ "s388:36": {
+  "src": "32f46abcfa",
+  "en": "Okay. I'll take a look toward the mountain, and come right back."
+ },
+ "s388:37": {
+  "src": "fb7b0755e8",
+  "en": "...He's not here, either."
+ },
+ "s388:38": {
+  "src": "9c601d61a7",
+  "en": "(I thought that we'd find some kind of clue at {w50}, but...)"
+ },
+ "s388:39": {
+  "src": "5a0adf0cb8",
+  "en": "(Can't I see {c23.k29} anymore?)"
+ },
+ "s388:40": {
+  "src": "a2414c39ce",
+  "en": "(There are so many other things that I have to do.)"
+ },
+ "s388:41": {
+  "src": "2339ed41c1",
+  "en": "(And I don't know if Sensei even wants me to keep looking for him...)"
+ },
+ "s388:42": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s388:43": {
+  "src": "4e2ebac300",
+  "en": "(...But is that really all right...?)"
+ },
+ "s388:44": {
+  "src": "5bd22c7dfc",
+  "en": "Ahh, I don't know what to do anymore!"
+ },
+ "s388:45": {
+  "src": "2604bd912c",
+  "en": "At times like this, it's best to get moving. I'll practice with my sword."
+ },
+ "s388:46": {
+  "src": "cabb96ee0b",
+  "en": "Hyah!"
+ },
+ "s388:47": {
+  "src": "7b61fa2e5a",
+  "en": "Taaah!!"
+ },
+ "s388:48": {
+  "src": "a6bcf5f97d",
+  "en": "--Your sword is wavering."
+ },
+ "s388:49": {
+  "src": "df845f141c",
+  "en": "Huh...?"
+ },
+ "s388:50": {
+  "src": "ddc007d983",
+  "en": "...{c23.k29}...?"
+ },
+ "s388:51": {
+  "src": "812341d22c",
+  "en": "{c23.k21}. A clouded sword can cut nothing."
+ },
+ "s388:52": {
+  "src": "930988bb8c",
+  "en": "{c23.k29}...! It's really-- you, {c23.k29}...?"
+ },
+ "s388:53": {
+  "src": "1eaddbf339",
+  "en": "Yes."
+ },
+ "s388:54": {
+  "src": "70fea36d41",
+  "en": "Why are you here...? --Never mind that, where have you been until now?"
+ },
+ "s388:55": {
+  "src": "afa5097564",
+  "en": "I cannot answer."
+ },
+ "s388:56": {
+  "src": "00c06cbf89",
+  "en": "Why did you disappear?"
+ },
+ "s388:57": {
+  "src": "afa5097564",
+  "en": "I cannot answer."
+ },
+ "s388:58": {
+  "src": "9e0aa2051f",
+  "en": "(That time... It's the same as when he trained me for the last time...)"
+ },
+ "s388:59": {
+  "src": "82c74479ee",
+  "en": "({c23.k29} won't answer anything...)"
+ },
+ "s388:60": {
+  "src": "b6ce5fda57",
+  "en": "Then why are you here now...? Why are you teaching me the sword?"
+ },
+ "s388:61": {
+  "src": "5a01c6178a",
+  "en": "Because it is necessary."
+ },
+ "s388:62": {
+  "src": "9a21de9f75",
+  "en": "Necessary...?"
+ },
+ "s388:63": {
+  "src": "2589537c46",
+  "en": "Yes. As is meeting here and now."
+ },
+ "s388:64": {
+  "src": "adfd36f80d",
+  "en": "You came to stop the {w244} here at {w50}, did you not?"
+ },
+ "s388:65": {
+  "src": "85fbc0be11",
+  "en": "I will lend you my strength."
+ },
+ "s388:66": {
+  "src": "f9404eae0f",
+  "en": "Does that mean that you're coming back to us?"
+ },
+ "s388:67": {
+  "src": "686b4ef765",
+  "en": "Of course."
+ },
+ "s388:68": {
+  "src": "e8526f8d75",
+  "en": "I am one of the {w480}. I exist to protect you."
+ },
+ "s388:69": {
+  "src": "6a9694d6e1",
+  "en": "Thank you very much, {c23.k29}."
+ },
+ "s388:70": {
+  "src": "ecd6bcb7bc",
+  "en": "You need not thank me. ...Let us go back to the others."
+ },
+ "s388:71": {
+  "src": "e6169dfb40",
+  "en": "Oh, {c23.k29}, please wait!"
+ },
+ "s388:72": {
+  "src": "0628a72d67",
+  "en": "You all seem to be well."
+ },
+ "s388:73": {
+  "src": "0de2f53c0c",
+  "en": "{c23.k29}..."
+ },
+ "s388:74": {
+  "src": "2df8ca930c",
+  "en": "{c23.k21}, well done! You found {c23.k29} for us."
+ },
+ "s388:75": {
+  "src": "8828071cf9",
+  "en": "{c23.k29}, you disappeared so suddenly that we were all worried."
+ },
+ "s388:76": {
+  "src": "f2d04375d4",
+  "en": "I see. Forgive me."
+ },
+ "s388:77": {
+  "src": "4e48a4fe74",
+  "en": "Well, you're one of the {w480}, so don't worry the {w479} too much, {c23.k29}."
+ },
+ "s388:78": {
+  "src": "2bf4db6d29",
+  "en": "That's not convincing at all, coming from you."
+ },
+ "s388:79": {
+  "src": "9c605decd9",
+  "en": "By the way, {c23.k29}. We..."
+ },
+ "s388:80": {
+  "src": "66552f5251",
+  "en": "I know. You came to stop the {w244}."
+ },
+ "s388:81": {
+  "src": "2ec0a3f19f",
+  "en": "They are not here."
+ },
+ "s388:82": {
+  "src": "b0d12a5aa7",
+  "en": "So we've got no clue to the {w244}."
+ },
+ "s388:83": {
+  "src": "e5c180fa72",
+  "en": "Why don't we go back to {w102} once, for now?"
+ },
+ "s388:84": {
+  "src": "a6ee530701",
+  "en": "Let's think about what to do next somewhere where we can settle down."
+ },
+ "s388:85": {
+  "src": "19f2590ecc",
+  "en": "Let's go to {w102}, and all think about what to do next."
+ }
+}

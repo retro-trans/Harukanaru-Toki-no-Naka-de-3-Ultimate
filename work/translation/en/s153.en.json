@@ -1,0 +1,410 @@
+{
+ "s153:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s153:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s153:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s153:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s153:4": {
+  "src": "2329a924ba",
+  "en": "Common A, Chapter 7"
+ },
+ "s153:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s153:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s153:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s153:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s153:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s153:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s153:11": {
+  "src": "86288baa1e",
+  "en": "I'll go to {w47} with {c23.k23}."
+ },
+ "s153:12": {
+  "src": "e0e775ea34",
+  "en": "I'll stay in {w46} with everyone."
+ },
+ "s153:13": {
+  "src": "ddcec46ed5",
+  "en": "Let's go as far as {w79}, for a start."
+ },
+ "s153:14": {
+  "src": "7bf9d3b578",
+  "en": "Shall we go back to {w46} for now?"
+ },
+ "s153:15": {
+  "src": "95ee06eeb1",
+  "en": "Some time after {c23.k35} went back to {w47}, a letter from {w47} reached us."
+ },
+ "s153:16": {
+  "src": "985cdc08fa",
+  "en": "{c23.k23} was held responsible for the defeat at {w53}, and stripped of his post as commander of the {w245}."
+ },
+ "s153:17": {
+  "src": "529b9394e4",
+  "en": "In his place, {c23.k27}, the {w296}, was put in charge of the {w245} army, but..."
+ },
+ "s153:18": {
+  "src": "91ee36be28",
+  "en": "{c23.k23} was confined to his quarters... and as the days went by, no pardon came from {c23.k34}."
+ },
+ "s153:19": {
+  "src": "847d628e67",
+  "en": "It seems that {c23.k34} is furious."
+ },
+ "s153:20": {
+  "src": "f45b751ef6",
+  "en": "{c23.k34} must have thought that we'd win..."
+ },
+ "s153:21": {
+  "src": "1d0bf11812",
+  "en": "\"Winning and losing are a soldier's lot.\" It's only natural to lose a battle sometimes."
+ },
+ "s153:22": {
+  "src": "aac4bdd475",
+  "en": "And yet that bastard {c23.k34}--"
+ },
+ "s153:23": {
+  "src": "369561bf57",
+  "en": "To think he'd fire a general just for losing one battle."
+ },
+ "s153:24": {
+  "src": "3b521e3620",
+  "en": "That's why I hate people who don't know anything about war."
+ },
+ "s153:25": {
+  "src": "75116ae8c2",
+  "en": "Don't speak ill of {c23.k34}!"
+ },
+ "s153:26": {
+  "src": "d77066b4ac",
+  "en": "I won't allow you to insult {c23.k34}. The defeat was my responsibility."
+ },
+ "s153:27": {
+  "src": "5366e27838",
+  "en": "It's only natural that {c23.k34} should judge that I'm not fit to be a general of the {w245}."
+ },
+ "s153:28": {
+  "src": "45825aeaea",
+  "en": "Huh, you still believe in your brother after he treats you like this?"
+ },
+ "s153:29": {
+  "src": "42c62b08c4",
+  "en": "It's thanks to you that the {w245} hold {w46} now in the first place."
+ },
+ "s153:30": {
+  "src": "55c4d7c888",
+  "en": "{c23.k23}, aren't you mad about it at all?"
+ },
+ "s153:31": {
+  "src": "dd6d55b085",
+  "en": "Of course I am! I..."
+ },
+ "s153:32": {
+  "src": "eb0bdd7197",
+  "en": "I don't care about being the general. But to be taken off the battlefield..."
+ },
+ "s153:33": {
+  "src": "b4f7c62587",
+  "en": "Why not try meeting {c23.k34} in person?"
+ },
+ "s153:34": {
+  "src": "5455d0ce5a",
+  "en": "Meet {c23.k34}... in person...?"
+ },
+ "s153:35": {
+  "src": "ea14d4621f",
+  "en": "Yes. If you tell him what you truly think--"
+ },
+ "s153:36": {
+  "src": "bde4a007ed",
+  "en": "will {c23.k34}, too, not come to understand?"
+ },
+ "s153:37": {
+  "src": "a3271a2678",
+  "en": "Hmm, I wonder... He might not hear you out so easily."
+ },
+ "s153:38": {
+  "src": "ef47c74430",
+  "en": "But sending letters has no effect."
+ },
+ "s153:39": {
+  "src": "2e134545e4",
+  "en": "Either way, it may be necessary to meet him in person."
+ },
+ "s153:40": {
+  "src": "b2cb3e3806",
+  "en": "You're right. ...I think I'll go down to {w47} to explain myself."
+ },
+ "s153:41": {
+  "src": "c8144113b8",
+  "en": "{c23.k27}, I leave the rest to you."
+ },
+ "s153:42": {
+  "src": "9df4151093",
+  "en": "I... don't mind that, but..."
+ },
+ "s153:43": {
+  "src": "68a251e92e",
+  "en": "But... you're really going to {w47}? To meet {c23.k34}?"
+ },
+ "s153:44": {
+  "src": "6e97516aa7",
+  "en": "Yes. You're the one who commands the {w245} army. I'm counting on you for the rest."
+ },
+ "s153:45": {
+  "src": "3dace2ff2d",
+  "en": "{c23.k23} is going away to {w47}... What should I do?"
+ },
+ "s153:46": {
+  "src": "fd6bf0cbe4",
+  "en": "This is my own problem. I don't mean to drag anyone else into it."
+ },
+ "s153:47": {
+  "src": "444e440da6",
+  "en": "You're not dragging me into it!"
+ },
+ "s153:48": {
+  "src": "9267489f4a",
+  "en": "We're friends, aren't we? I want to go too, because I'm worried."
+ },
+ "s153:49": {
+  "src": "656f1797e5",
+  "en": "{c18}If {c23.k21} thinks so, then I am sure... that it is right.{c19}"
+ },
+ "s153:50": {
+  "src": "b8c595922e",
+  "en": "{c23.k23}, may I-- come with you, too?"
+ },
+ "s153:51": {
+  "src": "7d8cd42017",
+  "en": "{c23.k23}, perhaps you'd better have them go with you."
+ },
+ "s153:52": {
+  "src": "17a524983c",
+  "en": "That {w473} and the {w477} are with you--"
+ },
+ "s153:53": {
+  "src": "93c4298ed9",
+  "en": "might be something that will move {c23.k34}."
+ },
+ "s153:54": {
+  "src": "6f72ec6658",
+  "en": "No, rather, won't you go with {c23.k23}, if you can?"
+ },
+ "s153:55": {
+  "src": "e7652328f2",
+  "en": "Huh?! You mean... me?"
+ },
+ "s153:56": {
+  "src": "bda167c3c9",
+  "en": "Yes, if you don't mind."
+ },
+ "s153:57": {
+  "src": "514ec9d007",
+  "en": "It's not that I don't want to go..."
+ },
+ "s153:58": {
+  "src": "bf493a141c",
+  "en": "I just don't think I could do anything, even if I went with him."
+ },
+ "s153:59": {
+  "src": "ef4a62c06d",
+  "en": "That's not true."
+ },
+ "s153:60": {
+  "src": "1163df9b37",
+  "en": "{c23.k34} is someone with a strong interest in \"power,\" after all."
+ },
+ "s153:61": {
+  "src": "ca99d8a3a1",
+  "en": "You're right. If you and {c23.k31} go together, he might not turn you away..."
+ },
+ "s153:62": {
+  "src": "9d834fdbf4",
+  "en": "... Yeah, okay. Let's go together, {c23.k31}."
+ },
+ "s153:63": {
+  "src": "f4befaa6ad",
+  "en": "All right, if that is what {c23.k21} wishes."
+ },
+ "s153:64": {
+  "src": "c87fce8e8b",
+  "en": "Is that how it works?"
+ },
+ "s153:65": {
+  "src": "c57d4e7411",
+  "en": "Yeah, then it's settled. Let's go to {w47} together, {c23.k23}."
+ },
+ "s153:66": {
+  "src": "02a63ef050",
+  "en": "Then, {c23.k26}, let's get ready for the journey."
+ },
+ "s153:67": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s153:68": {
+  "src": "969d5d912e",
+  "en": "{c23.k26} is going, too. You have looked worried for a while now."
+ },
+ "s153:69": {
+  "src": "c07d6c8c12",
+  "en": "--I'm no match for you."
+ },
+ "s153:70": {
+  "src": "6ff5a05b50",
+  "en": "Oh, right. {w47} is your hometown, too, {c23.k26}."
+ },
+ "s153:71": {
+  "src": "7b3dd38761",
+  "en": "That's... right. {w47} is {w47}, even if it's in a different world."
+ },
+ "s153:72": {
+  "src": "39f42fec42",
+  "en": "I might be of some use."
+ },
+ "s153:73": {
+  "src": "f8d6fb48ae",
+  "en": "We will look after things while you are away. {w47} is far, but..."
+ },
+ "s153:74": {
+  "src": "8235b7c718",
+  "en": "Yes, we'll be fine. We'll come right back to {w46}."
+ },
+ "s153:75": {
+  "src": "14df694bdc",
+  "en": "Yeah, I'll be looking forward to my souvenir."
+ },
+ "s153:76": {
+  "src": "e0ed6c3cdc",
+  "en": "{c23.k21}, please be safe."
+ },
+ "s153:77": {
+  "src": "ea51509a3f",
+  "en": "Yeah, you take care, too, {c23.k30}."
+ },
+ "s153:78": {
+  "src": "09d6c4404f",
+  "en": "We left {w46}, went through the {w275}, and headed east."
+ },
+ "s153:79": {
+  "src": "88e82fd3cb",
+  "en": "(It's already been half a month since we got to {w47}...)"
+ },
+ "s153:80": {
+  "src": "96656c3966",
+  "en": "({c23.k23} has sent any number of letters, asking to meet...)"
+ },
+ "s153:81": {
+  "src": "35fb5942c4",
+  "en": "(but there hasn't been a word from {c23.k34}.)"
+ },
+ "s153:82": {
+  "src": "c7815a8e9b",
+  "en": "{c23.k23}... No. There is no answer today, either."
+ },
+ "s153:83": {
+  "src": "29c6ce3586",
+  "en": "{c18}Why-- does {c23.k34}...?"
+ },
+ "s153:84": {
+  "src": "81613c6c87",
+  "en": "{c23.k34}..."
+ },
+ "s153:85": {
+  "src": "d94417eb65",
+  "en": "Is it because I betrayed {c23.k34}'s expectations...?"
+ },
+ "s153:86": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s153:87": {
+  "src": "55e17b5d3b",
+  "en": "We can't go on waiting for an answer from {w79} any longer, either."
+ },
+ "s153:88": {
+  "src": "9ff72d53c8",
+  "en": "Even if we keep on waiting like this..."
+ },
+ "s153:89": {
+  "src": "65142d8c3d",
+  "en": "You're right, we have to do something."
+ },
+ "s153:90": {
+  "src": "82b5a327a0",
+  "en": "If we go and see him in person, I'm sure he'll meet us. You're brothers, after all."
+ },
+ "s153:91": {
+  "src": "a33f31e657",
+  "en": "You're right. People tell their feelings with words."
+ },
+ "s153:92": {
+  "src": "1047f368a3",
+  "en": "Let's go close enough for your voice to reach him, {c23.k23}."
+ },
+ "s153:93": {
+  "src": "6b843877f5",
+  "en": "{c18}..."
+ },
+ "s153:94": {
+  "src": "f0651bb67b",
+  "en": "Rather than idle away my time here, maybe that's..."
+ },
+ "s153:95": {
+  "src": "ffd8512785",
+  "en": "Please wait, {c23.k23}."
+ },
+ "s153:96": {
+  "src": "33d8b07519",
+  "en": "If you're going back to {w46}, why not appeal to them at {w79} in person first?"
+ },
+ "s153:97": {
+  "src": "bb4026987c",
+  "en": "Then maybe... if you go that far... he might meet you."
+ },
+ "s153:98": {
+  "src": "0bea80c215",
+  "en": "You can't just give up like this, can you?"
+ },
+ "s153:99": {
+  "src": "5cbc7db04a",
+  "en": "It's close by... so it won't take very long."
+ },
+ "s153:100": {
+  "src": "4b3751d125",
+  "en": "You're right. If I go and visit in person, I'm sure that a way will open."
+ },
+ "s153:101": {
+  "src": "e9dbcba6c2",
+  "en": "Let's go, {c23.k23}."
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "s292:0": {
+  "src": "85727c0342",
+  "en": "You tricked us!"
+ },
+ "s292:1": {
+  "src": "87fcdd0978",
+  "en": "Do you know how to mend {w226}?"
+ },
+ "s292:2": {
+  "src": "9b67dfc543",
+  "en": "I'm going to avenge {c23.k26}!"
+ },
+ "s292:3": {
+  "src": "2087b3de89",
+  "en": "Hey... I was wondering how you were doing."
+ },
+ "s292:4": {
+  "src": "24c0abf36b",
+  "en": "...Yes, I'm all right."
+ },
+ "s292:5": {
+  "src": "0debd48cef",
+  "en": "Oh, you don't have to force yourself to be cheerful."
+ },
+ "s292:6": {
+  "src": "1dd31f632f",
+  "en": "I just came to see how you are. Don't worry about me."
+ },
+ "s292:7": {
+  "src": "46f3cfca9c",
+  "en": "{c23.k21}... Ever since {c23.k26} was gone, a shadow has lain over your energy."
+ },
+ "s292:8": {
+  "src": "af832b29fb",
+  "en": "I see... I wish there was something that could comfort you, even just a little."
+ },
+ "s292:9": {
+  "src": "6c5a68d243",
+  "en": "Hey, {c23.k27}. Come with me for a minute."
+ },
+ "s292:10": {
+  "src": "1b885d6721",
+  "en": "...What is it? I wonder if something happened."
+ },
+ "s292:11": {
+  "src": "aeffe75bb8",
+  "en": "That thing like a scale, which {c23.k21} treasured..."
+ },
+ "s292:12": {
+  "src": "103d96dc5c",
+  "en": "I believe it was called {w226}."
+ },
+ "s292:13": {
+  "src": "3897466035",
+  "en": "Yeah, the one that shattered along with him, when {c23.k26} died at {w54}--"
+ },
+ "s292:14": {
+  "src": "b4b2692186",
+  "en": "What about it?"
+ },
+ "s292:15": {
+  "src": "8286918a15",
+  "en": "It looks like there's a way to put it back the way it was."
+ },
+ "s292:16": {
+  "src": "b6664b2ad9",
+  "en": "It's a story that the crows of {w48}-- our spies-- picked up."
+ },
+ "s292:17": {
+  "src": "63d27b638f",
+  "en": "What do you think of it?"
+ },
+ "s292:18": {
+  "src": "53f6591435",
+  "en": "Hmm... Isn't it kind of weird?"
+ },
+ "s292:19": {
+  "src": "cd17acb8f0",
+  "en": "I've been working as an {w247} all this time, you know."
+ },
+ "s292:20": {
+  "src": "13475f38e1",
+  "en": "I've never heard any stories about {w226}."
+ },
+ "s292:21": {
+  "src": "819bbcb343",
+  "en": "Yeah. And now, all of a sudden, there's a story about mending a broken scale..."
+ },
+ "s292:22": {
+  "src": "089ec25dae",
+  "en": "It's weird, any way you look at it, right?"
+ },
+ "s292:23": {
+  "src": "b9ed7e89a7",
+  "en": "I thought that it might cheer {c23.k21} up, even a little, but..."
+ },
+ "s292:24": {
+  "src": "f2f3ae73db",
+  "en": "we had better not let this story reach her ears, after all."
+ },
+ "s292:25": {
+  "src": "2260e72ea9",
+  "en": "Wait! There's a way to put {w226} back the way it was?"
+ },
+ "s292:26": {
+  "src": "58f655f071",
+  "en": "...Ngh!"
+ },
+ "s292:27": {
+  "src": "f04e66e0a2",
+  "en": "...{c23.k21}..."
+ },
+ "s292:28": {
+  "src": "443c5ffe18",
+  "en": "Please, tell me how!"
+ },
+ "s292:29": {
+  "src": "898327ee2e",
+  "en": "But it sounds pretty fishy, you know."
+ },
+ "s292:30": {
+  "src": "8aff81a963",
+  "en": "I don't care. If there's even a little chance that I can mend it...!"
+ },
+ "s292:31": {
+  "src": "bd005561d6",
+  "en": "I do not suppose... that we can act as if you had not heard."
+ },
+ "s292:32": {
+  "src": "cba3ccff0e",
+  "en": "The rumor was that it was on the outskirts of {w46}, in a place where no one goes."
+ },
+ "s292:33": {
+  "src": "3cc5edc345",
+  "en": "So it's... up ahead."
+ },
+ "s292:34": {
+  "src": "380925f8d3",
+  "en": "A way to change fate once more."
+ },
+ "s292:35": {
+  "src": "b1da740e53",
+  "en": "Is it in this cave? Where in the world--?"
+ },
+ "s292:36": {
+  "src": "584aba8795",
+  "en": "Wait, {c23.k21}... Someone is coming."
+ },
+ "s292:37": {
+  "src": "1ab4493ba6",
+  "en": "Hey, I've been waiting for you... {c23.k21}."
+ },
+ "s292:38": {
+  "src": "3b24be4041",
+  "en": "I heard that you'd shut yourself in, and lost all your spirit... but you look well enough."
+ },
+ "s292:39": {
+  "src": "9bce887bbd",
+  "en": "You lived through the shooting of the fan at {w54}..."
+ },
+ "s292:40": {
+  "src": "f8380a64f6",
+  "en": "...I'd be disappointed if you weren't at least that well..."
+ },
+ "s292:41": {
+  "src": "5167f0543d",
+  "en": "You're... {c23.k33}! Why are you here...?!"
+ },
+ "s292:42": {
+  "src": "f969ce4361",
+  "en": "Do you think... that it's a coincidence? You must miss that scale of yours quite badly..."
+ },
+ "s292:43": {
+  "src": "3940b582d6",
+  "en": "You're the one who called me out here, aren't you...?"
+ },
+ "s292:44": {
+  "src": "ba75f1ca5b",
+  "en": "To think that you'd fall for such an obvious trap..."
+ },
+ "s292:45": {
+  "src": "ab4c4dcf2c",
+  "en": "That a fool like you could survive... The {w480} must be quite good."
+ },
+ "s292:46": {
+  "src": "712b6d6cfd",
+  "en": "Heh... Not bad. Those eyes, burning with rage..."
+ },
+ "s292:47": {
+  "src": "8168ff479b",
+  "en": "{c23.k21}... take up your sword."
+ },
+ "s292:48": {
+  "src": "34a2b90ef5",
+  "en": "How easy... You amused me more than this at {w54}, but... How boring..."
+ },
+ "s292:49": {
+  "src": "cbf07ccf6e",
+  "en": "Heh, you do amuse me..."
+ },
+ "s292:50": {
+  "src": "2f1f1b3ef2",
+  "en": "I'll pull back from here for now..."
+ },
+ "s292:51": {
+  "src": "e320eff043",
+  "en": "Wait!"
+ },
+ "s292:52": {
+  "src": "dc683799b5",
+  "en": "...The way to put {w226} back the way it was... So it was a lie, after all..."
+ },
+ "s292:53": {
+  "src": "bb74d74e25",
+  "en": "There's no way... to put the scale back the way it was--"
+ },
+ "s292:54": {
+  "src": "38039d1547",
+  "en": "{c23.k21}..."
+ },
+ "s292:55": {
+  "src": "53924049ab",
+  "en": "There's no way to change this fate anymore..."
+ },
+ "s292:56": {
+  "src": "b40ca9b09c",
+  "en": "Nothing at all--"
+ },
+ "s292:57": {
+  "src": "0c0aeedb98",
+  "en": "{c23.k21}, do you want a scale? If I give you my scale, will that grant your wish?"
+ },
+ "s292:58": {
+  "src": "7200de3b64",
+  "en": "You can't do that! I don't want to take your scale from you, {c23.k31}!"
+ },
+ "s292:59": {
+  "src": "b30086c21c",
+  "en": "But I want to grant {c23.k21}'s wish."
+ },
+ "s292:60": {
+  "src": "c66e5cfb4a",
+  "en": "No... I can't do something like that."
+ },
+ "s292:61": {
+  "src": "6869ca0380",
+  "en": "I don't want anyone to be sacrificed."
+ },
+ "s292:62": {
+  "src": "eea1a2709a",
+  "en": "That isn't what I want to do."
+ },
+ "s292:63": {
+  "src": "2b75e9e4e3",
+  "en": "{c23.k21}... Wish. Only that strong prayer can give power a form."
+ },
+ "s292:64": {
+  "src": "70cb4d7200",
+  "en": "What are you saying? A prayer...?"
+ },
+ "s292:65": {
+  "src": "17c010a9a6",
+  "en": "Draw it into reality. Draw in your wish."
+ },
+ "s292:66": {
+  "src": "c053e64833",
+  "en": "I don't understand, {c23.k31}."
+ },
+ "s292:67": {
+  "src": "f3697c3783",
+  "en": "But... what I wish for is--"
+ },
+ "s292:68": {
+  "src": "8ac87fdffc",
+  "en": "--...Once more..."
+ },
+ "s292:69": {
+  "src": "3d1986c8f6",
+  "en": "--I want to see him."
+ },
+ "s292:70": {
+  "src": "d96d66c6df",
+  "en": "{c23.k26}, once more..."
+ },
+ "s292:71": {
+  "src": "5bdb14f09e",
+  "en": "I want to see him...!"
+ },
+ "s292:72": {
+  "src": "624d2c26f5",
+  "en": "That wish of the {w479}--"
+ },
+ "s292:73": {
+  "src": "14ee3c1f57",
+  "en": "The scale is--"
+ },
+ "s292:74": {
+  "src": "d25b7811d3",
+  "en": "...back... the way it was?"
+ },
+ "s292:75": {
+  "src": "0d42e21b74",
+  "en": "Is this scale... real? Is it the same as the one that I had?"
+ },
+ "s292:76": {
+  "src": "f79e57f00d",
+  "en": "I don't even know if I can really cross time and space with this scale... But..."
+ },
+ "s292:77": {
+  "src": "29a3cec4d1",
+  "en": "I couldn't leave it like that."
+ },
+ "s292:78": {
+  "src": "e4d4616b79",
+  "en": "I haven't told {c23.k26} anything yet."
+ },
+ "s292:79": {
+  "src": "919feb69ce",
+  "en": "I don't want it to end with me never telling him, and only regretting it."
+ },
+ "s292:80": {
+  "src": "4761479714",
+  "en": "The words that I couldn't tell him that night--"
+ },
+ "s292:81": {
+  "src": "d66538d737",
+  "en": "Just once is enough! Let me cross time and space."
+ },
+ "s292:82": {
+  "src": "8ea6bb45c0",
+  "en": "Lead me to {c23.k26}!!"
+ },
+ "s292:83": {
+  "src": "ff4aea03a6",
+  "en": "I'll reach him, no matter what."
+ },
+ "s292:84": {
+  "src": "dabd9ec153",
+  "en": "I'll cross time and space, whatever it takes!"
+ },
+ "s292:85": {
+  "src": "ef6be17041",
+  "en": "Senpai."
+ },
+ "s292:86": {
+  "src": "8f9bd7ad45",
+  "en": "{c23.k26}'s voice is sure to tell me the way."
+ },
+ "s292:87": {
+  "src": "c2765ea69d",
+  "en": "I'm coming now."
+ },
+ "s292:88": {
+  "src": "955d682541",
+  "en": "Once more, to that day, where {c23.k26} is--"
+ }
+}

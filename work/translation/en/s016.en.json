@@ -1,0 +1,884 @@
+{
+ "s016:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s016:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s016:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s016:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s016:4": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s016:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s016:6": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s016:7": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s016:8": {
+  "src": "89f29b9960",
+  "en": "But this child being {w10} is the truth."
+ },
+ "s016:9": {
+  "src": "275199ac41",
+  "en": "I guess I can't blame you... I can hardly believe it myself."
+ },
+ "s016:10": {
+  "src": "6c37c4d35f",
+  "en": "You two only ever agree at times like this."
+ },
+ "s016:11": {
+  "src": "924b5ab05c",
+  "en": "{c23.k25}, {c23.k27}, you're not surprised."
+ },
+ "s016:12": {
+  "src": "2ca98b6d4b",
+  "en": "Not until we find {c23.k22}."
+ },
+ "s016:13": {
+  "src": "544639b19a",
+  "en": "Of course I want to go home."
+ },
+ "s016:14": {
+  "src": "544639b19a",
+  "en": "Of course I want to go home."
+ },
+ "s016:15": {
+  "src": "3136b4c90e",
+  "en": "Yeah... I hope we can all go there someday."
+ },
+ "s016:16": {
+  "src": "88b1eb72f9",
+  "en": "(Once I've managed to save everyone...)"
+ },
+ "s016:17": {
+  "src": "95b1c63818",
+  "en": "Maybe it'd be nice to just live here."
+ },
+ "s016:18": {
+  "src": "e15e84045b",
+  "en": "We had come to a town called {w46}."
+ },
+ "s016:19": {
+  "src": "cc1ef14b94",
+  "en": "They say it's one of the biggest towns in this world.",
+  "drop": [
+   "{w46}"
+  ]
+ },
+ "s016:20": {
+  "src": "384de6bbe8",
+  "en": "As we walked along, we saw one big temple and shrine after another."
+ },
+ "s016:21": {
+  "src": "3ac47b5813",
+  "en": "So this is {w46}... It's kind of like a samurai movie set, isn't it?"
+ },
+ "s016:22": {
+  "src": "e90794dae9",
+  "en": "Haha. Honestly, Senpai, you're so carefree."
+ },
+ "s016:23": {
+  "src": "b4c4fafefb",
+  "en": "And here I am, unable to think of anything but what we should do from now on."
+ },
+ "s016:24": {
+  "src": "c4cd13926b",
+  "en": "Say, why don't you come to my house? We have a residence here in {w46}."
+ },
+ "s016:25": {
+  "src": "53b347f36c",
+  "en": "{c23.k30}'s real home is in {w47}, but it seems her brother rents a residence in {w46}, too."
+ },
+ "s016:26": {
+  "src": "a88cb7f17b",
+  "en": "We had nowhere else to go, so we let {c23.k30} take us to her house."
+ },
+ "s016:27": {
+  "src": "5105d2aa75",
+  "en": "Well, {c23.k26}'s right. We need to think about what to do from here."
+ },
+ "s016:28": {
+  "src": "554b8ee8d8",
+  "en": "We can't just keep relying on other people."
+ },
+ "s016:29": {
+  "src": "0174f65bc1",
+  "en": "Once again, we ended up staying with {c23.k30} and {c23.k27} at the {w65}."
+ },
+ "s016:30": {
+  "src": "d583cd4dcf",
+  "en": "Thank you, {c23.k30}. I'm really sorry to put you to so much trouble."
+ },
+ "s016:31": {
+  "src": "0600cdec67",
+  "en": "Oh, don't worry about that. Please, make yourselves at home."
+ },
+ "s016:32": {
+  "src": "8f52454a90",
+  "en": "If you like, you could even stay here for good. I'd be glad."
+ },
+ "s016:33": {
+  "src": "2615eca65e",
+  "en": "Thank you so much for being so kind to us."
+ },
+ "s016:34": {
+  "src": "de3ea5a2a2",
+  "en": "It looks like we'll be able to settle down and look for a way back to our own world."
+ },
+ "s016:35": {
+  "src": "c749b2ac9e",
+  "en": "Right now we don't have the slightest idea how to get back."
+ },
+ "s016:36": {
+  "src": "b8f29948bf",
+  "en": "They say the {w477} before you came from a different world, too."
+ },
+ "s016:37": {
+  "src": "49a62e2e26",
+  "en": "Someone who knew her might be able to tell us something."
+ },
+ "s016:38": {
+  "src": "9092a39d8a",
+  "en": "But we don't even know if the last {w477} ever made it back to her own world."
+ },
+ "s016:39": {
+  "src": "d9bb303930",
+  "en": "So it's possible... that she never found a way home."
+ },
+ "s016:40": {
+  "src": "58062e7bdb",
+  "en": "{c23.k26}, do you both want to go back to your own time and place?"
+ },
+ "s016:41": {
+  "src": "122d0358a0",
+  "en": "Yes. I'd like to go home."
+ },
+ "s016:42": {
+  "src": "7c56194ea6",
+  "en": "What about you, {c23.k21}? Do you want to go home?"
+ },
+ "s016:43": {
+  "src": "cbd24e074f",
+  "en": "If we really can go back to our own world..."
+ },
+ "s016:44": {
+  "src": "d202df7d9a",
+  "en": "Who is \"Masaomi\"?"
+ },
+ "s016:45": {
+  "src": "a8e7419574",
+  "en": "He's a friend of mine, and {c23.k26}'s big brother."
+ },
+ "s016:46": {
+  "src": "d7a96b5131",
+  "en": "We got separated in the place we were pulled into on our way to this world."
+ },
+ "s016:47": {
+  "src": "5a7bad8a27",
+  "en": "I'm worried about him... I hope he's all right."
+ },
+ "s016:48": {
+  "src": "77f3b4a384",
+  "en": "Yes, so do I."
+ },
+ "s016:49": {
+  "src": "3013c7843f",
+  "en": "Knowing {c23.k22}, I'm sure he's fine no matter what's happened, but still..."
+ },
+ "s016:50": {
+  "src": "109ae1d04c",
+  "en": "You're right, though. We ought to look for him."
+ },
+ "s016:51": {
+  "src": "38abab2433",
+  "en": "Did he disappear in the space between the ages?"
+ },
+ "s016:52": {
+  "src": "5e8d2618bf",
+  "en": "Yeah... If we could get back to that place, maybe we'd find him."
+ },
+ "s016:53": {
+  "src": "7f42d18f4b",
+  "en": "And our moms and dads must be worried, too..."
+ },
+ "s016:54": {
+  "src": "9aa93bde12",
+  "en": "If we really can go back to our own world..."
+ },
+ "s016:55": {
+  "src": "941a0cbfca",
+  "en": "I'd love for all of you to see it."
+ },
+ "s016:56": {
+  "src": "c3726ef2e1",
+  "en": "I'm sure it must be a lovely place. I'd like to go there, too."
+ },
+ "s016:57": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s016:58": {
+  "src": "8b4e3c7a86",
+  "en": "But only after I've done everything I need to do here."
+ },
+ "s016:59": {
+  "src": "f8092027f0",
+  "en": "The things only the {w477} can do, and others, too... The things only I can do."
+ },
+ "s016:60": {
+  "src": "dad25c5b01",
+  "en": "Yes! There are many things that only my {c23.k21} can do."
+ },
+ "s016:61": {
+  "src": "42a3753316",
+  "en": "Huh? Are there really?"
+ },
+ "s016:62": {
+  "src": "a47392266f",
+  "en": "Yeah. I think I like this world, too."
+ },
+ "s016:63": {
+  "src": "24512a1742",
+  "en": "You want to go home after all, don't you, {c23.k26}?"
+ },
+ "s016:64": {
+  "src": "2de06be8d5",
+  "en": "No... I... It's not... really..."
+ },
+ "s016:65": {
+  "src": "9cc158e317",
+  "en": "If that's how you feel, Senpai... then I don't have any particular reason to go back, either..."
+ },
+ "s016:66": {
+  "src": "348c9d76e3",
+  "en": "...?"
+ },
+ "s016:67": {
+  "src": "4ea7398e07",
+  "en": "No... It's nothing. Please forget I said anything."
+ },
+ "s016:68": {
+  "src": "a3abae751a",
+  "en": "But a world with this much war in it can't be an easy place to live."
+ },
+ "s016:69": {
+  "src": "857e35e282",
+  "en": "That's true. The people here have it hard, too. We've got to do something..."
+ },
+ "s016:70": {
+  "src": "05786fa491",
+  "en": "{c23.k21}, will you seal them?"
+ },
+ "s016:71": {
+  "src": "8eeaec6f30",
+  "en": "Yeah. I think sealing the {w30} is something {w46} needs."
+ },
+ "s016:72": {
+  "src": "6a7fdbac69",
+  "en": "I understand. If that is what {c23.k21} wishes."
+ },
+ "s016:73": {
+  "src": "b2940a3761",
+  "en": "...No. Not enough. The gap will not open."
+ },
+ "s016:74": {
+  "src": "10bec394e6",
+  "en": "This is..."
+ },
+ "s016:75": {
+  "src": "a136e9c5c6",
+  "en": "Just now, it felt just like when I came to this world."
+ },
+ "s016:76": {
+  "src": "7cd573ebca",
+  "en": "But, um... Nothing happened... right?"
+ },
+ "s016:77": {
+  "src": "6d9e197c39",
+  "en": "I'm sorry..."
+ },
+ "s016:78": {
+  "src": "32bdaebe40",
+  "en": "I will help {c23.k21}, too. Power..."
+ },
+ "s016:79": {
+  "src": "32da4c8539",
+  "en": "{c18}Give {c23.k21} power..."
+ },
+ "s016:80": {
+  "src": "10bec394e6",
+  "en": "This is..."
+ },
+ "s016:81": {
+  "src": "0fa21ea24e",
+  "en": "...No. It's not enough..."
+ },
+ "s016:82": {
+  "src": "3dd10811aa",
+  "en": "{c23.k31}, what on earth was that just now?"
+ },
+ "s016:83": {
+  "src": "1d133c5740",
+  "en": "Is it something like the power of the {w472}?"
+ },
+ "s016:84": {
+  "src": "eb6dfe7018",
+  "en": "{c18}No. It is different from the {w480}."
+ },
+ "s016:85": {
+  "src": "a44df230d3",
+  "en": "That was the power of a god. A glimpse, I would say, of {w473}'s power."
+ },
+ "s016:86": {
+  "src": "bd0e9051d5",
+  "en": "B-{c23.k25}?! How long have you been there?"
+ },
+ "s016:87": {
+  "src": "e63153e582",
+  "en": "Heh. I did call out to you, you know. You must have been concentrating."
+ },
+ "s016:88": {
+  "src": "81d19ca5cc",
+  "en": "I'm sorry for startling you. I just thought it sounded like a rather fascinating conversation."
+ },
+ "s016:89": {
+  "src": "3dac96b6a8",
+  "en": "{c23.k30}, you knew it as well, didn't you?"
+ },
+ "s016:90": {
+  "src": "a564fbe6e8",
+  "en": "That this is {w473}. The yang half of {w474}, \"{w10}.\""
+ },
+ "s016:91": {
+  "src": "7872cbc153",
+  "en": "I'm sorry, {c23.k21}. I wasn't certain of it myself."
+ },
+ "s016:92": {
+  "src": "55e6054a98",
+  "en": "This child is... {w473}...?"
+ },
+ "s016:93": {
+  "src": "f282786eaf",
+  "en": "Wait a minute. Isn't {w473} supposed to be a god?"
+ },
+ "s016:94": {
+  "src": "47b2ac7420",
+  "en": "Yes. It's the name of a god in the shape of a dragon."
+ },
+ "s016:95": {
+  "src": "e45de09b36",
+  "en": "{w25}, who chose me as {w479}, was a dragon with beautiful scales that shone black."
+ },
+ "s016:96": {
+  "src": "f6f3fe2a8d",
+  "en": "But the power flowing through the {w475} stopped... and little by little, he could no longer keep his body..."
+ },
+ "s016:97": {
+  "src": "9ed8af7602",
+  "en": "His scales vanished, one after another."
+ },
+ "s016:98": {
+  "src": "8eb25ab5c3",
+  "en": "And then he was no longer in the shape of a dragon."
+ },
+ "s016:99": {
+  "src": "e65c5f7239",
+  "en": "The dragon turned into a person?"
+ },
+ "s016:100": {
+  "src": "24b4c817b2",
+  "en": "You mean you saw that happen, {c23.k30}?"
+ },
+ "s016:101": {
+  "src": "88149875da",
+  "en": "Yes."
+ },
+ "s016:102": {
+  "src": "e516bbc85f",
+  "en": "Then {c23.k31} here really is..."
+ },
+ "s016:103": {
+  "src": "764634e67a",
+  "en": "A dragon and its {w479} are joined."
+ },
+ "s016:104": {
+  "src": "1ab5e69a39",
+  "en": "{c23.k21} was a person, so I took the likeness of a person, too."
+ },
+ "s016:105": {
+  "src": "72f774d7f9",
+  "en": "I see..."
+ },
+ "s016:106": {
+  "src": "7df9a034a0",
+  "en": "{c23.k21}, do I really... look like a person?"
+ },
+ "s016:107": {
+  "src": "d2572f4213",
+  "en": "Yeah. You look human and nothing else."
+ },
+ "s016:108": {
+  "src": "3bfc64fa76",
+  "en": "So much that I can hardly believe you're a god, or a dragon..."
+ },
+ "s016:109": {
+  "src": "ea06603332",
+  "en": "I'm glad."
+ },
+ "s016:110": {
+  "src": "93595681df",
+  "en": "{c23.k31}, were you the one who chose the {w480} and the {w479}?"
+ },
+ "s016:111": {
+  "src": "085fa02a18",
+  "en": "No, the {w472} chooses the {w480}. The {w479} is chosen by time and space, and... yes, by me."
+ },
+ "s016:112": {
+  "src": "b00e3970e6",
+  "en": "Then you're the one who brought {c23.k26} and {c23.k21} to this world, aren't you?"
+ },
+ "s016:113": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s016:114": {
+  "src": "d944bfae26",
+  "en": "I knew it...!"
+ },
+ "s016:115": {
+  "src": "6c3cd8ec7b",
+  "en": "We came to this world because I spoke to you, {c23.k31}?!"
+ },
+ "s016:116": {
+  "src": "5cb8e4ac92",
+  "en": "{c23.k21}, was it wrong?"
+ },
+ "s016:117": {
+  "src": "4e68e48534",
+  "en": "Was it wrong? Well, yes! It's a problem!"
+ },
+ "s016:118": {
+  "src": "6641fa4437",
+  "en": "You can't just suddenly bring us to a place like this."
+ },
+ "s016:119": {
+  "src": "4fc8006810",
+  "en": "I'm sorry. I thought I had to choose the {w479}."
+ },
+ "s016:120": {
+  "src": "de1933336f",
+  "en": "Maybe it was something you needed to do, {c23.k31}, but still..."
+ },
+ "s016:121": {
+  "src": "948de16a27",
+  "en": "{c23.k21}... I'm sorry."
+ },
+ "s016:122": {
+  "src": "88d227d9f8",
+  "en": "{c23.k21}, choosing a {w479} is what dragons do. Please don't be too hard on them."
+ },
+ "s016:123": {
+  "src": "80df4e5507",
+  "en": "You're right. There's no use complaining about it now."
+ },
+ "s016:124": {
+  "src": "9cc6a58078",
+  "en": "But... someday we do have to go back to our own world."
+ },
+ "s016:125": {
+  "src": "82975e00c1",
+  "en": "We're already here, so there's nothing we can do about that part..."
+ },
+ "s016:126": {
+  "src": "467eaf7c78",
+  "en": "But if you know a way home, would you tell us?"
+ },
+ "s016:127": {
+  "src": "056f0917ee",
+  "en": "Yeah. {c23.k31}, you must know one, right?"
+ },
+ "s016:128": {
+  "src": "75924d46f5",
+  "en": "...I tried it just now. The path will not open. I don't have... enough power."
+ },
+ "s016:129": {
+  "src": "3846e61d24",
+  "en": "What?!"
+ },
+ "s016:130": {
+  "src": "334daa2c40",
+  "en": "I can open a path from the gap between the ages to this world, but I cannot open one back into the gap."
+ },
+ "s016:131": {
+  "src": "e3ba693610",
+  "en": "--I cannot return {c23.k21} and the others to their own world."
+ },
+ "s016:132": {
+  "src": "45273200b8",
+  "en": "So there's no way back..."
+ },
+ "s016:133": {
+  "src": "ded6835419",
+  "en": "Really...? We can't go home anymore?"
+ },
+ "s016:134": {
+  "src": "92f4501669",
+  "en": "So we just have to stay in this world forever?"
+ },
+ "s016:135": {
+  "src": "21d363aba4",
+  "en": "...Yes."
+ },
+ "s016:136": {
+  "src": "535beb3e98",
+  "en": "No..."
+ },
+ "s016:137": {
+  "src": "8189d30075",
+  "en": "Please wait. It may be too soon to give up."
+ },
+ "s016:138": {
+  "src": "0fceb3bc5a",
+  "en": "Huh...?"
+ },
+ "s016:139": {
+  "src": "066325b7ed",
+  "en": "{c23.k25}?"
+ },
+ "s016:140": {
+  "src": "4a22aca903",
+  "en": "Is there some way to do it?"
+ },
+ "s016:141": {
+  "src": "78ca8fc88c",
+  "en": "If {w473} lacks power, that power can be increased. Am I wrong?"
+ },
+ "s016:142": {
+  "src": "1382a584c0",
+  "en": "But just now, {c23.k31} said there wasn't enough power."
+ },
+ "s016:143": {
+  "src": "c3637e4d74",
+  "en": "Yes... I could make a path from the gap between the ages, but..."
+ },
+ "s016:144": {
+  "src": "92302e194a",
+  "en": "I cannot make the path again."
+ },
+ "s016:145": {
+  "src": "88102064b7",
+  "en": "The power of the {w475} is not mine yet. I cannot use it well."
+ },
+ "s016:146": {
+  "src": "2cf6e3ac56",
+  "en": "I see... So {w10}'s power still isn't enough to cross time and space."
+ },
+ "s016:147": {
+  "src": "daa0149049",
+  "en": "Huh? Wait a minute, Senpai."
+ },
+ "s016:148": {
+  "src": "b240478156",
+  "en": "This child is the one... who brought us to this world?"
+ },
+ "s016:149": {
+  "src": "5ec56cf654",
+  "en": "Yeah. I mean, this child is {w10}."
+ },
+ "s016:150": {
+  "src": "62fbeec231",
+  "en": "If that's true, then they're saying they don't have the power to send us back, you know?"
+ },
+ "s016:151": {
+  "src": "9763aaf0a0",
+  "en": "We can't go home the same way we got here."
+ },
+ "s016:152": {
+  "src": "063afe014b",
+  "en": "Is there even any other way to get home?"
+ },
+ "s016:153": {
+  "src": "47602ad7ff",
+  "en": "I wonder."
+ },
+ "s016:154": {
+  "src": "c7163cf770",
+  "en": "It'll be okay."
+ },
+ "s016:155": {
+  "src": "f3ef239830",
+  "en": "If {c23.k31} can't cross time and space without power, then we just have to get that power back."
+ },
+ "s016:156": {
+  "src": "d49d2dd841",
+  "en": "Once we got to the {w65}, I told everyone that {c23.k31} was {w473}, who had lost their power."
+ },
+ "s016:157": {
+  "src": "7d50e096c7",
+  "en": "The {w30} stole the power that flowed through the {w475}, so {c23.k31} can't take the shape of a dragon."
+ },
+ "s016:158": {
+  "src": "a965f83158",
+  "en": "If I seal the {w30}, we can get that power back, but..."
+ },
+ "s016:159": {
+  "src": "f3665537d4",
+  "en": "That light we saw when you sealed the {w30} at the {w51}..."
+ },
+ "s016:160": {
+  "src": "72e8fb8b9a",
+  "en": "So that was the {w471}, which ought to be flowing through the {w475}."
+ },
+ "s016:161": {
+  "src": "728442f2f4",
+  "en": "I did know that the {w244} were using the power of the {w471} to create {w30}, but..."
+ },
+ "s016:162": {
+  "src": "03122042dc",
+  "en": "{c23.k21} sealed them, so the power of the {w471} was set free."
+ },
+ "s016:163": {
+  "src": "9ebc235b86",
+  "en": "Even so, how did you know this child was {w473}?"
+ },
+ "s016:164": {
+  "src": "6264773a82",
+  "en": "Well, lots of things. Like how they taught me about sealing at the {w51}..."
+ },
+ "s016:165": {
+  "src": "5bf722b094",
+  "en": "(And I crossed time with the reverse scale...)"
+ },
+ "s016:166": {
+  "src": "9eed8a961e",
+  "en": "(And I've seen how they look grown up...)"
+ },
+ "s016:167": {
+  "src": "84337f420e",
+  "en": "Right, {c23.k31}?"
+ },
+ "s016:168": {
+  "src": "d357e9e0ee",
+  "en": "Yes."
+ },
+ "s016:169": {
+  "src": "a9321b1cc4",
+  "en": "Maybe you can tell because you're the \"{w477},\" Senpai."
+ },
+ "s016:170": {
+  "src": "f6e4a9d0d2",
+  "en": "I still find it pretty hard to believe."
+ },
+ "s016:171": {
+  "src": "052f0e676b",
+  "en": "Yes, I agree with you."
+ },
+ "s016:172": {
+  "src": "b49f24af5e",
+  "en": "There's no way a child like this looks like the {w473} who has been protecting {w46}."
+ },
+ "s016:173": {
+  "src": "caad74ed58",
+  "en": "It looks like neither {c23.k23} nor {c23.k26} can believe that {c23.k31} is {w473}."
+ },
+ "s016:174": {
+  "src": "26e3c3c52d",
+  "en": "Once that power comes back, we can even cross time and space."
+ },
+ "s016:175": {
+  "src": "4079e011db",
+  "en": "I see."
+ },
+ "s016:176": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s016:177": {
+  "src": "e988043c20",
+  "en": "What? Is it a problem if I believe you?"
+ },
+ "s016:178": {
+  "src": "15eeecf962",
+  "en": "It's not as if I'm doubting every word you say."
+ },
+ "s016:179": {
+  "src": "0ad7624397",
+  "en": "If the {w477} goes that far, then this must be {w10}."
+ },
+ "s016:180": {
+  "src": "4b6a2d3839",
+  "en": "I had also heard from {c23.k30} that {w25} took the shape of a person."
+ },
+ "s016:181": {
+  "src": "feee4a8fe2",
+  "en": "I just never thought {w10} would be a child."
+ },
+ "s016:182": {
+  "src": "0e6a8ca82d",
+  "en": "From what I saw in battle, too, this is no ordinary human, at least."
+ },
+ "s016:183": {
+  "src": "b1bf1018cd",
+  "en": "{c23.k21}, I am {c23.k21}'s dragon. I don't have enough power, but..."
+ },
+ "s016:184": {
+  "src": "1541c1104d",
+  "en": "{c23.k31}..."
+ },
+ "s016:185": {
+  "src": "0c561e9049",
+  "en": "I am still weak, but I will get strong."
+ },
+ "s016:186": {
+  "src": "85d908b30f",
+  "en": "Then I will return to my true shape. I promise I will protect {c23.k21}."
+ },
+ "s016:187": {
+  "src": "51ae86e3bf",
+  "en": "Even without the power that moves all things, if there is one single power I have, I will give it to you--"
+ },
+ "s016:188": {
+  "src": "26dfa6788a",
+  "en": "You're right. I'm sorry. {c23.k31}, you're {w10}, after all."
+ },
+ "s016:189": {
+  "src": "6513d9bec9",
+  "en": "Hahahahaha! Yeah, no arguing with that."
+ },
+ "s016:190": {
+  "src": "b98c415d9d",
+  "en": ".{n}"
+ },
+ "s016:191": {
+  "src": "8f292a712b",
+  "en": "{c23.k27}, you're laughing too much."
+ },
+ "s016:192": {
+  "src": "6c4e726532",
+  "en": "And you, why are you accepting this so easily?"
+ },
+ "s016:193": {
+  "src": "0029890f0b",
+  "en": "You've just been told that this little thing is {w473}."
+ },
+ "s016:194": {
+  "src": "b08a3c01e1",
+  "en": "I had a feeling that might be the case from the start, you see."
+ },
+ "s016:195": {
+  "src": "34223f8a62",
+  "en": "I had also heard how {w25} took human shape and came to see the {w479}."
+ },
+ "s016:196": {
+  "src": "5522e62411",
+  "en": "Besides, this child seems to know far more about {w473} than I do."
+ },
+ "s016:197": {
+  "src": "8a96bfbf03",
+  "en": "I've studied the subject quite a bit myself, but I'm no match for the real thing."
+ },
+ "s016:198": {
+  "src": "da2532f83b",
+  "en": "What about you, {c23.k27}?"
+ },
+ "s016:199": {
+  "src": "fede08ecb0",
+  "en": "Who, me? I don't have any special reason or anything."
+ },
+ "s016:200": {
+  "src": "816fd6f42a",
+  "en": "You know, call it an {w247}'s intuition. Something like that."
+ },
+ "s016:201": {
+  "src": "d722ad834f",
+  "en": "It's because this child looks like {w25}, isn't it?"
+ },
+ "s016:202": {
+  "src": "b1cb993181",
+  "en": "You see, {c23.k27} has met {w25} before."
+ },
+ "s016:203": {
+  "src": "55e87cec87",
+  "en": "Huh? Oh... Well, maybe a little alike? I guess it did cross my mind..."
+ },
+ "s016:204": {
+  "src": "5b19c5043a",
+  "en": "You don't have to tiptoe around it."
+ },
+ "s016:205": {
+  "src": "90cee240af",
+  "en": "I thought they looked alike, too, when I met {c23.k31}."
+ },
+ "s016:206": {
+  "src": "574c7234d6",
+  "en": "The black one and I are halves of the same dragon."
+ },
+ "s016:207": {
+  "src": "ad5f762ea9",
+  "en": "We are a pair, so even in the likeness of people, we would be a pair."
+ },
+ "s016:208": {
+  "src": "cc25096f8d",
+  "en": "Yes. He was a little older, though. There is a resemblance somewhere."
+ },
+ "s016:209": {
+  "src": "cf9f0e954f",
+  "en": "({c23.k31} looked grown up, too, after getting some power back.)"
+ },
+ "s016:210": {
+  "src": "5f53289880",
+  "en": "(I bet {w25} looked something like that.)"
+ },
+ "s016:211": {
+  "src": "c26d9f2d22",
+  "en": "Well, it's fine if {c23.k31} is {w473}, but..."
+ },
+ "s016:212": {
+  "src": "658a5f55cb",
+  "en": "Even so, it's not as if that comes with any great power right now.",
+  "drop": [
+   "{w473}"
+  ]
+ },
+ "s016:213": {
+  "src": "82c90ee430",
+  "en": "I'm sorry..."
+ },
+ "s016:214": {
+  "src": "54e8b9f806",
+  "en": "Oh, no..."
+ },
+ "s016:215": {
+  "src": "eec01bc72f",
+  "en": "Of course a child can't be expected to fight. It isn't your fault."
+ },
+ "s016:216": {
+  "src": "175b990430",
+  "en": "For {c23.k31} to regain that power, what we need first is people who can fight now."
+ },
+ "s016:217": {
+  "src": "1a127b726c",
+  "en": "The army needs more men as well, and I'd like some who are skilled."
+ },
+ "s016:218": {
+  "src": "44f5b19e36",
+  "en": "I suppose we should ask for {c23.k29}'s help..."
+ }
+}

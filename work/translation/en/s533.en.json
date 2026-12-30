@@ -1,0 +1,438 @@
+{
+ "s533:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s533:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s533:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s533:3": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s533:4": {
+  "src": "ea1547dd7e",
+  "en": "See {w10}'s ending"
+ },
+ "s533:5": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s533:6": {
+  "src": "5c5ab6930e",
+  "en": "Do something else"
+ },
+ "s533:7": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s533:8": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s533:9": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s533:10": {
+  "src": "242328f50d",
+  "en": "Go back to the first choice"
+ },
+ "s533:11": {
+  "src": "043992592a",
+  "en": "I'll give it back when the fighting is over."
+ },
+ "s533:12": {
+  "src": "5f8e2b33a9",
+  "en": "Why did you give it to me back then?"
+ },
+ "s533:13": {
+  "src": "40f35f96e3",
+  "en": "It's my treasure."
+ },
+ "s533:14": {
+  "src": "297d7d68c4",
+  "en": "Ah... What a fine moonlit night..."
+ },
+ "s533:15": {
+  "src": "99a56ce40c",
+  "en": "...Will you have a cup, too?"
+ },
+ "s533:17": {
+  "src": "ea19600dbd",
+  "en": "Yeah, don't mind if I do."
+ },
+ "s533:18": {
+  "src": "6efbdb0fde",
+  "en": "{c18}\"I offer you this cup of gold. Do not refuse it, though it be full to the brim.\""
+ },
+ "s533:19": {
+  "src": "729563154c",
+  "en": "{c18}\"When flowers bloom, there is much wind and rain. Life is full of partings\"... huh?{c19}"
+ },
+ "s533:21": {
+  "src": "306525ea13",
+  "en": "What's that, a riddle? Give me a break. You're just being mean."
+ },
+ "s533:22": {
+  "src": "ef4697fc11",
+  "en": "{c23.k22} has no talent whatsoever for poetry."
+ },
+ "s533:23": {
+  "src": "6e1070e60a",
+  "en": "Back when the {w244} were in {w46}, you couldn't have done without it."
+ },
+ "s533:24": {
+  "src": "d13f84b3a3",
+  "en": "...Well, that's fine. The sword and command. Those are enough to survive."
+ },
+ "s533:26": {
+  "src": "13a70df1d5",
+  "en": "Don't you mean to be one of the ones who survive?"
+ },
+ "s533:27": {
+  "src": "eb5d66fe66",
+  "en": "...Me? Heh, you seem to have a talent for jokes."
+ },
+ "s533:29": {
+  "src": "5cc0982c97",
+  "en": "There may be {w28}s who say that they'd rather die with honor, too."
+ },
+ "s533:30": {
+  "src": "3b96e101f1",
+  "en": "At least, {c23.k38} would say that. But--"
+ },
+ "s533:31": {
+  "src": "94cf031497",
+  "en": "You wouldn't understand. You're not really a warrior."
+ },
+ "s533:32": {
+  "src": "d99ac317d1",
+  "en": "Don't ask me if I understand."
+ },
+ "s533:33": {
+  "src": "8232811fd4",
+  "en": "If I said that I did... {c23.k38} wouldn't be happy, either..."
+ },
+ "s533:34": {
+  "src": "7bd92f70c8",
+  "en": "We're not fighting this war to enjoy ourselves!"
+ },
+ "s533:35": {
+  "src": "59d08145b1",
+  "en": "There's no use hiding it... You had a truly lovely look on your face when you were fighting..."
+ },
+ "s533:36": {
+  "src": "edb534dbc7",
+  "en": "...You and I are the same kind."
+ },
+ "s533:37": {
+  "src": "bdea94a792",
+  "en": "No, we're not!"
+ },
+ "s533:38": {
+  "src": "fbc5c00341",
+  "en": "Honor... doesn't make my blood boil..."
+ },
+ "s533:39": {
+  "src": "3287344ca7",
+  "en": "But just to go on running to the west... is dull..."
+ },
+ "s533:40": {
+  "src": "847302672b",
+  "en": "This will make a fine battlefield... {c23.k21}... is sure to amuse me."
+ },
+ "s533:41": {
+  "src": "ae6e9e0b3b",
+  "en": "--Aren't you...?"
+ },
+ "s533:43": {
+  "src": "cf14dd8ceb",
+  "en": "{c23.k33}... What are you thinking?"
+ },
+ "s533:44": {
+  "src": "248225d60d",
+  "en": "...Arikawa, it's a pity that you're on my side."
+ },
+ "s533:45": {
+  "src": "45b622c518",
+  "en": "If I'd had you for an enemy, it would have been quite a fight."
+ },
+ "s533:46": {
+  "src": "e2cf94117b",
+  "en": "{c23.k22}? Is {c23.k33} here, too?"
+ },
+ "s533:48": {
+  "src": "d7a00b186f",
+  "en": "{c23.k40}."
+ },
+ "s533:49": {
+  "src": "cb156a543f",
+  "en": "I heard that you two were on this ship, so I came."
+ },
+ "s533:50": {
+  "src": "0255f81ec4",
+  "en": "To leave the {w285} so late at night, {c23.k41}... You are brave."
+ },
+ "s533:51": {
+  "src": "a2d2d58d68",
+  "en": "Hehe..."
+ },
+ "s533:52": {
+  "src": "fb90c3bcd7",
+  "en": "But I am sorry to say that I have to get ready for tomorrow."
+ },
+ "s533:53": {
+  "src": "786b59a872",
+  "en": "Please excuse me, {c23.k41}."
+ },
+ "s533:55": {
+  "src": "f235d60fc6",
+  "en": "{c23.k33}."
+ },
+ "s533:56": {
+  "src": "cec164a18a",
+  "en": "See you, {c23.k22}."
+ },
+ "s533:57": {
+  "src": "f6c3e12898",
+  "en": "Chasing the {w244}, we had come even further west than {w54}... to {w55}."
+ },
+ "s533:58": {
+  "src": "d97152a398",
+  "en": "If we can take back the {w263} here, the war between the Genji and the Heike will end."
+ },
+ "s533:59": {
+  "src": "719df9b074",
+  "en": "And once the war ends, the {w244} will stop making {w30}, too."
+ },
+ "s533:60": {
+  "src": "92d440d878",
+  "en": "Soon... my duty as the {w477} will be over, too."
+ },
+ "s533:61": {
+  "src": "dc3dc306ca",
+  "en": "(We're already... at {w55}.)"
+ },
+ "s533:62": {
+  "src": "1837833d46",
+  "en": "(The battle begins at dawn. If the {w245} win, the war will be over.)"
+ },
+ "s533:63": {
+  "src": "95b6ef29d6",
+  "en": "(I'm sure this will be the last battle.)"
+ },
+ "s533:64": {
+  "src": "cf4d0a0e1e",
+  "en": "(And then... my duty will be over.)"
+ },
+ "s533:65": {
+  "src": "6f34af5ef3",
+  "en": "(When their duty was over, the {w477}s before me--)"
+ },
+ "s533:66": {
+  "src": "8574f2b46e",
+  "en": "(Wasn't it hard for them to go home to their own world?)"
+ },
+ "s533:67": {
+  "src": "fe907198a0",
+  "en": "(Did they never... fall in love with someone who couldn't leave this world...?)"
+ },
+ "s533:68": {
+  "src": "0aaaea724b",
+  "en": "{c23.k21}, can you not sleep?"
+ },
+ "s533:69": {
+  "src": "dbfa7d9dcd",
+  "en": "No, I'm all right. I just wanted to feel the night breeze for a bit..."
+ },
+ "s533:70": {
+  "src": "54efe4fba0",
+  "en": "A-Achoo!"
+ },
+ "s533:71": {
+  "src": "d2f2f9f8c0",
+  "en": "It is cold. We will be warmer close together."
+ },
+ "s533:72": {
+  "src": "34787aefae",
+  "en": "I-I'm sorry."
+ },
+ "s533:73": {
+  "src": "a6617552fd",
+  "en": "No, I am {c23.k21}'s dragon. It is only natural that I protect {c23.k21}."
+ },
+ "s533:74": {
+  "src": "6645a1457a",
+  "en": "But..."
+ },
+ "s533:75": {
+  "src": "b9a87cf982",
+  "en": "({c23.k31} isn't my dragon. He's the dragon who watches over the world.)"
+ },
+ "s533:76": {
+  "src": "0fe1665a2f",
+  "en": "(I can't think only of myself.)"
+ },
+ "s533:77": {
+  "src": "c51d43ba89",
+  "en": "{c23.k21}?"
+ },
+ "s533:78": {
+  "src": "15c18d275a",
+  "en": "Hey, {c23.k31}, about this reverse scale..."
+ },
+ "s533:79": {
+  "src": "005edb699e",
+  "en": "Why?"
+ },
+ "s533:80": {
+  "src": "d2ac52492c",
+  "en": "Because it was yours to begin with, {c23.k31}."
+ },
+ "s533:81": {
+  "src": "008554362d",
+  "en": "I think you should be the one to use it, {c23.k31}, for the sake of this world."
+ },
+ "s533:82": {
+  "src": "7d8cec8594",
+  "en": "{c23.k21}... Why do you try to close your heart?"
+ },
+ "s533:83": {
+  "src": "d6bd639b9e",
+  "en": "The world exists as it is. I do not interfere with it."
+ },
+ "s533:84": {
+  "src": "4a6dd2de1e",
+  "en": "If there is anything that I wish for, it is only {c23.k21}."
+ },
+ "s533:85": {
+  "src": "bed224eba6",
+  "en": "A god who watches over the world shouldn't vanish because of me."
+ },
+ "s533:86": {
+  "src": "21a8d3f8d8",
+  "en": "I... gave it to {c23.k21}?"
+ },
+ "s533:87": {
+  "src": "c14c117666",
+  "en": "Oh, sorry. That's right. There's no way that you'd know."
+ },
+ "s533:88": {
+  "src": "93c3667c95",
+  "en": "(It was before I crossed time and space...)"
+ },
+ "s533:89": {
+  "src": "0538647266",
+  "en": "I must have thought that I would not mind vanishing, if it was for you."
+ },
+ "s533:90": {
+  "src": "bf1bd36dff",
+  "en": "{c18}I feel as if I understand it."
+ },
+ "s533:91": {
+  "src": "63eb9e1f96",
+  "en": "I am sure that I would do the same."
+ },
+ "s533:92": {
+  "src": "6076143ad5",
+  "en": "The \"me\" of any time and space is the same."
+ },
+ "s533:93": {
+  "src": "9a0df63383",
+  "en": "I love you, and you are dear to me."
+ },
+ "s533:94": {
+  "src": "2d4bf18745",
+  "en": "Whatever happens from now on... I'll never forget you."
+ },
+ "s533:95": {
+  "src": "e4f6cc75f8",
+  "en": "Yes. I could never forget, either."
+ },
+ "s533:96": {
+  "src": "432351c245",
+  "en": "You light up the night, like the light of the moon."
+ },
+ "s533:97": {
+  "src": "9f22df8f25",
+  "en": "I love you, {c23.k21}."
+ },
+ "s533:98": {
+  "src": "b07295da9c",
+  "en": "I have loved you ever since I was small, and that has not changed."
+ },
+ "s533:99": {
+  "src": "420dfae07e",
+  "en": "{c18}I have always been in love with you."
+ },
+ "s533:100": {
+  "src": "8852097f5b",
+  "en": "No, you can't!"
+ },
+ "s533:101": {
+  "src": "967151aae5",
+  "en": "{c23.k21}...?"
+ },
+ "s533:102": {
+  "src": "e86e28c436",
+  "en": "You can't... {c23.k31}..."
+ },
+ "s533:103": {
+  "src": "1060f59596",
+  "en": "{c23.k41} seems to be aboard a foreign ship. It is called the {w285}."
+ },
+ "s533:104": {
+  "src": "fa7c58b036",
+  "en": "{c23.k41}... Then the {w263} are there, too."
+ },
+ "s533:105": {
+  "src": "81f1998b78",
+  "en": "Hmm. It looks like the {w244} ships are gathering at {w129}."
+ },
+ "s533:106": {
+  "src": "17156f32dc",
+  "en": "It'll be hard to get as far as the {w285}."
+ },
+ "s533:107": {
+  "src": "16834c4ff9",
+  "en": "But if only the {w263} are in {c23.k42}'s hands, the war will end."
+ },
+ "s533:108": {
+  "src": "f7a5172f3b",
+  "en": "...And no more {w30} will be made."
+ },
+ "s533:109": {
+  "src": "5cb1e2677d",
+  "en": "If the power of the {w475} held in the {w30} comes back, {c23.k31} will regain his power, too."
+ },
+ "s533:110": {
+  "src": "3384a0a712",
+  "en": "We might be able to go home to our own world, too, Senpai."
+ },
+ "s533:111": {
+  "src": "33da085961",
+  "en": "You're... right."
+ },
+ "s533:112": {
+  "src": "81f42ad717",
+  "en": "All right, all troops, make for {w129}!"
+ },
+ "s533:113": {
+  "src": "b6b48fbc6d",
+  "en": "This will end the war."
+ },
+ "s533:114": {
+  "src": "a5a5db368b",
+  "en": "Let's go, to {w129}!"
+ },
+ "s533:115": {
+  "src": "612b6f53c7",
+  "en": "The war will end... I have to end it. I have to go to {w129}."
+ }
+}

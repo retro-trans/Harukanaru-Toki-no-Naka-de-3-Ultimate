@@ -1,0 +1,1058 @@
+{
+ "status": "used for the whole script draft; every menu, battle and story term listed is a project choice open to correction",
+ "language": "en",
+ "rules": [
+  "ASCII long vowels (ou, uu) until macron glyphs are proven in the game font",
+  "Modern characters given-name first, historical figures in Japanese order, following English Wikipedia",
+  "gender 'unconfirmed' means no source read states it; use neutral wording until the script settles it",
+  "Honorifics: -kun, -san and -chan are dropped; 殿 and 様 become Lord or Lady; Senpai (Yuzuru to Nozomi) and Sensei / Rid-sensei (Ridvan) stay",
+  "神子 as an address is Priestess, 神子様 / 神子殿 is Lady Priestess",
+  "Kyou is the capital in the other world, Kyoto the modern city",
+  "Hakuryuu as a child is \"they\" until the script settles it",
+  "Forms of address are one table in tools/batch.py"
+ ],
+ "characters": [
+  {
+   "jp": "春日望美",
+   "reading": "かすがのぞみ",
+   "en": "Nozomi Kasuga",
+   "role": "Priestess of the White Dragon; protagonist, renameable",
+   "gender": "female",
+   "personality": "cheerful, hardworking, determined; shifts with player choices",
+   "address": "Hinoe calls her 神子姫",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Name may be a runtime placeholder; reserve width for it."
+  },
+  {
+   "jp": "有川将臣",
+   "reading": "ありかわまさおみ",
+   "en": "Masaomi Arikawa",
+   "role": "Seiryuu of Heaven; alias 還内府",
+   "gender": "male",
+   "personality": "easygoing, generous, reliable",
+   "address": "often says ラッキー and OK",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "有川譲",
+   "reading": "ありかわゆずる",
+   "en": "Yuzuru Arikawa",
+   "role": "Byakko of Heaven; Masaomi's younger brother",
+   "gender": "male",
+   "personality": "serious, worrier, archer, good cook",
+   "address": "",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "源九郎義経",
+   "reading": "みなもとのくろうよしつね",
+   "en": "Minamoto no Kurou Yoshitsune",
+   "role": "Seiryuu of Earth; Genji general",
+   "gender": "male",
+   "personality": "earnest, blunt, loyal to his brother",
+   "address": "Kurou (九郎), not Yoshitsune",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "ヒノエ",
+   "reading": "",
+   "en": "Hinoe",
+   "role": "Suzaku of Heaven; head of the Kumano navy (Kumano Bettou)",
+   "gender": "male",
+   "personality": "flirty, playful, sharp",
+   "address": "real name 藤原湛増, Fujiwara no Tanzou (spoiler)",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "武蔵坊弁慶",
+   "reading": "むさしぼうべんけい",
+   "en": "Musashibou Benkei",
+   "role": "Suzaku of Earth; Genji tactician and healer",
+   "gender": "male",
+   "personality": "calm, learned, gentle manner, hides his thoughts",
+   "address": "",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "梶原景時",
+   "reading": "かじわらかげとき",
+   "en": "Kajiwara Kagetoki",
+   "role": "Byakko of Earth; Genji magistrate, onmyouji",
+   "gender": "male",
+   "personality": "showy, light, considerate, bound by duty to Yoritomo",
+   "address": "",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "平敦盛",
+   "reading": "たいらのあつもり",
+   "en": "Taira no Atsumori",
+   "role": "Genbu of Heaven; Heike noble",
+   "gender": "male",
+   "personality": "quiet, withdrawn, brave when it matters",
+   "address": "",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "リズヴァーン",
+   "reading": "",
+   "en": "Ridvan",
+   "role": "Genbu of Earth; sword teacher, Oni Clan descendant",
+   "gender": "unconfirmed",
+   "personality": "seems cold, actually kind, watchful",
+   "address": "Sensei (Nozomi, Kurou); Rid-sensei (Saku, other Hachiyou)",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Spelling from English Wikipedia only. Confirm gender from script."
+  },
+  {
+   "jp": "梶原朔",
+   "reading": "かじわらさく",
+   "en": "Kajiwara Saku",
+   "role": "Priestess of the Black Dragon; Kagetoki's younger sister, nun",
+   "gender": "female",
+   "personality": "quiet, mature, firm",
+   "address": "calls Nozomi her twin (counterpart)",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "白龍",
+   "reading": "はくりゅう",
+   "en": "Hakuryuu",
+   "role": "White Dragon god",
+   "gender": "male",
+   "personality": "innocent, devoted to the priestess",
+   "address": "",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Child form speaks haltingly, adult form fluently: keep distinct."
+  },
+  {
+   "jp": "黒龍",
+   "reading": "こくりゅう",
+   "en": "Kokuryuu",
+   "role": "Black Dragon god",
+   "gender": "male",
+   "personality": "",
+   "address": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "銀",
+   "reading": "しろがね",
+   "en": "Shirogane",
+   "role": "retainer of Yasuhira; Izayoiki; truly Taira no Shigehira (spoiler)",
+   "gender": "male",
+   "personality": "elegant, refined, amnesiac",
+   "address": "",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "平重衡",
+   "reading": "",
+   "en": "Taira no Shigehira",
+   "role": "Heike general; see Shirogane (spoiler)",
+   "gender": "male",
+   "personality": "",
+   "address": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "平知盛",
+   "reading": "たいらのとももり",
+   "en": "Taira no Tomomori",
+   "role": "Heike general; 新中納言",
+   "gender": "male",
+   "personality": "languid, loves battle, drawn to Nozomi's swordplay",
+   "address": "",
+   "sources": [
+    "https://www.gamecity.ne.jp/haruka3ultimate/characters.html",
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "源頼朝",
+   "reading": "みなもとのよりとも",
+   "en": "Minamoto no Yoritomo",
+   "role": "Genji leader; Kurou's older half-brother",
+   "gender": "male",
+   "personality": "cold, severe, ambitious",
+   "address": "Kamakura-dono",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "北条政子",
+   "reading": "ほうじょうまさこ",
+   "en": "Houjou Masako",
+   "role": "Yoritomo's wife",
+   "gender": "female",
+   "personality": "gentle on the surface, frightening beneath",
+   "address": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "平清盛",
+   "reading": "たいらのきよもり",
+   "en": "Taira no Kiyomori",
+   "role": "Heike leader, revived as a child-form onryou",
+   "gender": "male",
+   "personality": "generous to kin, sudden rages",
+   "address": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "平経正",
+   "reading": "たいらのつねまさ",
+   "en": "Taira no Tsunemasa",
+   "role": "Heike commander, Atsumori's older brother",
+   "gender": "male",
+   "personality": "gentle, peace-minded, biwa player",
+   "address": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "平惟盛",
+   "reading": "たいらのこれもり",
+   "en": "Taira no Koremori",
+   "role": "Heike commander, onryou",
+   "gender": "unconfirmed",
+   "personality": "cruel, finds beauty in destruction",
+   "address": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "平忠度",
+   "reading": "たいらのただのり",
+   "en": "Taira no Tadanori",
+   "role": "Heike general",
+   "gender": "unconfirmed",
+   "personality": "strict, stubborn, proud",
+   "address": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Romanized from reading; no English source."
+  },
+  {
+   "jp": "二位ノ尼",
+   "reading": "にいのあま",
+   "en": "Nii no Ama",
+   "role": "Kiyomori's wife, a nun",
+   "gender": "female",
+   "personality": "",
+   "address": "尼御前",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Romanized from reading; no English source."
+  },
+  {
+   "jp": "安徳天皇",
+   "reading": "あんとくてんのう",
+   "en": "Emperor Antoku",
+   "role": "child emperor held by the Heike",
+   "gender": "male",
+   "personality": "",
+   "address": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "後白河法皇",
+   "reading": "ごしらかわほうおう",
+   "en": "Cloistered Emperor Go-Shirakawa",
+   "role": "retired emperor",
+   "gender": "unconfirmed",
+   "personality": "",
+   "address": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "藤原泰衡",
+   "reading": "ふじわらのやすひら",
+   "en": "Fujiwara no Yasuhira",
+   "role": "lord of Hiraizumi; Izayoiki; romance route is DLC in Ultimate",
+   "gender": "male",
+   "personality": "rational, shrewd",
+   "address": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "藤原秀衡",
+   "reading": "ふじわらのひでひら",
+   "en": "Fujiwara no Hidehira",
+   "role": "head of Hiraizumi, Yasuhira's father",
+   "gender": "male",
+   "personality": "big-hearted, frank",
+   "address": "Mitachi (御館)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "金",
+   "reading": "くがね",
+   "en": "Kugane",
+   "role": "Yasuhira's dog",
+   "gender": "unconfirmed",
+   "personality": "obedient, clever, attached to Kurou",
+   "address": "",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Do not confuse with money."
+  }
+ ],
+ "terms": [
+  {
+   "jp": "白龍の神子",
+   "en": "Priestess of the White Dragon",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ]
+  },
+  {
+   "jp": "黒龍の神子",
+   "en": "Priestess of the Black Dragon",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ]
+  },
+  {
+   "jp": "龍神",
+   "en": "Ryuujin",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ]
+  },
+  {
+   "jp": "八葉",
+   "en": "Hachiyou",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ],
+   "note": "Same form singular and plural."
+  },
+  {
+   "jp": "怨霊",
+   "en": "Onryou",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ],
+   "note": "Wikipedia also uses 'vengeful spirit'; settle after seeing UI width."
+  },
+  {
+   "jp": "封印",
+   "en": "seal / sealing",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ]
+  },
+  {
+   "jp": "青龍",
+   "en": "Seiryuu",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ]
+  },
+  {
+   "jp": "朱雀",
+   "en": "Suzaku",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ]
+  },
+  {
+   "jp": "白虎",
+   "en": "Byakko",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ]
+  },
+  {
+   "jp": "玄武",
+   "en": "Genbu",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ]
+  },
+  {
+   "jp": "天の / 地の",
+   "en": "of Heaven / of Earth",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "逆鱗",
+   "en": "reverse scale",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Proposed rendering, no English source."
+  },
+  {
+   "jp": "五行",
+   "en": "Five Elements",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ],
+   "note": "Proposed rendering, no English source. Wood, Fire, Earth, Metal, Water."
+  },
+  {
+   "jp": "京",
+   "en": "Kyou",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中でシリーズ"
+   ],
+   "note": "The world's capital, distinct from modern Kyoto."
+  },
+  {
+   "jp": "鎌倉",
+   "en": "Kamakura",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "熊野",
+   "en": "Kumano",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "平泉",
+   "en": "Hiraizumi",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "壇ノ浦",
+   "en": "Dan-no-ura",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "源氏",
+   "en": "Genji",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3"
+   ]
+  },
+  {
+   "jp": "平家",
+   "en": "Heike",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3"
+   ]
+  },
+  {
+   "jp": "還内府",
+   "en": "Kaeri Naifu",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "鬼の一族",
+   "en": "Oni Clan",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "陰陽術",
+   "en": "onmyou arts",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "十六夜記",
+   "en": "Izayoiki",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harukanaru_Toki_no_Naka_de_3",
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ]
+  },
+  {
+   "jp": "運命上書き",
+   "en": "Fate Overwrite",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Proposed rendering, no English source. Core system name."
+  },
+  {
+   "jp": "星の一族",
+   "en": "Star Clan",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Proposed rendering, no English source."
+  },
+  {
+   "jp": "協力技",
+   "en": "Cooperative Skill",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Proposed rendering, no English source."
+  },
+  {
+   "jp": "円陣",
+   "en": "Formation",
+   "sources": [
+    "https://ja.wikipedia.org/wiki/遙かなる時空の中で3"
+   ],
+   "note": "Proposed rendering, no English source."
+  },
+  {
+   "jp": "橋姫神社",
+   "en": "Hashihime Shrine",
+   "sources": [
+    "script, prologue and Chapter 1"
+   ]
+  },
+  {
+   "jp": "平等院",
+   "en": "Byoudou-in",
+   "sources": [
+    "script, prologue and Chapter 1"
+   ]
+  },
+  {
+   "jp": "宇治川",
+   "en": "Uji River",
+   "sources": [
+    "script, prologue and Chapter 1"
+   ]
+  },
+  {
+   "jp": "情報",
+   "en": "Info",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "設定",
+   "en": "Settings",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "記録",
+   "en": "Records",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "人物",
+   "en": "People",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "術",
+   "en": "Spells",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "特技",
+   "en": "Skills",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "習得",
+   "en": "Learn",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "メモ",
+   "en": "Notes",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "絆の関",
+   "en": "Bond Barriers",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "豆辞典",
+   "en": "Mini Dictionary",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "おまけ",
+   "en": "Extras",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "絵物語",
+   "en": "CG Gallery",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "表情集",
+   "en": "Face Gallery",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "楽曲集",
+   "en": "Music Gallery",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "回想録",
+   "en": "Memories",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "蜜月",
+   "en": "Honey Moon",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "履歴",
+   "en": "Log",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "入れ替え",
+   "en": "Swap",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "五行関係図",
+   "en": "Five Elements",
+   "context": "menu",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "攻撃",
+   "en": "Attack",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "応援",
+   "en": "Cheer",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "逃走",
+   "en": "Escape",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "速攻",
+   "en": "swift attack",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "気力",
+   "en": "Vigor",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "耐久",
+   "en": "Endurance",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "霊力",
+   "en": "Spirit",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "瘴気",
+   "en": "Miasma",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "戦闘不能",
+   "en": "faint",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "前列",
+   "en": "front row",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "後列",
+   "en": "back row",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "十六夜エンド",
+   "en": "Sixteenth Night Ending",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "大団円",
+   "en": "Grand Finale",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "時空跳躍",
+   "en": "Time Leap",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "結界",
+   "en": "barrier",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "穢れ",
+   "en": "defilement",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "陰陽道",
+   "en": "onmyoudou",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "呪詛",
+   "en": "curse",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "本陣",
+   "en": "main camp",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "水軍",
+   "en": "navy",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "別当",
+   "en": "Bettou",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "戦奉行",
+   "en": "war magistrate",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "軍師",
+   "en": "tactician",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "棟梁",
+   "en": "leader",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "奥州藤原氏",
+   "en": "Oushuu Fujiwara",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "後白河院",
+   "en": "Cloistered Emperor Go-Shirakawa",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "二位ノ尼",
+   "en": "Nii no Ama",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "安徳天皇",
+   "en": "Emperor Antoku",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "京邸",
+   "en": "Kyou Residence",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "梶原邸",
+   "en": "Kajiwara Residence",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "勝浦",
+   "en": "Katsuura",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "高館",
+   "en": "Takadachi",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "荼吉尼天",
+   "en": "Dakiniten",
+   "context": "story",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  },
+  {
+   "jp": "集中力",
+   "en": "Focus",
+   "context": "battle",
+   "sources": [
+    "project choice, whole-script draft"
+   ]
+  }
+ ]
+}

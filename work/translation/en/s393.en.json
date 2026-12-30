@@ -1,0 +1,170 @@
+{
+ "s393:0": {
+  "src": "1524eaf251",
+  "en": "Let's hurry and attack while we can!"
+ },
+ "s393:1": {
+  "src": "02fe623238",
+  "en": "We have to help him!"
+ },
+ "s393:2": {
+  "src": "2524aee35c",
+  "en": "He went that way! Strike him down!"
+ },
+ "s393:3": {
+  "src": "22dd0b2c87",
+  "en": "I-It is no use. He has vanished again!!"
+ },
+ "s393:4": {
+  "src": "2dd14640bc",
+  "en": "What's this? Their defenses are in pieces before we've even attacked."
+ },
+ "s393:5": {
+  "src": "6844ad3c26",
+  "en": "Someone... seems to have started the battle already."
+ },
+ "s393:6": {
+  "src": "96a81e990e",
+  "en": "--I'm sure it's {c23.k29}!"
+ },
+ "s393:7": {
+  "src": "49606f21cb",
+  "en": "I decided that I won't let {c23.k29} fight alone."
+ },
+ "s393:8": {
+  "src": "f50aff04a7",
+  "en": "All right. Then let's go."
+ },
+ "s393:9": {
+  "src": "43ea0f90c3",
+  "en": "{c23.k24}."
+ },
+ "s393:10": {
+  "src": "39cc2ea20c",
+  "en": "Though I don't like that it's for {c23.k29}'s sake."
+ },
+ "s393:11": {
+  "src": "c56c37cfde",
+  "en": "Yeah. We can't waste the chance that {c23.k29} made for us!"
+ },
+ "s393:12": {
+  "src": "bc0b14d486",
+  "en": "Even {c23.k29} is in danger by himself..."
+ },
+ "s393:13": {
+  "src": "12a77a8d7a",
+  "en": "Let us go, {c23.k21}. If we attack here, it will help {c23.k29}, too."
+ },
+ "s393:14": {
+  "src": "34d82cfb64",
+  "en": "{c23.k29}... Please be safe!"
+ },
+ "s393:15": {
+  "src": "4a62015520",
+  "en": "We'll use this chaos, and take {w124} all at once!"
+ },
+ "s393:16": {
+  "src": "1c216f8d44",
+  "en": "({c23.k29}... Are you here somewhere? Where...?)"
+ },
+ "s393:17": {
+  "src": "0573730bf0",
+  "en": "--There he is!"
+ },
+ "s393:18": {
+  "src": "ecba9ec3bd",
+  "en": "Sens--"
+ },
+ "s393:19": {
+  "src": "3b33ad4927",
+  "en": "{c23.k29}..."
+ },
+ "s393:20": {
+  "src": "33612b3ebc",
+  "en": "Is that... the {w479} of the {w245}?"
+ },
+ "s393:21": {
+  "src": "92eadccdcf",
+  "en": "{c23.k21}, you must not let your guard down."
+ },
+ "s393:22": {
+  "src": "38709be845",
+  "en": "{c23.k29} was there just now!"
+ },
+ "s393:23": {
+  "src": "521c7b6bdc",
+  "en": "So {c23.k29} really was... here at {w124}. Where is he now...?"
+ },
+ "s393:24": {
+  "src": "800db05267",
+  "en": "I don't know. He disappeared, right over there..."
+ },
+ "s393:25": {
+  "src": "f91c59bdef",
+  "en": "This sound... Is {c23.k29}'s bracelet ringing? There's something over there--"
+ },
+ "s393:26": {
+  "src": "9e025f31a3",
+  "en": "(--There he is! I'm not seeing things. It's really {c23.k29}...)"
+ },
+ "s393:27": {
+  "src": "ad3fc5118a",
+  "en": "That bracelet... Does it respond to {c23.k29}?"
+ },
+ "s393:28": {
+  "src": "12bb9048c4",
+  "en": "I'm sure it does... With this bracelet, I can catch up with {c23.k29}."
+ },
+ "s393:29": {
+  "src": "140a46175a",
+  "en": "{c23.k21}! Stay calm, and listen."
+ },
+ "s393:30": {
+  "src": "54f72a3e18",
+  "en": "Someone says that they just saw {c23.k29} run away from {w124}."
+ },
+ "s393:31": {
+  "src": "1ee221b456",
+  "en": "Do you know which way he went, {c23.k30}?"
+ },
+ "s393:32": {
+  "src": "c117680814",
+  "en": "Well... they say that he ran off toward {w126}."
+ },
+ "s393:33": {
+  "src": "905ded69be",
+  "en": "That's strange. That's the opposite way from the {w122}. It takes him away from the battlefield."
+ },
+ "s393:34": {
+  "src": "9d09a2b853",
+  "en": "And is it all right for us to leave {w124} now?"
+ },
+ "s393:35": {
+  "src": "f90638bd40",
+  "en": "But... I want to go after {c23.k29}. I have to follow him, quickly."
+ },
+ "s393:36": {
+  "src": "f26808d2f6",
+  "en": "I'll do something about {w124}. You all go after {c23.k29}."
+ },
+ "s393:37": {
+  "src": "44f3aaf909",
+  "en": "{c23.k23}..."
+ },
+ "s393:38": {
+  "src": "9db1eb8d83",
+  "en": "I don't want to leave {c23.k29} alone, either. I'm counting on you, {c23.k21}."
+ },
+ "s393:39": {
+  "src": "8b9236cd4b",
+  "en": "Okay."
+ },
+ "s393:40": {
+  "src": "de995166da",
+  "en": "({c23.k29}, don't go on ahead by yourself.)"
+ },
+ "s393:41": {
+  "src": "3da7a4ca30",
+  "en": "We have to go after Sensei. To {w126}..."
+ }
+}

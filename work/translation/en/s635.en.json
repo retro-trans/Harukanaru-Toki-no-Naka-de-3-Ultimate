@@ -1,0 +1,766 @@
+{
+ "s635:0": {
+  "src": "31e9262ba3",
+  "en": "Did you remember me? And yourself, too?"
+ },
+ "s635:1": {
+  "src": "b805b81417",
+  "en": "Are you in pain because you remembered?"
+ },
+ "s635:2": {
+  "src": "1abdb82a39",
+  "en": "But there was nothing that you could do, was there?"
+ },
+ "s635:3": {
+  "src": "27e4e907e1",
+  "en": "Do you regret that you couldn't save people?"
+ },
+ "s635:4": {
+  "src": "f0a8baacab",
+  "en": "Isn't there anything that I can do? Tell me."
+ },
+ "s635:5": {
+  "src": "a4ded2ebd6",
+  "en": "That's enough. You don't have to remember anymore!"
+ },
+ "s635:6": {
+  "src": "6cea8007d2",
+  "en": "Wait here, I'll go and call someone."
+ },
+ "s635:7": {
+  "src": "1ab8215219",
+  "en": "I was worried. I'm glad that you seem to be all right."
+ },
+ "s635:8": {
+  "src": "93ea7d815a",
+  "en": "I'm really glad that you came to..."
+ },
+ "s635:9": {
+  "src": "04bc49bb02",
+  "en": "Are you all right now? Is anything wrong? Does it hurt anywhere?"
+ },
+ "s635:10": {
+  "src": "522934a464",
+  "en": "...I wonder what day it is. And what time it is."
+ },
+ "s635:11": {
+  "src": "fe17797dd8",
+  "en": "I think that {c23.k32} always comes at around this time, but..."
+ },
+ "s635:12": {
+  "src": "7864c4c9ae",
+  "en": "So I cannot be of any use to {c23.k21} at all..."
+ },
+ "s635:13": {
+  "src": "141d4fe79d",
+  "en": "He looked so sad then, somehow. Maybe that's why."
+ },
+ "s635:14": {
+  "src": "774fcdd092",
+  "en": "..."
+ },
+ "s635:15": {
+  "src": "3fc3ed5d49",
+  "en": "{c23.k32}."
+ },
+ "s635:16": {
+  "src": "da9c31689b",
+  "en": "{c23.k21}... I am very sorry that I am late. ...Please take this."
+ },
+ "s635:17": {
+  "src": "4283cc8c12",
+  "en": "This... It's my sword. What's going on?"
+ },
+ "s635:18": {
+  "src": "0732eca700",
+  "en": "No..."
+ },
+ "s635:19": {
+  "src": "284840aea0",
+  "en": "This way. I will take you to the {w480}."
+ },
+ "s635:20": {
+  "src": "46218fd65b",
+  "en": "You said that it wasn't allowed. Why?"
+ },
+ "s635:21": {
+  "src": "a89d97529e",
+  "en": "...I know that this is a betrayal that cannot be forgiven."
+ },
+ "s635:22": {
+  "src": "9c633f5c66",
+  "en": "But-- my Lady of the Sixteenth Night, you are not one who should be in a place like this."
+ },
+ "s635:23": {
+  "src": "58a6d74c2f",
+  "en": "Of the sixteenth night...? {c23.k32}, you're..."
+ },
+ "s635:24": {
+  "src": "4308406c01",
+  "en": "I do not know. The moon-- I saw it."
+ },
+ "s635:25": {
+  "src": "4e211a9f20",
+  "en": "A moon that I should never have seen."
+ },
+ "s635:26": {
+  "src": "fc992f9f88",
+  "en": "Is that... so? I do not know."
+ },
+ "s635:27": {
+  "src": "ba430b0cd4",
+  "en": "I still do not know who I am, either."
+ },
+ "s635:28": {
+  "src": "12d93e583f",
+  "en": "My past is vague, as if it lay on the other side of a pale purple {w738}..."
+ },
+ "s635:29": {
+  "src": "b09bd66f95",
+  "en": "It comes and goes, with neither shape nor order."
+ },
+ "s635:30": {
+  "src": "2f1691becc",
+  "en": "But... I know. That was me."
+ },
+ "s635:31": {
+  "src": "718e3c827f",
+  "en": "Did you not want to remember it after all?"
+ },
+ "s635:32": {
+  "src": "5cafca0708",
+  "en": "It's something painful, so..."
+ },
+ "s635:33": {
+  "src": "5f5893e95e",
+  "en": "No. I... had to remember."
+ },
+ "s635:34": {
+  "src": "bc0f3548d7",
+  "en": "I must not be allowed to forget it."
+ },
+ "s635:35": {
+  "src": "2c5dbd90c0",
+  "en": "To forget my sins, and only live in peace..."
+ },
+ "s635:36": {
+  "src": "9adcd44a4a",
+  "en": "Your sins?"
+ },
+ "s635:37": {
+  "src": "a05e64a189",
+  "en": "I once told {c23.k21} of a fragment of my memories..."
+ },
+ "s635:38": {
+  "src": "de55cc5213",
+  "en": "Do you remember it? How I feel when I see... a town wrapped in flames."
+ },
+ "s635:39": {
+  "src": "aa1e32ceb1",
+  "en": "Yeah, of course. You looked sad, so... I remember it."
+ },
+ "s635:40": {
+  "src": "19d559267a",
+  "en": "Sad--? ...I hope that it was so, but..."
+ },
+ "s635:41": {
+  "src": "72bc1a7a1b",
+  "en": "I am the one who set fire to that town."
+ },
+ "s635:42": {
+  "src": "5cb80e974a",
+  "en": "No... Is that really true?"
+ },
+ "s635:43": {
+  "src": "e46375ad0b",
+  "en": "It was when the {w244}... still had their homes in {w46}."
+ },
+ "s635:44": {
+  "src": "249c474d4f",
+  "en": "The {w244} boasted a glory like that of the midday sun."
+ },
+ "s635:45": {
+  "src": "d736c97c7a",
+  "en": "And they had not noticed that the time was near for the sun to set."
+ },
+ "s635:46": {
+  "src": "3f62c072f7",
+  "en": "Little by little, more and more people turned against the {w244}..."
+ },
+ "s635:47": {
+  "src": "bd1c7a7678",
+  "en": "We were like people who hold a banquet on a sinking ship."
+ },
+ "s635:48": {
+  "src": "343f071ced",
+  "en": "It was winter that day, too-- a cold day, like today."
+ },
+ "s635:50": {
+  "src": "234810b293",
+  "en": "Then, {c23.k40}, I am going."
+ },
+ "s635:51": {
+  "src": "cae525f44c",
+  "en": "{c23.k32}... Must you truly be the one to go?"
+ },
+ "s635:52": {
+  "src": "9cbbb38a3e",
+  "en": "They say that no one knows how many {w622}s there are in {w623}."
+ },
+ "s635:53": {
+  "src": "1dde72d020",
+  "en": "I could speak to {c23.k36}, and you could guard {w46} instead..."
+ },
+ "s635:55": {
+  "src": "01b1389bb4",
+  "en": "{c23.k40}..."
+ },
+ "s635:56": {
+  "src": "2c178bf2a9",
+  "en": "{c18}I am glad that you worry about me, but I am not a child anymore."
+ },
+ "s635:57": {
+  "src": "c22bab849b",
+  "en": "{c19}It must be done, so that {w46} and the Emperor may be at peace."
+ },
+ "s635:58": {
+  "src": "90bf8da29a",
+  "en": "But..."
+ },
+ "s635:59": {
+  "src": "8ef9fc7238",
+  "en": "{c23.k40}, if you say any more... it'll hurt {c23.k32}'s name."
+ },
+ "s635:60": {
+  "src": "7eddd28370",
+  "en": "...You don't mean to lose, either... do you?"
+ },
+ "s635:62": {
+  "src": "e22bc4390b",
+  "en": "No. {c23.k40}... please be at ease."
+ },
+ "s635:63": {
+  "src": "ac4eae28f0",
+  "en": "If you would, please pray for my fortune in battle."
+ },
+ "s635:64": {
+  "src": "3ec1158c47",
+  "en": "...Pray... huh?"
+ },
+ "s635:66": {
+  "src": "49bfb95835",
+  "en": "{c18}Yes. I will be sure to bring you good news. {c19}"
+ },
+ "s635:67": {
+  "src": "d7e11285e3",
+  "en": "I went down to {w623}, and we fought, but it was not settled before the day was over."
+ },
+ "s635:68": {
+  "src": "64d7ff7eaf",
+  "en": "The sun has set sooner than we thought."
+ },
+ "s635:69": {
+  "src": "a3d9ee85d7",
+  "en": "What shall we do, Lord {w693}?"
+ },
+ "s635:71": {
+  "src": "85ea5e6dca",
+  "en": "It may become a night battle. Do not let the fires go out."
+ },
+ "s635:72": {
+  "src": "4abd11a6e2",
+  "en": "Yes, my lord!"
+ },
+ "s635:73": {
+  "src": "325b02f141",
+  "en": "That day... the wind was strong."
+ },
+ "s635:75": {
+  "src": "05a0109faf",
+  "en": "This is--..."
+ },
+ "s635:76": {
+  "src": "dd709e3b00",
+  "en": "{w624}, {w625}... one {w763} after another burned, too."
+ },
+ "s635:77": {
+  "src": "6474e724d6",
+  "en": "Wrapped in red flames-- many people died."
+ },
+ "s635:78": {
+  "src": "f5a0e8f7cc",
+  "en": "Not only {w622}s, but many of the people of {w623} were caught in the flames, and died."
+ },
+ "s635:79": {
+  "src": "93dd94c841",
+  "en": "The next day, we took {w623}, which had burned to the ground."
+ },
+ "s635:80": {
+  "src": "6459008796",
+  "en": "It was easy..."
+ },
+ "s635:81": {
+  "src": "9e23a08456",
+  "en": "The town that I had burned to ashes no longer had even the strength to resist."
+ },
+ "s635:82": {
+  "src": "e0e0e06b06",
+  "en": "So that's... the sin that you were afraid of."
+ },
+ "s635:83": {
+  "src": "3047ec0d2a",
+  "en": "To stop the flames... was surely beyond my power."
+ },
+ "s635:84": {
+  "src": "8a0e6d760b",
+  "en": "Yes. I was the one who led the {w244} then."
+ },
+ "s635:85": {
+  "src": "394c48d7a1",
+  "en": "But... my sin is not only that."
+ },
+ "s635:86": {
+  "src": "2b59c49876",
+  "en": "I... wished for it. I wished that I could forget."
+ },
+ "s635:87": {
+  "src": "1393cc35e2",
+  "en": "I could never be allowed to forget."
+ },
+ "s635:88": {
+  "src": "b06d67383b",
+  "en": "These hands were already stained with blood, and I walk the path of carnage."
+ },
+ "s635:89": {
+  "src": "2b57df03b4",
+  "en": "I could never be forgiven."
+ },
+ "s635:90": {
+  "src": "84a76bcd85",
+  "en": "I could never live as if nothing had happened, and yet..."
+ },
+ "s635:91": {
+  "src": "2c63a04baf",
+  "en": "Then... you say that you cannot hand over the {w263}?"
+ },
+ "s635:93": {
+  "src": "aa24f1ea86",
+  "en": "The weight of my life and that of the {w263} are not things to be put on a scale."
+ },
+ "s635:94": {
+  "src": "3f82f5330f",
+  "en": "Any of my clan-- my brother would know that well."
+ },
+ "s635:95": {
+  "src": "2af796f579",
+  "en": "{c18}If you are to strike me down, then do so at any time."
+ },
+ "s635:96": {
+  "src": "84baf2b696",
+  "en": "{c19}I have long been prepared."
+ },
+ "s635:97": {
+  "src": "a53eebf063",
+  "en": "...You talk big. Then I have no use for you. Will you die?"
+ },
+ "s635:98": {
+  "src": "5c9c07212b",
+  "en": "Please wait. I-- have thought of something good."
+ },
+ "s635:100": {
+  "src": "1094da38e1",
+  "en": "However many times you come, my heart will not change. Please leave."
+ },
+ "s635:101": {
+  "src": "e3980c5e17",
+  "en": "My, how scary. Hehehe, today is different."
+ },
+ "s635:102": {
+  "src": "02197259f3",
+  "en": "I have come to grant your wish."
+ },
+ "s635:103": {
+  "src": "d1f0577007",
+  "en": "What you have been wishing for all this time, in the depths of your heart--"
+ },
+ "s635:105": {
+  "src": "e366ef7511",
+  "en": "...I do not know what you are talking about."
+ },
+ "s635:106": {
+  "src": "ab0dd862a7",
+  "en": "The {w244} will soon be destroyed."
+ },
+ "s635:107": {
+  "src": "ef3aea8ebd",
+  "en": "I am sure that it is your sin that will destroy the {w244}."
+ },
+ "s635:108": {
+  "src": "d5179f2fb2",
+  "en": "Even Lord {w407}'s petition has come to nothing. How pitiful."
+ },
+ "s635:110": {
+  "src": "2ecb1fa84a",
+  "en": "...Ngh..."
+ },
+ "s635:111": {
+  "src": "fec0fc25a7",
+  "en": "You want to forget, do you not? The great crime that you committed."
+ },
+ "s635:113": {
+  "src": "dbc851c71b",
+  "en": "I..."
+ },
+ "s635:114": {
+  "src": "46bfd47e80",
+  "en": "You want to forget it now, do you not?"
+ },
+ "s635:115": {
+  "src": "b80cd1f72f",
+  "en": "It is no use to remember that burning capital forever, after all."
+ },
+ "s635:116": {
+  "src": "20a1a2ba01",
+  "en": "You want to be at ease, do you not?"
+ },
+ "s635:118": {
+  "src": "39f6f28aae",
+  "en": "No... I--"
+ },
+ "s635:119": {
+  "src": "15ade08c08",
+  "en": "It is all right for you to forget."
+ },
+ "s635:120": {
+  "src": "d552c5f8f4",
+  "en": "Do lose everything."
+ },
+ "s635:121": {
+  "src": "ae5827bb12",
+  "en": "You need only erase \"{w573}\"-- who will destroy the {w244}."
+ },
+ "s635:122": {
+  "src": "7a75dc4842",
+  "en": "You need only forget everything."
+ },
+ "s635:124": {
+  "src": "837b9a65c2",
+  "en": "Ngh... Uaaaaaah!"
+ },
+ "s635:125": {
+  "src": "8a8d637e98",
+  "en": "I... after that, I lost being \"{w693}\"..."
+ },
+ "s635:126": {
+  "src": "ff58fb7155",
+  "en": "and when I came to, I was in this land."
+ },
+ "s635:127": {
+  "src": "5505cb8a05",
+  "en": "{c36}(Is that... all?)"
+ },
+ "s635:128": {
+  "src": "5d4edb1205",
+  "en": "{c36}(Is there not something important that I still cannot remember...?)"
+ },
+ "s635:129": {
+  "src": "a85f988ec9",
+  "en": "Ugh..."
+ },
+ "s635:130": {
+  "src": "aa6ba1cc9e",
+  "en": "{c23.k32}... {w693}..."
+ },
+ "s635:131": {
+  "src": "2227828fd0",
+  "en": "(What's wrong...? This pattern on his arm is--)"
+ },
+ "s635:132": {
+  "src": "17b07a9fd1",
+  "en": "I-- {c23.k21}... Is this truly all there is to my sins?"
+ },
+ "s635:133": {
+  "src": "76bb16e841",
+  "en": "Is this really all of it?"
+ },
+ "s635:134": {
+  "src": "b5b2b666ea",
+  "en": "What... do you mean?"
+ },
+ "s635:135": {
+  "src": "a2dbe26a24",
+  "en": "You've remembered it now, haven't you?"
+ },
+ "s635:136": {
+  "src": "4c0dc148dc",
+  "en": "...I am uneasy. When I search my memories... my breast... hurts."
+ },
+ "s635:137": {
+  "src": "93be634369",
+  "en": "There is still something... that I must remember..."
+ },
+ "s635:138": {
+  "src": "294ad4bf52",
+  "en": "Is there not...?"
+ },
+ "s635:139": {
+  "src": "ff316eed6e",
+  "en": "Ngh... Ugh... Aah..."
+ },
+ "s635:140": {
+  "src": "57c5a5c828",
+  "en": "{w570}... does it hurt? What should I do?"
+ },
+ "s635:141": {
+  "src": "07a0651fea",
+  "en": "If there's anything I can do, I'll do it."
+ },
+ "s635:142": {
+  "src": "8c15c701a7",
+  "en": "...I am... very sorry. To trouble... {c23.k21} like this..."
+ },
+ "s635:143": {
+  "src": "e2761e8039",
+  "en": "It's no trouble. I just want to help you, even a little."
+ },
+ "s635:144": {
+  "src": "6bba4ce99c",
+  "en": "--{c23.k21}..."
+ },
+ "s635:145": {
+  "src": "dce31dc9ce",
+  "en": "You can forget it, so please don't suffer like that..."
+ },
+ "s635:146": {
+  "src": "79fc0d61c0",
+  "en": "{c23.k21}... Please... do not grieve..."
+ },
+ "s635:147": {
+  "src": "a00863d4b9",
+  "en": "Am I... always making you sad, I wonder...?"
+ },
+ "s635:148": {
+  "src": "45ccc3833d",
+  "en": "The truth is... I wanted to see... you happy..."
+ },
+ "s635:149": {
+  "src": "60df80ba68",
+  "en": "Do not go... Please, do not abandon me."
+ },
+ "s635:150": {
+  "src": "9c0824481f",
+  "en": "...I won't. I'd never abandon you."
+ },
+ "s635:151": {
+  "src": "2c3041b588",
+  "en": "If you want me by your side, I'll be here."
+ },
+ "s635:152": {
+  "src": "6bba4ce99c",
+  "en": "--{c23.k21}..."
+ },
+ "s635:153": {
+  "src": "48bd81e3ce",
+  "en": "{c23.k32}? {c23.k32}, hold on..."
+ },
+ "s635:154": {
+  "src": "ed7916f9af",
+  "en": "{c23.k32} collapsed right there on the floor."
+ },
+ "s635:155": {
+  "src": "be7be704d8",
+  "en": "He seemed to have lost consciousness, still holding my hand."
+ },
+ "s635:156": {
+  "src": "5a8f063b29",
+  "en": "I put the robe that {c23.k32} had brought me over him, so that {c23.k32} wouldn't get cold..."
+ },
+ "s635:157": {
+  "src": "f0b681499f",
+  "en": "and I thought about the sin that he said he had committed."
+ },
+ "s635:158": {
+  "src": "a5e5b09202",
+  "en": "About a night that was as cold as today, he said."
+ },
+ "s635:159": {
+  "src": "4700a1e2fb",
+  "en": "Mm... Mmm..."
+ },
+ "s635:160": {
+  "src": "19ace409c1",
+  "en": "{c23.k32}?"
+ },
+ "s635:161": {
+  "src": "3e63a06af7",
+  "en": "Lady... {w479}...?"
+ },
+ "s635:162": {
+  "src": "7df2666d86",
+  "en": "I'm glad... You came to."
+ },
+ "s635:163": {
+  "src": "93be246998",
+  "en": "...Excuse me. How rude of me--"
+ },
+ "s635:164": {
+  "src": "0c2e41d323",
+  "en": "No. Don't worry about it. I'm fine."
+ },
+ "s635:165": {
+  "src": "eaeb50e97f",
+  "en": "Never mind that, {c23.k32}..."
+ },
+ "s635:166": {
+  "src": "b81ae96530",
+  "en": "Ah, at last..."
+ },
+ "s635:167": {
+  "src": "5590ff8011",
+  "en": "Huh?"
+ },
+ "s635:168": {
+  "src": "6658527236",
+  "en": "you smiled for me."
+ },
+ "s635:169": {
+  "src": "c3e8c79181",
+  "en": "All this time, I had wished to see your gentle smile once more."
+ },
+ "s635:170": {
+  "src": "7ebd2409f7",
+  "en": "...{c23.k32}..."
+ },
+ "s635:171": {
+  "src": "7bf7abe640",
+  "en": "Ever since that night at {w66}, your sad face has been on my mind."
+ },
+ "s635:172": {
+  "src": "50b03bd91e",
+  "en": "My Lady of the Sixteenth Night. I wanted you to smile."
+ },
+ "s635:173": {
+  "src": "dc018f5930",
+  "en": "I wished that you would turn your smile to me."
+ },
+ "s635:174": {
+  "src": "971dea0bd9",
+  "en": "Did you worry about me so much?"
+ },
+ "s635:175": {
+  "src": "1955dfb842",
+  "en": "I mean... I was uneasy. I thought that something might happen to you again, {c23.k32}."
+ },
+ "s635:176": {
+  "src": "224a69ecd4",
+  "en": "{c23.k21}... Ah, your tears are falling..."
+ },
+ "s635:177": {
+  "src": "7cf42b9a11",
+  "en": "Please do not cry. Your tears are too... pure, and too beautiful."
+ },
+ "s635:178": {
+  "src": "7c99f47ed1",
+  "en": "I am the one who has made you cry, and yet--"
+ },
+ "s635:179": {
+  "src": "47de1a25be",
+  "en": "I cannot help but be happy that you cried for me."
+ },
+ "s635:180": {
+  "src": "9656613bd3",
+  "en": "{c18}You are so pure of heart, and so dear to me."
+ },
+ "s635:181": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s635:182": {
+  "src": "3faacb2ced",
+  "en": "You mustn't lie, and push yourself."
+ },
+ "s635:183": {
+  "src": "1f9e9a301b",
+  "en": "How do you feel? You aren't cold or anything, are you?"
+ },
+ "s635:184": {
+  "src": "9cd28cd876",
+  "en": "No. {c23.k21}, you warmed me."
+ },
+ "s635:185": {
+  "src": "a734d153b3",
+  "en": "Huh, but that was..."
+ },
+ "s635:186": {
+  "src": "13eea97648",
+  "en": "{c18}Hehe..."
+ },
+ "s635:187": {
+  "src": "76d118c3cf",
+  "en": "Oh, were you teasing me?"
+ },
+ "s635:188": {
+  "src": "1ccb3bf12a",
+  "en": "No. I would never make light of {c23.k21}."
+ },
+ "s635:189": {
+  "src": "e1ea5945f7",
+  "en": "But... {c23.k21}, you are so lovely."
+ },
+ "s635:190": {
+  "src": "0ebd189d86",
+  "en": "I... cannot stop being drawn to you."
+ },
+ "s635:191": {
+  "src": "082de4c19f",
+  "en": "{c36}(Ah... again--)"
+ },
+ "s635:192": {
+  "src": "19ace409c1",
+  "en": "{c23.k32}?"
+ },
+ "s635:193": {
+  "src": "102e2d5724",
+  "en": "No. It is nothing."
+ },
+ "s635:194": {
+  "src": "5424700a8b",
+  "en": "I am very sorry to have kept you waiting. Let us go, {c23.k21}."
+ },
+ "s635:195": {
+  "src": "44b5693cb4",
+  "en": "Huh? Where to...?"
+ },
+ "s635:196": {
+  "src": "2764623ae5",
+  "en": "Oh, that's right. We're going outside."
+ },
+ "s635:197": {
+  "src": "498208a63d",
+  "en": "Yes. I will take you to the {w480}."
+ },
+ "s635:198": {
+  "src": "d64f2fedf1",
+  "en": "That is what I came for."
+ },
+ "s635:199": {
+  "src": "be16176b31",
+  "en": "Yeah. You're right, let's go."
+ },
+ "s635:200": {
+  "src": "e9d4894b1b",
+  "en": "{c18}{c36}(This pattern that rises on my body...)"
+ },
+ "s635:201": {
+  "src": "cdff585925",
+  "en": "{c18}{c36}(If it is what I think it is, then as soon as possible...)"
+ },
+ "s635:202": {
+  "src": "631f22dbbb",
+  "en": "{c19}Let us go. We must reach {w530} before the night is over."
+ },
+ "s635:203": {
+  "src": "6c4a05b3bd",
+  "en": "I have to get to {w530} soon. --To where everyone is."
+ }
+}

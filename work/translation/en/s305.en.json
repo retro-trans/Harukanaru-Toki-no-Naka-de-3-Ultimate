@@ -1,0 +1,606 @@
+{
+ "s305:0": {
+  "src": "3fc9629863",
+  "en": "I'm relieved that you came, {c23.k26}."
+ },
+ "s305:1": {
+  "src": "2a8aac59a3",
+  "en": "I was just getting stuck, all by myself."
+ },
+ "s305:2": {
+  "src": "8b7e00d01d",
+  "en": "When I'm alone, I keep imagining bad things..."
+ },
+ "s305:3": {
+  "src": "b6744f6804",
+  "en": "Are you starting to feel like one of the {w464}, {c23.k26}?"
+ },
+ "s305:4": {
+  "src": "bc637e1361",
+  "en": "But when did you go to see them?"
+ },
+ "s305:5": {
+  "src": "51ff1d26fa",
+  "en": "So what did you find out about the {w476}?"
+ },
+ "s305:6": {
+  "src": "8ad24d9db1",
+  "en": "If it's to protect someone I care about, I'm sure that I'd call {w473}."
+ },
+ "s305:7": {
+  "src": "9ba4d462fd",
+  "en": "I wonder what I should wish for."
+ },
+ "s305:8": {
+  "src": "7ea723ab6a",
+  "en": "That's a relief. When it comes down to it, count on me."
+ },
+ "s305:9": {
+  "src": "968d92f57e",
+  "en": "Any wish comes true, in exchange for yourself... That's scary..."
+ },
+ "s305:10": {
+  "src": "55bd83ddfc",
+  "en": "Is there anything to worry about with {c23.k26}...?"
+ },
+ "s305:11": {
+  "src": "1e381fbb9b",
+  "en": "I feel like there isn't, really."
+ },
+ "s305:12": {
+  "src": "88fbde2a50",
+  "en": "I'd better get a good rest now, and be ready for tomorrow's battle."
+ },
+ "s305:13": {
+  "src": "45af3e0f27",
+  "en": "I've always been with {c23.k26}, both in our own world and in this one."
+ },
+ "s305:14": {
+  "src": "a8ba082d23",
+  "en": "I'm sure it'll be like that from now on, too."
+ },
+ "s305:15": {
+  "src": "f75e4e0e8d",
+  "en": "There's nothing to worry about."
+ },
+ "s305:16": {
+  "src": "61881c82b1",
+  "en": "I came back to this world because I was worried about everyone in the {w245}, but..."
+ },
+ "s305:17": {
+  "src": "02af52e911",
+  "en": "it was also so that {c23.k26} and I wouldn't be parted, and we could go home together."
+ },
+ "s305:18": {
+  "src": "2cfbc18c09",
+  "en": "But..."
+ },
+ "s305:19": {
+  "src": "2cc6ca2b57",
+  "en": "--Senpai?! Hang in there!"
+ },
+ "s305:20": {
+  "src": "46aa518f03",
+  "en": "That time, I felt strange... as if I wasn't myself."
+ },
+ "s305:21": {
+  "src": "3493979529",
+  "en": "Is something like that going to happen again?"
+ },
+ "s305:22": {
+  "src": "aa1c1bca2f",
+  "en": "A power inside me... that I don't know. The power of the {w477}..."
+ },
+ "s305:23": {
+  "src": "2c0bffafbc",
+  "en": "Come to think of it, I hardly know anything about the {w476}."
+ },
+ "s305:24": {
+  "src": "cd2ad9c66d",
+  "en": "...It's a little late for it now, but I want some time to think."
+ },
+ "s305:25": {
+  "src": "5debac53a3",
+  "en": "If I'm back by tomorrow morning... I'm sure it'll be all right."
+ },
+ "s305:26": {
+  "src": "53100424b8",
+  "en": "I borrowed a small boat, and landed on {w127} by myself."
+ },
+ "s305:27": {
+  "src": "a1b81f0e4a",
+  "en": "On the ship, all sorts of people were busy getting ready for battle, and I couldn't think calmly there."
+ },
+ "s305:28": {
+  "src": "1570d2a0d9",
+  "en": "What is the power of the {w477}?"
+ },
+ "s305:29": {
+  "src": "4e6e130bc3",
+  "en": "It's a different power from crossing time and space with {w226}, isn't it...?"
+ },
+ "s305:30": {
+  "src": "79d38db800",
+  "en": "After all, I was the {w479} even before I got the scale."
+ },
+ "s305:31": {
+  "src": "fd27dd2034",
+  "en": "And I've got the power to seal {w30}, and to cleanse {w242}s, too."
+ },
+ "s305:32": {
+  "src": "7916e1a65e",
+  "en": "But the other day, when I started to black out, it felt a little different."
+ },
+ "s305:33": {
+  "src": "fde20a7953",
+  "en": "I heard a bell, and it was like I was being pulled in somewhere..."
+ },
+ "s305:34": {
+  "src": "946f490750",
+  "en": "...It's no use."
+ },
+ "s305:35": {
+  "src": "61f6d6d24e",
+  "en": "I can't make any sense of it, thinking about it by myself."
+ },
+ "s305:36": {
+  "src": "e246a1e535",
+  "en": "I don't really understand the power inside me, or even myself..."
+ },
+ "s305:37": {
+  "src": "abf9537d28",
+  "en": "Stay with me... Don't lose yourself, Senpai!"
+ },
+ "s305:38": {
+  "src": "2e2a4b1e76",
+  "en": "(What would've happened then, if {c23.k26} hadn't held me back?)"
+ },
+ "s305:39": {
+  "src": "8a5c366505",
+  "en": "I don't even know when I might lose myself..."
+ },
+ "s305:40": {
+  "src": "ef6be17041",
+  "en": "Senpai."
+ },
+ "s305:41": {
+  "src": "7133745d38",
+  "en": "Huh? Oh... {c23.k26}?"
+ },
+ "s305:42": {
+  "src": "53b49020ba",
+  "en": "What's the matter? Getting off the ship by yourself, in the middle of the night..."
+ },
+ "s305:43": {
+  "src": "84646a0353",
+  "en": "Um, there was something that I wanted to think over for a while."
+ },
+ "s305:44": {
+  "src": "4cd60adebe",
+  "en": "Oh... I'm sorry. Then I got in your way."
+ },
+ "s305:45": {
+  "src": "cb9ff0c71f",
+  "en": "No, don't worry about it."
+ },
+ "s305:46": {
+  "src": "dbb47b66ea",
+  "en": "Senpai..."
+ },
+ "s305:47": {
+  "src": "4219669b01",
+  "en": "But were you thinking about something scary? You said that you were relieved."
+ },
+ "s305:48": {
+  "src": "30870cbe95",
+  "en": "Maybe it was better that you interrupted me."
+ },
+ "s305:49": {
+  "src": "ceb841e6c0",
+  "en": "Then I'm glad."
+ },
+ "s305:50": {
+  "src": "66ebceb26b",
+  "en": "Oh, that's right. Maybe I should have you listen to me, {c23.k26}."
+ },
+ "s305:51": {
+  "src": "5596a5f142",
+  "en": "I think I understand. Maybe it's because the battle's tomorrow, or because I'm on edge."
+ },
+ "s305:52": {
+  "src": "d7aee521f1",
+  "en": "I'm kind of uneasy, too."
+ },
+ "s305:53": {
+  "src": "3d6f64b626",
+  "en": "But I'm sure that it'll be all right."
+ },
+ "s305:54": {
+  "src": "ead6a56883",
+  "en": "We've made it through safely until now. We're here, just like this."
+ },
+ "s305:55": {
+  "src": "854ec5f02b",
+  "en": "I'm sure that it'll be all right tomorrow, too."
+ },
+ "s305:56": {
+  "src": "c634aee0c9",
+  "en": "Maybe... you're right, but..."
+ },
+ "s305:57": {
+  "src": "256c76636b",
+  "en": "I was thinking about what'll happen from now on, and about myself, and..."
+ },
+ "s305:58": {
+  "src": "1545d5bfa3",
+  "en": "I don't understand any of it, and I started to feel uneasy."
+ },
+ "s305:59": {
+  "src": "8a94f5a8e8",
+  "en": "Like this, I don't even know if we can really go home to our own world."
+ },
+ "s305:60": {
+  "src": "45c0e8917c",
+  "en": "Our own world... It really is far away-- I don't know if I can go home, either."
+ },
+ "s305:61": {
+  "src": "7f8fd2076c",
+  "en": "But, Senpai, once this war is over, there won't be any more danger from the fighting, right?"
+ },
+ "s305:62": {
+  "src": "d44c6a3d99",
+  "en": "{c23.k31} said that he can open the gap between the ages if the {w471} of the {w475} are in order."
+ },
+ "s305:63": {
+  "src": "0736406d80",
+  "en": "It isn't as if we don't have any clues."
+ },
+ "s305:64": {
+  "src": "cdc173df1a",
+  "en": "Once the war is over, let's look for a way to go home."
+ },
+ "s305:65": {
+  "src": "4924a14220",
+  "en": "There's no need to worry. All of the {w480} will be with you in tomorrow's battle, too."
+ },
+ "s305:66": {
+  "src": "4788893a6c",
+  "en": "And they say that the {w476} has a strong power--"
+ },
+ "s305:67": {
+  "src": "487afa8954",
+  "en": "A strong power...?"
+ },
+ "s305:68": {
+  "src": "01fd4edd59",
+  "en": "No... It's nothing. I'm sorry. Please don't worry about it."
+ },
+ "s305:69": {
+  "src": "87b57f2ab0",
+  "en": "I was thinking about the power of the {w477} that's inside me."
+ },
+ "s305:70": {
+  "src": "5626e1c65b",
+  "en": "{c23.k26}, if you know anything, tell me all about it."
+ },
+ "s305:71": {
+  "src": "f0b760ecc6",
+  "en": "{c18}Senpai, but..."
+ },
+ "s305:72": {
+  "src": "d8f2e50cac",
+  "en": "Please, {c23.k26}. Don't hide things from me."
+ },
+ "s305:73": {
+  "src": "5f5befd296",
+  "en": "...Senpai..."
+ },
+ "s305:74": {
+  "src": "c101392f66",
+  "en": "{c18}All right. {c19}But it really isn't anything much."
+ },
+ "s305:75": {
+  "src": "6f2af33545",
+  "en": "It's something that the {w464} told me, and it's only a legend, without any proof."
+ },
+ "s305:76": {
+  "src": "bb4a3d87df",
+  "en": "Oh, right. Your grandmother was from this world in the first place, wasn't she, {c23.k26}?"
+ },
+ "s305:77": {
+  "src": "b00d1657fd",
+  "en": "You even looked into it. It's like you're burning with the mission of the {w464}."
+ },
+ "s305:78": {
+  "src": "550445bd19",
+  "en": "I don't think that it's the clan's sense of mission, in my case. It's only..."
+ },
+ "s305:79": {
+  "src": "aab67b4ea3",
+  "en": "I only wanted to know. What happened to you that time, Senpai."
+ },
+ "s305:80": {
+  "src": "ec12c76332",
+  "en": "And what the \"{w476}\" really is."
+ },
+ "s305:81": {
+  "src": "2dfd844a2e",
+  "en": "It was from... around autumn. When we were in {w46}."
+ },
+ "s305:82": {
+  "src": "44ed3ea372",
+  "en": "When I had some time at the {w65}, I went to visit the {w464}."
+ },
+ "s305:83": {
+  "src": "3fb9c9726b",
+  "en": "I wanted them to tell me about the {w476}, and to show me what's been written about her."
+ },
+ "s305:84": {
+  "src": "976b341f9c",
+  "en": "I see. I never even noticed."
+ },
+ "s305:85": {
+  "src": "51ff1d26fa",
+  "en": "So what did you find out about the {w476}?"
+ },
+ "s305:86": {
+  "src": "abce184747",
+  "en": "They say that the {w476} can give form to the power of the {w471} that flow through the {w475}."
+ },
+ "s305:87": {
+  "src": "5f44c54180",
+  "en": "She doesn't only use a part of that power, but the power of the {w475} itself...",
+  "drop": [
+   "{w475}",
+   "{w471}"
+  ]
+ },
+ "s305:88": {
+  "src": "1de54718f8",
+  "en": "She gives form to \"{w473}.\" They say that she has the power to summon it..."
+ },
+ "s305:89": {
+  "src": "22e9947859",
+  "en": "To summon {w473}? But {w10}'s already with us..."
+ },
+ "s305:90": {
+  "src": "cc8843ac5c",
+  "en": "Yes, so I don't think that the story applies to you, Senpai."
+ },
+ "s305:91": {
+  "src": "b215eecdf7",
+  "en": "In the legends of the {w476}, it's true that the {w479} summons {w473}."
+ },
+ "s305:92": {
+  "src": "f5887d5147",
+  "en": "She can save {w46} when it's about to perish, and she can purge all the defilement of {w46}, too."
+ },
+ "s305:93": {
+  "src": "5bfcae06f0",
+  "en": "But they're all only legends. I'm sure that some of it's exaggerated."
+ },
+ "s305:94": {
+  "src": "9afd55b3c6",
+  "en": "You'd better not think about it too much."
+ },
+ "s305:95": {
+  "src": "2aec30ae9a",
+  "en": "I see... That's kind of too bad. I wonder if I really can't do it."
+ },
+ "s305:96": {
+  "src": "aed1306957",
+  "en": "If I had a power like that, we could rest easy, right?"
+ },
+ "s305:97": {
+  "src": "790aea07a6",
+  "en": "I could summon {w473}, and--"
+ },
+ "s305:98": {
+  "src": "583972928b",
+  "en": "Please don't!"
+ },
+ "s305:99": {
+  "src": "4a864958f5",
+  "en": "{c23.k26}...?"
+ },
+ "s305:100": {
+  "src": "79f7d749c8",
+  "en": "I'm sorry. I'm the one who's to blame, for telling you strange things, but..."
+ },
+ "s305:101": {
+  "src": "8afd1ed659",
+  "en": "please don't think about anything like that."
+ },
+ "s305:102": {
+  "src": "13d4934a46",
+  "en": "I don't know what it means to give form to {w473}. It might be dangerous."
+ },
+ "s305:103": {
+  "src": "e1f760ae0b",
+  "en": "In the books, it also said that she \"offers up her body,\" and \"makes herself an offering.\""
+ },
+ "s305:104": {
+  "src": "e822b349e8",
+  "en": "Nothing's left that tells what happened to a {w479} who summoned {w473}."
+ },
+ "s305:105": {
+  "src": "7a85b130fc",
+  "en": "Offers up... her body..."
+ },
+ "s305:106": {
+  "src": "86f1f18421",
+  "en": "The {w480}... We'll protect you, Senpai, no matter what."
+ },
+ "s305:107": {
+  "src": "1ea931b631",
+  "en": "So there's no need to summon {w473}. There never was, and there never will be."
+ },
+ "s305:108": {
+  "src": "2e8ad6926b",
+  "en": "You're right... I'm scared of \"offering up my body,\" too."
+ },
+ "s305:109": {
+  "src": "d20a70f22b",
+  "en": "But if I could use a power like that..."
+ },
+ "s305:110": {
+  "src": "5b8d798295",
+  "en": "What?"
+ },
+ "s305:111": {
+  "src": "8828154410",
+  "en": "maybe I'd wish for something really fun."
+ },
+ "s305:112": {
+  "src": "3ea1e1ee22",
+  "en": "--Yes. You're right."
+ },
+ "s305:113": {
+  "src": "c26e47840d",
+  "en": "If you're going to make a wish, it's better to wish for something fun."
+ },
+ "s305:114": {
+  "src": "cd77452eaa",
+  "en": "Like, \"Please fill my room with flowers.\""
+ },
+ "s305:115": {
+  "src": "8d1e0acb01",
+  "en": "Or, \"I want to eat something delicious.\""
+ },
+ "s305:116": {
+  "src": "1e9c77c5f4",
+  "en": "...If it's only that much, I can grant your wish, too."
+ },
+ "s305:117": {
+  "src": "91d1742783",
+  "en": "Yeah, I'm looking forward to it."
+ },
+ "s305:118": {
+  "src": "c3e5cfc91f",
+  "en": "Shall we go back to the ship now?"
+ },
+ "s305:119": {
+  "src": "6630fafc18",
+  "en": "{c36}(Senpai is... so kind. And here I'm the one being cheered up.)"
+ },
+ "s305:120": {
+  "src": "609d23664b",
+  "en": "Yuzuru! I'll leave you behind!"
+ },
+ "s305:121": {
+  "src": "17257a5564",
+  "en": "Yes. I'm coming."
+ },
+ "s305:122": {
+  "src": "9e89ce6cc4",
+  "en": "It's only a legend. ...All of it."
+ },
+ "s305:123": {
+  "src": "2dc49f488a",
+  "en": "It's not something that you have to think about so seriously."
+ },
+ "s305:124": {
+  "src": "dd0737e0d5",
+  "en": "Y-Yeah... I'm sure you're right."
+ },
+ "s305:125": {
+  "src": "b07a80504b",
+  "en": "I won't think about it anymore."
+ },
+ "s305:126": {
+  "src": "8af82dda1b",
+  "en": "Please do that. Even if you had a power like that, I wouldn't want you to use it."
+ },
+ "s305:127": {
+  "src": "b3fb1988fb",
+  "en": "Someone you care about... Maybe you would, Senpai."
+ },
+ "s305:128": {
+  "src": "ae656d8985",
+  "en": "Because I know what it is... to be sad because you weren't strong enough."
+ },
+ "s305:129": {
+  "src": "87e6e2a0d7",
+  "en": "I do... count on you. And it has nothing to do with a power like summoning."
+ },
+ "s305:130": {
+  "src": "af327a53bc",
+  "en": "Really...?"
+ },
+ "s305:131": {
+  "src": "8b9236cd4b",
+  "en": "Yes."
+ },
+ "s305:132": {
+  "src": "8d4d30bc80",
+  "en": "(But... when it comes down to it, Yuzuru always tries to do something about it by himself.)"
+ },
+ "s305:133": {
+  "src": "866e59eb5a",
+  "en": "(And {c23.k26} pushes himself too hard where I can't see it...)"
+ },
+ "s305:134": {
+  "src": "c1190f0803",
+  "en": "(I don't want {c23.k26} to get hurt for me... anymore. So--)"
+ },
+ "s305:135": {
+  "src": "2710a09869",
+  "en": "When there's really no other way, I might call {w473}."
+ },
+ "s305:136": {
+  "src": "ec79a98ccf",
+  "en": "You can't! You can never do something like that--"
+ },
+ "s305:137": {
+  "src": "6eb0c1074d",
+  "en": "{c23.k26}..."
+ },
+ "s305:138": {
+  "src": "78d13c9481",
+  "en": "I'm sorry. I raised my voice..."
+ },
+ "s305:139": {
+  "src": "6e8b1d06bc",
+  "en": "But I don't want you to use a power like that, Senpai."
+ },
+ "s305:140": {
+  "src": "f0d0602667",
+  "en": "We {w480} are here so that you don't have to rely on it."
+ },
+ "s305:141": {
+  "src": "ee2ebb9de0",
+  "en": "Please don't think about anything reckless. Not ever."
+ },
+ "s305:142": {
+  "src": "ee60563e1f",
+  "en": "I wonder... Yeah, I'm sure you're right."
+ },
+ "s305:143": {
+  "src": "403ea30042",
+  "en": "(Just as I don't want {c23.k26} to get hurt...)"
+ },
+ "s305:144": {
+  "src": "40daa26a8f",
+  "en": "({c23.k26} is worried about me, too.)"
+ },
+ "s305:145": {
+  "src": "5083185756",
+  "en": "(To offer up myself-- and use the power of the {w475}...)"
+ },
+ "s305:146": {
+  "src": "e353b05072",
+  "en": "(I heard it again... If I wish for it hard enough, will it become my power?)"
+ },
+ "s305:147": {
+  "src": "66403d6814",
+  "en": "(In exchange for myself...)"
+ },
+ "s305:148": {
+  "src": "b0bae2342c",
+  "en": "Shall we go back now? If we're too late, everyone will worry."
+ },
+ "s305:149": {
+  "src": "9e8f72b321",
+  "en": "Yeah, you're right."
+ }
+}

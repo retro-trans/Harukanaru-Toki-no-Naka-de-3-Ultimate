@@ -1,0 +1,210 @@
+{
+ "s196:0": {
+  "src": "93b76e07e6",
+  "en": "It's been a long time!"
+ },
+ "s196:1": {
+  "src": "4a5054f53b",
+  "en": "What on earth are you doing in a place like this?"
+ },
+ "s196:2": {
+  "src": "d35b0d4df8",
+  "en": "I'm glad to see you again."
+ },
+ "s196:3": {
+  "src": "7bdd55bbf9",
+  "en": "So this is what {c23.k31} was talking about."
+ },
+ "s196:4": {
+  "src": "04ebcd4b68",
+  "en": "You know a lot about it, {c23.k22}."
+ },
+ "s196:5": {
+  "src": "0628cb2b04",
+  "en": "({c23.k22} came to stop him, as {w249}...)"
+ },
+ "s196:6": {
+  "src": "2ea3009164",
+  "en": "We haven't seen anyone at all for a while now."
+ },
+ "s196:7": {
+  "src": "8c84ec8c49",
+  "en": "You're right. You'd think that we'd meet a few travelers, at least."
+ },
+ "s196:8": {
+  "src": "50f233319e",
+  "en": "This road-- the {w277}, is an important one in this world, too, isn't it?"
+ },
+ "s196:9": {
+  "src": "157b245033",
+  "en": "It seems that at the foot of the mountain, rumor has already spread of {w30} in the pass."
+ },
+ "s196:10": {
+  "src": "94f34b1aec",
+  "en": "Anyone who'd go through {w103} at a time like this must be a very odd person--"
+ },
+ "s196:11": {
+  "src": "1144ce5a7e",
+  "en": "or have some pressing business."
+ },
+ "s196:12": {
+  "src": "6b12ea0ffe",
+  "en": "...Hm? I think there's someone over there..."
+ },
+ "s196:13": {
+  "src": "21d414425e",
+  "en": "(Oh, could that be--?)"
+ },
+ "s196:14": {
+  "src": "5c6298c1f3",
+  "en": "Hm? Hey, {c23.k21}."
+ },
+ "s196:15": {
+  "src": "7a06eb9205",
+  "en": "{c23.k22}!"
+ },
+ "s196:16": {
+  "src": "db400c512e",
+  "en": "Yeah. You been well? ...I guess I don't even need to ask."
+ },
+ "s196:17": {
+  "src": "2d7320ff7c",
+  "en": "Hey, that's my line."
+ },
+ "s196:18": {
+  "src": "d112f062b5",
+  "en": "You're not all out on a hike, are you?"
+ },
+ "s196:19": {
+  "src": "f73c167274",
+  "en": "I told you we'd meet again soon, didn't I? Just like I promised."
+ },
+ "s196:20": {
+  "src": "fe3be618c7",
+  "en": "{w10} said just now that something good was going to happen."
+ },
+ "s196:21": {
+  "src": "64bdf8b4f4",
+  "en": "So that meant meeting you, {c23.k22}."
+ },
+ "s196:22": {
+  "src": "44ff8a6d96",
+  "en": "Huh. That's handy, being able to tell even that kind of thing."
+ },
+ "s196:23": {
+  "src": "263dd05374",
+  "en": "By the way, did you sense anything strange around here?"
+ },
+ "s196:24": {
+  "src": "37d1e3a379",
+  "en": "Anything strange?"
+ },
+ "s196:25": {
+  "src": "d91258b018",
+  "en": "Do you mean {w30}, by any chance?"
+ },
+ "s196:26": {
+  "src": "e26c628ccb",
+  "en": "Yeah. --You know something about it?"
+ },
+ "s196:27": {
+  "src": "a7fc9f8bd2",
+  "en": "We heard that there's somebody trying to make more {w30} at {w50}."
+ },
+ "s196:28": {
+  "src": "2fdbb97eb1",
+  "en": "We came to stop it."
+ },
+ "s196:29": {
+  "src": "1e251e159c",
+  "en": "I see. So you're here for that, too..."
+ },
+ "s196:30": {
+  "src": "b0c7880e43",
+  "en": "You too, {c23.k22}?"
+ },
+ "s196:31": {
+  "src": "36021e2d48",
+  "en": "We do know that it's the work of someone in the {w244}."
+ },
+ "s196:32": {
+  "src": "b3b8d09ec4",
+  "en": "If you know any details, won't you please tell us?"
+ },
+ "s196:33": {
+  "src": "895234f8b6",
+  "en": "...It's a guy named {w17}."
+ },
+ "s196:34": {
+  "src": "a315d49907",
+  "en": "It looks like {c23.k39} means to make more {w30} here, and have them attack {w46} and {w47}."
+ },
+ "s196:35": {
+  "src": "dfb0f92c69",
+  "en": "So you came to stop him, {c23.k22}."
+ },
+ "s196:36": {
+  "src": "03590fb100",
+  "en": "I guess so. But... I lost sight of him around here."
+ },
+ "s196:37": {
+  "src": "b983981db3",
+  "en": "Have you seen anything?"
+ },
+ "s196:38": {
+  "src": "907fbb02c4",
+  "en": "No, we haven't seen anyone like that at all."
+ },
+ "s196:39": {
+  "src": "95b8a57009",
+  "en": "...I guess so."
+ },
+ "s196:40": {
+  "src": "6adf9e1339",
+  "en": "Because everyone is wary when it comes to {w30}."
+ },
+ "s196:41": {
+  "src": "ae6b9fe55a",
+  "en": "Rumors of {w30} spread quickly."
+ },
+ "s196:42": {
+  "src": "0c7cf2bff2",
+  "en": "{c23.k22}... Is that not... so?"
+ },
+ "s196:43": {
+  "src": "a06a8a62d2",
+  "en": "You're right. It's been some time since we found out about it, too."
+ },
+ "s196:44": {
+  "src": "a592defd9f",
+  "en": "--So, would you help me stop {c23.k39}?"
+ },
+ "s196:45": {
+  "src": "bbaef67939",
+  "en": "Of course. That's what we came here for, too."
+ },
+ "s196:46": {
+  "src": "a2bf116de2",
+  "en": "But {c23.k22}'s lost the trail, too, right...?"
+ },
+ "s196:47": {
+  "src": "20d88cb689",
+  "en": "It looks like all we can do now is go around to different places."
+ },
+ "s196:48": {
+  "src": "c28c7530de",
+  "en": "If he's using {w30}, I'm sure that some apparition must be appearing."
+ },
+ "s196:49": {
+  "src": "3c142987f1",
+  "en": "So all we can do now is go around looking for apparitions... for anything strange happening."
+ },
+ "s196:50": {
+  "src": "7960f78d0d",
+  "en": "Even as we speak, they may be making more {w30}."
+ },
+ "s196:51": {
+  "src": "e7ead251f4",
+  "en": "Let's go, everyone."
+ }
+}

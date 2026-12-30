@@ -1,0 +1,530 @@
+{
+ "s603:0": {
+  "src": "0c1a46f324",
+  "en": "Don't talk nonsense!"
+ },
+ "s603:1": {
+  "src": "22a9cbc545",
+  "en": "What on earth do you mean?"
+ },
+ "s603:2": {
+  "src": "fbddcb1cdb",
+  "en": "Are you telling lies like that because you're afraid of {c23.k28}?"
+ },
+ "s603:3": {
+  "src": "bfee71d55e",
+  "en": "Using the {w263}...?"
+ },
+ "s603:4": {
+  "src": "2a31bf42e3",
+  "en": "You're not responsible for any of it, {c23.k28}."
+ },
+ "s603:5": {
+  "src": "0c46dbfab7",
+  "en": "If they hadn't brought {c23.k28} back, the {w244} wouldn't have been warped..."
+ },
+ "s603:6": {
+  "src": "002455539b",
+  "en": "Are you worried about what {c23.k33} said?"
+ },
+ "s603:7": {
+  "src": "98d4cf16a9",
+  "en": "Because I'm fighting my own fight."
+ },
+ "s603:8": {
+  "src": "25be0dc16e",
+  "en": "You aren't using me. We're helping each other."
+ },
+ "s603:9": {
+  "src": "d41c7f4071",
+  "en": "I... love you, even if you are an {w30}."
+ },
+ "s603:10": {
+  "src": "227cec1251",
+  "en": "I don't want you to disappear."
+ },
+ "s603:11": {
+  "src": "4f893d06b1",
+  "en": "If it hurts you that much... then I'll seal you."
+ },
+ "s603:12": {
+  "src": "e46a9e3d84",
+  "en": "{c23.k21}, it is the same man as at {w269}-- {w14}."
+ },
+ "s603:13": {
+  "src": "988757aeb4",
+  "en": "Hey, {c23.k21}. You came all this way... to a place like this."
+ },
+ "s603:14": {
+  "src": "8a8755e574",
+  "en": "{c23.k33}, where did {w249} go?! And the {w263}?!"
+ },
+ "s603:15": {
+  "src": "61100ec814",
+  "en": "Do you think that I'd answer? If you want to know, then come, {w370}..."
+ },
+ "s603:16": {
+  "src": "ff56e59ced",
+  "en": "Tomomori..."
+ },
+ "s603:17": {
+  "src": "b1d75f8ea0",
+  "en": "Halt! You shall not pass!"
+ },
+ "s603:18": {
+  "src": "743cc33328",
+  "en": "So they lost... It wasn't even a contest. You've gotten better, haven't you?"
+ },
+ "s603:19": {
+  "src": "dc7d42513e",
+  "en": "{c23.k33}... They were your men."
+ },
+ "s603:20": {
+  "src": "1413e55a47",
+  "en": "What's this? I wondered who that was over there..."
+ },
+ "s603:21": {
+  "src": "ed9083a694",
+  "en": "Was it not enough for you to erase {c23.k37}, that you've come looking for your next prey?"
+ },
+ "s603:22": {
+  "src": "c8840e7b7b",
+  "en": "Heh, how diligent of you..."
+ },
+ "s603:23": {
+  "src": "8a996e0f48",
+  "en": "If you mean to wipe out the {w30}, why don't you start by erasing yourself?"
+ },
+ "s603:24": {
+  "src": "8562ccd602",
+  "en": "You're the root of the evil that warped the clan, after all..."
+ },
+ "s603:25": {
+  "src": "589df72c62",
+  "en": "{c23.k28} is the root of the evil that warped the {w244}?"
+ },
+ "s603:26": {
+  "src": "62c8dc6862",
+  "en": "Believe it or not, that's up to you..."
+ },
+ "s603:27": {
+  "src": "1d30a79b65",
+  "en": "Of course I can't believe a thing like that!"
+ },
+ "s603:28": {
+  "src": "029b7841f4",
+  "en": "Heh... You took the bait. What'll you do when you know?"
+ },
+ "s603:29": {
+  "src": "8bbb35b84c",
+  "en": "What will I do...?"
+ },
+ "s603:30": {
+  "src": "a893bd38b0",
+  "en": "It's ugly to talk like that just because you think you'll lose."
+ },
+ "s603:31": {
+  "src": "7b4627c55f",
+  "en": "I don't know if you want my attention, but would you be quiet for a while, my lady {w479}?"
+ },
+ "s603:32": {
+  "src": "d57bda6607",
+  "en": "Ngh... I... can't lose... in a place like this..."
+ },
+ "s603:33": {
+  "src": "be092cd25f",
+  "en": "Didn't you know? {c23.k28}."
+ },
+ "s603:34": {
+  "src": "8bfef92040",
+  "en": "That you're the first {w30} that the clan ever made..."
+ },
+ "s603:35": {
+  "src": "1698175da7",
+  "en": "{c18}It was years ago, when you drew your last breath..."
+ },
+ "s603:36": {
+  "src": "6b5c38a98d",
+  "en": "Lord Tsunemori... your father tried to bring you back, using the {w263}."
+ },
+ "s603:37": {
+  "src": "31f6dbbea8",
+  "en": "The {w244} had forgotten all fear... so far as to use the treasures of the court for a private matter."
+ },
+ "s603:38": {
+  "src": "5187b5a9b5",
+  "en": "Lord Tsunemori had his great wish granted, and you came back from the {w410}..."
+ },
+ "s603:39": {
+  "src": "a45cb190e0",
+  "en": "But... what had come back was no longer human. You were an {w30}."
+ },
+ "s603:40": {
+  "src": "2fca451516",
+  "en": "There were more than a few in the {w244}, too, who said to send you back to the next world..."
+ },
+ "s603:41": {
+  "src": "f976f85d96",
+  "en": "But Lord Tsunemori and {c23.k37} just wouldn't agree to it..."
+ },
+ "s603:42": {
+  "src": "3eed7a0f4a",
+  "en": "That attachment was the beginning of the ruin of the {w244}."
+ },
+ "s603:43": {
+  "src": "50722cfbb4",
+  "en": "If {c23.k28} is the first {w30}..."
+ },
+ "s603:44": {
+  "src": "5ebb884419",
+  "en": "then the {w284}... was it back then that..."
+ },
+ "s603:45": {
+  "src": "a965031046",
+  "en": "Hehe... You're quick. Then you see, don't you? We could never have made peace."
+ },
+ "s603:46": {
+  "src": "202c336758",
+  "en": "{c23.k28}, you're the very symbol of the sins of the {w244}."
+ },
+ "s603:47": {
+  "src": "877322519d",
+  "en": "It's wrong to blame {c23.k28} for it!"
+ },
+ "s603:48": {
+  "src": "180fb8cb76",
+  "en": "You can't just say... that you didn't know. Isn't that so, {c23.k28}?"
+ },
+ "s603:49": {
+  "src": "aac439bb8f",
+  "en": "Then maybe... it would never have come to this..."
+ },
+ "s603:50": {
+  "src": "2ea9019665",
+  "en": "You catch on fast. ...That's right, {c23.k28}. You're the first sin of the {w244}."
+ },
+ "s603:51": {
+  "src": "29a953af9b",
+  "en": "And you mean to atone for the sins of the {w244}? ...What a joke."
+ },
+ "s603:52": {
+  "src": "1ce482ff7f",
+  "en": "... I am... the first... defilement..."
+ },
+ "s603:53": {
+  "src": "c69c5125ec",
+  "en": "The one who destroyed those days... was I, myself...?"
+ },
+ "s603:54": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s603:55": {
+  "src": "6fbc2c874a",
+  "en": "...It's time. Draw your sword..."
+ },
+ "s603:56": {
+  "src": "fdc5ca6611",
+  "en": "Am I... going to lose here? And leave {c23.k28} behind...?"
+ },
+ "s603:57": {
+  "src": "9f40adf17b",
+  "en": "Heh, so this is as far as my strength goes..."
+ },
+ "s603:58": {
+  "src": "15f1cb8684",
+  "en": "...I never thought that I'd be beaten by you, {c23.k28}..."
+ },
+ "s603:59": {
+  "src": "eee9d2fc9c",
+  "en": "{c23.k33}..."
+ },
+ "s603:60": {
+  "src": "2449506aea",
+  "en": "But you don't think that this is the end of it, do you...?"
+ },
+ "s603:61": {
+  "src": "a92e29a661",
+  "en": "{c23.k36}... Lord Kiyomori is at {w56}, making new {w30} day after day..."
+ },
+ "s603:62": {
+  "src": "740d5479c2",
+  "en": "{c18}Your killing of your own kind... will go on for a while yet..."
+ },
+ "s603:63": {
+  "src": "056da8871f",
+  "en": "You and {c23.k36} are the only two who were born from the {w263}. It should be a good match..."
+ },
+ "s603:64": {
+  "src": "c65e89cc01",
+  "en": "I'll take my time watching how you fight, together with {c23.k37}, in the next world."
+ },
+ "s603:65": {
+  "src": "ece1098a9f",
+  "en": "...See you..."
+ },
+ "s603:66": {
+  "src": "637cdb6019",
+  "en": "{c23.k33}?! Where are you...?!"
+ },
+ "s603:67": {
+  "src": "b6a7d33d5e",
+  "en": "To a place where no one can reach me. To die, and still live on... I'll have none of it."
+ },
+ "s603:68": {
+  "src": "777ba59d98",
+  "en": "Oh!!"
+ },
+ "s603:69": {
+  "src": "a8cfea3e3c",
+  "en": "{c23.k33}...!!"
+ },
+ "s603:70": {
+  "src": "66ae11e5dd",
+  "en": "No..."
+ },
+ "s603:71": {
+  "src": "833098f87c",
+  "en": "It's no good. I can't see him among the waves, either. He's... under the sea?"
+ },
+ "s603:72": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s603:73": {
+  "src": "4d1db62326",
+  "en": "...Why...?"
+ },
+ "s603:74": {
+  "src": "2fc4bc2db3",
+  "en": "...{c23.k33}..."
+ },
+ "s603:75": {
+  "src": "ee9a8b121f",
+  "en": "...I do not think that {c23.k33} will come back as an {w30}..."
+ },
+ "s603:76": {
+  "src": "c5c3db4778",
+  "en": "He is not one to break his word..."
+ },
+ "s603:77": {
+  "src": "0ecb79f9e1",
+  "en": "{c23.k21}, forgive me. I am using you to atone for my own sins."
+ },
+ "s603:78": {
+  "src": "f1f7144249",
+  "en": "Using me...? Why do you say a thing like that?!"
+ },
+ "s603:79": {
+  "src": "5fa65b3a2f",
+  "en": "What {c23.k33} said must be the truth."
+ },
+ "s603:80": {
+  "src": "d3313192f3",
+  "en": "...I... must atone for my sins."
+ },
+ "s603:81": {
+  "src": "d77a7a7103",
+  "en": "You haven't committed any sins."
+ },
+ "s603:82": {
+  "src": "7d8b93db40",
+  "en": "You helped me, {c23.k28}, and I want to help you, {c23.k28}, in the same way."
+ },
+ "s603:83": {
+  "src": "d269d6d756",
+  "en": "It isn't about using anyone."
+ },
+ "s603:84": {
+  "src": "e139148d72",
+  "en": "But the reason why this world was warped..."
+ },
+ "s603:85": {
+  "src": "09b937a5cb",
+  "en": "{c18}the cause of your having to fight, was I."
+ },
+ "s603:86": {
+  "src": "fd40dead26",
+  "en": "I never thought of that, I knew nothing, and I did nothing but beg things of you."
+ },
+ "s603:87": {
+  "src": "9b0b0859b1",
+  "en": "Let me fight with you, take me with you, purify-- them."
+ },
+ "s603:88": {
+  "src": "48dcb1e07e",
+  "en": "I once told you something, {c23.k21}."
+ },
+ "s603:89": {
+  "src": "28b8d70884",
+  "en": "\"I want to purify all of the {w30}, and give them peace.\""
+ },
+ "s603:90": {
+  "src": "6de81f76ce",
+  "en": "That was a lie. The truth is that I wanted to be purified myself..."
+ },
+ "s603:91": {
+  "src": "0debff9d20",
+  "en": "I may turn into a beast at any time, unless I am bound in chains. I want to erase what I am."
+ },
+ "s603:92": {
+  "src": "959cd6d62b",
+  "en": "If I could vanish by the hand of {c23.k21}..."
+ },
+ "s603:93": {
+  "src": "ff9c51abec",
+  "en": "Don't say that."
+ },
+ "s603:94": {
+  "src": "73e04f6e81",
+  "en": "You must not say such words to me."
+ },
+ "s603:95": {
+  "src": "6427b787e9",
+  "en": "You are only mistaken."
+ },
+ "s603:96": {
+  "src": "7b4e216131",
+  "en": "This form of mine is a borrowed one. The beast is what I really am."
+ },
+ "s603:97": {
+  "src": "c0812cfb6c",
+  "en": "Yes, I know. But even so, how I feel won't change."
+ },
+ "s603:98": {
+  "src": "38039d1547",
+  "en": "{c23.k21}..."
+ },
+ "s603:99": {
+  "src": "50659b19b5",
+  "en": "If you say that you're defiled, maybe you are."
+ },
+ "s603:100": {
+  "src": "3076dd83df",
+  "en": "But even if you are, I love you."
+ },
+ "s603:101": {
+  "src": "1d607ef234",
+  "en": "{c23.k21}..."
+ },
+ "s603:102": {
+  "src": "a3f6c8896b",
+  "en": "Even if you're an {w30}, you have the power to control yourself now."
+ },
+ "s603:103": {
+  "src": "a12ae8e9a6",
+  "en": "You won't lose yourself."
+ },
+ "s603:104": {
+  "src": "38039d1547",
+  "en": "{c23.k21}..."
+ },
+ "s603:105": {
+  "src": "cf96b73545",
+  "en": "Maybe it's selfish of me not to want you to disappear..."
+ },
+ "s603:106": {
+  "src": "436589be05",
+  "en": "Even so, I want to be with {c23.k28}."
+ },
+ "s603:107": {
+  "src": "e5178aa3d0",
+  "en": "So please don't say that you want to disappear."
+ },
+ "s603:108": {
+  "src": "61985fd433",
+  "en": "I think that there must be some meaning in it, too, that you're here as an {w30}, {c23.k28}."
+ },
+ "s603:109": {
+  "src": "53e69a9698",
+  "en": "{c18}...Your words are... just like the power of purification itself..."
+ },
+ "s603:110": {
+  "src": "fae0cd59f0",
+  "en": "{c18}I feel as if my heart were melting. They are gentle, and strong."
+ },
+ "s603:111": {
+  "src": "58b62685b5",
+  "en": "{c19}That must be why. ...I, too, have always, about you--"
+ },
+ "s603:112": {
+  "src": "cc9608aa1d",
+  "en": "{c23.k28}...?"
+ },
+ "s603:113": {
+  "src": "1fc3c47bd5",
+  "en": "N-No... It is nothing. Forgive me..."
+ },
+ "s603:114": {
+  "src": "a78a6b9529",
+  "en": "{c36}(What was I... about to say?)"
+ },
+ "s603:115": {
+  "src": "75d679cc89",
+  "en": "{c36}(How sinful can I be?)"
+ },
+ "s603:116": {
+  "src": "2d6fcda847",
+  "en": "{c36}(It could never be forgiven for me to speak of it, and yet...)"
+ },
+ "s603:117": {
+  "src": "1ae2df256f",
+  "en": "{c19}Please let me stay by your side for a little while longer..."
+ },
+ "s603:118": {
+  "src": "30173fe479",
+  "en": "Until the day when I am purified by your hand..."
+ },
+ "s603:119": {
+  "src": "03be4b5d6a",
+  "en": "{c23.k21}..."
+ },
+ "s603:120": {
+  "src": "47f7d03422",
+  "en": "If that will make things easier for you, Atsumori-- then it's all right."
+ },
+ "s603:121": {
+  "src": "1cb20431cb",
+  "en": "I'm sure that the fight will be all right, too. I'll do something about it."
+ },
+ "s603:122": {
+  "src": "46ce736e11",
+  "en": "You can go to sleep now. You've... suffered enough."
+ },
+ "s603:123": {
+  "src": "f1ce7748dc",
+  "en": "Forgive me. {c23.k21}, you are... truly kind."
+ },
+ "s603:124": {
+  "src": "b7f0b82af2",
+  "en": "But are you really sure?"
+ },
+ "s603:125": {
+  "src": "c689157bb5",
+  "en": "Yes. Before I hurt anyone more than this-- I want to be purified."
+ },
+ "s603:126": {
+  "src": "b4042d0f05",
+  "en": "...All right."
+ },
+ "s603:127": {
+  "src": "c6374e5095",
+  "en": "--Come around, voice of Heaven..."
+ },
+ "s603:128": {
+  "src": "a62dc04b3e",
+  "en": "Resound, voice of Earth..."
+ },
+ "s603:129": {
+  "src": "1dd80883a7",
+  "en": "It is warm. So this is the light of the seal... At last, I am--"
+ },
+ "s603:130": {
+  "src": "2ee39fb2bc",
+  "en": "Seal--"
+ },
+ "s603:131": {
+  "src": "28e4f713e0",
+  "en": "...this being!"
+ }
+}

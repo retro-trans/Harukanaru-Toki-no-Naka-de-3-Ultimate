@@ -1,0 +1,358 @@
+{
+ "s282:0": {
+  "src": "17c2c7b37d",
+  "en": "Start the event at the beginning of the chapter?"
+ },
+ "s282:1": {
+  "src": "a142606e0d",
+  "en": "Start the correct chapter event"
+ },
+ "s282:2": {
+  "src": "21bfacefd9",
+  "en": "Go to monitor control"
+ },
+ "s282:3": {
+  "src": "14903ccff4",
+  "en": "(For monitoring) Set the story?"
+ },
+ "s282:4": {
+  "src": "3d18d8efca",
+  "en": "Yuzuru, Chapter 8"
+ },
+ "s282:5": {
+  "src": "90c6b4644d",
+  "en": "Don't set"
+ },
+ "s282:6": {
+  "src": "d1bf72038a",
+  "en": "(For monitoring) What now?"
+ },
+ "s282:7": {
+  "src": "30e6fb49e9",
+  "en": "End this story"
+ },
+ "s282:8": {
+  "src": "d273accf05",
+  "en": "End the chapter event"
+ },
+ "s282:9": {
+  "src": "8eed898571",
+  "en": "Drop out"
+ },
+ "s282:10": {
+  "src": "3e59c83299",
+  "en": "Bad ending"
+ },
+ "s282:11": {
+  "src": "cea6299b16",
+  "en": "Stop it. Don't act like that!"
+ },
+ "s282:12": {
+  "src": "ea7939d456",
+  "en": "Look at me. Look me in the eye, and talk to me."
+ },
+ "s282:13": {
+  "src": "94d0962786",
+  "en": "I'll apologize, so please don't be mad anymore."
+ },
+ "s282:14": {
+  "src": "0c1da4573f",
+  "en": "Don't act as if nothing happened!"
+ },
+ "s282:15": {
+  "src": "1cb74dd307",
+  "en": "I don't think that you're a bother, {c23.k26}..."
+ },
+ "s282:16": {
+  "src": "148baa5782",
+  "en": "Let's talk about it properly."
+ },
+ "s282:17": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s282:18": {
+  "src": "01ddd76e62",
+  "en": "...{c23.k26}?"
+ },
+ "s282:19": {
+  "src": "7c40275d88",
+  "en": "Oh, Senpai. What's the matter?"
+ },
+ "s282:20": {
+  "src": "7c5fafde03",
+  "en": "Um, about what we talked about the other day..."
+ },
+ "s282:21": {
+  "src": "fc64595176",
+  "en": "The other day? What in the world do you mean?"
+ },
+ "s282:22": {
+  "src": "2133292c64",
+  "en": "Huh? Oh..."
+ },
+ "s282:23": {
+  "src": "04861a1470",
+  "en": "The war council's starting, isn't it? Shall we go?"
+ },
+ "s282:24": {
+  "src": "75ebeaad25",
+  "en": "{c23.k26}, wait."
+ },
+ "s282:25": {
+  "src": "ac159ca15d",
+  "en": "For this battle, we have two orders from {w278}."
+ },
+ "s282:26": {
+  "src": "89adfd88c4",
+  "en": "To secure {c23.k41}, and to win back the {w263}."
+ },
+ "s282:27": {
+  "src": "a842f9ebdd",
+  "en": "{c23.k41} and {c23.k40} are both at the {w122} in {w54}."
+ },
+ "s282:28": {
+  "src": "41677c1864",
+  "en": "If we can only secure the two of them, we'll have the {w263}, too--"
+ },
+ "s282:29": {
+  "src": "17612948c0",
+  "en": "and we may be able to end this war."
+ },
+ "s282:30": {
+  "src": "4cf194e689",
+  "en": "But the {w122} is the {w244} main camp, so it must be heavily guarded."
+ },
+ "s282:31": {
+  "src": "3a6684d5ab",
+  "en": "It wouldn't be wise to take the {w122} by force."
+ },
+ "s282:32": {
+  "src": "10d7267400",
+  "en": "If we can, I'd like to catch those two when they've come out of the {w122}."
+ },
+ "s282:33": {
+  "src": "7395bd7064",
+  "en": "Then we need a way to make the two of them leave the {w122}."
+ },
+ "s282:34": {
+  "src": "966c5599bb",
+  "en": "If we close in all at once, they may see that they cannot win at {w54}, and flee out to sea."
+ },
+ "s282:35": {
+  "src": "c0c4196663",
+  "en": "After all, the {w244} still have somewhere to flee to by ship."
+ },
+ "s282:36": {
+  "src": "fd1569abf7",
+  "en": "That might be a little optimistic."
+ },
+ "s282:37": {
+  "src": "ac5371a7d2",
+  "en": "They've got generals with some backbone at {w54}, like {w249}, {c23.k33}, and {c23.k38}, right?"
+ },
+ "s282:38": {
+  "src": "7987eb5840",
+  "en": "Even if they ran out to sea for a while, wouldn't they pull themselves together again right away?"
+ },
+ "s282:39": {
+  "src": "97d894728c",
+  "en": "Then what if we have soldiers lie in wait where the {w244} are going to flee?"
+ },
+ "s282:40": {
+  "src": "3b6408c590",
+  "en": "I see. If we do that..."
+ },
+ "s282:41": {
+  "src": "c6ad3eed13",
+  "en": "Hey, {c23.k26}, what do you mean by having soldiers lie in wait?"
+ },
+ "s282:42": {
+  "src": "70a02696dc",
+  "en": "It's a plan where you split the army in two. What about it?"
+ },
+ "s282:43": {
+  "src": "2011aa8430",
+  "en": "Oh... Okay... I see."
+ },
+ "s282:44": {
+  "src": "15b4045da6",
+  "en": "(What's wrong? He's so cold, somehow...)"
+ },
+ "s282:45": {
+  "src": "f3545054ae",
+  "en": "We attack so that the {w244} run away to the east of the {w122}."
+ },
+ "s282:46": {
+  "src": "74d255b13e",
+  "en": "And if there are {w245} soldiers waiting there, we can catch them from both sides, right?"
+ },
+ "s282:47": {
+  "src": "5f799fb62d",
+  "en": "That way, they won't get away."
+ },
+ "s282:48": {
+  "src": "c3202b8445",
+  "en": "That doesn't sound bad. Then shall we go with that plan this time?"
+ },
+ "s282:49": {
+  "src": "0f5cd10d85",
+  "en": "..."
+ },
+ "s282:50": {
+  "src": "3e568b71c5",
+  "en": "{c23.k26}, there's something I want to talk to you about..."
+ },
+ "s282:51": {
+  "src": "9fd1b1f8eb",
+  "en": "...Huh? {c23.k26}'s not here?"
+ },
+ "s282:52": {
+  "src": "0a6bfb1f24",
+  "en": "{c23.k26}? {c23.k26}, come on! ...Where in the world did he go?"
+ },
+ "s282:53": {
+  "src": "460f5a826a",
+  "en": "(Is he... avoiding me?)"
+ },
+ "s282:54": {
+  "src": "b493632e96",
+  "en": "If you mean {c23.k26}, I saw him going toward the sea."
+ },
+ "s282:55": {
+  "src": "e08f93f9d0",
+  "en": "I don't know what happened between you two, but..."
+ },
+ "s282:56": {
+  "src": "ada2912790",
+  "en": "if something's bothering you, it might be better to talk about it properly."
+ },
+ "s282:57": {
+  "src": "e52af2ff45",
+  "en": "Thank you, {c23.k30}."
+ },
+ "s282:58": {
+  "src": "e035879949",
+  "en": "{c23.k26}!"
+ },
+ "s282:59": {
+  "src": "18c9bdd893",
+  "en": "What's the matter, Senpai? You're so out of breath."
+ },
+ "s282:60": {
+  "src": "265f29259a",
+  "en": "What's the matter...?"
+ },
+ "s282:61": {
+  "src": "874e00d7d2",
+  "en": "You're the one who has something the matter, {c23.k26}."
+ },
+ "s282:62": {
+  "src": "0f59712320",
+  "en": "What in the world do you mean? What's the matter with me?"
+ },
+ "s282:63": {
+  "src": "968b3b41c9",
+  "en": "I'm... the same as always."
+ },
+ "s282:64": {
+  "src": "44b0a0d6f3",
+  "en": "I'm the same as always. Why do you say that?"
+ },
+ "s282:65": {
+  "src": "032a1526bd",
+  "en": "Why are you apologizing? You haven't done anything wrong, Senpai."
+ },
+ "s282:66": {
+  "src": "7bef09f06e",
+  "en": "Don't say that and try to dodge the question!"
+ },
+ "s282:67": {
+  "src": "eeaef107d3",
+  "en": "..."
+ },
+ "s282:68": {
+  "src": "0557e4d0e6",
+  "en": "Is it wrong of me to dodge it?"
+ },
+ "s282:69": {
+  "src": "7ede68a3c8",
+  "en": "You must want to forget it, too. Please don't bring it up again."
+ },
+ "s282:70": {
+  "src": "26c4655a17",
+  "en": "I wasn't myself that night, either. I'm sorry to have bothered you."
+ },
+ "s282:71": {
+  "src": "eeef33a87e",
+  "en": "{c23.k26}, that's..."
+ },
+ "s282:72": {
+  "src": "09ed0e4d1b",
+  "en": "What do you want to do, laying me bare?"
+ },
+ "s282:73": {
+  "src": "1e078a083e",
+  "en": "Do you want to make me give in? I'll do whatever you say anyway, and I won't resist."
+ },
+ "s282:74": {
+  "src": "737602d0d9",
+  "en": "Please don't comfort me. It only makes me feel more miserable."
+ },
+ "s282:75": {
+  "src": "c8ad15ccf6",
+  "en": "...It won't change anything to talk about it."
+ },
+ "s282:76": {
+  "src": "53cf4502c7",
+  "en": "...Please leave me alone now. I want to calm myself down before the battle."
+ },
+ "s282:77": {
+  "src": "5e7cebbe2d",
+  "en": "...I really don't want to leave you alone, but..."
+ },
+ "s282:78": {
+  "src": "5c96a7da43",
+  "en": "I don't want to push you, {c23.k26}. So I'll go."
+ },
+ "s282:79": {
+  "src": "b518209d8e",
+  "en": "Just keep this with you."
+ },
+ "s282:80": {
+  "src": "4d006fc4d4",
+  "en": "This is... a charm?"
+ },
+ "s282:81": {
+  "src": "e98f603c2b",
+  "en": "I thought that maybe this charm would protect you, {c23.k26}."
+ },
+ "s282:82": {
+  "src": "7c3ed3b833",
+  "en": "...Thank you very much."
+ },
+ "s282:83": {
+  "src": "a4b638c3b9",
+  "en": "But you don't have to worry about me like this."
+ },
+ "s282:84": {
+  "src": "232aa6e2a1",
+  "en": "My feelings and yours aren't the same at all, Senpai."
+ },
+ "s282:85": {
+  "src": "a278bb7414",
+  "en": "I'm sure that it would be easier for both of us to keep our distance."
+ },
+ "s282:86": {
+  "src": "11d55f6773",
+  "en": "...I'll be back before the battle starts. Then, excuse me."
+ },
+ "s282:87": {
+  "src": "0f0ce3b7b8",
+  "en": "{c23.k26}..."
+ },
+ "s282:88": {
+  "src": "7c7ab49db3",
+  "en": "We're headed for the {w122}."
+ }
+}

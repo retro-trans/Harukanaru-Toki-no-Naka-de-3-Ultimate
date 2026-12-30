@@ -1,0 +1,418 @@
+{
+ "s241:0": {
+  "src": "65462edafb",
+  "en": "(What should I do if I meet {c23.k33}...?)"
+ },
+ "s241:1": {
+  "src": "5ccf0a0f8b",
+  "en": "(I'm sure that {c23.k22} is at {w55}, too...)"
+ },
+ "s241:2": {
+  "src": "f9d2885136",
+  "en": "I couldn't really talk with {c23.k27}."
+ },
+ "s241:3": {
+  "src": "4dfa45d716",
+  "en": "I wonder why {c23.k34} came to {w55}."
+ },
+ "s241:4": {
+  "src": "f9d2885136",
+  "en": "I couldn't really talk with {c23.k27}."
+ },
+ "s241:5": {
+  "src": "4dfa45d716",
+  "en": "I wonder why {c23.k34} came to {w55}."
+ },
+ "s241:6": {
+  "src": "90cd561fb8",
+  "en": "If only we could get the {w263} without fighting..."
+ },
+ "s241:7": {
+  "src": "a002bd2dea",
+  "en": "Let's go. I can't hesitate."
+ },
+ "s241:8": {
+  "src": "5cb26778bd",
+  "en": "When we got back to {w46} from {w48}, we heard that the {w244} had abandoned {w54}, and pulled back west-- to {w55}."
+ },
+ "s241:9": {
+  "src": "babe51a61b",
+  "en": "Had the {w244} decided that they couldn't hold {w54}, when they learned that {w48} would stay neutral?"
+ },
+ "s241:10": {
+  "src": "79287226b0",
+  "en": "They seemed to be gathering their whole army at {w55}, to meet the {w245} there."
+ },
+ "s241:11": {
+  "src": "4f0da519e7",
+  "en": "To settle things with the {w244}, the {w245}, too, were marching their army to {w55}."
+ },
+ "s241:12": {
+  "src": "abcc4a10d8",
+  "en": "The one in command now was {c23.k34}, the {w318} of the {w245}."
+ },
+ "s241:13": {
+  "src": "8bd3068181",
+  "en": "{c23.k34} had finally moved from {w47} for the last battle, too. And he'd brought {c23.k35} with him."
+ },
+ "s241:14": {
+  "src": "b9a56e64c2",
+  "en": "To think that {c23.k34} himself would come to the battlefield..."
+ },
+ "s241:15": {
+  "src": "6f3720a076",
+  "en": "Does he think that he can't leave this battle to me?"
+ },
+ "s241:16": {
+  "src": "5f1ad11464",
+  "en": "No way. You're the hero who took {w53}."
+ },
+ "s241:17": {
+  "src": "3891852fd7",
+  "en": "There's no reason to doubt your skill as a general."
+ },
+ "s241:18": {
+  "src": "9c7ff47d38",
+  "en": "{c23.k23}... I don't think that it's your ability that's in doubt."
+ },
+ "s241:19": {
+  "src": "339c076987",
+  "en": "Then is there any other reason for {c23.k34} to come himself?"
+ },
+ "s241:20": {
+  "src": "796fbc975d",
+  "en": "Even if we beat the {w244}, if anything should happen to {c23.k34}, our {w318}..."
+ },
+ "s241:21": {
+  "src": "ce3b549df0",
+  "en": "I don't know what we'd have won for. Isn't that right, {c23.k27}?"
+ },
+ "s241:22": {
+  "src": "53b7d3c93e",
+  "en": "I guess so..."
+ },
+ "s241:23": {
+  "src": "eeb1ee43bf",
+  "en": "...{c23.k27}, haven't you heard anything from {c23.k34}?"
+ },
+ "s241:24": {
+  "src": "a85a8b0276",
+  "en": "...No. I haven't heard anything."
+ },
+ "s241:25": {
+  "src": "a95899f33a",
+  "en": "Is that... so...?"
+ },
+ "s241:26": {
+  "src": "6276331b9e",
+  "en": "{c23.k27}, is something bothering you? You're awfully quiet today..."
+ },
+ "s241:27": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s241:28": {
+  "src": "93fd224a34",
+  "en": "{c23.k23}, I think that I'll stay on {c23.k34}'s ship for this battle."
+ },
+ "s241:29": {
+  "src": "0bb512f1f6",
+  "en": "It's important to attack the {w244}, but it's important to protect {c23.k34}, too."
+ },
+ "s241:30": {
+  "src": "776706cd52",
+  "en": "{c23.k27}?! You're not coming with us?"
+ },
+ "s241:31": {
+  "src": "7341b53de0",
+  "en": "It can't be helped. It'll be hard without {c23.k27}..."
+ },
+ "s241:32": {
+  "src": "cf1310020b",
+  "en": "but protecting {c23.k34} comes first."
+ },
+ "s241:33": {
+  "src": "0a38c89fcb",
+  "en": "You're right... It can't be avoided."
+ },
+ "s241:34": {
+  "src": "350f235663",
+  "en": "{c23.k21}, you have no objection, either, do you?"
+ },
+ "s241:35": {
+  "src": "d88e940863",
+  "en": "..."
+ },
+ "s241:36": {
+  "src": "dff7da94ca",
+  "en": "{c23.k21}? Aren't you listening?"
+ },
+ "s241:37": {
+  "src": "8a99f4b05b",
+  "en": "Huh, me? Yeah, if that's all right with you..."
+ },
+ "s241:38": {
+  "src": "a934021b25",
+  "en": "Well, I'll be going."
+ },
+ "s241:39": {
+  "src": "9db1ff6227",
+  "en": "(It's no use... My head's so full of so many things.)"
+ },
+ "s241:40": {
+  "src": "3691d51db3",
+  "en": "(The last battle... is almost here.)"
+ },
+ "s241:41": {
+  "src": "e3367c79bb",
+  "en": "(I came because I was worried about everyone going into battle, but...)"
+ },
+ "s241:42": {
+  "src": "cbdc950ea9",
+  "en": "But something's bothering me. It's..."
+ },
+ "s241:43": {
+  "src": "d0581a44f3",
+  "en": "({c23.k33} won't back down... If we meet, I'm sure that I'll have to fight {c23.k33}.)"
+ },
+ "s241:44": {
+  "src": "f70f589cf0",
+  "en": "(I can't just stand by and let everyone be hurt, either...)"
+ },
+ "s241:45": {
+  "src": "db60227325",
+  "en": "(...If I meet {c23.k33}...)"
+ },
+ "s241:46": {
+  "src": "45d72c89b9",
+  "en": "You are hesitating. If your blade grows dull, you cannot survive."
+ },
+ "s241:47": {
+  "src": "4e1f7c596c",
+  "en": "{c23.k29}."
+ },
+ "s241:48": {
+  "src": "2da6980ba5",
+  "en": "Whatever path it may be, it is for you to choose. But..."
+ },
+ "s241:49": {
+  "src": "ef4b84cff8",
+  "en": "{c23.k29}?"
+ },
+ "s241:50": {
+  "src": "6ac234468e",
+  "en": "If there is anyone who would take your life, I will cut them down."
+ },
+ "s241:51": {
+  "src": "b4482c636c",
+  "en": "{c23.k29}...? How much do you... know about me?"
+ },
+ "s241:52": {
+  "src": "1d15554baa",
+  "en": "({c23.k29} isn't hesitating. This is the battlefield, but...)"
+ },
+ "s241:53": {
+  "src": "79269b5b2c",
+  "en": "(Could I ever make a decision that firmly?)"
+ },
+ "s241:54": {
+  "src": "f640f08cd5",
+  "en": "(If I meet {c23.k22}... I'm sure that we'll have to fight.)"
+ },
+ "s241:55": {
+  "src": "dc3797e25d",
+  "en": "(Because {c23.k22} has decided to fight to the end for the {w244}...)"
+ },
+ "s241:56": {
+  "src": "b06ebb1544",
+  "en": "(I don't really want to fight...)"
+ },
+ "s241:57": {
+  "src": "3e9dacc5a5",
+  "en": "But-- I'm going to fight to the end, too, for the people I want to protect."
+ },
+ "s241:58": {
+  "src": "497db000a0",
+  "en": "{c23.k22}..."
+ },
+ "s241:59": {
+  "src": "83368ee13d",
+  "en": "I thought that something was wrong with {c23.k27}, but..."
+ },
+ "s241:60": {
+  "src": "3b3dd18277",
+  "en": "Yeah. I'll go and talk to him, after all."
+ },
+ "s241:61": {
+  "src": "b613d92fbf",
+  "en": "Um, {c23.k27}, do you have a moment?"
+ },
+ "s241:62": {
+  "src": "6061601ee1",
+  "en": "...Oh, {c23.k21}. What is it, at a time like this?"
+ },
+ "s241:63": {
+  "src": "158c63f12b",
+  "en": "Um, {c23.k27}, you've seemed down for a while now."
+ },
+ "s241:64": {
+  "src": "feb8e98e38",
+  "en": "If you don't mind talking to me, won't you tell me about it?"
+ },
+ "s241:65": {
+  "src": "de782f9d55",
+  "en": "{c23.k21}... I--"
+ },
+ "s241:66": {
+  "src": "35e26f41c7",
+  "en": "{w296}, the ship is ready."
+ },
+ "s241:67": {
+  "src": "1dd7e96496",
+  "en": "All right, I'll be right there."
+ },
+ "s241:68": {
+  "src": "5f068d021d",
+  "en": "You're going already."
+ },
+ "s241:69": {
+  "src": "e545a697b4",
+  "en": "Yep..."
+ },
+ "s241:70": {
+  "src": "6bcb30585f",
+  "en": "...{w296}. {w278} is waiting."
+ },
+ "s241:71": {
+  "src": "5232d066d4",
+  "en": "{c18}{c23.k21}.{c19} Please... I want you to live."
+ },
+ "s241:72": {
+  "src": "425f4e130e",
+  "en": "Okay. We've been all right until now. We'll be all right in this battle, too."
+ },
+ "s241:73": {
+  "src": "d1f3275965",
+  "en": "You're right. Yep... you're strong, after all."
+ },
+ "s241:74": {
+  "src": "c36b356f46",
+  "en": "Well, I'll be going. I can't keep {c23.k34} waiting."
+ },
+ "s241:75": {
+  "src": "9aed9b933f",
+  "en": "{c23.k27}...?"
+ },
+ "s241:76": {
+  "src": "ea5933c0bd",
+  "en": "He's always left the fighting to {c23.k23} and the others until now."
+ },
+ "s241:77": {
+  "src": "9602447fab",
+  "en": "Is it because he expects this battle to be a fierce one, after all?"
+ },
+ "s241:78": {
+  "src": "25c134f526",
+  "en": "...I don't think that's all it is."
+ },
+ "s241:79": {
+  "src": "588240548e",
+  "en": "...Maybe he wants to show that he beat the {w244} with his own hands."
+ },
+ "s241:80": {
+  "src": "6a38de5ce1",
+  "en": "Well, I suppose that he does mean to show off his power that way."
+ },
+ "s241:81": {
+  "src": "906eeeded5",
+  "en": "He can't do without showing that it was {w278}'s power that won the war."
+ },
+ "s241:82": {
+  "src": "5c2de7c000",
+  "en": "{c23.k34} isn't someone who'd flaunt his own feats like that."
+ },
+ "s241:83": {
+  "src": "3a31e51e3c",
+  "en": "I know. That's exactly why I wonder what he really means to do."
+ },
+ "s241:84": {
+  "src": "a92f693adf",
+  "en": "So in the end, we don't know what he really means to do..."
+ },
+ "s241:85": {
+  "src": "ad9b40b87c",
+  "en": "Well, this is no time to be thinking about it."
+ },
+ "s241:86": {
+  "src": "a144fbf4f9",
+  "en": "First, we have to win this battle. Am I wrong?"
+ },
+ "s241:87": {
+  "src": "0b9818cf61",
+  "en": "And it's not a battle where we just have to scatter the {w244} army, either, is it?"
+ },
+ "s241:88": {
+  "src": "9ad1b9bf1a",
+  "en": "No. {c23.k42} wants us to win back the {w263}."
+ },
+ "s241:89": {
+  "src": "09cb2ff185",
+  "en": "The Three Sacred Treasures are needed to succeed to the throne, after all."
+ },
+ "s241:90": {
+  "src": "278ddfcf17",
+  "en": "Unless we win them back, we couldn't face His Majesty."
+ },
+ "s241:91": {
+  "src": "cadce524b2",
+  "en": "The war won't end unless we win back the {w263} from the {w244}..."
+ },
+ "s241:92": {
+  "src": "d3dc1c55df",
+  "en": "That's right. The question is where the {w263} are..."
+ },
+ "s241:93": {
+  "src": "3cae64cd4a",
+  "en": "They must be in the same place as {c23.k41}. They will be heavily guarded."
+ },
+ "s241:94": {
+  "src": "0c7fb80c35",
+  "en": "It must be the {w285}."
+ },
+ "s241:95": {
+  "src": "8c95d87455",
+  "en": "The {w285} seems to have gathered with the warships around {w131}, where their fort is."
+ },
+ "s241:96": {
+  "src": "7642d95e09",
+  "en": "If we go to the {w285} at {w131} and get the {w263}, the war will be over..."
+ },
+ "s241:97": {
+  "src": "c5b48bc320",
+  "en": "I think that it will be difficult."
+ },
+ "s241:98": {
+  "src": "0aeafe9595",
+  "en": "The {w244} are a warrior clan, too. They will not give up the emperor and the treasures so easily."
+ },
+ "s241:99": {
+  "src": "d3b1442031",
+  "en": "All we can do is seize the {w285} as quickly as possible, and end the war."
+ },
+ "s241:100": {
+  "src": "6e2e554f86",
+  "en": "The sooner the war ends, the fewer the losses will be."
+ },
+ "s241:101": {
+  "src": "88370e32fc",
+  "en": "...{c23.k21}? Are you really all right with this?"
+ },
+ "s241:102": {
+  "src": "a4a1823ef4",
+  "en": "It looked to me as if something was troubling you..."
+ },
+ "s241:103": {
+  "src": "15b3713b9e",
+  "en": "I'm all right. I'm sorry to make you worry."
+ }
+}
