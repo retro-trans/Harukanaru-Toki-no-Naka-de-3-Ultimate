@@ -9,6 +9,7 @@ The game text, menus and pictures are the same as in 0.1.5. This version turns t
 - Overlay for a real Vita with rePatch: program, text, pictures and manual. Experimental: it has never run on a console. The home screen title and trophies stay Japanese there.
 - The two ending movies with English credits are separate patches, because they are too large for the package patch.
 - No patch contains a complete game or a licence.
+- The Vita3K package has one added file, `CREDITS/README.txt`. Vita3K cannot install the package without a folder that sorts before `DATA.BIN`.
 
 ### Changed
 - The program file carries the game's own ID instead of a general one, which the overlay for a real Vita needs.

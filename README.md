@@ -41,7 +41,7 @@ export it; use the folder `PCSG00992` where that page says `PCSG00264`.
 
 1. Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), choose **Automatic**, and click **Refresh catalog**.
 2. Select your original PKG and its licence, choose a new file name, and click **Patch**. It finds and downloads the patch itself.
-   Allow 14 GB of free space.
+   Allow 16 GB of free space.
 3. In Vita3K, choose **File > Install .pkg**, and select the new package and the same licence.
 
 The [release notes](https://github.com/retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate/releases/latest) cover a real Vita, the ending

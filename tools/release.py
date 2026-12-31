@@ -16,6 +16,21 @@ PKG = dict(bytes=3283158416, sha256="efe87d8118919c1a621aeb9e7b2133af9b230a05b7e
 # What the console allows the program to do. ID and capabilities are in the header of the game's own eboot.bin; the attributes are the ones games
 # get from the console (the same in two other released games). No secrets: the rest is zero.
 AUTH = bytes.fromhex("e003ce1c10000021" + "00" * 8 + "2000000040000f0000000000ffffffff" + "00" * 16 + "40058007400033000400002540000000" + "000000000000000000000000ffffffff" + "00" * 64)
+# Added to the Vita3K package. Its folder must sort before DATA.BIN: Vita3K makes the game folder when it meets the first folder of a package, and
+# the patcher writes the files in alphabetical order. Without it, DATA.BIN comes first, is lost, and the installation fails.
+CREDITS = """Harukanaru Toki no Naka de 3 Ultimate - English translation {v}
+
+Project lead: pow
+Translation and tools: made with Claude (Anthropic), directed by pow
+Project: https://github.com/retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate
+Discord: https://discord.gg/nZBZfTDfCP
+
+This patch is free. Do not sell it. The translation is under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/).
+It is an unofficial fan translation. The game belongs to Koei Tecmo.
+
+The English font is TeX Gyre Pagella by GUST e-foundry, under this licence:
+
+"""
 MOVIES = ("movie/ed_00.mp4", "movie/ed_01.mp4")
 
 
@@ -44,7 +59,7 @@ def pack(name, js, data, D, out):
     with zipfile.ZipFile(out / name, "x", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         def put(n, b): i = zipfile.ZipInfo(n, (2026, 1, 1, 0, 0, 0)); i.compress_type = zipfile.ZIP_DEFLATED; i.external_attr = 0o100644 << 16; z.writestr(i, b)
         put(js, raw)
-        for row in data["files"]: put(row["patch"]["name"], (D / row["patch"]["name"]).read_bytes())
+        for row in [x["patch"] for x in data["files"]] + data.get("extras", []): put(row["name"], (D / row["name"]).read_bytes())
 
 
 def inventory(tools, pkg, lic):
@@ -76,9 +91,11 @@ def main(v, tools):
                patches=[dict(patch="%s-v%s-ending-movie-%d.xdelta" % (SHORT, v, i + 1), edition="ending-movie-%d" % (i + 1), language="en", source_version="original", source_format="mp4", target_format="mp4",
                              source=str(orig(m)), target=str(B / m)) for i, m in enumerate(MOVIES)])
     lib = json.load(open(Path(tools) / "retro_trans/resources/game-library.json", encoding="utf8")); (D / "config.json").write_text(json.dumps(cfg)); release.build_release(D / "config.json", out, library=lib)
+    (D / "CREDITS-README.txt").write_text(CREDITS.format(v=v) + (R / "tools/fonts/GUST-FONT-LICENSE.txt").read_text(encoding="utf8"), encoding="utf8", newline="\n")
+    extra = dict(path="CREDITS/README.txt", name="CREDITS-README.txt", **ident(D / "CREDITS-README.txt")); assert min([*SRC, extra["path"]]) == extra["path"]
     a = "%s-v%s-Vita-PKG-patches.zip" % (SHORT, v); b = "%s-v%s-Vita-rePatch-patches.zip" % (SHORT, v)
     pack(a, "VITA-PKG.json", vita_translation.validate(dict(schema=vita_translation.SCHEMA, name=NAME + " - English", build=v, title_id=TITLE, content_id=CONTENT, target="Vita3K", minimum_app_version=APP,
-         engine="pfs-v5-pkg-key2", package=PKG, source_files=[dict(path=k, **x) for k, x in SRC.items()], files=rows, extras=[])), D, out)
+         engine="pfs-v5-pkg-key2", package=PKG, source_files=[dict(path=k, **x) for k, x in SRC.items()], files=rows, extras=[extra])), D, out)
     pack(b, "VITA-REPATCH.json", vita_repatch.validate(dict(schema=vita_repatch.SCHEMA, title_id=TITLE, app_version="01.00", name=NAME + " - English (real Vita, untested)", build=v, minimum_app_version=APP,
          package=dict(content_id=CONTENT, **PKG), files=[r for r in rows if console(r["path"])], auth=dict(hex=AUTH.hex(), sha256=hashlib.sha256(AUTH).hexdigest()))), D, out)
     vita_repatch.auth_matches(B / "eboot.bin", AUTH); shutil.rmtree(D)
