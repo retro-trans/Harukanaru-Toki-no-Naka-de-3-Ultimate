@@ -16,8 +16,7 @@ The parts that most need a reader or a player are listed under [Status](#status)
 
 ## Play it
 
-**There is no patch to download yet.** The current version, 0.1.5, is a local test build. When a patch is released, it will be on the
-[releases page](https://github.com/retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate/releases).
+The current patch is on the [releases page](https://github.com/retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate/releases/latest).
 
 The translation covers:
 
@@ -27,6 +26,27 @@ The translation covers:
 - English letters on the name screen.
 
 Voices stay in Japanese. The Yasuhira route and the seasonal after-stories were sold as DLC and are not translated.
+
+### Apply
+
+You need Windows, the original Japanese package (`.pkg`, 3,283,158,416 bytes) and the matching licence (`work.bin` or `.rif`) from your own
+copy of the game. [Getting work.bin](https://github.com/retro-trans/retro-trans-tools/blob/main/docs/VITA_WORK_BIN.md) explains how to
+export it; use the folder `PCSG00992` where that page says `PCSG00264`.
+
+| You play on | Input | Patch |
+| --- | --- | --- |
+| Vita3K emulator | original PKG and licence | `Haruka3-Ultimate-English-v0.8.0-Vita-PKG-patches.zip` |
+| Real Vita with rePatch (**experimental, never tested**) | original PKG and licence | `Haruka3-Ultimate-English-v0.8.0-Vita-rePatch-patches.zip` |
+| Either: English credits in the two ending movies (optional) | `movie/ed_00.mp4` and `movie/ed_01.mp4` | `Haruka3-Ultimate-English-v0.8.0-ending-movie-1.xdelta` and `-2.xdelta` |
+
+1. Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), choose **Automatic**, and click **Refresh catalog**.
+2. Select your original PKG and its licence, choose a new file name, and click **Patch**. It finds and downloads the patch itself.
+   Allow 14 GB of free space.
+3. In Vita3K, choose **File > Install .pkg**, and select the new package and the same licence.
+
+The [release notes](https://github.com/retro-trans/Harukanaru-Toki-no-Naka-de-3-Ultimate/releases/latest) cover a real Vita, the ending
+movies and checksums. Keep a copy of your saves: saves made in the unpatched Japanese game have not been tested. Start the game fresh after
+patching; do not load an emulator snapshot from the Japanese version.
 
 ## Translate it
 
@@ -64,6 +84,7 @@ A full build takes about five minutes. It wraps the lines itself, so write each 
 | [tools/](tools) | text export, build, checking, picture and playtest tools |
 | [work/translation/en/](work/translation/en) | the English translation, by scene |
 | [work/glossary/glossary.json](work/glossary/glossary.json) | characters and terms, with sources |
+| [tools/release.py](tools/release.py) | packs a build as patches for a release |
 | [work/ui/](work/ui) | screenshots of the current version |
 | [BASE_RULES.md](BASE_RULES.md) | general rules for a project like this |
 | [CHANGELOG.md](CHANGELOG.md) | every version and what changed |
@@ -121,7 +142,7 @@ saving and loading.
 
 **Not played yet:** the rest of Chapter 2 and everything after it, apart from a few single scenes and both final ending movies.
 
-**Not tested on a real Vita.** The patched program is larger than the original, and a console may treat it differently from the emulator.
+**Not tested on a real Vita.** Keep a copy of your saves. To go back, remove the `rePatch/PCSG00992` folder. The patched program is larger than the original, and a console may treat it differently from the emulator.
 
 **Known limits:** about 2,000 of some 57,600 dialogue lines end a word or so early, because the game limits how much text one line holds. A
 heroine's name typed in English letters shows as garbage if that save is opened in the unpatched game. The voices never say a typed name, as in the original.

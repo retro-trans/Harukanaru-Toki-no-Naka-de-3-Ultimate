@@ -38,6 +38,7 @@ All commands run from the project root with `py -3.11 -X utf8`. The emulator is 
 | `tools/image_text.py OUT` | sheets of the English pictures |
 | `tools/manual.py OUTDIR [PAGE...]` | draw the manual pages (put them in `work/build/sce_sys/manual`) |
 | `tools/livearea.py work/build` | home screen files, and the optional `param.sfo` |
+| `tools/release.py VERSION RETRO_TRANS_TOOLS` | pack the build as patches for a public release (see the top of the file) |
 | `tools/trophies.py work/build/optional/TROPHY.TRP` | optional English trophies |
 | `tools/ending.py prepare / still / join` | English credits in the ending movies; see the note at the top of the file |
 | `tools/package.py 0.x.y` | pack the current build as `work/output/haruka3-en-0.x.y.zip` and check it (holds game data: local testing only). Older packages are kept as `haruka3-en-OLD.from-NEW.xdelta`; rebuild one with `xdelta3 -d -B 1073741824 -s NEW.zip FILE.xdelta OLD.zip` |

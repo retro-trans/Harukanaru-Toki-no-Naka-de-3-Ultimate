@@ -29,7 +29,7 @@ The original files, the licence and every key stay out of git.
 - Whether a title update exists was not confirmed.
 
 ## Optional files
-`work/build/optional/` holds `param.sfo` (English title) and `TROPHY.TRP` (English trophies). Neither is installed by the build. The trophy file has no valid signature and may be refused by a real Vita.
+`work/build/optional/` holds `param.sfo` (English title) and `TROPHY.TRP` (English trophies). Neither is installed by the build. The Vita3K patch of a release includes both; Vita3K accepts them. The trophy file has no valid signature and may be refused by a real Vita, so the overlay for a real Vita leaves both out.
 
 ## Names in the credits
 The credits give names in kanji only. Most cast names and some staff names are well-known readings. These staff readings are guesses from the kanji and should be corrected if a source turns up:

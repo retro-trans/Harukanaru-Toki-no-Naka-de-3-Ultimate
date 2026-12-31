@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.8.0 (2026-12-31, first public release, build test-22167630)
+
+The game text, menus and pictures are the same as in 0.1.5. This version turns them into a patch that can be shared.
+
+### Patches
+- Retro Trans Automatic: makes an English package for Vita3K from the original PKG and its licence. It now includes the English home screen title and trophies, which were separate files before.
+- Overlay for a real Vita with rePatch: program, text, pictures and manual. Experimental: it has never run on a console. The home screen title and trophies stay Japanese there.
+- The two ending movies with English credits are separate patches, because they are too large for the package patch.
+- No patch contains a complete game or a licence.
+
+### Changed
+- The program file carries the game's own ID instead of a general one, which the overlay for a real Vita needs.
+- New: `tools/release.py` packs and checks all of this.
+
 ## 0.1.5 (2026-12-30, local test build test-22167630, not released)
 
 ### Text uses the whole box

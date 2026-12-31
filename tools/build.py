@@ -145,7 +145,7 @@ def program(S):
     for a, d in S: p.org(a, d, note="text")
     if "--trace" in sys.argv: import trace_text; trace_text.add(p)                       # debug builds only
     if "--tracedraw" in sys.argv: import trace_draw; trace_draw.add(p)
-    open(OUT + "/eboot.bin", "wb").write(fself.make(p.save(OUT + "/eboot.elf"))); return p
+    open(OUT + "/eboot.bin", "wb").write(fself.make(p.save(OUT + "/eboot.elf"), 0x210000101CCE03E0)); return p
 
 
 def build():
